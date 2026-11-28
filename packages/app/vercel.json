@@ -12,14 +12,17 @@
   "outputDirectory": "dist",
   "functions": {
     "api/project-index-refresh.ts": { "maxDuration": 300 },
+    "api/pulse-run.ts": { "maxDuration": 300 },
     "api/router.ts": { "maxDuration": 60, "includeFiles": "dist/{shell.html,index.html,share/records.json,share/initiatives.html}" }
   },
   "crons": [
-    { "path": "/api/project-index-refresh", "schedule": "0 4 * * *" }
+    { "path": "/api/project-index-refresh", "schedule": "0 4 * * *" },
+    { "path": "/api/pulse-run", "schedule": "0 7 * * *" }
   ],
   "rewrites": [
     { "source": "/api/feedback", "destination": "/api/router?__route=feedback" },
     { "source": "/api/health", "destination": "/api/router?__route=health" },
+    { "source": "/api/pulse", "destination": "/api/router?__route=pulse" },
     { "source": "/api/matching", "destination": "/api/router?__route=matching" },
     { "source": "/api/mcp", "destination": "/api/router?__route=mcp" },
     { "source": "/api/projects", "destination": "/api/router?__route=projects" },

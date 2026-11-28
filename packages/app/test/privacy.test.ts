@@ -37,7 +37,19 @@ test("the copy never says sign-in sends an email to Regen Commons, or that shari
   assert.doesNotMatch(everything, /sends your email and code to Regen Commons/u);
   assert.doesNotMatch(everything, /not connected/u);
   assert.match(policy, /Certified handles your email address and the code/u);
-  assert.match(policy, /Weave does not keep your email address/u);
+  assert.match(policy, /Weave does not keep the email address you sign in with/u);
+  // D50: the weekly update's address is the one kept, and the policy's promises are what Platform does.
+  const pulse = read("../../supabase/candidates/weave-project-pulse.sql");
+  assert.match(policy, /Weave keeps the email address you type for this alone/u);
+  assert.match(policy, /within a day once its confirmation goes unused for 24 hours/u);
+  assert.match(policy, /the update stops if you have not opened it for 90 days/u);
+  assert.match(pulse, /p_checked > clock_timestamp\(\) - interval '90 days'/u);
+  assert.match(policy, /counts confirmation emails by a code made from the address with a secret key, not by the address itself/u);
+  assert.match(pulse, /delete from private\.weave_pulse_confirm_sends where sent_at < clock_timestamp\(\) - interval '1 day'/u);
+  assert.match(pulse, /confirm_expires_at, confirmed_at, unsubscribe_token_hash\)\n    values \(p_id, p_actor, p_did, address, cadence, confirm_hash, clock_timestamp\(\) \+ interval '24 hours'/u);
+  assert.match(policy, /Each update's contents hold no address and are deleted after 30 days/u);
+  assert.match(pulse, /delete from private\.weave_pulse_outbox where created_at < clock_timestamp\(\) - interval '30 days'/u);
+  assert.match(policy, /never publishes or withdraws anything/u);
   // DL-155: nothing new is shared for matching or saved privately (step 4), and the earlier saves are gone from
   // Weave (step 7, D49). The policy says so.
   assert.match(policy, /Weave no longer shares needs and offers with other signed-in people for matching/u);

@@ -84,7 +84,7 @@ export const DATA_POLICY: readonly { title: string; body: readonly string[] }[] 
     title: "Signing In",
     body: [
       "You sign in with Certified, an account service separate from Weave. Certified handles your email address and the code it sends you.",
-      "Weave receives an identifier for your Certified account and keeps you signed in on this browser with two cookies. You stay signed in for up to 30 days, unless you sign out or do not open Weave for 14 days. Weave does not keep your email address. If you choose to add your email before signing in, Weave passes it to Certified, where it appears in the link and may be saved in browser history or request logs.",
+      "Weave receives an identifier for your Certified account and keeps you signed in on this browser with two cookies. You stay signed in for up to 30 days, unless you sign out or do not open Weave for 14 days. Weave does not keep the email address you sign in with. If you choose to add your email before signing in, Weave passes it to Certified, where it appears in the link and may be saved in browser history or request logs.",
     ],
   },
   {
@@ -102,6 +102,16 @@ export const DATA_POLICY: readonly { title: string; body: readonly string[] }[] 
       "Weave also uses that permission to check that you still belong to a group whenever you open or change its team workspace, its sharing, its invitations or who has access. If Certified says you have left the group, Weave stops your access to that workspace.",
       "Weave stores that permission encrypted on its server and can use it for up to 30 days. Signing out ends it: Weave can no longer use it and deletes its stored copy. If that deletion fails, the copy stays encrypted and unusable until it expires.",
       "Two things ask Certified again, for up to one hour each time: reading who else belongs to your group, and changing Certified itself, such as creating a project, adding a member, or publishing or withdrawing a listing.",
+    ],
+  },
+  {
+    title: "Weekly Update",
+    body: [
+      "If you can publish for a project, you can ask for a weekly email about it: new partners for its public listings and funding that closes soon. It is made only from public listings and the fund list, and it is off unless you ask for it.",
+      "Weave keeps the email address you type for this alone, with how often you want the update. It sends one email to confirm the address, and nothing more until you confirm it. Resend delivers these emails for Weave, and keeps its own delivery records.",
+      "Weave deletes the address when you unsubscribe, and within a day once its confirmation goes unused for 24 hours, once you can no longer publish for the project, or if the project's link or your account is removed. For a group project, Weave checks with Certified that you still belong to the group whenever you open the project, and the update stops if you have not opened it for 90 days. Each update's contents hold no address and are deleted after 30 days.",
+      "To limit misuse, Weave counts confirmation emails by a code made from the address with a secret key, not by the address itself, and deletes the count after a day.",
+      "The still accurate link records only the date you confirmed your listings. It never publishes or withdraws anything.",
     ],
   },
   {

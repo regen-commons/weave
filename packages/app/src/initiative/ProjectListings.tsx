@@ -4,6 +4,7 @@ import { StatusLine } from "../ui/StatusLine.tsx";
 import { TaskDialog } from "../ui/TaskDialog.tsx";
 import { projectListings, type ProjectListings as Found } from "./project-listings.ts";
 import { projectRequest } from "./projects-client.ts";
+import { WeeklyUpdate } from "./WeeklyUpdate.tsx";
 
 /**
  * The public listings of the person's own project, for a card that is not the project's saved workspace, as
@@ -33,6 +34,7 @@ export function ProjectListings({ projectUri, refreshVersion = 0 }: { projectUri
           See Public Listings
         </button>
       }>{found.line}</StatusLine>
+      <WeeklyUpdate workspaceId={found.workspaceId} refreshVersion={refreshVersion + version} />
       <TaskDialog title="Public Listings" open={open} onClose={() => { setOpen(false); setVersion((value) => value + 1); }} retainContents>
         {opened && <PublicSupport workspaceId={found.workspaceId} readOnly={false} expanded visible={open} />}
       </TaskDialog>

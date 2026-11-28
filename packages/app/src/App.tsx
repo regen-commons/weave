@@ -30,6 +30,7 @@ const Settings = lazyPage(() => import("./pages/Settings.tsx").then((page) => pa
 const Shortlist = lazyPage(() => import("./pages/Shortlist.tsx").then((page) => page.Shortlist));
 const YourInitiative = lazyPage(() => import("./pages/YourInitiative.tsx").then((page) => page.YourInitiative));
 const YourInitiatives = lazyPage(() => import("./pages/YourInitiatives.tsx").then((page) => page.YourInitiatives));
+const WeeklyUpdateLink = lazyPage(() => import("./pages/WeeklyUpdateLink.tsx").then((page) => page.WeeklyUpdateLink));
 
 /** The page code a route draws with: its own page, or the record it opens. */
 function pageFor(route: Route): LazyPage<never> {
@@ -49,6 +50,9 @@ function pageFor(route: Route): LazyPage<never> {
     shortlist: Shortlist,
     "your-initiative": YourInitiative,
     "your-initiatives": YourInitiatives,
+    "update-confirm": WeeklyUpdateLink,
+    "update-unsubscribe": WeeklyUpdateLink,
+    "update-accurate": WeeklyUpdateLink,
   };
   return pages[route.name];
 }
@@ -138,6 +142,12 @@ function content(route: Route, search: string, fixture?: FixtureContext) {
       return <ForThisAccount><YourInitiative fixture={fixture} /></ForThisAccount>;
     case "your-initiatives":
       return <YourInitiatives fixture={fixture} />;
+    case "update-confirm":
+      return <WeeklyUpdateLink action="confirm" />;
+    case "update-unsubscribe":
+      return <WeeklyUpdateLink action="unsubscribe" />;
+    case "update-accurate":
+      return <WeeklyUpdateLink action="accurate" />;
   }
 }
 /** A record's sheet. It outlives its route for a moment, so it can leave with its motion. */

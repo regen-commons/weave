@@ -15,6 +15,10 @@ import { createSupportPublicationAdapter } from "./support-publication-provider.
 import { createWorkspaceInvites } from "./workspace-invites.ts";
 import { createWorkspaceInviteStore } from "./workspace-invites-store.ts";
 import type { MatchingCommand } from "./matching-contract.ts";
+import type { PulseLink } from "./pulse-contract.ts";
+import { pulseMail } from "./pulse-run.ts";
+import { createPulseSubscriptionStore } from "./pulse-store.ts";
+import { createPulseSubscriptions } from "./pulse-subscriptions.ts";
 import { cipherFromSecret } from "./certified/crypto.ts";
 
 const membership = "app.certified.groups.membership.list";
@@ -62,6 +66,8 @@ async function createRuntime(env: NodeJS.ProcessEnv) {
   const discovery = createProjectDiscoveryStore(sql);
   const publications = createSupportPublicationStore(sql);
   const invitations = createWorkspaceInviteStore(sql);
+  const pulses = createPulseSubscriptionStore(sql);
+  const mail = pulseMail(env);
   const allowedActor = access.restrict(resolveActor);
   function providerFor(request: Request) {
     const optionalGrant = async <T>(call: () => Promise<T>) => {
@@ -85,6 +91,8 @@ async function createRuntime(env: NodeJS.ProcessEnv) {
   return {
     auth,
     origin: account.origin,
+    /** The weekly update's email links, which need no session (D50). They work whether or not sending is on. */
+    pulseLinks: (action: PulseLink["action"], digest: Buffer) => pulses.link(action, digest),
     async matching(request: Request, command: MatchingCommand) {
       return withProjectAuthCleanup(auth, request, async () => {
         const actor = await allowedActor(request);
@@ -113,6 +121,9 @@ async function createRuntime(env: NodeJS.ProcessEnv) {
             });
             return createSupportPublication(provider, publications, adapter).execute(actor, command);
           }
+          if (command.action === "pulse_state" || command.action === "pulse_subscribe" || command.action === "pulse_frequency"
+              || command.action === "pulse_unsubscribe")
+            return createPulseSubscriptions(provider, pulses, mail)(actor, command);
           if (command.action === "public_evidence")
             return createWorkspaceContent(provider, content, store).publicEvidence(actor, command.workspaceId);
           if (command.action === "team_load" || command.action === "team_save")
