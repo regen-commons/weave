@@ -405,13 +405,16 @@ or offers.
 
 ### 5.4 Weekly pulse
 
-**Open question ([D50](open-decisions.md#for-the-builders)):** the composer below
-picks saved initiatives, and personal saves are gone, so a person has no saved
-initiative to compose a pulse for. A group project's team draft still could be
-one. The user has not chosen a replacement; the passage stays as designed until
-then.
-
-Composer selects eligible initiatives (saved, pulse consent, confirmed within 180 days or due for a confirmation prompt), gathers new partner matches, closing opportunities in the initiative's themes and places, nearby needs its offers could meet, recipes needing its ingredient, applies exposure caps, writes one outbox row per recipient with an idempotency key, and the sender delivers through Resend in batches with retries. Every pulse carries the one-tap "still accurate" link that refreshes the record's confirmed date.
+A pulse belongs to a linked project with listings currently published, and it is
+built only from public data ([D50](open-decisions.md#for-the-builders)). The
+composer selects confirmed subscriptions whose project still has a published
+listing, whose subscriber can still publish for it and whose frequency is due. It
+gathers new partners for the project's listings and funding closing within three
+weeks in the project's public themes and places, applies exposure caps, writes one
+outbox row per recipient with an idempotency key, and the sender delivers through
+Resend in batches with retries. Every pulse carries the one-tap "still accurate"
+link, which records when the project confirmed its listings and never withdraws
+one. Nearby needs and recipes join once the place layers and recipes exist.
 
 ## 6. Decentralisation posture
 

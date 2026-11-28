@@ -1,6 +1,7 @@
 import postgres from "postgres";
 
-type JobRole = "weave_index_job";
+/** The pulse job (D50) connects the same way, with its own role. */
+type JobRole = "weave_index_job" | "weave_pulse_job";
 
 /**
  * Direct Postgres access for the isolated index job and the public project and initiative reads. Hosted

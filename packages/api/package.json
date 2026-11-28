@@ -95,6 +95,16 @@
       "source": "./src/project-index-refresh.ts",
       "default": "./dist/project-index-refresh.js"
     },
+    "./pulse-contract": {
+      "types": "./src/pulse-contract.ts",
+      "source": "./src/pulse-contract.ts",
+      "default": "./dist/pulse-contract.js"
+    },
+    "./pulse-run-cron": {
+      "types": "./src/pulse-run-cron.ts",
+      "source": "./src/pulse-run-cron.ts",
+      "default": "./dist/pulse-run-cron.js"
+    },
     "./certified-project-client": {
       "types": "./src/certified-project-client.ts",
       "source": "./src/certified-project-client.ts",

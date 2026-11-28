@@ -5,6 +5,7 @@ import { publicListingPage, publicSupportStatuses } from "../partners/public-sup
 import { PublicSupport } from "../partners/PublicSupport.tsx";
 import { StatusLine } from "../ui/StatusLine.tsx";
 import { TaskDialog } from "../ui/TaskDialog.tsx";
+import { WeeklyUpdate } from "../initiative/WeeklyUpdate.tsx";
 import { NOT_PUBLIC_LINE, PUBLISH_ACTION, publicListingsLine } from "../initiative/status.ts";
 
 /**
@@ -43,6 +44,7 @@ export function LiveExposure({ saved, readOnly = false, publishHeld = false, onl
   return <>
     <StatusLine actions={!readOnly && !publishHeld && <button className="rc-button" data-variant="secondary" data-size="sm" type="button" disabled={!online}
       onClick={() => { setOpened(true); setOpen(true); }}>{PUBLISH_ACTION}</button>}>{published}</StatusLine>
+    {!readOnly && online && <WeeklyUpdate workspaceId={saved.id} refreshVersion={refreshVersion + version} />}
     <TaskDialog title={PUBLISH_ACTION} open={open} onClose={close} retainContents>
       {opened && <PublicSupport workspaceId={saved.id} saved={saved} readOnly={readOnly || publishHeld} expanded visible={open} />}
     </TaskDialog>

@@ -4,11 +4,14 @@ import { parseProjectCommand, type ProjectActor } from "./project-commands.ts";
 
 import { parseProjectDiscoveryCommand } from "./project-discovery-contract.ts";
 
+import { parsePulseCommand } from "./pulse-contract.ts";
 import { parseSupportPublicationCommand } from "./support-publication.ts";
 import { parseWorkspaceInviteCommand } from "./workspace-invites-contract.ts";
 
 export const parseProjectRequest = (value: Record<string, unknown>) => typeof value.action === "string" && value.action.startsWith("support_")
-  ? parseSupportPublicationCommand(value) : parseWorkspaceInviteCommand(value) ?? parseProjectDiscoveryCommand(value) ?? parseProjectCommand(value);
+  ? parseSupportPublicationCommand(value)
+  : typeof value.action === "string" && value.action.startsWith("pulse_") ? parsePulseCommand(value)
+    : parseWorkspaceInviteCommand(value) ?? parseProjectDiscoveryCommand(value) ?? parseProjectCommand(value);
 
 export function createProjectHandler({ origin, resolveActor, execute }: {
   origin: string;

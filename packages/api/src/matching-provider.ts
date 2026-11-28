@@ -18,7 +18,7 @@ type WeaveRpc = ReturnType<typeof createSupabaseWeaveRpc>;
  * other kind, as direct fits, and public project evidence, ranked as a shared entry's were. The project's own
  * public evidence is never its own partner.
  */
-function rankListings(workspaceId: string, payload: unknown): MatchingSearch {
+export function rankListingShortlist(workspaceId: string, payload: unknown): MatchingSearch {
   const { groups, externalCoverage } = parseListingShortlist(payload, workspaceId);
   const listingsByEntry: Record<string, ListingPartnerEntry[]> = {};
   const publicEvidenceByEntry: Record<string, ProjectEvidence[]> = {};
@@ -97,7 +97,7 @@ export function createMatchingProvider(rpc: WeaveRpc): MatchingProvider {
           case "state":
             return parseMatchingState(await rpc("matching_state", { p_id }, token));
           case "listing_search":
-            return rankListings(p_id, await rpc("listing_shortlist", {}, token));
+            return rankListingShortlist(p_id, await rpc("listing_shortlist", {}, token));
         }
       } catch (error) {
         if (error instanceof AccountError && error.status !== 503) {

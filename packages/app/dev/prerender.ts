@@ -91,6 +91,9 @@ export const PAGE_MODULES: Readonly<Record<RouteName, string>> = {
   shortlist: "Shortlist.tsx",
   "your-initiative": "YourInitiative.tsx",
   "your-initiatives": "YourInitiatives.tsx",
+  "update-confirm": "WeeklyUpdateLink.tsx",
+  "update-unsubscribe": "WeeklyUpdateLink.tsx",
+  "update-accurate": "WeeklyUpdateLink.tsx",
 };
 
 /** The part of a built chunk this reads. */

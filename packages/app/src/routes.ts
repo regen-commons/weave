@@ -16,7 +16,10 @@ export type RouteName =
   | "opportunity"
   | "settings"
   | "shortlist"
-  | "team-workspace";
+  | "team-workspace"
+  | "update-confirm"
+  | "update-unsubscribe"
+  | "update-accurate";
 /** The four tabs. A page inside one keeps that tab marked. */
 export type Section = "home" | "funding" | "initiatives" | "your-initiatives";
 export interface Route {
@@ -139,6 +142,10 @@ export const ROUTES: readonly Route[] = [
     section: "your-initiatives",
     parent: "your-initiatives",
   },
+  // A weekly update's email links (D50). Each acts only when its button is pressed.
+  { name: "update-confirm", path: "/updates/confirm", title: "Confirm Your Weekly Update", form: false, section: "your-initiatives", parent: "your-initiatives" },
+  { name: "update-unsubscribe", path: "/updates/unsubscribe", title: "Unsubscribe From The Weekly Update", form: false, section: "your-initiatives", parent: "your-initiatives" },
+  { name: "update-accurate", path: "/updates/accurate", title: "Confirm Your Public Listings", form: false, section: "your-initiatives", parent: "your-initiatives" },
 ];
 export const INTAKE_STEPS = [
   { route: "initiative", label: "Initiative" },

@@ -78,7 +78,7 @@ Personas are deliberately framed by lens rather than by organisation type, becau
 - Match: a scored, explained suggestion between an initiative and a partner, or an initiative and an opportunity. Opportunity matches show a solo score and a partnership score.
 - Recipe: a partnership forming around an opportunity or a shared problem. It names the base (the opportunity or problem), the ingredients needed (lenses and forms of capital), who has joined, status (forming, drafting, submitted, funded, not this time) and a working doc. This is the Partnerships tab of the hub doc, made live.
 - Place: a bioregion, subrealm, realm, watershed basin, country or a custom named place. Initiatives relate to places as based in, works in, or global.
-- Pulse: the weekly email digest, personal to each initiative and region.
+- Pulse: the weekly email digest for a linked project, or for a region.
 - Account: the internal Weave record for a proven Certified identity, which holds the session, project links and workspace grants, and any private saves made before DL-155 until they are removed (D49). It is created or retrieved automatically after Certified sign-in, with no separate registration or credentials. It is not membership.
 - Member: a Regen Commons member profile (existing data model). A person becomes a member only by choosing to apply.
 - Steward: a council member with the existing steward role; stewards tidy, they do not filter.
@@ -113,7 +113,7 @@ Each step must be completable by voice only, by typing only, and by upload only.
 - Recipes: open a recipe from an opportunity or a problem; name the ingredients needed; others join with what they bring; a working doc link; status. Recipes are visible to members by default and optionally public.
 - Places: a bioregion or watershed page lists initiatives, open needs, offers, opportunities with regional scope, and recipes forming. Later it carries a synthesised "needs of this place" summary built from consented records.
 - The live Funding Commons catalog stays working while the app's Funding page is built; its matching panel will use the person's initiative instead of a local project profile.
-- Pulse: a weekly email per initiative: new partners, opportunities closing within three weeks in your themes and places, needs in your watershed you could meet, recipes that need your ingredient, and a one-tap "still accurate" link that refreshes the record's confirmed date.
+- Pulse: a weekly email per linked project with listings currently published: new partners for its listings, opportunities closing within three weeks in its themes and places, and a one-tap "still accurate" link that records when the project confirmed its listings. Needs in your watershed you could meet, and recipes that need your ingredient, join once places and recipes exist.
 
 ### 6.4 Steward experience
 
@@ -166,7 +166,7 @@ Recipes and introductions
 
 Pulse and notifications
 
-- R23 Opt-in weekly pulse per initiative, off by default (what a pulse attaches to now that personal saves are gone is open, [D50](open-decisions.md#for-the-builders)), with new partners, closing opportunities, regional needs, recipes needing an ingredient, and the "still accurate" confirmation; unsubscribe and frequency controls; regional pulses for stewards and funders who opt in.
+- R23 Opt-in weekly pulse per linked project with listings currently published, off by default ([D50](open-decisions.md#for-the-builders)), built only from public data: new partners for its listings, closing opportunities in its themes and places, and the "still accurate" confirmation of its listings; regional needs and recipes needing an ingredient join once places and recipes exist. Only people who can publish for the project opt in, with an email address they type and confirm. Unsubscribe and frequency controls; regional pulses for stewards and funders who opt in.
 - R24 Future transactional emails: introduction requests and acceptances, recipe updates and steward notices, using separately consented contact details. Certified owns sign-in messages; Weave does not send a saving code or welcome email.
 
 Accounts, membership and access
