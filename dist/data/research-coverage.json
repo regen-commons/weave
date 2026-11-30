@@ -15,7 +15,7 @@
     "numericAward": 187,
     "currentNumericAward": 87,
     "datedDeadline": 195,
-    "upcomingDatedDeadline": 18,
+    "upcomingDatedDeadline": 15,
     "applicationRoute": 555
   },
   "sourceWarningCount": 5,
@@ -8278,7 +8278,7 @@
         "numericAward": true,
         "currentNumericAward": true,
         "datedDeadline": true,
-        "upcomingDatedDeadline": true,
+        "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
@@ -8286,13 +8286,7 @@
         "https://casa.org.br/chamadas/apoio-emergencial-incendios-e-resiliencia-climatica-2026/",
         "https://bd.casa.org.br/CasaDigital/Create?chamadaId=71"
       ],
-      "retrievals": [
-        {
-          "url": "https://casa.org.br/en/calls/",
-          "checkedOn": "2026-11-24",
-          "outcome": "unreachable"
-        }
-      ]
+      "retrievals": []
     },
     {
       "sourceRecordId": "recxh6ndvgIOLOkyS",
@@ -10912,7 +10906,32 @@
         "https://www.isocfoundation.org/grant-programme/research-grant-programme/",
         "https://www.isocfoundation.org/grant-programme/community-centered-connectivity/"
       ],
-      "retrievals": []
+      "retrievals": [
+        {
+          "url": "https://www.isocfoundation.org/grant-programme/community-centered-connectivity/",
+          "finalUrl": "https://www.isocfoundation.org/grant-programme/community-centered-connectivity/",
+          "checkedOn": "2026-11-30",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "081704a9b085a0af27679224dbb3b2b5c583fa492b6c975057a648a4cf83cf25"
+        },
+        {
+          "url": "https://www.isocfoundation.org/faq/information-for-prospective-grantees/",
+          "finalUrl": "https://www.isocfoundation.org/faq/information-for-prospective-grantees/",
+          "checkedOn": "2026-11-30",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "6eb953f7a2c4e026486e9a4827210fdcf33c0b6bba9bf7a40e3e371ed5bc85aa"
+        },
+        {
+          "url": "https://www.isocfoundation.org/faq/information-for-current-grantees/",
+          "finalUrl": "https://www.isocfoundation.org/faq/information-for-current-grantees/",
+          "checkedOn": "2026-11-30",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "66a02652e580f03257cb9cd90c60d5aff7f956daef91e5a015c177858749ace3"
+        }
+      ]
     },
     {
       "sourceRecordId": "recQwDLcdM4kJUZDp",
@@ -21222,8 +21241,8 @@
       "name": "NLnet Foundation",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 11,
-      "programCount": 5,
+      "sourceCount": 18,
+      "programCount": 6,
       "fields": {
         "focus": true,
         "eligibility": true,
@@ -21244,7 +21263,14 @@
         "https://nlnet.nl/news/2026/20261103-call.html",
         "https://nlnet.nl/restack/guideforapplicants/",
         "https://nlnet.nl/foundation/policies/generativeAI/2.0/",
-        "https://nlnet.nl/restack/faq/"
+        "https://nlnet.nl/restack/faq/",
+        "https://nlnet.nl/codesupply/",
+        "https://nlnet.nl/codesupply/guideforapplicants/",
+        "https://nlnet.nl/codesupply/eligibility/",
+        "https://nlnet.nl/codesupply/faq/",
+        "https://nlnet.nl/foundation/policies/generativeAI/2.0/",
+        "https://nlnet.nl/foundation/",
+        "https://nlnet.nl/propose/"
       ],
       "retrievals": []
     },
@@ -21467,7 +21493,7 @@
         "numericAward": false,
         "currentNumericAward": false,
         "datedDeadline": true,
-        "upcomingDatedDeadline": true,
+        "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
@@ -23496,7 +23522,7 @@
         "numericAward": true,
         "currentNumericAward": true,
         "datedDeadline": true,
-        "upcomingDatedDeadline": true,
+        "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
@@ -23554,7 +23580,7 @@
     }
   ],
   "notes": "All original and supplemental records have a research disposition. Source overviews, program terms and failed/unresolved checks are distinct. Unknown terms remain unknown. Retrieval entries describe collection, not a claim that terms were verified. Original30 pilot reviews were retained from October14; expanded research was checked October15.",
-  "compiledAt": "2026-11-24T07:19:55.238376+00:00",
+  "compiledAt": "2026-11-30T17:16:10.145338+00:00",
   "fieldDefinitions": {
     "currentNumericAward": "A numeric amount in published program terms, even if that intake is closed; not a promise of current availability.",
     "datedDeadline": "At least one source closing date, including historical or closed calls.",

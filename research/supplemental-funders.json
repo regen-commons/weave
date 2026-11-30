@@ -459,6 +459,129 @@
               "How the exceptional-expertise route on the eligibility page and the FAQ's unique-contribution test apply to a specific project.",
               "The FAQ's advice on disclosing AI-assisted proposal text is looser than policy 2.0; the policy is the stricter source."
             ]
+          },
+          {
+            "id": "nlnet-codesupply-call2-2027",
+            "name": "CodeSupply: second call, January 2027",
+            "instrument": "grant",
+            "focus": [
+              "Open source",
+              "Software supply chain security",
+              "Software packaging metadata"
+            ],
+            "beneficiaries": [
+              "Users and maintainers of open internet infrastructure"
+            ],
+            "geography": {
+              "workCountries": [],
+              "applicantCountries": [],
+              "scope": "Strong European dimension required. The usual route allocates at least 60% of funding to team members from Horizon Europe-eligible countries. Exceptional quality and unique technical expertise can support an exception. No exhaustive work-country list is stated.",
+              "exclusions": []
+            },
+            "applicants": {
+              "types": [
+                "Individuals",
+                "Formal and informal organizations"
+              ],
+              "fiscalSponsorship": "unknown",
+              "requirements": [
+                "English proposal for research and development advancing CodeSupply; scientific results open access and all software and hardware under recognized open source licenses.",
+                "Meet the European-dimension rule. Minors need guardian consent before further negotiations.",
+                "Generative AI cannot write proposals or evaluation answers, except disclosed accessibility assistance. Funded work permits only transparent read-only GenAI use; disclose significant pre-existing AI-generated code."
+              ],
+              "exclusions": [
+                "Consortium partners and staff, NLnet-invested companies, and review committee members, employers, coworkers and relatives are excluded under the conflict rules."
+              ]
+            },
+            "award": {
+              "currency": "EUR",
+              "min": 5000,
+              "max": 50000,
+              "durationMonths": 12,
+              "basis": "current_offer",
+              "note": "First-proposal range. Above EUR 50,000 requires successfully completed earlier work; EUR 60,000 maximum per proposal and per recipient across CodeSupply. EUR 400,000 is the programme pool. Milestone payments follow delivery, with no advance; twelve months is the default, with exceptions."
+            },
+            "application": {
+              "route": "open",
+              "url": "https://nlnet.nl/propose/",
+              "opensOn": "2026-11-03",
+              "closesOn": "2027-01-03",
+              "deadlineInstant": "2027-01-03T11:00:00Z",
+              "note": "Second call closes at noon CET. Select CodeSupply in the form and validate an email address before submission. Later calls depend on remaining budget."
+            },
+            "costs": {
+              "supported": [
+                "Cost-effective R&D, open software/hardware, testing, security audits, documentation, accessibility, standards, relevant events, project management and essential infrastructure."
+              ],
+              "excluded": [
+                "AI usage costs; work completed before the grant; facilities and administration except approved exceptions capped at 25%."
+              ]
+            },
+            "evidence": [
+              {
+                "url": "https://nlnet.nl/codesupply/",
+                "checkedOn": "2026-11-30",
+                "fields": [
+                  "name",
+                  "focus",
+                  "beneficiaries",
+                  "application",
+                  "award"
+                ],
+                "note": "Second call dates, scope and first-proposal range."
+              },
+              {
+                "url": "https://nlnet.nl/codesupply/guideforapplicants/",
+                "checkedOn": "2026-11-30",
+                "fields": [
+                  "applicants",
+                  "award"
+                ],
+                "note": "Binding application guide: open outputs, review, award caps and conflicts."
+              },
+              {
+                "url": "https://nlnet.nl/codesupply/eligibility/",
+                "checkedOn": "2026-11-30",
+                "fields": [
+                  "geography",
+                  "applicants",
+                  "costs"
+                ],
+                "note": "Eligible work, European dimension, exception and minors."
+              },
+              {
+                "url": "https://nlnet.nl/codesupply/faq/",
+                "checkedOn": "2026-11-30",
+                "fields": [
+                  "applicants",
+                  "award",
+                  "costs",
+                  "unknowns"
+                ],
+                "note": "Individuals and informal groups, milestone payments, duration and cost exclusions. Fiscal sponsorship not specified."
+              },
+              {
+                "url": "https://nlnet.nl/foundation/policies/generativeAI/2.0/",
+                "checkedOn": "2026-11-30",
+                "fields": [
+                  "applicants",
+                  "costs"
+                ],
+                "note": "Version 2.0 applies to proposals and funded work."
+              },
+              {
+                "url": "https://nlnet.nl/propose/",
+                "checkedOn": "2026-11-30",
+                "fields": [
+                  "application"
+                ],
+                "note": "Application form and cutoff read; nothing entered or submitted."
+              }
+            ],
+            "unknowns": [
+              "Fiscal sponsorship terms are not specified. Geographic exceptions, actual award and final delivery dates need individual review. Remaining budget is unknown.",
+              "The FAQ requests disclosure when AI writes proposal text, while the dated GenAI policy prohibits it except for accessibility. This record follows policy version 2.0; disclosure alone is not permission."
+            ]
           }
         ],
         "sources": [
@@ -516,6 +639,41 @@
             "url": "https://nlnet.nl/restack/faq/",
             "title": "Restack frequently asked questions",
             "checkedOn": "2026-11-15"
+          },
+          {
+            "url": "https://nlnet.nl/codesupply/",
+            "title": "NLnet CodeSupply: call",
+            "checkedOn": "2026-11-30"
+          },
+          {
+            "url": "https://nlnet.nl/codesupply/guideforapplicants/",
+            "title": "NLnet CodeSupply: guide",
+            "checkedOn": "2026-11-30"
+          },
+          {
+            "url": "https://nlnet.nl/codesupply/eligibility/",
+            "title": "NLnet CodeSupply: eligibility",
+            "checkedOn": "2026-11-30"
+          },
+          {
+            "url": "https://nlnet.nl/codesupply/faq/",
+            "title": "NLnet CodeSupply: faq",
+            "checkedOn": "2026-11-30"
+          },
+          {
+            "url": "https://nlnet.nl/foundation/policies/generativeAI/2.0/",
+            "title": "NLnet CodeSupply: ai",
+            "checkedOn": "2026-11-30"
+          },
+          {
+            "url": "https://nlnet.nl/foundation/",
+            "title": "NLnet CodeSupply: identity",
+            "checkedOn": "2026-11-30"
+          },
+          {
+            "url": "https://nlnet.nl/propose/",
+            "title": "NLnet CodeSupply: apply",
+            "checkedOn": "2026-11-30"
           }
         ],
         "researchNotes": "Official program terms checked October 29, 2026. Eligibility requires applicant-level review; closed and conditional future rounds remain labeled. Deadline timezone: CET (UTC+1). ",

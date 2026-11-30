@@ -2308,6 +2308,82 @@
       "unresolved": [
         "Pricing, availability and delivery require applicant review."
       ]
+    },
+    {
+      "id": "discovery-2026-11-30-digitunity",
+      "runId": "monday-discovery-2026-11-30",
+      "name": "Digitunity equipment matching",
+      "discoveryUrl": "https://digitunity.org/about-us/faqs/",
+      "status": "non-cash-program",
+      "initialUnresolved": "Distinguish equipment or materials support from a monetary grant.",
+      "attemptedOn": "2026-11-30",
+      "officialSources": [
+        "https://digitunity.org/about-us/faqs/"
+      ],
+      "programs": [],
+      "findings": [
+        "Equipment matching for eligible US nonprofits, public schools and agencies; services are free but inventory and matching are not guaranteed."
+      ],
+      "unresolved": [
+        "Eligibility documents, delivery and available inventory."
+      ]
+    },
+    {
+      "id": "discovery-2026-11-30-tech-toss",
+      "runId": "monday-discovery-2026-11-30",
+      "name": "Tech Toss technology equipment",
+      "discoveryUrl": "https://www.techtoss.org/apply-for-technology-grant",
+      "status": "non-cash-program",
+      "initialUnresolved": "Distinguish equipment or materials support from a monetary grant.",
+      "attemptedOn": "2026-11-30",
+      "officialSources": [
+        "https://www.techtoss.org/apply-for-technology-grant"
+      ],
+      "programs": [],
+      "findings": [
+        "Refurbished computers and peripherals for eligible Northern California community programs. This is equipment support, not cash."
+      ],
+      "unresolved": [
+        "Inventory, quantities, delivery, application review and site readiness."
+      ]
+    },
+    {
+      "id": "discovery-2026-11-30-human-i-t-cdt",
+      "runId": "monday-discovery-2026-11-30",
+      "name": "Human-I-T California partnership",
+      "discoveryUrl": "https://www.human-i-t.org/cdt/",
+      "status": "non-cash-program",
+      "initialUnresolved": "Distinguish equipment or materials support from a monetary grant.",
+      "attemptedOn": "2026-11-30",
+      "officialSources": [
+        "https://www.human-i-t.org/cdt/"
+      ],
+      "programs": [],
+      "findings": [
+        "Low-cost devices and connectivity support, free digital training and navigation for Californians and community organizations."
+      ],
+      "unresolved": [
+        "Device pricing, eligibility and availability; free devices are not assured."
+      ]
+    },
+    {
+      "id": "discovery-2026-11-30-scrap-sf",
+      "runId": "monday-discovery-2026-11-30",
+      "name": "SCRAP San Francisco materials depot",
+      "discoveryUrl": "https://www.scrap-sf.org/",
+      "status": "non-cash-program",
+      "initialUnresolved": "Distinguish equipment or materials support from a monetary grant.",
+      "attemptedOn": "2026-11-30",
+      "officialSources": [
+        "https://www.scrap-sf.org/"
+      ],
+      "programs": [],
+      "findings": [
+        "Affordable reused art and education materials in San Francisco; purchases support the depot."
+      ],
+      "unresolved": [
+        "Current stock and prices; no cash grant or assured free supplies."
+      ]
     }
   ],
   "verificationSummary": {

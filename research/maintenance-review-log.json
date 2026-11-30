@@ -16709,6 +16709,1110 @@
       ],
       "nextReviewOn": "2026-12-01",
       "note": "Owner project page retrieved; showcasing Round 2 and second co-creation call identified. Binding call and application terms remain unreviewed."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-01",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.epa.gov/grants"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Agency directory retrieved. Open-opportunity link timed out; Environmental Education and Great Lakes office pages followed. Other offices not exhaustively enumerated."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-02",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.grants.ca.gov/"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Four recent listings reviewed: Duck Stamp and school meal equipment followed; restorative justice and medical loan repayment outside planned themes. Whole portal not enumerated."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-03",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://chamadas.funbio.org.br/"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Two open calls listed. Both exact programs already represented; current dates unchanged at their call pages."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-04",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "failed",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.grants.gov/"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Classic Grants.gov landing page failed. Simpler search recovered a populated first result page."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-05",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.terravivagrants.org/category/energy-climate-change/"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "First page read; all ten listed leads followed to owners. No aggregator terms imported."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-06",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "failed",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.funbio.org.br/chamadas-e-oportunidades/"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Initial non-registry address inaccessible; canonical registry portal succeeded."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-07",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "failed",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.grants.gov/search-grants"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "HTTP 502; Simpler search used instead."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-08",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.epa.gov/grants/specific-epa-grant-programs"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Office directory and open-opportunity link read. No whole-program verification."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-09",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.grants.ca.gov/?s="
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Public search page retrieved; sweep limited to recent homepage listings."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-10",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://simpler.grants.gov/search"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Populated first page showed 25 of 1,372 open/forecast opportunities, despite an initial loading shell. Two environment listings followed. Remaining pages and agency notices not completed; not zero-opportunity evidence."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-11",
+      "fundId": "local-funbio",
+      "programId": "funbio-articulacao-institucional-11-2026",
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-11-30",
+      "result": "partial",
+      "fields": [
+        "application.closesOn",
+        "application.deadlineInstant"
+      ],
+      "sourceUrls": [
+        "https://chamadas.funbio.org.br/articulacao-institucional"
+      ],
+      "nextReviewOn": "2026-12-02",
+      "note": "Deadline remains December 4 at 23:45 Brasilia; published erratum already represented. Regulation not re-reviewed."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-12",
+      "fundId": "local-funbio",
+      "programId": "funbio-floresta-viva-sao-francisco-2026",
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-11-30",
+      "result": "partial",
+      "fields": [
+        "application.closesOn",
+        "application.deadlineInstant"
+      ],
+      "sourceUrls": [
+        "https://chamadas.funbio.org.br/floresta-viva-sao-francisco"
+      ],
+      "nextReviewOn": "2026-12-02",
+      "note": "Deadline remains December 2 at 19:00 Brasilia; existing round. Regulation not re-reviewed."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-13",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "failed",
+      "fields": [],
+      "sourceUrls": [
+        "https://earthjournalism.net/opportunities/methane-reporting-workshop-in-jakarta-indonesia"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "HTTP 403. Workshop terms unverified."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-14",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.international-climate-initiative.com/en/find-funding/small-grants/"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Owner overview says call open; existing IKI identity/round needs binding call re-review. No revision made."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-15",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.icpac.net/events/youth4climate-services-innovation-hackathon/"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Owner event page retrieved; no full grant terms reviewed."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-16",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.international-climate-initiative.com/en/find-funding/medium-grants/"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Owner programme page retrieved; call-specific binding terms not reviewed."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-17",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.epa.gov/education/grants"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Owner explicitly says 2026 competition closed March 3; no new call established."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-18",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.epa.gov/great-lakes-funding"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Agency page followed to funding notices."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-19",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.epa.gov/great-lakes-funding/great-lakes-notice-funding-opportunities"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Office notices page retrieved; individual binding notices not reviewed."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-20",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.grants.ca.gov/grants/california-state-duck-stamp-funding-fiscal-year-2027/"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "New state listing followed to CDFW and FY2027 solicitation. Individual award, sponsor terms and pool discrepancy need review."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-21",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.grants.ca.gov/grants/2026-national-school-lunch-program-equipment-assistance-grant/"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Cash grant for school meal equipment, not donated hardware; December 18 listed. CDE RFA not reviewed; held."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-22",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://kcp-conduit.org/apply/"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Current owner application selector gives January 15, 2027, 23:59 UTC-12 for Keeling Curve Prize. Full eligibility/award terms not re-reviewed."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-23",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://globalgrant.hcltech.com/"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Owner banner gives January 24, 2027, 23:59 New York. Full grant conditions not reviewed."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-24",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "failed",
+      "fields": [],
+      "sourceUrls": [
+        "https://earthjournalism.net/opportunities/text-and-video-reports-on-renewable-energy-in-india-0"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "HTTP 403; aggregator cutoff not used as verified closure."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-25",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.socialshifters.co/allianz-movenow-social-innovation-challenge/?utm_campaign=movenow_2026&utm_medium=opportunity_listing&utm_source=terraviva_grants"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Owner page and linked guidelines, FAQ and application read partly. December 18 17:00 UTC; distinct from Allianz Foundation. Held for complete payment/sponsor review."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-26",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://pfan.net/application-process/"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Owner says applications currently not accepted, alongside older continuous-intake text. Coaching/investment facilitation is not a direct grant; aggregator rolling funding claim not adopted."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-27",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://solve.mit.edu/challenges/2027-global-climate-challenge"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Owner challenge page retrieved; no full terms review or new intake established."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-28",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://wildlife.ca.gov/Grants/Duck-Stamp"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "FY2027 notice linked. Overview pool differs from portal; retain as lead until binding notice fully reviewed."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-29",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.grants.ca.gov/grants/ffy2026-27-prosecutorial-restorative-justice-pilot-pj-program/"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Official recent listing screened out of planned themes; no catalog proposal."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-30",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.grants.ca.gov/grants/county-medical-services-program-loan-repayment-program-cmsplrp-2026-application/"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Medical loan repayment listing screened out of planned themes; not a community grant proposal."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-31",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.marincultural.org/arts-across-marin-grants"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Prior deferred Marin lead continued. Owner lists five USD 10,000 awards, fiscal sponsors and December 4, 2026 at 17:00 Pacific. Full guidelines/application route not retrieved; held, no complete verification."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-32",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://localenergy.scot/funding/community-energy-growth-fund/"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Owner page retrieved for newly surfaced November 19 to January 18 round; complete guidance and applicant/work geography need review."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-33",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://digitunity.org/about-us/faqs/"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "US equipment matching for qualifying nonprofits, public schools and agencies; no cash award. Inventory dependent; individuals use refurbisher network."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-34",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://economie.fgov.be/fr/themes/line/inclusion-numerique/appel-projets/inclusion-numerique-appel-2"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Belgian owner explicitly marks 2026 call closed; July 22 deadline. Not a global open opportunity."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-35",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.techtoss.org/apply-for-technology-grant"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Refurbished equipment for Northern California schools, nonprofits and public/community programs. Availability and approval not guaranteed; non-cash resource."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-36",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://ofb.gouv.fr/financements/aap-mission-nature"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Mission Nature 2027 open overview; January 29 listed. Binding rules and award not reviewed; held."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-37",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.unep.org/en/events/award/2026-call-proposals-kunming-biodiversity-fund"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "UN organization-led route; November 15 second-stage deadline has passed. No new open round established."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-38",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.cpuc.ca.gov/industries-and-topics/internet-and-phone/california-advanced-services-fund/casf-adoption-account"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Official digital inclusion overview and guideline retrieved. Round-specific deadline, cost sharing and sponsor conditions need full review."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-39",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.human-i-t.org/cdt/"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "California partnership offers low-cost devices, connectivity support and free training. Not guaranteed free equipment or a cash award."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-40",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.socialshifters.co/wp-content/uploads/2026/10/Guidelines-Allianz-x-Social-Shifters-MoveNow-Social-Innovation-Challenge.pdf"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Guidelines retrieved; youth control, geography exclusions, English submissions, dates and AI rules read. Payment and fiscal-sponsor review incomplete."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-41",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.socialshifters.co/wp-content/uploads/2026/10/FAQS-Allianz-x-Social-Shifters-MoveNow-Social-Innovation-Challenge.pdf"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "FAQ PDF retrieved but not fully reviewed."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-42",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=249345&inline="
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Duck Stamp application template retrieved; no application completed."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-43",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=249346&inline="
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Six-page FY2027 solicitation retrieved; binding terms not fully reviewed."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-44",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/communications-division/documents/casf-adoption-and-access/adoption_account/information/adoption-account-guidelines-d25-11-003.pdf"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "22-page guideline retrieved; full costs and round review incomplete."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-45",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://globalinnovationchallenge.awardsplatform.com/"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "MoveNow application landing page retrieved; no entry or submission."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-46",
+      "fundId": "local-nlnet",
+      "programId": "nlnet-codesupply-call2-2027",
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-11-30",
+      "result": "partial",
+      "fields": [
+        "name",
+        "focus",
+        "beneficiaries",
+        "application",
+        "award"
+      ],
+      "sourceUrls": [
+        "https://nlnet.nl/codesupply/"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Second CodeSupply call verified; new stream under existing NLnet, not a duplicate of Restack."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-47",
+      "fundId": "local-nlnet",
+      "programId": "nlnet-codesupply-call2-2027",
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-11-30",
+      "result": "partial",
+      "fields": [
+        "applicants",
+        "award"
+      ],
+      "sourceUrls": [
+        "https://nlnet.nl/codesupply/guideforapplicants/"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Application rules, caps and conflicts read."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-48",
+      "fundId": "local-nlnet",
+      "programId": "nlnet-codesupply-call2-2027",
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-11-30",
+      "result": "partial",
+      "fields": [
+        "geography",
+        "applicants",
+        "costs"
+      ],
+      "sourceUrls": [
+        "https://nlnet.nl/codesupply/eligibility/"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "European dimension, geographic exception and eligible costs read."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-49",
+      "fundId": "local-nlnet",
+      "programId": "nlnet-codesupply-call2-2027",
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-11-30",
+      "result": "partial",
+      "fields": [
+        "applicants",
+        "award",
+        "costs",
+        "unknowns"
+      ],
+      "sourceUrls": [
+        "https://nlnet.nl/codesupply/faq/"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Individual/informal applicants, payment, duration and cost rules read; sponsorship unspecified. FAQ AI-disclosure wording differs from policy 2.0; conflict recorded in program unknowns and dated policy controls."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-50",
+      "fundId": "local-nlnet",
+      "programId": "nlnet-codesupply-call2-2027",
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-11-30",
+      "result": "partial",
+      "fields": [
+        "applicants",
+        "costs"
+      ],
+      "sourceUrls": [
+        "https://nlnet.nl/foundation/policies/generativeAI/2.0/"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "GenAI policy 2.0 read."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-51",
+      "fundId": "local-nlnet",
+      "programId": "nlnet-codesupply-call2-2027",
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-11-30",
+      "result": "partial",
+      "fields": [
+        "identity"
+      ],
+      "sourceUrls": [
+        "https://nlnet.nl/foundation/"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Stichting NLnet is a Netherlands foundation; existing funder identity retained."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-52",
+      "fundId": "local-nlnet",
+      "programId": "nlnet-codesupply-call2-2027",
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-11-30",
+      "result": "partial",
+      "fields": [
+        "application"
+      ],
+      "sourceUrls": [
+        "https://nlnet.nl/propose/"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Application form and noon CET cutoff read; nothing submitted."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-53",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.measurementlab.net/support/"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Accepts donated infrastructure; not an equipment-grant offer to applicants. Screened out."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-54",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://ieeeht.org/wp-content/uploads/2026/11/FAQ-_-GenAI-for-Good-Challenge_-Cities-Edition.pdf"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Owner FAQ read partly; individual-team and open-license requirements. Full competition rules and separate award agreement not reviewed."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-55",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "failed",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.caf.com/es/trabaja-con-nosotros/convocatorias/participa-en-la-convocatoria-re-set-y-restaura-la-biodiversidad-a-traves-del-turismo/"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Owner call timed out. Search excerpt not verification."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-56",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.cdc-biodiversite.fr/appel-a-projets-fonds-maif-pour-le-vivant-nature-2050/"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Owner page retrieved; complete current application terms not reviewed."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-57",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://simpler.grants.gov/opportunity/66bc0eb5-e0f2-4f9b-a977-b1a1edcec12c"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "USGS Californian CESU listing retrieved; affiliated-partner restriction and agency notice need full review."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-58",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://simpler.grants.gov/opportunity/9abcd778-eeb7-4001-bbca-5a4543c8d42e"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Prescott marine mammal rescue listing retrieved; agency notice not fully reviewed."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-59",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.eib.org/en/about/partners/eib-institute/society-and-culture"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Owner resource page retrieved; equipment recipient criteria/application form not reviewed."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-60",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://collectenumerique.nc/"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "New Caledonia equipment reuse scheme also mentions funding digital mediation. Current recipient application, geography and award terms not established; held as mixed-support lead."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-61",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://communityarts.zff.org/es/"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Spanish owner guidelines retrieved; Bay Area scope and fiscal sponsorship noted. Current round dates need English calendar review and catalog deduplication."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-62",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.scrap-sf.org/"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "San Francisco creative reuse depot offers affordable art supplies, not a cash grant or assured free donation."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-63",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.isocfoundation.org/grant-programme/community-centered-connectivity/"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Mac Python crawler retrieved public page; no terms verification claimed from collection alone."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-64",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.isocfoundation.org/faq/information-for-prospective-grantees/"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Mac Python crawler retrieved public page; no terms verification claimed from collection alone."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "monday-discovery-2026-11-30::source-65",
+      "fundId": null,
+      "programId": null,
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.isocfoundation.org/faq/information-for-current-grantees/"
+      ],
+      "nextReviewOn": "2026-12-07",
+      "note": "Mac Python crawler retrieved public page; no terms verification claimed from collection alone."
+    },
+    {
+      "runId": "monday-discovery-2026-11-30",
+      "recordKey": "local-nlnet::nlnet-codesupply-call2-2027",
+      "fundId": "local-nlnet",
+      "programId": "nlnet-codesupply-call2-2027",
+      "attemptedOn": "2026-11-30",
+      "verifiedOn": "2026-11-30",
+      "fieldVerifiedOn": "2026-11-30",
+      "result": "verified",
+      "fields": [
+        "identity",
+        "name",
+        "instrument",
+        "focus",
+        "geography",
+        "applicants",
+        "award",
+        "application",
+        "costs",
+        "unknowns"
+      ],
+      "sourceUrls": [
+        "https://nlnet.nl/codesupply/",
+        "https://nlnet.nl/codesupply/guideforapplicants/",
+        "https://nlnet.nl/codesupply/eligibility/",
+        "https://nlnet.nl/codesupply/faq/",
+        "https://nlnet.nl/foundation/policies/generativeAI/2.0/",
+        "https://nlnet.nl/foundation/",
+        "https://nlnet.nl/propose/"
+      ],
+      "nextReviewOn": "2026-12-14",
+      "note": "Complete new-program review; fiscal sponsorship and individual exception remain explicit unknowns. Existing NLnet identity and all previous programs retained. Three source-backed screening prerequisites require applicant confirmation; FAQ/policy conflict retained."
     }
   ],
   "runs": [
@@ -20798,6 +21902,1305 @@
         }
       ],
       "prePublicationCrossCheck": "gh pr list and direct repository pulls endpoint agreed on PRs 239 and 240; descriptions inspected."
+    },
+    {
+      "id": "monday-discovery-2026-11-30",
+      "runType": "monday-discovery",
+      "localDate": "2026-11-30",
+      "researchDate": "2026-11-30",
+      "timeZone": "America/Los_Angeles",
+      "executionNote": "Scheduled automation task executed in a new isolated repository worktree. Evidence dates reflect this run, not previous findings.",
+      "repository": "regen-commons/weave",
+      "baselineCommit": "0799236c6b0caff293630763b09d6870e5e2e4fc",
+      "defaultBranchCommit": "e9e866e6cd0abd6ceee27e4efc8eaa2696598219",
+      "openPullRequestsInspected": [],
+      "pullRequestCrossCheck": "GitHub connector search, direct REST connector and escalated gh api repos/regen-commons/weave/pulls?state=open&per_page=100 each returned zero open pull requests.",
+      "priorRunsRead": [
+        "name-normalization-2026-11-22",
+        "name-normalization-2026-11-23",
+        "monday-discovery-2026-11-23-retry"
+      ],
+      "plan": {
+        "sourcesDue": 5,
+        "cellsDue": 10,
+        "cellsSelected": 5
+      },
+      "sources": [
+        {
+          "id": "source-01",
+          "url": "https://www.epa.gov/grants",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Agency directory retrieved. Open-opportunity link timed out; Environmental Education and Great Lakes office pages followed. Other offices not exhaustively enumerated.",
+          "sourceId": "epa-grants"
+        },
+        {
+          "id": "source-02",
+          "url": "https://www.grants.ca.gov/",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Four recent listings reviewed: Duck Stamp and school meal equipment followed; restorative justice and medical loan repayment outside planned themes. Whole portal not enumerated.",
+          "sourceId": "ca-grants-portal"
+        },
+        {
+          "id": "source-03",
+          "url": "https://chamadas.funbio.org.br/",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Two open calls listed. Both exact programs already represented; current dates unchanged at their call pages.",
+          "sourceId": "funbio-chamadas"
+        },
+        {
+          "id": "source-04",
+          "url": "https://www.grants.gov/",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Classic Grants.gov landing page failed. Simpler search recovered a populated first result page.",
+          "sourceId": "grants-gov"
+        },
+        {
+          "id": "source-05",
+          "url": "https://www.terravivagrants.org/category/energy-climate-change/",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "First page read; all ten listed leads followed to owners. No aggregator terms imported.",
+          "sourceId": "terra-viva"
+        },
+        {
+          "id": "source-06",
+          "url": "https://www.funbio.org.br/chamadas-e-oportunidades/",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Initial non-registry address inaccessible; canonical registry portal succeeded."
+        },
+        {
+          "id": "source-07",
+          "url": "https://www.grants.gov/search-grants",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "HTTP 502; Simpler search used instead."
+        },
+        {
+          "id": "source-08",
+          "url": "https://www.epa.gov/grants/specific-epa-grant-programs",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Office directory and open-opportunity link read. No whole-program verification."
+        },
+        {
+          "id": "source-09",
+          "url": "https://www.grants.ca.gov/?s=",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Public search page retrieved; sweep limited to recent homepage listings."
+        },
+        {
+          "id": "source-10",
+          "url": "https://simpler.grants.gov/search",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Populated first page showed 25 of 1,372 open/forecast opportunities, despite an initial loading shell. Two environment listings followed. Remaining pages and agency notices not completed; not zero-opportunity evidence."
+        },
+        {
+          "id": "source-11",
+          "url": "https://chamadas.funbio.org.br/articulacao-institucional",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "application.closesOn",
+            "application.deadlineInstant"
+          ],
+          "finding": "Deadline remains December 4 at 23:45 Brasilia; published erratum already represented. Regulation not re-reviewed.",
+          "fundId": "local-funbio",
+          "programId": "funbio-articulacao-institucional-11-2026"
+        },
+        {
+          "id": "source-12",
+          "url": "https://chamadas.funbio.org.br/floresta-viva-sao-francisco",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "application.closesOn",
+            "application.deadlineInstant"
+          ],
+          "finding": "Deadline remains December 2 at 19:00 Brasilia; existing round. Regulation not re-reviewed.",
+          "fundId": "local-funbio",
+          "programId": "funbio-floresta-viva-sao-francisco-2026"
+        },
+        {
+          "id": "source-13",
+          "url": "https://earthjournalism.net/opportunities/methane-reporting-workshop-in-jakarta-indonesia",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "HTTP 403. Workshop terms unverified."
+        },
+        {
+          "id": "source-14",
+          "url": "https://www.international-climate-initiative.com/en/find-funding/small-grants/",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Owner overview says call open; existing IKI identity/round needs binding call re-review. No revision made."
+        },
+        {
+          "id": "source-15",
+          "url": "https://www.icpac.net/events/youth4climate-services-innovation-hackathon/",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Owner event page retrieved; no full grant terms reviewed."
+        },
+        {
+          "id": "source-16",
+          "url": "https://www.international-climate-initiative.com/en/find-funding/medium-grants/",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Owner programme page retrieved; call-specific binding terms not reviewed."
+        },
+        {
+          "id": "source-17",
+          "url": "https://www.epa.gov/education/grants",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Owner explicitly says 2026 competition closed March 3; no new call established."
+        },
+        {
+          "id": "source-18",
+          "url": "https://www.epa.gov/great-lakes-funding",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Agency page followed to funding notices."
+        },
+        {
+          "id": "source-19",
+          "url": "https://www.epa.gov/great-lakes-funding/great-lakes-notice-funding-opportunities",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Office notices page retrieved; individual binding notices not reviewed."
+        },
+        {
+          "id": "source-20",
+          "url": "https://www.grants.ca.gov/grants/california-state-duck-stamp-funding-fiscal-year-2027/",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "New state listing followed to CDFW and FY2027 solicitation. Individual award, sponsor terms and pool discrepancy need review."
+        },
+        {
+          "id": "source-21",
+          "url": "https://www.grants.ca.gov/grants/2026-national-school-lunch-program-equipment-assistance-grant/",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Cash grant for school meal equipment, not donated hardware; December 18 listed. CDE RFA not reviewed; held."
+        },
+        {
+          "id": "source-22",
+          "url": "https://kcp-conduit.org/apply/",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Current owner application selector gives January 15, 2027, 23:59 UTC-12 for Keeling Curve Prize. Full eligibility/award terms not re-reviewed."
+        },
+        {
+          "id": "source-23",
+          "url": "https://globalgrant.hcltech.com/",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Owner banner gives January 24, 2027, 23:59 New York. Full grant conditions not reviewed."
+        },
+        {
+          "id": "source-24",
+          "url": "https://earthjournalism.net/opportunities/text-and-video-reports-on-renewable-energy-in-india-0",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "HTTP 403; aggregator cutoff not used as verified closure."
+        },
+        {
+          "id": "source-25",
+          "url": "https://www.socialshifters.co/allianz-movenow-social-innovation-challenge/?utm_campaign=movenow_2026&utm_medium=opportunity_listing&utm_source=terraviva_grants",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Owner page and linked guidelines, FAQ and application read partly. December 18 17:00 UTC; distinct from Allianz Foundation. Held for complete payment/sponsor review."
+        },
+        {
+          "id": "source-26",
+          "url": "https://pfan.net/application-process/",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Owner says applications currently not accepted, alongside older continuous-intake text. Coaching/investment facilitation is not a direct grant; aggregator rolling funding claim not adopted."
+        },
+        {
+          "id": "source-27",
+          "url": "https://solve.mit.edu/challenges/2027-global-climate-challenge",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Owner challenge page retrieved; no full terms review or new intake established."
+        },
+        {
+          "id": "source-28",
+          "url": "https://wildlife.ca.gov/Grants/Duck-Stamp",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "FY2027 notice linked. Overview pool differs from portal; retain as lead until binding notice fully reviewed."
+        },
+        {
+          "id": "source-29",
+          "url": "https://www.grants.ca.gov/grants/ffy2026-27-prosecutorial-restorative-justice-pilot-pj-program/",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Official recent listing screened out of planned themes; no catalog proposal."
+        },
+        {
+          "id": "source-30",
+          "url": "https://www.grants.ca.gov/grants/county-medical-services-program-loan-repayment-program-cmsplrp-2026-application/",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Medical loan repayment listing screened out of planned themes; not a community grant proposal."
+        },
+        {
+          "id": "source-31",
+          "url": "https://www.marincultural.org/arts-across-marin-grants",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Prior deferred Marin lead continued. Owner lists five USD 10,000 awards, fiscal sponsors and December 4, 2026 at 17:00 Pacific. Full guidelines/application route not retrieved; held, no complete verification."
+        },
+        {
+          "id": "source-32",
+          "url": "https://localenergy.scot/funding/community-energy-growth-fund/",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Owner page retrieved for newly surfaced November 19 to January 18 round; complete guidance and applicant/work geography need review."
+        },
+        {
+          "id": "source-33",
+          "url": "https://digitunity.org/about-us/faqs/",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "US equipment matching for qualifying nonprofits, public schools and agencies; no cash award. Inventory dependent; individuals use refurbisher network."
+        },
+        {
+          "id": "source-34",
+          "url": "https://economie.fgov.be/fr/themes/line/inclusion-numerique/appel-projets/inclusion-numerique-appel-2",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Belgian owner explicitly marks 2026 call closed; July 22 deadline. Not a global open opportunity."
+        },
+        {
+          "id": "source-35",
+          "url": "https://www.techtoss.org/apply-for-technology-grant",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Refurbished equipment for Northern California schools, nonprofits and public/community programs. Availability and approval not guaranteed; non-cash resource."
+        },
+        {
+          "id": "source-36",
+          "url": "https://ofb.gouv.fr/financements/aap-mission-nature",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Mission Nature 2027 open overview; January 29 listed. Binding rules and award not reviewed; held."
+        },
+        {
+          "id": "source-37",
+          "url": "https://www.unep.org/en/events/award/2026-call-proposals-kunming-biodiversity-fund",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "UN organization-led route; November 15 second-stage deadline has passed. No new open round established."
+        },
+        {
+          "id": "source-38",
+          "url": "https://www.cpuc.ca.gov/industries-and-topics/internet-and-phone/california-advanced-services-fund/casf-adoption-account",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Official digital inclusion overview and guideline retrieved. Round-specific deadline, cost sharing and sponsor conditions need full review."
+        },
+        {
+          "id": "source-39",
+          "url": "https://www.human-i-t.org/cdt/",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "California partnership offers low-cost devices, connectivity support and free training. Not guaranteed free equipment or a cash award."
+        },
+        {
+          "id": "source-40",
+          "url": "https://www.socialshifters.co/wp-content/uploads/2026/10/Guidelines-Allianz-x-Social-Shifters-MoveNow-Social-Innovation-Challenge.pdf",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Guidelines retrieved; youth control, geography exclusions, English submissions, dates and AI rules read. Payment and fiscal-sponsor review incomplete."
+        },
+        {
+          "id": "source-41",
+          "url": "https://www.socialshifters.co/wp-content/uploads/2026/10/FAQS-Allianz-x-Social-Shifters-MoveNow-Social-Innovation-Challenge.pdf",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "FAQ PDF retrieved but not fully reviewed."
+        },
+        {
+          "id": "source-42",
+          "url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=249345&inline=",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Duck Stamp application template retrieved; no application completed."
+        },
+        {
+          "id": "source-43",
+          "url": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=249346&inline=",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Six-page FY2027 solicitation retrieved; binding terms not fully reviewed."
+        },
+        {
+          "id": "source-44",
+          "url": "https://www.cpuc.ca.gov/-/media/cpuc-website/divisions/communications-division/documents/casf-adoption-and-access/adoption_account/information/adoption-account-guidelines-d25-11-003.pdf",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "22-page guideline retrieved; full costs and round review incomplete."
+        },
+        {
+          "id": "source-45",
+          "url": "https://globalinnovationchallenge.awardsplatform.com/",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "MoveNow application landing page retrieved; no entry or submission."
+        },
+        {
+          "id": "source-46",
+          "url": "https://nlnet.nl/codesupply/",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "name",
+            "focus",
+            "beneficiaries",
+            "application",
+            "award"
+          ],
+          "finding": "Second CodeSupply call verified; new stream under existing NLnet, not a duplicate of Restack.",
+          "fundId": "local-nlnet",
+          "programId": "nlnet-codesupply-call2-2027"
+        },
+        {
+          "id": "source-47",
+          "url": "https://nlnet.nl/codesupply/guideforapplicants/",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "applicants",
+            "award"
+          ],
+          "finding": "Application rules, caps and conflicts read.",
+          "fundId": "local-nlnet",
+          "programId": "nlnet-codesupply-call2-2027"
+        },
+        {
+          "id": "source-48",
+          "url": "https://nlnet.nl/codesupply/eligibility/",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "geography",
+            "applicants",
+            "costs"
+          ],
+          "finding": "European dimension, geographic exception and eligible costs read.",
+          "fundId": "local-nlnet",
+          "programId": "nlnet-codesupply-call2-2027"
+        },
+        {
+          "id": "source-49",
+          "url": "https://nlnet.nl/codesupply/faq/",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "applicants",
+            "award",
+            "costs",
+            "unknowns"
+          ],
+          "finding": "Individual/informal applicants, payment, duration and cost rules read; sponsorship unspecified. FAQ AI-disclosure wording differs from policy 2.0; conflict recorded in program unknowns and dated policy controls.",
+          "fundId": "local-nlnet",
+          "programId": "nlnet-codesupply-call2-2027"
+        },
+        {
+          "id": "source-50",
+          "url": "https://nlnet.nl/foundation/policies/generativeAI/2.0/",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "applicants",
+            "costs"
+          ],
+          "finding": "GenAI policy 2.0 read.",
+          "fundId": "local-nlnet",
+          "programId": "nlnet-codesupply-call2-2027"
+        },
+        {
+          "id": "source-51",
+          "url": "https://nlnet.nl/foundation/",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "identity"
+          ],
+          "finding": "Stichting NLnet is a Netherlands foundation; existing funder identity retained.",
+          "fundId": "local-nlnet",
+          "programId": "nlnet-codesupply-call2-2027"
+        },
+        {
+          "id": "source-52",
+          "url": "https://nlnet.nl/propose/",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "application"
+          ],
+          "finding": "Application form and noon CET cutoff read; nothing submitted.",
+          "fundId": "local-nlnet",
+          "programId": "nlnet-codesupply-call2-2027"
+        },
+        {
+          "id": "source-53",
+          "url": "https://www.measurementlab.net/support/",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Accepts donated infrastructure; not an equipment-grant offer to applicants. Screened out."
+        },
+        {
+          "id": "source-54",
+          "url": "https://ieeeht.org/wp-content/uploads/2026/11/FAQ-_-GenAI-for-Good-Challenge_-Cities-Edition.pdf",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Owner FAQ read partly; individual-team and open-license requirements. Full competition rules and separate award agreement not reviewed."
+        },
+        {
+          "id": "source-55",
+          "url": "https://www.caf.com/es/trabaja-con-nosotros/convocatorias/participa-en-la-convocatoria-re-set-y-restaura-la-biodiversidad-a-traves-del-turismo/",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Owner call timed out. Search excerpt not verification."
+        },
+        {
+          "id": "source-56",
+          "url": "https://www.cdc-biodiversite.fr/appel-a-projets-fonds-maif-pour-le-vivant-nature-2050/",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Owner page retrieved; complete current application terms not reviewed."
+        },
+        {
+          "id": "source-57",
+          "url": "https://simpler.grants.gov/opportunity/66bc0eb5-e0f2-4f9b-a977-b1a1edcec12c",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "USGS Californian CESU listing retrieved; affiliated-partner restriction and agency notice need full review."
+        },
+        {
+          "id": "source-58",
+          "url": "https://simpler.grants.gov/opportunity/9abcd778-eeb7-4001-bbca-5a4543c8d42e",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Prescott marine mammal rescue listing retrieved; agency notice not fully reviewed."
+        },
+        {
+          "id": "source-59",
+          "url": "https://www.eib.org/en/about/partners/eib-institute/society-and-culture",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Owner resource page retrieved; equipment recipient criteria/application form not reviewed."
+        },
+        {
+          "id": "source-60",
+          "url": "https://collectenumerique.nc/",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "New Caledonia equipment reuse scheme also mentions funding digital mediation. Current recipient application, geography and award terms not established; held as mixed-support lead."
+        },
+        {
+          "id": "source-61",
+          "url": "https://communityarts.zff.org/es/",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Spanish owner guidelines retrieved; Bay Area scope and fiscal sponsorship noted. Current round dates need English calendar review and catalog deduplication."
+        },
+        {
+          "id": "source-62",
+          "url": "https://www.scrap-sf.org/",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "San Francisco creative reuse depot offers affordable art supplies, not a cash grant or assured free donation."
+        },
+        {
+          "id": "source-63",
+          "url": "https://www.isocfoundation.org/grant-programme/community-centered-connectivity/",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Mac Python crawler retrieved public page; no terms verification claimed from collection alone."
+        },
+        {
+          "id": "source-64",
+          "url": "https://www.isocfoundation.org/faq/information-for-prospective-grantees/",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Mac Python crawler retrieved public page; no terms verification claimed from collection alone."
+        },
+        {
+          "id": "source-65",
+          "url": "https://www.isocfoundation.org/faq/information-for-current-grantees/",
+          "attemptedOn": "2026-11-30",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Mac Python crawler retrieved public page; no terms verification claimed from collection alone."
+        }
+      ],
+      "searches": [
+        {
+          "cell": "community-energy-digital-inclusion/global",
+          "language": "en",
+          "type": "new-call",
+          "formOfCapital": "financial",
+          "query": "community energy digital inclusion grant open call 2026 2027 worldwide",
+          "searchedOn": "2026-11-30",
+          "outcome": "Executed in a three-query batch; English, Spanish and French financial/material queries and deadline sweeps completed. Local Energy Scotland held; Belgian call closed. Digitunity recorded as US non-cash support. EIB and New Caledonia leads need recipient-term review. Worldwide eligibility not inferred."
+        },
+        {
+          "cell": "community-energy-digital-inclusion/global",
+          "language": "es",
+          "type": "new-call",
+          "formOfCapital": "financial",
+          "query": "energía comunitaria inclusión digital convocatoria subvención 2026 2027 internacional",
+          "searchedOn": "2026-11-30",
+          "outcome": "Executed in a three-query batch; English, Spanish and French financial/material queries and deadline sweeps completed. Local Energy Scotland held; Belgian call closed. Digitunity recorded as US non-cash support. EIB and New Caledonia leads need recipient-term review. Worldwide eligibility not inferred."
+        },
+        {
+          "cell": "community-energy-digital-inclusion/global",
+          "language": "fr",
+          "type": "new-call",
+          "formOfCapital": "financial",
+          "query": "énergie communautaire inclusion numérique appel à projets subvention 2026 2027 international",
+          "searchedOn": "2026-11-30",
+          "outcome": "Executed in a three-query batch; English, Spanish and French financial/material queries and deadline sweeps completed. Local Energy Scotland held; Belgian call closed. Digitunity recorded as US non-cash support. EIB and New Caledonia leads need recipient-term review. Worldwide eligibility not inferred."
+        },
+        {
+          "cell": "community-energy-digital-inclusion/global",
+          "language": "en",
+          "formOfCapital": "material",
+          "type": "new-call",
+          "query": "\"digital inclusion\" donated computers equipment nonprofit global 2026 2027",
+          "searchedOn": "2026-11-30",
+          "outcome": "Executed in a three-query batch; English, Spanish and French financial/material queries and deadline sweeps completed. Local Energy Scotland held; Belgian call closed. Digitunity recorded as US non-cash support. EIB and New Caledonia leads need recipient-term review. Worldwide eligibility not inferred."
+        },
+        {
+          "cell": "community-energy-digital-inclusion/global",
+          "language": "es",
+          "formOfCapital": "material",
+          "type": "new-call",
+          "query": "\"inclusión digital\" donación equipos organizaciones 2026 2027",
+          "searchedOn": "2026-11-30",
+          "outcome": "Executed in a three-query batch; English, Spanish and French financial/material queries and deadline sweeps completed. Local Energy Scotland held; Belgian call closed. Digitunity recorded as US non-cash support. EIB and New Caledonia leads need recipient-term review. Worldwide eligibility not inferred."
+        },
+        {
+          "cell": "community-energy-digital-inclusion/global",
+          "language": "fr",
+          "formOfCapital": "material",
+          "type": "new-call",
+          "query": "\"inclusion numérique\" don ordinateurs associations 2026 2027",
+          "searchedOn": "2026-11-30",
+          "outcome": "Executed in a three-query batch; English, Spanish and French financial/material queries and deadline sweeps completed. Local Energy Scotland held; Belgian call closed. Digitunity recorded as US non-cash support. EIB and New Caledonia leads need recipient-term review. Worldwide eligibility not inferred."
+        },
+        {
+          "cell": "community-energy-digital-inclusion/global",
+          "language": "en",
+          "formOfCapital": "financial",
+          "type": "deadline-sweep",
+          "query": "\"community energy\" grant deadline December 2026 January 2027 international",
+          "searchedOn": "2026-11-30",
+          "outcome": "Executed in a three-query batch; English, Spanish and French financial/material queries and deadline sweeps completed. Local Energy Scotland held; Belgian call closed. Digitunity recorded as US non-cash support. EIB and New Caledonia leads need recipient-term review. Worldwide eligibility not inferred."
+        },
+        {
+          "cell": "community-energy-digital-inclusion/global",
+          "language": "es",
+          "formOfCapital": "financial",
+          "type": "deadline-sweep",
+          "query": "\"energía comunitaria\" convocatoria plazo diciembre 2026 enero 2027",
+          "searchedOn": "2026-11-30",
+          "outcome": "Executed in a three-query batch; English, Spanish and French financial/material queries and deadline sweeps completed. Local Energy Scotland held; Belgian call closed. Digitunity recorded as US non-cash support. EIB and New Caledonia leads need recipient-term review. Worldwide eligibility not inferred."
+        },
+        {
+          "cell": "community-energy-digital-inclusion/global",
+          "language": "fr",
+          "formOfCapital": "financial",
+          "type": "deadline-sweep",
+          "query": "\"inclusion numérique\" appel projets clôture décembre 2026 janvier 2027",
+          "searchedOn": "2026-11-30",
+          "outcome": "Executed in a three-query batch; English, Spanish and French financial/material queries and deadline sweeps completed. Local Energy Scotland held; Belgian call closed. Digitunity recorded as US non-cash support. EIB and New Caledonia leads need recipient-term review. Worldwide eligibility not inferred."
+        },
+        {
+          "cell": "culture-community-education/US-CA",
+          "language": "en",
+          "formOfCapital": "financial",
+          "type": "new-call",
+          "query": "\"community arts\" California grants open call 2026 2027",
+          "searchedOn": "2026-11-30",
+          "outcome": "Executed in a three-query batch; English and Spanish financial/material queries and deadline sweeps completed. Marin prior lead continued, deadline December 4; binding guidelines incomplete. Zellerbach held for current calendar/deduplication. SCRAP recorded as affordable materials resource."
+        },
+        {
+          "cell": "culture-community-education/US-CA",
+          "language": "es",
+          "formOfCapital": "financial",
+          "type": "new-call",
+          "query": "California arte comunitario educación cultural subvenciones convocatoria 2026 2027",
+          "searchedOn": "2026-11-30",
+          "outcome": "Executed in a three-query batch; English and Spanish financial/material queries and deadline sweeps completed. Marin prior lead continued, deadline December 4; binding guidelines incomplete. Zellerbach held for current calendar/deduplication. SCRAP recorded as affordable materials resource."
+        },
+        {
+          "cell": "culture-community-education/US-CA",
+          "language": "en",
+          "formOfCapital": "material",
+          "type": "new-call",
+          "query": "California arts nonprofits donated equipment studio space 2026 2027",
+          "searchedOn": "2026-11-30",
+          "outcome": "Executed in a three-query batch; English and Spanish financial/material queries and deadline sweeps completed. Marin prior lead continued, deadline December 4; binding guidelines incomplete. Zellerbach held for current calendar/deduplication. SCRAP recorded as affordable materials resource."
+        },
+        {
+          "cell": "culture-community-education/US-CA",
+          "language": "es",
+          "formOfCapital": "material",
+          "type": "new-call",
+          "query": "California organizaciones culturales donación equipos espacios residencia 2026 2027",
+          "searchedOn": "2026-11-30",
+          "outcome": "Executed in a three-query batch; English and Spanish financial/material queries and deadline sweeps completed. Marin prior lead continued, deadline December 4; binding guidelines incomplete. Zellerbach held for current calendar/deduplication. SCRAP recorded as affordable materials resource."
+        },
+        {
+          "cell": "culture-community-education/US-CA",
+          "language": "en",
+          "formOfCapital": "financial",
+          "type": "deadline-sweep",
+          "query": "California community arts grants deadline December 2026 January 2027",
+          "searchedOn": "2026-11-30",
+          "outcome": "Executed in a three-query batch; English and Spanish financial/material queries and deadline sweeps completed. Marin prior lead continued, deadline December 4; binding guidelines incomplete. Zellerbach held for current calendar/deduplication. SCRAP recorded as affordable materials resource."
+        },
+        {
+          "cell": "culture-community-education/US-CA",
+          "language": "es",
+          "formOfCapital": "financial",
+          "type": "deadline-sweep",
+          "query": "California arte cultura subvenciones plazo diciembre 2026 enero 2027",
+          "searchedOn": "2026-11-30",
+          "outcome": "Executed in a three-query batch; English and Spanish financial/material queries and deadline sweeps completed. Marin prior lead continued, deadline December 4; binding guidelines incomplete. Zellerbach held for current calendar/deduplication. SCRAP recorded as affordable materials resource."
+        },
+        {
+          "cell": "open-source-public-goods/ZA",
+          "language": "en",
+          "formOfCapital": "financial",
+          "type": "new-call",
+          "query": "\"open source\" grants \"South Africa\" 2026 2027",
+          "searchedOn": "2026-11-30",
+          "outcome": "Executed in a three-query batch; English financial/material and deadline queries completed. CodeSupply proposed with European-dimension limits, not unconditional South African eligibility. IEEE held for binding rules. M-Lab solicits donations rather than granting equipment."
+        },
+        {
+          "cell": "open-source-public-goods/ZA",
+          "language": "en",
+          "formOfCapital": "material",
+          "type": "new-call",
+          "query": "\"open source\" \"South Africa\" donated hardware cloud credits 2026 2027",
+          "searchedOn": "2026-11-30",
+          "outcome": "Executed in a three-query batch; English financial/material and deadline queries completed. CodeSupply proposed with European-dimension limits, not unconditional South African eligibility. IEEE held for binding rules. M-Lab solicits donations rather than granting equipment."
+        },
+        {
+          "cell": "open-source-public-goods/ZA",
+          "language": "en",
+          "formOfCapital": "financial",
+          "type": "deadline-sweep",
+          "query": "\"open source\" funding deadline December 2026 January 2027 Africa",
+          "searchedOn": "2026-11-30",
+          "outcome": "Executed in a three-query batch; English financial/material and deadline queries completed. CodeSupply proposed with European-dimension limits, not unconditional South African eligibility. IEEE held for binding rules. M-Lab solicits donations rather than granting equipment."
+        },
+        {
+          "cell": "climate-restoration/global",
+          "language": "en",
+          "formOfCapital": "financial",
+          "type": "new-call",
+          "query": "biodiversity restoration grant call proposals worldwide 2026 2027",
+          "searchedOn": "2026-11-30",
+          "outcome": "Executed in a three-query batch; English, Spanish and French financial/material queries and deadline sweeps completed. Mission Nature and Nature 2050 held; Kunming cutoff passed; CAF retrieval failed. Material queries yielded no verified stand-alone equipment offer."
+        },
+        {
+          "cell": "climate-restoration/global",
+          "language": "es",
+          "formOfCapital": "financial",
+          "type": "new-call",
+          "query": "restauración biodiversidad convocatoria subvenciones internacional 2026 2027",
+          "searchedOn": "2026-11-30",
+          "outcome": "Executed in a three-query batch; English, Spanish and French financial/material queries and deadline sweeps completed. Mission Nature and Nature 2050 held; Kunming cutoff passed; CAF retrieval failed. Material queries yielded no verified stand-alone equipment offer."
+        },
+        {
+          "cell": "climate-restoration/global",
+          "language": "fr",
+          "formOfCapital": "financial",
+          "type": "new-call",
+          "query": "biodiversité restauration appel projets subvention international 2026 2027",
+          "searchedOn": "2026-11-30",
+          "outcome": "Executed in a three-query batch; English, Spanish and French financial/material queries and deadline sweeps completed. Mission Nature and Nature 2050 held; Kunming cutoff passed; CAF retrieval failed. Material queries yielded no verified stand-alone equipment offer."
+        },
+        {
+          "cell": "climate-restoration/global",
+          "language": "en",
+          "formOfCapital": "material",
+          "type": "new-call",
+          "query": "restoration conservation donated equipment in kind support 2026 2027",
+          "searchedOn": "2026-11-30",
+          "outcome": "Executed in a three-query batch; English, Spanish and French financial/material queries and deadline sweeps completed. Mission Nature and Nature 2050 held; Kunming cutoff passed; CAF retrieval failed. Material queries yielded no verified stand-alone equipment offer."
+        },
+        {
+          "cell": "climate-restoration/global",
+          "language": "es",
+          "formOfCapital": "material",
+          "type": "new-call",
+          "query": "restauración conservación donación equipos apoyo material 2026 2027",
+          "searchedOn": "2026-11-30",
+          "outcome": "Executed in a three-query batch; English, Spanish and French financial/material queries and deadline sweeps completed. Mission Nature and Nature 2050 held; Kunming cutoff passed; CAF retrieval failed. Material queries yielded no verified stand-alone equipment offer."
+        },
+        {
+          "cell": "climate-restoration/global",
+          "language": "fr",
+          "formOfCapital": "material",
+          "type": "new-call",
+          "query": "restauration biodiversité dons matériel équipement 2026 2027",
+          "searchedOn": "2026-11-30",
+          "outcome": "Executed in a three-query batch; English, Spanish and French financial/material queries and deadline sweeps completed. Mission Nature and Nature 2050 held; Kunming cutoff passed; CAF retrieval failed. Material queries yielded no verified stand-alone equipment offer."
+        },
+        {
+          "cell": "climate-restoration/global",
+          "language": "en",
+          "formOfCapital": "financial",
+          "type": "deadline-sweep",
+          "query": "restoration biodiversity grants deadline December 2026 January 2027 global",
+          "searchedOn": "2026-11-30",
+          "outcome": "Executed in a three-query batch; English, Spanish and French financial/material queries and deadline sweeps completed. Mission Nature and Nature 2050 held; Kunming cutoff passed; CAF retrieval failed. Material queries yielded no verified stand-alone equipment offer."
+        },
+        {
+          "cell": "climate-restoration/global",
+          "language": "es",
+          "formOfCapital": "financial",
+          "type": "deadline-sweep",
+          "query": "biodiversidad convocatoria plazo diciembre 2026 enero 2027",
+          "searchedOn": "2026-11-30",
+          "outcome": "Executed in a three-query batch; English, Spanish and French financial/material queries and deadline sweeps completed. Mission Nature and Nature 2050 held; Kunming cutoff passed; CAF retrieval failed. Material queries yielded no verified stand-alone equipment offer."
+        },
+        {
+          "cell": "climate-restoration/global",
+          "language": "fr",
+          "formOfCapital": "financial",
+          "type": "deadline-sweep",
+          "query": "biodiversité appel projets date limite décembre 2026 janvier 2027",
+          "searchedOn": "2026-11-30",
+          "outcome": "Executed in a three-query batch; English, Spanish and French financial/material queries and deadline sweeps completed. Mission Nature and Nature 2050 held; Kunming cutoff passed; CAF retrieval failed. Material queries yielded no verified stand-alone equipment offer."
+        },
+        {
+          "cell": "community-energy-digital-inclusion/US-CA",
+          "language": "en",
+          "formOfCapital": "financial",
+          "type": "new-call",
+          "query": "California community solar digital inclusion grant 2026 2027",
+          "searchedOn": "2026-11-30",
+          "outcome": "Executed in a three-query batch; English and Spanish financial/material queries and deadline sweeps completed. CASF held for complete round/cost review. Tech Toss and Human-I-T recorded as non-cash resources."
+        },
+        {
+          "cell": "community-energy-digital-inclusion/US-CA",
+          "language": "es",
+          "formOfCapital": "financial",
+          "type": "new-call",
+          "query": "California energía comunitaria inclusión digital subvenciones convocatoria 2026 2027",
+          "searchedOn": "2026-11-30",
+          "outcome": "Executed in a three-query batch; English and Spanish financial/material queries and deadline sweeps completed. CASF held for complete round/cost review. Tech Toss and Human-I-T recorded as non-cash resources."
+        },
+        {
+          "cell": "community-energy-digital-inclusion/US-CA",
+          "language": "en",
+          "formOfCapital": "material",
+          "type": "new-call",
+          "query": "California digital inclusion donated computers equipment nonprofit 2026 2027",
+          "searchedOn": "2026-11-30",
+          "outcome": "Executed in a three-query batch; English and Spanish financial/material queries and deadline sweeps completed. CASF held for complete round/cost review. Tech Toss and Human-I-T recorded as non-cash resources."
+        },
+        {
+          "cell": "community-energy-digital-inclusion/US-CA",
+          "language": "es",
+          "formOfCapital": "material",
+          "type": "new-call",
+          "query": "California inclusión digital donación computadoras equipos organizaciones 2026 2027",
+          "searchedOn": "2026-11-30",
+          "outcome": "Executed in a three-query batch; English and Spanish financial/material queries and deadline sweeps completed. CASF held for complete round/cost review. Tech Toss and Human-I-T recorded as non-cash resources."
+        },
+        {
+          "cell": "community-energy-digital-inclusion/US-CA",
+          "language": "en",
+          "formOfCapital": "financial",
+          "type": "deadline-sweep",
+          "query": "California broadband community energy grants deadline December 2026 January 2027",
+          "searchedOn": "2026-11-30",
+          "outcome": "Executed in a three-query batch; English and Spanish financial/material queries and deadline sweeps completed. CASF held for complete round/cost review. Tech Toss and Human-I-T recorded as non-cash resources."
+        },
+        {
+          "cell": "community-energy-digital-inclusion/US-CA",
+          "language": "es",
+          "formOfCapital": "financial",
+          "type": "deadline-sweep",
+          "query": "California banda ancha energía subvenciones plazo diciembre 2026 enero 2027",
+          "searchedOn": "2026-11-30",
+          "outcome": "Executed in a three-query batch; English and Spanish financial/material queries and deadline sweeps completed. CASF held for complete round/cost review. Tech Toss and Human-I-T recorded as non-cash resources."
+        }
+      ],
+      "sourceCounts": {
+        "attempted": 65,
+        "retrieved": 59,
+        "failed": 6,
+        "verifiedFields": 9,
+        "wholeRecordVerifications": 1
+      },
+      "countDefinition": "Unique explicitly opened URLs, plus the three Mac crawler URLs. Repeat opens are one URL. Search excerpts are excluded. One complete CodeSupply program review spans seven sources; two FUNBIO deadline checks are partial.",
+      "priorCoverage": {
+        "historyPending": 0,
+        "unresolvedRevisited": 0,
+        "monthlyNewFundSearches": "All four themes already searched November 24; not repeated. Prior deferred leads retained in their originating runs; Marin and Terra Viva leads continued where encountered."
+      },
+      "crawler": {
+        "command": "python3 scripts/collect-sources.py --batch 0 --ids recOExYwWRXF9whgo --pages 3 --force",
+        "runtime": "Mac Python 3",
+        "result": "Initial sandbox DNS failure; authorized network retry retrieved three pages. Collection alone did not advance verification.",
+        "attempts": [
+          {
+            "url": "https://www.isocfoundation.org/grant-programme/community-centered-connectivity/",
+            "checkedOn": "2026-11-30",
+            "status": 200,
+            "finalUrl": "https://www.isocfoundation.org/grant-programme/community-centered-connectivity/",
+            "contentType": "text/html",
+            "outcome": "retrieved",
+            "sha256": "081704a9b085a0af27679224dbb3b2b5c583fa492b6c975057a648a4cf83cf25",
+            "characters": 12899,
+            "elapsedSeconds": 0.34
+          },
+          {
+            "url": "https://www.isocfoundation.org/faq/information-for-prospective-grantees/",
+            "checkedOn": "2026-11-30",
+            "status": 200,
+            "finalUrl": "https://www.isocfoundation.org/faq/information-for-prospective-grantees/",
+            "contentType": "text/html",
+            "outcome": "retrieved",
+            "sha256": "6eb953f7a2c4e026486e9a4827210fdcf33c0b6bba9bf7a40e3e371ed5bc85aa",
+            "characters": 19193,
+            "elapsedSeconds": 1.16
+          },
+          {
+            "url": "https://www.isocfoundation.org/faq/information-for-current-grantees/",
+            "checkedOn": "2026-11-30",
+            "status": 200,
+            "finalUrl": "https://www.isocfoundation.org/faq/information-for-current-grantees/",
+            "contentType": "text/html",
+            "outcome": "retrieved",
+            "sha256": "66a02652e580f03257cb9cd90c60d5aff7f956daef91e5a015c177858749ace3",
+            "characters": 6003,
+            "elapsedSeconds": 0.98
+          }
+        ]
+      },
+      "appliedAdditions": [
+        {
+          "fundId": "local-nlnet",
+          "programId": "nlnet-codesupply-call2-2027"
+        }
+      ],
+      "appliedRevisions": [],
+      "nonCashResources": [
+        "discovery-2026-11-30-digitunity",
+        "discovery-2026-11-30-tech-toss",
+        "discovery-2026-11-30-human-i-t-cdt",
+        "discovery-2026-11-30-scrap-sf"
+      ],
+      "deferredLeads": [
+        {
+          "name": "Arts Across Marin",
+          "discoveryUrl": "https://www.marincultural.org/arts-across-marin-grants",
+          "status": "held",
+          "reason": "Continue prior Marin lead: December 4 at 17:00 Pacific on owner page; binding guidelines and complete application route still needed."
+        },
+        {
+          "name": "Community Energy Growth Fund",
+          "discoveryUrl": "https://localenergy.scot/funding/community-energy-growth-fund/",
+          "status": "held",
+          "reason": "Read full current-round guidance, geography, fiscal sponsorship and award before importing."
+        },
+        {
+          "name": "California State Duck Stamp FY2027",
+          "discoveryUrl": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=249346&inline=",
+          "status": "held",
+          "reason": "Read complete solicitation; resolve differing overview and portal pool figures, award basis, sponsor terms and exact timezone under existing CDFW identity."
+        },
+        {
+          "name": "NSLP Equipment Assistance 2026",
+          "discoveryUrl": "https://www.grants.ca.gov/grants/2026-national-school-lunch-program-equipment-assistance-grant/",
+          "status": "held",
+          "reason": "Cash for equipment, not donated equipment. Follow to CDE RFA for full eligibility and December 18 cutoff timezone."
+        },
+        {
+          "name": "IKI Small and Medium calls",
+          "discoveryUrl": "https://www.international-climate-initiative.com/en/find-funding/small-grants/",
+          "status": "held",
+          "reason": "Existing IKI identity; recheck binding round terms and revise the existing Small round rather than duplicating it."
+        },
+        {
+          "name": "Keeling Curve Prize 2027",
+          "discoveryUrl": "https://kcp-conduit.org/apply/",
+          "status": "held",
+          "reason": "Application selector now gives January 15 23:59 UTC-12; compare binding rules and previous conflict before any revision."
+        },
+        {
+          "name": "HCLTech Global Grant",
+          "discoveryUrl": "https://globalgrant.hcltech.com/",
+          "status": "held",
+          "reason": "January 24 23:59 New York banner read; full eligibility, award and payment terms still needed."
+        },
+        {
+          "name": "MoveNow Social Innovation Challenge",
+          "discoveryUrl": "https://www.socialshifters.co/allianz-movenow-social-innovation-challenge/",
+          "status": "held",
+          "reason": "Binding guidelines read partly. Complete payment/sponsorship and identity review; do not attach to Allianz Foundation based on name alone."
+        },
+        {
+          "name": "EJN methane workshop",
+          "discoveryUrl": "https://earthjournalism.net/opportunities/methane-reporting-workshop-in-jakarta-indonesia",
+          "status": "held",
+          "reason": "Owner HTTP 403; support instrument, eligibility and deadline remain unverified."
+        },
+        {
+          "name": "EJN renewable energy India",
+          "discoveryUrl": "https://earthjournalism.net/opportunities/text-and-video-reports-on-renewable-energy-in-india-0",
+          "status": "held",
+          "reason": "Owner HTTP 403; no closure inferred from failed retrieval."
+        },
+        {
+          "name": "PFAN",
+          "discoveryUrl": "https://pfan.net/application-process/",
+          "status": "held",
+          "reason": "Paused-intake statement conflicts with old continuous text. Do not import aggregator financing amounts as direct grants."
+        },
+        {
+          "name": "ICPAC Youth4Climate hackathon",
+          "discoveryUrl": "https://www.icpac.net/events/youth4climate-services-innovation-hackathon/",
+          "status": "held",
+          "reason": "Owner event retrieved; full support/award and future intake not established."
+        },
+        {
+          "name": "MIT Solve climate challenge",
+          "discoveryUrl": "https://solve.mit.edu/challenges/2027-global-climate-challenge",
+          "status": "held",
+          "reason": "Owner retrieved; full terms and future intake not established."
+        },
+        {
+          "name": "Mission Nature 2027",
+          "discoveryUrl": "https://ofb.gouv.fr/financements/aap-mission-nature",
+          "status": "held",
+          "reason": "Binding PDF, fiscal sponsor rules, award and exact cutoff still need full review."
+        },
+        {
+          "name": "Fonds MAIF pour le vivant / Nature 2050",
+          "discoveryUrl": "https://www.cdc-biodiversite.fr/appel-a-projets-fonds-maif-pour-le-vivant-nature-2050/",
+          "status": "held",
+          "reason": "Owner retrieved; binding terms and current intake require review."
+        },
+        {
+          "name": "CAF RE-SET",
+          "discoveryUrl": "https://www.caf.com/es/trabaja-con-nosotros/convocatorias/participa-en-la-convocatoria-re-set-y-restaura-la-biodiversidad-a-traves-del-turismo/",
+          "status": "held",
+          "reason": "Owner timeout; excerpt is not verification."
+        },
+        {
+          "name": "CASF Adoption Account",
+          "discoveryUrl": "https://www.cpuc.ca.gov/industries-and-topics/internet-and-phone/california-advanced-services-fund/casf-adoption-account",
+          "status": "held",
+          "reason": "Read full guidelines and round date; establish individual award, match and sponsor terms; deduplicate CPUC identity."
+        },
+        {
+          "name": "IEEE GenAI for Good: Cities Edition",
+          "discoveryUrl": "https://ieeeht.org/wp-content/uploads/2026/11/FAQ-_-GenAI-for-Good-Challenge_-Cities-Edition.pdf",
+          "status": "held",
+          "reason": "FAQ partly reviewed; binding rules and separate award agreement, payment and geographic exclusions need review."
+        },
+        {
+          "name": "USGS Californian CESU G27AS00081",
+          "discoveryUrl": "https://simpler.grants.gov/opportunity/66bc0eb5-e0f2-4f9b-a977-b1a1edcec12c",
+          "status": "held",
+          "reason": "Agency notice and affiliated-partner restriction not fully reviewed; listing closes November 30."
+        },
+        {
+          "name": "Prescott marine mammal rescue F26AS00023",
+          "discoveryUrl": "https://simpler.grants.gov/opportunity/9abcd778-eeb7-4001-bbca-5a4543c8d42e",
+          "status": "held",
+          "reason": "Agency notice not fully reviewed; listing closes November 30."
+        },
+        {
+          "name": "EIB equipment donations",
+          "discoveryUrl": "https://www.eib.org/en/about/partners/eib-institute/society-and-culture",
+          "status": "held",
+          "reason": "Recipient criteria, application and availability need review."
+        },
+        {
+          "name": "La Grande Collecte Numerique",
+          "discoveryUrl": "https://collectenumerique.nc/",
+          "status": "held",
+          "reason": "Equipment plus mediation funding mentioned; current application, award and recipient rules unclear."
+        },
+        {
+          "name": "Zellerbach Community Arts",
+          "discoveryUrl": "https://communityarts.zff.org/es/",
+          "status": "held",
+          "reason": "Spanish eligibility read; current calendar and existing funder/program/round deduplication required."
+        }
+      ],
+      "coverageLimitations": [
+        "Five remaining due cells are outside the five-cell plan and remain due.",
+        "EPA office notices and Grants.gov pagination/agency documents were not exhaustive. California sweep covered four recent homepage listings. Terra Viva sweep covered its first energy/climate page only.",
+        "Every selected cell language was searched for financial and material support. Combined three-query search batches do not establish exhaustive results or zero opportunities.",
+        "Twenty-three held leads have incomplete terms, identity/round work or retrieval failures. Their descriptions are leads, not imported eligibility decisions. Other prior deferred leads remain in prior logs.",
+        "No full-record verification date advanced for any existing program. Unchanged FUNBIO deadline fields were logged; other previous evidence remains intact.",
+        "No rendered app, preview or production proof is claimed. No application, account registration or funder contact occurred.",
+        "Generated retrieval coverage reflects this worktree cache; the earlier Casa failed retrieval remains recorded in its original review-log run. No prior program evidence or source revision was removed."
+      ],
+      "validation": {
+        "status": "passed",
+        "catalogChanged": true,
+        "commands": [
+          "bun install --frozen-lockfile",
+          "bun run research:import",
+          "bun run build",
+          "node --test tests/monday-discovery.test.mjs tests/supplemental.test.mjs",
+          "bun run --filter @weave/app eval:funds -- --update",
+          "bun run --filter @weave/app eval:funds",
+          "bun run --filter @weave/app typecheck",
+          "bun run --filter @weave/app eval:labels -- --labels fund-relevance-owner-v1-labels --add-pool",
+          "node --test packages/app/test/funding.test.ts packages/app/test/fund-labels.test.ts",
+          "bun run ci",
+          "python3 scripts/revise-program.py --check-base 0799236c6b0caff293630763b09d6870e5e2e4fc",
+          "git diff --check"
+        ],
+        "tests": {
+          "catalogPassed": 168,
+          "appPassed": 1037,
+          "apiPassed": 556,
+          "apiSkipped": 73,
+          "designPassed": 88,
+          "harnessPassed": 78
+        },
+        "preserved": {
+          "identities": 699,
+          "programs": 731,
+          "sourceRevisions": 1853,
+          "conditions": 301,
+          "reviewEntries": 754,
+          "runs": 11,
+          "ownerEvaluationRows": 94
+        },
+        "resolvedFailures": [
+          "Added three missing source-backed screening prerequisites.",
+          "Updated catalog counts to 732 programs and 41 overviews.",
+          "Added two ungraded evaluation pairs required by the new ranking."
+        ],
+        "notes": "Final full CI passed. Ranking snapshot matches all 20 initiatives; two examples changed across three paths. Prior records and dates retained, append-only revision check passed. No UI code changed or rendered proof claimed."
+      },
+      "result": "One CodeSupply program added under existing NLnet identity with three screening prerequisites; four non-cash resources recorded. Five source sweeps attempted and all five planned cells searched. Catalog and full CI checks passed; 73 API tests skipped.",
+      "publication": "Prepared for the authorized draft pull request into develop after local checks; remote check and preview results belong to the published head and are reported in the PR and automation memory. No merge or deployment command authorized.",
+      "screeningConditionsAdded": 3,
+      "rankingChanges": {
+        "initiatives": 2,
+        "paths": 3,
+        "details": [
+          "fr-06 keyword: CodeSupply enters first place.",
+          "fr-17 funding and mcp: CodeSupply enters second place."
+        ],
+        "snapshot": "packages/app/evaluation/fund-ranking-v1.snapshot.json",
+        "limitation": "Relevance precision and NDCG are not gated because label sets have no confirmed labels.",
+        "ungradedOwnerPairsAdded": 2,
+        "ownerLabelCount": 96
+      }
     }
   ]
 }
