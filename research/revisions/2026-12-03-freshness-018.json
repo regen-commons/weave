@@ -1,0 +1,1485 @@
+{
+  "version": 1,
+  "id": "2026-12-03-freshness-018",
+  "fundId": "rece79DyyxR5xz6Ik",
+  "programId": "legacy-rapid-fund",
+  "expectedFundSha256": "9b9adfb2a9955c724e228fcca4f0ba3fb3c991f0240b4e0f1798ffc5c7d6fbb7",
+  "reviewedOn": "2026-12-03",
+  "reason": "Cycle 3 cutoff November 1, 2026 has passed. Owner publishes February 1, 2027 for distinct cycle 4, held for a separate round review.",
+  "afterProgram": {
+    "id": "legacy-rapid-fund",
+    "name": "Rapid Fund",
+    "instrument": "grant",
+    "focus": [
+      "Wikimedia projects",
+      "free knowledge"
+    ],
+    "beneficiaries": [],
+    "geography": {
+      "workCountries": [],
+      "applicantCountries": [],
+      "scope": "Regional alternatives apply: India, Nigeria and most CEE nontechnical projects use different routes.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [
+        "individuals",
+        "groups",
+        "Wikimedia affiliates",
+        "organizations"
+      ],
+      "fiscalSponsorship": "unknown",
+      "requirements": [
+        "Wikimedia-focused project; relevant contribution and organizing experience or active community involvement.",
+        "Future project lasting1–12months; compliance and community conduct requirements apply."
+      ],
+      "exclusions": [
+        "Applicants based in India or Nigeria for this Rapid Fund route.",
+        "Third-party website improvements, paid editing, lobbying and proposed research."
+      ]
+    },
+    "award": {
+      "currency": "USD",
+      "min": 500,
+      "max": 5000,
+      "durationMonths": null,
+      "basis": "historical",
+      "note": "US$500–5,000 equivalent per project, paid in local currency; annual applicant caps are separate."
+    },
+    "application": {
+      "route": "closed",
+      "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+      "opensOn": null,
+      "closesOn": "2026-11-01",
+      "deadlineInstant": null,
+      "note": "Cycle 3 cutoff November 1, 2026 has passed. Owner publishes February 1, 2027 for distinct cycle 4, held for a separate round review."
+    },
+    "costs": {
+      "supported": [
+        "Project delivery",
+        "Project-related travel",
+        "Eligible shared equipment"
+      ],
+      "excluded": [
+        "Conference travel scholarships",
+        "Open-access publication fees"
+      ]
+    },
+    "evidence": [
+      {
+        "fields": [
+          "programs.0.application",
+          "programs.0.applicants",
+          "programs.0.geography",
+          "programs.0.award",
+          "programs.0.costs"
+        ],
+        "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+        "note": "Official guidance establishes the access and conditions recorded; missing values remain unverified.",
+        "checkedOn": "2026-10-15"
+      },
+      {
+        "fields": [
+          "programs.0.focus"
+        ],
+        "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+        "note": "The reviewed official funder or program overview supports the listed focus.",
+        "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+        "checkedOn": "2026-12-03",
+        "fields": [
+          "application",
+          "unknowns",
+          "award.basis"
+        ],
+        "note": "Cycle 3 cutoff November 1, 2026 has passed. Owner publishes February 1, 2027 for distinct cycle 4, held for a separate round review."
+      }
+    ],
+    "unknowns": [
+      "Check region, conduct, existing grants, sponsorship and youth-safety rules.",
+      "Fiscal sponsor acceptability not inferred from on-behalf restrictions.",
+      "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+      "title": "Rapid Fund: freshness review",
+      "checkedOn": "2026-12-03"
+    }
+  ],
+  "screening": {
+    "conditions": [],
+    "rules": []
+  },
+  "beforeProgram": {
+    "id": "legacy-rapid-fund",
+    "name": "Rapid Fund",
+    "instrument": "grant",
+    "focus": [
+      "Wikimedia projects",
+      "free knowledge"
+    ],
+    "beneficiaries": [],
+    "geography": {
+      "workCountries": [],
+      "applicantCountries": [],
+      "scope": "Regional alternatives apply: India, Nigeria and most CEE nontechnical projects use different routes.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [
+        "individuals",
+        "groups",
+        "Wikimedia affiliates",
+        "organizations"
+      ],
+      "fiscalSponsorship": "unknown",
+      "requirements": [
+        "Wikimedia-focused project; relevant contribution and organizing experience or active community involvement.",
+        "Future project lasting1–12months; compliance and community conduct requirements apply."
+      ],
+      "exclusions": [
+        "Applicants based in India or Nigeria for this Rapid Fund route.",
+        "Third-party website improvements, paid editing, lobbying and proposed research."
+      ]
+    },
+    "award": {
+      "currency": "USD",
+      "min": 500,
+      "max": 5000,
+      "durationMonths": null,
+      "basis": "current_offer",
+      "note": "US$500–5,000 equivalent per project, paid in local currency; annual applicant caps are separate."
+    },
+    "application": {
+      "route": "open",
+      "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+      "opensOn": null,
+      "closesOn": "2026-11-01",
+      "deadlineInstant": null,
+      "note": "Published next cycle deadline November1,2026; allow about two months processing. India and Nigeria applicant-base routes use separate programs."
+    },
+    "costs": {
+      "supported": [
+        "Project delivery",
+        "Project-related travel",
+        "Eligible shared equipment"
+      ],
+      "excluded": [
+        "Conference travel scholarships",
+        "Open-access publication fees"
+      ]
+    },
+    "evidence": [
+      {
+        "fields": [
+          "programs.0.application",
+          "programs.0.applicants",
+          "programs.0.geography",
+          "programs.0.award",
+          "programs.0.costs"
+        ],
+        "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+        "note": "Official guidance establishes the access and conditions recorded; missing values remain unverified.",
+        "checkedOn": "2026-10-15"
+      },
+      {
+        "fields": [
+          "programs.0.focus"
+        ],
+        "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+        "note": "The reviewed official funder or program overview supports the listed focus.",
+        "checkedOn": "2026-10-15"
+      }
+    ],
+    "unknowns": [
+      "Check region, conduct, existing grants, sponsorship and youth-safety rules.",
+      "Fiscal sponsor acceptability not inferred from on-behalf restrictions."
+    ]
+  },
+  "priorFundRecord": {
+    "id": "rece79DyyxR5xz6Ik",
+    "name": "Wikimedia Foundation",
+    "displayName": "Wikimedia Foundation",
+    "program": "Rapid Fund",
+    "description": "Supports Wikimedia community work expanding free and open knowledge, including small projects, community organizing and contributions to Wikimedia platforms.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Science & technology",
+      "Education & childhood development",
+      "Governance & civic engagement"
+    ],
+    "regions": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "North America",
+      "Latin America & Caribbean",
+      "Middle East",
+      "Oceania"
+    ],
+    "approaches": [
+      "Communities of practice",
+      "Equity",
+      "Justice",
+      "Rights",
+      "Power",
+      "Wellbeing",
+      "Inclusion",
+      "Participatory",
+      "Collaboration",
+      "Field-building",
+      "Systems change",
+      "Ecosystems",
+      "Narrative change",
+      "Trust",
+      "Relationships",
+      "Solidarity",
+      "Weaving",
+      "Networks-of-networks",
+      "Bridging"
+    ],
+    "grantBands": [
+      "Small"
+    ],
+    "website": "https://wikimediafoundation.org/",
+    "evidenceUrl": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+    "additionalSources": [
+      "https://meta.wikimedia.org/wiki/Grants:Programs/Wikimedia_Community_Fund/Rapid_Fund"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "open",
+    "accessDetail": "Published next cycle deadline November1,2026; allow about two months processing. India and Nigeria applicant-base routes use separate programs.",
+    "amount": "US$500–5,000 equivalent per project, paid in local currency; annual applicant caps are separate.",
+    "timing": "Published next cycle deadline November1,2026; allow about two months processing. India and Nigeria applicant-base routes use separate programs.",
+    "deadlineDate": "2026-11-01",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [
+      "Geographic detail field contains reach/membership notes"
+    ],
+    "fieldsFilled": 12,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "rece79DyyxR5xz6Ik",
+      "researchedOn": "2026-10-15",
+      "name": "Wikimedia Foundation",
+      "summary": "Supports Wikimedia community work expanding free and open knowledge, including small projects, community organizing and contributions to Wikimedia platforms.",
+      "themes": [],
+      "regions": [
+        "Africa",
+        "Asia",
+        "Europe",
+        "North America",
+        "Latin America & Caribbean",
+        "Middle East",
+        "Oceania"
+      ],
+      "focus": [
+        "free knowledge",
+        "Wikimedia communities",
+        "open content"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "legacy-rapid-fund",
+          "name": "Rapid Fund",
+          "instrument": "grant",
+          "focus": [
+            "Wikimedia projects",
+            "free knowledge"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Regional alternatives apply: India, Nigeria and most CEE nontechnical projects use different routes.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "individuals",
+              "groups",
+              "Wikimedia affiliates",
+              "organizations"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Wikimedia-focused project; relevant contribution and organizing experience or active community involvement.",
+              "Future project lasting1–12months; compliance and community conduct requirements apply."
+            ],
+            "exclusions": [
+              "Applicants based in India or Nigeria for this Rapid Fund route.",
+              "Third-party website improvements, paid editing, lobbying and proposed research."
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": 500,
+            "max": 5000,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "US$500–5,000 equivalent per project, paid in local currency; annual applicant caps are separate."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+            "opensOn": null,
+            "closesOn": "2026-11-01",
+            "deadlineInstant": null,
+            "note": "Published next cycle deadline November1,2026; allow about two months processing. India and Nigeria applicant-base routes use separate programs."
+          },
+          "costs": {
+            "supported": [
+              "Project delivery",
+              "Project-related travel",
+              "Eligible shared equipment"
+            ],
+            "excluded": [
+              "Conference travel scholarships",
+              "Open-access publication fees"
+            ]
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.application",
+                "programs.0.applicants",
+                "programs.0.geography",
+                "programs.0.award",
+                "programs.0.costs"
+              ],
+              "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+              "note": "Official guidance establishes the access and conditions recorded; missing values remain unverified.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "fields": [
+                "programs.0.focus"
+              ],
+              "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+              "note": "The reviewed official funder or program overview supports the listed focus.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "Check region, conduct, existing grants, sponsorship and youth-safety rules.",
+            "Fiscal sponsor acceptability not inferred from on-behalf restrictions."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+          "title": "Wikimedia Foundation — Rapid Fund",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://meta.wikimedia.org/wiki/Grants:Programs/Wikimedia_Community_Fund/Rapid_Fund",
+          "title": "Wikimedia Rapid Fund — original official URL, redirects to Grants:Project/Rapid",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus"
+          ],
+          "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+          "note": "Supports Wikimedia community work expanding free and open knowledge, including small projects, community organizing and contributions to Wikimedia platforms.",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "Rapid Fund applicant-base exclusions apply to that program only; regional and national programs have distinct routes."
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "legacy-rapid-fund"
+  },
+  "retainedSources": [
+    {
+      "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+      "title": "Wikimedia Foundation — Rapid Fund",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://meta.wikimedia.org/wiki/Grants:Programs/Wikimedia_Community_Fund/Rapid_Fund",
+      "title": "Wikimedia Rapid Fund — original official URL, redirects to Grants:Project/Rapid",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+      "title": "Rapid Fund: freshness review",
+      "checkedOn": "2026-12-03"
+    }
+  ],
+  "changedFields": [
+    "award",
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.note",
+    "application.route",
+    "award.basis",
+    "unknowns"
+  ],
+  "edits": [
+    {
+      "path": "research/expanded-1.json",
+      "keys": [
+        180,
+        "programs",
+        0
+      ],
+      "before": {
+        "id": "legacy-rapid-fund",
+        "name": "Rapid Fund",
+        "instrument": "grant",
+        "focus": [
+          "Wikimedia projects",
+          "free knowledge"
+        ],
+        "beneficiaries": [],
+        "geography": {
+          "workCountries": [],
+          "applicantCountries": [],
+          "scope": "Regional alternatives apply: India, Nigeria and most CEE nontechnical projects use different routes.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [
+            "individuals",
+            "groups",
+            "Wikimedia affiliates",
+            "organizations"
+          ],
+          "fiscalSponsorship": "unknown",
+          "requirements": [
+            "Wikimedia-focused project; relevant contribution and organizing experience or active community involvement.",
+            "Future project lasting1–12months; compliance and community conduct requirements apply."
+          ],
+          "exclusions": [
+            "Applicants based in India or Nigeria for this Rapid Fund route.",
+            "Third-party website improvements, paid editing, lobbying and proposed research."
+          ]
+        },
+        "award": {
+          "currency": "USD",
+          "min": 500,
+          "max": 5000,
+          "durationMonths": null,
+          "basis": "current_offer",
+          "note": "US$500–5,000 equivalent per project, paid in local currency; annual applicant caps are separate."
+        },
+        "application": {
+          "route": "open",
+          "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+          "opensOn": null,
+          "closesOn": "2026-11-01",
+          "deadlineInstant": null,
+          "note": "Published next cycle deadline November1,2026; allow about two months processing. India and Nigeria applicant-base routes use separate programs."
+        },
+        "costs": {
+          "supported": [
+            "Project delivery",
+            "Project-related travel",
+            "Eligible shared equipment"
+          ],
+          "excluded": [
+            "Conference travel scholarships",
+            "Open-access publication fees"
+          ]
+        },
+        "evidence": [
+          {
+            "fields": [
+              "programs.0.application",
+              "programs.0.applicants",
+              "programs.0.geography",
+              "programs.0.award",
+              "programs.0.costs"
+            ],
+            "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+            "note": "Official guidance establishes the access and conditions recorded; missing values remain unverified.",
+            "checkedOn": "2026-10-15"
+          },
+          {
+            "fields": [
+              "programs.0.focus"
+            ],
+            "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+            "note": "The reviewed official funder or program overview supports the listed focus.",
+            "checkedOn": "2026-10-15"
+          }
+        ],
+        "unknowns": [
+          "Check region, conduct, existing grants, sponsorship and youth-safety rules.",
+          "Fiscal sponsor acceptability not inferred from on-behalf restrictions."
+        ]
+      },
+      "after": {
+        "id": "legacy-rapid-fund",
+        "name": "Rapid Fund",
+        "instrument": "grant",
+        "focus": [
+          "Wikimedia projects",
+          "free knowledge"
+        ],
+        "beneficiaries": [],
+        "geography": {
+          "workCountries": [],
+          "applicantCountries": [],
+          "scope": "Regional alternatives apply: India, Nigeria and most CEE nontechnical projects use different routes.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [
+            "individuals",
+            "groups",
+            "Wikimedia affiliates",
+            "organizations"
+          ],
+          "fiscalSponsorship": "unknown",
+          "requirements": [
+            "Wikimedia-focused project; relevant contribution and organizing experience or active community involvement.",
+            "Future project lasting1–12months; compliance and community conduct requirements apply."
+          ],
+          "exclusions": [
+            "Applicants based in India or Nigeria for this Rapid Fund route.",
+            "Third-party website improvements, paid editing, lobbying and proposed research."
+          ]
+        },
+        "award": {
+          "currency": "USD",
+          "min": 500,
+          "max": 5000,
+          "durationMonths": null,
+          "basis": "historical",
+          "note": "US$500–5,000 equivalent per project, paid in local currency; annual applicant caps are separate."
+        },
+        "application": {
+          "route": "closed",
+          "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+          "opensOn": null,
+          "closesOn": "2026-11-01",
+          "deadlineInstant": null,
+          "note": "Cycle 3 cutoff November 1, 2026 has passed. Owner publishes February 1, 2027 for distinct cycle 4, held for a separate round review."
+        },
+        "costs": {
+          "supported": [
+            "Project delivery",
+            "Project-related travel",
+            "Eligible shared equipment"
+          ],
+          "excluded": [
+            "Conference travel scholarships",
+            "Open-access publication fees"
+          ]
+        },
+        "evidence": [
+          {
+            "fields": [
+              "programs.0.application",
+              "programs.0.applicants",
+              "programs.0.geography",
+              "programs.0.award",
+              "programs.0.costs"
+            ],
+            "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+            "note": "Official guidance establishes the access and conditions recorded; missing values remain unverified.",
+            "checkedOn": "2026-10-15"
+          },
+          {
+            "fields": [
+              "programs.0.focus"
+            ],
+            "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+            "note": "The reviewed official funder or program overview supports the listed focus.",
+            "checkedOn": "2026-10-15"
+          },
+          {
+            "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+            "checkedOn": "2026-12-03",
+            "fields": [
+              "application",
+              "unknowns",
+              "award.basis"
+            ],
+            "note": "Cycle 3 cutoff November 1, 2026 has passed. Owner publishes February 1, 2027 for distinct cycle 4, held for a separate round review."
+          }
+        ],
+        "unknowns": [
+          "Check region, conduct, existing grants, sponsorship and youth-safety rules.",
+          "Fiscal sponsor acceptability not inferred from on-behalf restrictions.",
+          "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+        ]
+      }
+    },
+    {
+      "path": "research/expanded-1.json",
+      "keys": [
+        180,
+        "sources"
+      ],
+      "before": [
+        {
+          "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+          "title": "Wikimedia Foundation — Rapid Fund",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://meta.wikimedia.org/wiki/Grants:Programs/Wikimedia_Community_Fund/Rapid_Fund",
+          "title": "Wikimedia Rapid Fund — original official URL, redirects to Grants:Project/Rapid",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "after": [
+        {
+          "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+          "title": "Wikimedia Foundation — Rapid Fund",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://meta.wikimedia.org/wiki/Grants:Programs/Wikimedia_Community_Fund/Rapid_Fund",
+          "title": "Wikimedia Rapid Fund — original official URL, redirects to Grants:Project/Rapid",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+          "title": "Rapid Fund: freshness review",
+          "checkedOn": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "path": "research/eligibility-rules.json",
+      "keys": [
+        "rules"
+      ],
+      "before": [
+        {
+          "fundId": "recOUk0NdykPghost",
+          "programId": "wff-sustainability-2026",
+          "field": "applicantCountry",
+          "operator": "only",
+          "values": [
+            "FJ"
+          ],
+          "reason": "Applicants must be women’s organizations, groups or collectives based in Fiji. Leadership, mission and call-specific conditions still require review.",
+          "sourceUrl": "https://womensfundfiji.org/grants/frequently-asked-questions/"
+        },
+        {
+          "fundId": "recOUk0NdykPghost",
+          "programId": "wff-sustainability-2026",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "business"
+          ],
+          "reason": "The FAQ rejects applications from individuals and privately owned businesses, including projects proposed by or for their individual benefit.",
+          "sourceUrl": "https://womensfundfiji.org/grants/frequently-asked-questions/"
+        },
+        {
+          "fundId": "recNlZ47PGyebvRdD",
+          "programId": "lottery-awards-all-england",
+          "field": "applicantCountry",
+          "operator": "only",
+          "values": [
+            "GB"
+          ],
+          "reason": "Organizations based outside the UK cannot apply to Awards for All England. A UK base alone does not establish eligibility.",
+          "sourceUrl": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/national-lottery-awards-for-all-england/who-cannot-apply"
+        },
+        {
+          "fundId": "recNlZ47PGyebvRdD",
+          "programId": "lottery-awards-all-england",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual"
+          ],
+          "reason": "Individuals and sole traders cannot apply directly. This does not exclude every social enterprise: eligible CIC and nonprofit company forms are listed separately.",
+          "sourceUrl": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/national-lottery-awards-for-all-england/who-cannot-apply"
+        },
+        {
+          "fundId": "recNlZ47PGyebvRdD",
+          "programId": "lottery-awards-all-england",
+          "field": "workCountries",
+          "operator": "only",
+          "values": [
+            "GB"
+          ],
+          "reason": "Funded project work must take place in England. GB is only a necessary country condition; work elsewhere in the UK still needs an England-specific check.",
+          "sourceUrl": "https://www.tnlcommunityfund.org.uk/funding/england"
+        },
+        {
+          "fundId": "rec1oGozP3IFZCnEP",
+          "programId": "calala-radix-call-2-2026",
+          "field": "applicantCountry",
+          "operator": "only",
+          "values": [
+            "ES"
+          ],
+          "reason": "Radix requires grassroots nonprofit organizations registered in Spain; use this rule only when applicantCountry represents registration. Leadership and entity-form checks remain manual.",
+          "sourceUrl": "https://calala.org/fondo-radix/"
+        },
+        {
+          "fundId": "recc3etQL3z6CaqqF",
+          "programId": "sff-rapid-response-movement",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual"
+          ],
+          "reason": "The foundation cannot make this grant directly to individuals. A sponsored project applying through its nonprofit sponsor must be assessed using the actual applicant’s status; this rule is not a ban on sponsored projects.",
+          "sourceUrl": "https://sff.org/what-we-do/funding/rrf/"
+        },
+        {
+          "fundId": "rec0vsf0SAH62AhbO",
+          "programId": "awdf-inua-2025",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "business"
+          ],
+          "reason": "AWDF explicitly does not fund profit-making entities or organizations. Here business means a for-profit applicant, not every revenue-earning nonprofit.",
+          "sourceUrl": "https://awdf.org/grants-frequently-asked-questions/"
+        },
+        {
+          "fundId": "recT0VNULTuF3v1vV",
+          "programId": "drf-2026-loi",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "public-body"
+          ],
+          "reason": "DRF does not fund individuals, government entities or public institutions. The generic university category is intentionally omitted because it does not distinguish public from private institutions.",
+          "sourceUrl": "https://www.disabilityrightsfund.org/grantseekers/"
+        },
+        {
+          "fundId": "recYn5utG7XAVs30n",
+          "programId": "doria-open-call",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual"
+          ],
+          "reason": "Current FAQ says individual applications are not accepted; only collectives, groups or organizations may apply. Historical individual grantees do not override the current rule.",
+          "sourceUrl": "https://www.doriafeministfund.org/en/faqs"
+        },
+        {
+          "fundId": "rec8lXue3GOCbPO3y",
+          "programId": "trustafrica-collaborative-grants",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "business"
+          ],
+          "reason": "The grantmaking policy excludes direct grants to individuals and for-profit activities or enterprises. Business means a for-profit applicant.",
+          "sourceUrl": "https://trustafrica.org/ta-grantmaking-policy/"
+        },
+        {
+          "fundId": "recxJkRCEYB5QkEQ5",
+          "programId": "red-umbrella-core-2026",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "business"
+          ],
+          "reason": "The 2026 application page excludes individual requests and businesses whose main strategy is making a profit; collective sex-worker leadership and organizational mission are additional manual checks.",
+          "sourceUrl": "https://www.redumbrellafund.org/apply-for-a-grant/"
+        },
+        {
+          "fundId": "recKO8T9ix5EGIaaM",
+          "programId": "amplifychange-opportunity",
+          "field": "applicantCountry",
+          "operator": "only",
+          "values": [
+            "AF",
+            "DZ",
+            "AO",
+            "BD",
+            "BJ",
+            "BT",
+            "BW",
+            "BF",
+            "BI",
+            "CM",
+            "CV",
+            "CF",
+            "TD",
+            "KM",
+            "CI",
+            "CD",
+            "DJ",
+            "EG",
+            "GQ",
+            "ER",
+            "SZ",
+            "ET",
+            "GA",
+            "GM",
+            "GH",
+            "GN",
+            "GW",
+            "IN",
+            "JO",
+            "KE",
+            "LB",
+            "LS",
+            "LR",
+            "LY",
+            "MG",
+            "MW",
+            "MV",
+            "ML",
+            "MR",
+            "MA",
+            "MZ",
+            "MM",
+            "NA",
+            "NP",
+            "NE",
+            "NG",
+            "PS",
+            "PK",
+            "CG",
+            "RW",
+            "ST",
+            "SN",
+            "SL",
+            "SO",
+            "ZA",
+            "SS",
+            "LK",
+            "SD",
+            "SY",
+            "TZ",
+            "TG",
+            "TN",
+            "UG",
+            "EH",
+            "YE",
+            "ZM",
+            "ZW"
+          ],
+          "reason": "Organization must be based in one of the complete eligible-country list on the Opportunity Grants page. The published next opening is 2028; geography does not imply current access.",
+          "sourceUrl": "https://amplifychange.org/grant-type/opportunity-grant/"
+        },
+        {
+          "fundId": "recKO8T9ix5EGIaaM",
+          "programId": "amplifychange-opportunity",
+          "field": "workCountries",
+          "operator": "only",
+          "values": [
+            "AF",
+            "DZ",
+            "AO",
+            "BD",
+            "BJ",
+            "BT",
+            "BW",
+            "BF",
+            "BI",
+            "CM",
+            "CV",
+            "CF",
+            "TD",
+            "KM",
+            "CI",
+            "CD",
+            "DJ",
+            "EG",
+            "GQ",
+            "ER",
+            "SZ",
+            "ET",
+            "GA",
+            "GM",
+            "GH",
+            "GN",
+            "GW",
+            "IN",
+            "JO",
+            "KE",
+            "LB",
+            "LS",
+            "LR",
+            "LY",
+            "MG",
+            "MW",
+            "MV",
+            "ML",
+            "MR",
+            "MA",
+            "MZ",
+            "MM",
+            "NA",
+            "NP",
+            "NE",
+            "NG",
+            "PS",
+            "PK",
+            "CG",
+            "RW",
+            "ST",
+            "SN",
+            "SL",
+            "SO",
+            "ZA",
+            "SS",
+            "LK",
+            "SD",
+            "SY",
+            "TZ",
+            "TG",
+            "TN",
+            "UG",
+            "EH",
+            "YE",
+            "ZM",
+            "ZW"
+          ],
+          "reason": "Projects must be based in one of the complete eligible-country list. An eligible country is only a necessary condition; expenditure, advocacy and other criteria remain.",
+          "sourceUrl": "https://amplifychange.org/grant-type/opportunity-grant/"
+        },
+        {
+          "fundId": "rece79DyyxR5xz6Ik",
+          "programId": "legacy-rapid-fund",
+          "field": "applicantCountry",
+          "operator": "exclude",
+          "values": [
+            "NG"
+          ],
+          "reason": "Rapid Fund is unavailable to community members based in Nigeria as of February 2, 2026; the Nigeria National Funding Program is the separate route. This concerns applicant base, not the countries where project work occurs.",
+          "sourceUrl": "https://meta.wikimedia.org/wiki/Grants:Programs/Wikimedia_Community_Fund/Rapid_Fund"
+        }
+      ],
+      "after": [
+        {
+          "fundId": "recOUk0NdykPghost",
+          "programId": "wff-sustainability-2026",
+          "field": "applicantCountry",
+          "operator": "only",
+          "values": [
+            "FJ"
+          ],
+          "reason": "Applicants must be women’s organizations, groups or collectives based in Fiji. Leadership, mission and call-specific conditions still require review.",
+          "sourceUrl": "https://womensfundfiji.org/grants/frequently-asked-questions/"
+        },
+        {
+          "fundId": "recOUk0NdykPghost",
+          "programId": "wff-sustainability-2026",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "business"
+          ],
+          "reason": "The FAQ rejects applications from individuals and privately owned businesses, including projects proposed by or for their individual benefit.",
+          "sourceUrl": "https://womensfundfiji.org/grants/frequently-asked-questions/"
+        },
+        {
+          "fundId": "recNlZ47PGyebvRdD",
+          "programId": "lottery-awards-all-england",
+          "field": "applicantCountry",
+          "operator": "only",
+          "values": [
+            "GB"
+          ],
+          "reason": "Organizations based outside the UK cannot apply to Awards for All England. A UK base alone does not establish eligibility.",
+          "sourceUrl": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/national-lottery-awards-for-all-england/who-cannot-apply"
+        },
+        {
+          "fundId": "recNlZ47PGyebvRdD",
+          "programId": "lottery-awards-all-england",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual"
+          ],
+          "reason": "Individuals and sole traders cannot apply directly. This does not exclude every social enterprise: eligible CIC and nonprofit company forms are listed separately.",
+          "sourceUrl": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/national-lottery-awards-for-all-england/who-cannot-apply"
+        },
+        {
+          "fundId": "recNlZ47PGyebvRdD",
+          "programId": "lottery-awards-all-england",
+          "field": "workCountries",
+          "operator": "only",
+          "values": [
+            "GB"
+          ],
+          "reason": "Funded project work must take place in England. GB is only a necessary country condition; work elsewhere in the UK still needs an England-specific check.",
+          "sourceUrl": "https://www.tnlcommunityfund.org.uk/funding/england"
+        },
+        {
+          "fundId": "rec1oGozP3IFZCnEP",
+          "programId": "calala-radix-call-2-2026",
+          "field": "applicantCountry",
+          "operator": "only",
+          "values": [
+            "ES"
+          ],
+          "reason": "Radix requires grassroots nonprofit organizations registered in Spain; use this rule only when applicantCountry represents registration. Leadership and entity-form checks remain manual.",
+          "sourceUrl": "https://calala.org/fondo-radix/"
+        },
+        {
+          "fundId": "recc3etQL3z6CaqqF",
+          "programId": "sff-rapid-response-movement",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual"
+          ],
+          "reason": "The foundation cannot make this grant directly to individuals. A sponsored project applying through its nonprofit sponsor must be assessed using the actual applicant’s status; this rule is not a ban on sponsored projects.",
+          "sourceUrl": "https://sff.org/what-we-do/funding/rrf/"
+        },
+        {
+          "fundId": "rec0vsf0SAH62AhbO",
+          "programId": "awdf-inua-2025",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "business"
+          ],
+          "reason": "AWDF explicitly does not fund profit-making entities or organizations. Here business means a for-profit applicant, not every revenue-earning nonprofit.",
+          "sourceUrl": "https://awdf.org/grants-frequently-asked-questions/"
+        },
+        {
+          "fundId": "recT0VNULTuF3v1vV",
+          "programId": "drf-2026-loi",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "public-body"
+          ],
+          "reason": "DRF does not fund individuals, government entities or public institutions. The generic university category is intentionally omitted because it does not distinguish public from private institutions.",
+          "sourceUrl": "https://www.disabilityrightsfund.org/grantseekers/"
+        },
+        {
+          "fundId": "recYn5utG7XAVs30n",
+          "programId": "doria-open-call",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual"
+          ],
+          "reason": "Current FAQ says individual applications are not accepted; only collectives, groups or organizations may apply. Historical individual grantees do not override the current rule.",
+          "sourceUrl": "https://www.doriafeministfund.org/en/faqs"
+        },
+        {
+          "fundId": "rec8lXue3GOCbPO3y",
+          "programId": "trustafrica-collaborative-grants",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "business"
+          ],
+          "reason": "The grantmaking policy excludes direct grants to individuals and for-profit activities or enterprises. Business means a for-profit applicant.",
+          "sourceUrl": "https://trustafrica.org/ta-grantmaking-policy/"
+        },
+        {
+          "fundId": "recxJkRCEYB5QkEQ5",
+          "programId": "red-umbrella-core-2026",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "business"
+          ],
+          "reason": "The 2026 application page excludes individual requests and businesses whose main strategy is making a profit; collective sex-worker leadership and organizational mission are additional manual checks.",
+          "sourceUrl": "https://www.redumbrellafund.org/apply-for-a-grant/"
+        },
+        {
+          "fundId": "recKO8T9ix5EGIaaM",
+          "programId": "amplifychange-opportunity",
+          "field": "applicantCountry",
+          "operator": "only",
+          "values": [
+            "AF",
+            "DZ",
+            "AO",
+            "BD",
+            "BJ",
+            "BT",
+            "BW",
+            "BF",
+            "BI",
+            "CM",
+            "CV",
+            "CF",
+            "TD",
+            "KM",
+            "CI",
+            "CD",
+            "DJ",
+            "EG",
+            "GQ",
+            "ER",
+            "SZ",
+            "ET",
+            "GA",
+            "GM",
+            "GH",
+            "GN",
+            "GW",
+            "IN",
+            "JO",
+            "KE",
+            "LB",
+            "LS",
+            "LR",
+            "LY",
+            "MG",
+            "MW",
+            "MV",
+            "ML",
+            "MR",
+            "MA",
+            "MZ",
+            "MM",
+            "NA",
+            "NP",
+            "NE",
+            "NG",
+            "PS",
+            "PK",
+            "CG",
+            "RW",
+            "ST",
+            "SN",
+            "SL",
+            "SO",
+            "ZA",
+            "SS",
+            "LK",
+            "SD",
+            "SY",
+            "TZ",
+            "TG",
+            "TN",
+            "UG",
+            "EH",
+            "YE",
+            "ZM",
+            "ZW"
+          ],
+          "reason": "Organization must be based in one of the complete eligible-country list on the Opportunity Grants page. The published next opening is 2028; geography does not imply current access.",
+          "sourceUrl": "https://amplifychange.org/grant-type/opportunity-grant/"
+        },
+        {
+          "fundId": "recKO8T9ix5EGIaaM",
+          "programId": "amplifychange-opportunity",
+          "field": "workCountries",
+          "operator": "only",
+          "values": [
+            "AF",
+            "DZ",
+            "AO",
+            "BD",
+            "BJ",
+            "BT",
+            "BW",
+            "BF",
+            "BI",
+            "CM",
+            "CV",
+            "CF",
+            "TD",
+            "KM",
+            "CI",
+            "CD",
+            "DJ",
+            "EG",
+            "GQ",
+            "ER",
+            "SZ",
+            "ET",
+            "GA",
+            "GM",
+            "GH",
+            "GN",
+            "GW",
+            "IN",
+            "JO",
+            "KE",
+            "LB",
+            "LS",
+            "LR",
+            "LY",
+            "MG",
+            "MW",
+            "MV",
+            "ML",
+            "MR",
+            "MA",
+            "MZ",
+            "MM",
+            "NA",
+            "NP",
+            "NE",
+            "NG",
+            "PS",
+            "PK",
+            "CG",
+            "RW",
+            "ST",
+            "SN",
+            "SL",
+            "SO",
+            "ZA",
+            "SS",
+            "LK",
+            "SD",
+            "SY",
+            "TZ",
+            "TG",
+            "TN",
+            "UG",
+            "EH",
+            "YE",
+            "ZM",
+            "ZW"
+          ],
+          "reason": "Projects must be based in one of the complete eligible-country list. An eligible country is only a necessary condition; expenditure, advocacy and other criteria remain.",
+          "sourceUrl": "https://amplifychange.org/grant-type/opportunity-grant/"
+        }
+      ]
+    }
+  ],
+  "beforeFileSha256": {
+    "research/eligibility-rules.json": "ecb2cc6984d7fa9e10bf73d9739668ebacd2626272743f0ecb8fd221290e0f26",
+    "research/expanded-1.json": "b8aa76ad3c1c9d8e8340f2e47a5b92d8f57d25d0d6b8750abb356b612daf2373"
+  },
+  "resultFundRecord": {
+    "id": "rece79DyyxR5xz6Ik",
+    "name": "Wikimedia Foundation",
+    "displayName": "Wikimedia Foundation",
+    "program": "Rapid Fund",
+    "description": "Supports Wikimedia community work expanding free and open knowledge, including small projects, community organizing and contributions to Wikimedia platforms.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Science & technology",
+      "Education & childhood development",
+      "Governance & civic engagement"
+    ],
+    "regions": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "North America",
+      "Latin America & Caribbean",
+      "Middle East",
+      "Oceania"
+    ],
+    "approaches": [
+      "Communities of practice",
+      "Equity",
+      "Justice",
+      "Rights",
+      "Power",
+      "Wellbeing",
+      "Inclusion",
+      "Participatory",
+      "Collaboration",
+      "Field-building",
+      "Systems change",
+      "Ecosystems",
+      "Narrative change",
+      "Trust",
+      "Relationships",
+      "Solidarity",
+      "Weaving",
+      "Networks-of-networks",
+      "Bridging"
+    ],
+    "grantBands": [
+      "Small"
+    ],
+    "website": "https://wikimediafoundation.org/",
+    "evidenceUrl": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+    "additionalSources": [
+      "https://meta.wikimedia.org/wiki/Grants:Programs/Wikimedia_Community_Fund/Rapid_Fund",
+      "https://meta.wikimedia.org/wiki/Grants:Project/Rapid"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "closed",
+    "accessDetail": "Cycle 3 cutoff November 1, 2026 has passed. Owner publishes February 1, 2027 for distinct cycle 4, held for a separate round review.",
+    "amount": "US$500–5,000 equivalent per project, paid in local currency; annual applicant caps are separate.",
+    "timing": "Cycle 3 cutoff November 1, 2026 has passed. Owner publishes February 1, 2027 for distinct cycle 4, held for a separate round review.",
+    "deadlineDate": "2026-11-01",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [
+      "Geographic detail field contains reach/membership notes"
+    ],
+    "fieldsFilled": 12,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "rece79DyyxR5xz6Ik",
+      "researchedOn": "2026-10-15",
+      "name": "Wikimedia Foundation",
+      "summary": "Supports Wikimedia community work expanding free and open knowledge, including small projects, community organizing and contributions to Wikimedia platforms.",
+      "themes": [],
+      "regions": [
+        "Africa",
+        "Asia",
+        "Europe",
+        "North America",
+        "Latin America & Caribbean",
+        "Middle East",
+        "Oceania"
+      ],
+      "focus": [
+        "free knowledge",
+        "Wikimedia communities",
+        "open content"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "legacy-rapid-fund",
+          "name": "Rapid Fund",
+          "instrument": "grant",
+          "focus": [
+            "Wikimedia projects",
+            "free knowledge"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Regional alternatives apply: India, Nigeria and most CEE nontechnical projects use different routes.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "individuals",
+              "groups",
+              "Wikimedia affiliates",
+              "organizations"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Wikimedia-focused project; relevant contribution and organizing experience or active community involvement.",
+              "Future project lasting1–12months; compliance and community conduct requirements apply."
+            ],
+            "exclusions": [
+              "Applicants based in India or Nigeria for this Rapid Fund route.",
+              "Third-party website improvements, paid editing, lobbying and proposed research."
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": 500,
+            "max": 5000,
+            "durationMonths": null,
+            "basis": "historical",
+            "note": "US$500–5,000 equivalent per project, paid in local currency; annual applicant caps are separate."
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+            "opensOn": null,
+            "closesOn": "2026-11-01",
+            "deadlineInstant": null,
+            "note": "Cycle 3 cutoff November 1, 2026 has passed. Owner publishes February 1, 2027 for distinct cycle 4, held for a separate round review."
+          },
+          "costs": {
+            "supported": [
+              "Project delivery",
+              "Project-related travel",
+              "Eligible shared equipment"
+            ],
+            "excluded": [
+              "Conference travel scholarships",
+              "Open-access publication fees"
+            ]
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.application",
+                "programs.0.applicants",
+                "programs.0.geography",
+                "programs.0.award",
+                "programs.0.costs"
+              ],
+              "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+              "note": "Official guidance establishes the access and conditions recorded; missing values remain unverified.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "fields": [
+                "programs.0.focus"
+              ],
+              "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+              "note": "The reviewed official funder or program overview supports the listed focus.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+              "checkedOn": "2026-12-03",
+              "fields": [
+                "application",
+                "unknowns",
+                "award.basis"
+              ],
+              "note": "Cycle 3 cutoff November 1, 2026 has passed. Owner publishes February 1, 2027 for distinct cycle 4, held for a separate round review."
+            }
+          ],
+          "unknowns": [
+            "Check region, conduct, existing grants, sponsorship and youth-safety rules.",
+            "Fiscal sponsor acceptability not inferred from on-behalf restrictions.",
+            "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+          "title": "Wikimedia Foundation — Rapid Fund",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://meta.wikimedia.org/wiki/Grants:Programs/Wikimedia_Community_Fund/Rapid_Fund",
+          "title": "Wikimedia Rapid Fund — original official URL, redirects to Grants:Project/Rapid",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+          "title": "Rapid Fund: freshness review",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus"
+          ],
+          "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+          "note": "Supports Wikimedia community work expanding free and open knowledge, including small projects, community organizing and contributions to Wikimedia platforms.",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "Rapid Fund applicant-base exclusions apply to that program only; regional and national programs have distinct routes."
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "legacy-rapid-fund"
+  }
+}

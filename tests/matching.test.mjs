@@ -12,6 +12,7 @@ import {
 } from "../dist/matching.mjs";
 import { normalizeProject, readSaved, emptySaved } from "../dist/storage.mjs";
 import { LocalMatcher } from "../dist/matching-client.mjs";
+import {catalogBeforeFreshness,inputBeforeFreshness} from "./helpers/freshness-2026-12-03.mjs";
 const funds = JSON.parse(
   fs.readFileSync(new URL("../dist/data/funders.json", import.meta.url)),
 ).funds;
@@ -60,6 +61,10 @@ test("baseline and semantic ranking preserve every ID, deterministic order and c
   );
 });
 test("Nigeria applicant base conflicts with Rapid Fund; unknown details and work location alone do not", () => {
+  const funds=catalogBeforeFreshness({funds:JSON.parse(fs.readFileSync(new URL("../dist/data/funders.json",import.meta.url))).funds}).funds;
+  const priorRules=inputBeforeFreshness("research/eligibility-rules.json",JSON.parse(fs.readFileSync(new URL("../research/eligibility-rules.json",import.meta.url))));
+  const rules=priorRules.rules.filter(r=>r.fundId==='rece79DyyxR5xz6Ik')
+    .map(r=>({...r,field:'applicantBaseCountry',checkedOn:'2026-10-15'}));
   const fund = funds.find((f) => f.displayName === "Wikimedia Foundation");
   assert.equal(
     checkEligibility(project, fund, rules, "2026-10-15").status,

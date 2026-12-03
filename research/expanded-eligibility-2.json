@@ -257,18 +257,6 @@
       "checkedOn": "2026-10-15"
     },
     {
-      "fundId": "recJnEGA1LiDXHdOp",
-      "programId": "benito-mass-scholarships-2026",
-      "field": "applicantType",
-      "operator": "only",
-      "values": [
-        "individual"
-      ],
-      "reason": "The Benito Massó 2026 call is a scholarship for qualifying students, not an organizational project grant. Afrodescendant identity, Puerto Rico residency, study, progress and financial-need checks remain manual.",
-      "sourceUrl": "https://www.fcpr.org/becabenitomasso/",
-      "checkedOn": "2026-10-15"
-    },
-    {
       "fundId": "rec3apPRRGP4Fqkvw",
       "programId": "community-led-systemic-change-partnership-support",
       "field": "applicantType",

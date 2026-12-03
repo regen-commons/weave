@@ -1,0 +1,928 @@
+{
+  "version": 1,
+  "id": "2026-12-03-freshness-030",
+  "fundId": "local-d-prize",
+  "programId": "d-prize-2026",
+  "expectedFundSha256": "092c717376dd2bbe91df17544fd9347bd4774d74ac1e01488ed6d0b0e6d06de1",
+  "reviewedOn": "2026-12-03",
+  "reason": "Owner extension page offers December 6, 2026 to applicants who register for extra time. Main call says midnight PT; ambiguity remains, exact instant stays null.",
+  "afterProgram": {
+    "id": "d-prize-2026",
+    "name": "D-Prize: Fall 2026 competition",
+    "instrument": "prize",
+    "focus": [
+      "Poverty reduction",
+      "Energy access",
+      "Education"
+    ],
+    "beneficiaries": [
+      "People facing extreme poverty"
+    ],
+    "geography": {
+      "workCountries": [],
+      "applicantCountries": [],
+      "scope": "Worldwide applicants; distribution in communities experiencing extreme poverty. Named countries are verified examples, not exhaustive eligibility lists.  Applicant scope: Worldwide individuals and new ventures, subject to age/stage rules. Work scope: Distribution of proven interventions in communities experiencing extreme poverty.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [
+        "Individuals",
+        "New organizations"
+      ],
+      "fiscalSponsorship": "unknown",
+      "requirements": [
+        "Applicants 18+; distribution of a proven listed intervention; full-time venture plan",
+        "Two-page concept plus resumes; English submission"
+      ],
+      "exclusions": [
+        "Generally ventures with over 18 months full-time operation or over USD 30,000 raised",
+        "New invention or research rather than distribution"
+      ]
+    },
+    "award": {
+      "currency": "USD",
+      "min": null,
+      "max": 20000,
+      "durationMonths": 3,
+      "basis": "current_offer",
+      "note": "Up to USD 20,000 for an initial pilot; a seed grant awarded through competition."
+    },
+    "application": {
+      "route": "open",
+      "url": "https://d-prize.org/",
+      "opensOn": "2026-09-14",
+      "closesOn": "2026-12-06",
+      "deadlineInstant": null,
+      "note": "Owner extension page offers December 6, 2026 to applicants who register for extra time. Main call says midnight PT; ambiguity remains, exact instant stays null."
+    },
+    "costs": {
+      "supported": [],
+      "excluded": []
+    },
+    "evidence": [
+      {
+        "fields": [
+          "focus",
+          "beneficiaries",
+          "geography",
+          "applicants",
+          "application",
+          "award",
+          "costs"
+        ],
+        "url": "https://d-prize.org/",
+        "note": "Official program overview; supports stated terms only, with missing terms and source conflicts retained below. Supplementary evidence narrows particular fields.",
+        "checkedOn": "2026-10-29"
+      },
+      {
+        "fields": [
+          "applicants",
+          "geography",
+          "award"
+        ],
+        "url": "https://d-prize.org/faqs",
+        "note": "Venture-stage conditions and grant terms.",
+        "checkedOn": "2026-10-29"
+      },
+      {
+        "fields": [
+          "application"
+        ],
+        "url": "https://d-prize.org/extension",
+        "note": "Extension requires signup.",
+        "checkedOn": "2026-10-29"
+      },
+      {
+        "url": "https://d-prize.org/",
+        "checkedOn": "2026-12-03",
+        "fields": [
+          "application",
+          "unknowns"
+        ],
+        "note": "Owner extension page offers December 6, 2026 to applicants who register for extra time. Main call says midnight PT; ambiguity remains, exact instant stays null."
+      },
+      {
+        "url": "https://d-prize.org/extension",
+        "checkedOn": "2026-12-03",
+        "fields": [
+          "application",
+          "unknowns"
+        ],
+        "note": "Owner extension page offers December 6, 2026 to applicants who register for extra time. Main call says midnight PT; ambiguity remains, exact instant stays null."
+      }
+    ],
+    "unknowns": [
+      "Fiscal sponsorship",
+      "Exact deadline instant"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://d-prize.org/",
+      "title": "D-Prize: Fall 2026 competition: freshness review",
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "url": "https://d-prize.org/extension",
+      "title": "D-Prize: Fall 2026 competition: freshness review",
+      "checkedOn": "2026-12-03"
+    }
+  ],
+  "beforeProgram": {
+    "id": "d-prize-2026",
+    "name": "D-Prize: Fall 2026 competition",
+    "instrument": "prize",
+    "focus": [
+      "Poverty reduction",
+      "Energy access",
+      "Education"
+    ],
+    "beneficiaries": [
+      "People facing extreme poverty"
+    ],
+    "geography": {
+      "workCountries": [],
+      "applicantCountries": [],
+      "scope": "Worldwide applicants; distribution in communities experiencing extreme poverty. Named countries are verified examples, not exhaustive eligibility lists.  Applicant scope: Worldwide individuals and new ventures, subject to age/stage rules. Work scope: Distribution of proven interventions in communities experiencing extreme poverty.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [
+        "Individuals",
+        "New organizations"
+      ],
+      "fiscalSponsorship": "unknown",
+      "requirements": [
+        "Applicants 18+; distribution of a proven listed intervention; full-time venture plan",
+        "Two-page concept plus resumes; English submission"
+      ],
+      "exclusions": [
+        "Generally ventures with over 18 months full-time operation or over USD 30,000 raised",
+        "New invention or research rather than distribution"
+      ]
+    },
+    "award": {
+      "currency": "USD",
+      "min": null,
+      "max": 20000,
+      "durationMonths": 3,
+      "basis": "current_offer",
+      "note": "Up to USD 20,000 for an initial pilot; a seed grant awarded through competition."
+    },
+    "application": {
+      "route": "open",
+      "url": "https://d-prize.org/",
+      "opensOn": "2026-09-14",
+      "closesOn": "2026-11-15",
+      "deadlineInstant": null,
+      "note": "Regular deadline November 15 at midnight PT. Extension to December 6 requires registration. Exact instant left null because midnight wording is ambiguous."
+    },
+    "costs": {
+      "supported": [],
+      "excluded": []
+    },
+    "evidence": [
+      {
+        "fields": [
+          "focus",
+          "beneficiaries",
+          "geography",
+          "applicants",
+          "application",
+          "award",
+          "costs"
+        ],
+        "url": "https://d-prize.org/",
+        "note": "Official program overview; supports stated terms only, with missing terms and source conflicts retained below. Supplementary evidence narrows particular fields.",
+        "checkedOn": "2026-10-29"
+      },
+      {
+        "fields": [
+          "applicants",
+          "geography",
+          "award"
+        ],
+        "url": "https://d-prize.org/faqs",
+        "note": "Venture-stage conditions and grant terms.",
+        "checkedOn": "2026-10-29"
+      },
+      {
+        "fields": [
+          "application"
+        ],
+        "url": "https://d-prize.org/extension",
+        "note": "Extension requires signup.",
+        "checkedOn": "2026-10-29"
+      }
+    ],
+    "unknowns": [
+      "Fiscal sponsorship",
+      "Exact deadline instant"
+    ]
+  },
+  "priorFundRecord": {
+    "id": "local-d-prize",
+    "name": "D-Prize",
+    "displayName": "D-Prize",
+    "program": "D-Prize: Fall 2026 competition",
+    "description": "Seed support to distribute proven poverty interventions through new ventures.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Poverty reduction",
+      "Energy access",
+      "Education"
+    ],
+    "regions": [],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://d-prize.org/",
+    "evidenceUrl": "https://d-prize.org/",
+    "additionalSources": [
+      "https://d-prize.org/faqs",
+      "https://d-prize.org/extension"
+    ],
+    "sourceUrl": "https://d-prize.org/",
+    "access": "open",
+    "accessDetail": "Regular deadline November 15 at midnight PT. Extension to December 6 requires registration. Exact instant left null because midnight wording is ambiguous.",
+    "amount": "Up to USD 20,000 for an initial pilot; a seed grant awarded through competition.",
+    "timing": "Regular deadline November 15 at midnight PT. Extension to December 6 requires registration. Exact instant left null because midnight wording is ambiguous.",
+    "deadlineDate": "2026-11-15",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-29",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "priority-2026-10-29",
+      "candidateId": "d-prize-2026",
+      "upstreamRecordId": null,
+      "aliases": ""
+    },
+    "enrichment": {
+      "sourceRecordId": "local-d-prize",
+      "researchedOn": "2026-10-29",
+      "name": "D-Prize",
+      "summary": "Seed support to distribute proven poverty interventions through new ventures.",
+      "themes": [
+        "Poverty reduction",
+        "Energy access",
+        "Education"
+      ],
+      "regions": [],
+      "programs": [
+        {
+          "id": "d-prize-2026",
+          "name": "D-Prize: Fall 2026 competition",
+          "instrument": "prize",
+          "focus": [
+            "Poverty reduction",
+            "Energy access",
+            "Education"
+          ],
+          "beneficiaries": [
+            "People facing extreme poverty"
+          ],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Worldwide applicants; distribution in communities experiencing extreme poverty. Named countries are verified examples, not exhaustive eligibility lists.  Applicant scope: Worldwide individuals and new ventures, subject to age/stage rules. Work scope: Distribution of proven interventions in communities experiencing extreme poverty.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Individuals",
+              "New organizations"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Applicants 18+; distribution of a proven listed intervention; full-time venture plan",
+              "Two-page concept plus resumes; English submission"
+            ],
+            "exclusions": [
+              "Generally ventures with over 18 months full-time operation or over USD 30,000 raised",
+              "New invention or research rather than distribution"
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": null,
+            "max": 20000,
+            "durationMonths": 3,
+            "basis": "current_offer",
+            "note": "Up to USD 20,000 for an initial pilot; a seed grant awarded through competition."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://d-prize.org/",
+            "opensOn": "2026-09-14",
+            "closesOn": "2026-11-15",
+            "deadlineInstant": null,
+            "note": "Regular deadline November 15 at midnight PT. Extension to December 6 requires registration. Exact instant left null because midnight wording is ambiguous."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "focus",
+                "beneficiaries",
+                "geography",
+                "applicants",
+                "application",
+                "award",
+                "costs"
+              ],
+              "url": "https://d-prize.org/",
+              "note": "Official program overview; supports stated terms only, with missing terms and source conflicts retained below. Supplementary evidence narrows particular fields.",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "fields": [
+                "applicants",
+                "geography",
+                "award"
+              ],
+              "url": "https://d-prize.org/faqs",
+              "note": "Venture-stage conditions and grant terms.",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "fields": [
+                "application"
+              ],
+              "url": "https://d-prize.org/extension",
+              "note": "Extension requires signup.",
+              "checkedOn": "2026-10-29"
+            }
+          ],
+          "unknowns": [
+            "Fiscal sponsorship",
+            "Exact deadline instant"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://d-prize.org/",
+          "title": "D-Prize — Fall 2026 competition",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://d-prize.org/faqs",
+          "title": "D-Prize FAQs",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://d-prize.org/extension",
+          "title": "Deadline extension",
+          "checkedOn": "2026-10-29"
+        }
+      ],
+      "researchNotes": "Official program terms checked October 29, 2026. Eligibility requires applicant-level review; closed and conditional future rounds remain labeled. Deadline timezone: Pacific Time; literal midnight wording. ",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Poverty reduction",
+        "Energy access",
+        "Education"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://d-prize.org/",
+          "note": "Official program focus.",
+          "checkedOn": "2026-10-29"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "d-prize-2026"
+  },
+  "retainedSources": [
+    {
+      "url": "https://d-prize.org/",
+      "title": "D-Prize — Fall 2026 competition",
+      "checkedOn": "2026-10-29"
+    },
+    {
+      "url": "https://d-prize.org/faqs",
+      "title": "D-Prize FAQs",
+      "checkedOn": "2026-10-29"
+    },
+    {
+      "url": "https://d-prize.org/extension",
+      "title": "Deadline extension",
+      "checkedOn": "2026-10-29"
+    },
+    {
+      "url": "https://d-prize.org/",
+      "title": "D-Prize: Fall 2026 competition: freshness review",
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "url": "https://d-prize.org/extension",
+      "title": "D-Prize: Fall 2026 competition: freshness review",
+      "checkedOn": "2026-12-03"
+    }
+  ],
+  "changedFields": [
+    "application",
+    "evidence"
+  ],
+  "changedPaths": [
+    "application.closesOn",
+    "application.note"
+  ],
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        3,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "before": {
+        "id": "d-prize-2026",
+        "name": "D-Prize: Fall 2026 competition",
+        "instrument": "prize",
+        "focus": [
+          "Poverty reduction",
+          "Energy access",
+          "Education"
+        ],
+        "beneficiaries": [
+          "People facing extreme poverty"
+        ],
+        "geography": {
+          "workCountries": [],
+          "applicantCountries": [],
+          "scope": "Worldwide applicants; distribution in communities experiencing extreme poverty. Named countries are verified examples, not exhaustive eligibility lists.  Applicant scope: Worldwide individuals and new ventures, subject to age/stage rules. Work scope: Distribution of proven interventions in communities experiencing extreme poverty.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [
+            "Individuals",
+            "New organizations"
+          ],
+          "fiscalSponsorship": "unknown",
+          "requirements": [
+            "Applicants 18+; distribution of a proven listed intervention; full-time venture plan",
+            "Two-page concept plus resumes; English submission"
+          ],
+          "exclusions": [
+            "Generally ventures with over 18 months full-time operation or over USD 30,000 raised",
+            "New invention or research rather than distribution"
+          ]
+        },
+        "award": {
+          "currency": "USD",
+          "min": null,
+          "max": 20000,
+          "durationMonths": 3,
+          "basis": "current_offer",
+          "note": "Up to USD 20,000 for an initial pilot; a seed grant awarded through competition."
+        },
+        "application": {
+          "route": "open",
+          "url": "https://d-prize.org/",
+          "opensOn": "2026-09-14",
+          "closesOn": "2026-11-15",
+          "deadlineInstant": null,
+          "note": "Regular deadline November 15 at midnight PT. Extension to December 6 requires registration. Exact instant left null because midnight wording is ambiguous."
+        },
+        "costs": {
+          "supported": [],
+          "excluded": []
+        },
+        "evidence": [
+          {
+            "fields": [
+              "focus",
+              "beneficiaries",
+              "geography",
+              "applicants",
+              "application",
+              "award",
+              "costs"
+            ],
+            "url": "https://d-prize.org/",
+            "note": "Official program overview; supports stated terms only, with missing terms and source conflicts retained below. Supplementary evidence narrows particular fields.",
+            "checkedOn": "2026-10-29"
+          },
+          {
+            "fields": [
+              "applicants",
+              "geography",
+              "award"
+            ],
+            "url": "https://d-prize.org/faqs",
+            "note": "Venture-stage conditions and grant terms.",
+            "checkedOn": "2026-10-29"
+          },
+          {
+            "fields": [
+              "application"
+            ],
+            "url": "https://d-prize.org/extension",
+            "note": "Extension requires signup.",
+            "checkedOn": "2026-10-29"
+          }
+        ],
+        "unknowns": [
+          "Fiscal sponsorship",
+          "Exact deadline instant"
+        ]
+      },
+      "after": {
+        "id": "d-prize-2026",
+        "name": "D-Prize: Fall 2026 competition",
+        "instrument": "prize",
+        "focus": [
+          "Poverty reduction",
+          "Energy access",
+          "Education"
+        ],
+        "beneficiaries": [
+          "People facing extreme poverty"
+        ],
+        "geography": {
+          "workCountries": [],
+          "applicantCountries": [],
+          "scope": "Worldwide applicants; distribution in communities experiencing extreme poverty. Named countries are verified examples, not exhaustive eligibility lists.  Applicant scope: Worldwide individuals and new ventures, subject to age/stage rules. Work scope: Distribution of proven interventions in communities experiencing extreme poverty.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [
+            "Individuals",
+            "New organizations"
+          ],
+          "fiscalSponsorship": "unknown",
+          "requirements": [
+            "Applicants 18+; distribution of a proven listed intervention; full-time venture plan",
+            "Two-page concept plus resumes; English submission"
+          ],
+          "exclusions": [
+            "Generally ventures with over 18 months full-time operation or over USD 30,000 raised",
+            "New invention or research rather than distribution"
+          ]
+        },
+        "award": {
+          "currency": "USD",
+          "min": null,
+          "max": 20000,
+          "durationMonths": 3,
+          "basis": "current_offer",
+          "note": "Up to USD 20,000 for an initial pilot; a seed grant awarded through competition."
+        },
+        "application": {
+          "route": "open",
+          "url": "https://d-prize.org/",
+          "opensOn": "2026-09-14",
+          "closesOn": "2026-12-06",
+          "deadlineInstant": null,
+          "note": "Owner extension page offers December 6, 2026 to applicants who register for extra time. Main call says midnight PT; ambiguity remains, exact instant stays null."
+        },
+        "costs": {
+          "supported": [],
+          "excluded": []
+        },
+        "evidence": [
+          {
+            "fields": [
+              "focus",
+              "beneficiaries",
+              "geography",
+              "applicants",
+              "application",
+              "award",
+              "costs"
+            ],
+            "url": "https://d-prize.org/",
+            "note": "Official program overview; supports stated terms only, with missing terms and source conflicts retained below. Supplementary evidence narrows particular fields.",
+            "checkedOn": "2026-10-29"
+          },
+          {
+            "fields": [
+              "applicants",
+              "geography",
+              "award"
+            ],
+            "url": "https://d-prize.org/faqs",
+            "note": "Venture-stage conditions and grant terms.",
+            "checkedOn": "2026-10-29"
+          },
+          {
+            "fields": [
+              "application"
+            ],
+            "url": "https://d-prize.org/extension",
+            "note": "Extension requires signup.",
+            "checkedOn": "2026-10-29"
+          },
+          {
+            "url": "https://d-prize.org/",
+            "checkedOn": "2026-12-03",
+            "fields": [
+              "application",
+              "unknowns"
+            ],
+            "note": "Owner extension page offers December 6, 2026 to applicants who register for extra time. Main call says midnight PT; ambiguity remains, exact instant stays null."
+          },
+          {
+            "url": "https://d-prize.org/extension",
+            "checkedOn": "2026-12-03",
+            "fields": [
+              "application",
+              "unknowns"
+            ],
+            "note": "Owner extension page offers December 6, 2026 to applicants who register for extra time. Main call says midnight PT; ambiguity remains, exact instant stays null."
+          }
+        ],
+        "unknowns": [
+          "Fiscal sponsorship",
+          "Exact deadline instant"
+        ]
+      }
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        3,
+        "enrichment",
+        "sources"
+      ],
+      "before": [
+        {
+          "url": "https://d-prize.org/",
+          "title": "D-Prize — Fall 2026 competition",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://d-prize.org/faqs",
+          "title": "D-Prize FAQs",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://d-prize.org/extension",
+          "title": "Deadline extension",
+          "checkedOn": "2026-10-29"
+        }
+      ],
+      "after": [
+        {
+          "url": "https://d-prize.org/",
+          "title": "D-Prize — Fall 2026 competition",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://d-prize.org/faqs",
+          "title": "D-Prize FAQs",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://d-prize.org/extension",
+          "title": "Deadline extension",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://d-prize.org/",
+          "title": "D-Prize: Fall 2026 competition: freshness review",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://d-prize.org/extension",
+          "title": "D-Prize: Fall 2026 competition: freshness review",
+          "checkedOn": "2026-12-03"
+        }
+      ]
+    }
+  ],
+  "beforeFileSha256": {
+    "research/supplemental-funders.json": "bc4d03cec022ea1b5345e0b2ad940c5de9faeb129b90b4d51f4c179da26d396e"
+  },
+  "resultFundRecord": {
+    "id": "local-d-prize",
+    "name": "D-Prize",
+    "displayName": "D-Prize",
+    "program": "D-Prize: Fall 2026 competition",
+    "description": "Seed support to distribute proven poverty interventions through new ventures.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Poverty reduction",
+      "Energy access",
+      "Education"
+    ],
+    "regions": [],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://d-prize.org/",
+    "evidenceUrl": "https://d-prize.org/",
+    "additionalSources": [
+      "https://d-prize.org/faqs",
+      "https://d-prize.org/extension",
+      "https://d-prize.org/",
+      "https://d-prize.org/extension"
+    ],
+    "sourceUrl": "https://d-prize.org/",
+    "access": "open",
+    "accessDetail": "Owner extension page offers December 6, 2026 to applicants who register for extra time. Main call says midnight PT; ambiguity remains, exact instant stays null.",
+    "amount": "Up to USD 20,000 for an initial pilot; a seed grant awarded through competition.",
+    "timing": "Owner extension page offers December 6, 2026 to applicants who register for extra time. Main call says midnight PT; ambiguity remains, exact instant stays null.",
+    "deadlineDate": "2026-12-06",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-29",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "priority-2026-10-29",
+      "candidateId": "d-prize-2026",
+      "upstreamRecordId": null,
+      "aliases": ""
+    },
+    "enrichment": {
+      "sourceRecordId": "local-d-prize",
+      "researchedOn": "2026-10-29",
+      "name": "D-Prize",
+      "summary": "Seed support to distribute proven poverty interventions through new ventures.",
+      "themes": [
+        "Poverty reduction",
+        "Energy access",
+        "Education"
+      ],
+      "regions": [],
+      "programs": [
+        {
+          "id": "d-prize-2026",
+          "name": "D-Prize: Fall 2026 competition",
+          "instrument": "prize",
+          "focus": [
+            "Poverty reduction",
+            "Energy access",
+            "Education"
+          ],
+          "beneficiaries": [
+            "People facing extreme poverty"
+          ],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Worldwide applicants; distribution in communities experiencing extreme poverty. Named countries are verified examples, not exhaustive eligibility lists.  Applicant scope: Worldwide individuals and new ventures, subject to age/stage rules. Work scope: Distribution of proven interventions in communities experiencing extreme poverty.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Individuals",
+              "New organizations"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Applicants 18+; distribution of a proven listed intervention; full-time venture plan",
+              "Two-page concept plus resumes; English submission"
+            ],
+            "exclusions": [
+              "Generally ventures with over 18 months full-time operation or over USD 30,000 raised",
+              "New invention or research rather than distribution"
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": null,
+            "max": 20000,
+            "durationMonths": 3,
+            "basis": "current_offer",
+            "note": "Up to USD 20,000 for an initial pilot; a seed grant awarded through competition."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://d-prize.org/",
+            "opensOn": "2026-09-14",
+            "closesOn": "2026-12-06",
+            "deadlineInstant": null,
+            "note": "Owner extension page offers December 6, 2026 to applicants who register for extra time. Main call says midnight PT; ambiguity remains, exact instant stays null."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "focus",
+                "beneficiaries",
+                "geography",
+                "applicants",
+                "application",
+                "award",
+                "costs"
+              ],
+              "url": "https://d-prize.org/",
+              "note": "Official program overview; supports stated terms only, with missing terms and source conflicts retained below. Supplementary evidence narrows particular fields.",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "fields": [
+                "applicants",
+                "geography",
+                "award"
+              ],
+              "url": "https://d-prize.org/faqs",
+              "note": "Venture-stage conditions and grant terms.",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "fields": [
+                "application"
+              ],
+              "url": "https://d-prize.org/extension",
+              "note": "Extension requires signup.",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "url": "https://d-prize.org/",
+              "checkedOn": "2026-12-03",
+              "fields": [
+                "application",
+                "unknowns"
+              ],
+              "note": "Owner extension page offers December 6, 2026 to applicants who register for extra time. Main call says midnight PT; ambiguity remains, exact instant stays null."
+            },
+            {
+              "url": "https://d-prize.org/extension",
+              "checkedOn": "2026-12-03",
+              "fields": [
+                "application",
+                "unknowns"
+              ],
+              "note": "Owner extension page offers December 6, 2026 to applicants who register for extra time. Main call says midnight PT; ambiguity remains, exact instant stays null."
+            }
+          ],
+          "unknowns": [
+            "Fiscal sponsorship",
+            "Exact deadline instant"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://d-prize.org/",
+          "title": "D-Prize — Fall 2026 competition",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://d-prize.org/faqs",
+          "title": "D-Prize FAQs",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://d-prize.org/extension",
+          "title": "Deadline extension",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://d-prize.org/",
+          "title": "D-Prize: Fall 2026 competition: freshness review",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://d-prize.org/extension",
+          "title": "D-Prize: Fall 2026 competition: freshness review",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "researchNotes": "Official program terms checked October 29, 2026. Eligibility requires applicant-level review; closed and conditional future rounds remain labeled. Deadline timezone: Pacific Time; literal midnight wording. ",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Poverty reduction",
+        "Energy access",
+        "Education"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://d-prize.org/",
+          "note": "Official program focus.",
+          "checkedOn": "2026-10-29"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "d-prize-2026"
+  }
+}

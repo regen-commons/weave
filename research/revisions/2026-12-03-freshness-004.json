@@ -1,0 +1,842 @@
+{
+  "version": 1,
+  "id": "2026-12-03-freshness-004",
+  "fundId": "recdpTXcAQrgnbljB",
+  "programId": "obsaa-fund-round-1-2026",
+  "expectedFundSha256": "fed0f5562051b13893257feac1c81d5cdd803835d3ad18e4362714e99919cd4c",
+  "reviewedOn": "2026-12-03",
+  "reason": "Official linked OBSAA Round 01 form says it is no longer accepting responses.",
+  "afterProgram": {
+    "id": "obsaa-fund-round-1-2026",
+    "name": "OBSAA Fund: Round 1, 2026",
+    "instrument": "grant",
+    "focus": [
+      "LGBTIQ+ rights",
+      "sex-worker rights",
+      "movement resilience",
+      "economic resilience",
+      "narrative power"
+    ],
+    "beneficiaries": [],
+    "geography": {
+      "workCountries": [],
+      "applicantCountries": [],
+      "scope": "Burundi, DRC, Ethiopia, Kenya, Rwanda, Tanzania and Uganda; the call invites applicants who do not clearly fit to explain their case.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [
+        "nonprofit",
+        "informal",
+        "university"
+      ],
+      "fiscalSponsorship": "accepted",
+      "requirements": [
+        "Community-rooted movement organizations; call and FAQ differ between led by and working directly with/for the communities, requiring review.",
+        "Informal groups may use a fiscal host; registered organizations with suitable systems may apply without one.",
+        "Tier 1 generally suits 1–3 years of organizing; Tier 2 generally at least 3 years and USD 200,000 managed over the last three fiscal years; Tier 3 roughly 5+ years and USD 500,000 over two years."
+      ],
+      "exclusions": []
+    },
+    "award": {
+      "currency": "USD",
+      "min": null,
+      "max": null,
+      "durationMonths": null,
+      "basis": "historical",
+      "note": "USD 30,000 per year for three years; USD 50,000 or USD 80,000 per year for five years. Renewal depends on successful implementation and available funds; no guaranteed total is inferred."
+    },
+    "application": {
+      "route": "closed",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScp-VlwI0rIcuLFKpfcNUVSgrAexGv_DjbkrP8ljXyBbeyPpg/viewform?usp=publish-editor",
+      "opensOn": "2026-09-23",
+      "closesOn": "2026-10-23",
+      "deadlineInstant": "2026-10-23T20:59:00Z",
+      "note": "Official linked OBSAA Round 01 form says it is no longer accepting responses."
+    },
+    "costs": {
+      "supported": [
+        "flexible core support",
+        "capacity and institutional strengthening"
+      ],
+      "excluded": []
+    },
+    "evidence": [
+      {
+        "fields": [
+          "programs.0.focus",
+          "programs.0.beneficiaries",
+          "programs.0.geography",
+          "programs.0.applicants",
+          "programs.0.award",
+          "programs.0.application",
+          "programs.0.costs"
+        ],
+        "url": "https://drive.google.com/file/d/1Zix33lTuHb-USNh8qqdXEu3_n5YMmk5W/view",
+        "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+        "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLScp-VlwI0rIcuLFKpfcNUVSgrAexGv_DjbkrP8ljXyBbeyPpg/viewform?usp=publish-editor",
+        "checkedOn": "2026-12-03",
+        "fields": [
+          "application",
+          "unknowns",
+          "award.basis"
+        ],
+        "note": "Official linked OBSAA Round 01 form says it is no longer accepting responses."
+      }
+    ],
+    "unknowns": [
+      "Review tier choice, leadership wording and exception requests with UHAI.",
+      "Annual renewals make an unconditional total award unknown.",
+      "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScp-VlwI0rIcuLFKpfcNUVSgrAexGv_DjbkrP8ljXyBbeyPpg/viewform?usp=publish-editor",
+      "title": "OBSAA Fund: Round 1, 2026: freshness review",
+      "checkedOn": "2026-12-03"
+    }
+  ],
+  "screening": {
+    "conditions": [],
+    "rules": []
+  },
+  "beforeProgram": {
+    "id": "obsaa-fund-round-1-2026",
+    "name": "OBSAA Fund: Round 1, 2026",
+    "instrument": "grant",
+    "focus": [
+      "LGBTIQ+ rights",
+      "sex-worker rights",
+      "movement resilience",
+      "economic resilience",
+      "narrative power"
+    ],
+    "beneficiaries": [],
+    "geography": {
+      "workCountries": [],
+      "applicantCountries": [],
+      "scope": "Burundi, DRC, Ethiopia, Kenya, Rwanda, Tanzania and Uganda; the call invites applicants who do not clearly fit to explain their case.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [
+        "nonprofit",
+        "informal",
+        "university"
+      ],
+      "fiscalSponsorship": "accepted",
+      "requirements": [
+        "Community-rooted movement organizations; call and FAQ differ between led by and working directly with/for the communities, requiring review.",
+        "Informal groups may use a fiscal host; registered organizations with suitable systems may apply without one.",
+        "Tier 1 generally suits 1–3 years of organizing; Tier 2 generally at least 3 years and USD 200,000 managed over the last three fiscal years; Tier 3 roughly 5+ years and USD 500,000 over two years."
+      ],
+      "exclusions": []
+    },
+    "award": {
+      "currency": "USD",
+      "min": null,
+      "max": null,
+      "durationMonths": null,
+      "basis": "current_offer",
+      "note": "USD 30,000 per year for three years; USD 50,000 or USD 80,000 per year for five years. Renewal depends on successful implementation and available funds; no guaranteed total is inferred."
+    },
+    "application": {
+      "route": "open",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScp-VlwI0rIcuLFKpfcNUVSgrAexGv_DjbkrP8ljXyBbeyPpg/viewform?usp=publish-editor",
+      "opensOn": "2026-09-23",
+      "closesOn": "2026-10-23",
+      "deadlineInstant": "2026-10-23T20:59:00Z",
+      "note": "Closes at 23:59 EAT on 23 October. Recommendation letters may follow by 28 October; that is not the application deadline."
+    },
+    "costs": {
+      "supported": [
+        "flexible core support",
+        "capacity and institutional strengthening"
+      ],
+      "excluded": []
+    },
+    "evidence": [
+      {
+        "fields": [
+          "programs.0.focus",
+          "programs.0.beneficiaries",
+          "programs.0.geography",
+          "programs.0.applicants",
+          "programs.0.award",
+          "programs.0.application",
+          "programs.0.costs"
+        ],
+        "url": "https://drive.google.com/file/d/1Zix33lTuHb-USNh8qqdXEu3_n5YMmk5W/view",
+        "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+        "checkedOn": "2026-10-15"
+      }
+    ],
+    "unknowns": [
+      "Review tier choice, leadership wording and exception requests with UHAI.",
+      "Annual renewals make an unconditional total award unknown."
+    ]
+  },
+  "priorFundRecord": {
+    "id": "recdpTXcAQrgnbljB",
+    "name": "UHAI – East African Sexual Health and Rights Initiative (EASHRI)",
+    "displayName": "UHAI – East African Sexual Health and Rights Initiative (EASHRI)",
+    "program": "OBSAA Fund: Round 1, 2026",
+    "description": "An activist fund supporting sexual and gender minorities and sex workers through peer-led grants and capacity support in East Africa and Pan-African work.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Gender & racial equity",
+      "Health & wellbeing",
+      "Peace & safety"
+    ],
+    "regions": [
+      "Africa"
+    ],
+    "approaches": [
+      "Participatory",
+      "Grassroots organizing",
+      "Movements",
+      "Inclusion"
+    ],
+    "grantBands": [
+      "Medium"
+    ],
+    "website": "http://uhai-eashri.org",
+    "evidenceUrl": "https://drive.google.com/file/d/1Zix33lTuHb-USNh8qqdXEu3_n5YMmk5W/view",
+    "additionalSources": [
+      "https://uhai-eashri.org/mt-content/uploads/2023/01/jan-2023-uhai-eashri-vacancy-programme-assistant-grants-administration.pdf",
+      "https://ke.linkedin.com/company/uhai-eashri"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "open",
+    "accessDetail": "Closes at 23:59 EAT on 23 October. Recommendation letters may follow by 28 October; that is not the application deadline.",
+    "amount": "USD 30,000 per year for three years; USD 50,000 or USD 80,000 per year for five years. Renewal depends on successful implementation and available funds; no guaranteed total is inferred.",
+    "timing": "Closes at 23:59 EAT on 23 October. Recommendation letters may follow by 28 October; that is not the application deadline.",
+    "deadlineDate": "2026-10-23",
+    "deadlineInstant": "2026-10-23T20:59:00Z",
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [],
+    "fieldsFilled": 10,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "recdpTXcAQrgnbljB",
+      "researchedOn": "2026-10-15",
+      "name": "UHAI – East African Sexual Health and Rights Initiative (EASHRI)",
+      "summary": "An activist fund supporting sexual and gender minorities and sex workers through peer-led grants and capacity support in East Africa and Pan-African work.",
+      "themes": [],
+      "regions": [],
+      "focus": [
+        "sexual and gender minority rights",
+        "sex worker rights",
+        "activist capacity"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "obsaa-fund-round-1-2026",
+          "name": "OBSAA Fund: Round 1, 2026",
+          "instrument": "grant",
+          "focus": [
+            "LGBTIQ+ rights",
+            "sex-worker rights",
+            "movement resilience",
+            "economic resilience",
+            "narrative power"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Burundi, DRC, Ethiopia, Kenya, Rwanda, Tanzania and Uganda; the call invites applicants who do not clearly fit to explain their case.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "nonprofit",
+              "informal",
+              "university"
+            ],
+            "fiscalSponsorship": "accepted",
+            "requirements": [
+              "Community-rooted movement organizations; call and FAQ differ between led by and working directly with/for the communities, requiring review.",
+              "Informal groups may use a fiscal host; registered organizations with suitable systems may apply without one.",
+              "Tier 1 generally suits 1–3 years of organizing; Tier 2 generally at least 3 years and USD 200,000 managed over the last three fiscal years; Tier 3 roughly 5+ years and USD 500,000 over two years."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "USD",
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "USD 30,000 per year for three years; USD 50,000 or USD 80,000 per year for five years. Renewal depends on successful implementation and available funds; no guaranteed total is inferred."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLScp-VlwI0rIcuLFKpfcNUVSgrAexGv_DjbkrP8ljXyBbeyPpg/viewform?usp=publish-editor",
+            "opensOn": "2026-09-23",
+            "closesOn": "2026-10-23",
+            "deadlineInstant": "2026-10-23T20:59:00Z",
+            "note": "Closes at 23:59 EAT on 23 October. Recommendation letters may follow by 28 October; that is not the application deadline."
+          },
+          "costs": {
+            "supported": [
+              "flexible core support",
+              "capacity and institutional strengthening"
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.focus",
+                "programs.0.beneficiaries",
+                "programs.0.geography",
+                "programs.0.applicants",
+                "programs.0.award",
+                "programs.0.application",
+                "programs.0.costs"
+              ],
+              "url": "https://drive.google.com/file/d/1Zix33lTuHb-USNh8qqdXEu3_n5YMmk5W/view",
+              "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "Review tier choice, leadership wording and exception requests with UHAI.",
+            "Annual renewals make an unconditional total award unknown."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://drive.google.com/file/d/1Zix33lTuHb-USNh8qqdXEu3_n5YMmk5W/view",
+          "title": "OBSAA Fund — Round 1, 2026 — official policy",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://uhai-eashri.org/mt-content/uploads/2023/01/jan-2023-uhai-eashri-vacancy-programme-assistant-grants-administration.pdf",
+          "title": "UHAI-EASHRI — own January 2023 organizational vacancy document",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://ke.linkedin.com/company/uhai-eashri",
+          "title": "UHAI official account — call and linked pack",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus"
+          ],
+          "url": "https://uhai-eashri.org/mt-content/uploads/2023/01/jan-2023-uhai-eashri-vacancy-programme-assistant-grants-administration.pdf",
+          "note": "An activist fund supporting sexual and gender minorities and sex workers through peer-led grants and capacity support in East Africa and Pan-African work.",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "Resolved the official LinkedIn call-pack link through its public Drive folder and read the English CFP, review process and FAQ PDF. Captured live dates, fiscal hosting and annual tiers without multiplication into totals. Broad exception language and differing leadership wording preclude hard geographic/leadership screens."
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "obsaa-fund-round-1-2026",
+    "followUp": {
+      "checkedOn": "2026-10-15",
+      "sourceRecordId": "recdpTXcAQrgnbljB",
+      "previousStatus": "source_reviewed",
+      "outcome": "program_terms_added",
+      "sources": [
+        {
+          "url": "https://drive.google.com/file/d/1Zix33lTuHb-USNh8qqdXEu3_n5YMmk5W/view",
+          "title": "UHAI — OBSAA Round 1 English call pack and FAQs",
+          "outcome": "policy"
+        },
+        {
+          "url": "https://ke.linkedin.com/company/uhai-eashri",
+          "title": "UHAI official account — call and linked pack",
+          "outcome": "policy"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1Zix33lTuHb-USNh8qqdXEu3_n5YMmk5W/view",
+          "title": "OBSAA Fund — Round 1, 2026",
+          "outcome": "policy"
+        }
+      ],
+      "notes": "Resolved the official LinkedIn call-pack link through its public Drive folder and read the English CFP, review process and FAQ PDF. Captured live dates, fiscal hosting and annual tiers without multiplication into totals. Broad exception language and differing leadership wording preclude hard geographic/leadership screens.",
+      "remainingGaps": [
+        "award"
+      ]
+    }
+  },
+  "retainedSources": [
+    {
+      "url": "https://drive.google.com/file/d/1Zix33lTuHb-USNh8qqdXEu3_n5YMmk5W/view",
+      "title": "OBSAA Fund — Round 1, 2026 — official policy",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://uhai-eashri.org/mt-content/uploads/2023/01/jan-2023-uhai-eashri-vacancy-programme-assistant-grants-administration.pdf",
+      "title": "UHAI-EASHRI — own January 2023 organizational vacancy document",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://ke.linkedin.com/company/uhai-eashri",
+      "title": "UHAI official account — call and linked pack",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScp-VlwI0rIcuLFKpfcNUVSgrAexGv_DjbkrP8ljXyBbeyPpg/viewform?usp=publish-editor",
+      "title": "OBSAA Fund: Round 1, 2026: freshness review",
+      "checkedOn": "2026-12-03"
+    }
+  ],
+  "changedFields": [
+    "award",
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.note",
+    "application.route",
+    "award.basis",
+    "unknowns"
+  ],
+  "edits": [
+    {
+      "path": "research/expanded-2.json",
+      "keys": [
+        169,
+        "programs",
+        0
+      ],
+      "before": {
+        "id": "obsaa-fund-round-1-2026",
+        "name": "OBSAA Fund: Round 1, 2026",
+        "instrument": "grant",
+        "focus": [
+          "LGBTIQ+ rights",
+          "sex-worker rights",
+          "movement resilience",
+          "economic resilience",
+          "narrative power"
+        ],
+        "beneficiaries": [],
+        "geography": {
+          "workCountries": [],
+          "applicantCountries": [],
+          "scope": "Burundi, DRC, Ethiopia, Kenya, Rwanda, Tanzania and Uganda; the call invites applicants who do not clearly fit to explain their case.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [
+            "nonprofit",
+            "informal",
+            "university"
+          ],
+          "fiscalSponsorship": "accepted",
+          "requirements": [
+            "Community-rooted movement organizations; call and FAQ differ between led by and working directly with/for the communities, requiring review.",
+            "Informal groups may use a fiscal host; registered organizations with suitable systems may apply without one.",
+            "Tier 1 generally suits 1–3 years of organizing; Tier 2 generally at least 3 years and USD 200,000 managed over the last three fiscal years; Tier 3 roughly 5+ years and USD 500,000 over two years."
+          ],
+          "exclusions": []
+        },
+        "award": {
+          "currency": "USD",
+          "min": null,
+          "max": null,
+          "durationMonths": null,
+          "basis": "current_offer",
+          "note": "USD 30,000 per year for three years; USD 50,000 or USD 80,000 per year for five years. Renewal depends on successful implementation and available funds; no guaranteed total is inferred."
+        },
+        "application": {
+          "route": "open",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLScp-VlwI0rIcuLFKpfcNUVSgrAexGv_DjbkrP8ljXyBbeyPpg/viewform?usp=publish-editor",
+          "opensOn": "2026-09-23",
+          "closesOn": "2026-10-23",
+          "deadlineInstant": "2026-10-23T20:59:00Z",
+          "note": "Closes at 23:59 EAT on 23 October. Recommendation letters may follow by 28 October; that is not the application deadline."
+        },
+        "costs": {
+          "supported": [
+            "flexible core support",
+            "capacity and institutional strengthening"
+          ],
+          "excluded": []
+        },
+        "evidence": [
+          {
+            "fields": [
+              "programs.0.focus",
+              "programs.0.beneficiaries",
+              "programs.0.geography",
+              "programs.0.applicants",
+              "programs.0.award",
+              "programs.0.application",
+              "programs.0.costs"
+            ],
+            "url": "https://drive.google.com/file/d/1Zix33lTuHb-USNh8qqdXEu3_n5YMmk5W/view",
+            "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+            "checkedOn": "2026-10-15"
+          }
+        ],
+        "unknowns": [
+          "Review tier choice, leadership wording and exception requests with UHAI.",
+          "Annual renewals make an unconditional total award unknown."
+        ]
+      },
+      "after": {
+        "id": "obsaa-fund-round-1-2026",
+        "name": "OBSAA Fund: Round 1, 2026",
+        "instrument": "grant",
+        "focus": [
+          "LGBTIQ+ rights",
+          "sex-worker rights",
+          "movement resilience",
+          "economic resilience",
+          "narrative power"
+        ],
+        "beneficiaries": [],
+        "geography": {
+          "workCountries": [],
+          "applicantCountries": [],
+          "scope": "Burundi, DRC, Ethiopia, Kenya, Rwanda, Tanzania and Uganda; the call invites applicants who do not clearly fit to explain their case.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [
+            "nonprofit",
+            "informal",
+            "university"
+          ],
+          "fiscalSponsorship": "accepted",
+          "requirements": [
+            "Community-rooted movement organizations; call and FAQ differ between led by and working directly with/for the communities, requiring review.",
+            "Informal groups may use a fiscal host; registered organizations with suitable systems may apply without one.",
+            "Tier 1 generally suits 1–3 years of organizing; Tier 2 generally at least 3 years and USD 200,000 managed over the last three fiscal years; Tier 3 roughly 5+ years and USD 500,000 over two years."
+          ],
+          "exclusions": []
+        },
+        "award": {
+          "currency": "USD",
+          "min": null,
+          "max": null,
+          "durationMonths": null,
+          "basis": "historical",
+          "note": "USD 30,000 per year for three years; USD 50,000 or USD 80,000 per year for five years. Renewal depends on successful implementation and available funds; no guaranteed total is inferred."
+        },
+        "application": {
+          "route": "closed",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLScp-VlwI0rIcuLFKpfcNUVSgrAexGv_DjbkrP8ljXyBbeyPpg/viewform?usp=publish-editor",
+          "opensOn": "2026-09-23",
+          "closesOn": "2026-10-23",
+          "deadlineInstant": "2026-10-23T20:59:00Z",
+          "note": "Official linked OBSAA Round 01 form says it is no longer accepting responses."
+        },
+        "costs": {
+          "supported": [
+            "flexible core support",
+            "capacity and institutional strengthening"
+          ],
+          "excluded": []
+        },
+        "evidence": [
+          {
+            "fields": [
+              "programs.0.focus",
+              "programs.0.beneficiaries",
+              "programs.0.geography",
+              "programs.0.applicants",
+              "programs.0.award",
+              "programs.0.application",
+              "programs.0.costs"
+            ],
+            "url": "https://drive.google.com/file/d/1Zix33lTuHb-USNh8qqdXEu3_n5YMmk5W/view",
+            "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+            "checkedOn": "2026-10-15"
+          },
+          {
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLScp-VlwI0rIcuLFKpfcNUVSgrAexGv_DjbkrP8ljXyBbeyPpg/viewform?usp=publish-editor",
+            "checkedOn": "2026-12-03",
+            "fields": [
+              "application",
+              "unknowns",
+              "award.basis"
+            ],
+            "note": "Official linked OBSAA Round 01 form says it is no longer accepting responses."
+          }
+        ],
+        "unknowns": [
+          "Review tier choice, leadership wording and exception requests with UHAI.",
+          "Annual renewals make an unconditional total award unknown.",
+          "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+        ]
+      }
+    },
+    {
+      "path": "research/expanded-2.json",
+      "keys": [
+        169,
+        "sources"
+      ],
+      "before": [
+        {
+          "url": "https://drive.google.com/file/d/1Zix33lTuHb-USNh8qqdXEu3_n5YMmk5W/view",
+          "title": "OBSAA Fund — Round 1, 2026 — official policy",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://uhai-eashri.org/mt-content/uploads/2023/01/jan-2023-uhai-eashri-vacancy-programme-assistant-grants-administration.pdf",
+          "title": "UHAI-EASHRI — own January 2023 organizational vacancy document",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://ke.linkedin.com/company/uhai-eashri",
+          "title": "UHAI official account — call and linked pack",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "after": [
+        {
+          "url": "https://drive.google.com/file/d/1Zix33lTuHb-USNh8qqdXEu3_n5YMmk5W/view",
+          "title": "OBSAA Fund — Round 1, 2026 — official policy",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://uhai-eashri.org/mt-content/uploads/2023/01/jan-2023-uhai-eashri-vacancy-programme-assistant-grants-administration.pdf",
+          "title": "UHAI-EASHRI — own January 2023 organizational vacancy document",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://ke.linkedin.com/company/uhai-eashri",
+          "title": "UHAI official account — call and linked pack",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLScp-VlwI0rIcuLFKpfcNUVSgrAexGv_DjbkrP8ljXyBbeyPpg/viewform?usp=publish-editor",
+          "title": "OBSAA Fund: Round 1, 2026: freshness review",
+          "checkedOn": "2026-12-03"
+        }
+      ]
+    }
+  ],
+  "beforeFileSha256": {
+    "research/expanded-2.json": "87766dd1c3e72ef970e360ca969e930f41c6a9536ec98ec36a5f9c7add281724"
+  },
+  "resultFundRecord": {
+    "id": "recdpTXcAQrgnbljB",
+    "name": "UHAI – East African Sexual Health and Rights Initiative (EASHRI)",
+    "displayName": "UHAI – East African Sexual Health and Rights Initiative (EASHRI)",
+    "program": "OBSAA Fund: Round 1, 2026",
+    "description": "An activist fund supporting sexual and gender minorities and sex workers through peer-led grants and capacity support in East Africa and Pan-African work.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Gender & racial equity",
+      "Health & wellbeing",
+      "Peace & safety"
+    ],
+    "regions": [
+      "Africa"
+    ],
+    "approaches": [
+      "Participatory",
+      "Grassroots organizing",
+      "Movements",
+      "Inclusion"
+    ],
+    "grantBands": [
+      "Medium"
+    ],
+    "website": "http://uhai-eashri.org",
+    "evidenceUrl": "https://drive.google.com/file/d/1Zix33lTuHb-USNh8qqdXEu3_n5YMmk5W/view",
+    "additionalSources": [
+      "https://uhai-eashri.org/mt-content/uploads/2023/01/jan-2023-uhai-eashri-vacancy-programme-assistant-grants-administration.pdf",
+      "https://ke.linkedin.com/company/uhai-eashri",
+      "https://docs.google.com/forms/d/e/1FAIpQLScp-VlwI0rIcuLFKpfcNUVSgrAexGv_DjbkrP8ljXyBbeyPpg/viewform?usp=publish-editor"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "closed",
+    "accessDetail": "Official linked OBSAA Round 01 form says it is no longer accepting responses.",
+    "amount": "USD 30,000 per year for three years; USD 50,000 or USD 80,000 per year for five years. Renewal depends on successful implementation and available funds; no guaranteed total is inferred.",
+    "timing": "Official linked OBSAA Round 01 form says it is no longer accepting responses.",
+    "deadlineDate": "2026-10-23",
+    "deadlineInstant": "2026-10-23T20:59:00Z",
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [],
+    "fieldsFilled": 10,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "recdpTXcAQrgnbljB",
+      "researchedOn": "2026-10-15",
+      "name": "UHAI – East African Sexual Health and Rights Initiative (EASHRI)",
+      "summary": "An activist fund supporting sexual and gender minorities and sex workers through peer-led grants and capacity support in East Africa and Pan-African work.",
+      "themes": [],
+      "regions": [],
+      "focus": [
+        "sexual and gender minority rights",
+        "sex worker rights",
+        "activist capacity"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "obsaa-fund-round-1-2026",
+          "name": "OBSAA Fund: Round 1, 2026",
+          "instrument": "grant",
+          "focus": [
+            "LGBTIQ+ rights",
+            "sex-worker rights",
+            "movement resilience",
+            "economic resilience",
+            "narrative power"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Burundi, DRC, Ethiopia, Kenya, Rwanda, Tanzania and Uganda; the call invites applicants who do not clearly fit to explain their case.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "nonprofit",
+              "informal",
+              "university"
+            ],
+            "fiscalSponsorship": "accepted",
+            "requirements": [
+              "Community-rooted movement organizations; call and FAQ differ between led by and working directly with/for the communities, requiring review.",
+              "Informal groups may use a fiscal host; registered organizations with suitable systems may apply without one.",
+              "Tier 1 generally suits 1–3 years of organizing; Tier 2 generally at least 3 years and USD 200,000 managed over the last three fiscal years; Tier 3 roughly 5+ years and USD 500,000 over two years."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "USD",
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "historical",
+            "note": "USD 30,000 per year for three years; USD 50,000 or USD 80,000 per year for five years. Renewal depends on successful implementation and available funds; no guaranteed total is inferred."
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLScp-VlwI0rIcuLFKpfcNUVSgrAexGv_DjbkrP8ljXyBbeyPpg/viewform?usp=publish-editor",
+            "opensOn": "2026-09-23",
+            "closesOn": "2026-10-23",
+            "deadlineInstant": "2026-10-23T20:59:00Z",
+            "note": "Official linked OBSAA Round 01 form says it is no longer accepting responses."
+          },
+          "costs": {
+            "supported": [
+              "flexible core support",
+              "capacity and institutional strengthening"
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.focus",
+                "programs.0.beneficiaries",
+                "programs.0.geography",
+                "programs.0.applicants",
+                "programs.0.award",
+                "programs.0.application",
+                "programs.0.costs"
+              ],
+              "url": "https://drive.google.com/file/d/1Zix33lTuHb-USNh8qqdXEu3_n5YMmk5W/view",
+              "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLScp-VlwI0rIcuLFKpfcNUVSgrAexGv_DjbkrP8ljXyBbeyPpg/viewform?usp=publish-editor",
+              "checkedOn": "2026-12-03",
+              "fields": [
+                "application",
+                "unknowns",
+                "award.basis"
+              ],
+              "note": "Official linked OBSAA Round 01 form says it is no longer accepting responses."
+            }
+          ],
+          "unknowns": [
+            "Review tier choice, leadership wording and exception requests with UHAI.",
+            "Annual renewals make an unconditional total award unknown.",
+            "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://drive.google.com/file/d/1Zix33lTuHb-USNh8qqdXEu3_n5YMmk5W/view",
+          "title": "OBSAA Fund — Round 1, 2026 — official policy",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://uhai-eashri.org/mt-content/uploads/2023/01/jan-2023-uhai-eashri-vacancy-programme-assistant-grants-administration.pdf",
+          "title": "UHAI-EASHRI — own January 2023 organizational vacancy document",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://ke.linkedin.com/company/uhai-eashri",
+          "title": "UHAI official account — call and linked pack",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLScp-VlwI0rIcuLFKpfcNUVSgrAexGv_DjbkrP8ljXyBbeyPpg/viewform?usp=publish-editor",
+          "title": "OBSAA Fund: Round 1, 2026: freshness review",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus"
+          ],
+          "url": "https://uhai-eashri.org/mt-content/uploads/2023/01/jan-2023-uhai-eashri-vacancy-programme-assistant-grants-administration.pdf",
+          "note": "An activist fund supporting sexual and gender minorities and sex workers through peer-led grants and capacity support in East Africa and Pan-African work.",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "Resolved the official LinkedIn call-pack link through its public Drive folder and read the English CFP, review process and FAQ PDF. Captured live dates, fiscal hosting and annual tiers without multiplication into totals. Broad exception language and differing leadership wording preclude hard geographic/leadership screens."
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "obsaa-fund-round-1-2026",
+    "followUp": {
+      "checkedOn": "2026-10-15",
+      "sourceRecordId": "recdpTXcAQrgnbljB",
+      "previousStatus": "source_reviewed",
+      "outcome": "program_terms_added",
+      "sources": [
+        {
+          "url": "https://drive.google.com/file/d/1Zix33lTuHb-USNh8qqdXEu3_n5YMmk5W/view",
+          "title": "UHAI — OBSAA Round 1 English call pack and FAQs",
+          "outcome": "policy"
+        },
+        {
+          "url": "https://ke.linkedin.com/company/uhai-eashri",
+          "title": "UHAI official account — call and linked pack",
+          "outcome": "policy"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1Zix33lTuHb-USNh8qqdXEu3_n5YMmk5W/view",
+          "title": "OBSAA Fund — Round 1, 2026",
+          "outcome": "policy"
+        }
+      ],
+      "notes": "Resolved the official LinkedIn call-pack link through its public Drive folder and read the English CFP, review process and FAQ PDF. Captured live dates, fiscal hosting and annual tiers without multiplication into totals. Broad exception language and differing leadership wording preclude hard geographic/leadership screens.",
+      "remainingGaps": [
+        "award"
+      ]
+    }
+  }
+}

@@ -287,18 +287,6 @@
       "checkedOn": "2026-10-15"
     },
     {
-      "fundId": "rec5ss8O441Ps5AbK",
-      "programId": "boundless-san-francisco2026",
-      "field": "applicantType",
-      "operator": "exclude",
-      "values": [
-        "individual"
-      ],
-      "reason": "Boundless rules exclude individuals as Lead Organisation; individuals may instead participate as subgrantees or contractors. Other conditions still require confirmation.",
-      "sourceUrl": "https://boundless-sf.leverforchange.org/rules",
-      "checkedOn": "2026-10-15"
-    },
-    {
       "fundId": "reckDQNvE1b8YWAhe",
       "programId": "siestudio-historical-tuition-finance",
       "field": "applicantType",

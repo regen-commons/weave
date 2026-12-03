@@ -1,14 +1,15 @@
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
-import {beforeProgramRevisions,inputBeforeRevisions,loadRevisions} from '../../scripts/revision-history.mjs';
+import {inputBeforeRevisions,loadRevisions} from '../../scripts/revision-history.mjs';
 import {catalogBefore,manifestBefore,conditionsBefore} from './reverification-2026-11-15.mjs';
 import {catalogBeforeNames,inputBeforeNames,fileBeforeNames,renamedPaths} from './name-normalization.mjs';
+import {catalogBeforeFreshness} from './freshness-2026-12-03.mjs';
 const root=new URL('../../',import.meta.url);
 const sha256=bytes=>createHash('sha256').update(bytes).digest('hex');
 export const discoveryArchive=JSON.parse(fs.readFileSync(new URL('research/maintenance-history/discovery-2026-11-23/preservation.json',root)));
 export function beforeDiscovery(data) {
-  const restored=structuredClone(data);
+  const restored=catalogBeforeFreshness(data);
   const fund=restored.funds.find(f=>f.id===discoveryArchive.fundId);
   assert.deepEqual(fund.enrichment.programs.pop(),discoveryArchive.addition.program);
   assert.deepEqual(fund.enrichment.sources.splice(-discoveryArchive.addition.sources.length),discoveryArchive.addition.sources);
@@ -29,9 +30,16 @@ export function inputBeforeDiscovery(path,value) {
 }
 
 // Historical audits check the catalog compiled on October 30, 2026. Undo the
-// November 23 discovery, journaled revisions, name normalizations and finally
+// December 3 freshness, November 23 discovery, earlier journaled revisions, name normalizations and finally
 // the November 15 appends that preceded the journal.
-export const beforeRevisions=data=>catalogBeforeNames(beforeProgramRevisions(beforeDiscovery(data),root));
+export function beforeRevisions(data) {
+  const restored=beforeDiscovery(data);
+  for(const revision of loadRevisions(root).filter(r=>!r.id.startsWith('2026-12-03-freshness-')).reverse()) {
+    const index=restored.funds.findIndex(f=>f.id===revision.fundId);
+    restored.funds[index]=structuredClone(revision.priorFundRecord);
+  }
+  return catalogBeforeNames(restored);
+}
 export const auditCatalog=data=>catalogBefore(beforeRevisions(data));
 const appendsUndone={
   'research/supplemental-funders.json':manifestBefore,
