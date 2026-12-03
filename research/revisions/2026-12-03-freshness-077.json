@@ -1,0 +1,1018 @@
+{
+  "version": 1,
+  "id": "2026-12-03-freshness-077",
+  "fundId": "rec01JcunIGky0zBC",
+  "programId": "black-maternal-health-inequalities-2026-grant-cycle",
+  "expectedFundSha256": "b1fa53b74e0b49bb613be56d6ab628260a1bb63fd560ba30af7776ba09d982c6",
+  "reviewedOn": "2026-12-03",
+  "reason": "Named maternal health call on the linked administrator site explicitly says closed.",
+  "afterProgram": {
+    "id": "black-maternal-health-inequalities-2026-grant-cycle",
+    "name": "Black maternal health inequalities: 2026 grant cycle",
+    "instrument": "grant",
+    "focus": [
+      "Black maternal health",
+      "racial health inequalities",
+      "trauma-informed care"
+    ],
+    "beneficiaries": [
+      "Black mothers and birthing people and their families"
+    ],
+    "geography": {
+      "workCountries": [],
+      "applicantCountries": [],
+      "scope": "Six southeast London boroughs: Lewisham, Lambeth, Southwark, Bromley, Bexley and Greenwich. Outside organizations need a local partnership.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [],
+      "fiscalSponsorship": "unknown",
+      "requirements": [
+        "A voluntary/community organization must lead; consortia can include healthcare, local-authority and academic partners.",
+        "Applicants must show anti-racism, trauma-informed practice and community voice."
+      ],
+      "exclusions": [
+        "NHS bodies, local authorities and universities cannot lead, but may partner."
+      ]
+    },
+    "award": {
+      "currency": null,
+      "min": null,
+      "max": null,
+      "durationMonths": null,
+      "basis": "historical",
+      "note": "Indicative total requests GBP 40,000–400,000 for one organization or up to GBP 600,000 for a consortium, over one to three years. Larger requests are explicitly allowed with justification, so these are not hard ceilings."
+    },
+    "application": {
+      "route": "closed",
+      "url": "https://www.jrnyconsulting.com/reducinginequalities",
+      "opensOn": null,
+      "closesOn": null,
+      "deadlineInstant": null,
+      "note": "Named maternal health call on the linked administrator site explicitly says closed."
+    },
+    "costs": {
+      "supported": [],
+      "excluded": []
+    },
+    "evidence": [
+      {
+        "fields": [
+          "programs.1.focus",
+          "programs.1.beneficiaries",
+          "programs.1.geography",
+          "programs.1.applicants",
+          "programs.1.award",
+          "programs.1.application",
+          "programs.1.costs"
+        ],
+        "url": "https://www.jrnyconsulting.com/reducinginequalities",
+        "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+        "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://www.jrnyconsulting.com/reducinginequalities",
+        "checkedOn": "2026-12-03",
+        "fields": [
+          "application",
+          "unknowns"
+        ],
+        "note": "Named maternal health call on the linked administrator site explicitly says closed."
+      }
+    ],
+    "unknowns": [
+      "Fiscal-host conditions and final negotiated award terms remain case-specific.",
+      "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.jrnyconsulting.com/reducinginequalities",
+      "title": "Black maternal health inequalities: 2026 grant cycle: freshness review",
+      "checkedOn": "2026-12-03"
+    }
+  ],
+  "screening": {
+    "conditions": [],
+    "rules": []
+  },
+  "beforeProgram": {
+    "id": "black-maternal-health-inequalities-2026-grant-cycle",
+    "name": "Black maternal health inequalities: 2026 grant cycle",
+    "instrument": "grant",
+    "focus": [
+      "Black maternal health",
+      "racial health inequalities",
+      "trauma-informed care"
+    ],
+    "beneficiaries": [
+      "Black mothers and birthing people and their families"
+    ],
+    "geography": {
+      "workCountries": [],
+      "applicantCountries": [],
+      "scope": "Six southeast London boroughs: Lewisham, Lambeth, Southwark, Bromley, Bexley and Greenwich. Outside organizations need a local partnership.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [],
+      "fiscalSponsorship": "unknown",
+      "requirements": [
+        "A voluntary/community organization must lead; consortia can include healthcare, local-authority and academic partners.",
+        "Applicants must show anti-racism, trauma-informed practice and community voice."
+      ],
+      "exclusions": [
+        "NHS bodies, local authorities and universities cannot lead, but may partner."
+      ]
+    },
+    "award": {
+      "currency": null,
+      "min": null,
+      "max": null,
+      "durationMonths": null,
+      "basis": "historical",
+      "note": "Indicative total requests GBP 40,000–400,000 for one organization or up to GBP 600,000 for a consortium, over one to three years. Larger requests are explicitly allowed with justification, so these are not hard ceilings."
+    },
+    "application": {
+      "route": "unverified",
+      "url": "https://www.jrnyconsulting.com/reducinginequalities",
+      "opensOn": null,
+      "closesOn": null,
+      "deadlineInstant": null,
+      "note": "Published timetable anticipates January–March 2026 decisions and April starts. The page’s undated application invitation does not establish a live October 2026 intake."
+    },
+    "costs": {
+      "supported": [],
+      "excluded": []
+    },
+    "evidence": [
+      {
+        "fields": [
+          "programs.1.focus",
+          "programs.1.beneficiaries",
+          "programs.1.geography",
+          "programs.1.applicants",
+          "programs.1.award",
+          "programs.1.application",
+          "programs.1.costs"
+        ],
+        "url": "https://www.jrnyconsulting.com/reducinginequalities",
+        "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+        "checkedOn": "2026-10-15"
+      }
+    ],
+    "unknowns": [
+      "Current availability and a new application cutoff are not verified.",
+      "Fiscal-host conditions and final negotiated award terms remain case-specific."
+    ]
+  },
+  "priorFundRecord": {
+    "id": "rec01JcunIGky0zBC",
+    "name": "Guy’s & St Thomas’ Charity (Guy’s & St Thomas’ Foundation)",
+    "displayName": "Guy’s & St Thomas’ Charity (Guy’s & St Thomas’ Foundation)",
+    "program": "Impact on Urban Health: partnership conversation",
+    "description": "Guy’s & St Thomas’ Foundation backs people and ideas for equitable health through partnerships, investments, hospitals and related organizations.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Health & wellbeing",
+      "Children & youth",
+      "Economics & finance",
+      "Climate & environment"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "approaches": [
+      "Collaboration",
+      "Equity",
+      "Inclusion",
+      "Grassroots organizing",
+      "Field-building",
+      "Communities of practice"
+    ],
+    "grantBands": [
+      "Large",
+      "Very large"
+    ],
+    "website": "https://www.gsttfoundation.org.uk",
+    "evidenceUrl": "https://gsttfoundation.org.uk/about-us/",
+    "additionalSources": [
+      "https://urbanhealth.org.uk/partnerships/become-a-partner",
+      "https://www.jrnyconsulting.com/reducinginequalities",
+      "https://urbanhealth.org.uk/who-we-are/guys-st-thomas-foundation",
+      "https://urbanhealth.org.uk/wp-content/uploads/2025/12/Delivery-partner-black-maternal-and-mental-health-FAQs.pdf"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "inquiry",
+    "accessDetail": "The page welcomes ideas but explicitly says this is a conversation, not a funding application.",
+    "amount": "No individual grant size is published in this partnership route.",
+    "timing": "The page welcomes ideas but explicitly says this is a conversation, not a funding application.",
+    "deadlineDate": null,
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [],
+    "fieldsFilled": 10,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "rec01JcunIGky0zBC",
+      "researchedOn": "2026-10-15",
+      "name": "Guy’s & St Thomas’ Charity (Guy’s & St Thomas’ Foundation)",
+      "summary": "Guy’s & St Thomas’ Foundation backs people and ideas for equitable health through partnerships, investments, hospitals and related organizations.",
+      "themes": [],
+      "regions": [],
+      "focus": [
+        "Health equity",
+        "Community health"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "impact-on-urban-health-partnership-conversation",
+          "name": "Impact on Urban Health: partnership conversation",
+          "instrument": "grant",
+          "focus": [
+            "children’s health",
+            "financial foundations for health",
+            "air pollution",
+            "equitable mental health"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Urban health work rooted in Lambeth and Southwark; prospective partners need not themselves be based there.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [],
+            "fiscalSponsorship": "unknown",
+            "requirements": [],
+            "exclusions": []
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "not_stated",
+            "note": "No individual grant size is published in this partnership route."
+          },
+          "application": {
+            "route": "inquiry",
+            "url": "https://urbanhealth.org.uk/partnerships/become-a-partner",
+            "opensOn": null,
+            "closesOn": null,
+            "deadlineInstant": null,
+            "note": "The page welcomes ideas but explicitly says this is a conversation, not a funding application."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.focus",
+                "programs.0.beneficiaries",
+                "programs.0.geography",
+                "programs.0.applicants",
+                "programs.0.award",
+                "programs.0.application",
+                "programs.0.costs"
+              ],
+              "url": "https://urbanhealth.org.uk/partnerships/become-a-partner",
+              "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "A grant outcome, eligibility, fiscal-host terms and any invited award timetable depend on further conversation."
+          ]
+        },
+        {
+          "id": "black-maternal-health-inequalities-2026-grant-cycle",
+          "name": "Black maternal health inequalities: 2026 grant cycle",
+          "instrument": "grant",
+          "focus": [
+            "Black maternal health",
+            "racial health inequalities",
+            "trauma-informed care"
+          ],
+          "beneficiaries": [
+            "Black mothers and birthing people and their families"
+          ],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Six southeast London boroughs: Lewisham, Lambeth, Southwark, Bromley, Bexley and Greenwich. Outside organizations need a local partnership.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "A voluntary/community organization must lead; consortia can include healthcare, local-authority and academic partners.",
+              "Applicants must show anti-racism, trauma-informed practice and community voice."
+            ],
+            "exclusions": [
+              "NHS bodies, local authorities and universities cannot lead, but may partner."
+            ]
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "historical",
+            "note": "Indicative total requests GBP 40,000–400,000 for one organization or up to GBP 600,000 for a consortium, over one to three years. Larger requests are explicitly allowed with justification, so these are not hard ceilings."
+          },
+          "application": {
+            "route": "unverified",
+            "url": "https://www.jrnyconsulting.com/reducinginequalities",
+            "opensOn": null,
+            "closesOn": null,
+            "deadlineInstant": null,
+            "note": "Published timetable anticipates January–March 2026 decisions and April starts. The page’s undated application invitation does not establish a live October 2026 intake."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.1.focus",
+                "programs.1.beneficiaries",
+                "programs.1.geography",
+                "programs.1.applicants",
+                "programs.1.award",
+                "programs.1.application",
+                "programs.1.costs"
+              ],
+              "url": "https://www.jrnyconsulting.com/reducinginequalities",
+              "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "Current availability and a new application cutoff are not verified.",
+            "Fiscal-host conditions and final negotiated award terms remain case-specific."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://gsttfoundation.org.uk/about-us/",
+          "title": "Guy’s & St Thomas’ Charity (Guy’s & St Thomas’ Foundation) — official source",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://urbanhealth.org.uk/partnerships/become-a-partner",
+          "title": "Impact on Urban Health — partnership conversation — official policy",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.jrnyconsulting.com/reducinginequalities",
+          "title": "Black maternal health inequalities — 2026 grant cycle — official policy",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://urbanhealth.org.uk/who-we-are/guys-st-thomas-foundation",
+          "title": "Impact on Urban Health — foundation relationship",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://urbanhealth.org.uk/wp-content/uploads/2025/12/Delivery-partner-black-maternal-and-mental-health-FAQs.pdf",
+          "title": "IoUH — delivery-partner FAQ linking JRNY call",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus"
+          ],
+          "url": "https://gsttfoundation.org.uk/about-us/",
+          "note": "Guy’s & St Thomas’ Foundation backs people and ideas for equitable health through partnerships, investments, hospitals and related organizations.",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "Verified that Impact on Urban Health is part of the named foundation, then reviewed its access page and the official-linked JRNY maternal-health call. Indicative amounts permit exceptions and remain prose; historical 2026 timelines are not promoted as current openings. Hospital staff grants remain distinct."
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "impact-on-urban-health-partnership-conversation",
+    "followUp": {
+      "checkedOn": "2026-10-15",
+      "sourceRecordId": "rec01JcunIGky0zBC",
+      "previousStatus": "source_reviewed",
+      "outcome": "program_terms_added",
+      "sources": [
+        {
+          "url": "https://urbanhealth.org.uk/partnerships/become-a-partner",
+          "title": "Impact on Urban Health — partnership access",
+          "outcome": "policy"
+        },
+        {
+          "url": "https://urbanhealth.org.uk/who-we-are/guys-st-thomas-foundation",
+          "title": "Impact on Urban Health — foundation relationship",
+          "outcome": "policy"
+        },
+        {
+          "url": "https://www.jrnyconsulting.com/reducinginequalities",
+          "title": "Official-linked JRNY — Black maternal health call and FAQ",
+          "outcome": "policy"
+        },
+        {
+          "url": "https://urbanhealth.org.uk/wp-content/uploads/2025/12/Delivery-partner-black-maternal-and-mental-health-FAQs.pdf",
+          "title": "IoUH — delivery-partner FAQ linking JRNY call",
+          "outcome": "policy"
+        },
+        {
+          "url": "https://urbanhealth.org.uk/partnerships/become-a-partner",
+          "title": "Impact on Urban Health — partnership conversation",
+          "outcome": "policy"
+        },
+        {
+          "url": "https://www.jrnyconsulting.com/reducinginequalities",
+          "title": "Black maternal health inequalities — 2026 grant cycle",
+          "outcome": "policy"
+        }
+      ],
+      "notes": "Verified that Impact on Urban Health is part of the named foundation, then reviewed its access page and the official-linked JRNY maternal-health call. Indicative amounts permit exceptions and remain prose; historical 2026 timelines are not promoted as current openings. Hospital staff grants remain distinct.",
+      "remainingGaps": [
+        "eligibility",
+        "award",
+        "deadline"
+      ]
+    }
+  },
+  "retainedSources": [
+    {
+      "url": "https://gsttfoundation.org.uk/about-us/",
+      "title": "Guy’s & St Thomas’ Charity (Guy’s & St Thomas’ Foundation) — official source",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://urbanhealth.org.uk/partnerships/become-a-partner",
+      "title": "Impact on Urban Health — partnership conversation — official policy",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://www.jrnyconsulting.com/reducinginequalities",
+      "title": "Black maternal health inequalities — 2026 grant cycle — official policy",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://urbanhealth.org.uk/who-we-are/guys-st-thomas-foundation",
+      "title": "Impact on Urban Health — foundation relationship",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://urbanhealth.org.uk/wp-content/uploads/2025/12/Delivery-partner-black-maternal-and-mental-health-FAQs.pdf",
+      "title": "IoUH — delivery-partner FAQ linking JRNY call",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://www.jrnyconsulting.com/reducinginequalities",
+      "title": "Black maternal health inequalities: 2026 grant cycle: freshness review",
+      "checkedOn": "2026-12-03"
+    }
+  ],
+  "changedFields": [
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.note",
+    "application.route",
+    "unknowns"
+  ],
+  "edits": [
+    {
+      "path": "research/expanded-2.json",
+      "keys": [
+        78,
+        "programs",
+        1
+      ],
+      "before": {
+        "id": "black-maternal-health-inequalities-2026-grant-cycle",
+        "name": "Black maternal health inequalities: 2026 grant cycle",
+        "instrument": "grant",
+        "focus": [
+          "Black maternal health",
+          "racial health inequalities",
+          "trauma-informed care"
+        ],
+        "beneficiaries": [
+          "Black mothers and birthing people and their families"
+        ],
+        "geography": {
+          "workCountries": [],
+          "applicantCountries": [],
+          "scope": "Six southeast London boroughs: Lewisham, Lambeth, Southwark, Bromley, Bexley and Greenwich. Outside organizations need a local partnership.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [],
+          "fiscalSponsorship": "unknown",
+          "requirements": [
+            "A voluntary/community organization must lead; consortia can include healthcare, local-authority and academic partners.",
+            "Applicants must show anti-racism, trauma-informed practice and community voice."
+          ],
+          "exclusions": [
+            "NHS bodies, local authorities and universities cannot lead, but may partner."
+          ]
+        },
+        "award": {
+          "currency": null,
+          "min": null,
+          "max": null,
+          "durationMonths": null,
+          "basis": "historical",
+          "note": "Indicative total requests GBP 40,000–400,000 for one organization or up to GBP 600,000 for a consortium, over one to three years. Larger requests are explicitly allowed with justification, so these are not hard ceilings."
+        },
+        "application": {
+          "route": "unverified",
+          "url": "https://www.jrnyconsulting.com/reducinginequalities",
+          "opensOn": null,
+          "closesOn": null,
+          "deadlineInstant": null,
+          "note": "Published timetable anticipates January–March 2026 decisions and April starts. The page’s undated application invitation does not establish a live October 2026 intake."
+        },
+        "costs": {
+          "supported": [],
+          "excluded": []
+        },
+        "evidence": [
+          {
+            "fields": [
+              "programs.1.focus",
+              "programs.1.beneficiaries",
+              "programs.1.geography",
+              "programs.1.applicants",
+              "programs.1.award",
+              "programs.1.application",
+              "programs.1.costs"
+            ],
+            "url": "https://www.jrnyconsulting.com/reducinginequalities",
+            "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+            "checkedOn": "2026-10-15"
+          }
+        ],
+        "unknowns": [
+          "Current availability and a new application cutoff are not verified.",
+          "Fiscal-host conditions and final negotiated award terms remain case-specific."
+        ]
+      },
+      "after": {
+        "id": "black-maternal-health-inequalities-2026-grant-cycle",
+        "name": "Black maternal health inequalities: 2026 grant cycle",
+        "instrument": "grant",
+        "focus": [
+          "Black maternal health",
+          "racial health inequalities",
+          "trauma-informed care"
+        ],
+        "beneficiaries": [
+          "Black mothers and birthing people and their families"
+        ],
+        "geography": {
+          "workCountries": [],
+          "applicantCountries": [],
+          "scope": "Six southeast London boroughs: Lewisham, Lambeth, Southwark, Bromley, Bexley and Greenwich. Outside organizations need a local partnership.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [],
+          "fiscalSponsorship": "unknown",
+          "requirements": [
+            "A voluntary/community organization must lead; consortia can include healthcare, local-authority and academic partners.",
+            "Applicants must show anti-racism, trauma-informed practice and community voice."
+          ],
+          "exclusions": [
+            "NHS bodies, local authorities and universities cannot lead, but may partner."
+          ]
+        },
+        "award": {
+          "currency": null,
+          "min": null,
+          "max": null,
+          "durationMonths": null,
+          "basis": "historical",
+          "note": "Indicative total requests GBP 40,000–400,000 for one organization or up to GBP 600,000 for a consortium, over one to three years. Larger requests are explicitly allowed with justification, so these are not hard ceilings."
+        },
+        "application": {
+          "route": "closed",
+          "url": "https://www.jrnyconsulting.com/reducinginequalities",
+          "opensOn": null,
+          "closesOn": null,
+          "deadlineInstant": null,
+          "note": "Named maternal health call on the linked administrator site explicitly says closed."
+        },
+        "costs": {
+          "supported": [],
+          "excluded": []
+        },
+        "evidence": [
+          {
+            "fields": [
+              "programs.1.focus",
+              "programs.1.beneficiaries",
+              "programs.1.geography",
+              "programs.1.applicants",
+              "programs.1.award",
+              "programs.1.application",
+              "programs.1.costs"
+            ],
+            "url": "https://www.jrnyconsulting.com/reducinginequalities",
+            "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+            "checkedOn": "2026-10-15"
+          },
+          {
+            "url": "https://www.jrnyconsulting.com/reducinginequalities",
+            "checkedOn": "2026-12-03",
+            "fields": [
+              "application",
+              "unknowns"
+            ],
+            "note": "Named maternal health call on the linked administrator site explicitly says closed."
+          }
+        ],
+        "unknowns": [
+          "Fiscal-host conditions and final negotiated award terms remain case-specific.",
+          "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+        ]
+      }
+    },
+    {
+      "path": "research/expanded-2.json",
+      "keys": [
+        78,
+        "sources"
+      ],
+      "before": [
+        {
+          "url": "https://gsttfoundation.org.uk/about-us/",
+          "title": "Guy’s & St Thomas’ Charity (Guy’s & St Thomas’ Foundation) — official source",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://urbanhealth.org.uk/partnerships/become-a-partner",
+          "title": "Impact on Urban Health — partnership conversation — official policy",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.jrnyconsulting.com/reducinginequalities",
+          "title": "Black maternal health inequalities — 2026 grant cycle — official policy",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://urbanhealth.org.uk/who-we-are/guys-st-thomas-foundation",
+          "title": "Impact on Urban Health — foundation relationship",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://urbanhealth.org.uk/wp-content/uploads/2025/12/Delivery-partner-black-maternal-and-mental-health-FAQs.pdf",
+          "title": "IoUH — delivery-partner FAQ linking JRNY call",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "after": [
+        {
+          "url": "https://gsttfoundation.org.uk/about-us/",
+          "title": "Guy’s & St Thomas’ Charity (Guy’s & St Thomas’ Foundation) — official source",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://urbanhealth.org.uk/partnerships/become-a-partner",
+          "title": "Impact on Urban Health — partnership conversation — official policy",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.jrnyconsulting.com/reducinginequalities",
+          "title": "Black maternal health inequalities — 2026 grant cycle — official policy",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://urbanhealth.org.uk/who-we-are/guys-st-thomas-foundation",
+          "title": "Impact on Urban Health — foundation relationship",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://urbanhealth.org.uk/wp-content/uploads/2025/12/Delivery-partner-black-maternal-and-mental-health-FAQs.pdf",
+          "title": "IoUH — delivery-partner FAQ linking JRNY call",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.jrnyconsulting.com/reducinginequalities",
+          "title": "Black maternal health inequalities: 2026 grant cycle: freshness review",
+          "checkedOn": "2026-12-03"
+        }
+      ]
+    }
+  ],
+  "beforeFileSha256": {
+    "research/expanded-2.json": "ab6a6d0574d0ad664adbd6df273d4835b39ece73ba24429232ffb016cb899b9e"
+  },
+  "resultFundRecord": {
+    "id": "rec01JcunIGky0zBC",
+    "name": "Guy’s & St Thomas’ Charity (Guy’s & St Thomas’ Foundation)",
+    "displayName": "Guy’s & St Thomas’ Charity (Guy’s & St Thomas’ Foundation)",
+    "program": "Impact on Urban Health: partnership conversation",
+    "description": "Guy’s & St Thomas’ Foundation backs people and ideas for equitable health through partnerships, investments, hospitals and related organizations.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Health & wellbeing",
+      "Children & youth",
+      "Economics & finance",
+      "Climate & environment"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "approaches": [
+      "Collaboration",
+      "Equity",
+      "Inclusion",
+      "Grassroots organizing",
+      "Field-building",
+      "Communities of practice"
+    ],
+    "grantBands": [
+      "Large",
+      "Very large"
+    ],
+    "website": "https://www.gsttfoundation.org.uk",
+    "evidenceUrl": "https://gsttfoundation.org.uk/about-us/",
+    "additionalSources": [
+      "https://urbanhealth.org.uk/partnerships/become-a-partner",
+      "https://www.jrnyconsulting.com/reducinginequalities",
+      "https://urbanhealth.org.uk/who-we-are/guys-st-thomas-foundation",
+      "https://urbanhealth.org.uk/wp-content/uploads/2025/12/Delivery-partner-black-maternal-and-mental-health-FAQs.pdf",
+      "https://www.jrnyconsulting.com/reducinginequalities"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "inquiry",
+    "accessDetail": "The page welcomes ideas but explicitly says this is a conversation, not a funding application.",
+    "amount": "No individual grant size is published in this partnership route.",
+    "timing": "The page welcomes ideas but explicitly says this is a conversation, not a funding application.",
+    "deadlineDate": null,
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [],
+    "fieldsFilled": 10,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "rec01JcunIGky0zBC",
+      "researchedOn": "2026-10-15",
+      "name": "Guy’s & St Thomas’ Charity (Guy’s & St Thomas’ Foundation)",
+      "summary": "Guy’s & St Thomas’ Foundation backs people and ideas for equitable health through partnerships, investments, hospitals and related organizations.",
+      "themes": [],
+      "regions": [],
+      "focus": [
+        "Health equity",
+        "Community health"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "impact-on-urban-health-partnership-conversation",
+          "name": "Impact on Urban Health: partnership conversation",
+          "instrument": "grant",
+          "focus": [
+            "children’s health",
+            "financial foundations for health",
+            "air pollution",
+            "equitable mental health"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Urban health work rooted in Lambeth and Southwark; prospective partners need not themselves be based there.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [],
+            "fiscalSponsorship": "unknown",
+            "requirements": [],
+            "exclusions": []
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "not_stated",
+            "note": "No individual grant size is published in this partnership route."
+          },
+          "application": {
+            "route": "inquiry",
+            "url": "https://urbanhealth.org.uk/partnerships/become-a-partner",
+            "opensOn": null,
+            "closesOn": null,
+            "deadlineInstant": null,
+            "note": "The page welcomes ideas but explicitly says this is a conversation, not a funding application."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.focus",
+                "programs.0.beneficiaries",
+                "programs.0.geography",
+                "programs.0.applicants",
+                "programs.0.award",
+                "programs.0.application",
+                "programs.0.costs"
+              ],
+              "url": "https://urbanhealth.org.uk/partnerships/become-a-partner",
+              "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "A grant outcome, eligibility, fiscal-host terms and any invited award timetable depend on further conversation."
+          ]
+        },
+        {
+          "id": "black-maternal-health-inequalities-2026-grant-cycle",
+          "name": "Black maternal health inequalities: 2026 grant cycle",
+          "instrument": "grant",
+          "focus": [
+            "Black maternal health",
+            "racial health inequalities",
+            "trauma-informed care"
+          ],
+          "beneficiaries": [
+            "Black mothers and birthing people and their families"
+          ],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Six southeast London boroughs: Lewisham, Lambeth, Southwark, Bromley, Bexley and Greenwich. Outside organizations need a local partnership.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "A voluntary/community organization must lead; consortia can include healthcare, local-authority and academic partners.",
+              "Applicants must show anti-racism, trauma-informed practice and community voice."
+            ],
+            "exclusions": [
+              "NHS bodies, local authorities and universities cannot lead, but may partner."
+            ]
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "historical",
+            "note": "Indicative total requests GBP 40,000–400,000 for one organization or up to GBP 600,000 for a consortium, over one to three years. Larger requests are explicitly allowed with justification, so these are not hard ceilings."
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://www.jrnyconsulting.com/reducinginequalities",
+            "opensOn": null,
+            "closesOn": null,
+            "deadlineInstant": null,
+            "note": "Named maternal health call on the linked administrator site explicitly says closed."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.1.focus",
+                "programs.1.beneficiaries",
+                "programs.1.geography",
+                "programs.1.applicants",
+                "programs.1.award",
+                "programs.1.application",
+                "programs.1.costs"
+              ],
+              "url": "https://www.jrnyconsulting.com/reducinginequalities",
+              "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "url": "https://www.jrnyconsulting.com/reducinginequalities",
+              "checkedOn": "2026-12-03",
+              "fields": [
+                "application",
+                "unknowns"
+              ],
+              "note": "Named maternal health call on the linked administrator site explicitly says closed."
+            }
+          ],
+          "unknowns": [
+            "Fiscal-host conditions and final negotiated award terms remain case-specific.",
+            "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://gsttfoundation.org.uk/about-us/",
+          "title": "Guy’s & St Thomas’ Charity (Guy’s & St Thomas’ Foundation) — official source",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://urbanhealth.org.uk/partnerships/become-a-partner",
+          "title": "Impact on Urban Health — partnership conversation — official policy",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.jrnyconsulting.com/reducinginequalities",
+          "title": "Black maternal health inequalities — 2026 grant cycle — official policy",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://urbanhealth.org.uk/who-we-are/guys-st-thomas-foundation",
+          "title": "Impact on Urban Health — foundation relationship",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://urbanhealth.org.uk/wp-content/uploads/2025/12/Delivery-partner-black-maternal-and-mental-health-FAQs.pdf",
+          "title": "IoUH — delivery-partner FAQ linking JRNY call",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.jrnyconsulting.com/reducinginequalities",
+          "title": "Black maternal health inequalities: 2026 grant cycle: freshness review",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus"
+          ],
+          "url": "https://gsttfoundation.org.uk/about-us/",
+          "note": "Guy’s & St Thomas’ Foundation backs people and ideas for equitable health through partnerships, investments, hospitals and related organizations.",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "Verified that Impact on Urban Health is part of the named foundation, then reviewed its access page and the official-linked JRNY maternal-health call. Indicative amounts permit exceptions and remain prose; historical 2026 timelines are not promoted as current openings. Hospital staff grants remain distinct."
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "impact-on-urban-health-partnership-conversation",
+    "followUp": {
+      "checkedOn": "2026-10-15",
+      "sourceRecordId": "rec01JcunIGky0zBC",
+      "previousStatus": "source_reviewed",
+      "outcome": "program_terms_added",
+      "sources": [
+        {
+          "url": "https://urbanhealth.org.uk/partnerships/become-a-partner",
+          "title": "Impact on Urban Health — partnership access",
+          "outcome": "policy"
+        },
+        {
+          "url": "https://urbanhealth.org.uk/who-we-are/guys-st-thomas-foundation",
+          "title": "Impact on Urban Health — foundation relationship",
+          "outcome": "policy"
+        },
+        {
+          "url": "https://www.jrnyconsulting.com/reducinginequalities",
+          "title": "Official-linked JRNY — Black maternal health call and FAQ",
+          "outcome": "policy"
+        },
+        {
+          "url": "https://urbanhealth.org.uk/wp-content/uploads/2025/12/Delivery-partner-black-maternal-and-mental-health-FAQs.pdf",
+          "title": "IoUH — delivery-partner FAQ linking JRNY call",
+          "outcome": "policy"
+        },
+        {
+          "url": "https://urbanhealth.org.uk/partnerships/become-a-partner",
+          "title": "Impact on Urban Health — partnership conversation",
+          "outcome": "policy"
+        },
+        {
+          "url": "https://www.jrnyconsulting.com/reducinginequalities",
+          "title": "Black maternal health inequalities — 2026 grant cycle",
+          "outcome": "policy"
+        }
+      ],
+      "notes": "Verified that Impact on Urban Health is part of the named foundation, then reviewed its access page and the official-linked JRNY maternal-health call. Indicative amounts permit exceptions and remain prose; historical 2026 timelines are not promoted as current openings. Hospital staff grants remain distinct.",
+      "remainingGaps": [
+        "eligibility",
+        "award",
+        "deadline"
+      ]
+    }
+  }
+}

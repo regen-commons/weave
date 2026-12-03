@@ -11,7 +11,7 @@
       ],
       "sourceUrl": "https://kcdf.or.ke/wp-content/uploads/2026/06/Guidlines-for-NCO-2026-Call-for-Proposal.pdf",
       "checkedOn": "2026-10-16",
-      "reason": "This closed NCO 2026 call funds coordination and management of the Kenyan local-partner portfolio across the country (guide pages 2\u20133). Nigeria-only funded work is outside this programme; a multi-country project including Kenya needs its requested Kenyan component confirmed. This does not turn the wider KCDF foundation into a Kenya-only rule."
+      "reason": "This closed NCO 2026 call funds coordination and management of the Kenyan local-partner portfolio across the country (guide pages 2–3). Nigeria-only funded work is outside this programme; a multi-country project including Kenya needs its requested Kenyan component confirmed. This does not turn the wider KCDF foundation into a Kenya-only rule."
     },
     {
       "fundId": "recpzyMJ7OnKydVWE",
@@ -37,44 +37,6 @@
       "checkedOn": "2026-10-16",
       "reason": "The Foundation supports B.C. First Nations language, arts and cultural heritage through Council-administered programmes. Canada is only a necessary coarse benefit condition; B.C. and First Nations programme requirements remain. This is a referral, not a direct Foundation application.",
       "localRequirement": "British Columbia First Nations communities and the administering Council programme requirements."
-    },
-    {
-      "fundId": "reczCJTknAQMNPYF3",
-      "programId": "community-foundation-general-grants2026",
-      "field": "benefitCountries",
-      "operator": "only",
-      "values": [
-        "US"
-      ],
-      "sourceUrl": "https://www.cfmv.org/grant-opportunities/",
-      "checkedOn": "2026-10-16",
-      "reason": "The General Grant is available to eligible organisations serving residents of Mahoning and Trumbull Counties, Ohio. US benefit is necessary but insufficient; this is resident service, not a requirement that every activity physically occur in those counties.",
-      "localRequirement": "Residents of Mahoning or Trumbull County, Ohio."
-    },
-    {
-      "fundId": "recdKMrhbjABCXgyM",
-      "programId": "san-francisco-collaboration-opportunity-2026",
-      "field": "benefitCountries",
-      "operator": "only",
-      "values": [
-        "US"
-      ],
-      "sourceUrl": "https://piscesfoundation.org/wp-content/uploads/2026/10/SF-Open-Call-Frequently-Asked-Questions_FAQs.pdf",
-      "checkedOn": "2026-10-16",
-      "reason": "FAQ 3.6 says the collaboration should primarily benefit San Francisco. US benefit is necessary but insufficient; organisations themselves need not be based in San Francisco and at least one partner work must primarily focus there.",
-      "localRequirement": "Primary San Francisco benefit and at least one partner whose work primarily focuses there."
-    },
-    {
-      "fundId": "recdKMrhbjABCXgyM",
-      "programId": "san-francisco-collaboration-opportunity-2026",
-      "field": "applicantType",
-      "operator": "exclude",
-      "values": [
-        "business"
-      ],
-      "sourceUrl": "https://piscesfoundation.org/wp-content/uploads/2026/10/SF-Open-Call-Frequently-Asked-Questions_FAQs.pdf",
-      "checkedOn": "2026-10-16",
-      "reason": "FAQ 2.4 expressly excludes for-profit entities from participating in this collaboration. Public agencies may collaborate but cannot receive grant funds; do not exclude them from the collaboration entirely. Actual charity/fiscal sponsor status remains a separate necessary check."
     },
     {
       "fundId": "recUpaIA3NSYYQY8w",
@@ -210,18 +172,6 @@
       "alternativeField": "applicantBaseCountry"
     },
     {
-      "fundId": "recjYEFuNiQ7m9TcP",
-      "programId": "creation-community-grants-2026-streams",
-      "field": "workCountries",
-      "operator": "only",
-      "values": [
-        "CA"
-      ],
-      "sourceUrl": "https://indigenousyouthroots.ca/faq-items/how-are-funding-decisions-made",
-      "checkedOn": "2026-10-16",
-      "reason": "The official Creation FAQ says screening removes projects not happening in Canada. Canadian scope alone does not establish Indigenous youth leadership, stream eligibility or current intake; check with staff for cross-border traditional-territory exceptions."
-    },
-    {
       "fundId": "recKSuZ5GqdZrIOqJ",
       "programId": "open-application-introductions",
       "field": "workCountries",
@@ -287,36 +237,6 @@
       "sourceUrl": "https://www.emergentfund.net/apply",
       "checkedOn": "2026-10-16",
       "reason": "Emergent Fund explicitly excludes international work and work outside the United States and its territories. Mixed scopes require a distinct US/territory proposal."
-    },
-    {
-      "fundId": "recEHr45RGvwiObx6",
-      "programId": "learning-by-nature-student-climate-and-biodiversity-leadership-grants",
-      "field": "workCountries",
-      "operator": "only",
-      "values": [
-        "CA"
-      ],
-      "sourceUrl": "https://bcparksfoundation.ca/updates/9-000-bc-students-take-action-for-nature-in-first-year-of-learning-by-nature-grants/",
-      "checkedOn": "2026-10-16",
-      "reason": "The offer is for Canadian K\u201312 schools to improve their school grounds. Nigeria-only work conflicts with that Canadian school-ground scope; country overlap alone does not establish school eligibility."
-    },
-    {
-      "fundId": "rec9bE8Sue9uIgF4r",
-      "programId": "visa-foundation-us-small-business-growth-and-innovation2026",
-      "field": "workCountries",
-      "operator": "only",
-      "values": [
-        "US",
-        "PR",
-        "GU",
-        "VI",
-        "AS",
-        "MP",
-        "UM"
-      ],
-      "sourceUrl": "https://www.rockpa.org/visa-foundation/",
-      "checkedOn": "2026-10-16",
-      "reason": "Applicant must primarily conduct work within US states, DC or territories. Nigeria-only work conflicts; mixed scopes still need confirmation of predominantly US implementation."
     }
   ]
 }

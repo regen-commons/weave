@@ -86,16 +86,16 @@
               "min": 5000,
               "max": 50000,
               "durationMonths": null,
-              "basis": "current_offer",
+              "basis": "historical",
               "note": "Per proposal; EUR 7 million is the programme pool, not an award."
             },
             "application": {
-              "route": "open",
+              "route": "closed",
               "url": "https://nlnet.nl/restack/",
               "opensOn": "2026-09-03",
               "closesOn": "2026-11-03",
               "deadlineInstant": "2026-11-03T11:00:00Z",
-              "note": "Deadline noon CET. Submit through https://nlnet.nl/propose/."
+              "note": "Official first-call announcement gives November 3, 2026 at noon CET. That cutoff has passed; the distinct January 2027 second call already exists in the catalog and is retained."
             },
             "costs": {
               "supported": [
@@ -135,11 +135,32 @@
                 "url": "https://nlnet.nl/news/2026/20261020-AI-policy.html",
                 "note": "Read current AI and code-provenance conditions before applying.",
                 "checkedOn": "2026-10-29"
+              },
+              {
+                "url": "https://nlnet.nl/news/2026/20260903-call.html",
+                "checkedOn": "2026-12-03",
+                "fields": [
+                  "application",
+                  "unknowns",
+                  "award.basis"
+                ],
+                "note": "Official first-call announcement gives November 3, 2026 at noon CET. That cutoff has passed; the distinct January 2027 second call already exists in the catalog and is retained."
+              },
+              {
+                "url": "https://nlnet.nl/restack/",
+                "checkedOn": "2026-12-03",
+                "fields": [
+                  "application",
+                  "unknowns",
+                  "award.basis"
+                ],
+                "note": "Official first-call announcement gives November 3, 2026 at noon CET. That cutoff has passed; the distinct January 2027 second call already exists in the catalog and is retained."
               }
             ],
             "unknowns": [
               "Fiscal sponsorship terms",
-              "Project-specific geographic exception"
+              "Project-specific geographic exception",
+              "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
             ]
           },
           {
@@ -639,6 +660,16 @@
             "url": "https://nlnet.nl/restack/faq/",
             "title": "Restack frequently asked questions",
             "checkedOn": "2026-11-15"
+          },
+          {
+            "url": "https://nlnet.nl/news/2026/20260903-call.html",
+            "title": "Restack: first call 2026: freshness review",
+            "checkedOn": "2026-12-03"
+          },
+          {
+            "url": "https://nlnet.nl/restack/",
+            "title": "Restack: first call 2026: freshness review",
+            "checkedOn": "2026-12-03"
           },
           {
             "url": "https://nlnet.nl/codesupply/",
@@ -1160,9 +1191,9 @@
               "route": "open",
               "url": "https://d-prize.org/",
               "opensOn": "2026-09-14",
-              "closesOn": "2026-11-15",
+              "closesOn": "2026-12-06",
               "deadlineInstant": null,
-              "note": "Regular deadline November 15 at midnight PT. Extension to December 6 requires registration. Exact instant left null because midnight wording is ambiguous."
+              "note": "Owner extension page offers December 6, 2026 to applicants who register for extra time. Main call says midnight PT; ambiguity remains, exact instant stays null."
             },
             "costs": {
               "supported": [],
@@ -1200,6 +1231,24 @@
                 "url": "https://d-prize.org/extension",
                 "note": "Extension requires signup.",
                 "checkedOn": "2026-10-29"
+              },
+              {
+                "url": "https://d-prize.org/",
+                "checkedOn": "2026-12-03",
+                "fields": [
+                  "application",
+                  "unknowns"
+                ],
+                "note": "Owner extension page offers December 6, 2026 to applicants who register for extra time. Main call says midnight PT; ambiguity remains, exact instant stays null."
+              },
+              {
+                "url": "https://d-prize.org/extension",
+                "checkedOn": "2026-12-03",
+                "fields": [
+                  "application",
+                  "unknowns"
+                ],
+                "note": "Owner extension page offers December 6, 2026 to applicants who register for extra time. Main call says midnight PT; ambiguity remains, exact instant stays null."
               }
             ],
             "unknowns": [
@@ -1223,6 +1272,16 @@
             "url": "https://d-prize.org/extension",
             "title": "Deadline extension",
             "checkedOn": "2026-10-29"
+          },
+          {
+            "url": "https://d-prize.org/",
+            "title": "D-Prize: Fall 2026 competition: freshness review",
+            "checkedOn": "2026-12-03"
+          },
+          {
+            "url": "https://d-prize.org/extension",
+            "title": "D-Prize: Fall 2026 competition: freshness review",
+            "checkedOn": "2026-12-03"
           }
         ],
         "researchNotes": "Official program terms checked October 29, 2026. Eligibility requires applicant-level review; closed and conditional future rounds remain labeled. Deadline timezone: Pacific Time; literal midnight wording. ",
@@ -1354,16 +1413,16 @@
               "min": 50000,
               "max": 50000,
               "durationMonths": 12,
-              "basis": "current_offer",
+              "basis": "historical",
               "note": "Fixed project award, not unrestricted personal income."
             },
             "application": {
-              "route": "open",
+              "route": "closed",
               "url": "https://whitleyaward.org/apply-for-conservation-funding/apply-for-a-whitley-award/",
               "opensOn": null,
               "closesOn": "2026-10-30",
               "deadlineInstant": "2026-10-30T23:59:00Z",
-              "note": "Application and three references due at 23:59 GMT."
+              "note": "Owner explicitly states applications for the 2027 Whitley Awards are closed."
             },
             "costs": {
               "supported": [],
@@ -1411,10 +1470,21 @@
                 "url": "https://d2pmqwflrfqd3y.cloudfront.net/content/uploads/2026/07/30161009/2027-WhitleyAward_EligibleCountries.pdf",
                 "note": "Country list includes Nigeria, Brazil and South Africa.",
                 "checkedOn": "2026-10-29"
+              },
+              {
+                "url": "https://whitleyaward.org/apply-for-conservation-funding/apply-for-a-whitley-award/",
+                "checkedOn": "2026-12-03",
+                "fields": [
+                  "application",
+                  "unknowns",
+                  "award.basis"
+                ],
+                "note": "Owner explicitly states applications for the 2027 Whitley Awards are closed."
               }
             ],
             "unknowns": [
-              "Fiscal sponsorship beyond specified institutional backing"
+              "Fiscal sponsorship beyond specified institutional backing",
+              "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
             ]
           }
         ],
@@ -1438,6 +1508,11 @@
             "url": "https://d2pmqwflrfqd3y.cloudfront.net/content/uploads/2026/07/30161009/2027-WhitleyAward_EligibleCountries.pdf",
             "title": "Eligible-country list",
             "checkedOn": "2026-10-29"
+          },
+          {
+            "url": "https://whitleyaward.org/apply-for-conservation-funding/apply-for-a-whitley-award/",
+            "title": "Whitley Awards 2027: freshness review",
+            "checkedOn": "2026-12-03"
           }
         ],
         "researchNotes": "Official program terms checked October 29, 2026. Eligibility requires applicant-level review; closed and conditional future rounds remain labeled. Deadline timezone: GMT (UTC+0). ",
@@ -1959,16 +2034,16 @@
               "min": 300000,
               "max": 300000,
               "durationMonths": 12,
-              "basis": "current_offer",
+              "basis": "historical",
               "note": "Initial grant USD 300,000. Possible additional USD 200,000 over two years is conditional, not part of the initial award."
             },
             "application": {
-              "route": "open",
+              "route": "closed",
               "url": "https://www.mozillafoundation.org/ca/what-we-do/grantmaking/incubator/human-scale-ai/call-for-proposals/",
               "opensOn": null,
               "closesOn": "2026-11-20",
               "deadlineInstant": "2026-11-21T07:59:00Z",
-              "note": "Closes 23:59 PST; initial funded period starts April 2027."
+              "note": "English owner call gives November 20, 2026 23:59 PST (UTC-8). Published cutoff has passed."
             },
             "costs": {
               "supported": [],
@@ -2006,10 +2081,21 @@
                 "url": "https://www.mozillafoundation.org/documents/501/Mozilla_Foundation_Grant_Eligibility_Guidelines_tNhKrgM.pdf",
                 "note": "Legal, banking and sanctions rules.",
                 "checkedOn": "2026-10-29"
+              },
+              {
+                "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/incubator/human-scale-ai/call-for-proposals/",
+                "checkedOn": "2026-12-03",
+                "fields": [
+                  "application",
+                  "unknowns",
+                  "award.basis"
+                ],
+                "note": "English owner call gives November 20, 2026 23:59 PST (UTC-8). Published cutoff has passed."
               }
             ],
             "unknowns": [
-              "Project-specific legal and sanctions eligibility"
+              "Project-specific legal and sanctions eligibility",
+              "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
             ]
           },
           {
@@ -2124,6 +2210,11 @@
             "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/",
             "title": "Fellowship FAQs",
             "checkedOn": "2026-10-29"
+          },
+          {
+            "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/incubator/human-scale-ai/call-for-proposals/",
+            "title": "Human Scale AI incubator: freshness review",
+            "checkedOn": "2026-12-03"
           }
         ],
         "researchNotes": "Official program terms checked October 29, 2026. Eligibility requires applicant-level review; closed and conditional future rounds remain labeled. Deadline timezone: PST (UTC−8). ",
@@ -2531,12 +2622,12 @@
               "note": "Proposed call range, conditional on approval; award cannot exceed applicant average annual revenue. Usually 12–24 months, exceptionally 36."
             },
             "application": {
-              "route": "future",
+              "route": "open",
               "url": "https://iki-small-grants.de/funding/",
               "opensOn": "2026-11-15",
               "closesOn": "2027-01-08",
-              "deadlineInstant": null,
-              "note": "Announced subject to funding approval. Eligibility check due January 8; invited full proposals March 16, 2027. Projects start Q2 2028 or later."
+              "deadlineInstant": "2027-01-08T22:59:00Z",
+              "note": "Application platform explicitly says eighth call opened November 15, 2026 and closes January 8, 2027 at 23:59 CET; funding approval caveat retained."
             },
             "costs": {
               "supported": [],
@@ -2567,11 +2658,28 @@
                 "url": "https://iki-small-grants.de/wp-content/uploads/2026/10/Funding-Information-2027-Call-8.pdf",
                 "note": "Conditional timetable, organizational thresholds and scope.",
                 "checkedOn": "2026-10-29"
+              },
+              {
+                "url": "https://iki-small-grants.de/funding/",
+                "checkedOn": "2026-12-03",
+                "fields": [
+                  "application",
+                  "unknowns"
+                ],
+                "note": "Application platform explicitly says eighth call opened November 15, 2026 and closes January 8, 2027 at 23:59 CET; funding approval caveat retained."
+              },
+              {
+                "url": "https://oap.iki-small-grants.de/",
+                "checkedOn": "2026-12-03",
+                "fields": [
+                  "application",
+                  "unknowns"
+                ],
+                "note": "Application platform explicitly says eighth call opened November 15, 2026 and closes January 8, 2027 at 23:59 CET; funding approval caveat retained."
               }
             ],
             "unknowns": [
               "Final funding approval",
-              "Deadline time/timezone",
               "Fiscal sponsor structure",
               "Specific country classification at application"
             ]
@@ -2587,6 +2695,16 @@
             "url": "https://iki-small-grants.de/wp-content/uploads/2026/10/Funding-Information-2027-Call-8.pdf",
             "title": "2027 call funding information",
             "checkedOn": "2026-10-29"
+          },
+          {
+            "url": "https://iki-small-grants.de/funding/",
+            "title": "IKI Small Grants: eighth call 2027: freshness review",
+            "checkedOn": "2026-12-03"
+          },
+          {
+            "url": "https://oap.iki-small-grants.de/",
+            "title": "IKI Small Grants: eighth call 2027: freshness review",
+            "checkedOn": "2026-12-03"
           }
         ],
         "researchNotes": "Official program terms checked October 29, 2026. Eligibility requires applicant-level review; closed and conditional future rounds remain labeled. Exact deadline time is not established unless stated in the program terms. ",
@@ -2708,16 +2826,16 @@
               "min": null,
               "max": null,
               "durationMonths": null,
-              "basis": "current_offer",
+              "basis": "historical",
               "note": "Chapter describes $1,000; ISO currency not explicit in captured text and remains null."
             },
             "application": {
-              "route": "open",
+              "route": "closed",
               "url": "https://www.awesomefoundation.org/en/chapters/conservationandclimate",
               "opensOn": null,
               "closesOn": "2026-11-27",
               "deadlineInstant": null,
-              "note": "Next published deadline November 27; subsequent 2027 rounds listed. https://www.awesomefoundation.org/en/submissions/new?chapter=conservationandclimate."
+              "note": "Chapter lists November 27, 2026 followed by January 29, 2027. Retire the passed application period; next round held for full review."
             },
             "costs": {
               "supported": [],
@@ -2751,12 +2869,23 @@
                 "url": "https://www.awesomefoundation.org/en/faq",
                 "note": "Chapter model and general application rules.",
                 "checkedOn": "2026-10-29"
+              },
+              {
+                "url": "https://www.awesomefoundation.org/en/chapters/conservationandclimate",
+                "checkedOn": "2026-12-03",
+                "fields": [
+                  "application",
+                  "unknowns",
+                  "award.basis"
+                ],
+                "note": "Chapter lists November 27, 2026 followed by January 29, 2027. Retire the passed application period; next round held for full review."
               }
             ],
             "unknowns": [
               "ISO currency confirmation",
               "Deadline time/timezone",
-              "Fiscal sponsorship"
+              "Fiscal sponsorship",
+              "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
             ]
           }
         ],
@@ -2770,6 +2899,11 @@
             "url": "https://www.awesomefoundation.org/en/faq",
             "title": "Awesome Foundation FAQs",
             "checkedOn": "2026-10-29"
+          },
+          {
+            "url": "https://www.awesomefoundation.org/en/chapters/conservationandclimate",
+            "title": "Conservation and Climate chapter microgrants: freshness review",
+            "checkedOn": "2026-12-03"
           }
         ],
         "researchNotes": "Official program information checked October 29, 2026. Missing legal, geographic, award and application terms remain unverified; program review does not establish eligibility or an open round.",
@@ -6700,16 +6834,16 @@
               "min": null,
               "max": null,
               "durationMonths": 12,
-              "basis": "current_offer",
+              "basis": "historical",
               "note": "Guidelines state $1,500–$25,000 plus technical assistance; currency not explicitly named in the reviewed text. Lifetime recipient cap is $75,000."
             },
             "application": {
-              "route": "open",
+              "route": "closed",
               "url": "https://www.zerofoodprint.org/apply",
               "opensOn": "2026-10-01",
               "closesOn": "2026-11-04",
               "deadlineInstant": null,
-              "note": "October-round guidelines establish October 1–November 4, 2026. Page says midnight without a timezone; no exact instant inferred. An older FAQ says closed; the dated October guidelines and current call header establish this round."
+              "note": "Restore page explicitly says application window closed. Spring or summer 2027 is approximate, no exact next opening inferred."
             },
             "costs": {
               "supported": [],
@@ -6739,12 +6873,23 @@
                 "url": "https://drive.google.com/file/d/1hXD6faJRzOoUKe5kexyv9l1G2tl5-IOa/view",
                 "note": "Dated October-round rules establish the window, locations, implementation requirements and award structure.",
                 "checkedOn": "2026-10-29"
+              },
+              {
+                "url": "https://www.zerofoodprint.org/apply",
+                "checkedOn": "2026-12-03",
+                "fields": [
+                  "application",
+                  "unknowns",
+                  "award.basis"
+                ],
+                "note": "Restore page explicitly says application window closed. Spring or summer 2027 is approximate, no exact next opening inferred."
               }
             ],
             "unknowns": [
               "Exact cutoff time and timezone",
               "Currency confirmation",
-              "Project-specific practice and cost eligibility"
+              "Project-specific practice and cost eligibility",
+              "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
             ]
           }
         ],
@@ -6758,6 +6903,11 @@
             "url": "https://drive.google.com/file/d/1hXD6faJRzOoUKe5kexyv9l1G2tl5-IOa/view",
             "title": "Restore October 2026 guidelines (public funder-linked PDF)",
             "checkedOn": "2026-10-29"
+          },
+          {
+            "url": "https://www.zerofoodprint.org/apply",
+            "title": "Restore Grants: October 2026: freshness review",
+            "checkedOn": "2026-12-03"
           }
         ],
         "researchNotes": "Historical lead independently checked against public official sources on October 29, 2026. Only the named program is covered. Unknowns and closed rounds remain explicit.",
@@ -16191,12 +16341,12 @@
               "note": "USD 75,000 is the restricted round's allocation; individual award bounds not established."
             },
             "application": {
-              "route": "open",
+              "route": "closed",
               "url": "https://www.cpuc.ca.gov/capacitygrants",
               "opensOn": "2026-09-15",
               "closesOn": "2026-10-30",
               "deadlineInstant": null,
-              "note": "Restricted third cycle closes October 30 at 11:59 pm; source does not state timezone."
+              "note": "Owner publishes round 3 September 15 to October 30, 2026, 11:59pm. Timezone not established in this review; cutoff has passed."
             },
             "costs": {
               "supported": [],
@@ -16214,11 +16364,21 @@
                 "url": "https://www.cpuc.ca.gov/capacitygrants",
                 "note": "Official program evidence for the stated terms; limits and source conflicts remain in application notes and unknowns.",
                 "checkedOn": "2026-10-29"
+              },
+              {
+                "url": "https://www.cpuc.ca.gov/capacitygrants",
+                "checkedOn": "2026-12-03",
+                "fields": [
+                  "application",
+                  "unknowns"
+                ],
+                "note": "Owner publishes round 3 September 15 to October 30, 2026, 11:59pm. Timezone not established in this review; cutoff has passed."
               }
             ],
             "unknowns": [
               "Cutoff timezone, per-award ceiling and full legal-status/cost rules",
-              "Fiscal sponsorship not established"
+              "Fiscal sponsorship not established",
+              "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
             ]
           }
         ],
@@ -16227,6 +16387,11 @@
             "url": "https://www.cpuc.ca.gov/capacitygrants",
             "title": "CEA-LAT — round 3, ZIP 91326 only",
             "checkedOn": "2026-10-29"
+          },
+          {
+            "url": "https://www.cpuc.ca.gov/capacitygrants",
+            "title": "CEA-LAT: round 3, ZIP 91326 only: freshness review",
+            "checkedOn": "2026-12-03"
           }
         ],
         "researchNotes": "Public official-source review of historical leads. This records the named programs only; closed rounds and unresolved terms remain explicit.",
@@ -16937,12 +17102,12 @@
               "note": ""
             },
             "application": {
-              "route": "open",
+              "route": "closed",
               "url": "https://dao.rocketpool.net/t/round-42-gmc-call-for-grant-applications-deadline-is-november-7/4070",
               "opensOn": "2026-10-07",
               "closesOn": "2026-11-07",
               "deadlineInstant": "2026-11-07T23:59:00Z",
-              "note": "November 7, 23:59 UTC deadline. Late submissions move to the next period. Bounties and retrospective awards use separate threads."
+              "note": "Round 42 owner governance call accepts timestamps through November 7, 2026 at 23:59 UTC; later applications carry to next award period."
             },
             "costs": {
               "supported": [],
@@ -16966,11 +17131,21 @@
                 "url": "https://rocketpool.net/governance/grants-management-committee",
                 "note": "Supplementary official context; see application notes for the source comparison.",
                 "checkedOn": "2026-10-29"
+              },
+              {
+                "url": "https://dao.rocketpool.net/t/round-42-gmc-call-for-grant-applications-deadline-is-november-7/4070",
+                "checkedOn": "2026-12-03",
+                "fields": [
+                  "application",
+                  "unknowns"
+                ],
+                "note": "Round 42 owner governance call accepts timestamps through November 7, 2026 at 23:59 UTC; later applications carry to next award period."
               }
             ],
             "unknowns": [
               "Award size, payment asset and contract terms",
-              "Fiscal sponsorship not established"
+              "Fiscal sponsorship not established",
+              "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
             ]
           }
         ],
@@ -16984,6 +17159,11 @@
             "url": "https://rocketpool.net/governance/grants-management-committee",
             "title": "GMC grants — round 42 — supplementary official evidence",
             "checkedOn": "2026-10-29"
+          },
+          {
+            "url": "https://dao.rocketpool.net/t/round-42-gmc-call-for-grant-applications-deadline-is-november-7/4070",
+            "title": "GMC grants: round 42: freshness review",
+            "checkedOn": "2026-12-03"
           }
         ],
         "researchNotes": "Public official-source review of historical leads. This records the named programs only; closed rounds and unresolved terms remain explicit.",
@@ -18053,16 +18233,16 @@
               "min": 5000,
               "max": 25000,
               "durationMonths": null,
-              "basis": "current_offer",
+              "basis": "historical",
               "note": "Published range; awards may be lower than requested."
             },
             "application": {
-              "route": "open",
+              "route": "closed",
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSc_6C9WO9PEXS3r1BN_Qq5LOL9xtoEux0pC6xTmxUlpxlanxg/viewform",
               "opensOn": null,
               "closesOn": "2026-11-09",
               "deadlineInstant": "2026-11-10T07:59:00Z",
-              "note": "Form specifies November 9, 2026, 11:59 pm PST (UTC−8). Theme exceptions are possible under the 2026 form; email proposals are not accepted."
+              "note": "Linked 2026 application form says no longer accepting responses."
             },
             "costs": {
               "supported": [
@@ -18110,13 +18290,24 @@
                 ],
                 "note": "One proposal per project/cycle and recipient reporting.",
                 "checkedOn": "2026-10-29"
+              },
+              {
+                "url": "https://docs.google.com/forms/d/e/1FAIpQLSc_6C9WO9PEXS3r1BN_Qq5LOL9xtoEux0pC6xTmxUlpxlanxg/viewform",
+                "checkedOn": "2026-12-03",
+                "fields": [
+                  "application",
+                  "unknowns",
+                  "award.basis"
+                ],
+                "note": "Linked 2026 application form says no longer accepting responses."
               }
             ],
             "unknowns": [
               "Fiscal sponsorship and country-specific payment feasibility.",
               "General guidelines exclude committee members outright; the 2026 form describes a Board-approval exception. Confirm before relying on it.",
               "The call supports software while the exclusions cover website/media production; confirm borderline projects.",
-              "Project duration and detailed cost approval."
+              "Project duration and detailed cost approval.",
+              "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
             ]
           }
         ],
@@ -18140,6 +18331,11 @@
             "url": "https://hackerinitiative.org/application-faq/",
             "title": "Hacker Initiative — official terms",
             "checkedOn": "2026-10-29"
+          },
+          {
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSc_6C9WO9PEXS3r1BN_Qq5LOL9xtoEux0pC6xTmxUlpxlanxg/viewform",
+            "title": "Signal/Noise: 2026 grant cycle: freshness review",
+            "checkedOn": "2026-12-03"
           }
         ],
         "researchNotes": "Manual discovery test; only cited fields reviewed. Unknowns and source conflicts remain explicit.",
@@ -18506,9 +18702,9 @@
               "route": "open",
               "url": "https://www.peoplepowered.org/climate-democracy-accelerator",
               "opensOn": "2026-10-07",
-              "closesOn": "2026-11-27",
-              "deadlineInstant": "2026-11-27T23:59:00Z",
-              "note": "Applications October 7–November 27, 2026, 11:59 pm UTC; training March–August 2027. Application form linked from the official page."
+              "closesOn": "2026-12-04",
+              "deadlineInstant": "2026-12-04T23:59:00Z",
+              "note": "Owner extends the March 2027 cohort application period to December 4, 2026 at 23:59 UTC."
             },
             "costs": {
               "supported": [],
@@ -18526,6 +18722,15 @@
                 ],
                 "note": "Reviewed application dates, eligibility and funding due diligence; government bodies cannot receive grants directly.",
                 "checkedOn": "2026-10-29"
+              },
+              {
+                "url": "https://www.peoplepowered.org/climate-democracy-accelerator",
+                "checkedOn": "2026-12-03",
+                "fields": [
+                  "application",
+                  "unknowns"
+                ],
+                "note": "Owner extends the March 2027 cohort application period to December 4, 2026 at 23:59 UTC."
               }
             ],
             "unknowns": [
@@ -18539,6 +18744,11 @@
             "url": "https://www.peoplepowered.org/climate-democracy-accelerator",
             "title": "People Powered — official terms",
             "checkedOn": "2026-10-29"
+          },
+          {
+            "url": "https://www.peoplepowered.org/climate-democracy-accelerator",
+            "title": "Climate Democracy Accelerator: March 2027 cohort: freshness review",
+            "checkedOn": "2026-12-03"
           }
         ],
         "researchNotes": "Manual discovery test; only cited fields reviewed. Unknowns and source conflicts remain explicit.",
@@ -18951,16 +19161,16 @@
               "min": null,
               "max": null,
               "durationMonths": null,
-              "basis": "current_offer",
+              "basis": "historical",
               "note": "BRL 17,760,000 is the total call pool, expected to support up to seven projects; no individual award range verified."
             },
             "application": {
-              "route": "open",
+              "route": "closed",
               "url": "https://chamadas.funbio.org.br/floresta-viva-sao-francisco",
               "opensOn": "2026-10-01",
               "closesOn": "2026-12-02",
               "deadlineInstant": "2026-12-02T22:00:00Z",
-              "note": "Deadline December 2, 19:00 Brasília (UTC−3). Opened October 1. Use the official page submission button; its inline plural-path URL and directory link failed retrieval."
+              "note": "Named FUNBIO call marked Chamada Encerrada, with December 2, 2026 at 19:00 Brasilia cutoff."
             },
             "costs": {
               "supported": [],
@@ -18978,11 +19188,22 @@
                 ],
                 "note": "Production call overview reviewed; regulation endpoint returned no readable terms.",
                 "checkedOn": "2026-10-29"
+              },
+              {
+                "url": "https://chamadas.funbio.org.br/floresta-viva-sao-francisco",
+                "checkedOn": "2026-12-03",
+                "fields": [
+                  "application",
+                  "unknowns",
+                  "award.basis"
+                ],
+                "note": "Named FUNBIO call marked Chamada Encerrada, with December 2, 2026 at 19:00 Brasilia cutoff."
               }
             ],
             "unknowns": [
               "Regulation unavailable: full legal eligibility, fiscal sponsorship, award bounds, cost rules, duration and attachments need review.",
-              "Authenticated application flow not tested."
+              "Authenticated application flow not tested.",
+              "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
             ]
           },
           {
@@ -19068,6 +19289,11 @@
             "url": "https://chamadas.funbio.org.br/articulacao-institucional",
             "title": "Articulação Institucional, Chamada 11/2026: call page and Errata 01/2026",
             "checkedOn": "2026-11-15"
+          },
+          {
+            "url": "https://chamadas.funbio.org.br/floresta-viva-sao-francisco",
+            "title": "Floresta Viva: Águas do São Francisco, Edital 04/2026: freshness review",
+            "checkedOn": "2026-12-03"
           }
         ],
         "researchNotes": "Manual discovery test; only cited fields reviewed. Unknowns and source conflicts remain explicit.",
@@ -19535,16 +19761,16 @@
           "min": 25000,
           "max": 25000,
           "durationMonths": 4,
-          "basis": "current_offer",
+          "basis": "historical",
           "note": "BRL 25,000 per project. BRL 350,000 total pool: up to 14 awards, eight Amazon and six other biomes; 90% initially, 10% after reporting."
         },
         "application": {
-          "route": "open",
+          "route": "closed",
           "url": "https://bd.casa.org.br/CasaDigital/Create?chamadaId=71",
           "opensOn": "2026-11-23",
           "closesOn": "2026-11-26",
           "deadlineInstant": "2026-11-26T21:00:00Z",
-          "note": "Second window, 18:00 Brasília. First window November 16–20 retained here. Execution ends March 26, 2027; reporting April 26. Selection depends on remaining funds."
+          "note": "Owner call section 3.4 gives second-stage cutoff November 26, 2026 at 18:00 Brasilia. Cutoff passed."
         },
         "costs": {
           "supported": [
@@ -19578,10 +19804,21 @@
             "url": "https://bd.casa.org.br/CasaDigital/Create?chamadaId=71",
             "checkedOn": "2026-11-24",
             "note": "Application form retrieved; not submitted."
+          },
+          {
+            "url": "https://casa.org.br/chamadas/apoio-emergencial-incendios-e-resiliencia-climatica-2026/",
+            "checkedOn": "2026-12-03",
+            "fields": [
+              "application",
+              "unknowns",
+              "award.basis"
+            ],
+            "note": "Owner call section 3.4 gives second-stage cutoff November 26, 2026 at 18:00 Brasilia. Cutoff passed."
           }
         ],
         "unknowns": [
-          "Remaining funds; complete cost exclusions. Eligibility requires manual review."
+          "Remaining funds; complete cost exclusions. Eligibility requires manual review.",
+          "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
         ]
       },
       "sources": [

@@ -5,7 +5,8 @@ import {createHash} from 'node:crypto';
 import {validateResearch} from '../scripts/research-validation.mjs';
 import {validConditions, checkConditions} from '../dist/matching.mjs';
 import {upcomingWindows} from '../dist/deadlines.mjs';
-import {auditCatalog, auditInput, beforeDiscovery, inputBeforeDiscovery, discoveryArchive, beforeLatestDiscovery, inputBeforeLatestDiscovery, latestDiscoveryArchive} from './helpers/audit-revisions.mjs';
+import {auditCatalog, auditInput, beforeDiscovery, inputBeforeDiscovery, discoveryArchive} from './helpers/audit-revisions.mjs';
+import {catalogBeforeFreshness,inputBeforeFreshness,latestDiscoveryArchive} from './helpers/freshness-2026-12-03.mjs';
 
 const read = path => JSON.parse(fs.readFileSync(new URL('../'+path, import.meta.url)));
 const canonical = v => Array.isArray(v) ? v.map(canonical) : v && typeof v === 'object'
@@ -19,10 +20,10 @@ const schema=read('dist/data/enrichment.schema.json');
 test('November 30 discovery preserves prior records and uses the exact CodeSupply cutoff', () => {
   const current=read('dist/data/funders.json');
   const digest=value=>createHash('sha256').update(JSON.stringify(value)).digest('hex');
-  assert.equal(digest(beforeLatestDiscovery(current).funds),latestDiscoveryArchive.priorCatalogFundsSha256);
-  assert.equal(digest(inputBeforeLatestDiscovery('research/supplemental-funders.json',read('research/supplemental-funders.json'))),latestDiscoveryArchive.priorManifestSha256);
-  assert.equal(digest(inputBeforeLatestDiscovery('research/history-intake.json',read('research/history-intake.json'))),latestDiscoveryArchive.priorIntakeSha256);
-  assert.equal(digest(inputBeforeLatestDiscovery('research/program-conditions.json',read('research/program-conditions.json'))),latestDiscoveryArchive.priorConditionsSha256);
+  assert.equal(digest(catalogBeforeFreshness(current).funds),latestDiscoveryArchive.priorCatalogFundsSha256);
+  assert.equal(digest(inputBeforeFreshness('research/supplemental-funders.json',read('research/supplemental-funders.json'))),latestDiscoveryArchive.priorManifestSha256);
+  assert.equal(digest(inputBeforeFreshness('research/history-intake.json',read('research/history-intake.json'))),latestDiscoveryArchive.priorIntakeSha256);
+  assert.equal(digest(inputBeforeFreshness('research/program-conditions.json',read('research/program-conditions.json'))),latestDiscoveryArchive.priorConditionsSha256);
   const fund=current.funds.find(f=>f.id===latestDiscoveryArchive.fundId);
   validateResearch(fund.enrichment,schema);
   const id=latestDiscoveryArchive.addition.program.id;
@@ -34,23 +35,23 @@ test('November 30 discovery preserves prior records and uses the exact CodeSuppl
   assert.ok(upcomingWindows([fund],new Date('2027-01-03T10:59:59Z'),21).some(w=>w.program.id===id));
   assert.ok(!upcomingWindows([fund],new Date('2027-01-03T11:00:01Z'),21).some(w=>w.program.id===id));
   const corrupt=structuredClone(current);
-  corrupt.funds.find(f=>f.id===fund.id).enrichment.programs[0].award.max=1;
-  assert.throws(()=>beforeLatestDiscovery(corrupt),/discovery may only append/);
+  corrupt.funds.find(f=>f.id===fund.id).enrichment.programs.at(-1).award.max=1;
+  assert.throws(()=>catalogBeforeFreshness(corrupt),/CodeSupply addition/);
 });
 
 test('November 23 discovery preserves all prior records and expires the new Casa window', () => {
   const current=read('dist/data/funders.json');
   const digest=value=>createHash('sha256').update(JSON.stringify(value)).digest('hex');
   assert.equal(digest(beforeDiscovery(current).funds),discoveryArchive.priorCatalogFundsSha256);
-  assert.equal(digest(inputBeforeDiscovery('research/supplemental-funders.json',read('research/supplemental-funders.json'))),discoveryArchive.priorManifestSha256);
-  const fund=current.funds.find(f=>f.id===discoveryArchive.fundId);
+  assert.equal(digest(inputBeforeDiscovery('research/supplemental-funders.json',inputBeforeFreshness('research/supplemental-funders.json',read('research/supplemental-funders.json')))),discoveryArchive.priorManifestSha256);
+  const fund=catalogBeforeFreshness(current).funds.find(f=>f.id===discoveryArchive.fundId);
   validateResearch(fund.enrichment,schema);
   const id=discoveryArchive.addition.program.id;
   assert.ok(upcomingWindows([fund],new Date('2026-11-24T12:00:00Z'),21).some(w=>w.program.id===id));
   assert.ok(!upcomingWindows([fund],new Date('2026-11-26T21:00:01Z'),21).some(w=>w.program.id===id));
   const corrupt=structuredClone(current);
   corrupt.funds.find(f=>f.id===fund.id).enrichment.programs[0].award.max=1;
-  assert.throws(()=>beforeDiscovery(corrupt),/discovery may only append/);
+  assert.throws(()=>beforeDiscovery(corrupt),/freshness may only change/);
 });
 
 test('Monday research preserves all 699 full records and every prior program/source revision', () => {

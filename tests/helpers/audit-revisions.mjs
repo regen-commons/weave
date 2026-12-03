@@ -1,42 +1,15 @@
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
-import {beforeProgramRevisions,inputBeforeRevisions,loadRevisions} from '../../scripts/revision-history.mjs';
+import {inputBeforeRevisions,loadRevisions} from '../../scripts/revision-history.mjs';
 import {catalogBefore,manifestBefore,conditionsBefore} from './reverification-2026-11-15.mjs';
 import {catalogBeforeNames,inputBeforeNames,fileBeforeNames,renamedPaths} from './name-normalization.mjs';
+import {catalogBeforeFreshness,inputWithoutCodeSupply} from './freshness-2026-12-03.mjs';
 const root=new URL('../../',import.meta.url);
 const sha256=bytes=>createHash('sha256').update(bytes).digest('hex');
-export const latestDiscoveryArchive=JSON.parse(fs.readFileSync(new URL('research/maintenance-history/discovery-2026-11-30/preservation.json',root)));
-export function beforeLatestDiscovery(data) {
-  const restored=structuredClone(data);
-  const fund=restored.funds.find(f=>f.id===latestDiscoveryArchive.fundId);
-  const {program,sources}=latestDiscoveryArchive.addition;
-  assert.deepEqual(fund.enrichment.programs.pop(),program);
-  assert.deepEqual(fund.enrichment.sources.splice(-sources.length),sources);
-  fund.additionalSources=fund.enrichment.sources.slice(1).map(s=>s.url);
-  for(const {field,before,after} of latestDiscoveryArchive.displayChanges) {
-    assert.deepEqual(fund[field],after,'archived discovery display '+field);
-    fund[field]=before;
-  }
-  assert.equal(sha256(JSON.stringify(restored.funds)),latestDiscoveryArchive.priorCatalogFundsSha256,'discovery may only append the archived program and sources');
-  return {...restored,...structuredClone(latestDiscoveryArchive.priorTopLevel)};
-}
-export function inputBeforeLatestDiscovery(path,value) {
-  if(!['research/supplemental-funders.json','research/history-intake.json','research/program-conditions.json'].includes(path)) return value;
-  const restored=structuredClone(value);
-  const {program,sources,intakeAdditions,conditions}=latestDiscoveryArchive.addition;
-  if(path==='research/history-intake.json') assert.deepEqual(restored.reviewed.splice(-intakeAdditions.length),intakeAdditions);
-  else if(path==='research/program-conditions.json') assert.deepEqual(restored.conditions.splice(-conditions.length),conditions);
-  else {
-    const fund=restored.funds.find(f=>f.fund.id===latestDiscoveryArchive.fundId);
-    assert.deepEqual(fund.enrichment.programs.pop(),program);
-    assert.deepEqual(fund.enrichment.sources.splice(-sources.length),sources);
-  }
-  return restored;
-}
 export const discoveryArchive=JSON.parse(fs.readFileSync(new URL('research/maintenance-history/discovery-2026-11-23/preservation.json',root)));
 export function beforeDiscovery(data) {
-  const restored=beforeLatestDiscovery(data);
+  const restored=catalogBeforeFreshness(data);
   const fund=restored.funds.find(f=>f.id===discoveryArchive.fundId);
   assert.deepEqual(fund.enrichment.programs.pop(),discoveryArchive.addition.program);
   assert.deepEqual(fund.enrichment.sources.splice(-discoveryArchive.addition.sources.length),discoveryArchive.addition.sources);
@@ -49,23 +22,34 @@ export function beforeDiscovery(data) {
   return {...restored,...structuredClone(discoveryArchive.priorTopLevel)};
 }
 export function inputBeforeDiscovery(path,value) {
-  const restored=inputBeforeLatestDiscovery(path,value);
-  if(!['research/supplemental-funders.json','research/history-intake.json'].includes(path)) return restored;
+  if(!['research/supplemental-funders.json','research/history-intake.json'].includes(path)) return value;
+  const restored=structuredClone(value);
   if(path==='research/history-intake.json') assert.deepEqual(restored.reviewed.pop(),discoveryArchive.intakeAddition);
   else assert.deepEqual(restored.programAdditions.pop(),discoveryArchive.addition);
   return restored;
 }
 
 // Historical audits check the catalog compiled on October 30, 2026. Undo the
-// November discoveries, journaled revisions, name normalizations and finally
+// CodeSupply, December 3 freshness, November 23 discovery, earlier journaled revisions, name normalizations and finally
 // the November 15 appends that preceded the journal.
-export const beforeRevisions=data=>catalogBeforeNames(beforeProgramRevisions(beforeDiscovery(data),root));
+export function beforeRevisions(data) {
+  const restored=beforeDiscovery(data);
+  for(const revision of loadRevisions(root).filter(r=>!r.id.startsWith('2026-12-03-freshness-')).reverse()) {
+    const index=restored.funds.findIndex(f=>f.id===revision.fundId);
+    restored.funds[index]=structuredClone(revision.priorFundRecord);
+  }
+  return catalogBeforeNames(restored);
+}
 export const auditCatalog=data=>catalogBefore(beforeRevisions(data));
 const appendsUndone={
   'research/supplemental-funders.json':manifestBefore,
   'research/program-conditions.json':conditionsBefore,
 };
-export const auditInput=path=>(appendsUndone[path]??(value=>value))(inputBeforeNames(path,inputBeforeDiscovery(path,inputBeforeRevisions(path,root))));
+export function auditInput(path) {
+  const current=JSON.parse(fs.readFileSync(new URL(path,root)));
+  const beforeRevisions=inputBeforeRevisions(path,root,inputWithoutCodeSupply(path,current));
+  return (appendsUndone[path]??(value=>value))(inputBeforeNames(path,inputBeforeDiscovery(path,beforeRevisions)));
+}
 
 // Files the November 15 pass changed are rebuilt from the audit views. Any other file
 // uses the hash recorded before its first journaled revision, or its current bytes

@@ -1,0 +1,1737 @@
+{
+  "version": 1,
+  "id": "2026-12-03-freshness-116",
+  "fundId": "rec5ss8O441Ps5AbK",
+  "programId": "boundless-san-francisco2026",
+  "expectedFundSha256": "2cf3e62ded1dba57339b465cbeca1f4cc29598f85fd5ca69144b3dd4c47a9d5a",
+  "reviewedOn": "2026-12-03",
+  "reason": "Named competition extended applications to October 15, 2026 at 17:00 Pacific; registration was required by September 11. Published cutoff passed.",
+  "afterProgram": {
+    "id": "boundless-san-francisco2026",
+    "name": "Boundless San Francisco 2026",
+    "instrument": "mixed",
+    "focus": [
+      "Philanthropic access",
+      "Social innovation"
+    ],
+    "beneficiaries": [],
+    "geography": {
+      "workCountries": [
+        "US"
+      ],
+      "applicantCountries": [],
+      "scope": "City and County of San Francisco primarily; international lead entities permitted. Bay Area exception limited to 25% of activity.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [
+        "Registered nonprofit",
+        "Fiscally sponsored project",
+        "University",
+        "Tribal/government entity",
+        "For-profit organisation"
+      ],
+      "fiscalSponsorship": "accepted",
+      "requirements": [
+        "Single legally accountable lead in good legal/financial standing; international entities can qualify.",
+        "Primary benefit San Francisco; maximum 25% of project activities benefiting other Bay Area counties.",
+        "Mandatory peer application reviews; charitable-use/expenditure-responsibility conditions."
+      ],
+      "exclusions": [
+        "Individual as lead",
+        "501(c)(4) as lead"
+      ]
+    },
+    "award": {
+      "currency": "USD",
+      "min": 10000000,
+      "max": 50000000,
+      "durationMonths": null,
+      "basis": "historical",
+      "note": "Final award per organisation USD 10 m–50 m; finalist development grants and optional below-market capital separate."
+    },
+    "application": {
+      "route": "closed",
+      "url": "https://boundless-sf.leverforchange.org/timeline",
+      "opensOn": "2026-08-05",
+      "closesOn": "2026-10-15",
+      "deadlineInstant": "2026-10-16T00:00:00Z",
+      "note": "Named competition extended applications to October 15, 2026 at 17:00 Pacific; registration was required by September 11. Published cutoff passed."
+    },
+    "costs": {
+      "supported": [],
+      "excluded": [
+        "Noncharitable use",
+        "Lobbying/political work",
+        "Entire grant used as general operating support",
+        "Indirect costs above 29% of direct costs"
+      ]
+    },
+    "evidence": [
+      {
+        "fields": [
+          "programs.0.name",
+          "programs.0.instrument",
+          "programs.0.applicants",
+          "programs.0.geography",
+          "programs.0.award",
+          "programs.0.application",
+          "programs.0.costs"
+        ],
+        "url": "https://boundless-sf.leverforchange.org/timeline",
+        "note": "Program or grantmaking policy provides the stated terms; missing fields remain unknown.",
+        "checkedOn": "2026-10-15"
+      },
+      {
+        "fields": [
+          "programs.0.applicants",
+          "programs.0.geography",
+          "programs.0.award",
+          "programs.0.costs"
+        ],
+        "url": "https://boundless-sf.leverforchange.org/rules",
+        "note": "Rules define lead eligibility, fiscal sponsors, award band and use restrictions.",
+        "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://boundless-sf.leverforchange.org/timeline",
+        "checkedOn": "2026-12-03",
+        "fields": [
+          "application",
+          "unknowns",
+          "award.basis"
+        ],
+        "note": "Named competition extended applications to October 15, 2026 at 17:00 Pacific; registration was required by September 11. Published cutoff passed."
+      }
+    ],
+    "unknowns": [
+      "Final negotiated award form, amount and implementation term",
+      "Any future competition access after the registered-applicant deadline",
+      "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://boundless-sf.leverforchange.org/timeline",
+      "title": "Boundless San Francisco 2026: freshness review",
+      "checkedOn": "2026-12-03"
+    }
+  ],
+  "screening": {
+    "conditions": [],
+    "rules": []
+  },
+  "beforeProgram": {
+    "id": "boundless-san-francisco2026",
+    "name": "Boundless San Francisco 2026",
+    "instrument": "mixed",
+    "focus": [
+      "Philanthropic access",
+      "Social innovation"
+    ],
+    "beneficiaries": [],
+    "geography": {
+      "workCountries": [
+        "US"
+      ],
+      "applicantCountries": [],
+      "scope": "City and County of San Francisco primarily; international lead entities permitted. Bay Area exception limited to 25% of activity.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [
+        "Registered nonprofit",
+        "Fiscally sponsored project",
+        "University",
+        "Tribal/government entity",
+        "For-profit organisation"
+      ],
+      "fiscalSponsorship": "accepted",
+      "requirements": [
+        "Single legally accountable lead in good legal/financial standing; international entities can qualify.",
+        "Primary benefit San Francisco; maximum 25% of project activities benefiting other Bay Area counties.",
+        "Mandatory peer application reviews; charitable-use/expenditure-responsibility conditions."
+      ],
+      "exclusions": [
+        "Individual as lead",
+        "501(c)(4) as lead"
+      ]
+    },
+    "award": {
+      "currency": "USD",
+      "min": 10000000,
+      "max": 50000000,
+      "durationMonths": null,
+      "basis": "current_offer",
+      "note": "Final award per organisation USD 10 m–50 m; finalist development grants and optional below-market capital separate."
+    },
+    "application": {
+      "route": "restricted",
+      "url": "https://boundless-sf.leverforchange.org/timeline",
+      "opensOn": "2026-08-05",
+      "closesOn": "2026-10-15",
+      "deadlineInstant": "2026-10-16T00:00:00Z",
+      "note": "Only organisations registered by 11 September 2026 can submit; application extended to 15 October 2026 at 17:00 Pacific."
+    },
+    "costs": {
+      "supported": [],
+      "excluded": [
+        "Noncharitable use",
+        "Lobbying/political work",
+        "Entire grant used as general operating support",
+        "Indirect costs above 29% of direct costs"
+      ]
+    },
+    "evidence": [
+      {
+        "fields": [
+          "programs.0.name",
+          "programs.0.instrument",
+          "programs.0.applicants",
+          "programs.0.geography",
+          "programs.0.award",
+          "programs.0.application",
+          "programs.0.costs"
+        ],
+        "url": "https://boundless-sf.leverforchange.org/timeline",
+        "note": "Program or grantmaking policy provides the stated terms; missing fields remain unknown.",
+        "checkedOn": "2026-10-15"
+      },
+      {
+        "fields": [
+          "programs.0.applicants",
+          "programs.0.geography",
+          "programs.0.award",
+          "programs.0.costs"
+        ],
+        "url": "https://boundless-sf.leverforchange.org/rules",
+        "note": "Rules define lead eligibility, fiscal sponsors, award band and use restrictions.",
+        "checkedOn": "2026-10-15"
+      }
+    ],
+    "unknowns": [
+      "Final negotiated award form, amount and implementation term",
+      "Any future competition access after the registered-applicant deadline"
+    ]
+  },
+  "priorFundRecord": {
+    "id": "rec5ss8O441Ps5AbK",
+    "name": "Lever for Change",
+    "displayName": "Lever for Change",
+    "program": "Boundless San Francisco 2026",
+    "description": "Connects donors with organisations through customised open calls, rigorous review and philanthropic networks.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Gender & racial equity",
+      "Employment & livelihoods",
+      "Climate & environment"
+    ],
+    "regions": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "North America",
+      "Latin America & Caribbean",
+      "Middle East",
+      "Oceania"
+    ],
+    "approaches": [
+      "Inclusion",
+      "Equity",
+      "Collaboration",
+      "Networks-of-networks",
+      "Ecosystems"
+    ],
+    "grantBands": [
+      "Very large"
+    ],
+    "website": "https://www.leverforchange.org/",
+    "evidenceUrl": "https://leverforchange.org/",
+    "additionalSources": [
+      "https://leverforchange.org/about-us/",
+      "https://leverforchange.org/open-calls/boundless-san-francisco/",
+      "https://boundless-sf.leverforchange.org/rules",
+      "https://boundless-sf.leverforchange.org/timeline"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "restricted",
+    "accessDetail": "Only organisations registered by 11 September 2026 can submit; application extended to 15 October 2026 at 17:00 Pacific.",
+    "amount": "Final award per organisation USD 10 m–50 m; finalist development grants and optional below-market capital separate.",
+    "timing": "Only organisations registered by 11 September 2026 can submit; application extended to 15 October 2026 at 17:00 Pacific.",
+    "deadlineDate": "2026-10-15",
+    "deadlineInstant": "2026-10-16T00:00:00Z",
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [],
+    "fieldsFilled": 11,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "rec5ss8O441Ps5AbK",
+      "researchedOn": "2026-10-15",
+      "name": "Lever for Change",
+      "summary": "Connects donors with organisations through customised open calls, rigorous review and philanthropic networks.",
+      "themes": [
+        "Philanthropic access",
+        "Social innovation"
+      ],
+      "regions": [
+        "Africa",
+        "Asia",
+        "Europe",
+        "North America",
+        "Latin America & Caribbean",
+        "Middle East",
+        "Oceania"
+      ],
+      "focus": [
+        "Philanthropic access",
+        "Social innovation"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "boundless-san-francisco2026",
+          "name": "Boundless San Francisco 2026",
+          "instrument": "mixed",
+          "focus": [
+            "Philanthropic access",
+            "Social innovation"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [
+              "US"
+            ],
+            "applicantCountries": [],
+            "scope": "City and County of San Francisco primarily; international lead entities permitted. Bay Area exception limited to 25% of activity.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Registered nonprofit",
+              "Fiscally sponsored project",
+              "University",
+              "Tribal/government entity",
+              "For-profit organisation"
+            ],
+            "fiscalSponsorship": "accepted",
+            "requirements": [
+              "Single legally accountable lead in good legal/financial standing; international entities can qualify.",
+              "Primary benefit San Francisco; maximum 25% of project activities benefiting other Bay Area counties.",
+              "Mandatory peer application reviews; charitable-use/expenditure-responsibility conditions."
+            ],
+            "exclusions": [
+              "Individual as lead",
+              "501(c)(4) as lead"
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": 10000000,
+            "max": 50000000,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "Final award per organisation USD 10 m–50 m; finalist development grants and optional below-market capital separate."
+          },
+          "application": {
+            "route": "restricted",
+            "url": "https://boundless-sf.leverforchange.org/timeline",
+            "opensOn": "2026-08-05",
+            "closesOn": "2026-10-15",
+            "deadlineInstant": "2026-10-16T00:00:00Z",
+            "note": "Only organisations registered by 11 September 2026 can submit; application extended to 15 October 2026 at 17:00 Pacific."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": [
+              "Noncharitable use",
+              "Lobbying/political work",
+              "Entire grant used as general operating support",
+              "Indirect costs above 29% of direct costs"
+            ]
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.name",
+                "programs.0.instrument",
+                "programs.0.applicants",
+                "programs.0.geography",
+                "programs.0.award",
+                "programs.0.application",
+                "programs.0.costs"
+              ],
+              "url": "https://boundless-sf.leverforchange.org/timeline",
+              "note": "Program or grantmaking policy provides the stated terms; missing fields remain unknown.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "fields": [
+                "programs.0.applicants",
+                "programs.0.geography",
+                "programs.0.award",
+                "programs.0.costs"
+              ],
+              "url": "https://boundless-sf.leverforchange.org/rules",
+              "note": "Rules define lead eligibility, fiscal sponsors, award band and use restrictions.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "Final negotiated award form, amount and implementation term",
+            "Any future competition access after the registered-applicant deadline"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://leverforchange.org/",
+          "title": "Lever for Change | Discover New Potential",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://leverforchange.org/about-us/",
+          "title": "About Us - Lever for Change",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://leverforchange.org/open-calls/boundless-san-francisco/",
+          "title": "Boundless San Francisco overview",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://boundless-sf.leverforchange.org/rules",
+          "title": "Boundless San Francisco Rules",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://boundless-sf.leverforchange.org/timeline",
+          "title": "Boundless San Francisco Timeline",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "Full official rules and timeline reviewed. Registration gate retained despite overview showing Open; old 9 October sidebar date superseded by explicit 15 October extension. Monetary grants and optional debt distinguished.",
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://leverforchange.org/",
+          "note": "Official source describes the mission and activities summarised here.",
+          "checkedOn": "2026-10-15"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "boundless-san-francisco2026",
+    "followUp": {
+      "checkedOn": "2026-10-15",
+      "sourceRecordId": "rec5ss8O441Ps5AbK",
+      "previousStatus": "source_reviewed",
+      "outcome": "program_terms_added",
+      "sources": [
+        {
+          "url": "https://boundless-sf.leverforchange.org/rules",
+          "title": "Rules",
+          "outcome": "policy"
+        },
+        {
+          "url": "https://boundless-sf.leverforchange.org/timeline",
+          "title": "Timeline",
+          "outcome": "policy"
+        }
+      ],
+      "notes": "Open Calls→Boundless SF→full Rules and Timeline. Verified worldwide eligible entity alternatives, sponsor option, San Francisco benefit, USD 10 m–50 m final awards and registration-gated 15 October extension.",
+      "remainingGaps": []
+    }
+  },
+  "retainedSources": [
+    {
+      "url": "https://leverforchange.org/",
+      "title": "Lever for Change | Discover New Potential",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://leverforchange.org/about-us/",
+      "title": "About Us - Lever for Change",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://leverforchange.org/open-calls/boundless-san-francisco/",
+      "title": "Boundless San Francisco overview",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://boundless-sf.leverforchange.org/rules",
+      "title": "Boundless San Francisco Rules",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://boundless-sf.leverforchange.org/timeline",
+      "title": "Boundless San Francisco Timeline",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://boundless-sf.leverforchange.org/timeline",
+      "title": "Boundless San Francisco 2026: freshness review",
+      "checkedOn": "2026-12-03"
+    }
+  ],
+  "changedFields": [
+    "award",
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.note",
+    "application.route",
+    "award.basis",
+    "unknowns"
+  ],
+  "edits": [
+    {
+      "path": "research/expanded-0.json",
+      "keys": [
+        105,
+        "programs",
+        0
+      ],
+      "before": {
+        "id": "boundless-san-francisco2026",
+        "name": "Boundless San Francisco 2026",
+        "instrument": "mixed",
+        "focus": [
+          "Philanthropic access",
+          "Social innovation"
+        ],
+        "beneficiaries": [],
+        "geography": {
+          "workCountries": [
+            "US"
+          ],
+          "applicantCountries": [],
+          "scope": "City and County of San Francisco primarily; international lead entities permitted. Bay Area exception limited to 25% of activity.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [
+            "Registered nonprofit",
+            "Fiscally sponsored project",
+            "University",
+            "Tribal/government entity",
+            "For-profit organisation"
+          ],
+          "fiscalSponsorship": "accepted",
+          "requirements": [
+            "Single legally accountable lead in good legal/financial standing; international entities can qualify.",
+            "Primary benefit San Francisco; maximum 25% of project activities benefiting other Bay Area counties.",
+            "Mandatory peer application reviews; charitable-use/expenditure-responsibility conditions."
+          ],
+          "exclusions": [
+            "Individual as lead",
+            "501(c)(4) as lead"
+          ]
+        },
+        "award": {
+          "currency": "USD",
+          "min": 10000000,
+          "max": 50000000,
+          "durationMonths": null,
+          "basis": "current_offer",
+          "note": "Final award per organisation USD 10 m–50 m; finalist development grants and optional below-market capital separate."
+        },
+        "application": {
+          "route": "restricted",
+          "url": "https://boundless-sf.leverforchange.org/timeline",
+          "opensOn": "2026-08-05",
+          "closesOn": "2026-10-15",
+          "deadlineInstant": "2026-10-16T00:00:00Z",
+          "note": "Only organisations registered by 11 September 2026 can submit; application extended to 15 October 2026 at 17:00 Pacific."
+        },
+        "costs": {
+          "supported": [],
+          "excluded": [
+            "Noncharitable use",
+            "Lobbying/political work",
+            "Entire grant used as general operating support",
+            "Indirect costs above 29% of direct costs"
+          ]
+        },
+        "evidence": [
+          {
+            "fields": [
+              "programs.0.name",
+              "programs.0.instrument",
+              "programs.0.applicants",
+              "programs.0.geography",
+              "programs.0.award",
+              "programs.0.application",
+              "programs.0.costs"
+            ],
+            "url": "https://boundless-sf.leverforchange.org/timeline",
+            "note": "Program or grantmaking policy provides the stated terms; missing fields remain unknown.",
+            "checkedOn": "2026-10-15"
+          },
+          {
+            "fields": [
+              "programs.0.applicants",
+              "programs.0.geography",
+              "programs.0.award",
+              "programs.0.costs"
+            ],
+            "url": "https://boundless-sf.leverforchange.org/rules",
+            "note": "Rules define lead eligibility, fiscal sponsors, award band and use restrictions.",
+            "checkedOn": "2026-10-15"
+          }
+        ],
+        "unknowns": [
+          "Final negotiated award form, amount and implementation term",
+          "Any future competition access after the registered-applicant deadline"
+        ]
+      },
+      "after": {
+        "id": "boundless-san-francisco2026",
+        "name": "Boundless San Francisco 2026",
+        "instrument": "mixed",
+        "focus": [
+          "Philanthropic access",
+          "Social innovation"
+        ],
+        "beneficiaries": [],
+        "geography": {
+          "workCountries": [
+            "US"
+          ],
+          "applicantCountries": [],
+          "scope": "City and County of San Francisco primarily; international lead entities permitted. Bay Area exception limited to 25% of activity.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [
+            "Registered nonprofit",
+            "Fiscally sponsored project",
+            "University",
+            "Tribal/government entity",
+            "For-profit organisation"
+          ],
+          "fiscalSponsorship": "accepted",
+          "requirements": [
+            "Single legally accountable lead in good legal/financial standing; international entities can qualify.",
+            "Primary benefit San Francisco; maximum 25% of project activities benefiting other Bay Area counties.",
+            "Mandatory peer application reviews; charitable-use/expenditure-responsibility conditions."
+          ],
+          "exclusions": [
+            "Individual as lead",
+            "501(c)(4) as lead"
+          ]
+        },
+        "award": {
+          "currency": "USD",
+          "min": 10000000,
+          "max": 50000000,
+          "durationMonths": null,
+          "basis": "historical",
+          "note": "Final award per organisation USD 10 m–50 m; finalist development grants and optional below-market capital separate."
+        },
+        "application": {
+          "route": "closed",
+          "url": "https://boundless-sf.leverforchange.org/timeline",
+          "opensOn": "2026-08-05",
+          "closesOn": "2026-10-15",
+          "deadlineInstant": "2026-10-16T00:00:00Z",
+          "note": "Named competition extended applications to October 15, 2026 at 17:00 Pacific; registration was required by September 11. Published cutoff passed."
+        },
+        "costs": {
+          "supported": [],
+          "excluded": [
+            "Noncharitable use",
+            "Lobbying/political work",
+            "Entire grant used as general operating support",
+            "Indirect costs above 29% of direct costs"
+          ]
+        },
+        "evidence": [
+          {
+            "fields": [
+              "programs.0.name",
+              "programs.0.instrument",
+              "programs.0.applicants",
+              "programs.0.geography",
+              "programs.0.award",
+              "programs.0.application",
+              "programs.0.costs"
+            ],
+            "url": "https://boundless-sf.leverforchange.org/timeline",
+            "note": "Program or grantmaking policy provides the stated terms; missing fields remain unknown.",
+            "checkedOn": "2026-10-15"
+          },
+          {
+            "fields": [
+              "programs.0.applicants",
+              "programs.0.geography",
+              "programs.0.award",
+              "programs.0.costs"
+            ],
+            "url": "https://boundless-sf.leverforchange.org/rules",
+            "note": "Rules define lead eligibility, fiscal sponsors, award band and use restrictions.",
+            "checkedOn": "2026-10-15"
+          },
+          {
+            "url": "https://boundless-sf.leverforchange.org/timeline",
+            "checkedOn": "2026-12-03",
+            "fields": [
+              "application",
+              "unknowns",
+              "award.basis"
+            ],
+            "note": "Named competition extended applications to October 15, 2026 at 17:00 Pacific; registration was required by September 11. Published cutoff passed."
+          }
+        ],
+        "unknowns": [
+          "Final negotiated award form, amount and implementation term",
+          "Any future competition access after the registered-applicant deadline",
+          "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+        ]
+      }
+    },
+    {
+      "path": "research/expanded-0.json",
+      "keys": [
+        105,
+        "sources"
+      ],
+      "before": [
+        {
+          "url": "https://leverforchange.org/",
+          "title": "Lever for Change | Discover New Potential",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://leverforchange.org/about-us/",
+          "title": "About Us - Lever for Change",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://leverforchange.org/open-calls/boundless-san-francisco/",
+          "title": "Boundless San Francisco overview",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://boundless-sf.leverforchange.org/rules",
+          "title": "Boundless San Francisco Rules",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://boundless-sf.leverforchange.org/timeline",
+          "title": "Boundless San Francisco Timeline",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "after": [
+        {
+          "url": "https://leverforchange.org/",
+          "title": "Lever for Change | Discover New Potential",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://leverforchange.org/about-us/",
+          "title": "About Us - Lever for Change",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://leverforchange.org/open-calls/boundless-san-francisco/",
+          "title": "Boundless San Francisco overview",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://boundless-sf.leverforchange.org/rules",
+          "title": "Boundless San Francisco Rules",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://boundless-sf.leverforchange.org/timeline",
+          "title": "Boundless San Francisco Timeline",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://boundless-sf.leverforchange.org/timeline",
+          "title": "Boundless San Francisco 2026: freshness review",
+          "checkedOn": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "path": "research/expanded-eligibility-0.json",
+      "keys": [
+        "rules"
+      ],
+      "before": [
+        {
+          "fundId": "rec6Ud55viWnEOWo4",
+          "programId": "african-collaborative-grantmaking",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "business"
+          ],
+          "reason": "FAQ explicitly excludes individuals and for-profits. Other conditions still require confirmation.",
+          "sourceUrl": "https://www.africancollab.org/grantmaking-faq",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recHvdJSIu0kw2CE6",
+          "programId": "careth-grantmaking-policy",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual"
+          ],
+          "reason": "Grant guidelines exclude awards to individuals. Other conditions still require confirmation.",
+          "sourceUrl": "https://www.careth.org/guidelines",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recgRsCtVcoJ3Of7h",
+          "programId": "charity-pot-english-language2026-guidelines",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "business"
+          ],
+          "reason": "This English-language Charity Pot policy funds nonprofit organisations and groups, not individuals or for-profit applicants; national-team differences remain manual. Other conditions still require confirmation.",
+          "sourceUrl": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recoUoOkOK6706N5D",
+          "programId": "tausiga-grant",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual"
+          ],
+          "reason": "General Pacific Feminist Fund grant eligibility excludes individuals while allowing registered and unregistered groups. Other conditions still require confirmation.",
+          "sourceUrl": "https://pacfemfund.org/our-grants/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recoUoOkOK6706N5D",
+          "programId": "fotuki-grant",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual"
+          ],
+          "reason": "General Pacific Feminist Fund grant eligibility excludes individuals while allowing registered and unregistered groups. Other conditions still require confirmation.",
+          "sourceUrl": "https://pacfemfund.org/our-grants/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recVgs480kGsRUJX8",
+          "programId": "11th-hour-project-grantmaking",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual"
+          ],
+          "reason": "Foundation charter excludes funding to individuals. Other conditions still require confirmation.",
+          "sourceUrl": "https://11thhourproject.org/faq/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recUfkfwM3ISTcnSH",
+          "programId": "susan-t-buffett-scholarship",
+          "field": "applicantType",
+          "operator": "only",
+          "values": [
+            "individual"
+          ],
+          "reason": "This is a scholarship for individual first-time college students; Nebraska and other student conditions remain manual. Other conditions still require confirmation.",
+          "sourceUrl": "https://www.buffettscholarships.org/eligibility-selection",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recpC95lYtpJnklTW",
+          "programId": "van-tienhoven-nature-protection-grants",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "business",
+            "public-body"
+          ],
+          "reason": "Eligibility page explicitly excludes individuals, private companies and government bodies. Other conditions still require confirmation.",
+          "sourceUrl": "https://www.vantienhovenfoundation.com/eligibility-criteria/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recVimSoGan26gnuE",
+          "programId": "wagner-foundation-grantmaking",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual"
+          ],
+          "reason": "Grantmaking FAQ explicitly excludes individuals; nonprofit or sponsor conditions remain manual. Other conditions still require confirmation.",
+          "sourceUrl": "https://wfound.org/grantmaking/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recSXIFrDVPes4gvL",
+          "programId": "woka-grantmaking",
+          "field": "registrationCountry",
+          "operator": "only",
+          "values": [
+            "US"
+          ],
+          "reason": "Grant policy explicitly requires US registration as well as 501(c)(3) status; this is not inferred from tax status alone. Other conditions still require confirmation.",
+          "sourceUrl": "https://www.wokafoundation.org/grants",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recCjXGQOjtMALpKd",
+          "programId": "jrct-general-grantmaking-policy",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "business",
+            "public-body"
+          ],
+          "reason": "General eligibility excludes profit-based organisations and statutory bodies. Individual programme criteria and UK-benefit exceptions still require confirmation.",
+          "sourceUrl": "https://www.jrct.org.uk/am-i-eligible",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "receN9XhUJunL3MKU",
+          "programId": "lotterywest-community-grants",
+          "field": "workCountries",
+          "operator": "only",
+          "values": [
+            "AU"
+          ],
+          "reason": "The application policy excludes initiatives outside Western Australia. AU is a necessary country screen; the stricter WA location and public-benefit requirements remain manual and still require confirmation.",
+          "sourceUrl": "https://www.lotterywest.wa.gov.au/grants/applying-for-a-grant",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recHvouBakW61Vs2j",
+          "programId": "baobab-network-accelerator",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "nonprofit"
+          ],
+          "reason": "Published accelerator FAQ explicitly excludes nonprofits; this screen concerns the startup investment offer, whose live intake still needs reconfirmation. Other conditions still require confirmation.",
+          "sourceUrl": "https://thebaobabnetwork.com/frequently-asked-questions/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recdSrToNEtxTCGDg",
+          "programId": "cfs-charity-grant-application-policy",
+          "field": "registrationCountry",
+          "operator": "only",
+          "values": [
+            "SG"
+          ],
+          "reason": "CFS requires charity registration in Singapore, alongside IPC and other conditions. Other conditions still require confirmation.",
+          "sourceUrl": "https://cf.org.sg/charities/apply-for-charity-grants/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recdSrToNEtxTCGDg",
+          "programId": "cfs-charity-grant-application-policy",
+          "field": "applicantBaseCountry",
+          "operator": "only",
+          "values": [
+            "SG"
+          ],
+          "reason": "CFS requires applicant charities to be based in Singapore. Other conditions still require confirmation.",
+          "sourceUrl": "https://cf.org.sg/charities/apply-for-charity-grants/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recHfUI8FZd7vwYKg",
+          "programId": "semillas-financiamiento2026-2027",
+          "field": "applicantBaseCountry",
+          "operator": "only",
+          "values": [
+            "MX"
+          ],
+          "reason": "Semillas eligibility requires the applicant group to be based in Mexico. Other conditions still require confirmation.",
+          "sourceUrl": "https://semillas.org.mx/obten-un-financiamiento/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recHfUI8FZd7vwYKg",
+          "programId": "semillas-financiamiento2026-2027",
+          "field": "workCountries",
+          "operator": "only",
+          "values": [
+            "MX"
+          ],
+          "reason": "Semillas requires funded groups to carry out their work in Mexico. Other conditions still require confirmation.",
+          "sourceUrl": "https://semillas.org.mx/obten-un-financiamiento/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recHfUI8FZd7vwYKg",
+          "programId": "semillas-financiamiento2026-2027",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "business",
+            "university",
+            "public-body"
+          ],
+          "reason": "Semillas explicitly excludes individual, commercial, university/research and government-linked applicants. Other conditions still require confirmation.",
+          "sourceUrl": "https://semillas.org.mx/obten-un-financiamiento/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "rec8kz0WaCB4nSAXF",
+          "programId": "semia2026-financial-contributions",
+          "field": "registrationCountry",
+          "operator": "only",
+          "values": [
+            "IT"
+          ],
+          "reason": "The financial-contribution stream requires a legally constituted organisation under Italian law; informal groups access training only. Other conditions still require confirmation.",
+          "sourceUrl": "https://semiafund.org/bando-2026/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "rec8kz0WaCB4nSAXF",
+          "programId": "semia2026-financial-contributions",
+          "field": "applicantBaseCountry",
+          "operator": "only",
+          "values": [
+            "IT"
+          ],
+          "reason": "Semia2026 requires the applicant organisation to have its base in Italy. Other conditions still require confirmation.",
+          "sourceUrl": "https://semiafund.org/bando-2026/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "rec8kz0WaCB4nSAXF",
+          "programId": "semia2026-financial-contributions",
+          "field": "workCountries",
+          "operator": "only",
+          "values": [
+            "IT"
+          ],
+          "reason": "Semia2026 minimum admission criteria require work in Italy. Other conditions still require confirmation.",
+          "sourceUrl": "https://semiafund.org/bando-2026/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recgfyxB4jsZ9VA24",
+          "programId": "safe-passage-flexible-migrant-justice-grants",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "business"
+          ],
+          "reason": "Safe Passage explicitly excludes for-profit organisations and activities run solely by an individual. Other conditions still require confirmation.",
+          "sourceUrl": "https://www.safe-passage.org/what-we-do?tab=grantmaking",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "rec1dixbBd0lNXPfC",
+          "programId": "hewlett-foundation-general-grantmaking-policy",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual"
+          ],
+          "reason": "Hewlett explicitly does not fund individuals; fiscal sponsor alternatives for organisations remain manual. Other conditions still require confirmation.",
+          "sourceUrl": "https://hewlett.org/grantmaking-faq/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "rec5ss8O441Ps5AbK",
+          "programId": "boundless-san-francisco2026",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual"
+          ],
+          "reason": "Boundless rules exclude individuals as Lead Organisation; individuals may instead participate as subgrantees or contractors. Other conditions still require confirmation.",
+          "sourceUrl": "https://boundless-sf.leverforchange.org/rules",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "reckDQNvE1b8YWAhe",
+          "programId": "siestudio-historical-tuition-finance",
+          "field": "applicantType",
+          "operator": "only",
+          "values": [
+            "individual"
+          ],
+          "reason": "SíEstudio is an individual student tuition-finance programme, subject to the published age, admission and finance conditions.",
+          "sourceUrl": "https://fundacionsantodomingo.org/siestudio/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "reciixgqYSHp8VNri",
+          "programId": "calls-to-collective-action-2025",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "business",
+            "public-body"
+          ],
+          "reason": "The 2025 FAQ explicitly excludes individuals, businesses and public authorities as applicants/co-applicants and grant recipients; informal collaboration does not make them eligible recipients.",
+          "sourceUrl": "https://cdn.prod.website-files.com/65219a082dae1ef5a524d204/67e5396eccab04d4f73b603a_Frequently%20Asked%20Questions%20(FAQ)_Calls%20to%20Collective%20Action.pdf",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "rec3mpT8ju7FliY7E",
+          "programId": "annual-challenge-2022",
+          "field": "workCountries",
+          "operator": "only",
+          "values": [
+            "US"
+          ],
+          "reason": "The 2022 Challenge FAQ explicitly limits the programme to US work; additional eligible-market restrictions still require manual review.",
+          "sourceUrl": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/documents/2022-challenge-faq.pdf",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "reczfb7Kvg3CJoJ9W",
+          "programId": "pousaz-family-postgraduate-scholarship",
+          "field": "applicantType",
+          "operator": "only",
+          "values": [
+            "individual"
+          ],
+          "reason": "The Pousaz Family Scholarship is for individual students admitted to eligible partner postgraduate programmes, with selection through universities.",
+          "sourceUrl": "https://pousaz.org/scholarship/eligibility/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recTUqGBxowGopxEV",
+          "programId": "nhp-project-support-wayfinder",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual"
+          ],
+          "reason": "NHP explicitly states that it does not fund individuals; its project support is for invited Native Hawaiian organisation partners.",
+          "sourceUrl": "https://www.nativehawaiianphilanthropy.org/contact",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "after": [
+        {
+          "fundId": "rec6Ud55viWnEOWo4",
+          "programId": "african-collaborative-grantmaking",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "business"
+          ],
+          "reason": "FAQ explicitly excludes individuals and for-profits. Other conditions still require confirmation.",
+          "sourceUrl": "https://www.africancollab.org/grantmaking-faq",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recHvdJSIu0kw2CE6",
+          "programId": "careth-grantmaking-policy",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual"
+          ],
+          "reason": "Grant guidelines exclude awards to individuals. Other conditions still require confirmation.",
+          "sourceUrl": "https://www.careth.org/guidelines",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recgRsCtVcoJ3Of7h",
+          "programId": "charity-pot-english-language2026-guidelines",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "business"
+          ],
+          "reason": "This English-language Charity Pot policy funds nonprofit organisations and groups, not individuals or for-profit applicants; national-team differences remain manual. Other conditions still require confirmation.",
+          "sourceUrl": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recoUoOkOK6706N5D",
+          "programId": "tausiga-grant",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual"
+          ],
+          "reason": "General Pacific Feminist Fund grant eligibility excludes individuals while allowing registered and unregistered groups. Other conditions still require confirmation.",
+          "sourceUrl": "https://pacfemfund.org/our-grants/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recoUoOkOK6706N5D",
+          "programId": "fotuki-grant",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual"
+          ],
+          "reason": "General Pacific Feminist Fund grant eligibility excludes individuals while allowing registered and unregistered groups. Other conditions still require confirmation.",
+          "sourceUrl": "https://pacfemfund.org/our-grants/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recVgs480kGsRUJX8",
+          "programId": "11th-hour-project-grantmaking",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual"
+          ],
+          "reason": "Foundation charter excludes funding to individuals. Other conditions still require confirmation.",
+          "sourceUrl": "https://11thhourproject.org/faq/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recUfkfwM3ISTcnSH",
+          "programId": "susan-t-buffett-scholarship",
+          "field": "applicantType",
+          "operator": "only",
+          "values": [
+            "individual"
+          ],
+          "reason": "This is a scholarship for individual first-time college students; Nebraska and other student conditions remain manual. Other conditions still require confirmation.",
+          "sourceUrl": "https://www.buffettscholarships.org/eligibility-selection",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recpC95lYtpJnklTW",
+          "programId": "van-tienhoven-nature-protection-grants",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "business",
+            "public-body"
+          ],
+          "reason": "Eligibility page explicitly excludes individuals, private companies and government bodies. Other conditions still require confirmation.",
+          "sourceUrl": "https://www.vantienhovenfoundation.com/eligibility-criteria/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recVimSoGan26gnuE",
+          "programId": "wagner-foundation-grantmaking",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual"
+          ],
+          "reason": "Grantmaking FAQ explicitly excludes individuals; nonprofit or sponsor conditions remain manual. Other conditions still require confirmation.",
+          "sourceUrl": "https://wfound.org/grantmaking/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recSXIFrDVPes4gvL",
+          "programId": "woka-grantmaking",
+          "field": "registrationCountry",
+          "operator": "only",
+          "values": [
+            "US"
+          ],
+          "reason": "Grant policy explicitly requires US registration as well as 501(c)(3) status; this is not inferred from tax status alone. Other conditions still require confirmation.",
+          "sourceUrl": "https://www.wokafoundation.org/grants",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recCjXGQOjtMALpKd",
+          "programId": "jrct-general-grantmaking-policy",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "business",
+            "public-body"
+          ],
+          "reason": "General eligibility excludes profit-based organisations and statutory bodies. Individual programme criteria and UK-benefit exceptions still require confirmation.",
+          "sourceUrl": "https://www.jrct.org.uk/am-i-eligible",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "receN9XhUJunL3MKU",
+          "programId": "lotterywest-community-grants",
+          "field": "workCountries",
+          "operator": "only",
+          "values": [
+            "AU"
+          ],
+          "reason": "The application policy excludes initiatives outside Western Australia. AU is a necessary country screen; the stricter WA location and public-benefit requirements remain manual and still require confirmation.",
+          "sourceUrl": "https://www.lotterywest.wa.gov.au/grants/applying-for-a-grant",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recHvouBakW61Vs2j",
+          "programId": "baobab-network-accelerator",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "nonprofit"
+          ],
+          "reason": "Published accelerator FAQ explicitly excludes nonprofits; this screen concerns the startup investment offer, whose live intake still needs reconfirmation. Other conditions still require confirmation.",
+          "sourceUrl": "https://thebaobabnetwork.com/frequently-asked-questions/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recdSrToNEtxTCGDg",
+          "programId": "cfs-charity-grant-application-policy",
+          "field": "registrationCountry",
+          "operator": "only",
+          "values": [
+            "SG"
+          ],
+          "reason": "CFS requires charity registration in Singapore, alongside IPC and other conditions. Other conditions still require confirmation.",
+          "sourceUrl": "https://cf.org.sg/charities/apply-for-charity-grants/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recdSrToNEtxTCGDg",
+          "programId": "cfs-charity-grant-application-policy",
+          "field": "applicantBaseCountry",
+          "operator": "only",
+          "values": [
+            "SG"
+          ],
+          "reason": "CFS requires applicant charities to be based in Singapore. Other conditions still require confirmation.",
+          "sourceUrl": "https://cf.org.sg/charities/apply-for-charity-grants/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recHfUI8FZd7vwYKg",
+          "programId": "semillas-financiamiento2026-2027",
+          "field": "applicantBaseCountry",
+          "operator": "only",
+          "values": [
+            "MX"
+          ],
+          "reason": "Semillas eligibility requires the applicant group to be based in Mexico. Other conditions still require confirmation.",
+          "sourceUrl": "https://semillas.org.mx/obten-un-financiamiento/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recHfUI8FZd7vwYKg",
+          "programId": "semillas-financiamiento2026-2027",
+          "field": "workCountries",
+          "operator": "only",
+          "values": [
+            "MX"
+          ],
+          "reason": "Semillas requires funded groups to carry out their work in Mexico. Other conditions still require confirmation.",
+          "sourceUrl": "https://semillas.org.mx/obten-un-financiamiento/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recHfUI8FZd7vwYKg",
+          "programId": "semillas-financiamiento2026-2027",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "business",
+            "university",
+            "public-body"
+          ],
+          "reason": "Semillas explicitly excludes individual, commercial, university/research and government-linked applicants. Other conditions still require confirmation.",
+          "sourceUrl": "https://semillas.org.mx/obten-un-financiamiento/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "rec8kz0WaCB4nSAXF",
+          "programId": "semia2026-financial-contributions",
+          "field": "registrationCountry",
+          "operator": "only",
+          "values": [
+            "IT"
+          ],
+          "reason": "The financial-contribution stream requires a legally constituted organisation under Italian law; informal groups access training only. Other conditions still require confirmation.",
+          "sourceUrl": "https://semiafund.org/bando-2026/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "rec8kz0WaCB4nSAXF",
+          "programId": "semia2026-financial-contributions",
+          "field": "applicantBaseCountry",
+          "operator": "only",
+          "values": [
+            "IT"
+          ],
+          "reason": "Semia2026 requires the applicant organisation to have its base in Italy. Other conditions still require confirmation.",
+          "sourceUrl": "https://semiafund.org/bando-2026/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "rec8kz0WaCB4nSAXF",
+          "programId": "semia2026-financial-contributions",
+          "field": "workCountries",
+          "operator": "only",
+          "values": [
+            "IT"
+          ],
+          "reason": "Semia2026 minimum admission criteria require work in Italy. Other conditions still require confirmation.",
+          "sourceUrl": "https://semiafund.org/bando-2026/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recgfyxB4jsZ9VA24",
+          "programId": "safe-passage-flexible-migrant-justice-grants",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "business"
+          ],
+          "reason": "Safe Passage explicitly excludes for-profit organisations and activities run solely by an individual. Other conditions still require confirmation.",
+          "sourceUrl": "https://www.safe-passage.org/what-we-do?tab=grantmaking",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "rec1dixbBd0lNXPfC",
+          "programId": "hewlett-foundation-general-grantmaking-policy",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual"
+          ],
+          "reason": "Hewlett explicitly does not fund individuals; fiscal sponsor alternatives for organisations remain manual. Other conditions still require confirmation.",
+          "sourceUrl": "https://hewlett.org/grantmaking-faq/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "reckDQNvE1b8YWAhe",
+          "programId": "siestudio-historical-tuition-finance",
+          "field": "applicantType",
+          "operator": "only",
+          "values": [
+            "individual"
+          ],
+          "reason": "SíEstudio is an individual student tuition-finance programme, subject to the published age, admission and finance conditions.",
+          "sourceUrl": "https://fundacionsantodomingo.org/siestudio/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "reciixgqYSHp8VNri",
+          "programId": "calls-to-collective-action-2025",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "business",
+            "public-body"
+          ],
+          "reason": "The 2025 FAQ explicitly excludes individuals, businesses and public authorities as applicants/co-applicants and grant recipients; informal collaboration does not make them eligible recipients.",
+          "sourceUrl": "https://cdn.prod.website-files.com/65219a082dae1ef5a524d204/67e5396eccab04d4f73b603a_Frequently%20Asked%20Questions%20(FAQ)_Calls%20to%20Collective%20Action.pdf",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "rec3mpT8ju7FliY7E",
+          "programId": "annual-challenge-2022",
+          "field": "workCountries",
+          "operator": "only",
+          "values": [
+            "US"
+          ],
+          "reason": "The 2022 Challenge FAQ explicitly limits the programme to US work; additional eligible-market restrictions still require manual review.",
+          "sourceUrl": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/documents/2022-challenge-faq.pdf",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "reczfb7Kvg3CJoJ9W",
+          "programId": "pousaz-family-postgraduate-scholarship",
+          "field": "applicantType",
+          "operator": "only",
+          "values": [
+            "individual"
+          ],
+          "reason": "The Pousaz Family Scholarship is for individual students admitted to eligible partner postgraduate programmes, with selection through universities.",
+          "sourceUrl": "https://pousaz.org/scholarship/eligibility/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recTUqGBxowGopxEV",
+          "programId": "nhp-project-support-wayfinder",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual"
+          ],
+          "reason": "NHP explicitly states that it does not fund individuals; its project support is for invited Native Hawaiian organisation partners.",
+          "sourceUrl": "https://www.nativehawaiianphilanthropy.org/contact",
+          "checkedOn": "2026-10-15"
+        }
+      ]
+    }
+  ],
+  "beforeFileSha256": {
+    "research/expanded-0.json": "665113e258aef8a8643484d3a219b84abb88eef75b0757290875e2c4a22f1aa6",
+    "research/expanded-eligibility-0.json": "a7638f14de62a340598a74dd63d49dbc201895a6e7c0592bc97aa779dfb347e8"
+  },
+  "resultFundRecord": {
+    "id": "rec5ss8O441Ps5AbK",
+    "name": "Lever for Change",
+    "displayName": "Lever for Change",
+    "program": "Boundless San Francisco 2026",
+    "description": "Connects donors with organisations through customised open calls, rigorous review and philanthropic networks.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Gender & racial equity",
+      "Employment & livelihoods",
+      "Climate & environment"
+    ],
+    "regions": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "North America",
+      "Latin America & Caribbean",
+      "Middle East",
+      "Oceania"
+    ],
+    "approaches": [
+      "Inclusion",
+      "Equity",
+      "Collaboration",
+      "Networks-of-networks",
+      "Ecosystems"
+    ],
+    "grantBands": [
+      "Very large"
+    ],
+    "website": "https://www.leverforchange.org/",
+    "evidenceUrl": "https://leverforchange.org/",
+    "additionalSources": [
+      "https://leverforchange.org/about-us/",
+      "https://leverforchange.org/open-calls/boundless-san-francisco/",
+      "https://boundless-sf.leverforchange.org/rules",
+      "https://boundless-sf.leverforchange.org/timeline",
+      "https://boundless-sf.leverforchange.org/timeline"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "closed",
+    "accessDetail": "Named competition extended applications to October 15, 2026 at 17:00 Pacific; registration was required by September 11. Published cutoff passed.",
+    "amount": "Final award per organisation USD 10 m–50 m; finalist development grants and optional below-market capital separate.",
+    "timing": "Named competition extended applications to October 15, 2026 at 17:00 Pacific; registration was required by September 11. Published cutoff passed.",
+    "deadlineDate": "2026-10-15",
+    "deadlineInstant": "2026-10-16T00:00:00Z",
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [],
+    "fieldsFilled": 11,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "rec5ss8O441Ps5AbK",
+      "researchedOn": "2026-10-15",
+      "name": "Lever for Change",
+      "summary": "Connects donors with organisations through customised open calls, rigorous review and philanthropic networks.",
+      "themes": [
+        "Philanthropic access",
+        "Social innovation"
+      ],
+      "regions": [
+        "Africa",
+        "Asia",
+        "Europe",
+        "North America",
+        "Latin America & Caribbean",
+        "Middle East",
+        "Oceania"
+      ],
+      "focus": [
+        "Philanthropic access",
+        "Social innovation"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "boundless-san-francisco2026",
+          "name": "Boundless San Francisco 2026",
+          "instrument": "mixed",
+          "focus": [
+            "Philanthropic access",
+            "Social innovation"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [
+              "US"
+            ],
+            "applicantCountries": [],
+            "scope": "City and County of San Francisco primarily; international lead entities permitted. Bay Area exception limited to 25% of activity.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Registered nonprofit",
+              "Fiscally sponsored project",
+              "University",
+              "Tribal/government entity",
+              "For-profit organisation"
+            ],
+            "fiscalSponsorship": "accepted",
+            "requirements": [
+              "Single legally accountable lead in good legal/financial standing; international entities can qualify.",
+              "Primary benefit San Francisco; maximum 25% of project activities benefiting other Bay Area counties.",
+              "Mandatory peer application reviews; charitable-use/expenditure-responsibility conditions."
+            ],
+            "exclusions": [
+              "Individual as lead",
+              "501(c)(4) as lead"
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": 10000000,
+            "max": 50000000,
+            "durationMonths": null,
+            "basis": "historical",
+            "note": "Final award per organisation USD 10 m–50 m; finalist development grants and optional below-market capital separate."
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://boundless-sf.leverforchange.org/timeline",
+            "opensOn": "2026-08-05",
+            "closesOn": "2026-10-15",
+            "deadlineInstant": "2026-10-16T00:00:00Z",
+            "note": "Named competition extended applications to October 15, 2026 at 17:00 Pacific; registration was required by September 11. Published cutoff passed."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": [
+              "Noncharitable use",
+              "Lobbying/political work",
+              "Entire grant used as general operating support",
+              "Indirect costs above 29% of direct costs"
+            ]
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.name",
+                "programs.0.instrument",
+                "programs.0.applicants",
+                "programs.0.geography",
+                "programs.0.award",
+                "programs.0.application",
+                "programs.0.costs"
+              ],
+              "url": "https://boundless-sf.leverforchange.org/timeline",
+              "note": "Program or grantmaking policy provides the stated terms; missing fields remain unknown.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "fields": [
+                "programs.0.applicants",
+                "programs.0.geography",
+                "programs.0.award",
+                "programs.0.costs"
+              ],
+              "url": "https://boundless-sf.leverforchange.org/rules",
+              "note": "Rules define lead eligibility, fiscal sponsors, award band and use restrictions.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "url": "https://boundless-sf.leverforchange.org/timeline",
+              "checkedOn": "2026-12-03",
+              "fields": [
+                "application",
+                "unknowns",
+                "award.basis"
+              ],
+              "note": "Named competition extended applications to October 15, 2026 at 17:00 Pacific; registration was required by September 11. Published cutoff passed."
+            }
+          ],
+          "unknowns": [
+            "Final negotiated award form, amount and implementation term",
+            "Any future competition access after the registered-applicant deadline",
+            "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://leverforchange.org/",
+          "title": "Lever for Change | Discover New Potential",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://leverforchange.org/about-us/",
+          "title": "About Us - Lever for Change",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://leverforchange.org/open-calls/boundless-san-francisco/",
+          "title": "Boundless San Francisco overview",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://boundless-sf.leverforchange.org/rules",
+          "title": "Boundless San Francisco Rules",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://boundless-sf.leverforchange.org/timeline",
+          "title": "Boundless San Francisco Timeline",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://boundless-sf.leverforchange.org/timeline",
+          "title": "Boundless San Francisco 2026: freshness review",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "researchNotes": "Full official rules and timeline reviewed. Registration gate retained despite overview showing Open; old 9 October sidebar date superseded by explicit 15 October extension. Monetary grants and optional debt distinguished.",
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://leverforchange.org/",
+          "note": "Official source describes the mission and activities summarised here.",
+          "checkedOn": "2026-10-15"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "boundless-san-francisco2026",
+    "followUp": {
+      "checkedOn": "2026-10-15",
+      "sourceRecordId": "rec5ss8O441Ps5AbK",
+      "previousStatus": "source_reviewed",
+      "outcome": "program_terms_added",
+      "sources": [
+        {
+          "url": "https://boundless-sf.leverforchange.org/rules",
+          "title": "Rules",
+          "outcome": "policy"
+        },
+        {
+          "url": "https://boundless-sf.leverforchange.org/timeline",
+          "title": "Timeline",
+          "outcome": "policy"
+        }
+      ],
+      "notes": "Open Calls→Boundless SF→full Rules and Timeline. Verified worldwide eligible entity alternatives, sponsor option, San Francisco benefit, USD 10 m–50 m final awards and registration-gated 15 October extension.",
+      "remainingGaps": []
+    }
+  }
+}
