@@ -306,18 +306,6 @@
       "checkedOn": "2026-10-15"
     },
     {
-      "fundId": "rece79DyyxR5xz6Ik",
-      "programId": "legacy-rapid-fund",
-      "field": "applicantBaseCountry",
-      "operator": "exclude",
-      "values": [
-        "NG"
-      ],
-      "reason": "Rapid Fund is unavailable to community members based in Nigeria as of February 2, 2026; the Nigeria National Funding Program is the separate route. This concerns applicant base, not the countries where project work occurs.",
-      "sourceUrl": "https://meta.wikimedia.org/wiki/Grants:Programs/Wikimedia_Community_Fund/Rapid_Fund",
-      "checkedOn": "2026-10-15"
-    },
-    {
       "fundId": "rec6Ud55viWnEOWo4",
       "programId": "african-collaborative-grantmaking",
       "field": "applicantType",
@@ -600,18 +588,6 @@
       ],
       "reason": "Hewlett explicitly does not fund individuals; fiscal sponsor alternatives for organisations remain manual. Other conditions still require confirmation.",
       "sourceUrl": "https://hewlett.org/grantmaking-faq/",
-      "checkedOn": "2026-10-15"
-    },
-    {
-      "fundId": "rec5ss8O441Ps5AbK",
-      "programId": "boundless-san-francisco2026",
-      "field": "applicantType",
-      "operator": "exclude",
-      "values": [
-        "individual"
-      ],
-      "reason": "Boundless rules exclude individuals as Lead Organisation; individuals may instead participate as subgrantees or contractors. Other conditions still require confirmation.",
-      "sourceUrl": "https://boundless-sf.leverforchange.org/rules",
       "checkedOn": "2026-10-15"
     },
     {
@@ -935,19 +911,6 @@
       "checkedOn": "2026-10-15"
     },
     {
-      "fundId": "recQwDLcdM4kJUZDp",
-      "programId": "9th-regional-call2026-tier1",
-      "field": "applicantType",
-      "operator": "exclude",
-      "values": [
-        "individual",
-        "public-body"
-      ],
-      "reason": "ISDAO’s regional FAQ expressly excludes projects from individuals and government agencies.",
-      "sourceUrl": "https://isdao.org/en/grants-faq/regional/",
-      "checkedOn": "2026-10-15"
-    },
-    {
       "fundId": "recNRkQyG1uiWaBKN",
       "programId": "national-grant-making-coordinating-organisation2026",
       "field": "applicantBaseCountry",
@@ -1015,42 +978,6 @@
       "checkedOn": "2026-10-15"
     },
     {
-      "fundId": "recFP7B5PK11Bj8lO",
-      "programId": "general-call01-p-g-ffcrdc-2027",
-      "field": "workCountries",
-      "operator": "only",
-      "values": [
-        "CD"
-      ],
-      "reason": "The 2027 call requires women/girls-rights projects in the Democratic Republic of Congo.",
-      "sourceUrl": "https://usercontent.one/wp/www.ffcrdc.org/wp-content/uploads/2026/10/FFC_APPEL-A-PROJET-RKV-CERTIFIE.pdf?media=1747864837",
-      "checkedOn": "2026-10-15"
-    },
-    {
-      "fundId": "recOXHELOLzKeWy1h",
-      "programId": "benitomass-scholarship-2026-annual-award",
-      "field": "applicantType",
-      "operator": "only",
-      "values": [
-        "individual"
-      ],
-      "reason": "This programme is a scholarship for individual students, not an organization grant.",
-      "sourceUrl": "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf",
-      "checkedOn": "2026-10-15"
-    },
-    {
-      "fundId": "recOXHELOLzKeWy1h",
-      "programId": "benitomass-scholarship-2026-annual-award",
-      "field": "applicantBaseCountry",
-      "operator": "only",
-      "values": [
-        "PR"
-      ],
-      "reason": "The 2026 scholarship requires permanent residence in Puerto Rico; identity and study conditions remain manual.",
-      "sourceUrl": "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf",
-      "checkedOn": "2026-10-15"
-    },
-    {
       "fundId": "rec6CaoLQP7toDdP1",
       "programId": "ingfoundation-organizational-grantmaking",
       "field": "applicantType",
@@ -1072,21 +999,6 @@
       ],
       "reason": "This closed scholarship call is exclusively for individual Roma students.",
       "sourceUrl": "https://socialachievement.org/web/files/projects/67/files_en/Call%20for%20Applications%202023-2024%20EN.pdf",
-      "checkedOn": "2026-10-15"
-    },
-    {
-      "fundId": "rectpu5AusFN6GlTS",
-      "programId": "resiliencefund-forwomen-inglobalvaluechains-2026-round",
-      "field": "applicantBaseCountry",
-      "operator": "only",
-      "values": [
-        "BD",
-        "KH",
-        "IN",
-        "VN"
-      ],
-      "reason": "This 2026 round expressly limits applicant community NGOs to Bangladesh, Cambodia, India, Vietnam.",
-      "sourceUrl": "https://www.resiliencefundforwomen.org/apply",
       "checkedOn": "2026-10-15"
     },
     {
@@ -1581,18 +1493,6 @@
       "checkedOn": "2026-10-15"
     },
     {
-      "fundId": "recJnEGA1LiDXHdOp",
-      "programId": "benito-mass-scholarships-2026",
-      "field": "applicantType",
-      "operator": "only",
-      "values": [
-        "individual"
-      ],
-      "reason": "The Benito Massó 2026 call is a scholarship for qualifying students, not an organizational project grant. Afrodescendant identity, Puerto Rico residency, study, progress and financial-need checks remain manual.",
-      "sourceUrl": "https://www.fcpr.org/becabenitomasso/",
-      "checkedOn": "2026-10-15"
-    },
-    {
       "fundId": "rec3apPRRGP4Fqkvw",
       "programId": "community-led-systemic-change-partnership-support",
       "field": "applicantType",
@@ -1702,44 +1602,6 @@
       "checkedOn": "2026-10-16",
       "reason": "The Foundation supports B.C. First Nations language, arts and cultural heritage through Council-administered programmes. Canada is only a necessary coarse benefit condition; B.C. and First Nations programme requirements remain. This is a referral, not a direct Foundation application.",
       "localRequirement": "British Columbia First Nations communities and the administering Council programme requirements."
-    },
-    {
-      "fundId": "reczCJTknAQMNPYF3",
-      "programId": "community-foundation-general-grants2026",
-      "field": "benefitCountries",
-      "operator": "only",
-      "values": [
-        "US"
-      ],
-      "sourceUrl": "https://www.cfmv.org/grant-opportunities/",
-      "checkedOn": "2026-10-16",
-      "reason": "The General Grant is available to eligible organisations serving residents of Mahoning and Trumbull Counties, Ohio. US benefit is necessary but insufficient; this is resident service, not a requirement that every activity physically occur in those counties.",
-      "localRequirement": "Residents of Mahoning or Trumbull County, Ohio."
-    },
-    {
-      "fundId": "recdKMrhbjABCXgyM",
-      "programId": "san-francisco-collaboration-opportunity-2026",
-      "field": "benefitCountries",
-      "operator": "only",
-      "values": [
-        "US"
-      ],
-      "sourceUrl": "https://piscesfoundation.org/wp-content/uploads/2026/10/SF-Open-Call-Frequently-Asked-Questions_FAQs.pdf",
-      "checkedOn": "2026-10-16",
-      "reason": "FAQ 3.6 says the collaboration should primarily benefit San Francisco. US benefit is necessary but insufficient; organisations themselves need not be based in San Francisco and at least one partner work must primarily focus there.",
-      "localRequirement": "Primary San Francisco benefit and at least one partner whose work primarily focuses there."
-    },
-    {
-      "fundId": "recdKMrhbjABCXgyM",
-      "programId": "san-francisco-collaboration-opportunity-2026",
-      "field": "applicantType",
-      "operator": "exclude",
-      "values": [
-        "business"
-      ],
-      "sourceUrl": "https://piscesfoundation.org/wp-content/uploads/2026/10/SF-Open-Call-Frequently-Asked-Questions_FAQs.pdf",
-      "checkedOn": "2026-10-16",
-      "reason": "FAQ 2.4 expressly excludes for-profit entities from participating in this collaboration. Public agencies may collaborate but cannot receive grant funds; do not exclude them from the collaboration entirely. Actual charity/fiscal sponsor status remains a separate necessary check."
     },
     {
       "fundId": "recUpaIA3NSYYQY8w",
@@ -1875,18 +1737,6 @@
       "alternativeField": "applicantBaseCountry"
     },
     {
-      "fundId": "recjYEFuNiQ7m9TcP",
-      "programId": "creation-community-grants-2026-streams",
-      "field": "workCountries",
-      "operator": "only",
-      "values": [
-        "CA"
-      ],
-      "sourceUrl": "https://indigenousyouthroots.ca/faq-items/how-are-funding-decisions-made",
-      "checkedOn": "2026-10-16",
-      "reason": "The official Creation FAQ says screening removes projects not happening in Canada. Canadian scope alone does not establish Indigenous youth leadership, stream eligibility or current intake; check with staff for cross-border traditional-territory exceptions."
-    },
-    {
       "fundId": "recKSuZ5GqdZrIOqJ",
       "programId": "open-application-introductions",
       "field": "workCountries",
@@ -1952,36 +1802,6 @@
       "sourceUrl": "https://www.emergentfund.net/apply",
       "checkedOn": "2026-10-16",
       "reason": "Emergent Fund explicitly excludes international work and work outside the United States and its territories. Mixed scopes require a distinct US/territory proposal."
-    },
-    {
-      "fundId": "recEHr45RGvwiObx6",
-      "programId": "learning-by-nature-student-climate-and-biodiversity-leadership-grants",
-      "field": "workCountries",
-      "operator": "only",
-      "values": [
-        "CA"
-      ],
-      "sourceUrl": "https://bcparksfoundation.ca/updates/9-000-bc-students-take-action-for-nature-in-first-year-of-learning-by-nature-grants/",
-      "checkedOn": "2026-10-16",
-      "reason": "The offer is for Canadian K–12 schools to improve their school grounds. Nigeria-only work conflicts with that Canadian school-ground scope; country overlap alone does not establish school eligibility."
-    },
-    {
-      "fundId": "rec9bE8Sue9uIgF4r",
-      "programId": "visa-foundation-us-small-business-growth-and-innovation2026",
-      "field": "workCountries",
-      "operator": "only",
-      "values": [
-        "US",
-        "PR",
-        "GU",
-        "VI",
-        "AS",
-        "MP",
-        "UM"
-      ],
-      "sourceUrl": "https://www.rockpa.org/visa-foundation/",
-      "checkedOn": "2026-10-16",
-      "reason": "Applicant must primarily conduct work within US states, DC or territories. Nigeria-only work conflicts; mixed scopes still need confirmation of predominantly US implementation."
     }
   ],
   "notes": "Audit checked official sources on 2026-10-15. Contains 15 assertions across 11 fund/program pairs: 10 of the 30 pilot programs plus the retained Wikimedia Rapid Fund. Rules are a deliberately incomplete set of negative screens. No match, compliant value, absent rule, missing field or accepted fiscal sponsorship establishes eligibility. All non-conflicting outcomes remain needs_confirmation. Apply each assertion only to its programId, never all programs of the funder.\n\nField semantics: applicantCountry must describe the sourced eligibility dimension. Fiji, Lottery and AmplifyChange concern applicant/group base; Calala requires Spanish registration; Wikimedia concerns community-member base, not nationality, incorporation elsewhere or work location. If the UI records only registration country, omit base-country rules until applicant base is collected separately. applicantType classifies the actual grant applicant, not the project lead or beneficiary. business means for-profit. Do not reject an individual project lead when an eligible nonprofit/fiscal sponsor is the actual applicant. Public/private university ambiguity remains manual. No fiscalSponsorship rules are emitted: acceptance does not guarantee eligibility and the schema cannot express conditional sponsor requirements for an informal group.\n\nMulti-country projects can have a fundable local component. For workCountries only-rules, no overlap with the exhaustive eligible list can establish a geographic conflict; partial overlap requires clarification of the requested funded work rather than blanket rejection. Unknown or empty country/type inputs stay unknown. GB is necessary but insufficient for the England stream; Scotland, Wales and Northern Ireland are not covered by that program. SFF must serve five named Bay Area counties, but serving residents is not identical to the physical location of every project activity, so no work-country-only rule is emitted for SFF.\n\nKept manual in the existing pilot: Acento partner-led coalition and Mexico focus (not an exhaustive country rule in reviewed Fondo Raiz terms); CAGES Indigenous leadership, endorsement and DGR1 exceptions; SFF five-county benefit, urgency, fiscal sponsor and tax status; Wellcome dated host-country change, career stage and mainland-China fund-transfer rule; Doria applicant-base OR work-location geography; DRF conflicting call/FAQ territory scope and public university status; all movement/identity leadership, beneficiaries, permitted costs, capacity, invitation, nomination, deadline and specific organizational-form requirements. Examples, past cohorts, foundation offices, country programs, broad regions and historical award locations were never converted to exclusive country rules. Closed or future calls stay closed/future independent of these screens. Recheck rules when a call or official policy changes."

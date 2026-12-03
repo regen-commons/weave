@@ -1,0 +1,883 @@
+{
+  "version": 1,
+  "id": "2026-12-03-freshness-050",
+  "fundId": "local-iki",
+  "programId": "iki-small-grants-2027",
+  "expectedFundSha256": "1434125a486848324a706da842d235678ee356750ec8cfef70e3b683c754ee16",
+  "reviewedOn": "2026-12-03",
+  "reason": "Application platform explicitly says eighth call opened November 15, 2026 and closes January 8, 2027 at 23:59 CET; funding approval caveat retained.",
+  "afterProgram": {
+    "id": "iki-small-grants-2027",
+    "name": "IKI Small Grants: eighth call 2027",
+    "instrument": "grant",
+    "focus": [
+      "Nature-based solutions",
+      "Biodiversity",
+      "Climate resilience"
+    ],
+    "beneficiaries": [
+      "Local communities and ecosystems in eligible project countries"
+    ],
+    "geography": {
+      "workCountries": [],
+      "applicantCountries": [],
+      "scope": "Applicant based and project implemented in ODA-eligible countries; country-specific eligibility must be checked. Named countries are verified examples, not exhaustive eligibility lists.  Applicant scope: Independent registered entity based in an eligible ODA country; non-ODA parent branches excluded. Work scope: One eligible country; direct implementation, not onward grantmaking.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [
+        "Nonprofits",
+        "Companies undertaking charitable projects"
+      ],
+      "fiscalSponsorship": "unknown",
+      "requirements": [
+        "Independent registration in an ODA-eligible country for at least 36 months",
+        "Average annual revenue EUR 60,000–500,000; accounting capacity",
+        "Single-country direct implementation; no consortium or onward grants"
+      ],
+      "exclusions": [
+        "Individuals",
+        "Government bodies",
+        "Branches of non-ODA-based organizations"
+      ]
+    },
+    "award": {
+      "currency": "EUR",
+      "min": 60000,
+      "max": 200000,
+      "durationMonths": null,
+      "basis": "current_offer",
+      "note": "Proposed call range, conditional on approval; award cannot exceed applicant average annual revenue. Usually 12–24 months, exceptionally 36."
+    },
+    "application": {
+      "route": "open",
+      "url": "https://iki-small-grants.de/funding/",
+      "opensOn": "2026-11-15",
+      "closesOn": "2027-01-08",
+      "deadlineInstant": "2027-01-08T22:59:00Z",
+      "note": "Application platform explicitly says eighth call opened November 15, 2026 and closes January 8, 2027 at 23:59 CET; funding approval caveat retained."
+    },
+    "costs": {
+      "supported": [],
+      "excluded": []
+    },
+    "evidence": [
+      {
+        "fields": [
+          "focus",
+          "beneficiaries",
+          "geography",
+          "applicants",
+          "application",
+          "award",
+          "costs"
+        ],
+        "url": "https://iki-small-grants.de/funding/",
+        "note": "Official program overview; supports stated terms only, with missing terms and source conflicts retained below. Supplementary evidence narrows particular fields.",
+        "checkedOn": "2026-10-29"
+      },
+      {
+        "fields": [
+          "applicants",
+          "geography",
+          "award",
+          "application"
+        ],
+        "url": "https://iki-small-grants.de/wp-content/uploads/2026/10/Funding-Information-2027-Call-8.pdf",
+        "note": "Conditional timetable, organizational thresholds and scope.",
+        "checkedOn": "2026-10-29"
+      },
+      {
+        "url": "https://iki-small-grants.de/funding/",
+        "checkedOn": "2026-12-03",
+        "fields": [
+          "application",
+          "unknowns"
+        ],
+        "note": "Application platform explicitly says eighth call opened November 15, 2026 and closes January 8, 2027 at 23:59 CET; funding approval caveat retained."
+      },
+      {
+        "url": "https://oap.iki-small-grants.de/",
+        "checkedOn": "2026-12-03",
+        "fields": [
+          "application",
+          "unknowns"
+        ],
+        "note": "Application platform explicitly says eighth call opened November 15, 2026 and closes January 8, 2027 at 23:59 CET; funding approval caveat retained."
+      }
+    ],
+    "unknowns": [
+      "Final funding approval",
+      "Fiscal sponsor structure",
+      "Specific country classification at application"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://iki-small-grants.de/funding/",
+      "title": "IKI Small Grants: eighth call 2027: freshness review",
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "url": "https://oap.iki-small-grants.de/",
+      "title": "IKI Small Grants: eighth call 2027: freshness review",
+      "checkedOn": "2026-12-03"
+    }
+  ],
+  "beforeProgram": {
+    "id": "iki-small-grants-2027",
+    "name": "IKI Small Grants: eighth call 2027",
+    "instrument": "grant",
+    "focus": [
+      "Nature-based solutions",
+      "Biodiversity",
+      "Climate resilience"
+    ],
+    "beneficiaries": [
+      "Local communities and ecosystems in eligible project countries"
+    ],
+    "geography": {
+      "workCountries": [],
+      "applicantCountries": [],
+      "scope": "Applicant based and project implemented in ODA-eligible countries; country-specific eligibility must be checked. Named countries are verified examples, not exhaustive eligibility lists.  Applicant scope: Independent registered entity based in an eligible ODA country; non-ODA parent branches excluded. Work scope: One eligible country; direct implementation, not onward grantmaking.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [
+        "Nonprofits",
+        "Companies undertaking charitable projects"
+      ],
+      "fiscalSponsorship": "unknown",
+      "requirements": [
+        "Independent registration in an ODA-eligible country for at least 36 months",
+        "Average annual revenue EUR 60,000–500,000; accounting capacity",
+        "Single-country direct implementation; no consortium or onward grants"
+      ],
+      "exclusions": [
+        "Individuals",
+        "Government bodies",
+        "Branches of non-ODA-based organizations"
+      ]
+    },
+    "award": {
+      "currency": "EUR",
+      "min": 60000,
+      "max": 200000,
+      "durationMonths": null,
+      "basis": "current_offer",
+      "note": "Proposed call range, conditional on approval; award cannot exceed applicant average annual revenue. Usually 12–24 months, exceptionally 36."
+    },
+    "application": {
+      "route": "future",
+      "url": "https://iki-small-grants.de/funding/",
+      "opensOn": "2026-11-15",
+      "closesOn": "2027-01-08",
+      "deadlineInstant": null,
+      "note": "Announced subject to funding approval. Eligibility check due January 8; invited full proposals March 16, 2027. Projects start Q2 2028 or later."
+    },
+    "costs": {
+      "supported": [],
+      "excluded": []
+    },
+    "evidence": [
+      {
+        "fields": [
+          "focus",
+          "beneficiaries",
+          "geography",
+          "applicants",
+          "application",
+          "award",
+          "costs"
+        ],
+        "url": "https://iki-small-grants.de/funding/",
+        "note": "Official program overview; supports stated terms only, with missing terms and source conflicts retained below. Supplementary evidence narrows particular fields.",
+        "checkedOn": "2026-10-29"
+      },
+      {
+        "fields": [
+          "applicants",
+          "geography",
+          "award",
+          "application"
+        ],
+        "url": "https://iki-small-grants.de/wp-content/uploads/2026/10/Funding-Information-2027-Call-8.pdf",
+        "note": "Conditional timetable, organizational thresholds and scope.",
+        "checkedOn": "2026-10-29"
+      }
+    ],
+    "unknowns": [
+      "Final funding approval",
+      "Deadline time/timezone",
+      "Fiscal sponsor structure",
+      "Specific country classification at application"
+    ]
+  },
+  "priorFundRecord": {
+    "id": "local-iki",
+    "name": "International Climate Initiative / GIZ",
+    "displayName": "International Climate Initiative / GIZ",
+    "program": "IKI Small Grants: eighth call 2027",
+    "description": "Nature-based climate and biodiversity projects by established local organizations.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Nature-based solutions",
+      "Biodiversity",
+      "Climate resilience"
+    ],
+    "regions": [],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://iki-small-grants.de/funding/",
+    "evidenceUrl": "https://iki-small-grants.de/funding/",
+    "additionalSources": [
+      "https://iki-small-grants.de/wp-content/uploads/2026/10/Funding-Information-2027-Call-8.pdf"
+    ],
+    "sourceUrl": "https://iki-small-grants.de/funding/",
+    "access": "future",
+    "accessDetail": "Announced subject to funding approval. Eligibility check due January 8; invited full proposals March 16, 2027. Projects start Q2 2028 or later.",
+    "amount": "Proposed call range, conditional on approval; award cannot exceed applicant average annual revenue. Usually 12–24 months, exceptionally 36.",
+    "timing": "Announced subject to funding approval. Eligibility check due January 8; invited full proposals March 16, 2027. Projects start Q2 2028 or later.",
+    "deadlineDate": "2027-01-08",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-29",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "priority-2026-10-29",
+      "candidateId": "iki-small-grants-2027",
+      "upstreamRecordId": null,
+      "aliases": "IKI, GIZ"
+    },
+    "enrichment": {
+      "sourceRecordId": "local-iki",
+      "researchedOn": "2026-10-29",
+      "name": "International Climate Initiative / GIZ",
+      "summary": "Nature-based climate and biodiversity projects by established local organizations.",
+      "themes": [
+        "Nature-based solutions",
+        "Biodiversity",
+        "Climate resilience"
+      ],
+      "regions": [],
+      "programs": [
+        {
+          "id": "iki-small-grants-2027",
+          "name": "IKI Small Grants: eighth call 2027",
+          "instrument": "grant",
+          "focus": [
+            "Nature-based solutions",
+            "Biodiversity",
+            "Climate resilience"
+          ],
+          "beneficiaries": [
+            "Local communities and ecosystems in eligible project countries"
+          ],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Applicant based and project implemented in ODA-eligible countries; country-specific eligibility must be checked. Named countries are verified examples, not exhaustive eligibility lists.  Applicant scope: Independent registered entity based in an eligible ODA country; non-ODA parent branches excluded. Work scope: One eligible country; direct implementation, not onward grantmaking.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Nonprofits",
+              "Companies undertaking charitable projects"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Independent registration in an ODA-eligible country for at least 36 months",
+              "Average annual revenue EUR 60,000–500,000; accounting capacity",
+              "Single-country direct implementation; no consortium or onward grants"
+            ],
+            "exclusions": [
+              "Individuals",
+              "Government bodies",
+              "Branches of non-ODA-based organizations"
+            ]
+          },
+          "award": {
+            "currency": "EUR",
+            "min": 60000,
+            "max": 200000,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "Proposed call range, conditional on approval; award cannot exceed applicant average annual revenue. Usually 12–24 months, exceptionally 36."
+          },
+          "application": {
+            "route": "future",
+            "url": "https://iki-small-grants.de/funding/",
+            "opensOn": "2026-11-15",
+            "closesOn": "2027-01-08",
+            "deadlineInstant": null,
+            "note": "Announced subject to funding approval. Eligibility check due January 8; invited full proposals March 16, 2027. Projects start Q2 2028 or later."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "focus",
+                "beneficiaries",
+                "geography",
+                "applicants",
+                "application",
+                "award",
+                "costs"
+              ],
+              "url": "https://iki-small-grants.de/funding/",
+              "note": "Official program overview; supports stated terms only, with missing terms and source conflicts retained below. Supplementary evidence narrows particular fields.",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "fields": [
+                "applicants",
+                "geography",
+                "award",
+                "application"
+              ],
+              "url": "https://iki-small-grants.de/wp-content/uploads/2026/10/Funding-Information-2027-Call-8.pdf",
+              "note": "Conditional timetable, organizational thresholds and scope.",
+              "checkedOn": "2026-10-29"
+            }
+          ],
+          "unknowns": [
+            "Final funding approval",
+            "Deadline time/timezone",
+            "Fiscal sponsor structure",
+            "Specific country classification at application"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://iki-small-grants.de/funding/",
+          "title": "IKI Small Grants — eighth call 2027",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://iki-small-grants.de/wp-content/uploads/2026/10/Funding-Information-2027-Call-8.pdf",
+          "title": "2027 call funding information",
+          "checkedOn": "2026-10-29"
+        }
+      ],
+      "researchNotes": "Official program terms checked October 29, 2026. Eligibility requires applicant-level review; closed and conditional future rounds remain labeled. Exact deadline time is not established unless stated in the program terms. ",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Nature-based solutions",
+        "Biodiversity",
+        "Climate resilience"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://iki-small-grants.de/funding/",
+          "note": "Official program focus.",
+          "checkedOn": "2026-10-29"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "iki-small-grants-2027"
+  },
+  "retainedSources": [
+    {
+      "url": "https://iki-small-grants.de/funding/",
+      "title": "IKI Small Grants — eighth call 2027",
+      "checkedOn": "2026-10-29"
+    },
+    {
+      "url": "https://iki-small-grants.de/wp-content/uploads/2026/10/Funding-Information-2027-Call-8.pdf",
+      "title": "2027 call funding information",
+      "checkedOn": "2026-10-29"
+    },
+    {
+      "url": "https://iki-small-grants.de/funding/",
+      "title": "IKI Small Grants: eighth call 2027: freshness review",
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "url": "https://oap.iki-small-grants.de/",
+      "title": "IKI Small Grants: eighth call 2027: freshness review",
+      "checkedOn": "2026-12-03"
+    }
+  ],
+  "changedFields": [
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.deadlineInstant",
+    "application.note",
+    "application.route",
+    "unknowns"
+  ],
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        9,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "before": {
+        "id": "iki-small-grants-2027",
+        "name": "IKI Small Grants: eighth call 2027",
+        "instrument": "grant",
+        "focus": [
+          "Nature-based solutions",
+          "Biodiversity",
+          "Climate resilience"
+        ],
+        "beneficiaries": [
+          "Local communities and ecosystems in eligible project countries"
+        ],
+        "geography": {
+          "workCountries": [],
+          "applicantCountries": [],
+          "scope": "Applicant based and project implemented in ODA-eligible countries; country-specific eligibility must be checked. Named countries are verified examples, not exhaustive eligibility lists.  Applicant scope: Independent registered entity based in an eligible ODA country; non-ODA parent branches excluded. Work scope: One eligible country; direct implementation, not onward grantmaking.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [
+            "Nonprofits",
+            "Companies undertaking charitable projects"
+          ],
+          "fiscalSponsorship": "unknown",
+          "requirements": [
+            "Independent registration in an ODA-eligible country for at least 36 months",
+            "Average annual revenue EUR 60,000–500,000; accounting capacity",
+            "Single-country direct implementation; no consortium or onward grants"
+          ],
+          "exclusions": [
+            "Individuals",
+            "Government bodies",
+            "Branches of non-ODA-based organizations"
+          ]
+        },
+        "award": {
+          "currency": "EUR",
+          "min": 60000,
+          "max": 200000,
+          "durationMonths": null,
+          "basis": "current_offer",
+          "note": "Proposed call range, conditional on approval; award cannot exceed applicant average annual revenue. Usually 12–24 months, exceptionally 36."
+        },
+        "application": {
+          "route": "future",
+          "url": "https://iki-small-grants.de/funding/",
+          "opensOn": "2026-11-15",
+          "closesOn": "2027-01-08",
+          "deadlineInstant": null,
+          "note": "Announced subject to funding approval. Eligibility check due January 8; invited full proposals March 16, 2027. Projects start Q2 2028 or later."
+        },
+        "costs": {
+          "supported": [],
+          "excluded": []
+        },
+        "evidence": [
+          {
+            "fields": [
+              "focus",
+              "beneficiaries",
+              "geography",
+              "applicants",
+              "application",
+              "award",
+              "costs"
+            ],
+            "url": "https://iki-small-grants.de/funding/",
+            "note": "Official program overview; supports stated terms only, with missing terms and source conflicts retained below. Supplementary evidence narrows particular fields.",
+            "checkedOn": "2026-10-29"
+          },
+          {
+            "fields": [
+              "applicants",
+              "geography",
+              "award",
+              "application"
+            ],
+            "url": "https://iki-small-grants.de/wp-content/uploads/2026/10/Funding-Information-2027-Call-8.pdf",
+            "note": "Conditional timetable, organizational thresholds and scope.",
+            "checkedOn": "2026-10-29"
+          }
+        ],
+        "unknowns": [
+          "Final funding approval",
+          "Deadline time/timezone",
+          "Fiscal sponsor structure",
+          "Specific country classification at application"
+        ]
+      },
+      "after": {
+        "id": "iki-small-grants-2027",
+        "name": "IKI Small Grants: eighth call 2027",
+        "instrument": "grant",
+        "focus": [
+          "Nature-based solutions",
+          "Biodiversity",
+          "Climate resilience"
+        ],
+        "beneficiaries": [
+          "Local communities and ecosystems in eligible project countries"
+        ],
+        "geography": {
+          "workCountries": [],
+          "applicantCountries": [],
+          "scope": "Applicant based and project implemented in ODA-eligible countries; country-specific eligibility must be checked. Named countries are verified examples, not exhaustive eligibility lists.  Applicant scope: Independent registered entity based in an eligible ODA country; non-ODA parent branches excluded. Work scope: One eligible country; direct implementation, not onward grantmaking.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [
+            "Nonprofits",
+            "Companies undertaking charitable projects"
+          ],
+          "fiscalSponsorship": "unknown",
+          "requirements": [
+            "Independent registration in an ODA-eligible country for at least 36 months",
+            "Average annual revenue EUR 60,000–500,000; accounting capacity",
+            "Single-country direct implementation; no consortium or onward grants"
+          ],
+          "exclusions": [
+            "Individuals",
+            "Government bodies",
+            "Branches of non-ODA-based organizations"
+          ]
+        },
+        "award": {
+          "currency": "EUR",
+          "min": 60000,
+          "max": 200000,
+          "durationMonths": null,
+          "basis": "current_offer",
+          "note": "Proposed call range, conditional on approval; award cannot exceed applicant average annual revenue. Usually 12–24 months, exceptionally 36."
+        },
+        "application": {
+          "route": "open",
+          "url": "https://iki-small-grants.de/funding/",
+          "opensOn": "2026-11-15",
+          "closesOn": "2027-01-08",
+          "deadlineInstant": "2027-01-08T22:59:00Z",
+          "note": "Application platform explicitly says eighth call opened November 15, 2026 and closes January 8, 2027 at 23:59 CET; funding approval caveat retained."
+        },
+        "costs": {
+          "supported": [],
+          "excluded": []
+        },
+        "evidence": [
+          {
+            "fields": [
+              "focus",
+              "beneficiaries",
+              "geography",
+              "applicants",
+              "application",
+              "award",
+              "costs"
+            ],
+            "url": "https://iki-small-grants.de/funding/",
+            "note": "Official program overview; supports stated terms only, with missing terms and source conflicts retained below. Supplementary evidence narrows particular fields.",
+            "checkedOn": "2026-10-29"
+          },
+          {
+            "fields": [
+              "applicants",
+              "geography",
+              "award",
+              "application"
+            ],
+            "url": "https://iki-small-grants.de/wp-content/uploads/2026/10/Funding-Information-2027-Call-8.pdf",
+            "note": "Conditional timetable, organizational thresholds and scope.",
+            "checkedOn": "2026-10-29"
+          },
+          {
+            "url": "https://iki-small-grants.de/funding/",
+            "checkedOn": "2026-12-03",
+            "fields": [
+              "application",
+              "unknowns"
+            ],
+            "note": "Application platform explicitly says eighth call opened November 15, 2026 and closes January 8, 2027 at 23:59 CET; funding approval caveat retained."
+          },
+          {
+            "url": "https://oap.iki-small-grants.de/",
+            "checkedOn": "2026-12-03",
+            "fields": [
+              "application",
+              "unknowns"
+            ],
+            "note": "Application platform explicitly says eighth call opened November 15, 2026 and closes January 8, 2027 at 23:59 CET; funding approval caveat retained."
+          }
+        ],
+        "unknowns": [
+          "Final funding approval",
+          "Fiscal sponsor structure",
+          "Specific country classification at application"
+        ]
+      }
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        9,
+        "enrichment",
+        "sources"
+      ],
+      "before": [
+        {
+          "url": "https://iki-small-grants.de/funding/",
+          "title": "IKI Small Grants — eighth call 2027",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://iki-small-grants.de/wp-content/uploads/2026/10/Funding-Information-2027-Call-8.pdf",
+          "title": "2027 call funding information",
+          "checkedOn": "2026-10-29"
+        }
+      ],
+      "after": [
+        {
+          "url": "https://iki-small-grants.de/funding/",
+          "title": "IKI Small Grants — eighth call 2027",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://iki-small-grants.de/wp-content/uploads/2026/10/Funding-Information-2027-Call-8.pdf",
+          "title": "2027 call funding information",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://iki-small-grants.de/funding/",
+          "title": "IKI Small Grants: eighth call 2027: freshness review",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://oap.iki-small-grants.de/",
+          "title": "IKI Small Grants: eighth call 2027: freshness review",
+          "checkedOn": "2026-12-03"
+        }
+      ]
+    }
+  ],
+  "beforeFileSha256": {
+    "research/supplemental-funders.json": "701921838458ab910f686f0ecae884a708ac45c2db96cc6489b49edc410eecf3"
+  },
+  "resultFundRecord": {
+    "id": "local-iki",
+    "name": "International Climate Initiative / GIZ",
+    "displayName": "International Climate Initiative / GIZ",
+    "program": "IKI Small Grants: eighth call 2027",
+    "description": "Nature-based climate and biodiversity projects by established local organizations.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Nature-based solutions",
+      "Biodiversity",
+      "Climate resilience"
+    ],
+    "regions": [],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://iki-small-grants.de/funding/",
+    "evidenceUrl": "https://iki-small-grants.de/funding/",
+    "additionalSources": [
+      "https://iki-small-grants.de/wp-content/uploads/2026/10/Funding-Information-2027-Call-8.pdf",
+      "https://iki-small-grants.de/funding/",
+      "https://oap.iki-small-grants.de/"
+    ],
+    "sourceUrl": "https://iki-small-grants.de/funding/",
+    "access": "open",
+    "accessDetail": "Application platform explicitly says eighth call opened November 15, 2026 and closes January 8, 2027 at 23:59 CET; funding approval caveat retained.",
+    "amount": "Proposed call range, conditional on approval; award cannot exceed applicant average annual revenue. Usually 12–24 months, exceptionally 36.",
+    "timing": "Application platform explicitly says eighth call opened November 15, 2026 and closes January 8, 2027 at 23:59 CET; funding approval caveat retained.",
+    "deadlineDate": "2027-01-08",
+    "deadlineInstant": "2027-01-08T22:59:00Z",
+    "verifiedOn": "2026-10-29",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "priority-2026-10-29",
+      "candidateId": "iki-small-grants-2027",
+      "upstreamRecordId": null,
+      "aliases": "IKI, GIZ"
+    },
+    "enrichment": {
+      "sourceRecordId": "local-iki",
+      "researchedOn": "2026-10-29",
+      "name": "International Climate Initiative / GIZ",
+      "summary": "Nature-based climate and biodiversity projects by established local organizations.",
+      "themes": [
+        "Nature-based solutions",
+        "Biodiversity",
+        "Climate resilience"
+      ],
+      "regions": [],
+      "programs": [
+        {
+          "id": "iki-small-grants-2027",
+          "name": "IKI Small Grants: eighth call 2027",
+          "instrument": "grant",
+          "focus": [
+            "Nature-based solutions",
+            "Biodiversity",
+            "Climate resilience"
+          ],
+          "beneficiaries": [
+            "Local communities and ecosystems in eligible project countries"
+          ],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Applicant based and project implemented in ODA-eligible countries; country-specific eligibility must be checked. Named countries are verified examples, not exhaustive eligibility lists.  Applicant scope: Independent registered entity based in an eligible ODA country; non-ODA parent branches excluded. Work scope: One eligible country; direct implementation, not onward grantmaking.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Nonprofits",
+              "Companies undertaking charitable projects"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Independent registration in an ODA-eligible country for at least 36 months",
+              "Average annual revenue EUR 60,000–500,000; accounting capacity",
+              "Single-country direct implementation; no consortium or onward grants"
+            ],
+            "exclusions": [
+              "Individuals",
+              "Government bodies",
+              "Branches of non-ODA-based organizations"
+            ]
+          },
+          "award": {
+            "currency": "EUR",
+            "min": 60000,
+            "max": 200000,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "Proposed call range, conditional on approval; award cannot exceed applicant average annual revenue. Usually 12–24 months, exceptionally 36."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://iki-small-grants.de/funding/",
+            "opensOn": "2026-11-15",
+            "closesOn": "2027-01-08",
+            "deadlineInstant": "2027-01-08T22:59:00Z",
+            "note": "Application platform explicitly says eighth call opened November 15, 2026 and closes January 8, 2027 at 23:59 CET; funding approval caveat retained."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "focus",
+                "beneficiaries",
+                "geography",
+                "applicants",
+                "application",
+                "award",
+                "costs"
+              ],
+              "url": "https://iki-small-grants.de/funding/",
+              "note": "Official program overview; supports stated terms only, with missing terms and source conflicts retained below. Supplementary evidence narrows particular fields.",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "fields": [
+                "applicants",
+                "geography",
+                "award",
+                "application"
+              ],
+              "url": "https://iki-small-grants.de/wp-content/uploads/2026/10/Funding-Information-2027-Call-8.pdf",
+              "note": "Conditional timetable, organizational thresholds and scope.",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "url": "https://iki-small-grants.de/funding/",
+              "checkedOn": "2026-12-03",
+              "fields": [
+                "application",
+                "unknowns"
+              ],
+              "note": "Application platform explicitly says eighth call opened November 15, 2026 and closes January 8, 2027 at 23:59 CET; funding approval caveat retained."
+            },
+            {
+              "url": "https://oap.iki-small-grants.de/",
+              "checkedOn": "2026-12-03",
+              "fields": [
+                "application",
+                "unknowns"
+              ],
+              "note": "Application platform explicitly says eighth call opened November 15, 2026 and closes January 8, 2027 at 23:59 CET; funding approval caveat retained."
+            }
+          ],
+          "unknowns": [
+            "Final funding approval",
+            "Fiscal sponsor structure",
+            "Specific country classification at application"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://iki-small-grants.de/funding/",
+          "title": "IKI Small Grants — eighth call 2027",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://iki-small-grants.de/wp-content/uploads/2026/10/Funding-Information-2027-Call-8.pdf",
+          "title": "2027 call funding information",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://iki-small-grants.de/funding/",
+          "title": "IKI Small Grants: eighth call 2027: freshness review",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://oap.iki-small-grants.de/",
+          "title": "IKI Small Grants: eighth call 2027: freshness review",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "researchNotes": "Official program terms checked October 29, 2026. Eligibility requires applicant-level review; closed and conditional future rounds remain labeled. Exact deadline time is not established unless stated in the program terms. ",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Nature-based solutions",
+        "Biodiversity",
+        "Climate resilience"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://iki-small-grants.de/funding/",
+          "note": "Official program focus.",
+          "checkedOn": "2026-10-29"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "iki-small-grants-2027"
+  }
+}

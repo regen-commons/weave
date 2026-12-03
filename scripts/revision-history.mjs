@@ -36,8 +36,7 @@ export function beforeProgramRevisions(data,root) {
   return copy;
 }
 
-export function inputBeforeRevisions(path,root) {
-  const value=JSON.parse(fs.readFileSync(new URL(path,root),'utf8'));
+export function inputBeforeRevisions(path,root,value=JSON.parse(fs.readFileSync(new URL(path,root),'utf8'))) {
   for(const revision of loadRevisions(root).reverse()) for(const edit of [...revision.edits].reverse()) {
     if(edit.path!==path) continue;
     let parent=value;

@@ -1,0 +1,839 @@
+{
+  "version": 1,
+  "id": "2026-12-03-freshness-035",
+  "fundId": "rec9fBEyvIAOuPbVi",
+  "programId": "climate-smart-communities-initiative2027",
+  "expectedFundSha256": "128a260c7c275535f6fd2dcd7bd287b5db600b7d3cd59bcd9ef7b63e3ad85a78",
+  "reviewedOn": "2026-12-03",
+  "reason": "Dated 2027 call extends LOIs and practitioner registry applications to December 18, 2026. Submitted LOIs remain editable; full applications now March 2027, awards start August 2027. Exact cutoff time not published.",
+  "afterProgram": {
+    "id": "climate-smart-communities-initiative2027",
+    "name": "Climate Smart Communities Initiative 2027",
+    "instrument": "grant",
+    "focus": [
+      "climate adaptation",
+      "community resilience",
+      "wildfire resilience"
+    ],
+    "beneficiaries": [],
+    "geography": {
+      "workCountries": [
+        "US",
+        "PR",
+        "VI",
+        "GU",
+        "MP",
+        "AS"
+      ],
+      "applicantCountries": [],
+      "scope": "US50states, DC and explicitly listed US territories; Tribal nations within those geographies.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [
+        "adaptation practitioner organizations",
+        "sole adaptation practitioners"
+      ],
+      "fiscalSponsorship": "unknown",
+      "requirements": [
+        "Team includes a US community organization, local/regional/Tribal government and adaptation practitioner.",
+        "Practitioner applies to Registry by LOI deadline and must be accepted before funding; practitioner receives and administers award.",
+        "Community under 300,000 residents, or regional project up to 500,000."
+      ],
+      "exclusions": [
+        "Direct grants to government agencies"
+      ]
+    },
+    "award": {
+      "currency": "USD",
+      "min": 75000,
+      "max": 115000,
+      "durationMonths": 12,
+      "basis": "current_offer",
+      "note": "Typical 2027 range, not a guaranteed minimum or universal ceiling."
+    },
+    "application": {
+      "route": "open",
+      "url": "https://climatesmartcommunity.org/Funding/",
+      "opensOn": "2026-10-06",
+      "closesOn": "2026-12-18",
+      "deadlineInstant": null,
+      "note": "Dated 2027 call extends LOIs and practitioner registry applications to December 18, 2026. Submitted LOIs remain editable; full applications now March 2027, awards start August 2027. Exact cutoff time not published."
+    },
+    "costs": {
+      "supported": [
+        "Adaptation planning",
+        "Vulnerability assessment",
+        "Community engagement",
+        "Resilience implementation"
+      ],
+      "excluded": [
+        "Competitive regranting",
+        "Public policy lobbying",
+        "Mitigation-only work including renewable energy or carbon sequestration"
+      ]
+    },
+    "evidence": [
+      {
+        "fields": [
+          "programs.0.focus",
+          "programs.0.geography",
+          "programs.0.applicants",
+          "programs.0.award",
+          "programs.0.application",
+          "programs.0.costs"
+        ],
+        "url": "https://climatesmartcommunity.org/Funding/",
+        "note": "Reviewed Climate Smart Communities Initiative 2027: LOIs open October 6–November 20, 2026. Invited full applications due February 2027;12 month awards begin July 2027. Team includes a US community organization, local/regional/Tribal government and adaptation practitioner.",
+        "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://climatesmartcommunity.org/Funding/",
+        "checkedOn": "2026-12-03",
+        "fields": [
+          "application",
+          "unknowns"
+        ],
+        "note": "Dated 2027 call extends LOIs and practitioner registry applications to December 18, 2026. Submitted LOIs remain editable; full applications now March 2027, awards start August 2027. Exact cutoff time not published."
+      }
+    ],
+    "unknowns": [
+      "Fiscal sponsorship not specified; overhead capped 10% of direct costs; full invitation deadline day unannounced."
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://climatesmartcommunity.org/Funding/",
+      "title": "Climate Smart Communities Initiative 2027: freshness review",
+      "checkedOn": "2026-12-03"
+    }
+  ],
+  "beforeProgram": {
+    "id": "climate-smart-communities-initiative2027",
+    "name": "Climate Smart Communities Initiative 2027",
+    "instrument": "grant",
+    "focus": [
+      "climate adaptation",
+      "community resilience",
+      "wildfire resilience"
+    ],
+    "beneficiaries": [],
+    "geography": {
+      "workCountries": [
+        "US",
+        "PR",
+        "VI",
+        "GU",
+        "MP",
+        "AS"
+      ],
+      "applicantCountries": [],
+      "scope": "US50states, DC and explicitly listed US territories; Tribal nations within those geographies.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [
+        "adaptation practitioner organizations",
+        "sole adaptation practitioners"
+      ],
+      "fiscalSponsorship": "unknown",
+      "requirements": [
+        "Team includes a US community organization, local/regional/Tribal government and adaptation practitioner.",
+        "Practitioner applies to Registry by LOI deadline and must be accepted before funding; practitioner receives and administers award.",
+        "Community under 300,000 residents, or regional project up to 500,000."
+      ],
+      "exclusions": [
+        "Direct grants to government agencies"
+      ]
+    },
+    "award": {
+      "currency": "USD",
+      "min": 75000,
+      "max": 115000,
+      "durationMonths": 12,
+      "basis": "current_offer",
+      "note": "Typical 2027 range, not a guaranteed minimum or universal ceiling."
+    },
+    "application": {
+      "route": "open",
+      "url": "https://climatesmartcommunity.org/Funding/",
+      "opensOn": "2026-10-06",
+      "closesOn": "2026-11-20",
+      "deadlineInstant": null,
+      "note": "LOIs open October 6–November 20, 2026. Invited full applications due February 2027;12 month awards begin July 2027."
+    },
+    "costs": {
+      "supported": [
+        "Adaptation planning",
+        "Vulnerability assessment",
+        "Community engagement",
+        "Resilience implementation"
+      ],
+      "excluded": [
+        "Competitive regranting",
+        "Public policy lobbying",
+        "Mitigation-only work including renewable energy or carbon sequestration"
+      ]
+    },
+    "evidence": [
+      {
+        "fields": [
+          "programs.0.focus",
+          "programs.0.geography",
+          "programs.0.applicants",
+          "programs.0.award",
+          "programs.0.application",
+          "programs.0.costs"
+        ],
+        "url": "https://climatesmartcommunity.org/Funding/",
+        "note": "Reviewed Climate Smart Communities Initiative 2027: LOIs open October 6–November 20, 2026. Invited full applications due February 2027;12 month awards begin July 2027. Team includes a US community organization, local/regional/Tribal government and adaptation practitioner.",
+        "checkedOn": "2026-10-15"
+      }
+    ],
+    "unknowns": [
+      "Fiscal sponsorship not specified; overhead capped 10% of direct costs; full invitation deadline day unannounced."
+    ]
+  },
+  "priorFundRecord": {
+    "id": "rec9fBEyvIAOuPbVi",
+    "name": "Climate Resilience Fund",
+    "displayName": "Climate Resilience Fund",
+    "program": "Climate Smart Communities Initiative 2027",
+    "description": "Supports inclusive climate adaptation in the United States through grants, practitioner development, technical assistance and knowledge sharing.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Climate & environment",
+      "Governance & civic engagement",
+      "Economics & finance"
+    ],
+    "regions": [
+      "North America"
+    ],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://www.climateresiliencefund.org/",
+    "evidenceUrl": "https://www.climateresiliencefund.org/",
+    "additionalSources": [
+      "https://climatesmartcommunity.org/Funding/"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "open",
+    "accessDetail": "LOIs open October 6–November 20, 2026. Invited full applications due February 2027;12 month awards begin July 2027.",
+    "amount": "Typical 2027 range, not a guaranteed minimum or universal ceiling.",
+    "timing": "LOIs open October 6–November 20, 2026. Invited full applications due February 2027;12 month awards begin July 2027.",
+    "deadlineDate": "2026-11-20",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [
+      "Application information blank",
+      "Geographic detail field contains reach/membership notes",
+      "AI-labeled weaving notes in source"
+    ],
+    "fieldsFilled": 6,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "rec9fBEyvIAOuPbVi",
+      "researchedOn": "2026-10-15",
+      "name": "Climate Resilience Fund",
+      "summary": "Supports inclusive climate adaptation in the United States through grants, practitioner development, technical assistance and knowledge sharing.",
+      "themes": [],
+      "regions": [
+        "North America"
+      ],
+      "focus": [
+        "climate adaptation",
+        "community resilience",
+        "wildfire resilience"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "climate-smart-communities-initiative2027",
+          "name": "Climate Smart Communities Initiative 2027",
+          "instrument": "grant",
+          "focus": [
+            "climate adaptation",
+            "community resilience",
+            "wildfire resilience"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [
+              "US",
+              "PR",
+              "VI",
+              "GU",
+              "MP",
+              "AS"
+            ],
+            "applicantCountries": [],
+            "scope": "US50states, DC and explicitly listed US territories; Tribal nations within those geographies.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "adaptation practitioner organizations",
+              "sole adaptation practitioners"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Team includes a US community organization, local/regional/Tribal government and adaptation practitioner.",
+              "Practitioner applies to Registry by LOI deadline and must be accepted before funding; practitioner receives and administers award.",
+              "Community under 300,000 residents, or regional project up to 500,000."
+            ],
+            "exclusions": [
+              "Direct grants to government agencies"
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": 75000,
+            "max": 115000,
+            "durationMonths": 12,
+            "basis": "current_offer",
+            "note": "Typical 2027 range, not a guaranteed minimum or universal ceiling."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://climatesmartcommunity.org/Funding/",
+            "opensOn": "2026-10-06",
+            "closesOn": "2026-11-20",
+            "deadlineInstant": null,
+            "note": "LOIs open October 6–November 20, 2026. Invited full applications due February 2027;12 month awards begin July 2027."
+          },
+          "costs": {
+            "supported": [
+              "Adaptation planning",
+              "Vulnerability assessment",
+              "Community engagement",
+              "Resilience implementation"
+            ],
+            "excluded": [
+              "Competitive regranting",
+              "Public policy lobbying",
+              "Mitigation-only work including renewable energy or carbon sequestration"
+            ]
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.focus",
+                "programs.0.geography",
+                "programs.0.applicants",
+                "programs.0.award",
+                "programs.0.application",
+                "programs.0.costs"
+              ],
+              "url": "https://climatesmartcommunity.org/Funding/",
+              "note": "Reviewed Climate Smart Communities Initiative 2027: LOIs open October 6–November 20, 2026. Invited full applications due February 2027;12 month awards begin July 2027. Team includes a US community organization, local/regional/Tribal government and adaptation practitioner.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "Fiscal sponsorship not specified; overhead capped 10% of direct costs; full invitation deadline day unannounced."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.climateresiliencefund.org/",
+          "title": "Climate Resilience Fund – Building Resilience, Together",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://climatesmartcommunity.org/Funding/",
+          "title": "Climate Smart Communities Initiative 2027 — official program guidance",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus"
+          ],
+          "url": "https://www.climateresiliencefund.org/",
+          "note": "Supports inclusive climate adaptation in the United States through grants, practitioner development, technical assistance and knowledge sharing.",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "Reviewed the official overview and program guidance below. Missing terms remain unknown; check the cited source before applying. Policy follow-up: Focused search recovered the actual 2027 CSCI program domain and full grant details, superseding an obsolete 2022 RFA. Added a currently open LOI, typical range,12 months, required three-partner structure, practitioner recipient and explicit location/cost restrictions."
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "climate-smart-communities-initiative2027",
+    "followUp": {
+      "checkedOn": "2026-10-15",
+      "sourceRecordId": "rec9fBEyvIAOuPbVi",
+      "previousStatus": "source_reviewed",
+      "outcome": "program_terms_added",
+      "sources": [
+        {
+          "url": "https://climatesmartcommunity.org/Funding/",
+          "title": "Climate Smart Communities Initiative 2027 — official program guidance",
+          "outcome": "policy"
+        }
+      ],
+      "notes": "Focused search recovered the actual 2027 CSCI program domain and full grant details, superseding an obsolete 2022 RFA. Added a currently open LOI, typical range,12 months, required three-partner structure, practitioner recipient and explicit location/cost restrictions.",
+      "remainingGaps": [
+        "eligibility"
+      ]
+    }
+  },
+  "retainedSources": [
+    {
+      "url": "https://www.climateresiliencefund.org/",
+      "title": "Climate Resilience Fund – Building Resilience, Together",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://climatesmartcommunity.org/Funding/",
+      "title": "Climate Smart Communities Initiative 2027 — official program guidance",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://climatesmartcommunity.org/Funding/",
+      "title": "Climate Smart Communities Initiative 2027: freshness review",
+      "checkedOn": "2026-12-03"
+    }
+  ],
+  "changedFields": [
+    "application",
+    "evidence"
+  ],
+  "changedPaths": [
+    "application.closesOn",
+    "application.note"
+  ],
+  "edits": [
+    {
+      "path": "research/expanded-1.json",
+      "keys": [
+        31,
+        "programs",
+        0
+      ],
+      "before": {
+        "id": "climate-smart-communities-initiative2027",
+        "name": "Climate Smart Communities Initiative 2027",
+        "instrument": "grant",
+        "focus": [
+          "climate adaptation",
+          "community resilience",
+          "wildfire resilience"
+        ],
+        "beneficiaries": [],
+        "geography": {
+          "workCountries": [
+            "US",
+            "PR",
+            "VI",
+            "GU",
+            "MP",
+            "AS"
+          ],
+          "applicantCountries": [],
+          "scope": "US50states, DC and explicitly listed US territories; Tribal nations within those geographies.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [
+            "adaptation practitioner organizations",
+            "sole adaptation practitioners"
+          ],
+          "fiscalSponsorship": "unknown",
+          "requirements": [
+            "Team includes a US community organization, local/regional/Tribal government and adaptation practitioner.",
+            "Practitioner applies to Registry by LOI deadline and must be accepted before funding; practitioner receives and administers award.",
+            "Community under 300,000 residents, or regional project up to 500,000."
+          ],
+          "exclusions": [
+            "Direct grants to government agencies"
+          ]
+        },
+        "award": {
+          "currency": "USD",
+          "min": 75000,
+          "max": 115000,
+          "durationMonths": 12,
+          "basis": "current_offer",
+          "note": "Typical 2027 range, not a guaranteed minimum or universal ceiling."
+        },
+        "application": {
+          "route": "open",
+          "url": "https://climatesmartcommunity.org/Funding/",
+          "opensOn": "2026-10-06",
+          "closesOn": "2026-11-20",
+          "deadlineInstant": null,
+          "note": "LOIs open October 6–November 20, 2026. Invited full applications due February 2027;12 month awards begin July 2027."
+        },
+        "costs": {
+          "supported": [
+            "Adaptation planning",
+            "Vulnerability assessment",
+            "Community engagement",
+            "Resilience implementation"
+          ],
+          "excluded": [
+            "Competitive regranting",
+            "Public policy lobbying",
+            "Mitigation-only work including renewable energy or carbon sequestration"
+          ]
+        },
+        "evidence": [
+          {
+            "fields": [
+              "programs.0.focus",
+              "programs.0.geography",
+              "programs.0.applicants",
+              "programs.0.award",
+              "programs.0.application",
+              "programs.0.costs"
+            ],
+            "url": "https://climatesmartcommunity.org/Funding/",
+            "note": "Reviewed Climate Smart Communities Initiative 2027: LOIs open October 6–November 20, 2026. Invited full applications due February 2027;12 month awards begin July 2027. Team includes a US community organization, local/regional/Tribal government and adaptation practitioner.",
+            "checkedOn": "2026-10-15"
+          }
+        ],
+        "unknowns": [
+          "Fiscal sponsorship not specified; overhead capped 10% of direct costs; full invitation deadline day unannounced."
+        ]
+      },
+      "after": {
+        "id": "climate-smart-communities-initiative2027",
+        "name": "Climate Smart Communities Initiative 2027",
+        "instrument": "grant",
+        "focus": [
+          "climate adaptation",
+          "community resilience",
+          "wildfire resilience"
+        ],
+        "beneficiaries": [],
+        "geography": {
+          "workCountries": [
+            "US",
+            "PR",
+            "VI",
+            "GU",
+            "MP",
+            "AS"
+          ],
+          "applicantCountries": [],
+          "scope": "US50states, DC and explicitly listed US territories; Tribal nations within those geographies.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [
+            "adaptation practitioner organizations",
+            "sole adaptation practitioners"
+          ],
+          "fiscalSponsorship": "unknown",
+          "requirements": [
+            "Team includes a US community organization, local/regional/Tribal government and adaptation practitioner.",
+            "Practitioner applies to Registry by LOI deadline and must be accepted before funding; practitioner receives and administers award.",
+            "Community under 300,000 residents, or regional project up to 500,000."
+          ],
+          "exclusions": [
+            "Direct grants to government agencies"
+          ]
+        },
+        "award": {
+          "currency": "USD",
+          "min": 75000,
+          "max": 115000,
+          "durationMonths": 12,
+          "basis": "current_offer",
+          "note": "Typical 2027 range, not a guaranteed minimum or universal ceiling."
+        },
+        "application": {
+          "route": "open",
+          "url": "https://climatesmartcommunity.org/Funding/",
+          "opensOn": "2026-10-06",
+          "closesOn": "2026-12-18",
+          "deadlineInstant": null,
+          "note": "Dated 2027 call extends LOIs and practitioner registry applications to December 18, 2026. Submitted LOIs remain editable; full applications now March 2027, awards start August 2027. Exact cutoff time not published."
+        },
+        "costs": {
+          "supported": [
+            "Adaptation planning",
+            "Vulnerability assessment",
+            "Community engagement",
+            "Resilience implementation"
+          ],
+          "excluded": [
+            "Competitive regranting",
+            "Public policy lobbying",
+            "Mitigation-only work including renewable energy or carbon sequestration"
+          ]
+        },
+        "evidence": [
+          {
+            "fields": [
+              "programs.0.focus",
+              "programs.0.geography",
+              "programs.0.applicants",
+              "programs.0.award",
+              "programs.0.application",
+              "programs.0.costs"
+            ],
+            "url": "https://climatesmartcommunity.org/Funding/",
+            "note": "Reviewed Climate Smart Communities Initiative 2027: LOIs open October 6–November 20, 2026. Invited full applications due February 2027;12 month awards begin July 2027. Team includes a US community organization, local/regional/Tribal government and adaptation practitioner.",
+            "checkedOn": "2026-10-15"
+          },
+          {
+            "url": "https://climatesmartcommunity.org/Funding/",
+            "checkedOn": "2026-12-03",
+            "fields": [
+              "application",
+              "unknowns"
+            ],
+            "note": "Dated 2027 call extends LOIs and practitioner registry applications to December 18, 2026. Submitted LOIs remain editable; full applications now March 2027, awards start August 2027. Exact cutoff time not published."
+          }
+        ],
+        "unknowns": [
+          "Fiscal sponsorship not specified; overhead capped 10% of direct costs; full invitation deadline day unannounced."
+        ]
+      }
+    },
+    {
+      "path": "research/expanded-1.json",
+      "keys": [
+        31,
+        "sources"
+      ],
+      "before": [
+        {
+          "url": "https://www.climateresiliencefund.org/",
+          "title": "Climate Resilience Fund – Building Resilience, Together",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://climatesmartcommunity.org/Funding/",
+          "title": "Climate Smart Communities Initiative 2027 — official program guidance",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "after": [
+        {
+          "url": "https://www.climateresiliencefund.org/",
+          "title": "Climate Resilience Fund – Building Resilience, Together",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://climatesmartcommunity.org/Funding/",
+          "title": "Climate Smart Communities Initiative 2027 — official program guidance",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://climatesmartcommunity.org/Funding/",
+          "title": "Climate Smart Communities Initiative 2027: freshness review",
+          "checkedOn": "2026-12-03"
+        }
+      ]
+    }
+  ],
+  "beforeFileSha256": {
+    "research/expanded-1.json": "08540636caa6819e1482e52b61f6a421292168d88810fa36ed26edb05bfb1a33"
+  },
+  "resultFundRecord": {
+    "id": "rec9fBEyvIAOuPbVi",
+    "name": "Climate Resilience Fund",
+    "displayName": "Climate Resilience Fund",
+    "program": "Climate Smart Communities Initiative 2027",
+    "description": "Supports inclusive climate adaptation in the United States through grants, practitioner development, technical assistance and knowledge sharing.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Climate & environment",
+      "Governance & civic engagement",
+      "Economics & finance"
+    ],
+    "regions": [
+      "North America"
+    ],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://www.climateresiliencefund.org/",
+    "evidenceUrl": "https://www.climateresiliencefund.org/",
+    "additionalSources": [
+      "https://climatesmartcommunity.org/Funding/",
+      "https://climatesmartcommunity.org/Funding/"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "open",
+    "accessDetail": "Dated 2027 call extends LOIs and practitioner registry applications to December 18, 2026. Submitted LOIs remain editable; full applications now March 2027, awards start August 2027. Exact cutoff time not published.",
+    "amount": "Typical 2027 range, not a guaranteed minimum or universal ceiling.",
+    "timing": "Dated 2027 call extends LOIs and practitioner registry applications to December 18, 2026. Submitted LOIs remain editable; full applications now March 2027, awards start August 2027. Exact cutoff time not published.",
+    "deadlineDate": "2026-12-18",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [
+      "Application information blank",
+      "Geographic detail field contains reach/membership notes",
+      "AI-labeled weaving notes in source"
+    ],
+    "fieldsFilled": 6,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "rec9fBEyvIAOuPbVi",
+      "researchedOn": "2026-10-15",
+      "name": "Climate Resilience Fund",
+      "summary": "Supports inclusive climate adaptation in the United States through grants, practitioner development, technical assistance and knowledge sharing.",
+      "themes": [],
+      "regions": [
+        "North America"
+      ],
+      "focus": [
+        "climate adaptation",
+        "community resilience",
+        "wildfire resilience"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "climate-smart-communities-initiative2027",
+          "name": "Climate Smart Communities Initiative 2027",
+          "instrument": "grant",
+          "focus": [
+            "climate adaptation",
+            "community resilience",
+            "wildfire resilience"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [
+              "US",
+              "PR",
+              "VI",
+              "GU",
+              "MP",
+              "AS"
+            ],
+            "applicantCountries": [],
+            "scope": "US50states, DC and explicitly listed US territories; Tribal nations within those geographies.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "adaptation practitioner organizations",
+              "sole adaptation practitioners"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Team includes a US community organization, local/regional/Tribal government and adaptation practitioner.",
+              "Practitioner applies to Registry by LOI deadline and must be accepted before funding; practitioner receives and administers award.",
+              "Community under 300,000 residents, or regional project up to 500,000."
+            ],
+            "exclusions": [
+              "Direct grants to government agencies"
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": 75000,
+            "max": 115000,
+            "durationMonths": 12,
+            "basis": "current_offer",
+            "note": "Typical 2027 range, not a guaranteed minimum or universal ceiling."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://climatesmartcommunity.org/Funding/",
+            "opensOn": "2026-10-06",
+            "closesOn": "2026-12-18",
+            "deadlineInstant": null,
+            "note": "Dated 2027 call extends LOIs and practitioner registry applications to December 18, 2026. Submitted LOIs remain editable; full applications now March 2027, awards start August 2027. Exact cutoff time not published."
+          },
+          "costs": {
+            "supported": [
+              "Adaptation planning",
+              "Vulnerability assessment",
+              "Community engagement",
+              "Resilience implementation"
+            ],
+            "excluded": [
+              "Competitive regranting",
+              "Public policy lobbying",
+              "Mitigation-only work including renewable energy or carbon sequestration"
+            ]
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.focus",
+                "programs.0.geography",
+                "programs.0.applicants",
+                "programs.0.award",
+                "programs.0.application",
+                "programs.0.costs"
+              ],
+              "url": "https://climatesmartcommunity.org/Funding/",
+              "note": "Reviewed Climate Smart Communities Initiative 2027: LOIs open October 6–November 20, 2026. Invited full applications due February 2027;12 month awards begin July 2027. Team includes a US community organization, local/regional/Tribal government and adaptation practitioner.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "url": "https://climatesmartcommunity.org/Funding/",
+              "checkedOn": "2026-12-03",
+              "fields": [
+                "application",
+                "unknowns"
+              ],
+              "note": "Dated 2027 call extends LOIs and practitioner registry applications to December 18, 2026. Submitted LOIs remain editable; full applications now March 2027, awards start August 2027. Exact cutoff time not published."
+            }
+          ],
+          "unknowns": [
+            "Fiscal sponsorship not specified; overhead capped 10% of direct costs; full invitation deadline day unannounced."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.climateresiliencefund.org/",
+          "title": "Climate Resilience Fund – Building Resilience, Together",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://climatesmartcommunity.org/Funding/",
+          "title": "Climate Smart Communities Initiative 2027 — official program guidance",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://climatesmartcommunity.org/Funding/",
+          "title": "Climate Smart Communities Initiative 2027: freshness review",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus"
+          ],
+          "url": "https://www.climateresiliencefund.org/",
+          "note": "Supports inclusive climate adaptation in the United States through grants, practitioner development, technical assistance and knowledge sharing.",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "Reviewed the official overview and program guidance below. Missing terms remain unknown; check the cited source before applying. Policy follow-up: Focused search recovered the actual 2027 CSCI program domain and full grant details, superseding an obsolete 2022 RFA. Added a currently open LOI, typical range,12 months, required three-partner structure, practitioner recipient and explicit location/cost restrictions."
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "climate-smart-communities-initiative2027",
+    "followUp": {
+      "checkedOn": "2026-10-15",
+      "sourceRecordId": "rec9fBEyvIAOuPbVi",
+      "previousStatus": "source_reviewed",
+      "outcome": "program_terms_added",
+      "sources": [
+        {
+          "url": "https://climatesmartcommunity.org/Funding/",
+          "title": "Climate Smart Communities Initiative 2027 — official program guidance",
+          "outcome": "policy"
+        }
+      ],
+      "notes": "Focused search recovered the actual 2027 CSCI program domain and full grant details, superseding an obsolete 2022 RFA. Added a currently open LOI, typical range,12 months, required three-partner structure, practitioner recipient and explicit location/cost restrictions.",
+      "remainingGaps": [
+        "eligibility"
+      ]
+    }
+  }
+}
