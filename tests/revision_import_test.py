@@ -94,20 +94,29 @@ def rewind_journal(root):
             (root / edit['path']).write_bytes(encoded(document))
         for path, expected in revision['beforeFileSha256'].items():
             if hashlib.sha256((root / path).read_bytes()).hexdigest() != expected:
-                raise AssertionError('Rewound input differs from its archived hash: ' + path)
+                # Some original inputs escaped Unicode. Recover those exact
+                # bytes, retaining the archived hash as the authority.
+                escaped = (json.dumps(read(root, path), ensure_ascii=True, indent=2) + '\n').encode()
+                if hashlib.sha256(escaped).hexdigest() != expected:
+                    raise AssertionError('Rewound input differs from its archived hash: ' + path)
+                (root / path).write_bytes(escaped)
         index = next(i for i, f in enumerate(catalog['funds']) if f['id'] == revision['fundId'])
         catalog['funds'][index] = revision['priorFundRecord']
         (root / 'research/revisions' / (revision['id'] + '.json')).unlink()
     (root / INDEX).write_bytes(encoded({'version': 1, 'revisions': []}))
     (root / 'dist/data/funders.json').write_text(json.dumps(catalog, ensure_ascii=False, separators=(',', ':')))
     subprocess.run(['python3', 'scripts/import-data.py'], cwd=root, check=True, capture_output=True)
+    cli.validate(root, write_screening=True)
     funds = {f['id']: f for f in read(root, 'dist/data/funders.json')['funds']}
+    expected = {f['id']: f for f in catalog['funds']}
     # A funder revised more than once rewinds to the record before its first revision.
     earliest = {}
     for revision in history:
         earliest.setdefault(revision['fundId'], revision['priorFundRecord'])
     for fund_id, prior in earliest.items():
-        if funds[fund_id] != prior:
+        # The expected archived record also includes the name passes rewound
+        # above. Later revisions began after those passes, older ones before.
+        if funds[fund_id] != expected[fund_id]:
             raise AssertionError('Rewound record differs from its archive: ' + fund_id)
 
 

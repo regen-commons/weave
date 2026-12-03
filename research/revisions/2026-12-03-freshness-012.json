@@ -1,0 +1,1693 @@
+{
+  "version": 1,
+  "id": "2026-12-03-freshness-012",
+  "fundId": "recOXHELOLzKeWy1h",
+  "programId": "benitomass-scholarship-2026-annual-award",
+  "expectedFundSha256": "53da9c5691f948e7a9ef6dc32ece243ba0f9e4bed84f5543d72c6581a4b81223",
+  "reviewedOn": "2026-12-03",
+  "reason": "Binding 2026 guide gives October 30, 2026 11:59pm cutoff and says no submission is possible afterward. Timezone unspecified.",
+  "afterProgram": {
+    "id": "benitomass-scholarship-2026-annual-award",
+    "name": "Benito Massó scholarship: 2026 annual award",
+    "instrument": "grant",
+    "focus": [
+      "Afrodescendant students",
+      "postsecondary education",
+      "racial equity"
+    ],
+    "beneficiaries": [],
+    "geography": {
+      "workCountries": [
+        "PR"
+      ],
+      "applicantCountries": [
+        "PR"
+      ],
+      "scope": "Permanent residents studying in accredited Puerto Rico institutions.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [
+        "individual students"
+      ],
+      "fiscalSponsorship": "unknown",
+      "requirements": [
+        "Afrodescendant permanent resident of Puerto Rico, with secondary qualification and financial need.",
+        "Accredited postsecondary degree/certificate in Puerto Rico; full-time study, interview and required documents."
+      ],
+      "exclusions": []
+    },
+    "award": {
+      "currency": null,
+      "min": null,
+      "max": null,
+      "durationMonths": 12,
+      "basis": "historical",
+      "note": "One annual award of up to $1,500, paid once. The guide does not explicitly name an ISO currency; numeric comparison remains unconfirmed. Possible later annual renewals are conditional and excluded from this award total."
+    },
+    "application": {
+      "route": "closed",
+      "url": "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf",
+      "opensOn": null,
+      "closesOn": "2026-10-30",
+      "deadlineInstant": null,
+      "note": "Binding 2026 guide gives October 30, 2026 11:59pm cutoff and says no submission is possible afterward. Timezone unspecified."
+    },
+    "costs": {
+      "supported": [
+        "Supplementary postsecondary study costs"
+      ],
+      "excluded": []
+    },
+    "evidence": [
+      {
+        "fields": [
+          "programs.0.focus",
+          "programs.0.geography",
+          "programs.0.applicants",
+          "programs.0.award",
+          "programs.0.application",
+          "programs.0.costs"
+        ],
+        "url": "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf",
+        "note": "Applicant-facing policy reviewed; unsupported amounts, dates and legal conditions remain unknown.",
+        "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf",
+        "checkedOn": "2026-12-03",
+        "fields": [
+          "application",
+          "unknowns",
+          "award.basis"
+        ],
+        "note": "Binding 2026 guide gives October 30, 2026 11:59pm cutoff and says no submission is possible afterward. Timezone unspecified."
+      }
+    ],
+    "unknowns": [
+      "Currency designation, deadline timezone, selected award amount and conditional future renewals require confirmation.",
+      "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf",
+      "title": "Benito Massó scholarship: 2026 annual award: freshness review",
+      "checkedOn": "2026-12-03"
+    }
+  ],
+  "screening": {
+    "conditions": [],
+    "rules": []
+  },
+  "beforeProgram": {
+    "id": "benitomass-scholarship-2026-annual-award",
+    "name": "Benito Massó scholarship: 2026 annual award",
+    "instrument": "grant",
+    "focus": [
+      "Afrodescendant students",
+      "postsecondary education",
+      "racial equity"
+    ],
+    "beneficiaries": [],
+    "geography": {
+      "workCountries": [
+        "PR"
+      ],
+      "applicantCountries": [
+        "PR"
+      ],
+      "scope": "Permanent residents studying in accredited Puerto Rico institutions.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [
+        "individual students"
+      ],
+      "fiscalSponsorship": "unknown",
+      "requirements": [
+        "Afrodescendant permanent resident of Puerto Rico, with secondary qualification and financial need.",
+        "Accredited postsecondary degree/certificate in Puerto Rico; full-time study, interview and required documents."
+      ],
+      "exclusions": []
+    },
+    "award": {
+      "currency": null,
+      "min": null,
+      "max": null,
+      "durationMonths": 12,
+      "basis": "current_offer",
+      "note": "One annual award of up to $1,500, paid once. The guide does not explicitly name an ISO currency; numeric comparison remains unconfirmed. Possible later annual renewals are conditional and excluded from this award total."
+    },
+    "application": {
+      "route": "open",
+      "url": "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf",
+      "opensOn": null,
+      "closesOn": "2026-10-30",
+      "deadlineInstant": null,
+      "note": "Complete online application by October 30, 2026 at 23:59; source does not explicitly name a timezone."
+    },
+    "costs": {
+      "supported": [
+        "Supplementary postsecondary study costs"
+      ],
+      "excluded": []
+    },
+    "evidence": [
+      {
+        "fields": [
+          "programs.0.focus",
+          "programs.0.geography",
+          "programs.0.applicants",
+          "programs.0.award",
+          "programs.0.application",
+          "programs.0.costs"
+        ],
+        "url": "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf",
+        "note": "Applicant-facing policy reviewed; unsupported amounts, dates and legal conditions remain unknown.",
+        "checkedOn": "2026-10-15"
+      }
+    ],
+    "unknowns": [
+      "Currency designation, deadline timezone, selected award amount and conditional future renewals require confirmation."
+    ]
+  },
+  "priorFundRecord": {
+    "id": "recOXHELOLzKeWy1h",
+    "name": "Fundación Comunitaria de Puerto Rico (FCPR)",
+    "displayName": "Fundación Comunitaria de Puerto Rico (FCPR)",
+    "program": "Benito Massó scholarship: 2026 annual award",
+    "description": "A Puerto Rican community foundation mobilizing philanthropic capital for community development, education, entrepreneurship and resilience.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Water & sanitation",
+      "Climate & environment",
+      "Infrastructure & transportation",
+      "Education & childhood development",
+      "Economics & finance"
+    ],
+    "regions": [
+      "North America"
+    ],
+    "approaches": [
+      "Collaboration",
+      "Equity",
+      "Place-based",
+      "Inclusion"
+    ],
+    "grantBands": [
+      "Medium",
+      "Large"
+    ],
+    "website": "https://www.fcpr.org/",
+    "evidenceUrl": "https://www.fcpr.org/",
+    "additionalSources": [
+      "https://www.fcpr.org/donativos-y-becas/",
+      "https://www.fcpr.org/en/convocatoria-sbia-2026/",
+      "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf",
+      "https://www.fcpr.org/en/becabenitomasso/"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "open",
+    "accessDetail": "Complete online application by October 30, 2026 at 23:59; source does not explicitly name a timezone.",
+    "amount": "One annual award of up to $1,500, paid once. The guide does not explicitly name an ISO currency; numeric comparison remains unconfirmed. Possible later annual renewals are conditional and excluded from this award total.",
+    "timing": "Complete online application by October 30, 2026 at 23:59; source does not explicitly name a timezone.",
+    "deadlineDate": "2026-10-30",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [],
+    "fieldsFilled": 10,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "recOXHELOLzKeWy1h",
+      "researchedOn": "2026-10-15",
+      "name": "Fundación Comunitaria de Puerto Rico (FCPR)",
+      "summary": "A Puerto Rican community foundation mobilizing philanthropic capital for community development, education, entrepreneurship and resilience.",
+      "themes": [],
+      "regions": [
+        "North America"
+      ],
+      "focus": [
+        "Puerto Rican communities",
+        "education",
+        "entrepreneurship",
+        "community resilience"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "benitomass-scholarship-2026-annual-award",
+          "name": "Benito Massó scholarship: 2026 annual award",
+          "instrument": "grant",
+          "focus": [
+            "Afrodescendant students",
+            "postsecondary education",
+            "racial equity"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [
+              "PR"
+            ],
+            "applicantCountries": [
+              "PR"
+            ],
+            "scope": "Permanent residents studying in accredited Puerto Rico institutions.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "individual students"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Afrodescendant permanent resident of Puerto Rico, with secondary qualification and financial need.",
+              "Accredited postsecondary degree/certificate in Puerto Rico; full-time study, interview and required documents."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": 12,
+            "basis": "current_offer",
+            "note": "One annual award of up to $1,500, paid once. The guide does not explicitly name an ISO currency; numeric comparison remains unconfirmed. Possible later annual renewals are conditional and excluded from this award total."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf",
+            "opensOn": null,
+            "closesOn": "2026-10-30",
+            "deadlineInstant": null,
+            "note": "Complete online application by October 30, 2026 at 23:59; source does not explicitly name a timezone."
+          },
+          "costs": {
+            "supported": [
+              "Supplementary postsecondary study costs"
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.focus",
+                "programs.0.geography",
+                "programs.0.applicants",
+                "programs.0.award",
+                "programs.0.application",
+                "programs.0.costs"
+              ],
+              "url": "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf",
+              "note": "Applicant-facing policy reviewed; unsupported amounts, dates and legal conditions remain unknown.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "Currency designation, deadline timezone, selected award amount and conditional future renewals require confirmation."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.fcpr.org/",
+          "title": "Fundación Comunitaria de Puerto Rico",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.fcpr.org/donativos-y-becas/",
+          "title": "FCPR grants and scholarship catalog",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.fcpr.org/en/convocatoria-sbia-2026/",
+          "title": "FCPR SBIA 2026 enterprise call",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf",
+          "title": "Benito Massó scholarship — 2026 annual award — primary policy",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.fcpr.org/en/becabenitomasso/",
+          "title": "FCPR 2026 Benito Massó call",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus"
+          ],
+          "url": "https://www.fcpr.org/",
+          "note": "A Puerto Rican community foundation mobilizing philanthropic capital for community development, education, entrepreneurship and resilience.",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "Second policy follow-up: Followed the current call catalog beyond SBIA’s noncash business support to the actual 2026 Benito Massó scholarship guide. Captured individual/residency conditions, annual award and October 30 deadline without treating conditional renewals as guaranteed total funding. Independent integration review retained the source’s $1,500 amount in prose without inferring an ISO currency."
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "benitomass-scholarship-2026-annual-award",
+    "followUp": {
+      "checkedOn": "2026-10-15",
+      "sourceRecordId": "recOXHELOLzKeWy1h",
+      "previousStatus": "source_reviewed",
+      "outcome": "program_terms_added",
+      "sources": [
+        {
+          "url": "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf",
+          "title": "Benito Massó2026 official guide",
+          "outcome": "policy"
+        },
+        {
+          "url": "https://www.fcpr.org/en/becabenitomasso/",
+          "title": "FCPR 2026 scholarship call",
+          "outcome": "policy"
+        },
+        {
+          "url": "https://www.fcpr.org/en/convocatoria-sbia-2026/",
+          "title": "Separate SBIA noncash training",
+          "outcome": "overview"
+        }
+      ],
+      "notes": "Followed the current call catalog beyond SBIA’s noncash business support to the actual 2026 Benito Massó scholarship guide. Captured individual/residency conditions, annual award and October 30 deadline without treating conditional renewals as guaranteed total funding. The primary guide does not explicitly name an ISO currency, so $1,500 is retained in prose without numeric currency matching.",
+      "remainingGaps": [
+        "award",
+        "deadline"
+      ]
+    }
+  },
+  "retainedSources": [
+    {
+      "url": "https://www.fcpr.org/",
+      "title": "Fundación Comunitaria de Puerto Rico",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://www.fcpr.org/donativos-y-becas/",
+      "title": "FCPR grants and scholarship catalog",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://www.fcpr.org/en/convocatoria-sbia-2026/",
+      "title": "FCPR SBIA 2026 enterprise call",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf",
+      "title": "Benito Massó scholarship — 2026 annual award — primary policy",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://www.fcpr.org/en/becabenitomasso/",
+      "title": "FCPR 2026 Benito Massó call",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf",
+      "title": "Benito Massó scholarship: 2026 annual award: freshness review",
+      "checkedOn": "2026-12-03"
+    }
+  ],
+  "changedFields": [
+    "award",
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.note",
+    "application.route",
+    "award.basis",
+    "unknowns"
+  ],
+  "edits": [
+    {
+      "path": "research/expanded-1.json",
+      "keys": [
+        68,
+        "programs",
+        0
+      ],
+      "before": {
+        "id": "benitomass-scholarship-2026-annual-award",
+        "name": "Benito Massó scholarship: 2026 annual award",
+        "instrument": "grant",
+        "focus": [
+          "Afrodescendant students",
+          "postsecondary education",
+          "racial equity"
+        ],
+        "beneficiaries": [],
+        "geography": {
+          "workCountries": [
+            "PR"
+          ],
+          "applicantCountries": [
+            "PR"
+          ],
+          "scope": "Permanent residents studying in accredited Puerto Rico institutions.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [
+            "individual students"
+          ],
+          "fiscalSponsorship": "unknown",
+          "requirements": [
+            "Afrodescendant permanent resident of Puerto Rico, with secondary qualification and financial need.",
+            "Accredited postsecondary degree/certificate in Puerto Rico; full-time study, interview and required documents."
+          ],
+          "exclusions": []
+        },
+        "award": {
+          "currency": null,
+          "min": null,
+          "max": null,
+          "durationMonths": 12,
+          "basis": "current_offer",
+          "note": "One annual award of up to $1,500, paid once. The guide does not explicitly name an ISO currency; numeric comparison remains unconfirmed. Possible later annual renewals are conditional and excluded from this award total."
+        },
+        "application": {
+          "route": "open",
+          "url": "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf",
+          "opensOn": null,
+          "closesOn": "2026-10-30",
+          "deadlineInstant": null,
+          "note": "Complete online application by October 30, 2026 at 23:59; source does not explicitly name a timezone."
+        },
+        "costs": {
+          "supported": [
+            "Supplementary postsecondary study costs"
+          ],
+          "excluded": []
+        },
+        "evidence": [
+          {
+            "fields": [
+              "programs.0.focus",
+              "programs.0.geography",
+              "programs.0.applicants",
+              "programs.0.award",
+              "programs.0.application",
+              "programs.0.costs"
+            ],
+            "url": "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf",
+            "note": "Applicant-facing policy reviewed; unsupported amounts, dates and legal conditions remain unknown.",
+            "checkedOn": "2026-10-15"
+          }
+        ],
+        "unknowns": [
+          "Currency designation, deadline timezone, selected award amount and conditional future renewals require confirmation."
+        ]
+      },
+      "after": {
+        "id": "benitomass-scholarship-2026-annual-award",
+        "name": "Benito Massó scholarship: 2026 annual award",
+        "instrument": "grant",
+        "focus": [
+          "Afrodescendant students",
+          "postsecondary education",
+          "racial equity"
+        ],
+        "beneficiaries": [],
+        "geography": {
+          "workCountries": [
+            "PR"
+          ],
+          "applicantCountries": [
+            "PR"
+          ],
+          "scope": "Permanent residents studying in accredited Puerto Rico institutions.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [
+            "individual students"
+          ],
+          "fiscalSponsorship": "unknown",
+          "requirements": [
+            "Afrodescendant permanent resident of Puerto Rico, with secondary qualification and financial need.",
+            "Accredited postsecondary degree/certificate in Puerto Rico; full-time study, interview and required documents."
+          ],
+          "exclusions": []
+        },
+        "award": {
+          "currency": null,
+          "min": null,
+          "max": null,
+          "durationMonths": 12,
+          "basis": "historical",
+          "note": "One annual award of up to $1,500, paid once. The guide does not explicitly name an ISO currency; numeric comparison remains unconfirmed. Possible later annual renewals are conditional and excluded from this award total."
+        },
+        "application": {
+          "route": "closed",
+          "url": "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf",
+          "opensOn": null,
+          "closesOn": "2026-10-30",
+          "deadlineInstant": null,
+          "note": "Binding 2026 guide gives October 30, 2026 11:59pm cutoff and says no submission is possible afterward. Timezone unspecified."
+        },
+        "costs": {
+          "supported": [
+            "Supplementary postsecondary study costs"
+          ],
+          "excluded": []
+        },
+        "evidence": [
+          {
+            "fields": [
+              "programs.0.focus",
+              "programs.0.geography",
+              "programs.0.applicants",
+              "programs.0.award",
+              "programs.0.application",
+              "programs.0.costs"
+            ],
+            "url": "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf",
+            "note": "Applicant-facing policy reviewed; unsupported amounts, dates and legal conditions remain unknown.",
+            "checkedOn": "2026-10-15"
+          },
+          {
+            "url": "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf",
+            "checkedOn": "2026-12-03",
+            "fields": [
+              "application",
+              "unknowns",
+              "award.basis"
+            ],
+            "note": "Binding 2026 guide gives October 30, 2026 11:59pm cutoff and says no submission is possible afterward. Timezone unspecified."
+          }
+        ],
+        "unknowns": [
+          "Currency designation, deadline timezone, selected award amount and conditional future renewals require confirmation.",
+          "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+        ]
+      }
+    },
+    {
+      "path": "research/expanded-1.json",
+      "keys": [
+        68,
+        "sources"
+      ],
+      "before": [
+        {
+          "url": "https://www.fcpr.org/",
+          "title": "Fundación Comunitaria de Puerto Rico",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.fcpr.org/donativos-y-becas/",
+          "title": "FCPR grants and scholarship catalog",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.fcpr.org/en/convocatoria-sbia-2026/",
+          "title": "FCPR SBIA 2026 enterprise call",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf",
+          "title": "Benito Massó scholarship — 2026 annual award — primary policy",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.fcpr.org/en/becabenitomasso/",
+          "title": "FCPR 2026 Benito Massó call",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "after": [
+        {
+          "url": "https://www.fcpr.org/",
+          "title": "Fundación Comunitaria de Puerto Rico",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.fcpr.org/donativos-y-becas/",
+          "title": "FCPR grants and scholarship catalog",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.fcpr.org/en/convocatoria-sbia-2026/",
+          "title": "FCPR SBIA 2026 enterprise call",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf",
+          "title": "Benito Massó scholarship — 2026 annual award — primary policy",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.fcpr.org/en/becabenitomasso/",
+          "title": "FCPR 2026 Benito Massó call",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf",
+          "title": "Benito Massó scholarship: 2026 annual award: freshness review",
+          "checkedOn": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "path": "research/expanded-eligibility-1.json",
+      "keys": [
+        "rules"
+      ],
+      "before": [
+        {
+          "fundId": "recGrWuo2s6fUYukL",
+          "programId": "blaustein-group-general-and-project-grants",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual"
+          ],
+          "reason": "Guidance explicitly excludes grants and scholarships to individuals. Fiscal sponsors are separately permitted; no incorporation-country rule inferred.",
+          "sourceUrl": "https://blaufund.org/proposal-guidelines/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recRRbqkhtZtedtrN",
+          "programId": "roots-fund2026",
+          "field": "applicantBaseCountry",
+          "operator": "only",
+          "values": [
+            "GB",
+            "IE"
+          ],
+          "reason": "Closed2026 Roots Fund required applicant groups to be based in UK or Ireland. This rule does not describe future rounds.",
+          "sourceUrl": "https://www.edgefund.org.uk/news",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recRRbqkhtZtedtrN",
+          "programId": "roots-fund2026",
+          "field": "applicantType",
+          "operator": "only",
+          "values": [
+            "informal"
+          ],
+          "reason": "Closed2026 Roots Fund required unregistered grassroots groups and explicitly rejected registered organizations, businesses and individuals.",
+          "sourceUrl": "https://www.edgefund.org.uk/news",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recxrVKX7Bf3WnRPJ",
+          "programId": "catalyst-award",
+          "field": "applicantType",
+          "operator": "only",
+          "values": [
+            "individual"
+          ],
+          "reason": "Catalyst Award is an application by an individual leader; any affiliated organizational grant is attached to that individual award.",
+          "sourceUrl": "https://rachelsnetwork.org/catalyst/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recxrVKX7Bf3WnRPJ",
+          "programId": "catalyst-award",
+          "field": "applicantBaseCountry",
+          "operator": "only",
+          "values": [
+            "US",
+            "AS",
+            "GU",
+            "MP",
+            "PR",
+            "VI"
+          ],
+          "reason": "Applicant must reside in the US, American Indian/Alaska Native areas, or specifically listed US territories. Citizenship is not required; this is residence, not incorporation.",
+          "sourceUrl": "https://rachelsnetwork.org/catalyst/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "reciJ2vBOeJMProix",
+          "programId": "children-and-youth-grantmaking",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual"
+          ],
+          "reason": "Official FAQ states that requests from individuals cannot be fulfilled. Outside-region organizations may be invited, so no universal country screen added.",
+          "sourceUrl": "https://grable.org/apply-for-a-grant/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recw3cebtq8K4YdD0",
+          "programId": "grantmaking-process",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual"
+          ],
+          "reason": "Official policy explicitly excludes grants to individuals and scholarships.",
+          "sourceUrl": "https://www.barrfoundation.org/grantmaking/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recWA2RLqo5VBiPkc",
+          "programId": "resilience-fund",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "business"
+          ],
+          "reason": "Resilience Fund explicitly excludes individuals and businesses; other Mama Cash funds have separate policies.",
+          "sourceUrl": "https://www.mamacash.org/funds/resilience-fund/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recSOtFxphmA2IwmG",
+          "programId": "transforming-systems-grants-influence2026",
+          "field": "workCountries",
+          "operator": "only",
+          "values": [
+            "CA"
+          ],
+          "reason": "The2026 TSG application guide explicitly excludes work outside British Columbia; province-level fit remains a manual check.",
+          "sourceUrl": "https://www.vancouverfoundation.ca/wp-content/uploads/2026/06/2026_TSG_ApplicationGuide.pdf",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recUpaIA3NSYYQY8w",
+          "programId": "community-grants",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "public-body"
+          ],
+          "reason": "Community Grants explicitly excludes individuals and government bodies. CRA registration and collaboration conditions remain manual.",
+          "sourceUrl": "https://www.wpgfdn.org/granting/community-grants/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recARZwlX7o6zaou1",
+          "programId": "disability-justice-fund-for-women-small-grants",
+          "field": "workCountries",
+          "operator": "only",
+          "values": [
+            "GH",
+            "TZ",
+            "UG"
+          ],
+          "reason": "The pilot application explicitly limits initiatives to Ghana, Tanzania and/or Uganda; this is not a funder-wide geographic rule.",
+          "sourceUrl": "https://add.org.uk/wp-content/uploads/2024/07/Application-Form_Main_Editable_FinalFinal.pdf",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recAHSAEltnDtrOEW",
+          "programId": "resilient-futures2026-ideation-grants",
+          "field": "applicantBaseCountry",
+          "operator": "exclude",
+          "values": [
+            "US"
+          ],
+          "reason": "The2026Resilient Futures call explicitly cannot fund applicants based or registered in the United States.",
+          "sourceUrl": "https://www.betterpolitics.foundation/resilient-futures-call-2026",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recAHSAEltnDtrOEW",
+          "programId": "resilient-futures2026-ideation-grants",
+          "field": "registrationCountry",
+          "operator": "exclude",
+          "values": [
+            "US"
+          ],
+          "reason": "The2026Resilient Futures call explicitly cannot fund applicants based or registered in the United States.",
+          "sourceUrl": "https://www.betterpolitics.foundation/resilient-futures-call-2026",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recwTWZ68fvzg0U8S",
+          "programId": "ayni2026-small-grants",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "public-body"
+          ],
+          "reason": "The2026 AYNI guide explicitly excludes individuals and government entities.",
+          "sourceUrl": "https://fimi-iiwf-25176774.hs-sites-eu1.com/hubfs/Call/call_guide_AYNI_Fund_2026_en.pdf?hsCtaAttrib=407903320296",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recwTWZ68fvzg0U8S",
+          "programId": "ayni2026-medium-grants",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "public-body"
+          ],
+          "reason": "The2026 AYNI guide explicitly excludes individuals and government entities.",
+          "sourceUrl": "https://fimi-iiwf-25176774.hs-sites-eu1.com/hubfs/Call/call_guide_AYNI_Fund_2026_en.pdf?hsCtaAttrib=407903320296",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recW0qENgVtZUExIs",
+          "programId": "fy27-youth-environmental-education-track1",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "business"
+          ],
+          "reason": "The FY27 Youth Environmental Education RFP explicitly excludes for-profit organizations.",
+          "sourceUrl": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-1_Final_6.23.26.pdf",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "rec9fBEyvIAOuPbVi",
+          "programId": "climate-smart-communities-initiative2027",
+          "field": "workCountries",
+          "operator": "only",
+          "values": [
+            "US",
+            "PR",
+            "VI",
+            "GU",
+            "MP",
+            "AS"
+          ],
+          "reason": "The2027 CSCI call exhaustively limits projects and partners to US states, DC and the named US territories.",
+          "sourceUrl": "https://climatesmartcommunity.org/Funding/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "rec9fBEyvIAOuPbVi",
+          "programId": "climate-smart-communities-initiative2027",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "public-body"
+          ],
+          "reason": "CSCI explicitly cannot make awards directly to government agencies; the adaptation practitioner receives the award.",
+          "sourceUrl": "https://climatesmartcommunity.org/Funding/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recIHYWXmBakUeMjs",
+          "programId": "survivor-leadership-fund-nepal2026",
+          "field": "applicantBaseCountry",
+          "operator": "only",
+          "values": [
+            "NP"
+          ],
+          "reason": "This2026 Survivor Leadership Fund round explicitly requires the organization to be located and operating within Nepal.",
+          "sourceUrl": "https://www.freedomfund.org/survivor-leadership-fund/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recD5mfbCpYYLj6Cb",
+          "programId": "endowments-loi-grant-process",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "business"
+          ],
+          "reason": "The Endowments grant process expressly excludes individuals and for-profit organizations.",
+          "sourceUrl": "https://www.heinz.org/grants/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recQwDLcdM4kJUZDp",
+          "programId": "9th-regional-call2026-tier1",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "public-body"
+          ],
+          "reason": "ISDAO’s regional FAQ expressly excludes projects from individuals and government agencies.",
+          "sourceUrl": "https://isdao.org/en/grants-faq/regional/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recNRkQyG1uiWaBKN",
+          "programId": "national-grant-making-coordinating-organisation2026",
+          "field": "applicantBaseCountry",
+          "operator": "only",
+          "values": [
+            "KE"
+          ],
+          "reason": "The NCO2026 guide explicitly requires a Kenya-based national NGO/civil-society actor or consultancy firm.",
+          "sourceUrl": "https://kcdf.or.ke/wp-content/uploads/2026/06/Guidlines-for-NCO-2026-Call-for-Proposal.pdf",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recwmLeZDUINrVPsx",
+          "programId": "see-change2024-medwf-call",
+          "field": "registrationCountry",
+          "operator": "only",
+          "values": [
+            "BA",
+            "HR",
+            "CY",
+            "FR",
+            "GR",
+            "IT"
+          ],
+          "reason": "The MedWF-issued SEE CHANGE2024 call expressly requires registration in one of these six countries; other consortium streams are separate.",
+          "sourceUrl": "https://www.medwomensfund.org/docs/eng-see-change-info-and-criteria.pdf",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recSRWwaTeoWoe7nt",
+          "programId": "arts-and-social-economic-justice-grants",
+          "field": "applicantBaseCountry",
+          "operator": "only",
+          "values": [
+            "US"
+          ],
+          "reason": "Opportunity Fund explicitly excludes organizations located outside the United States; fiscal sponsorship must be evaluated using the actual applicant.",
+          "sourceUrl": "https://theopportunityfund.org/application-faqs/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "rec6GLq3XICtk5BjV",
+          "programId": "vkrf-thematic-grantmaking",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "business",
+            "public-body",
+            "individual"
+          ],
+          "reason": "VKRF explicitly excludes for-profit organizations, government organizations and individual support.",
+          "sourceUrl": "https://vkrf.org/what-we-fund",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recz76e8ztw4zbR1M",
+          "programId": "impact-malunga-2026-institutional-strengthening",
+          "field": "applicantBaseCountry",
+          "operator": "only",
+          "values": [
+            "BR"
+          ],
+          "reason": "The closed 2026 call requires headquarters in Pernambuco or Rio Grande do Norte, Brazil.",
+          "sourceUrl": "https://fundoagbara.org.br/wp-content/uploads/2026/06/CHAMADA_PUBLICA-IMPACTO_MALUNGA_REGULAMENTO.pdf",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recFP7B5PK11Bj8lO",
+          "programId": "general-call01-p-g-ffcrdc-2027",
+          "field": "workCountries",
+          "operator": "only",
+          "values": [
+            "CD"
+          ],
+          "reason": "The 2027 call requires women/girls-rights projects in the Democratic Republic of Congo.",
+          "sourceUrl": "https://usercontent.one/wp/www.ffcrdc.org/wp-content/uploads/2026/10/FFC_APPEL-A-PROJET-RKV-CERTIFIE.pdf?media=1747864837",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recOXHELOLzKeWy1h",
+          "programId": "benitomass-scholarship-2026-annual-award",
+          "field": "applicantType",
+          "operator": "only",
+          "values": [
+            "individual"
+          ],
+          "reason": "This programme is a scholarship for individual students, not an organization grant.",
+          "sourceUrl": "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recOXHELOLzKeWy1h",
+          "programId": "benitomass-scholarship-2026-annual-award",
+          "field": "applicantBaseCountry",
+          "operator": "only",
+          "values": [
+            "PR"
+          ],
+          "reason": "The 2026 scholarship requires permanent residence in Puerto Rico; identity and study conditions remain manual.",
+          "sourceUrl": "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "rec6CaoLQP7toDdP1",
+          "programId": "ingfoundation-organizational-grantmaking",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual"
+          ],
+          "reason": "The Ing Foundation contact policy explicitly excludes individual funding.",
+          "sourceUrl": "https://www.ing-foundation.org/office/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recWFD4nISK2rVZ9k",
+          "programId": "romahealth-scholarship-final2023-24-cycle",
+          "field": "applicantType",
+          "operator": "only",
+          "values": [
+            "individual"
+          ],
+          "reason": "This closed scholarship call is exclusively for individual Roma students.",
+          "sourceUrl": "https://socialachievement.org/web/files/projects/67/files_en/Call%20for%20Applications%202023-2024%20EN.pdf",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recV7EADgAIUPUwZi",
+          "programId": "pensi-beja-black-researcher-postdoctoral-fellowship-2026",
+          "field": "applicantType",
+          "operator": "only",
+          "values": [
+            "individual"
+          ],
+          "reason": "The joint 2026 postdoctoral fellowship is for individual researchers, not organization projects.",
+          "sourceUrl": "https://institutopensi.org.br/novidades/pensi-beja",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "after": [
+        {
+          "fundId": "recGrWuo2s6fUYukL",
+          "programId": "blaustein-group-general-and-project-grants",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual"
+          ],
+          "reason": "Guidance explicitly excludes grants and scholarships to individuals. Fiscal sponsors are separately permitted; no incorporation-country rule inferred.",
+          "sourceUrl": "https://blaufund.org/proposal-guidelines/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recRRbqkhtZtedtrN",
+          "programId": "roots-fund2026",
+          "field": "applicantBaseCountry",
+          "operator": "only",
+          "values": [
+            "GB",
+            "IE"
+          ],
+          "reason": "Closed2026 Roots Fund required applicant groups to be based in UK or Ireland. This rule does not describe future rounds.",
+          "sourceUrl": "https://www.edgefund.org.uk/news",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recRRbqkhtZtedtrN",
+          "programId": "roots-fund2026",
+          "field": "applicantType",
+          "operator": "only",
+          "values": [
+            "informal"
+          ],
+          "reason": "Closed2026 Roots Fund required unregistered grassroots groups and explicitly rejected registered organizations, businesses and individuals.",
+          "sourceUrl": "https://www.edgefund.org.uk/news",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recxrVKX7Bf3WnRPJ",
+          "programId": "catalyst-award",
+          "field": "applicantType",
+          "operator": "only",
+          "values": [
+            "individual"
+          ],
+          "reason": "Catalyst Award is an application by an individual leader; any affiliated organizational grant is attached to that individual award.",
+          "sourceUrl": "https://rachelsnetwork.org/catalyst/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recxrVKX7Bf3WnRPJ",
+          "programId": "catalyst-award",
+          "field": "applicantBaseCountry",
+          "operator": "only",
+          "values": [
+            "US",
+            "AS",
+            "GU",
+            "MP",
+            "PR",
+            "VI"
+          ],
+          "reason": "Applicant must reside in the US, American Indian/Alaska Native areas, or specifically listed US territories. Citizenship is not required; this is residence, not incorporation.",
+          "sourceUrl": "https://rachelsnetwork.org/catalyst/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "reciJ2vBOeJMProix",
+          "programId": "children-and-youth-grantmaking",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual"
+          ],
+          "reason": "Official FAQ states that requests from individuals cannot be fulfilled. Outside-region organizations may be invited, so no universal country screen added.",
+          "sourceUrl": "https://grable.org/apply-for-a-grant/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recw3cebtq8K4YdD0",
+          "programId": "grantmaking-process",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual"
+          ],
+          "reason": "Official policy explicitly excludes grants to individuals and scholarships.",
+          "sourceUrl": "https://www.barrfoundation.org/grantmaking/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recWA2RLqo5VBiPkc",
+          "programId": "resilience-fund",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "business"
+          ],
+          "reason": "Resilience Fund explicitly excludes individuals and businesses; other Mama Cash funds have separate policies.",
+          "sourceUrl": "https://www.mamacash.org/funds/resilience-fund/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recSOtFxphmA2IwmG",
+          "programId": "transforming-systems-grants-influence2026",
+          "field": "workCountries",
+          "operator": "only",
+          "values": [
+            "CA"
+          ],
+          "reason": "The2026 TSG application guide explicitly excludes work outside British Columbia; province-level fit remains a manual check.",
+          "sourceUrl": "https://www.vancouverfoundation.ca/wp-content/uploads/2026/06/2026_TSG_ApplicationGuide.pdf",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recUpaIA3NSYYQY8w",
+          "programId": "community-grants",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "public-body"
+          ],
+          "reason": "Community Grants explicitly excludes individuals and government bodies. CRA registration and collaboration conditions remain manual.",
+          "sourceUrl": "https://www.wpgfdn.org/granting/community-grants/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recARZwlX7o6zaou1",
+          "programId": "disability-justice-fund-for-women-small-grants",
+          "field": "workCountries",
+          "operator": "only",
+          "values": [
+            "GH",
+            "TZ",
+            "UG"
+          ],
+          "reason": "The pilot application explicitly limits initiatives to Ghana, Tanzania and/or Uganda; this is not a funder-wide geographic rule.",
+          "sourceUrl": "https://add.org.uk/wp-content/uploads/2024/07/Application-Form_Main_Editable_FinalFinal.pdf",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recAHSAEltnDtrOEW",
+          "programId": "resilient-futures2026-ideation-grants",
+          "field": "applicantBaseCountry",
+          "operator": "exclude",
+          "values": [
+            "US"
+          ],
+          "reason": "The2026Resilient Futures call explicitly cannot fund applicants based or registered in the United States.",
+          "sourceUrl": "https://www.betterpolitics.foundation/resilient-futures-call-2026",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recAHSAEltnDtrOEW",
+          "programId": "resilient-futures2026-ideation-grants",
+          "field": "registrationCountry",
+          "operator": "exclude",
+          "values": [
+            "US"
+          ],
+          "reason": "The2026Resilient Futures call explicitly cannot fund applicants based or registered in the United States.",
+          "sourceUrl": "https://www.betterpolitics.foundation/resilient-futures-call-2026",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recwTWZ68fvzg0U8S",
+          "programId": "ayni2026-small-grants",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "public-body"
+          ],
+          "reason": "The2026 AYNI guide explicitly excludes individuals and government entities.",
+          "sourceUrl": "https://fimi-iiwf-25176774.hs-sites-eu1.com/hubfs/Call/call_guide_AYNI_Fund_2026_en.pdf?hsCtaAttrib=407903320296",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recwTWZ68fvzg0U8S",
+          "programId": "ayni2026-medium-grants",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "public-body"
+          ],
+          "reason": "The2026 AYNI guide explicitly excludes individuals and government entities.",
+          "sourceUrl": "https://fimi-iiwf-25176774.hs-sites-eu1.com/hubfs/Call/call_guide_AYNI_Fund_2026_en.pdf?hsCtaAttrib=407903320296",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recW0qENgVtZUExIs",
+          "programId": "fy27-youth-environmental-education-track1",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "business"
+          ],
+          "reason": "The FY27 Youth Environmental Education RFP explicitly excludes for-profit organizations.",
+          "sourceUrl": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-1_Final_6.23.26.pdf",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "rec9fBEyvIAOuPbVi",
+          "programId": "climate-smart-communities-initiative2027",
+          "field": "workCountries",
+          "operator": "only",
+          "values": [
+            "US",
+            "PR",
+            "VI",
+            "GU",
+            "MP",
+            "AS"
+          ],
+          "reason": "The2027 CSCI call exhaustively limits projects and partners to US states, DC and the named US territories.",
+          "sourceUrl": "https://climatesmartcommunity.org/Funding/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "rec9fBEyvIAOuPbVi",
+          "programId": "climate-smart-communities-initiative2027",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "public-body"
+          ],
+          "reason": "CSCI explicitly cannot make awards directly to government agencies; the adaptation practitioner receives the award.",
+          "sourceUrl": "https://climatesmartcommunity.org/Funding/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recIHYWXmBakUeMjs",
+          "programId": "survivor-leadership-fund-nepal2026",
+          "field": "applicantBaseCountry",
+          "operator": "only",
+          "values": [
+            "NP"
+          ],
+          "reason": "This2026 Survivor Leadership Fund round explicitly requires the organization to be located and operating within Nepal.",
+          "sourceUrl": "https://www.freedomfund.org/survivor-leadership-fund/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recD5mfbCpYYLj6Cb",
+          "programId": "endowments-loi-grant-process",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "business"
+          ],
+          "reason": "The Endowments grant process expressly excludes individuals and for-profit organizations.",
+          "sourceUrl": "https://www.heinz.org/grants/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recQwDLcdM4kJUZDp",
+          "programId": "9th-regional-call2026-tier1",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "public-body"
+          ],
+          "reason": "ISDAO’s regional FAQ expressly excludes projects from individuals and government agencies.",
+          "sourceUrl": "https://isdao.org/en/grants-faq/regional/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recNRkQyG1uiWaBKN",
+          "programId": "national-grant-making-coordinating-organisation2026",
+          "field": "applicantBaseCountry",
+          "operator": "only",
+          "values": [
+            "KE"
+          ],
+          "reason": "The NCO2026 guide explicitly requires a Kenya-based national NGO/civil-society actor or consultancy firm.",
+          "sourceUrl": "https://kcdf.or.ke/wp-content/uploads/2026/06/Guidlines-for-NCO-2026-Call-for-Proposal.pdf",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recwmLeZDUINrVPsx",
+          "programId": "see-change2024-medwf-call",
+          "field": "registrationCountry",
+          "operator": "only",
+          "values": [
+            "BA",
+            "HR",
+            "CY",
+            "FR",
+            "GR",
+            "IT"
+          ],
+          "reason": "The MedWF-issued SEE CHANGE2024 call expressly requires registration in one of these six countries; other consortium streams are separate.",
+          "sourceUrl": "https://www.medwomensfund.org/docs/eng-see-change-info-and-criteria.pdf",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recSRWwaTeoWoe7nt",
+          "programId": "arts-and-social-economic-justice-grants",
+          "field": "applicantBaseCountry",
+          "operator": "only",
+          "values": [
+            "US"
+          ],
+          "reason": "Opportunity Fund explicitly excludes organizations located outside the United States; fiscal sponsorship must be evaluated using the actual applicant.",
+          "sourceUrl": "https://theopportunityfund.org/application-faqs/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "rec6GLq3XICtk5BjV",
+          "programId": "vkrf-thematic-grantmaking",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "business",
+            "public-body",
+            "individual"
+          ],
+          "reason": "VKRF explicitly excludes for-profit organizations, government organizations and individual support.",
+          "sourceUrl": "https://vkrf.org/what-we-fund",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recz76e8ztw4zbR1M",
+          "programId": "impact-malunga-2026-institutional-strengthening",
+          "field": "applicantBaseCountry",
+          "operator": "only",
+          "values": [
+            "BR"
+          ],
+          "reason": "The closed 2026 call requires headquarters in Pernambuco or Rio Grande do Norte, Brazil.",
+          "sourceUrl": "https://fundoagbara.org.br/wp-content/uploads/2026/06/CHAMADA_PUBLICA-IMPACTO_MALUNGA_REGULAMENTO.pdf",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recFP7B5PK11Bj8lO",
+          "programId": "general-call01-p-g-ffcrdc-2027",
+          "field": "workCountries",
+          "operator": "only",
+          "values": [
+            "CD"
+          ],
+          "reason": "The 2027 call requires women/girls-rights projects in the Democratic Republic of Congo.",
+          "sourceUrl": "https://usercontent.one/wp/www.ffcrdc.org/wp-content/uploads/2026/10/FFC_APPEL-A-PROJET-RKV-CERTIFIE.pdf?media=1747864837",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "rec6CaoLQP7toDdP1",
+          "programId": "ingfoundation-organizational-grantmaking",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual"
+          ],
+          "reason": "The Ing Foundation contact policy explicitly excludes individual funding.",
+          "sourceUrl": "https://www.ing-foundation.org/office/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recWFD4nISK2rVZ9k",
+          "programId": "romahealth-scholarship-final2023-24-cycle",
+          "field": "applicantType",
+          "operator": "only",
+          "values": [
+            "individual"
+          ],
+          "reason": "This closed scholarship call is exclusively for individual Roma students.",
+          "sourceUrl": "https://socialachievement.org/web/files/projects/67/files_en/Call%20for%20Applications%202023-2024%20EN.pdf",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recV7EADgAIUPUwZi",
+          "programId": "pensi-beja-black-researcher-postdoctoral-fellowship-2026",
+          "field": "applicantType",
+          "operator": "only",
+          "values": [
+            "individual"
+          ],
+          "reason": "The joint 2026 postdoctoral fellowship is for individual researchers, not organization projects.",
+          "sourceUrl": "https://institutopensi.org.br/novidades/pensi-beja",
+          "checkedOn": "2026-10-15"
+        }
+      ]
+    }
+  ],
+  "beforeFileSha256": {
+    "research/expanded-1.json": "12aeb5d8a71c76635e445f1af1e63c0e82ebdec1aa6d892bc5f508d60efcdade",
+    "research/expanded-eligibility-1.json": "d3fd1a13d6bba41fa37310a25b6bb262d6aefcebc20f4487f99426412fdece64"
+  },
+  "resultFundRecord": {
+    "id": "recOXHELOLzKeWy1h",
+    "name": "Fundación Comunitaria de Puerto Rico (FCPR)",
+    "displayName": "Fundación Comunitaria de Puerto Rico (FCPR)",
+    "program": "Benito Massó scholarship: 2026 annual award",
+    "description": "A Puerto Rican community foundation mobilizing philanthropic capital for community development, education, entrepreneurship and resilience.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Water & sanitation",
+      "Climate & environment",
+      "Infrastructure & transportation",
+      "Education & childhood development",
+      "Economics & finance"
+    ],
+    "regions": [
+      "North America"
+    ],
+    "approaches": [
+      "Collaboration",
+      "Equity",
+      "Place-based",
+      "Inclusion"
+    ],
+    "grantBands": [
+      "Medium",
+      "Large"
+    ],
+    "website": "https://www.fcpr.org/",
+    "evidenceUrl": "https://www.fcpr.org/",
+    "additionalSources": [
+      "https://www.fcpr.org/donativos-y-becas/",
+      "https://www.fcpr.org/en/convocatoria-sbia-2026/",
+      "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf",
+      "https://www.fcpr.org/en/becabenitomasso/",
+      "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "closed",
+    "accessDetail": "Binding 2026 guide gives October 30, 2026 11:59pm cutoff and says no submission is possible afterward. Timezone unspecified.",
+    "amount": "One annual award of up to $1,500, paid once. The guide does not explicitly name an ISO currency; numeric comparison remains unconfirmed. Possible later annual renewals are conditional and excluded from this award total.",
+    "timing": "Binding 2026 guide gives October 30, 2026 11:59pm cutoff and says no submission is possible afterward. Timezone unspecified.",
+    "deadlineDate": "2026-10-30",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [],
+    "fieldsFilled": 10,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "recOXHELOLzKeWy1h",
+      "researchedOn": "2026-10-15",
+      "name": "Fundación Comunitaria de Puerto Rico (FCPR)",
+      "summary": "A Puerto Rican community foundation mobilizing philanthropic capital for community development, education, entrepreneurship and resilience.",
+      "themes": [],
+      "regions": [
+        "North America"
+      ],
+      "focus": [
+        "Puerto Rican communities",
+        "education",
+        "entrepreneurship",
+        "community resilience"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "benitomass-scholarship-2026-annual-award",
+          "name": "Benito Massó scholarship: 2026 annual award",
+          "instrument": "grant",
+          "focus": [
+            "Afrodescendant students",
+            "postsecondary education",
+            "racial equity"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [
+              "PR"
+            ],
+            "applicantCountries": [
+              "PR"
+            ],
+            "scope": "Permanent residents studying in accredited Puerto Rico institutions.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "individual students"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Afrodescendant permanent resident of Puerto Rico, with secondary qualification and financial need.",
+              "Accredited postsecondary degree/certificate in Puerto Rico; full-time study, interview and required documents."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": 12,
+            "basis": "historical",
+            "note": "One annual award of up to $1,500, paid once. The guide does not explicitly name an ISO currency; numeric comparison remains unconfirmed. Possible later annual renewals are conditional and excluded from this award total."
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf",
+            "opensOn": null,
+            "closesOn": "2026-10-30",
+            "deadlineInstant": null,
+            "note": "Binding 2026 guide gives October 30, 2026 11:59pm cutoff and says no submission is possible afterward. Timezone unspecified."
+          },
+          "costs": {
+            "supported": [
+              "Supplementary postsecondary study costs"
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.focus",
+                "programs.0.geography",
+                "programs.0.applicants",
+                "programs.0.award",
+                "programs.0.application",
+                "programs.0.costs"
+              ],
+              "url": "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf",
+              "note": "Applicant-facing policy reviewed; unsupported amounts, dates and legal conditions remain unknown.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "url": "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf",
+              "checkedOn": "2026-12-03",
+              "fields": [
+                "application",
+                "unknowns",
+                "award.basis"
+              ],
+              "note": "Binding 2026 guide gives October 30, 2026 11:59pm cutoff and says no submission is possible afterward. Timezone unspecified."
+            }
+          ],
+          "unknowns": [
+            "Currency designation, deadline timezone, selected award amount and conditional future renewals require confirmation.",
+            "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.fcpr.org/",
+          "title": "Fundación Comunitaria de Puerto Rico",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.fcpr.org/donativos-y-becas/",
+          "title": "FCPR grants and scholarship catalog",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.fcpr.org/en/convocatoria-sbia-2026/",
+          "title": "FCPR SBIA 2026 enterprise call",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf",
+          "title": "Benito Massó scholarship — 2026 annual award — primary policy",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.fcpr.org/en/becabenitomasso/",
+          "title": "FCPR 2026 Benito Massó call",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf",
+          "title": "Benito Massó scholarship: 2026 annual award: freshness review",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus"
+          ],
+          "url": "https://www.fcpr.org/",
+          "note": "A Puerto Rican community foundation mobilizing philanthropic capital for community development, education, entrepreneurship and resilience.",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "Second policy follow-up: Followed the current call catalog beyond SBIA’s noncash business support to the actual 2026 Benito Massó scholarship guide. Captured individual/residency conditions, annual award and October 30 deadline without treating conditional renewals as guaranteed total funding. Independent integration review retained the source’s $1,500 amount in prose without inferring an ISO currency."
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "benitomass-scholarship-2026-annual-award",
+    "followUp": {
+      "checkedOn": "2026-10-15",
+      "sourceRecordId": "recOXHELOLzKeWy1h",
+      "previousStatus": "source_reviewed",
+      "outcome": "program_terms_added",
+      "sources": [
+        {
+          "url": "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf",
+          "title": "Benito Massó2026 official guide",
+          "outcome": "policy"
+        },
+        {
+          "url": "https://www.fcpr.org/en/becabenitomasso/",
+          "title": "FCPR 2026 scholarship call",
+          "outcome": "policy"
+        },
+        {
+          "url": "https://www.fcpr.org/en/convocatoria-sbia-2026/",
+          "title": "Separate SBIA noncash training",
+          "outcome": "overview"
+        }
+      ],
+      "notes": "Followed the current call catalog beyond SBIA’s noncash business support to the actual 2026 Benito Massó scholarship guide. Captured individual/residency conditions, annual award and October 30 deadline without treating conditional renewals as guaranteed total funding. The primary guide does not explicitly name an ISO currency, so $1,500 is retained in prose without numeric currency matching.",
+      "remainingGaps": [
+        "award",
+        "deadline"
+      ]
+    }
+  }
+}

@@ -1,0 +1,692 @@
+{
+  "version": 1,
+  "id": "2026-12-03-freshness-038",
+  "fundId": "local-people-powered",
+  "programId": "people-powered-cda-2027",
+  "expectedFundSha256": "a065713b743ca127a682ed5e9f28225512ec3c9b4fb955b4f11a0d19a566964f",
+  "reviewedOn": "2026-12-03",
+  "reason": "Owner extends the March 2027 cohort application period to December 4, 2026 at 23:59 UTC.",
+  "afterProgram": {
+    "id": "people-powered-cda-2027",
+    "name": "Climate Democracy Accelerator: March 2027 cohort",
+    "instrument": "grant",
+    "focus": [
+      "Climate participation",
+      "Regenerative agriculture",
+      "Community renewable energy"
+    ],
+    "beneficiaries": [],
+    "geography": {
+      "workCountries": [],
+      "applicantCountries": [],
+      "scope": "Worldwide; Brazil, Indonesia, India and Mexico have priority, with additional places elsewhere. India grant recipients require FCRA registration.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [
+        "Civil society organizations",
+        "Government institutions with a civil society partner"
+      ],
+      "fiscalSponsorship": "unknown",
+      "requirements": [
+        "Government and civil society partnership required; grant recipient must be a registered nonprofit with at least one year of operations/fundraising, paid staff and a board/advisory body.",
+        "Recipient must supply at least 12 months of financial evidence and accept USD international transfers; Indian recipients need FCRA registration.",
+        "Lead participant needs English, French, Portuguese or Spanish proficiency and must complete training and a participatory renewable-energy or regenerative-agriculture action plan.",
+        "Former participants may join a coalition but cannot lead it."
+      ],
+      "exclusions": [
+        "Volunteer groups and newly incorporated organizations cannot receive this grant."
+      ]
+    },
+    "award": {
+      "currency": "USD",
+      "min": 10000,
+      "max": 10000,
+      "durationMonths": 12,
+      "basis": "current_offer",
+      "note": "Implementation grant follows completion of program requirements; six top plans receive an additional USD 15,000 award. Six-month training is followed by 12 months of implementation."
+    },
+    "application": {
+      "route": "open",
+      "url": "https://www.peoplepowered.org/climate-democracy-accelerator",
+      "opensOn": "2026-10-07",
+      "closesOn": "2026-12-04",
+      "deadlineInstant": "2026-12-04T23:59:00Z",
+      "note": "Owner extends the March 2027 cohort application period to December 4, 2026 at 23:59 UTC."
+    },
+    "costs": {
+      "supported": [],
+      "excluded": []
+    },
+    "evidence": [
+      {
+        "url": "https://www.peoplepowered.org/climate-democracy-accelerator",
+        "fields": [
+          "focus",
+          "geography",
+          "applicants",
+          "award",
+          "application"
+        ],
+        "note": "Reviewed application dates, eligibility and funding due diligence; government bodies cannot receive grants directly.",
+        "checkedOn": "2026-10-29"
+      },
+      {
+        "url": "https://www.peoplepowered.org/climate-democracy-accelerator",
+        "checkedOn": "2026-12-03",
+        "fields": [
+          "application",
+          "unknowns"
+        ],
+        "note": "Owner extends the March 2027 cohort application period to December 4, 2026 at 23:59 UTC."
+      }
+    ],
+    "unknowns": [
+      "Fiscal sponsorship exceptions and project-specific budget approval.",
+      "Final grant agreement, bonus selection and payment schedule."
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.peoplepowered.org/climate-democracy-accelerator",
+      "title": "Climate Democracy Accelerator: March 2027 cohort: freshness review",
+      "checkedOn": "2026-12-03"
+    }
+  ],
+  "beforeProgram": {
+    "id": "people-powered-cda-2027",
+    "name": "Climate Democracy Accelerator: March 2027 cohort",
+    "instrument": "grant",
+    "focus": [
+      "Climate participation",
+      "Regenerative agriculture",
+      "Community renewable energy"
+    ],
+    "beneficiaries": [],
+    "geography": {
+      "workCountries": [],
+      "applicantCountries": [],
+      "scope": "Worldwide; Brazil, Indonesia, India and Mexico have priority, with additional places elsewhere. India grant recipients require FCRA registration.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [
+        "Civil society organizations",
+        "Government institutions with a civil society partner"
+      ],
+      "fiscalSponsorship": "unknown",
+      "requirements": [
+        "Government and civil society partnership required; grant recipient must be a registered nonprofit with at least one year of operations/fundraising, paid staff and a board/advisory body.",
+        "Recipient must supply at least 12 months of financial evidence and accept USD international transfers; Indian recipients need FCRA registration.",
+        "Lead participant needs English, French, Portuguese or Spanish proficiency and must complete training and a participatory renewable-energy or regenerative-agriculture action plan.",
+        "Former participants may join a coalition but cannot lead it."
+      ],
+      "exclusions": [
+        "Volunteer groups and newly incorporated organizations cannot receive this grant."
+      ]
+    },
+    "award": {
+      "currency": "USD",
+      "min": 10000,
+      "max": 10000,
+      "durationMonths": 12,
+      "basis": "current_offer",
+      "note": "Implementation grant follows completion of program requirements; six top plans receive an additional USD 15,000 award. Six-month training is followed by 12 months of implementation."
+    },
+    "application": {
+      "route": "open",
+      "url": "https://www.peoplepowered.org/climate-democracy-accelerator",
+      "opensOn": "2026-10-07",
+      "closesOn": "2026-11-27",
+      "deadlineInstant": "2026-11-27T23:59:00Z",
+      "note": "Applications October 7–November 27, 2026, 11:59 pm UTC; training March–August 2027. Application form linked from the official page."
+    },
+    "costs": {
+      "supported": [],
+      "excluded": []
+    },
+    "evidence": [
+      {
+        "url": "https://www.peoplepowered.org/climate-democracy-accelerator",
+        "fields": [
+          "focus",
+          "geography",
+          "applicants",
+          "award",
+          "application"
+        ],
+        "note": "Reviewed application dates, eligibility and funding due diligence; government bodies cannot receive grants directly.",
+        "checkedOn": "2026-10-29"
+      }
+    ],
+    "unknowns": [
+      "Fiscal sponsorship exceptions and project-specific budget approval.",
+      "Final grant agreement, bonus selection and payment schedule."
+    ]
+  },
+  "priorFundRecord": {
+    "id": "local-people-powered",
+    "name": "People Powered",
+    "displayName": "People Powered",
+    "program": "Climate Democracy Accelerator: March 2027 cohort",
+    "description": "Participatory climate policy training with conditional implementation funding.",
+    "descriptionBasis": "primary",
+    "sectors": [],
+    "regions": [],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://www.peoplepowered.org/climate-democracy-accelerator",
+    "evidenceUrl": "https://www.peoplepowered.org/climate-democracy-accelerator",
+    "additionalSources": [],
+    "sourceUrl": "https://www.peoplepowered.org/climate-democracy-accelerator",
+    "access": "open",
+    "accessDetail": "Applications October 7–November 27, 2026, 11:59 pm UTC; training March–August 2027. Application form linked from the official page.",
+    "amount": "Implementation grant follows completion of program requirements; six top plans receive an additional USD 15,000 award. Six-month training is followed by 12 months of implementation.",
+    "timing": "Applications October 7–November 27, 2026, 11:59 pm UTC; training March–August 2027. Application form linked from the official page.",
+    "deadlineDate": "2026-11-27",
+    "deadlineInstant": "2026-11-27T23:59:00Z",
+    "verifiedOn": "2026-10-29",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "manual-monday-discovery-2026-10-29",
+      "candidateId": "people-powered",
+      "upstreamRecordId": null,
+      "aliases": "People Powered; Climate Democracy Accelerator; CDA"
+    },
+    "enrichment": {
+      "sourceRecordId": "local-people-powered",
+      "researchedOn": "2026-10-29",
+      "name": "People Powered",
+      "summary": "Participatory climate policy training with conditional implementation funding.",
+      "themes": [
+        "Climate participation",
+        "Regenerative agriculture",
+        "Community renewable energy"
+      ],
+      "regions": [],
+      "programs": [
+        {
+          "id": "people-powered-cda-2027",
+          "name": "Climate Democracy Accelerator: March 2027 cohort",
+          "instrument": "grant",
+          "focus": [
+            "Climate participation",
+            "Regenerative agriculture",
+            "Community renewable energy"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Worldwide; Brazil, Indonesia, India and Mexico have priority, with additional places elsewhere. India grant recipients require FCRA registration.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Civil society organizations",
+              "Government institutions with a civil society partner"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Government and civil society partnership required; grant recipient must be a registered nonprofit with at least one year of operations/fundraising, paid staff and a board/advisory body.",
+              "Recipient must supply at least 12 months of financial evidence and accept USD international transfers; Indian recipients need FCRA registration.",
+              "Lead participant needs English, French, Portuguese or Spanish proficiency and must complete training and a participatory renewable-energy or regenerative-agriculture action plan.",
+              "Former participants may join a coalition but cannot lead it."
+            ],
+            "exclusions": [
+              "Volunteer groups and newly incorporated organizations cannot receive this grant."
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": 10000,
+            "max": 10000,
+            "durationMonths": 12,
+            "basis": "current_offer",
+            "note": "Implementation grant follows completion of program requirements; six top plans receive an additional USD 15,000 award. Six-month training is followed by 12 months of implementation."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://www.peoplepowered.org/climate-democracy-accelerator",
+            "opensOn": "2026-10-07",
+            "closesOn": "2026-11-27",
+            "deadlineInstant": "2026-11-27T23:59:00Z",
+            "note": "Applications October 7–November 27, 2026, 11:59 pm UTC; training March–August 2027. Application form linked from the official page."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "url": "https://www.peoplepowered.org/climate-democracy-accelerator",
+              "fields": [
+                "focus",
+                "geography",
+                "applicants",
+                "award",
+                "application"
+              ],
+              "note": "Reviewed application dates, eligibility and funding due diligence; government bodies cannot receive grants directly.",
+              "checkedOn": "2026-10-29"
+            }
+          ],
+          "unknowns": [
+            "Fiscal sponsorship exceptions and project-specific budget approval.",
+            "Final grant agreement, bonus selection and payment schedule."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.peoplepowered.org/climate-democracy-accelerator",
+          "title": "People Powered — official terms",
+          "checkedOn": "2026-10-29"
+        }
+      ],
+      "researchNotes": "Manual discovery test; only cited fields reviewed. Unknowns and source conflicts remain explicit.",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Climate participation",
+        "Regenerative agriculture",
+        "Community renewable energy"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.peoplepowered.org/climate-democracy-accelerator",
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "note": "Official program scope.",
+          "checkedOn": "2026-10-29"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "people-powered-cda-2027"
+  },
+  "retainedSources": [
+    {
+      "url": "https://www.peoplepowered.org/climate-democracy-accelerator",
+      "title": "People Powered — official terms",
+      "checkedOn": "2026-10-29"
+    },
+    {
+      "url": "https://www.peoplepowered.org/climate-democracy-accelerator",
+      "title": "Climate Democracy Accelerator: March 2027 cohort: freshness review",
+      "checkedOn": "2026-12-03"
+    }
+  ],
+  "changedFields": [
+    "application",
+    "evidence"
+  ],
+  "changedPaths": [
+    "application.closesOn",
+    "application.deadlineInstant",
+    "application.note"
+  ],
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        103,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "before": {
+        "id": "people-powered-cda-2027",
+        "name": "Climate Democracy Accelerator: March 2027 cohort",
+        "instrument": "grant",
+        "focus": [
+          "Climate participation",
+          "Regenerative agriculture",
+          "Community renewable energy"
+        ],
+        "beneficiaries": [],
+        "geography": {
+          "workCountries": [],
+          "applicantCountries": [],
+          "scope": "Worldwide; Brazil, Indonesia, India and Mexico have priority, with additional places elsewhere. India grant recipients require FCRA registration.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [
+            "Civil society organizations",
+            "Government institutions with a civil society partner"
+          ],
+          "fiscalSponsorship": "unknown",
+          "requirements": [
+            "Government and civil society partnership required; grant recipient must be a registered nonprofit with at least one year of operations/fundraising, paid staff and a board/advisory body.",
+            "Recipient must supply at least 12 months of financial evidence and accept USD international transfers; Indian recipients need FCRA registration.",
+            "Lead participant needs English, French, Portuguese or Spanish proficiency and must complete training and a participatory renewable-energy or regenerative-agriculture action plan.",
+            "Former participants may join a coalition but cannot lead it."
+          ],
+          "exclusions": [
+            "Volunteer groups and newly incorporated organizations cannot receive this grant."
+          ]
+        },
+        "award": {
+          "currency": "USD",
+          "min": 10000,
+          "max": 10000,
+          "durationMonths": 12,
+          "basis": "current_offer",
+          "note": "Implementation grant follows completion of program requirements; six top plans receive an additional USD 15,000 award. Six-month training is followed by 12 months of implementation."
+        },
+        "application": {
+          "route": "open",
+          "url": "https://www.peoplepowered.org/climate-democracy-accelerator",
+          "opensOn": "2026-10-07",
+          "closesOn": "2026-11-27",
+          "deadlineInstant": "2026-11-27T23:59:00Z",
+          "note": "Applications October 7–November 27, 2026, 11:59 pm UTC; training March–August 2027. Application form linked from the official page."
+        },
+        "costs": {
+          "supported": [],
+          "excluded": []
+        },
+        "evidence": [
+          {
+            "url": "https://www.peoplepowered.org/climate-democracy-accelerator",
+            "fields": [
+              "focus",
+              "geography",
+              "applicants",
+              "award",
+              "application"
+            ],
+            "note": "Reviewed application dates, eligibility and funding due diligence; government bodies cannot receive grants directly.",
+            "checkedOn": "2026-10-29"
+          }
+        ],
+        "unknowns": [
+          "Fiscal sponsorship exceptions and project-specific budget approval.",
+          "Final grant agreement, bonus selection and payment schedule."
+        ]
+      },
+      "after": {
+        "id": "people-powered-cda-2027",
+        "name": "Climate Democracy Accelerator: March 2027 cohort",
+        "instrument": "grant",
+        "focus": [
+          "Climate participation",
+          "Regenerative agriculture",
+          "Community renewable energy"
+        ],
+        "beneficiaries": [],
+        "geography": {
+          "workCountries": [],
+          "applicantCountries": [],
+          "scope": "Worldwide; Brazil, Indonesia, India and Mexico have priority, with additional places elsewhere. India grant recipients require FCRA registration.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [
+            "Civil society organizations",
+            "Government institutions with a civil society partner"
+          ],
+          "fiscalSponsorship": "unknown",
+          "requirements": [
+            "Government and civil society partnership required; grant recipient must be a registered nonprofit with at least one year of operations/fundraising, paid staff and a board/advisory body.",
+            "Recipient must supply at least 12 months of financial evidence and accept USD international transfers; Indian recipients need FCRA registration.",
+            "Lead participant needs English, French, Portuguese or Spanish proficiency and must complete training and a participatory renewable-energy or regenerative-agriculture action plan.",
+            "Former participants may join a coalition but cannot lead it."
+          ],
+          "exclusions": [
+            "Volunteer groups and newly incorporated organizations cannot receive this grant."
+          ]
+        },
+        "award": {
+          "currency": "USD",
+          "min": 10000,
+          "max": 10000,
+          "durationMonths": 12,
+          "basis": "current_offer",
+          "note": "Implementation grant follows completion of program requirements; six top plans receive an additional USD 15,000 award. Six-month training is followed by 12 months of implementation."
+        },
+        "application": {
+          "route": "open",
+          "url": "https://www.peoplepowered.org/climate-democracy-accelerator",
+          "opensOn": "2026-10-07",
+          "closesOn": "2026-12-04",
+          "deadlineInstant": "2026-12-04T23:59:00Z",
+          "note": "Owner extends the March 2027 cohort application period to December 4, 2026 at 23:59 UTC."
+        },
+        "costs": {
+          "supported": [],
+          "excluded": []
+        },
+        "evidence": [
+          {
+            "url": "https://www.peoplepowered.org/climate-democracy-accelerator",
+            "fields": [
+              "focus",
+              "geography",
+              "applicants",
+              "award",
+              "application"
+            ],
+            "note": "Reviewed application dates, eligibility and funding due diligence; government bodies cannot receive grants directly.",
+            "checkedOn": "2026-10-29"
+          },
+          {
+            "url": "https://www.peoplepowered.org/climate-democracy-accelerator",
+            "checkedOn": "2026-12-03",
+            "fields": [
+              "application",
+              "unknowns"
+            ],
+            "note": "Owner extends the March 2027 cohort application period to December 4, 2026 at 23:59 UTC."
+          }
+        ],
+        "unknowns": [
+          "Fiscal sponsorship exceptions and project-specific budget approval.",
+          "Final grant agreement, bonus selection and payment schedule."
+        ]
+      }
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        103,
+        "enrichment",
+        "sources"
+      ],
+      "before": [
+        {
+          "url": "https://www.peoplepowered.org/climate-democracy-accelerator",
+          "title": "People Powered — official terms",
+          "checkedOn": "2026-10-29"
+        }
+      ],
+      "after": [
+        {
+          "url": "https://www.peoplepowered.org/climate-democracy-accelerator",
+          "title": "People Powered — official terms",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://www.peoplepowered.org/climate-democracy-accelerator",
+          "title": "Climate Democracy Accelerator: March 2027 cohort: freshness review",
+          "checkedOn": "2026-12-03"
+        }
+      ]
+    }
+  ],
+  "beforeFileSha256": {
+    "research/supplemental-funders.json": "05993622223b3d93e340a7a9250412ae74fa74e1304dd55fdf3ed6635adcaa72"
+  },
+  "resultFundRecord": {
+    "id": "local-people-powered",
+    "name": "People Powered",
+    "displayName": "People Powered",
+    "program": "Climate Democracy Accelerator: March 2027 cohort",
+    "description": "Participatory climate policy training with conditional implementation funding.",
+    "descriptionBasis": "primary",
+    "sectors": [],
+    "regions": [],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://www.peoplepowered.org/climate-democracy-accelerator",
+    "evidenceUrl": "https://www.peoplepowered.org/climate-democracy-accelerator",
+    "additionalSources": [
+      "https://www.peoplepowered.org/climate-democracy-accelerator"
+    ],
+    "sourceUrl": "https://www.peoplepowered.org/climate-democracy-accelerator",
+    "access": "open",
+    "accessDetail": "Owner extends the March 2027 cohort application period to December 4, 2026 at 23:59 UTC.",
+    "amount": "Implementation grant follows completion of program requirements; six top plans receive an additional USD 15,000 award. Six-month training is followed by 12 months of implementation.",
+    "timing": "Owner extends the March 2027 cohort application period to December 4, 2026 at 23:59 UTC.",
+    "deadlineDate": "2026-12-04",
+    "deadlineInstant": "2026-12-04T23:59:00Z",
+    "verifiedOn": "2026-10-29",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "manual-monday-discovery-2026-10-29",
+      "candidateId": "people-powered",
+      "upstreamRecordId": null,
+      "aliases": "People Powered; Climate Democracy Accelerator; CDA"
+    },
+    "enrichment": {
+      "sourceRecordId": "local-people-powered",
+      "researchedOn": "2026-10-29",
+      "name": "People Powered",
+      "summary": "Participatory climate policy training with conditional implementation funding.",
+      "themes": [
+        "Climate participation",
+        "Regenerative agriculture",
+        "Community renewable energy"
+      ],
+      "regions": [],
+      "programs": [
+        {
+          "id": "people-powered-cda-2027",
+          "name": "Climate Democracy Accelerator: March 2027 cohort",
+          "instrument": "grant",
+          "focus": [
+            "Climate participation",
+            "Regenerative agriculture",
+            "Community renewable energy"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Worldwide; Brazil, Indonesia, India and Mexico have priority, with additional places elsewhere. India grant recipients require FCRA registration.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Civil society organizations",
+              "Government institutions with a civil society partner"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Government and civil society partnership required; grant recipient must be a registered nonprofit with at least one year of operations/fundraising, paid staff and a board/advisory body.",
+              "Recipient must supply at least 12 months of financial evidence and accept USD international transfers; Indian recipients need FCRA registration.",
+              "Lead participant needs English, French, Portuguese or Spanish proficiency and must complete training and a participatory renewable-energy or regenerative-agriculture action plan.",
+              "Former participants may join a coalition but cannot lead it."
+            ],
+            "exclusions": [
+              "Volunteer groups and newly incorporated organizations cannot receive this grant."
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": 10000,
+            "max": 10000,
+            "durationMonths": 12,
+            "basis": "current_offer",
+            "note": "Implementation grant follows completion of program requirements; six top plans receive an additional USD 15,000 award. Six-month training is followed by 12 months of implementation."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://www.peoplepowered.org/climate-democracy-accelerator",
+            "opensOn": "2026-10-07",
+            "closesOn": "2026-12-04",
+            "deadlineInstant": "2026-12-04T23:59:00Z",
+            "note": "Owner extends the March 2027 cohort application period to December 4, 2026 at 23:59 UTC."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "url": "https://www.peoplepowered.org/climate-democracy-accelerator",
+              "fields": [
+                "focus",
+                "geography",
+                "applicants",
+                "award",
+                "application"
+              ],
+              "note": "Reviewed application dates, eligibility and funding due diligence; government bodies cannot receive grants directly.",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "url": "https://www.peoplepowered.org/climate-democracy-accelerator",
+              "checkedOn": "2026-12-03",
+              "fields": [
+                "application",
+                "unknowns"
+              ],
+              "note": "Owner extends the March 2027 cohort application period to December 4, 2026 at 23:59 UTC."
+            }
+          ],
+          "unknowns": [
+            "Fiscal sponsorship exceptions and project-specific budget approval.",
+            "Final grant agreement, bonus selection and payment schedule."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.peoplepowered.org/climate-democracy-accelerator",
+          "title": "People Powered — official terms",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://www.peoplepowered.org/climate-democracy-accelerator",
+          "title": "Climate Democracy Accelerator: March 2027 cohort: freshness review",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "researchNotes": "Manual discovery test; only cited fields reviewed. Unknowns and source conflicts remain explicit.",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Climate participation",
+        "Regenerative agriculture",
+        "Community renewable energy"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.peoplepowered.org/climate-democracy-accelerator",
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "note": "Official program scope.",
+          "checkedOn": "2026-10-29"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "people-powered-cda-2027"
+  }
+}

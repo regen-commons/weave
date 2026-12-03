@@ -6,6 +6,7 @@ import {validateResearch} from '../scripts/research-validation.mjs';
 import {validConditions, checkConditions} from '../dist/matching.mjs';
 import {upcomingWindows} from '../dist/deadlines.mjs';
 import {auditCatalog, auditInput, beforeDiscovery, inputBeforeDiscovery, discoveryArchive} from './helpers/audit-revisions.mjs';
+import {catalogBeforeFreshness,inputBeforeFreshness} from './helpers/freshness-2026-12-03.mjs';
 
 const read = path => JSON.parse(fs.readFileSync(new URL('../'+path, import.meta.url)));
 const canonical = v => Array.isArray(v) ? v.map(canonical) : v && typeof v === 'object'
@@ -20,15 +21,15 @@ test('November 23 discovery preserves all prior records and expires the new Casa
   const current=read('dist/data/funders.json');
   const digest=value=>createHash('sha256').update(JSON.stringify(value)).digest('hex');
   assert.equal(digest(beforeDiscovery(current).funds),discoveryArchive.priorCatalogFundsSha256);
-  assert.equal(digest(inputBeforeDiscovery('research/supplemental-funders.json',read('research/supplemental-funders.json'))),discoveryArchive.priorManifestSha256);
-  const fund=current.funds.find(f=>f.id===discoveryArchive.fundId);
+  assert.equal(digest(inputBeforeDiscovery('research/supplemental-funders.json',inputBeforeFreshness('research/supplemental-funders.json',read('research/supplemental-funders.json')))),discoveryArchive.priorManifestSha256);
+  const fund=catalogBeforeFreshness(current).funds.find(f=>f.id===discoveryArchive.fundId);
   validateResearch(fund.enrichment,schema);
   const id=discoveryArchive.addition.program.id;
   assert.ok(upcomingWindows([fund],new Date('2026-11-24T12:00:00Z'),21).some(w=>w.program.id===id));
   assert.ok(!upcomingWindows([fund],new Date('2026-11-26T21:00:01Z'),21).some(w=>w.program.id===id));
   const corrupt=structuredClone(current);
   corrupt.funds.find(f=>f.id===fund.id).enrichment.programs[0].award.max=1;
-  assert.throws(()=>beforeDiscovery(corrupt),/discovery may only append/);
+  assert.throws(()=>beforeDiscovery(corrupt),/freshness may only change/);
 });
 
 test('Monday research preserves all 699 full records and every prior program/source revision', () => {

@@ -1,0 +1,792 @@
+{
+  "version": 1,
+  "id": "2026-12-03-freshness-019",
+  "fundId": "recV5ZAVZNPsYGjZV",
+  "programId": "her-fund-general-grant2026-27",
+  "expectedFundSha256": "f5b862456174c8cb5735a704255b28094bde7552b89d6b65c22ed2d25def270a",
+  "reviewedOn": "2026-12-03",
+  "reason": "Named 2026/27 call explicitly closed; November 2, 2026 at 11:59pm published.",
+  "afterProgram": {
+    "id": "her-fund-general-grant2026-27",
+    "name": "HER Fund General Grant 2026/27",
+    "instrument": "grant",
+    "focus": [
+      "Gender justice",
+      "Women’s rights",
+      "Grassroots feminist organising"
+    ],
+    "beneficiaries": [],
+    "geography": {
+      "workCountries": [],
+      "applicantCountries": [],
+      "scope": "Hong Kong women’s and gender-justice context; exhaustive applicant/work location conditions require linked guide.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [
+        "Women-led group",
+        "Gender-justice organisation"
+      ],
+      "fiscalSponsorship": "unknown",
+      "requirements": [
+        "Registration and annual/financial reports requested if available; full eligibility guide is linked but could not be read without Drive loading/access."
+      ],
+      "exclusions": []
+    },
+    "award": {
+      "currency": "HKD",
+      "min": null,
+      "max": 80000,
+      "durationMonths": null,
+      "basis": "historical",
+      "note": "Maximum HKD 80,000 per project and maximum 12 months; implementation 1 March 2027–29 February 2028. Duration is a ceiling, not a required fixed term."
+    },
+    "application": {
+      "route": "closed",
+      "url": "https://herfund.org.hk/en/work/events/detail/30041516911100005",
+      "opensOn": null,
+      "closesOn": "2026-11-02",
+      "deadlineInstant": null,
+      "note": "Named 2026/27 call explicitly closed; November 2, 2026 at 11:59pm published."
+    },
+    "costs": {
+      "supported": [],
+      "excluded": []
+    },
+    "evidence": [
+      {
+        "fields": [
+          "programs.0.name",
+          "programs.0.focus",
+          "programs.0.applicants",
+          "programs.0.geography",
+          "programs.0.award",
+          "programs.0.application"
+        ],
+        "url": "https://herfund.org.hk/en/work/events/detail/30041516911100005",
+        "note": "Program or grantmaking policy provides the stated terms; missing fields remain unknown.",
+        "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://herfund.org.hk/en/work/events/detail/30041516911100005",
+        "checkedOn": "2026-12-03",
+        "fields": [
+          "application",
+          "unknowns",
+          "award.basis"
+        ],
+        "note": "Named 2026/27 call explicitly closed; November 2, 2026 at 11:59pm published."
+      }
+    ],
+    "unknowns": [
+      "Detailed applicant eligibility and fiscal-host conditions in the linked English guide",
+      "Eligible costs and indirect-cost treatment",
+      "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://herfund.org.hk/en/work/events/detail/30041516911100005",
+      "title": "HER Fund General Grant 2026/27: freshness review",
+      "checkedOn": "2026-12-03"
+    }
+  ],
+  "screening": {
+    "conditions": [],
+    "rules": []
+  },
+  "beforeProgram": {
+    "id": "her-fund-general-grant2026-27",
+    "name": "HER Fund General Grant 2026/27",
+    "instrument": "grant",
+    "focus": [
+      "Gender justice",
+      "Women’s rights",
+      "Grassroots feminist organising"
+    ],
+    "beneficiaries": [],
+    "geography": {
+      "workCountries": [],
+      "applicantCountries": [],
+      "scope": "Hong Kong women’s and gender-justice context; exhaustive applicant/work location conditions require linked guide.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [
+        "Women-led group",
+        "Gender-justice organisation"
+      ],
+      "fiscalSponsorship": "unknown",
+      "requirements": [
+        "Registration and annual/financial reports requested if available; full eligibility guide is linked but could not be read without Drive loading/access."
+      ],
+      "exclusions": []
+    },
+    "award": {
+      "currency": "HKD",
+      "min": null,
+      "max": 80000,
+      "durationMonths": null,
+      "basis": "current_offer",
+      "note": "Maximum HKD 80,000 per project and maximum 12 months; implementation 1 March 2027–29 February 2028. Duration is a ceiling, not a required fixed term."
+    },
+    "application": {
+      "route": "open",
+      "url": "https://herfund.org.hk/en/work/events/detail/30041516911100005",
+      "opensOn": null,
+      "closesOn": "2026-11-02",
+      "deadlineInstant": null,
+      "note": "2026/27 call closes 2 November 2026 at 23:59; timezone not explicitly stated, so no UTC instant inferred. Online application linked."
+    },
+    "costs": {
+      "supported": [],
+      "excluded": []
+    },
+    "evidence": [
+      {
+        "fields": [
+          "programs.0.name",
+          "programs.0.focus",
+          "programs.0.applicants",
+          "programs.0.geography",
+          "programs.0.award",
+          "programs.0.application"
+        ],
+        "url": "https://herfund.org.hk/en/work/events/detail/30041516911100005",
+        "note": "Program or grantmaking policy provides the stated terms; missing fields remain unknown.",
+        "checkedOn": "2026-10-15"
+      }
+    ],
+    "unknowns": [
+      "Detailed applicant eligibility and fiscal-host conditions in the linked English guide",
+      "Eligible costs and indirect-cost treatment"
+    ]
+  },
+  "priorFundRecord": {
+    "id": "recV5ZAVZNPsYGjZV",
+    "name": "HER Fund (Hong Kong)",
+    "displayName": "HER Fund (Hong Kong)",
+    "program": "HER Fund General Grant 2026/27",
+    "description": "Hong Kong women’s fund supporting grassroots rights work, equality and resistance to gender-based violence and discrimination.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Gender & racial equity",
+      "Peace & safety",
+      "Gender equality"
+    ],
+    "regions": [
+      "Asia"
+    ],
+    "approaches": [
+      "Inclusion",
+      "Rights",
+      "Grassroots organizing",
+      "Solidarity"
+    ],
+    "grantBands": [
+      "Small"
+    ],
+    "website": "https://herfund.org.hk",
+    "evidenceUrl": "https://herfund.org.hk/tc/",
+    "additionalSources": [
+      "https://herfund.org.hk/en/article/grant",
+      "https://herfund.org.hk/en/work/events/detail/30041516911100005"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "open",
+    "accessDetail": "2026/27 call closes 2 November 2026 at 23:59; timezone not explicitly stated, so no UTC instant inferred. Online application linked.",
+    "amount": "Maximum HKD 80,000 per project and maximum 12 months; implementation 1 March 2027–29 February 2028. Duration is a ceiling, not a required fixed term.",
+    "timing": "2026/27 call closes 2 November 2026 at 23:59; timezone not explicitly stated, so no UTC instant inferred. Online application linked.",
+    "deadlineDate": "2026-11-02",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [],
+    "fieldsFilled": 10,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "recV5ZAVZNPsYGjZV",
+      "researchedOn": "2026-10-15",
+      "name": "HER Fund (Hong Kong)",
+      "summary": "Hong Kong women’s fund supporting grassroots rights work, equality and resistance to gender-based violence and discrimination.",
+      "themes": [
+        "Gender equality",
+        "Grassroots rights",
+        "Anti-discrimination"
+      ],
+      "regions": [
+        "Asia"
+      ],
+      "focus": [
+        "Gender equality",
+        "Grassroots rights",
+        "Anti-discrimination"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "her-fund-general-grant2026-27",
+          "name": "HER Fund General Grant 2026/27",
+          "instrument": "grant",
+          "focus": [
+            "Gender justice",
+            "Women’s rights",
+            "Grassroots feminist organising"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Hong Kong women’s and gender-justice context; exhaustive applicant/work location conditions require linked guide.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Women-led group",
+              "Gender-justice organisation"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Registration and annual/financial reports requested if available; full eligibility guide is linked but could not be read without Drive loading/access."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "HKD",
+            "min": null,
+            "max": 80000,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "Maximum HKD 80,000 per project and maximum 12 months; implementation 1 March 2027–29 February 2028. Duration is a ceiling, not a required fixed term."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://herfund.org.hk/en/work/events/detail/30041516911100005",
+            "opensOn": null,
+            "closesOn": "2026-11-02",
+            "deadlineInstant": null,
+            "note": "2026/27 call closes 2 November 2026 at 23:59; timezone not explicitly stated, so no UTC instant inferred. Online application linked."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.name",
+                "programs.0.focus",
+                "programs.0.applicants",
+                "programs.0.geography",
+                "programs.0.award",
+                "programs.0.application"
+              ],
+              "url": "https://herfund.org.hk/en/work/events/detail/30041516911100005",
+              "note": "Program or grantmaking policy provides the stated terms; missing fields remain unknown.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "Detailed applicant eligibility and fiscal-host conditions in the linked English guide",
+            "Eligible costs and indirect-cost treatment"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://herfund.org.hk/tc/",
+          "title": "HER Fund 婦女動力基金",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://herfund.org.hk/en/article/grant",
+          "title": "HER Fund Grantmaking",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://herfund.org.hk/en/work/events/detail/30041516911100005",
+          "title": "HER Fund General Grant 2026/27",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "Current official dated call reviewed. English guideline is linked to Google Drive but returned an inaccessible/loading view; detailed eligibility and sponsor arrangements still require confirmation.",
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://herfund.org.hk/tc/",
+          "note": "Official source describes the mission and activities summarised here.",
+          "checkedOn": "2026-10-15"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "her-fund-general-grant2026-27",
+    "followUp": {
+      "checkedOn": "2026-10-15",
+      "sourceRecordId": "recV5ZAVZNPsYGjZV",
+      "previousStatus": "source_reviewed",
+      "outcome": "program_terms_added",
+      "sources": [
+        {
+          "url": "https://herfund.org.hk/en/work/events/detail/30041516911100005",
+          "title": "General Grant 2026/27",
+          "outcome": "policy"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1mwWmUBfMW86PEjJOpy1gSZq9QZrSPinR/view?usp=sharing",
+          "title": "English General Grant guideline",
+          "outcome": "unavailable"
+        }
+      ],
+      "notes": "Located specific upcoming 2026/27 General Grant call, implementation period, HKD 80,000 cap and 2 November deadline. Attempted linked English Drive guide; contents unavailable, so legal/geographic eligibility remains incomplete.",
+      "remainingGaps": [
+        "eligibility"
+      ]
+    }
+  },
+  "retainedSources": [
+    {
+      "url": "https://herfund.org.hk/tc/",
+      "title": "HER Fund 婦女動力基金",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://herfund.org.hk/en/article/grant",
+      "title": "HER Fund Grantmaking",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://herfund.org.hk/en/work/events/detail/30041516911100005",
+      "title": "HER Fund General Grant 2026/27",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://herfund.org.hk/en/work/events/detail/30041516911100005",
+      "title": "HER Fund General Grant 2026/27: freshness review",
+      "checkedOn": "2026-12-03"
+    }
+  ],
+  "changedFields": [
+    "award",
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.note",
+    "application.route",
+    "award.basis",
+    "unknowns"
+  ],
+  "edits": [
+    {
+      "path": "research/expanded-0.json",
+      "keys": [
+        83,
+        "programs",
+        0
+      ],
+      "before": {
+        "id": "her-fund-general-grant2026-27",
+        "name": "HER Fund General Grant 2026/27",
+        "instrument": "grant",
+        "focus": [
+          "Gender justice",
+          "Women’s rights",
+          "Grassroots feminist organising"
+        ],
+        "beneficiaries": [],
+        "geography": {
+          "workCountries": [],
+          "applicantCountries": [],
+          "scope": "Hong Kong women’s and gender-justice context; exhaustive applicant/work location conditions require linked guide.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [
+            "Women-led group",
+            "Gender-justice organisation"
+          ],
+          "fiscalSponsorship": "unknown",
+          "requirements": [
+            "Registration and annual/financial reports requested if available; full eligibility guide is linked but could not be read without Drive loading/access."
+          ],
+          "exclusions": []
+        },
+        "award": {
+          "currency": "HKD",
+          "min": null,
+          "max": 80000,
+          "durationMonths": null,
+          "basis": "current_offer",
+          "note": "Maximum HKD 80,000 per project and maximum 12 months; implementation 1 March 2027–29 February 2028. Duration is a ceiling, not a required fixed term."
+        },
+        "application": {
+          "route": "open",
+          "url": "https://herfund.org.hk/en/work/events/detail/30041516911100005",
+          "opensOn": null,
+          "closesOn": "2026-11-02",
+          "deadlineInstant": null,
+          "note": "2026/27 call closes 2 November 2026 at 23:59; timezone not explicitly stated, so no UTC instant inferred. Online application linked."
+        },
+        "costs": {
+          "supported": [],
+          "excluded": []
+        },
+        "evidence": [
+          {
+            "fields": [
+              "programs.0.name",
+              "programs.0.focus",
+              "programs.0.applicants",
+              "programs.0.geography",
+              "programs.0.award",
+              "programs.0.application"
+            ],
+            "url": "https://herfund.org.hk/en/work/events/detail/30041516911100005",
+            "note": "Program or grantmaking policy provides the stated terms; missing fields remain unknown.",
+            "checkedOn": "2026-10-15"
+          }
+        ],
+        "unknowns": [
+          "Detailed applicant eligibility and fiscal-host conditions in the linked English guide",
+          "Eligible costs and indirect-cost treatment"
+        ]
+      },
+      "after": {
+        "id": "her-fund-general-grant2026-27",
+        "name": "HER Fund General Grant 2026/27",
+        "instrument": "grant",
+        "focus": [
+          "Gender justice",
+          "Women’s rights",
+          "Grassroots feminist organising"
+        ],
+        "beneficiaries": [],
+        "geography": {
+          "workCountries": [],
+          "applicantCountries": [],
+          "scope": "Hong Kong women’s and gender-justice context; exhaustive applicant/work location conditions require linked guide.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [
+            "Women-led group",
+            "Gender-justice organisation"
+          ],
+          "fiscalSponsorship": "unknown",
+          "requirements": [
+            "Registration and annual/financial reports requested if available; full eligibility guide is linked but could not be read without Drive loading/access."
+          ],
+          "exclusions": []
+        },
+        "award": {
+          "currency": "HKD",
+          "min": null,
+          "max": 80000,
+          "durationMonths": null,
+          "basis": "historical",
+          "note": "Maximum HKD 80,000 per project and maximum 12 months; implementation 1 March 2027–29 February 2028. Duration is a ceiling, not a required fixed term."
+        },
+        "application": {
+          "route": "closed",
+          "url": "https://herfund.org.hk/en/work/events/detail/30041516911100005",
+          "opensOn": null,
+          "closesOn": "2026-11-02",
+          "deadlineInstant": null,
+          "note": "Named 2026/27 call explicitly closed; November 2, 2026 at 11:59pm published."
+        },
+        "costs": {
+          "supported": [],
+          "excluded": []
+        },
+        "evidence": [
+          {
+            "fields": [
+              "programs.0.name",
+              "programs.0.focus",
+              "programs.0.applicants",
+              "programs.0.geography",
+              "programs.0.award",
+              "programs.0.application"
+            ],
+            "url": "https://herfund.org.hk/en/work/events/detail/30041516911100005",
+            "note": "Program or grantmaking policy provides the stated terms; missing fields remain unknown.",
+            "checkedOn": "2026-10-15"
+          },
+          {
+            "url": "https://herfund.org.hk/en/work/events/detail/30041516911100005",
+            "checkedOn": "2026-12-03",
+            "fields": [
+              "application",
+              "unknowns",
+              "award.basis"
+            ],
+            "note": "Named 2026/27 call explicitly closed; November 2, 2026 at 11:59pm published."
+          }
+        ],
+        "unknowns": [
+          "Detailed applicant eligibility and fiscal-host conditions in the linked English guide",
+          "Eligible costs and indirect-cost treatment",
+          "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+        ]
+      }
+    },
+    {
+      "path": "research/expanded-0.json",
+      "keys": [
+        83,
+        "sources"
+      ],
+      "before": [
+        {
+          "url": "https://herfund.org.hk/tc/",
+          "title": "HER Fund 婦女動力基金",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://herfund.org.hk/en/article/grant",
+          "title": "HER Fund Grantmaking",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://herfund.org.hk/en/work/events/detail/30041516911100005",
+          "title": "HER Fund General Grant 2026/27",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "after": [
+        {
+          "url": "https://herfund.org.hk/tc/",
+          "title": "HER Fund 婦女動力基金",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://herfund.org.hk/en/article/grant",
+          "title": "HER Fund Grantmaking",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://herfund.org.hk/en/work/events/detail/30041516911100005",
+          "title": "HER Fund General Grant 2026/27",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://herfund.org.hk/en/work/events/detail/30041516911100005",
+          "title": "HER Fund General Grant 2026/27: freshness review",
+          "checkedOn": "2026-12-03"
+        }
+      ]
+    }
+  ],
+  "beforeFileSha256": {
+    "research/expanded-0.json": "82857d065ac316435033f98caa15d736fbb0cfd7d7691cd8432e38bc951d9faa"
+  },
+  "resultFundRecord": {
+    "id": "recV5ZAVZNPsYGjZV",
+    "name": "HER Fund (Hong Kong)",
+    "displayName": "HER Fund (Hong Kong)",
+    "program": "HER Fund General Grant 2026/27",
+    "description": "Hong Kong women’s fund supporting grassroots rights work, equality and resistance to gender-based violence and discrimination.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Gender & racial equity",
+      "Peace & safety",
+      "Gender equality"
+    ],
+    "regions": [
+      "Asia"
+    ],
+    "approaches": [
+      "Inclusion",
+      "Rights",
+      "Grassroots organizing",
+      "Solidarity"
+    ],
+    "grantBands": [
+      "Small"
+    ],
+    "website": "https://herfund.org.hk",
+    "evidenceUrl": "https://herfund.org.hk/tc/",
+    "additionalSources": [
+      "https://herfund.org.hk/en/article/grant",
+      "https://herfund.org.hk/en/work/events/detail/30041516911100005",
+      "https://herfund.org.hk/en/work/events/detail/30041516911100005"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "closed",
+    "accessDetail": "Named 2026/27 call explicitly closed; November 2, 2026 at 11:59pm published.",
+    "amount": "Maximum HKD 80,000 per project and maximum 12 months; implementation 1 March 2027–29 February 2028. Duration is a ceiling, not a required fixed term.",
+    "timing": "Named 2026/27 call explicitly closed; November 2, 2026 at 11:59pm published.",
+    "deadlineDate": "2026-11-02",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [],
+    "fieldsFilled": 10,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "recV5ZAVZNPsYGjZV",
+      "researchedOn": "2026-10-15",
+      "name": "HER Fund (Hong Kong)",
+      "summary": "Hong Kong women’s fund supporting grassroots rights work, equality and resistance to gender-based violence and discrimination.",
+      "themes": [
+        "Gender equality",
+        "Grassroots rights",
+        "Anti-discrimination"
+      ],
+      "regions": [
+        "Asia"
+      ],
+      "focus": [
+        "Gender equality",
+        "Grassroots rights",
+        "Anti-discrimination"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "her-fund-general-grant2026-27",
+          "name": "HER Fund General Grant 2026/27",
+          "instrument": "grant",
+          "focus": [
+            "Gender justice",
+            "Women’s rights",
+            "Grassroots feminist organising"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Hong Kong women’s and gender-justice context; exhaustive applicant/work location conditions require linked guide.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Women-led group",
+              "Gender-justice organisation"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Registration and annual/financial reports requested if available; full eligibility guide is linked but could not be read without Drive loading/access."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "HKD",
+            "min": null,
+            "max": 80000,
+            "durationMonths": null,
+            "basis": "historical",
+            "note": "Maximum HKD 80,000 per project and maximum 12 months; implementation 1 March 2027–29 February 2028. Duration is a ceiling, not a required fixed term."
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://herfund.org.hk/en/work/events/detail/30041516911100005",
+            "opensOn": null,
+            "closesOn": "2026-11-02",
+            "deadlineInstant": null,
+            "note": "Named 2026/27 call explicitly closed; November 2, 2026 at 11:59pm published."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.name",
+                "programs.0.focus",
+                "programs.0.applicants",
+                "programs.0.geography",
+                "programs.0.award",
+                "programs.0.application"
+              ],
+              "url": "https://herfund.org.hk/en/work/events/detail/30041516911100005",
+              "note": "Program or grantmaking policy provides the stated terms; missing fields remain unknown.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "url": "https://herfund.org.hk/en/work/events/detail/30041516911100005",
+              "checkedOn": "2026-12-03",
+              "fields": [
+                "application",
+                "unknowns",
+                "award.basis"
+              ],
+              "note": "Named 2026/27 call explicitly closed; November 2, 2026 at 11:59pm published."
+            }
+          ],
+          "unknowns": [
+            "Detailed applicant eligibility and fiscal-host conditions in the linked English guide",
+            "Eligible costs and indirect-cost treatment",
+            "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://herfund.org.hk/tc/",
+          "title": "HER Fund 婦女動力基金",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://herfund.org.hk/en/article/grant",
+          "title": "HER Fund Grantmaking",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://herfund.org.hk/en/work/events/detail/30041516911100005",
+          "title": "HER Fund General Grant 2026/27",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://herfund.org.hk/en/work/events/detail/30041516911100005",
+          "title": "HER Fund General Grant 2026/27: freshness review",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "researchNotes": "Current official dated call reviewed. English guideline is linked to Google Drive but returned an inaccessible/loading view; detailed eligibility and sponsor arrangements still require confirmation.",
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://herfund.org.hk/tc/",
+          "note": "Official source describes the mission and activities summarised here.",
+          "checkedOn": "2026-10-15"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "her-fund-general-grant2026-27",
+    "followUp": {
+      "checkedOn": "2026-10-15",
+      "sourceRecordId": "recV5ZAVZNPsYGjZV",
+      "previousStatus": "source_reviewed",
+      "outcome": "program_terms_added",
+      "sources": [
+        {
+          "url": "https://herfund.org.hk/en/work/events/detail/30041516911100005",
+          "title": "General Grant 2026/27",
+          "outcome": "policy"
+        },
+        {
+          "url": "https://drive.google.com/file/d/1mwWmUBfMW86PEjJOpy1gSZq9QZrSPinR/view?usp=sharing",
+          "title": "English General Grant guideline",
+          "outcome": "unavailable"
+        }
+      ],
+      "notes": "Located specific upcoming 2026/27 General Grant call, implementation period, HKD 80,000 cap and 2 November deadline. Attempted linked English Drive guide; contents unavailable, so legal/geographic eligibility remains incomplete.",
+      "remainingGaps": [
+        "eligibility"
+      ]
+    }
+  }
+}

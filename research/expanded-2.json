@@ -4222,16 +4222,16 @@
           "min": null,
           "max": 1500,
           "durationMonths": null,
-          "basis": "current_offer",
+          "basis": "historical",
           "note": "Up to USD 1,500 per student, subject to funds; historical total scholarship distributions are not an individual ceiling."
         },
         "application": {
-          "route": "open",
+          "route": "closed",
           "url": "https://www.fcpr.org/becabenitomasso/",
           "opensOn": null,
           "closesOn": "2026-10-30",
           "deadlineInstant": null,
-          "note": "Official September 30, 2026 announcement accepts applications until October 30; no cutoff time stated."
+          "note": "Official Benito Masso 2026 guide gives October 30, 2026 11:59pm and says the application is unavailable after cutoff. Timezone unspecified."
         },
         "costs": {
           "supported": [],
@@ -4251,11 +4251,22 @@
             "url": "https://www.fcpr.org/becabenitomasso/",
             "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
             "checkedOn": "2026-10-15"
+          },
+          {
+            "url": "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf",
+            "checkedOn": "2026-12-03",
+            "fields": [
+              "application",
+              "unknowns",
+              "award.basis"
+            ],
+            "note": "Official Benito Masso 2026 guide gives October 30, 2026 11:59pm and says the application is unavailable after cutoff. Timezone unspecified."
           }
         ],
         "unknowns": [
           "The announcement does not establish the scholarship’s funding period or renewability.",
-          "The October 30 cutoff time and time zone are not stated."
+          "The October 30 cutoff time and time zone are not stated.",
+          "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
         ]
       }
     ],
@@ -4269,6 +4280,11 @@
         "url": "https://www.fcpr.org/becabenitomasso/",
         "title": "Benito Massó Scholarships — 2026 — official policy",
         "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf",
+        "title": "Benito Massó Scholarships: 2026: freshness review",
+        "checkedOn": "2026-12-03"
       }
     ],
     "evidence": [
@@ -8526,6 +8542,21 @@
         "url": "https://casa.org.br/chamada-simplificada-fundo-casa-vai-apoiar-ate-100-iniciativas-comunitarias-em-estagio-inicial-ou-em-retomada-de-atividades/",
         "title": "Fundo Casa — simplified community call, June 2026",
         "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://casa.org.br/chamadas/apoio-emergencial-incendios-e-resiliencia-climatica-2026/",
+        "title": "Casa emergency fire-response call 2026",
+        "checkedOn": "2026-11-24"
+      },
+      {
+        "url": "https://bd.casa.org.br/CasaDigital/Create?chamadaId=71",
+        "title": "CasaDigital application",
+        "checkedOn": "2026-11-24"
+      },
+      {
+        "url": "https://casa.org.br/chamadas/apoio-emergencial-incendios-e-resiliencia-climatica-2026/",
+        "title": "Apoio Emergencial: Incêndios e Resiliência Climática 2026: freshness review",
+        "checkedOn": "2026-12-03"
       }
     ],
     "evidence": [
@@ -9364,12 +9395,12 @@
           "note": "Indicative total requests GBP 40,000–400,000 for one organization or up to GBP 600,000 for a consortium, over one to three years. Larger requests are explicitly allowed with justification, so these are not hard ceilings."
         },
         "application": {
-          "route": "unverified",
+          "route": "closed",
           "url": "https://www.jrnyconsulting.com/reducinginequalities",
           "opensOn": null,
           "closesOn": null,
           "deadlineInstant": null,
-          "note": "Published timetable anticipates January–March 2026 decisions and April starts. The page’s undated application invitation does not establish a live October 2026 intake."
+          "note": "Named maternal health call on the linked administrator site explicitly says closed."
         },
         "costs": {
           "supported": [],
@@ -9389,11 +9420,20 @@
             "url": "https://www.jrnyconsulting.com/reducinginequalities",
             "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
             "checkedOn": "2026-10-15"
+          },
+          {
+            "url": "https://www.jrnyconsulting.com/reducinginequalities",
+            "checkedOn": "2026-12-03",
+            "fields": [
+              "application",
+              "unknowns"
+            ],
+            "note": "Named maternal health call on the linked administrator site explicitly says closed."
           }
         ],
         "unknowns": [
-          "Current availability and a new application cutoff are not verified.",
-          "Fiscal-host conditions and final negotiated award terms remain case-specific."
+          "Fiscal-host conditions and final negotiated award terms remain case-specific.",
+          "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
         ]
       }
     ],
@@ -9422,6 +9462,11 @@
         "url": "https://urbanhealth.org.uk/wp-content/uploads/2025/12/Delivery-partner-black-maternal-and-mental-health-FAQs.pdf",
         "title": "IoUH — delivery-partner FAQ linking JRNY call",
         "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://www.jrnyconsulting.com/reducinginequalities",
+        "title": "Black maternal health inequalities: 2026 grant cycle: freshness review",
+        "checkedOn": "2026-12-03"
       }
     ],
     "evidence": [
@@ -11330,9 +11375,9 @@
           "route": "open",
           "url": "https://www.transfund.org/apply-for-a-grant",
           "opensOn": "2026-10-06",
-          "closesOn": "2026-12-01",
+          "closesOn": "2026-12-07",
           "deadlineInstant": null,
-          "note": "Create an organizational profile in the grants portal and submit by December 1, 2026; time zone not verified."
+          "note": "Shared SEED/THRIVE call now gives December 7, 2026 cutoff and a live grants-portal route. One grant type per cycle; no time or timezone established."
         },
         "costs": {
           "supported": [
@@ -11395,6 +11440,15 @@
             "url": "https://www.transfund.org/apply-for-a-grant",
             "note": "Group has never received ITF funding.",
             "checkedOn": "2026-10-16"
+          },
+          {
+            "url": "https://www.transfund.org/apply-for-a-grant",
+            "checkedOn": "2026-12-03",
+            "fields": [
+              "application",
+              "unknowns"
+            ],
+            "note": "Shared SEED/THRIVE call now gives December 7, 2026 cutoff and a live grants-portal route. One grant type per cycle; no time or timezone established."
           }
         ],
         "unknowns": [
@@ -11447,9 +11501,9 @@
           "route": "open",
           "url": "https://www.transfund.org/apply-for-a-grant",
           "opensOn": "2026-10-06",
-          "closesOn": "2026-12-01",
+          "closesOn": "2026-12-07",
           "deadlineInstant": null,
-          "note": "One grant type only per cycle; cannot change grant type after starting in the portal."
+          "note": "Shared SEED/THRIVE call now gives December 7, 2026 cutoff and a live grants-portal route. One grant type per cycle; no time or timezone established."
         },
         "costs": {
           "supported": [
@@ -11511,6 +11565,15 @@
             "url": "https://www.transfund.org/apply-for-a-grant",
             "note": "Previous ITF grantee in good standing.",
             "checkedOn": "2026-10-16"
+          },
+          {
+            "url": "https://www.transfund.org/apply-for-a-grant",
+            "checkedOn": "2026-12-03",
+            "fields": [
+              "application",
+              "unknowns"
+            ],
+            "note": "Shared SEED/THRIVE call now gives December 7, 2026 cutoff and a live grants-portal route. One grant type per cycle; no time or timezone established."
           }
         ],
         "unknowns": [
@@ -11523,6 +11586,16 @@
         "url": "https://www.transfund.org/apply-for-a-grant",
         "title": "International Trans Fund (ITF) — official source",
         "checkedOn": "2026-10-16"
+      },
+      {
+        "url": "https://www.transfund.org/apply-for-a-grant",
+        "title": "SEED grants: 2026 cycle: freshness review",
+        "checkedOn": "2026-12-03"
+      },
+      {
+        "url": "https://www.transfund.org/apply-for-a-grant",
+        "title": "THRIVE grants: 2026 cycle: freshness review",
+        "checkedOn": "2026-12-03"
       }
     ],
     "evidence": [
@@ -13270,12 +13343,12 @@
           "note": "GBP 100–10,000 per project/application; typical grants GBP 2,000–4,000, maximum uncommon. One funded application per group per 12 months."
         },
         "application": {
-          "route": "future",
+          "route": "rolling",
           "url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
           "opensOn": "2026-11-01",
           "closesOn": null,
           "deadlineInstant": null,
-          "note": "The page says application links go live on 1 November 2026. General rolling/no-cutoff text remains, so availability must be checked after that date."
+          "note": "UK/Irish guidelines explicitly accept applications at any time without cutoffs; linked Jotform application is live. Only this regional route is confirmed. Allow at least three months before funds are needed."
         },
         "costs": {
           "supported": [],
@@ -13298,10 +13371,27 @@
             "url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
             "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
             "checkedOn": "2026-10-15"
+          },
+          {
+            "url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+            "checkedOn": "2026-12-03",
+            "fields": [
+              "application",
+              "unknowns"
+            ],
+            "note": "UK/Irish guidelines explicitly accept applications at any time without cutoffs; linked Jotform application is live. Only this regional route is confirmed."
+          },
+          {
+            "url": "https://form.jotform.com/LushCharityPot/charity-pot-grant-application",
+            "checkedOn": "2026-12-03",
+            "fields": [
+              "application",
+              "unknowns"
+            ],
+            "note": "UK/Irish guidelines explicitly accept applications at any time without cutoffs; linked Jotform application is live. Only this regional route is confirmed."
           }
         ],
         "unknowns": [
-          "Reopening is announced but the application link is not yet live.",
           "Regional routing and final ethics/fiscal-host approval remain case-specific."
         ]
       },
@@ -13392,6 +13482,16 @@
         "url": "https://www.lush.com/au/en/a/au-charity-pot-funding-guidelines",
         "title": "Australia Charity Pot — applications paused — official policy",
         "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+        "title": "Charity Pot: UK/Irish published guidelines: freshness review",
+        "checkedOn": "2026-12-03"
+      },
+      {
+        "url": "https://form.jotform.com/LushCharityPot/charity-pot-grant-application",
+        "title": "Charity Pot: UK/Irish published guidelines: freshness review",
+        "checkedOn": "2026-12-03"
       }
     ],
     "evidence": [
@@ -16339,16 +16439,16 @@
           "min": 80000,
           "max": 150000,
           "durationMonths": 12,
-          "basis": "current_offer",
+          "basis": "historical",
           "note": "USD 80,000–150,000 per collaboration for 12 months; funding expected July 2027. Not every partner must be based in San Francisco."
         },
         "application": {
-          "route": "open",
+          "route": "closed",
           "url": "https://piscesfoundation.org/partners/san-francisco-open-funding-opportunity/",
           "opensOn": "2026-10-07",
           "closesOn": "2026-11-09",
           "deadlineInstant": "2026-11-09T17:00:00-08:00",
-          "note": "Concept Note due November 9 at 5pm PST, followed by invited full proposals. Funder anticipates 10–20 grants."
+          "note": "Owner confirms concept note period closed November 9, 2026 at 5pm PST."
         },
         "costs": {
           "supported": [],
@@ -16395,9 +16495,21 @@
             "url": "https://piscesfoundation.org/wp-content/uploads/2026/10/SF-Open-Call-Frequently-Asked-Questions_FAQs.pdf",
             "checkedOn": "2026-10-16",
             "note": "Official FAQ confirms primarily San Francisco benefit, eligible charity or fiscal sponsorship, exclusion of for-profit participants, 12-month term, expected July 2027 funding and November 9 5pm PST Concept Note deadline."
+          },
+          {
+            "url": "https://piscesfoundation.org/partners/san-francisco-open-funding-opportunity/",
+            "checkedOn": "2026-12-03",
+            "fields": [
+              "application",
+              "unknowns",
+              "award.basis"
+            ],
+            "note": "Owner confirms concept note period closed November 9, 2026 at 5pm PST."
           }
         ],
-        "unknowns": []
+        "unknowns": [
+          "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+        ]
       }
     ],
     "sources": [
@@ -16415,6 +16527,11 @@
         "url": "https://piscesfoundation.org/partners/san-francisco-open-funding-opportunity/",
         "title": "San Francisco open funding opportunity",
         "checkedOn": "2026-10-16"
+      },
+      {
+        "url": "https://piscesfoundation.org/partners/san-francisco-open-funding-opportunity/",
+        "title": "San Francisco collaboration opportunity 2026: freshness review",
+        "checkedOn": "2026-12-03"
       }
     ],
     "evidence": [
@@ -20463,16 +20580,16 @@
           "min": null,
           "max": null,
           "durationMonths": null,
-          "basis": "current_offer",
+          "basis": "historical",
           "note": "USD 30,000 per year for three years; USD 50,000 or USD 80,000 per year for five years. Renewal depends on successful implementation and available funds; no guaranteed total is inferred."
         },
         "application": {
-          "route": "open",
+          "route": "closed",
           "url": "https://docs.google.com/forms/d/e/1FAIpQLScp-VlwI0rIcuLFKpfcNUVSgrAexGv_DjbkrP8ljXyBbeyPpg/viewform?usp=publish-editor",
           "opensOn": "2026-09-23",
           "closesOn": "2026-10-23",
           "deadlineInstant": "2026-10-23T20:59:00Z",
-          "note": "Closes at 23:59 EAT on 23 October. Recommendation letters may follow by 28 October; that is not the application deadline."
+          "note": "Official linked OBSAA Round 01 form says it is no longer accepting responses."
         },
         "costs": {
           "supported": [
@@ -20495,11 +20612,22 @@
             "url": "https://drive.google.com/file/d/1Zix33lTuHb-USNh8qqdXEu3_n5YMmk5W/view",
             "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
             "checkedOn": "2026-10-15"
+          },
+          {
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLScp-VlwI0rIcuLFKpfcNUVSgrAexGv_DjbkrP8ljXyBbeyPpg/viewform?usp=publish-editor",
+            "checkedOn": "2026-12-03",
+            "fields": [
+              "application",
+              "unknowns",
+              "award.basis"
+            ],
+            "note": "Official linked OBSAA Round 01 form says it is no longer accepting responses."
           }
         ],
         "unknowns": [
           "Review tier choice, leadership wording and exception requests with UHAI.",
-          "Annual renewals make an unconditional total award unknown."
+          "Annual renewals make an unconditional total award unknown.",
+          "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
         ]
       }
     ],
@@ -20518,6 +20646,11 @@
         "url": "https://ke.linkedin.com/company/uhai-eashri",
         "title": "UHAI official account — call and linked pack",
         "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLScp-VlwI0rIcuLFKpfcNUVSgrAexGv_DjbkrP8ljXyBbeyPpg/viewform?usp=publish-editor",
+        "title": "OBSAA Fund: Round 1, 2026: freshness review",
+        "checkedOn": "2026-12-03"
       }
     ],
     "evidence": [
