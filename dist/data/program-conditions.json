@@ -2682,6 +2682,46 @@
       "sourceUrl": "https://nlnet.nl/foundation/policies/generativeAI/2.0/",
       "checkedOn": "2026-11-30",
       "kind": "prerequisite"
+    },
+    {
+      "fundId": "local-marin-cultural-association",
+      "programId": "arts-across-marin-2026",
+      "id": "arts-across-marin-2026-eligibility-1",
+      "category": "applicant_model",
+      "requirement": "Applicants are based in Marin County. Apply in the supervisorial district where activities will mainly occur and engage or benefit district residents.",
+      "sourceUrl": "https://www.marincultural.org/_files/ugd/edbc60_f2af44cb1157499c8be51b4b2b2c1144.pdf",
+      "checkedOn": "2026-12-03",
+      "kind": "prerequisite"
+    },
+    {
+      "fundId": "recHkD4BDnZUV7FSg",
+      "programId": "act-foundation-2027-scale-up-grants",
+      "id": "act-foundation-2027-scale-up-grants-eligibility-2",
+      "category": "applicant_model",
+      "requirement": "Applicant is legally registered in Africa and will directly implement the intervention in Africa.",
+      "sourceUrl": "https://www.actrustfoundation.org/grant_application",
+      "checkedOn": "2026-12-03",
+      "kind": "prerequisite"
+    },
+    {
+      "fundId": "recHkD4BDnZUV7FSg",
+      "programId": "act-foundation-2027-scale-up-grants",
+      "id": "act-foundation-2027-scale-up-grants-eligibility-3",
+      "category": "applicant_model",
+      "requirement": "At least 24 months of registration and operation, a functioning board or trustees, and at least three paid staff.",
+      "sourceUrl": "https://www.actrustfoundation.org/grant_application",
+      "checkedOn": "2026-12-03",
+      "kind": "prerequisite"
+    },
+    {
+      "fundId": "local-rele-arts-foundation",
+      "programId": "rele-r2-space-residency",
+      "id": "rele-r2-space-residency-eligibility-4",
+      "category": "applicant_model",
+      "requirement": "Applicants are professional arts practitioners from Africa or its diaspora and need a working knowledge of English for the Lagos residency.",
+      "sourceUrl": "https://www.releartsfoundation.org/r2-residency-program",
+      "checkedOn": "2026-12-03",
+      "kind": "prerequisite"
     }
   ]
 }

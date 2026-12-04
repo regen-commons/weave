@@ -1,7 +1,7 @@
 {
   "version": 1,
   "dataset": "fund-ranking-v1",
-  "rankedAt": "2026-12-03T23:36:03.057Z",
+  "rankedAt": "2026-12-04T02:45:00.000Z",
   "depth": 5,
   "collation": "en-US",
   "paths": {
@@ -85,7 +85,7 @@
     "fr-04": {
       "name": "Sulphur Creek Watershed Restoration",
       "keyword": [
-        {"id":"local-cdfw::cdfw-mojave-tortoise-2026","name":"California Department of Fish and Wildlife: Mojave Desert Tortoise Recovery: 2026 call"},
+        {"id":"local-marin-cultural-association::arts-across-marin-2026","name":"Marin Cultural Association: MCA Arts Across Marin Grants"},
         {"id":"local-california-dwr::ca-urban-streams-2026","name":"California Department of Water Resources: Urban Streams Restoration Program: 2026 solicitation"},
         {"id":"rec9fBEyvIAOuPbVi::climate-smart-communities-initiative2027","name":"Climate Resilience Fund: Climate Smart Communities Initiative 2027"},
         {"id":"rec9ttY0jGlmSZgaw::louisiana-gulf-coast-grantmaking-project","name":"Deep South Center for Environmental Justice: Louisiana Gulf Coast Grantmaking Project"},
@@ -110,10 +110,10 @@
       "name": "Permacultura desde 0",
       "keyword": [
         {"id":"local-arbitrum-foundation::arbifuel","name":"Arbitrum Foundation: ArbiFuel: gas sponsorship"},
+        {"id":"recHkD4BDnZUV7FSg::act-foundation-2027-scale-up-grants","name":"ACT Foundation: 2027 Grant Cycle"},
         {"id":"recMeowpS3NjVI8E9::azim-premji-ngo-grants","name":"Azim Premji Foundation: Grants to not-for-profit organisations"},
         {"id":"local-cdfw::cdfw-golden-mussel-delta-2026","name":"California Department of Fish and Wildlife: Delta golden mussel decontamination and control sites, 2026"},
-        {"id":"local-celo::celo-proof-of-ship","name":"Celo: Proof of Ship"},
-        {"id":"local-cfh::cfh-project-grants","name":"Conservation, Food and Health Foundation: Conservation, Food and Health project grants"}
+        {"id":"local-celo::celo-proof-of-ship","name":"Celo: Proof of Ship"}
       ],
       "funding": [
         {"id":"recKwMngX9BIYzaPl::global-movements-partner-travel-support-2023","name":"WhyHunger: Global Movements partner travel support: published 2023 policy"},
@@ -137,7 +137,7 @@
         {"id":"local-github-secure-oss::github-secure-oss","name":"GitHub: Secure Open Source Fund"},
         {"id":"recu4Uz6BAlTZmsjv::2027-global-climate-challenge","name":"MIT Solve: 2027 Global Climate Challenge"},
         {"id":"local-arbitrum-foundation::arbifuel","name":"Arbitrum Foundation: ArbiFuel: gas sponsorship"},
-        {"id":"recMeowpS3NjVI8E9::azim-premji-ngo-grants","name":"Azim Premji Foundation: Grants to not-for-profit organisations"}
+        {"id":"recHkD4BDnZUV7FSg::act-foundation-2027-scale-up-grants","name":"ACT Foundation: 2027 Grant Cycle"}
       ],
       "funding": [
         {"id":"recPlQHG3eeKsKSKC::thematic-project-support-grants","name":"SAGE Fund (Strengthening Accountability...): Thematic project-support grants"},
@@ -161,7 +161,7 @@
         {"id":"local-mozilla::mozilla-independent-fellow-2027","name":"Mozilla Foundation: Independent Fellowship 2027–28"},
         {"id":"local-gcc::gcc-digital-commons","name":"GCC: Digital Commons funding"},
         {"id":"recp3Jnme6XxSq268::opportunity-grants","name":"Urgent Action Fund for Feminist Activism: Opportunity Grants"},
-        {"id":"local-california-dwr::ca-urban-streams-2026","name":"California Department of Water Resources: Urban Streams Restoration Program: 2026 solicitation"}
+        {"id":"local-marin-cultural-association::arts-across-marin-2026","name":"Marin Cultural Association: MCA Arts Across Marin Grants"}
       ],
       "funding": [
         {"id":"recS2Rk0zuF9VWK6K::conservation-partnerships","name":"Synchronicity Earth: Conservation partnerships"},
@@ -209,7 +209,7 @@
         {"id":"recngyJvK8E46evcP::katapult-ocean-seed-to-series-b-impact-investment","name":"Katapult: Katapult Ocean: seed to Series B impact investment"},
         {"id":"recMeowpS3NjVI8E9::azim-premji-ngo-grants","name":"Azim Premji Foundation: Grants to not-for-profit organisations"},
         {"id":"local-arbitrum-foundation::arbifuel","name":"Arbitrum Foundation: ArbiFuel: gas sponsorship"},
-        {"id":"local-cdfw::cdfw-golden-mussel-delta-2026","name":"California Department of Fish and Wildlife: Delta golden mussel decontamination and control sites, 2026"}
+        {"id":"recHkD4BDnZUV7FSg::act-foundation-2027-scale-up-grants","name":"ACT Foundation: 2027 Grant Cycle"}
       ],
       "funding": [
         {"id":"recpw4qdfUAaI8McW::prolongar-garabatos-resource-access-2021","name":"Prolongar Foundation: Garabatos: free learning-resource access (2021)"},
@@ -231,9 +231,9 @@
       "keyword": [
         {"id":"recKkrUEyYu4JTxvZ::general-project-grants-year-round-letter-of-intent","name":"Instituto Clima e Sociedade (iCS): General project grants: year-round letter of intent"},
         {"id":"local-arbitrum-foundation::arbifuel","name":"Arbitrum Foundation: ArbiFuel: gas sponsorship"},
+        {"id":"recHkD4BDnZUV7FSg::act-foundation-2027-scale-up-grants","name":"ACT Foundation: 2027 Grant Cycle"},
         {"id":"recMeowpS3NjVI8E9::azim-premji-ngo-grants","name":"Azim Premji Foundation: Grants to not-for-profit organisations"},
-        {"id":"local-cdfw::cdfw-golden-mussel-delta-2026","name":"California Department of Fish and Wildlife: Delta golden mussel decontamination and control sites, 2026"},
-        {"id":"local-celo::celo-proof-of-ship","name":"Celo: Proof of Ship"}
+        {"id":"local-cdfw::cdfw-golden-mussel-delta-2026","name":"California Department of Fish and Wildlife: Delta golden mussel decontamination and control sites, 2026"}
       ],
       "funding": [
         {"id":"reczjKmhjVgCxT18y::co-impact-grantmaking","name":"Co-Impact: Co-Impact grantmaking"},
@@ -254,10 +254,10 @@
       "name": "Propagación de especies nativas altoandinas",
       "keyword": [
         {"id":"local-arbitrum-foundation::arbifuel","name":"Arbitrum Foundation: ArbiFuel: gas sponsorship"},
+        {"id":"recHkD4BDnZUV7FSg::act-foundation-2027-scale-up-grants","name":"ACT Foundation: 2027 Grant Cycle"},
         {"id":"recMeowpS3NjVI8E9::azim-premji-ngo-grants","name":"Azim Premji Foundation: Grants to not-for-profit organisations"},
         {"id":"local-cdfw::cdfw-golden-mussel-delta-2026","name":"California Department of Fish and Wildlife: Delta golden mussel decontamination and control sites, 2026"},
-        {"id":"local-celo::celo-proof-of-ship","name":"Celo: Proof of Ship"},
-        {"id":"local-cfh::cfh-project-grants","name":"Conservation, Food and Health Foundation: Conservation, Food and Health project grants"}
+        {"id":"local-celo::celo-proof-of-ship","name":"Celo: Proof of Ship"}
       ],
       "funding": [
         {"id":"recS2Rk0zuF9VWK6K::conservation-partnerships","name":"Synchronicity Earth: Conservation partnerships"},
@@ -351,9 +351,9 @@
       "keyword": [
         {"id":"recKkrUEyYu4JTxvZ::general-project-grants-year-round-letter-of-intent","name":"Instituto Clima e Sociedade (iCS): General project grants: year-round letter of intent"},
         {"id":"local-arbitrum-foundation::arbifuel","name":"Arbitrum Foundation: ArbiFuel: gas sponsorship"},
+        {"id":"recHkD4BDnZUV7FSg::act-foundation-2027-scale-up-grants","name":"ACT Foundation: 2027 Grant Cycle"},
         {"id":"recMeowpS3NjVI8E9::azim-premji-ngo-grants","name":"Azim Premji Foundation: Grants to not-for-profit organisations"},
-        {"id":"local-cdfw::cdfw-golden-mussel-delta-2026","name":"California Department of Fish and Wildlife: Delta golden mussel decontamination and control sites, 2026"},
-        {"id":"local-celo::celo-proof-of-ship","name":"Celo: Proof of Ship"}
+        {"id":"local-cdfw::cdfw-golden-mussel-delta-2026","name":"California Department of Fish and Wildlife: Delta golden mussel decontamination and control sites, 2026"}
       ],
       "funding": [
         {"id":"recKwMngX9BIYzaPl::global-movements-partner-travel-support-2023","name":"WhyHunger: Global Movements partner travel support: published 2023 policy"},
@@ -375,9 +375,9 @@
       "keyword": [
         {"id":"local-ardc::ardc-grants","name":"Amateur Radio Digital Communications: ARDC grants"},
         {"id":"local-arbitrum-foundation::arbifuel","name":"Arbitrum Foundation: ArbiFuel: gas sponsorship"},
+        {"id":"recHkD4BDnZUV7FSg::act-foundation-2027-scale-up-grants","name":"ACT Foundation: 2027 Grant Cycle"},
         {"id":"recMeowpS3NjVI8E9::azim-premji-ngo-grants","name":"Azim Premji Foundation: Grants to not-for-profit organisations"},
-        {"id":"local-cdfw::cdfw-golden-mussel-delta-2026","name":"California Department of Fish and Wildlife: Delta golden mussel decontamination and control sites, 2026"},
-        {"id":"local-celo::celo-proof-of-ship","name":"Celo: Proof of Ship"}
+        {"id":"local-cdfw::cdfw-golden-mussel-delta-2026","name":"California Department of Fish and Wildlife: Delta golden mussel decontamination and control sites, 2026"}
       ],
       "funding": [
         {"id":"rec6CaoLQP7toDdP1::ingfoundation-organizational-grantmaking","name":"Ing Foundation: Ing Foundation organizational grantmaking"},
@@ -423,9 +423,9 @@
       "keyword": [
         {"id":"recw3cebtq8K4YdD0::grantmaking-process","name":"Barr Foundation: Grantmaking process"},
         {"id":"rec89DjJs1dqPyQ2g::arts-learning-education-and-employment-grants","name":"Lloyd A. Fry Foundation: Arts Learning, Education and Employment grants"},
+        {"id":"local-nlnet::nlnet-restack-call2-2027","name":"NLnet Foundation: Restack: second call, January 2027"},
         {"id":"recL861Z2dFguYZJ1::humanities-in-place","name":"Mellon Foundation: Humanities in Place"},
-        {"id":"recD5mfbCpYYLj6Cb::endowments-loi-grant-process","name":"Heinz Endowments: Endowments LOI grant process"},
-        {"id":"recPzI2IDo42PIDqI::rbf-grant-requests","name":"Rockefeller Brothers Fund: RBF grant requests"}
+        {"id":"recD5mfbCpYYLj6Cb::endowments-loi-grant-process","name":"Heinz Endowments: Endowments LOI grant process"}
       ],
       "funding": [
         {"id":"recJz756lSH51oLOG::protecting-thesacred-historical2018-call","name":"Seeds of Wisdom: Protecting the Sacred: historical 2018 call"},
@@ -469,11 +469,11 @@
     "fr-20": {
       "name": "Beekeeping Cooperative",
       "keyword": [
+        {"id":"recHkD4BDnZUV7FSg::act-foundation-2027-scale-up-grants","name":"ACT Foundation: 2027 Grant Cycle"},
         {"id":"rec7h7mbGFBNdNWpM::rapid-response-support-arr","name":"Fondo de Acción Urgente de América Latina y el Caribe (Urgent Action Fund LAC): Apoyos de Respuesta Rápida (ARR)"},
         {"id":"recLOzkrqFSKKa1bh::uaf-africa-rapid-response","name":"Urgent Action Fund–Africa (UAF-Africa): Rapid Response Grants"},
         {"id":"rectDVJJYBCxo3Ahs::clare-strategic-giving","name":"Clare Foundation (New Zealand): Clare strategic giving"},
-        {"id":"recEgjzHqv4pOCtGZ::jafowa-invited-round-2025","name":"Network of European Foundations (NEF): JAFOWA invited farmer-organisation round 2025"},
-        {"id":"recYn5utG7XAVs30n::doria-open-call","name":"Doria Feminist Fund: Feminist collective grants"}
+        {"id":"recEgjzHqv4pOCtGZ::jafowa-invited-round-2025","name":"Network of European Foundations (NEF): JAFOWA invited farmer-organisation round 2025"}
       ],
       "funding": [
         {"id":"rec7yMQ7RvWJ8GG0k::grassroots-movement-partnership-grants","name":"Thousand Currents: Grassroots Movement Partnership Grants"},

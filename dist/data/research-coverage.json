@@ -1,22 +1,22 @@
 {
   "version": 1,
-  "checkedOn": "2026-10-29",
-  "recordCount": 699,
+  "checkedOn": "2026-12-03",
+  "recordCount": 701,
   "baselineCount": 593,
   "researchCounts": {
     "not_a_funder": 18,
-    "program_reviewed": 658,
+    "program_reviewed": 660,
     "source_reviewed": 14,
     "unresolved": 9
   },
   "fieldCoverage": {
-    "focus": 687,
-    "eligibility": 600,
-    "numericAward": 187,
-    "currentNumericAward": 72,
-    "datedDeadline": 195,
-    "upcomingDatedDeadline": 17,
-    "applicationRoute": 555
+    "focus": 689,
+    "eligibility": 602,
+    "numericAward": 188,
+    "currentNumericAward": 73,
+    "datedDeadline": 196,
+    "upcomingDatedDeadline": 19,
+    "applicationRoute": 557
   },
   "sourceWarningCount": 5,
   "records": [
@@ -1212,19 +1212,22 @@
       "name": "Aspire Coronation Trust (ACT) Foundation",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 1,
-      "programCount": 1,
+      "sourceCount": 4,
+      "programCount": 2,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": false,
         "currentNumericAward": false,
         "datedDeadline": true,
-        "upcomingDatedDeadline": false,
+        "upcomingDatedDeadline": true,
         "applicationRoute": true
       },
       "sources": [
-        "https://actrustfoundation.org/grant_application"
+        "https://actrustfoundation.org/grant_application",
+        "https://www.actrustfoundation.org/grant_application",
+        "https://www.actrustfoundation.org/grants",
+        "https://actconnect.actrustfoundation.org/secure/subscriber/programmes/6b0449db6a0818b94dc7b8d4?programmeName=2027%20GRANT%20APPLICATION"
       ],
       "retrievals": []
     },
@@ -10918,32 +10921,7 @@
         "https://www.isocfoundation.org/grant-programme/research-grant-programme/",
         "https://www.isocfoundation.org/grant-programme/community-centered-connectivity/"
       ],
-      "retrievals": [
-        {
-          "url": "https://www.isocfoundation.org/grant-programme/community-centered-connectivity/",
-          "finalUrl": "https://www.isocfoundation.org/grant-programme/community-centered-connectivity/",
-          "checkedOn": "2026-11-30",
-          "status": 200,
-          "outcome": "retrieved",
-          "sha256": "081704a9b085a0af27679224dbb3b2b5c583fa492b6c975057a648a4cf83cf25"
-        },
-        {
-          "url": "https://www.isocfoundation.org/faq/information-for-prospective-grantees/",
-          "finalUrl": "https://www.isocfoundation.org/faq/information-for-prospective-grantees/",
-          "checkedOn": "2026-11-30",
-          "status": 200,
-          "outcome": "retrieved",
-          "sha256": "6eb953f7a2c4e026486e9a4827210fdcf33c0b6bba9bf7a40e3e371ed5bc85aa"
-        },
-        {
-          "url": "https://www.isocfoundation.org/faq/information-for-current-grantees/",
-          "finalUrl": "https://www.isocfoundation.org/faq/information-for-current-grantees/",
-          "checkedOn": "2026-11-30",
-          "status": 200,
-          "outcome": "retrieved",
-          "sha256": "66a02652e580f03257cb9cd90c60d5aff7f956daef91e5a015c177858749ace3"
-        }
-      ]
+      "retrievals": []
     },
     {
       "sourceRecordId": "recQwDLcdM4kJUZDp",
@@ -23620,10 +23598,56 @@
         "https://chamadas.funbio.org.br/floresta-viva-sao-francisco"
       ],
       "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-marin-cultural-association",
+      "name": "Marin Cultural Association",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-03",
+      "sourceCount": 4,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": true,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": true,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.marincultural.org/arts-across-marin-grants",
+        "https://www.marincultural.org/_files/ugd/edbc60_f2af44cb1157499c8be51b4b2b2c1144.pdf",
+        "https://form.jotform.com/Cultural_Marin/mca-arts-across-marin-grant",
+        "https://www.marincultural.org/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-rele-arts-foundation",
+      "name": "Rele Arts Foundation",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-03",
+      "sourceCount": 2,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": false,
+        "currentNumericAward": false,
+        "datedDeadline": false,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.releartsfoundation.org/r2-residency-program",
+        "https://www.releartsfoundation.org/"
+      ],
+      "retrievals": []
     }
   ],
   "notes": "All original and supplemental records have a research disposition. Source overviews, program terms and failed/unresolved checks are distinct. Unknown terms remain unknown. Retrieval entries describe collection, not a claim that terms were verified. Original30 pilot reviews were retained from October14; expanded research was checked October15.",
-  "compiledAt": "2026-12-03T23:36:03.057374+00:00",
+  "compiledAt": "2026-12-04T02:45:00+00:00",
   "fieldDefinitions": {
     "currentNumericAward": "A numeric amount in published program terms, even if that intake is closed; not a promise of current availability.",
     "datedDeadline": "At least one source closing date, including historical or closed calls.",

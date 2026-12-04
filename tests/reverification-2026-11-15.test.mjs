@@ -37,8 +37,8 @@ test('the archive rebuilds the exact catalog, inputs and screening state from be
   assert.equal(hash(prior.funds), archive.priorCatalogFundsSha256);
   assert.equal(hash(auditInput('research/supplemental-funders.json')), archive.priorManifestSha256);
   for (const change of archive.changes) assert.equal(hash(change.priorFundRecord), change.priorFundSha256, change.fundId);
-  assert.deepEqual(catalog.funds.map(f => f.id), prior.funds.map(f => f.id));
-  assert.equal(catalog.funds.length, 699);
+  assert.deepEqual(afterPass.funds.map(f => f.id), prior.funds.map(f => f.id));
+  assert.equal(afterPass.funds.length, 699);
   assert.deepEqual(catalog.funds.slice(0, 593).map(f => f.id), read('research/source-record-ids.json'));
   assert.deepEqual(archive.changes.map(c => c.fundId).sort(),
     ['local-cdfw', 'local-funbio', 'local-la-city-cultural-affairs', 'local-nlnet', 'recqd3f6mBVBdH2ID']);
