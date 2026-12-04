@@ -90,6 +90,28 @@ def rewind_journal(root):
     conditions_path = 'research/program-conditions.json'
     manifest = read(root, manifest_path)
     conditions = read(root, conditions_path)
+    targeted = read(root, 'research/maintenance-history/discovery-2026-12-03/preservation.json')
+    targeted_addition = targeted['addition']
+    new_fund_count = len(targeted['newFundIds'])
+    if [row['fund']['id'] for row in manifest['funds'][-new_fund_count:]] != targeted['newFundIds']:
+        raise AssertionError('New December discovery identities differ from their archive')
+    del manifest['funds'][-new_fund_count:]
+    if manifest['programAdditions'].pop() != targeted_addition:
+        raise AssertionError('December discovery program addition differs from its archive')
+    fund_conditions = conditions['conditions']
+    targeted_checks = targeted['conditionAdditions']
+    if fund_conditions[-len(targeted_checks):] != targeted_checks:
+        raise AssertionError('December discovery screening conditions differ from their archive')
+    del fund_conditions[-len(targeted_checks):]
+    del catalog['funds'][-new_fund_count:]
+    act = next(row for row in catalog['funds'] if row['id'] == targeted['fundId'])
+    act_sources = act['enrichment']['sources']
+    if (act['enrichment']['programs'].pop() != targeted_addition['program']
+            or act_sources[-len(targeted_addition['sources']):] != targeted_addition['sources']):
+        raise AssertionError('December discovery ACT program or sources differ from their archive')
+    del act_sources[-len(targeted_addition['sources']):]
+    act.update(targeted['priorTopLevel'])
+
     fund = next(row['enrichment'] for row in manifest['funds'] if row['fund']['id'] == discovery['fundId'])
     if fund['programs'].pop() != addition['program']:
         raise AssertionError('CodeSupply addition differs from its archive')

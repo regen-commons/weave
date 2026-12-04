@@ -32,9 +32,10 @@ test('CDFW and FUNBIO remain discoverable when search is combined with their wor
 
 test('region corrections recover every prior full record and input without changing eligibility or evidence', () => {
   assert.equal(archive.baseCommit,'1c86877af0db2a7f0465412008ec067103b8dc39');
-  assert.equal(funds.length,archive.catalogRecordCount);
+  const archivedFunds=auditCatalog(catalog).funds;
+  assert.equal(archivedFunds.length,archive.catalogRecordCount);
   assert.deepEqual(archive.revisions.map(r=>r.fundId),['local-cdfw','local-funbio']);
-  const prior = auditCatalog(catalog).funds.map(f => {
+  const prior = archivedFunds.map(f => {
     const revision=archive.revisions.find(r=>r.fundId===f.id);
     if (!revision) return f;
     assert.equal(hash(revision.priorFundRecord),revision.priorFundSha256);
