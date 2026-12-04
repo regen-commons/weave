@@ -2652,6 +2652,36 @@
       "sourceUrl": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=247941&inline=",
       "checkedOn": "2026-11-09",
       "kind": "prerequisite"
+    },
+    {
+      "fundId": "local-nlnet",
+      "programId": "nlnet-codesupply-call2-2027",
+      "id": "nlnet-codesupply-call2-2027-requirement-1",
+      "category": "applicant_model",
+      "requirement": "English proposal for research and development advancing CodeSupply; scientific results open access and all software and hardware under recognized open source licenses.",
+      "sourceUrl": "https://nlnet.nl/codesupply/guideforapplicants/",
+      "checkedOn": "2026-11-30",
+      "kind": "prerequisite"
+    },
+    {
+      "fundId": "local-nlnet",
+      "programId": "nlnet-codesupply-call2-2027",
+      "id": "nlnet-codesupply-call2-2027-requirement-2",
+      "category": "geography",
+      "requirement": "Meet the European-dimension rule. Minors need guardian consent before further negotiations.",
+      "sourceUrl": "https://nlnet.nl/codesupply/eligibility/",
+      "checkedOn": "2026-11-30",
+      "kind": "prerequisite"
+    },
+    {
+      "fundId": "local-nlnet",
+      "programId": "nlnet-codesupply-call2-2027",
+      "id": "nlnet-codesupply-call2-2027-requirement-3",
+      "category": "applicant_model",
+      "requirement": "Generative AI cannot write proposals or evaluation answers, except disclosed accessibility assistance. Funded work permits only transparent read-only GenAI use; disclose significant pre-existing AI-generated code.",
+      "sourceUrl": "https://nlnet.nl/foundation/policies/generativeAI/2.0/",
+      "checkedOn": "2026-11-30",
+      "kind": "prerequisite"
     }
   ]
 }

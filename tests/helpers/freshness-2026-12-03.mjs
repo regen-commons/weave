@@ -1,13 +1,25 @@
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
 import {loadRevisions} from '../../scripts/revision-history.mjs';
 
 const root=new URL('../../',import.meta.url);
 export const freshnessRevisions=loadRevisions(root).filter(r=>r.id.startsWith('2026-12-03-freshness-'));
+export const latestDiscoveryArchive=JSON.parse(fs.readFileSync(new URL('research/maintenance-history/discovery-2026-11-30/preservation.json',root)));
+const {fundId,addition}=latestDiscoveryArchive;
+
+export function catalogWithoutCodeSupply(data) {
+  const restored=structuredClone(data);
+  const fund=restored.funds.find(f=>f.id===fundId);
+  assert.deepEqual(fund.enrichment.programs.pop(),addition.program,'CodeSupply addition');
+  assert.deepEqual(fund.enrichment.sources.splice(-addition.sources.length),addition.sources,'CodeSupply source additions');
+  fund.additionalSources=fund.enrichment.sources.slice(1).map(s=>s.url);
+  return restored;
+}
 
 // Tests with an October or November clock need the terms and screening that
 // existed then. Current-catalog tests must keep reading the current inputs.
 export function catalogBeforeFreshness(data) {
-  const restored=structuredClone(data);
+  const restored=catalogWithoutCodeSupply(data);
   for(const revision of [...freshnessRevisions].reverse()) {
     const index=restored.funds.findIndex(f=>f.id===revision.fundId);
     assert.deepEqual(restored.funds[index],revision.resultFundRecord,'freshness may only change the archived fund record');
@@ -16,8 +28,22 @@ export function catalogBeforeFreshness(data) {
   return restored;
 }
 
-export function inputBeforeFreshness(path,value) {
+export function inputWithoutCodeSupply(path,value) {
   const restored=structuredClone(value);
+  if(path==='research/supplemental-funders.json') {
+    const {enrichment}=restored.funds.find(f=>f.fund.id===fundId);
+    assert.deepEqual(enrichment.programs.pop(),addition.program,'CodeSupply addition');
+    assert.deepEqual(enrichment.sources.splice(-addition.sources.length),addition.sources,'CodeSupply source additions');
+  } else if(path==='research/program-conditions.json') {
+    assert.deepEqual(restored.conditions.splice(-addition.conditions.length),addition.conditions);
+  } else if(path==='research/history-intake.json') {
+    assert.deepEqual(restored.reviewed.splice(-addition.intakeAdditions.length),addition.intakeAdditions);
+  }
+  return restored;
+}
+
+export function inputBeforeFreshness(path,value) {
+  const restored=inputWithoutCodeSupply(path,value);
   for(const revision of [...freshnessRevisions].reverse()) for(const edit of [...revision.edits].reverse()) {
     if(edit.path!==path) continue;
     let parent=restored;

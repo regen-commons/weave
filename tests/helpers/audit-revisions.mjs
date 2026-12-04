@@ -4,7 +4,7 @@ import {createHash} from 'node:crypto';
 import {inputBeforeRevisions,loadRevisions} from '../../scripts/revision-history.mjs';
 import {catalogBefore,manifestBefore,conditionsBefore} from './reverification-2026-11-15.mjs';
 import {catalogBeforeNames,inputBeforeNames,fileBeforeNames,renamedPaths} from './name-normalization.mjs';
-import {catalogBeforeFreshness} from './freshness-2026-12-03.mjs';
+import {catalogBeforeFreshness,inputWithoutCodeSupply} from './freshness-2026-12-03.mjs';
 const root=new URL('../../',import.meta.url);
 const sha256=bytes=>createHash('sha256').update(bytes).digest('hex');
 export const discoveryArchive=JSON.parse(fs.readFileSync(new URL('research/maintenance-history/discovery-2026-11-23/preservation.json',root)));
@@ -30,7 +30,7 @@ export function inputBeforeDiscovery(path,value) {
 }
 
 // Historical audits check the catalog compiled on October 30, 2026. Undo the
-// December 3 freshness, November 23 discovery, earlier journaled revisions, name normalizations and finally
+// CodeSupply, December 3 freshness, November 23 discovery, earlier journaled revisions, name normalizations and finally
 // the November 15 appends that preceded the journal.
 export function beforeRevisions(data) {
   const restored=beforeDiscovery(data);
@@ -45,7 +45,11 @@ const appendsUndone={
   'research/supplemental-funders.json':manifestBefore,
   'research/program-conditions.json':conditionsBefore,
 };
-export const auditInput=path=>(appendsUndone[path]??(value=>value))(inputBeforeNames(path,inputBeforeDiscovery(path,inputBeforeRevisions(path,root))));
+export function auditInput(path) {
+  const current=JSON.parse(fs.readFileSync(new URL(path,root)));
+  const beforeRevisions=inputBeforeRevisions(path,root,inputWithoutCodeSupply(path,current));
+  return (appendsUndone[path]??(value=>value))(inputBeforeNames(path,inputBeforeDiscovery(path,beforeRevisions)));
+}
 
 // Files the November 15 pass changed are rebuilt from the audit views. Any other file
 // uses the hash recorded before its first journaled revision, or its current bytes

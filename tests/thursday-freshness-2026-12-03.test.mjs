@@ -4,11 +4,12 @@ import fs from 'node:fs';
 import {createHash} from 'node:crypto';
 import {freshnessPlan} from '../scripts/research-plan.mjs';
 import {upcomingWindows} from '../dist/deadlines.mjs';
-import {freshnessRevisions,catalogBeforeFreshness} from './helpers/freshness-2026-12-03.mjs';
+import {freshnessRevisions,catalogBeforeFreshness,catalogWithoutCodeSupply} from './helpers/freshness-2026-12-03.mjs';
 
 const read=path=>JSON.parse(fs.readFileSync(new URL('../'+path,import.meta.url)));
 const catalog=read('dist/data/funders.json');
 const before=catalogBeforeFreshness(catalog);
+const refreshed=catalogWithoutCodeSupply(catalog);
 const log=read('research/maintenance-review-log.json');
 const run=log.runs.find(r=>r.id==='thursday-freshness-2026-12-03');
 const entries=log.entries.filter(e=>e.runId===run.id);
@@ -24,7 +25,7 @@ test('December freshness preserves every baseline identity, full revision, sourc
   assert.equal(before.funds.length,699);
   assert.deepEqual(catalog.funds.slice(0,593).map(f=>f.id),read('research/source-record-ids.json'));
   for(const prior of before.funds) {
-    const current=catalog.funds.find(f=>f.id===prior.id);
+    const current=refreshed.funds.find(f=>f.id===prior.id);
     assert.equal(current.verifiedOn,prior.verifiedOn,prior.id);
     assert.equal(current.enrichment.researchedOn,prior.enrichment.researchedOn,prior.id);
     assert.deepEqual(current.enrichment.programs.map(p=>p.id),prior.enrichment.programs.map(p=>p.id),prior.id);

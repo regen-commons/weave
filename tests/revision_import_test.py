@@ -82,6 +82,23 @@ def rewind_journal(root):
     if not history:
         return
     catalog = read(root, 'dist/data/funders.json')
+    # CodeSupply was appended after the journaled state. Verify and undo that
+    # append on this temporary copy before checking the archived input hashes.
+    discovery = read(root, 'research/maintenance-history/discovery-2026-11-30/preservation.json')
+    addition = discovery['addition']
+    manifest_path = 'research/supplemental-funders.json'
+    conditions_path = 'research/program-conditions.json'
+    manifest = read(root, manifest_path)
+    conditions = read(root, conditions_path)
+    fund = next(row['enrichment'] for row in manifest['funds'] if row['fund']['id'] == discovery['fundId'])
+    if fund['programs'].pop() != addition['program']:
+        raise AssertionError('CodeSupply addition differs from its archive')
+    for rows, expected in ((fund['sources'], addition['sources']), (conditions['conditions'], addition['conditions'])):
+        if rows[-len(expected):] != expected:
+            raise AssertionError('CodeSupply evidence or conditions differ from their archive')
+        del rows[-len(expected):]
+    (root / manifest_path).write_bytes(encoded(manifest))
+    (root / conditions_path).write_bytes(encoded(conditions))
     archives = rename_archives(root)
     for position, revision in reversed(list(enumerate(history))):
         # A rename pass is undone just before the last revision that preceded it.

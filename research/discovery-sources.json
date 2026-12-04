@@ -48,9 +48,9 @@
       "cadenceDays": 7,
       "status": "active",
       "lastUsed": {
-        "on": "2026-11-22",
-        "runId": "dry-run-discovery-2026-11-22",
-        "result": "Redirected to simpler.grants.gov/search; the result table was still loading when read, so opportunities were not enumerated."
+        "on": "2026-11-30",
+        "runId": "monday-discovery-2026-11-30",
+        "result": "Classic route failed; Simpler search populated 25 of 1,372 open/forecast listings. Two environment opportunities followed. Pagination and binding agency notices incomplete."
       }
     },
     {
@@ -88,9 +88,9 @@
       "cadenceDays": 7,
       "status": "active",
       "lastUsed": {
-        "on": "2026-11-22",
-        "runId": "dry-run-discovery-2026-11-22",
-        "result": "Listing for Extreme Heat and Community Resilience Program Round 2 retrieved in a browser and read: status closed."
+        "on": "2026-11-30",
+        "runId": "monday-discovery-2026-11-30",
+        "result": "Four recent listings reviewed: Duck Stamp and school meal equipment followed; restorative justice and medical loan repayment outside planned themes. Whole portal not enumerated."
       }
     },
     {
@@ -126,9 +126,9 @@
       "cadenceDays": 28,
       "status": "active",
       "lastUsed": {
-        "on": "2026-10-29",
-        "runId": "history-verification-2026-10-29",
-        "result": "Reviewed as a program directory (history-lead-038)."
+        "on": "2026-11-30",
+        "runId": "monday-discovery-2026-11-30",
+        "result": "Agency directory retrieved. Open-opportunity link timed out; Environmental Education and Great Lakes office pages followed. Other offices not exhaustively enumerated."
       }
     },
     {
@@ -362,9 +362,9 @@
       "cadenceDays": 7,
       "status": "active",
       "lastUsed": {
-        "on": "2026-11-22",
-        "runId": "dry-run-discovery-2026-11-22",
-        "result": "Directory retrieved in a browser: two open calls, both already in the catalog, closing 02/12/2026 and 04/12/2026."
+        "on": "2026-11-30",
+        "runId": "monday-discovery-2026-11-30",
+        "result": "Two open calls listed. Both exact programs already represented; current dates unchanged at their call pages."
       }
     },
     {
@@ -1085,9 +1085,9 @@
       "cadenceDays": 7,
       "status": "active",
       "lastUsed": {
-        "on": "2026-11-22",
-        "runId": "dry-run-discovery-2026-11-22",
-        "result": "Energy and climate category retrieved in a browser; three first-page leads noted, none imported."
+        "on": "2026-11-30",
+        "runId": "monday-discovery-2026-11-30",
+        "result": "First page read; all ten listed leads followed to owners. No aggregator terms imported."
       }
     },
     {

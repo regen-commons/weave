@@ -1,7 +1,7 @@
 {
   "version": 1,
   "dataset": "fund-ranking-v1",
-  "rankedAt": "2026-12-03T17:29:14.253Z",
+  "rankedAt": "2026-12-03T23:36:03.057Z",
   "depth": 5,
   "collation": "en-US",
   "paths": {
@@ -133,11 +133,11 @@
     "fr-06": {
       "name": "Circular Supply Chain Traceability Platform",
       "keyword": [
+        {"id":"local-nlnet::nlnet-codesupply-call2-2027","name":"NLnet Foundation: CodeSupply: second call, January 2027"},
         {"id":"local-github-secure-oss::github-secure-oss","name":"GitHub: Secure Open Source Fund"},
         {"id":"recu4Uz6BAlTZmsjv::2027-global-climate-challenge","name":"MIT Solve: 2027 Global Climate Challenge"},
         {"id":"local-arbitrum-foundation::arbifuel","name":"Arbitrum Foundation: ArbiFuel: gas sponsorship"},
-        {"id":"recMeowpS3NjVI8E9::azim-premji-ngo-grants","name":"Azim Premji Foundation: Grants to not-for-profit organisations"},
-        {"id":"local-cdfw::cdfw-golden-mussel-delta-2026","name":"California Department of Fish and Wildlife: Delta golden mussel decontamination and control sites, 2026"}
+        {"id":"recMeowpS3NjVI8E9::azim-premji-ngo-grants","name":"Azim Premji Foundation: Grants to not-for-profit organisations"}
       ],
       "funding": [
         {"id":"recPlQHG3eeKsKSKC::thematic-project-support-grants","name":"SAGE Fund (Strengthening Accountability...): Thematic project-support grants"},
@@ -405,17 +405,17 @@
       ],
       "funding": [
         {"id":"local-floss-fund::floss-fund","name":"FLOSS/fund: Open-source sustainability funding"},
+        {"id":"local-nlnet::nlnet-codesupply-call2-2027","name":"NLnet Foundation: CodeSupply: second call, January 2027"},
         {"id":"local-mozilla::mozilla-independent-fellow-2027","name":"Mozilla Foundation: Independent Fellowship 2027–28"},
         {"id":"local-nten::nten-pizzigati","name":"NTEN: Antonio Pizzigati Prize for Software in the Public Interest"},
-        {"id":"recmnSvf4hiLHHe5O::indigenous-led-partnerships","name":"Azimuth World Foundation: Indigenous-led partnerships"},
-        {"id":"rec3apPRRGP4Fqkvw::community-led-systemic-change-partnership-support","name":"Fondation Danielle Mitterrand: Community-led systemic-change partnership support"}
+        {"id":"recmnSvf4hiLHHe5O::indigenous-led-partnerships","name":"Azimuth World Foundation: Indigenous-led partnerships"}
       ],
       "mcp": [
         {"id":"local-floss-fund::floss-fund","name":"FLOSS/fund: Open-source sustainability funding"},
+        {"id":"local-nlnet::nlnet-codesupply-call2-2027","name":"NLnet Foundation: CodeSupply: second call, January 2027"},
         {"id":"local-mozilla::mozilla-independent-fellow-2027","name":"Mozilla Foundation: Independent Fellowship 2027–28"},
         {"id":"local-nten::nten-pizzigati","name":"NTEN: Antonio Pizzigati Prize for Software in the Public Interest"},
-        {"id":"recmnSvf4hiLHHe5O::indigenous-led-partnerships","name":"Azimuth World Foundation: Indigenous-led partnerships"},
-        {"id":"rec3apPRRGP4Fqkvw::community-led-systemic-change-partnership-support","name":"Fondation Danielle Mitterrand: Community-led systemic-change partnership support"}
+        {"id":"recmnSvf4hiLHHe5O::indigenous-led-partnerships","name":"Azimuth World Foundation: Indigenous-led partnerships"}
       ]
     },
     "fr-18": {
