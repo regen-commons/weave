@@ -1,0 +1,232 @@
+{
+  "runId": "targeted-discovery-2026-12-03",
+  "baseCommit": "6153dd5f6cdc225d0d82089e5ad60606fd91f02b",
+  "fundId": "recHkD4BDnZUV7FSg",
+  "addition": {
+    "sourceRecordId": "recHkD4BDnZUV7FSg",
+    "program": {
+      "id": "act-foundation-2027-scale-up-grants",
+      "name": "2027 Grant Cycle",
+      "instrument": "grant",
+      "focus": [
+        "Scaling proven interventions",
+        "Health",
+        "Environment",
+        "Entrepreneurship",
+        "Leadership"
+      ],
+      "beneficiaries": [
+        "Women, rural youth, children, people with disabilities and other underserved groups"
+      ],
+      "geography": {
+        "workCountries": [],
+        "applicantCountries": [],
+        "scope": "Applicant must be legally registered in Africa and deliver the intervention in Africa. Nigerian applicants register with the Corporate Affairs Commission. No separate country list is published.",
+        "exclusions": []
+      },
+      "applicants": {
+        "types": [
+          "Registered nonprofits, NGOs or community-based organizations",
+          "Eligible social enterprises"
+        ],
+        "fiscalSponsorship": "unknown",
+        "requirements": [
+          "At least 24 months of legal registration and operation.",
+          "A functioning board or trustees and management oversight, with at least three paid full- or part-time staff.",
+          "Directly implement a proven intervention with measurable results and a plan for scaling it in Africa.",
+          "Submit one English-language application per organization. Joint projects may apply together in one application."
+        ],
+        "exclusions": [
+          "Individuals",
+          "Nonprofits without a legal board or trustees",
+          "Organizations with substantiated grant mismanagement",
+          "Political parties and affiliates"
+        ]
+      },
+      "award": {
+        "currency": null,
+        "min": null,
+        "max": null,
+        "durationMonths": null,
+        "basis": "not_stated",
+        "note": "Scale-up grant for a six- to twelve-month intervention. The 2027 guidelines publish no award amount or currency. Matching funds are optional."
+      },
+      "application": {
+        "route": "open",
+        "opensOn": "2026-11-30",
+        "closesOn": "2026-12-18",
+        "deadlineInstant": "2026-12-18T22:59:00Z",
+        "url": "https://www.actrustfoundation.org/grant_application",
+        "note": "The call links to ACT Connect. Initial applications close December 18 at 11:59 p.m. WAT. Shortlisted applicants are invited to prepare a full proposal and budget."
+      },
+      "costs": {
+        "supported": [],
+        "excluded": []
+      },
+      "evidence": [
+        {
+          "url": "https://www.actrustfoundation.org/grant_application",
+          "fields": [
+            "name",
+            "instrument",
+            "focus",
+            "geography",
+            "applicants",
+            "award",
+            "application"
+          ],
+          "note": "Round guidelines and FAQ establish dates, registration, operating history, staffing, governance, direct implementation, duration and no match.",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://www.actrustfoundation.org/grants",
+          "fields": [
+            "name",
+            "instrument",
+            "focus",
+            "award",
+            "application"
+          ],
+          "note": "Official cycle explains the scale-up grant and shortlisting process.",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://actconnect.actrustfoundation.org/secure/subscriber/programmes/6b0449db6a0818b94dc7b8d4?programmeName=2027%20GRANT%20APPLICATION",
+          "fields": [
+            "application"
+          ],
+          "note": "Official Apply Now link resolved to ACT Connect's 2027 application page. Application flow requires an applicant account.",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "unknowns": [
+        "2027 award amount and currency are not published.",
+        "The guidelines do not address fiscal sponsorship or detailed allowable costs."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.actrustfoundation.org/grant_application",
+        "title": "ACT Foundation 2027 grant guidelines",
+        "checkedOn": "2026-12-03"
+      },
+      {
+        "url": "https://www.actrustfoundation.org/grants",
+        "title": "ACT Foundation grant cycle and selection process",
+        "checkedOn": "2026-12-03"
+      },
+      {
+        "url": "https://actconnect.actrustfoundation.org/secure/subscriber/programmes/6b0449db6a0818b94dc7b8d4?programmeName=2027%20GRANT%20APPLICATION",
+        "title": "ACT Connect 2027 grant application",
+        "checkedOn": "2026-12-03"
+      }
+    ],
+    "researchContext": {
+      "candidateId": "act-foundation-2027-scale-up-grants",
+      "deadline": "December 18, 2026 at 11:59 p.m. WAT",
+      "geography": "Registered and directly implementing in Africa"
+    }
+  },
+  "priorTopLevel": {
+    "additionalSources": [],
+    "program": "ACT Foundation 2026 grants",
+    "access": "closed",
+    "accessDetail": "Official page explicitly labels the 2026 application closed; deadline was 23:59 WAT.",
+    "amount": "No current per-award range or fixed duration verified.",
+    "timing": "Official page explicitly labels the 2026 application closed; deadline was 23:59 WAT.",
+    "deadlineDate": "2026-01-30",
+    "deadlineInstant": "2026-01-30T22:59:00Z",
+    "displayProgramId": "act-foundation-2026-grants"
+  },
+  "newFundIds": [
+    "local-marin-cultural-association",
+    "local-rele-arts-foundation"
+  ],
+  "intakeAdditions": [
+    {
+      "id": "discovery-2026-12-03-era-nigeria-equipment",
+      "runId": "targeted-discovery-2026-12-03",
+      "name": "Global Technology Grant: Nigeria",
+      "discoveryUrl": "https://www.era.ca/global-technology-grant/nigeria/",
+      "status": "non-cash-program",
+      "initialUnresolved": "Establish whether the technology grant provides cash or equipment.",
+      "attemptedOn": "2026-12-03",
+      "officialSources": [
+        "https://www.era.ca/global-technology-grant/nigeria/"
+      ],
+      "programs": [],
+      "findings": [
+        "Electronic Recycling Association describes donated digital equipment for eligible Nigeria-based registered charities, nonprofits and similar community-serving organizations."
+      ],
+      "unresolved": [
+        "Availability and delivery depend on the programme. No cash award is published."
+      ]
+    },
+    {
+      "id": "discovery-2026-12-03-reccawa-eec-nigeria",
+      "runId": "targeted-discovery-2026-12-03",
+      "name": "Energy Enterprise Coach: Nigeria",
+      "discoveryUrl": "https://www.eeas.europa.eu/node/469567_en?s=125",
+      "status": "non-cash-program",
+      "initialUnresolved": "Establish whether the clean cooking programme awards cash.",
+      "attemptedOn": "2026-12-03",
+      "officialSources": [
+        "https://www.eeas.europa.eu/node/469567_en?s=125",
+        "https://www.eeas.europa.eu/sites/default/files/2026/documents/ReCCAWA_EEC_Appel_a_candidatures.pdf"
+      ],
+      "programs": [],
+      "findings": [
+        "Nigeria-registered clean cooking businesses can apply for coaching and introductions to financiers by December 5, 2026."
+      ],
+      "unresolved": [
+        "Introductions and investment readiness do not establish a cash award."
+      ]
+    }
+  ],
+  "priorCatalogCounts": {
+    "funds": 699,
+    "programs": 732
+  },
+  "conditionAdditions": [
+    {
+      "fundId": "local-marin-cultural-association",
+      "programId": "arts-across-marin-2026",
+      "id": "arts-across-marin-2026-eligibility-1",
+      "category": "applicant_model",
+      "requirement": "Applicants are based in Marin County. Apply in the supervisorial district where activities will mainly occur and engage or benefit district residents.",
+      "sourceUrl": "https://www.marincultural.org/_files/ugd/edbc60_f2af44cb1157499c8be51b4b2b2c1144.pdf",
+      "checkedOn": "2026-12-03",
+      "kind": "prerequisite"
+    },
+    {
+      "fundId": "recHkD4BDnZUV7FSg",
+      "programId": "act-foundation-2027-scale-up-grants",
+      "id": "act-foundation-2027-scale-up-grants-eligibility-2",
+      "category": "applicant_model",
+      "requirement": "Applicant is legally registered in Africa and will directly implement the intervention in Africa.",
+      "sourceUrl": "https://www.actrustfoundation.org/grant_application",
+      "checkedOn": "2026-12-03",
+      "kind": "prerequisite"
+    },
+    {
+      "fundId": "recHkD4BDnZUV7FSg",
+      "programId": "act-foundation-2027-scale-up-grants",
+      "id": "act-foundation-2027-scale-up-grants-eligibility-3",
+      "category": "applicant_model",
+      "requirement": "At least 24 months of registration and operation, a functioning board or trustees, and at least three paid staff.",
+      "sourceUrl": "https://www.actrustfoundation.org/grant_application",
+      "checkedOn": "2026-12-03",
+      "kind": "prerequisite"
+    },
+    {
+      "fundId": "local-rele-arts-foundation",
+      "programId": "rele-r2-space-residency",
+      "id": "rele-r2-space-residency-eligibility-4",
+      "category": "applicant_model",
+      "requirement": "Applicants are professional arts practitioners from Africa or its diaspora and need a working knowledge of English for the Lagos residency.",
+      "sourceUrl": "https://www.releartsfoundation.org/r2-residency-program",
+      "checkedOn": "2026-12-03",
+      "kind": "prerequisite"
+    }
+  ]
+}

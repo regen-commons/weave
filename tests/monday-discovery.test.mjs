@@ -127,3 +127,29 @@ test('Monday coverage separates attempts, successful field checks and unapplied 
   assert.equal(run.proposedAdditions.length,4);
   assert.deepEqual(run.inspectedPrUrls,[9,3].map(n=>'https://github.com/regen-commons/weave/pull/'+n));
 });
+
+
+test('December 3 targeted discovery retains the ACT round and keeps verified program terms', () => {
+  const {funds}=read('dist/data/funders.json');
+  const programs=id=>funds.find(f=>f.id===id).enrichment.programs;
+  const [marin]=programs('local-marin-cultural-association');
+  assert.equal(marin.application.deadlineInstant,'2026-12-05T01:00:00Z');
+  assert.equal(marin.applicants.fiscalSponsorship,'accepted');
+  assert.equal(marin.award.min,10000);
+  const [prior,act]=programs('recHkD4BDnZUV7FSg');
+  assert.equal(prior.id,'act-foundation-2026-grants');
+  assert.equal(prior.application.route,'closed');
+  assert.equal(act.application.deadlineInstant,'2026-12-18T22:59:00Z');
+  assert.equal(act.award.max,null);
+  assert.equal(act.award.currency,null);
+  const [rele]=programs('local-rele-arts-foundation');
+  assert.equal(rele.application.route,'rolling');
+  assert.deepEqual(rele.geography.workCountries,['NG']);
+  assert.equal(rele.award.currency,null);
+  assert.match(rele.award.note,/monthly stipend/);
+  const {cells}=read('research/search-coverage.json');
+  for(const theme of ['community-energy-digital-inclusion','culture-community-education']) {
+    const cell=cells.find(row=>row.id===theme+'/NG');
+    assert.deepEqual(cell.forms,{financial:'2026-12-03',material:'2026-12-03'});
+  }
+});

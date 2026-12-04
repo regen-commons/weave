@@ -217,6 +217,26 @@
         "material": "2026-11-30"
       },
       "result": "English and Spanish financial/material queries and deadline sweeps completed. CASF held for complete round/cost review. Tech Toss and Human-I-T recorded as non-cash resources."
+    },
+    {
+      "id": "culture-community-education/NG",
+      "lastSearchedOn": "2026-12-03",
+      "runId": "targeted-discovery-2026-12-03",
+      "forms": {
+        "financial": "2026-12-03",
+        "material": "2026-12-03"
+      },
+      "result": "English financial and material searches. The R2 Space residency with stipend and workspace proposed; Prince Casper, Open Arts and Project Nexus rounds closed. Other leads held for incomplete terms."
+    },
+    {
+      "id": "community-energy-digital-inclusion/NG",
+      "lastSearchedOn": "2026-12-03",
+      "runId": "targeted-discovery-2026-12-03",
+      "forms": {
+        "financial": "2026-12-03",
+        "material": "2026-12-03"
+      },
+      "result": "English financial and material searches. ACT 2027 round proposed. ERA devices and the Energy Enterprise Coach recorded as non-cash. REA DARES follow-ups and 3MTT cohort financing held."
     }
   ]
 }
