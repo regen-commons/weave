@@ -2384,6 +2384,45 @@
       "unresolved": [
         "Current stock and prices; no cash grant or assured free supplies."
       ]
+    },
+    {
+      "id": "discovery-2026-12-03-era-nigeria-equipment",
+      "runId": "targeted-discovery-2026-12-03",
+      "name": "Global Technology Grant: Nigeria",
+      "discoveryUrl": "https://www.era.ca/global-technology-grant/nigeria/",
+      "status": "non-cash-program",
+      "initialUnresolved": "Establish whether the technology grant provides cash or equipment.",
+      "attemptedOn": "2026-12-03",
+      "officialSources": [
+        "https://www.era.ca/global-technology-grant/nigeria/"
+      ],
+      "programs": [],
+      "findings": [
+        "Electronic Recycling Association describes donated digital equipment for eligible Nigeria-based registered charities, nonprofits and similar community-serving organizations."
+      ],
+      "unresolved": [
+        "Availability and delivery depend on the programme. No cash award is published."
+      ]
+    },
+    {
+      "id": "discovery-2026-12-03-reccawa-eec-nigeria",
+      "runId": "targeted-discovery-2026-12-03",
+      "name": "Energy Enterprise Coach: Nigeria",
+      "discoveryUrl": "https://www.eeas.europa.eu/node/469567_en?s=125",
+      "status": "non-cash-program",
+      "initialUnresolved": "Establish whether the clean cooking programme awards cash.",
+      "attemptedOn": "2026-12-03",
+      "officialSources": [
+        "https://www.eeas.europa.eu/node/469567_en?s=125",
+        "https://www.eeas.europa.eu/sites/default/files/2026/documents/ReCCAWA_EEC_Appel_a_candidatures.pdf"
+      ],
+      "programs": [],
+      "findings": [
+        "Nigeria-registered clean cooking businesses can apply for coaching and introductions to financiers by December 5, 2026."
+      ],
+      "unresolved": [
+        "Introductions and investment readiness do not establish a cash award."
+      ]
     }
   ],
   "verificationSummary": {

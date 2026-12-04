@@ -19316,6 +19316,393 @@
           }
         ]
       }
+    },
+    {
+      "fund": {
+        "id": "local-marin-cultural-association",
+        "name": "Marin Cultural Association",
+        "displayName": "Marin Cultural Association",
+        "program": "",
+        "description": "Marin County nonprofit supporting local arts and culture, in partnership with Marin County's Department of Cultural Services.",
+        "descriptionBasis": "primary",
+        "sectors": [
+          "Community arts",
+          "Cultural education"
+        ],
+        "regions": [],
+        "approaches": [],
+        "grantBands": [],
+        "website": "https://www.marincultural.org/",
+        "evidenceUrl": "https://www.marincultural.org/arts-across-marin-grants",
+        "additionalSources": [],
+        "sourceUrl": "https://www.marincultural.org/arts-across-marin-grants",
+        "access": "unconfirmed",
+        "accessDetail": "",
+        "amount": "",
+        "timing": "",
+        "deadlineDate": null,
+        "deadlineInstant": null,
+        "verifiedOn": "2026-12-03",
+        "qualityFlags": [],
+        "fieldsFilled": 0,
+        "aliasNote": "",
+        "origin": {
+          "kind": "supplemental-research",
+          "batchId": "targeted-discovery-2026-12-03",
+          "candidateId": "marin-cultural-association",
+          "upstreamRecordId": null,
+          "aliases": "Marin Cultural Association"
+        }
+      },
+      "enrichment": {
+        "sourceRecordId": "local-marin-cultural-association",
+        "researchedOn": "2026-12-03",
+        "name": "Marin Cultural Association",
+        "summary": "Marin County nonprofit supporting local arts and culture, in partnership with Marin County's Department of Cultural Services.",
+        "themes": [
+          "Arts & Culture",
+          "Community Development"
+        ],
+        "regions": [
+          "North America"
+        ],
+        "programs": [
+          {
+            "id": "arts-across-marin-2026",
+            "name": "MCA Arts Across Marin Grants",
+            "instrument": "grant",
+            "focus": [
+              "Community arts and culture",
+              "Arts participation and access",
+              "Creative placemaking"
+            ],
+            "beneficiaries": [
+              "Residents of Marin County's five supervisorial districts"
+            ],
+            "geography": {
+              "workCountries": [
+                "US"
+              ],
+              "applicantCountries": [
+                "US"
+              ],
+              "scope": "Marin County, California. Apply in the one supervisorial district where the work primarily takes place and mainly benefits or engages residents.",
+              "exclusions": []
+            },
+            "applicants": {
+              "types": [
+                "Individual artists",
+                "Artist collectives",
+                "Nonprofit arts and cultural organizations",
+                "Fiscally sponsored organizations"
+              ],
+              "fiscalSponsorship": "accepted",
+              "requirements": [
+                "Applicants must be based in Marin County.",
+                "Apply in the district where the activity mainly takes place and serves residents.",
+                "The activity period is May 1, 2027 through April 30, 2028.",
+                "Nonprofits provide their current IRS 501(c)(3) determination letter. Sponsored organizations provide the sponsor's determination letter and a current agreement or letter confirming sponsorship. The sponsor can be based outside Marin County."
+              ],
+              "exclusions": [
+                "Projects outside Marin County",
+                "State and federal agencies"
+              ]
+            },
+            "award": {
+              "currency": "USD",
+              "min": 10000,
+              "max": 10000,
+              "durationMonths": 12,
+              "basis": "current_offer",
+              "note": "Five USD 10,000 grants, one in each Marin supervisorial district. Matching funds are optional."
+            },
+            "application": {
+              "route": "open",
+              "opensOn": "2026-09-21",
+              "closesOn": "2026-12-04",
+              "deadlineInstant": "2026-12-05T01:00:00Z",
+              "url": "https://form.jotform.com/Cultural_Marin/mca-arts-across-marin-grant",
+              "note": "Apply through the association's linked form by December 4 at 5 p.m. Pacific. The form requests a project budget totaling USD 10,000 in grant funds."
+            },
+            "costs": {
+              "supported": [
+                "Artist and personnel fees",
+                "Materials and supplies",
+                "Rentals, venue and production fees",
+                "Marketing and community outreach",
+                "Permits, insurance and approved fiscal sponsorship fees"
+              ],
+              "excluded": [
+                "Equipment purchases",
+                "Food or hospitality",
+                "Fundraising, lobbying or religious activities",
+                "Construction, capital improvements or debt repayment",
+                "Out-of-state travel",
+                "School or university operating costs",
+                "State or federal agency costs"
+              ]
+            },
+            "evidence": [
+              {
+                "url": "https://www.marincultural.org/arts-across-marin-grants",
+                "fields": [
+                  "name",
+                  "focus",
+                  "geography",
+                  "applicants",
+                  "award",
+                  "application",
+                  "costs"
+                ],
+                "note": "Official call, calendar, eligibility and fiscal sponsorship FAQ.",
+                "checkedOn": "2026-12-03"
+              },
+              {
+                "url": "https://www.marincultural.org/_files/ugd/edbc60_f2af44cb1157499c8be51b4b2b2c1144.pdf",
+                "fields": [
+                  "focus",
+                  "geography",
+                  "applicants",
+                  "award",
+                  "application",
+                  "costs"
+                ],
+                "note": "Binding guidelines specify Marin-based applicants, district benefit, award, cutoff, activity period and ineligible costs.",
+                "checkedOn": "2026-12-03"
+              },
+              {
+                "url": "https://form.jotform.com/Cultural_Marin/mca-arts-across-marin-grant",
+                "fields": [
+                  "geography",
+                  "applicants",
+                  "award",
+                  "application",
+                  "costs"
+                ],
+                "note": "Official form confirms a one-district application, sponsor documentation, award budget and no matching requirement.",
+                "checkedOn": "2026-12-03"
+              }
+            ],
+            "unknowns": [
+              "The guidelines do not state an application fee."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.marincultural.org/arts-across-marin-grants",
+            "title": "Marin Cultural Association Arts Across Marin Grants",
+            "checkedOn": "2026-12-03"
+          },
+          {
+            "url": "https://www.marincultural.org/_files/ugd/edbc60_f2af44cb1157499c8be51b4b2b2c1144.pdf",
+            "title": "Arts Across Marin binding guidelines",
+            "checkedOn": "2026-12-03"
+          },
+          {
+            "url": "https://form.jotform.com/Cultural_Marin/mca-arts-across-marin-grant",
+            "title": "Arts Across Marin official application",
+            "checkedOn": "2026-12-03"
+          },
+          {
+            "url": "https://www.marincultural.org/",
+            "title": "Marin Cultural Association",
+            "checkedOn": "2026-12-03"
+          }
+        ],
+        "researchNotes": "Verified on owner pages during targeted discovery.",
+        "reviewStatus": "program_reviewed",
+        "focus": [
+          "Community arts and culture",
+          "Arts participation and access",
+          "Creative placemaking"
+        ],
+        "evidence": [
+          {
+            "url": "https://www.marincultural.org/",
+            "fields": [
+              "name",
+              "summary",
+              "focus"
+            ],
+            "note": "Official funder or program-owner site.",
+            "checkedOn": "2026-12-03"
+          }
+        ]
+      }
+    },
+    {
+      "fund": {
+        "id": "local-rele-arts-foundation",
+        "name": "Rele Arts Foundation",
+        "displayName": "Rele Arts Foundation",
+        "program": "",
+        "description": "Lagos nonprofit supporting contemporary African art, creative practice and research through residencies and other programmes.",
+        "descriptionBasis": "primary",
+        "sectors": [
+          "Visual arts",
+          "Arts & culture"
+        ],
+        "regions": [],
+        "approaches": [],
+        "grantBands": [],
+        "website": "https://www.releartsfoundation.org/",
+        "evidenceUrl": "https://www.releartsfoundation.org/r2-residency-program",
+        "additionalSources": [],
+        "sourceUrl": "https://www.releartsfoundation.org/r2-residency-program",
+        "access": "unconfirmed",
+        "accessDetail": "",
+        "amount": "",
+        "timing": "",
+        "deadlineDate": null,
+        "deadlineInstant": null,
+        "verifiedOn": "2026-12-03",
+        "qualityFlags": [],
+        "fieldsFilled": 0,
+        "aliasNote": "",
+        "origin": {
+          "kind": "supplemental-research",
+          "batchId": "targeted-discovery-2026-12-03",
+          "candidateId": "rele-arts-foundation",
+          "upstreamRecordId": null,
+          "aliases": "Rele Arts Foundation"
+        }
+      },
+      "enrichment": {
+        "sourceRecordId": "local-rele-arts-foundation",
+        "researchedOn": "2026-12-03",
+        "name": "Rele Arts Foundation",
+        "summary": "Lagos nonprofit supporting contemporary African art, creative practice and research through residencies and other programmes.",
+        "themes": [
+          "Arts & Culture"
+        ],
+        "regions": [
+          "Africa"
+        ],
+        "programs": [
+          {
+            "id": "rele-r2-space-residency",
+            "name": "The R2 Space",
+            "instrument": "fellowship",
+            "focus": [
+              "Contemporary visual arts",
+              "Creative practice and research",
+              "Artist residencies"
+            ],
+            "beneficiaries": [
+              "African and diaspora artists and arts practitioners"
+            ],
+            "geography": {
+              "workCountries": [
+                "NG"
+              ],
+              "applicantCountries": [],
+              "scope": "The residency takes place in Lagos, Nigeria. The foundation invites professional artists from Africa and its diaspora and does not list residence-country restrictions.",
+              "exclusions": []
+            },
+            "applicants": {
+              "types": [
+                "Professional artists",
+                "Curators",
+                "Art writers",
+                "Researchers"
+              ],
+              "fiscalSponsorship": "unknown",
+              "requirements": [
+                "The call is aimed at mid-career African and diaspora practitioners aged 35 and older.",
+                "Working knowledge of English.",
+                "Provide a project proposal, recent work documentation and a CV."
+              ],
+              "exclusions": []
+            },
+            "award": {
+              "currency": null,
+              "min": null,
+              "max": null,
+              "durationMonths": null,
+              "basis": "current_offer",
+              "note": "The foundation lists a $500 monthly stipend without specifying the currency code. One- to three-month residency with space and an option to present work."
+            },
+            "application": {
+              "route": "rolling",
+              "opensOn": null,
+              "closesOn": null,
+              "deadlineInstant": null,
+              "url": "https://www.releartsfoundation.org/r2-residency-program",
+              "note": "The foundation accepts applications from January through December every year. Follow its application email instructions. Residency dates depend on availability."
+            },
+            "costs": {
+              "supported": [
+                "Residency space",
+                "Monthly stipend",
+                "Optional gallery presentation"
+              ],
+              "excluded": []
+            },
+            "evidence": [
+              {
+                "url": "https://www.releartsfoundation.org/r2-residency-program",
+                "fields": [
+                  "name",
+                  "instrument",
+                  "focus",
+                  "geography",
+                  "applicants",
+                  "award",
+                  "application",
+                  "costs"
+                ],
+                "note": "Owner's application procedure, year-round intake, stipend and workspace terms.",
+                "checkedOn": "2026-12-03"
+              },
+              {
+                "url": "https://www.releartsfoundation.org/",
+                "fields": [
+                  "name",
+                  "geography"
+                ],
+                "note": "Foundation identifies its arts mission and Lagos location and links to the active residency programme.",
+                "checkedOn": "2026-12-03"
+              }
+            ],
+            "unknowns": [
+              "Currency code of the advertised $500 stipend is not specified.",
+              "Travel funding, accommodation, fees and fiscal sponsorship terms are not stated."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.releartsfoundation.org/r2-residency-program",
+            "title": "Rele Arts Foundation The R2 Space residency",
+            "checkedOn": "2026-12-03"
+          },
+          {
+            "url": "https://www.releartsfoundation.org/",
+            "title": "Rele Arts Foundation programmes and location",
+            "checkedOn": "2026-12-03"
+          }
+        ],
+        "researchNotes": "Verified on owner pages during targeted discovery.",
+        "reviewStatus": "program_reviewed",
+        "focus": [
+          "Contemporary visual arts",
+          "Creative practice and research",
+          "Artist residencies"
+        ],
+        "evidence": [
+          {
+            "url": "https://www.releartsfoundation.org/",
+            "fields": [
+              "name",
+              "summary",
+              "focus"
+            ],
+            "note": "Official funder or program-owner site.",
+            "checkedOn": "2026-12-03"
+          }
+        ]
+      }
     }
   ],
   "programAdditions": [
@@ -19844,6 +20231,131 @@
           "applicantScope": "Community associations or informal groups using a nonprofit partner; CNPJ and institutional bank account required.",
           "countryArraysAreExhaustive": false
         }
+      }
+    },
+    {
+      "sourceRecordId": "recHkD4BDnZUV7FSg",
+      "program": {
+        "id": "act-foundation-2027-scale-up-grants",
+        "name": "2027 Grant Cycle",
+        "instrument": "grant",
+        "focus": [
+          "Scaling proven interventions",
+          "Health",
+          "Environment",
+          "Entrepreneurship",
+          "Leadership"
+        ],
+        "beneficiaries": [
+          "Women, rural youth, children, people with disabilities and other underserved groups"
+        ],
+        "geography": {
+          "workCountries": [],
+          "applicantCountries": [],
+          "scope": "Applicant must be legally registered in Africa and deliver the intervention in Africa. Nigerian applicants register with the Corporate Affairs Commission. No separate country list is published.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [
+            "Registered nonprofits, NGOs or community-based organizations",
+            "Eligible social enterprises"
+          ],
+          "fiscalSponsorship": "unknown",
+          "requirements": [
+            "At least 24 months of legal registration and operation.",
+            "A functioning board or trustees and management oversight, with at least three paid full- or part-time staff.",
+            "Directly implement a proven intervention with measurable results and a plan for scaling it in Africa.",
+            "Submit one English-language application per organization. Joint projects may apply together in one application."
+          ],
+          "exclusions": [
+            "Individuals",
+            "Nonprofits without a legal board or trustees",
+            "Organizations with substantiated grant mismanagement",
+            "Political parties and affiliates"
+          ]
+        },
+        "award": {
+          "currency": null,
+          "min": null,
+          "max": null,
+          "durationMonths": null,
+          "basis": "not_stated",
+          "note": "Scale-up grant for a six- to twelve-month intervention. The 2027 guidelines publish no award amount or currency. Matching funds are optional."
+        },
+        "application": {
+          "route": "open",
+          "opensOn": "2026-11-30",
+          "closesOn": "2026-12-18",
+          "deadlineInstant": "2026-12-18T22:59:00Z",
+          "url": "https://www.actrustfoundation.org/grant_application",
+          "note": "The call links to ACT Connect. Initial applications close December 18 at 11:59 p.m. WAT. Shortlisted applicants are invited to prepare a full proposal and budget."
+        },
+        "costs": {
+          "supported": [],
+          "excluded": []
+        },
+        "evidence": [
+          {
+            "url": "https://www.actrustfoundation.org/grant_application",
+            "fields": [
+              "name",
+              "instrument",
+              "focus",
+              "geography",
+              "applicants",
+              "award",
+              "application"
+            ],
+            "note": "Round guidelines and FAQ establish dates, registration, operating history, staffing, governance, direct implementation, duration and no match.",
+            "checkedOn": "2026-12-03"
+          },
+          {
+            "url": "https://www.actrustfoundation.org/grants",
+            "fields": [
+              "name",
+              "instrument",
+              "focus",
+              "award",
+              "application"
+            ],
+            "note": "Official cycle explains the scale-up grant and shortlisting process.",
+            "checkedOn": "2026-12-03"
+          },
+          {
+            "url": "https://actconnect.actrustfoundation.org/secure/subscriber/programmes/6b0449db6a0818b94dc7b8d4?programmeName=2027%20GRANT%20APPLICATION",
+            "fields": [
+              "application"
+            ],
+            "note": "Official Apply Now link resolved to ACT Connect's 2027 application page. Application flow requires an applicant account.",
+            "checkedOn": "2026-12-03"
+          }
+        ],
+        "unknowns": [
+          "2027 award amount and currency are not published.",
+          "The guidelines do not address fiscal sponsorship or detailed allowable costs."
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.actrustfoundation.org/grant_application",
+          "title": "ACT Foundation 2027 grant guidelines",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://www.actrustfoundation.org/grants",
+          "title": "ACT Foundation grant cycle and selection process",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://actconnect.actrustfoundation.org/secure/subscriber/programmes/6b0449db6a0818b94dc7b8d4?programmeName=2027%20GRANT%20APPLICATION",
+          "title": "ACT Connect 2027 grant application",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "researchContext": {
+        "candidateId": "act-foundation-2027-scale-up-grants",
+        "deadline": "December 18, 2026 at 11:59 p.m. WAT",
+        "geography": "Registered and directly implementing in Africa"
       }
     }
   ]
