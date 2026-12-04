@@ -1,0 +1,865 @@
+{
+  "version": 1,
+  "id": "2026-12-03-freshness-001",
+  "fundId": "recgRsCtVcoJ3Of7h",
+  "programId": "charity-pot-english-language2026-guidelines",
+  "expectedFundSha256": "be37fa5b23c8afcaeaf492bbba94349fdabd6e6a15f5c48cc1ac7ab9fb2520d2",
+  "reviewedOn": "2026-12-03",
+  "reason": "UK/Irish guidelines explicitly accept applications at any time without cutoffs; linked Jotform application is live. Only this regional route is confirmed.",
+  "afterProgram": {
+    "id": "charity-pot-english-language2026-guidelines",
+    "name": "Charity Pot: English-language 2026 guidelines",
+    "instrument": "grant",
+    "focus": [
+      "Human rights",
+      "Environment",
+      "Animal protection"
+    ],
+    "beneficiaries": [],
+    "geography": {
+      "workCountries": [],
+      "applicantCountries": [],
+      "scope": "Specific country eligibility not established.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [
+        "Nonprofit organisation",
+        "Informal group"
+      ],
+      "fiscalSponsorship": "unknown",
+      "requirements": [
+        "Annual income below GBP 350,000; entirely or predominantly volunteer-run.",
+        "Overseas projects led and directed by local people."
+      ],
+      "exclusions": [
+        "Individuals",
+        "Religious organisations",
+        "Military organisations"
+      ]
+    },
+    "award": {
+      "currency": "GBP",
+      "min": 100,
+      "max": 10000,
+      "durationMonths": null,
+      "basis": "current_offer",
+      "note": "English-language guideline range; separate national teams can have different limits."
+    },
+    "application": {
+      "route": "rolling",
+      "url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+      "opensOn": "2026-11-01",
+      "closesOn": null,
+      "deadlineInstant": null,
+      "note": "UK/Irish guidelines explicitly accept applications at any time without cutoffs; linked Jotform application is live. Only this regional route is confirmed. Allow at least three months before funds are needed."
+    },
+    "costs": {
+      "supported": [
+        "Campaign project costs",
+        "Occasional justified core costs"
+      ],
+      "excluded": [
+        "Flights",
+        "Carbon trading or offsets",
+        "Student expeditions",
+        "Schools or councils",
+        "Fundraising or sponsorship"
+      ]
+    },
+    "evidence": [
+      {
+        "fields": [
+          "programs.0.name",
+          "programs.0.applicants",
+          "programs.0.award",
+          "programs.0.application",
+          "programs.0.costs"
+        ],
+        "url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+        "note": "English-language guidelines state group eligibility, GBP range, future link activation and cost restrictions.",
+        "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+        "checkedOn": "2026-12-03",
+        "fields": [
+          "application",
+          "unknowns"
+        ],
+        "note": "UK/Irish guidelines explicitly accept applications at any time without cutoffs; linked Jotform application is live. Only this regional route is confirmed."
+      },
+      {
+        "url": "https://form.jotform.com/LushCharityPot/charity-pot-grant-application",
+        "checkedOn": "2026-12-03",
+        "fields": [
+          "application",
+          "unknowns"
+        ],
+        "note": "UK/Irish guidelines explicitly accept applications at any time without cutoffs; linked Jotform application is live. Only this regional route is confirmed."
+      }
+    ],
+    "unknowns": [
+      "Fiscal sponsorship unless explicitly described",
+      "Unstated award terms and cost restrictions require confirmation"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+      "title": "Charity Pot: English-language 2026 guidelines: freshness review",
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "url": "https://form.jotform.com/LushCharityPot/charity-pot-grant-application",
+      "title": "Charity Pot: English-language 2026 guidelines: freshness review",
+      "checkedOn": "2026-12-03"
+    }
+  ],
+  "beforeProgram": {
+    "id": "charity-pot-english-language2026-guidelines",
+    "name": "Charity Pot: English-language 2026 guidelines",
+    "instrument": "grant",
+    "focus": [
+      "Human rights",
+      "Environment",
+      "Animal protection"
+    ],
+    "beneficiaries": [],
+    "geography": {
+      "workCountries": [],
+      "applicantCountries": [],
+      "scope": "Specific country eligibility not established.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [
+        "Nonprofit organisation",
+        "Informal group"
+      ],
+      "fiscalSponsorship": "unknown",
+      "requirements": [
+        "Annual income below GBP 350,000; entirely or predominantly volunteer-run.",
+        "Overseas projects led and directed by local people."
+      ],
+      "exclusions": [
+        "Individuals",
+        "Religious organisations",
+        "Military organisations"
+      ]
+    },
+    "award": {
+      "currency": "GBP",
+      "min": 100,
+      "max": 10000,
+      "durationMonths": null,
+      "basis": "current_offer",
+      "note": "English-language guideline range; separate national teams can have different limits."
+    },
+    "application": {
+      "route": "future",
+      "url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+      "opensOn": "2026-11-01",
+      "closesOn": null,
+      "deadlineInstant": null,
+      "note": "Guidelines announce application links live 1 November 2026; rolling thereafter, allow at least three months. Other national pages retain closed notices."
+    },
+    "costs": {
+      "supported": [
+        "Campaign project costs",
+        "Occasional justified core costs"
+      ],
+      "excluded": [
+        "Flights",
+        "Carbon trading or offsets",
+        "Student expeditions",
+        "Schools or councils",
+        "Fundraising or sponsorship"
+      ]
+    },
+    "evidence": [
+      {
+        "fields": [
+          "programs.0.name",
+          "programs.0.applicants",
+          "programs.0.award",
+          "programs.0.application",
+          "programs.0.costs"
+        ],
+        "url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+        "note": "English-language guidelines state group eligibility, GBP range, future link activation and cost restrictions.",
+        "checkedOn": "2026-10-15"
+      }
+    ],
+    "unknowns": [
+      "Fiscal sponsorship unless explicitly described",
+      "Unstated award terms and cost restrictions require confirmation"
+    ]
+  },
+  "priorFundRecord": {
+    "id": "recgRsCtVcoJ3Of7h",
+    "name": "Lush Charity Pot (Lush Cosmetics’ Charity Pot Program)",
+    "displayName": "Lush Charity Pot (Lush Cosmetics’ Charity Pot Program)",
+    "program": "Charity Pot: English-language 2026 guidelines",
+    "description": "Lush’s Charity Pot supports small grassroots groups campaigning for human rights, environmental protection and animal protection.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Climate & environment",
+      "Gender & racial equity",
+      "Peace & safety",
+      "Education & childhood development",
+      "Human rights"
+    ],
+    "regions": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "North America",
+      "Latin America & Caribbean",
+      "Oceania"
+    ],
+    "approaches": [
+      "Movements",
+      "Grassroots organizing",
+      "Systems change",
+      "Regeneration",
+      "Inclusion",
+      "Justice",
+      "Rights",
+      "Equity"
+    ],
+    "grantBands": [
+      "Small"
+    ],
+    "website": "https://www.lush.com",
+    "evidenceUrl": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+    "additionalSources": [
+      "https://www.lush.com/de/de/a/charity-pot-funding-guidelines"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "future",
+    "accessDetail": "Guidelines announce application links live 1 November 2026; rolling thereafter, allow at least three months. Other national pages retain closed notices.",
+    "amount": "English-language guideline range; separate national teams can have different limits.",
+    "timing": "Guidelines announce application links live 1 November 2026; rolling thereafter, allow at least three months. Other national pages retain closed notices.",
+    "deadlineDate": null,
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [],
+    "fieldsFilled": 10,
+    "aliasNote": "G4: Possible alias; Lush Charities (Charity Pot) / Lush Charity Pot (Lush Cosmetics’ Charity Pot Program)",
+    "enrichment": {
+      "sourceRecordId": "recgRsCtVcoJ3Of7h",
+      "researchedOn": "2026-10-15",
+      "name": "Lush Charity Pot (Lush Cosmetics’ Charity Pot Program)",
+      "summary": "Lush’s Charity Pot supports small grassroots groups campaigning for human rights, environmental protection and animal protection.",
+      "themes": [
+        "Human rights",
+        "Environment",
+        "Animal protection"
+      ],
+      "regions": [
+        "Africa",
+        "Asia",
+        "Europe",
+        "North America",
+        "Latin America & Caribbean",
+        "Oceania"
+      ],
+      "focus": [
+        "Human rights",
+        "Environment",
+        "Animal protection"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "charity-pot-english-language2026-guidelines",
+          "name": "Charity Pot: English-language 2026 guidelines",
+          "instrument": "grant",
+          "focus": [
+            "Human rights",
+            "Environment",
+            "Animal protection"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Specific country eligibility not established.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Nonprofit organisation",
+              "Informal group"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Annual income below GBP 350,000; entirely or predominantly volunteer-run.",
+              "Overseas projects led and directed by local people."
+            ],
+            "exclusions": [
+              "Individuals",
+              "Religious organisations",
+              "Military organisations"
+            ]
+          },
+          "award": {
+            "currency": "GBP",
+            "min": 100,
+            "max": 10000,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "English-language guideline range; separate national teams can have different limits."
+          },
+          "application": {
+            "route": "future",
+            "url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+            "opensOn": "2026-11-01",
+            "closesOn": null,
+            "deadlineInstant": null,
+            "note": "Guidelines announce application links live 1 November 2026; rolling thereafter, allow at least three months. Other national pages retain closed notices."
+          },
+          "costs": {
+            "supported": [
+              "Campaign project costs",
+              "Occasional justified core costs"
+            ],
+            "excluded": [
+              "Flights",
+              "Carbon trading or offsets",
+              "Student expeditions",
+              "Schools or councils",
+              "Fundraising or sponsorship"
+            ]
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.name",
+                "programs.0.applicants",
+                "programs.0.award",
+                "programs.0.application",
+                "programs.0.costs"
+              ],
+              "url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+              "note": "English-language guidelines state group eligibility, GBP range, future link activation and cost restrictions.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "Fiscal sponsorship unless explicitly described",
+            "Unstated award terms and cost restrictions require confirmation"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+          "title": "Charity Pot Funding Guidelines — Lush",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.lush.com/de/de/a/charity-pot-funding-guidelines",
+          "title": "Charity Pot Germany — Guidelines",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "Current English-language page reviewed after homepage denial. German page says closed and EUR 5,000 maximum; Canada describes prior 2024 sunset. These regional/date differences are not merged into a global offer.",
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+          "note": "Official source describes the mission and activities summarised here.",
+          "checkedOn": "2026-10-15"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "charity-pot-english-language2026-guidelines"
+  },
+  "retainedSources": [
+    {
+      "url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+      "title": "Charity Pot Funding Guidelines — Lush",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://www.lush.com/de/de/a/charity-pot-funding-guidelines",
+      "title": "Charity Pot Germany — Guidelines",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+      "title": "Charity Pot: English-language 2026 guidelines: freshness review",
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "url": "https://form.jotform.com/LushCharityPot/charity-pot-grant-application",
+      "title": "Charity Pot: English-language 2026 guidelines: freshness review",
+      "checkedOn": "2026-12-03"
+    }
+  ],
+  "changedFields": [
+    "application",
+    "evidence"
+  ],
+  "changedPaths": [
+    "application.note",
+    "application.route"
+  ],
+  "edits": [
+    {
+      "path": "research/expanded-0.json",
+      "keys": [
+        108,
+        "programs",
+        0
+      ],
+      "before": {
+        "id": "charity-pot-english-language2026-guidelines",
+        "name": "Charity Pot: English-language 2026 guidelines",
+        "instrument": "grant",
+        "focus": [
+          "Human rights",
+          "Environment",
+          "Animal protection"
+        ],
+        "beneficiaries": [],
+        "geography": {
+          "workCountries": [],
+          "applicantCountries": [],
+          "scope": "Specific country eligibility not established.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [
+            "Nonprofit organisation",
+            "Informal group"
+          ],
+          "fiscalSponsorship": "unknown",
+          "requirements": [
+            "Annual income below GBP 350,000; entirely or predominantly volunteer-run.",
+            "Overseas projects led and directed by local people."
+          ],
+          "exclusions": [
+            "Individuals",
+            "Religious organisations",
+            "Military organisations"
+          ]
+        },
+        "award": {
+          "currency": "GBP",
+          "min": 100,
+          "max": 10000,
+          "durationMonths": null,
+          "basis": "current_offer",
+          "note": "English-language guideline range; separate national teams can have different limits."
+        },
+        "application": {
+          "route": "future",
+          "url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+          "opensOn": "2026-11-01",
+          "closesOn": null,
+          "deadlineInstant": null,
+          "note": "Guidelines announce application links live 1 November 2026; rolling thereafter, allow at least three months. Other national pages retain closed notices."
+        },
+        "costs": {
+          "supported": [
+            "Campaign project costs",
+            "Occasional justified core costs"
+          ],
+          "excluded": [
+            "Flights",
+            "Carbon trading or offsets",
+            "Student expeditions",
+            "Schools or councils",
+            "Fundraising or sponsorship"
+          ]
+        },
+        "evidence": [
+          {
+            "fields": [
+              "programs.0.name",
+              "programs.0.applicants",
+              "programs.0.award",
+              "programs.0.application",
+              "programs.0.costs"
+            ],
+            "url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+            "note": "English-language guidelines state group eligibility, GBP range, future link activation and cost restrictions.",
+            "checkedOn": "2026-10-15"
+          }
+        ],
+        "unknowns": [
+          "Fiscal sponsorship unless explicitly described",
+          "Unstated award terms and cost restrictions require confirmation"
+        ]
+      },
+      "after": {
+        "id": "charity-pot-english-language2026-guidelines",
+        "name": "Charity Pot: English-language 2026 guidelines",
+        "instrument": "grant",
+        "focus": [
+          "Human rights",
+          "Environment",
+          "Animal protection"
+        ],
+        "beneficiaries": [],
+        "geography": {
+          "workCountries": [],
+          "applicantCountries": [],
+          "scope": "Specific country eligibility not established.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [
+            "Nonprofit organisation",
+            "Informal group"
+          ],
+          "fiscalSponsorship": "unknown",
+          "requirements": [
+            "Annual income below GBP 350,000; entirely or predominantly volunteer-run.",
+            "Overseas projects led and directed by local people."
+          ],
+          "exclusions": [
+            "Individuals",
+            "Religious organisations",
+            "Military organisations"
+          ]
+        },
+        "award": {
+          "currency": "GBP",
+          "min": 100,
+          "max": 10000,
+          "durationMonths": null,
+          "basis": "current_offer",
+          "note": "English-language guideline range; separate national teams can have different limits."
+        },
+        "application": {
+          "route": "rolling",
+          "url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+          "opensOn": "2026-11-01",
+          "closesOn": null,
+          "deadlineInstant": null,
+          "note": "UK/Irish guidelines explicitly accept applications at any time without cutoffs; linked Jotform application is live. Only this regional route is confirmed. Allow at least three months before funds are needed."
+        },
+        "costs": {
+          "supported": [
+            "Campaign project costs",
+            "Occasional justified core costs"
+          ],
+          "excluded": [
+            "Flights",
+            "Carbon trading or offsets",
+            "Student expeditions",
+            "Schools or councils",
+            "Fundraising or sponsorship"
+          ]
+        },
+        "evidence": [
+          {
+            "fields": [
+              "programs.0.name",
+              "programs.0.applicants",
+              "programs.0.award",
+              "programs.0.application",
+              "programs.0.costs"
+            ],
+            "url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+            "note": "English-language guidelines state group eligibility, GBP range, future link activation and cost restrictions.",
+            "checkedOn": "2026-10-15"
+          },
+          {
+            "url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+            "checkedOn": "2026-12-03",
+            "fields": [
+              "application",
+              "unknowns"
+            ],
+            "note": "UK/Irish guidelines explicitly accept applications at any time without cutoffs; linked Jotform application is live. Only this regional route is confirmed."
+          },
+          {
+            "url": "https://form.jotform.com/LushCharityPot/charity-pot-grant-application",
+            "checkedOn": "2026-12-03",
+            "fields": [
+              "application",
+              "unknowns"
+            ],
+            "note": "UK/Irish guidelines explicitly accept applications at any time without cutoffs; linked Jotform application is live. Only this regional route is confirmed."
+          }
+        ],
+        "unknowns": [
+          "Fiscal sponsorship unless explicitly described",
+          "Unstated award terms and cost restrictions require confirmation"
+        ]
+      }
+    },
+    {
+      "path": "research/expanded-0.json",
+      "keys": [
+        108,
+        "sources"
+      ],
+      "before": [
+        {
+          "url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+          "title": "Charity Pot Funding Guidelines — Lush",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.lush.com/de/de/a/charity-pot-funding-guidelines",
+          "title": "Charity Pot Germany — Guidelines",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "after": [
+        {
+          "url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+          "title": "Charity Pot Funding Guidelines — Lush",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.lush.com/de/de/a/charity-pot-funding-guidelines",
+          "title": "Charity Pot Germany — Guidelines",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+          "title": "Charity Pot: English-language 2026 guidelines: freshness review",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://form.jotform.com/LushCharityPot/charity-pot-grant-application",
+          "title": "Charity Pot: English-language 2026 guidelines: freshness review",
+          "checkedOn": "2026-12-03"
+        }
+      ]
+    }
+  ],
+  "beforeFileSha256": {
+    "research/expanded-0.json": "5142815b4cd26ee2f7378a5ec13c8e267280da7dae730927d8cb00b364af58ad"
+  },
+  "resultFundRecord": {
+    "id": "recgRsCtVcoJ3Of7h",
+    "name": "Lush Charity Pot (Lush Cosmetics’ Charity Pot Program)",
+    "displayName": "Lush Charity Pot (Lush Cosmetics’ Charity Pot Program)",
+    "program": "Charity Pot: English-language 2026 guidelines",
+    "description": "Lush’s Charity Pot supports small grassroots groups campaigning for human rights, environmental protection and animal protection.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Climate & environment",
+      "Gender & racial equity",
+      "Peace & safety",
+      "Education & childhood development",
+      "Human rights"
+    ],
+    "regions": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "North America",
+      "Latin America & Caribbean",
+      "Oceania"
+    ],
+    "approaches": [
+      "Movements",
+      "Grassroots organizing",
+      "Systems change",
+      "Regeneration",
+      "Inclusion",
+      "Justice",
+      "Rights",
+      "Equity"
+    ],
+    "grantBands": [
+      "Small"
+    ],
+    "website": "https://www.lush.com",
+    "evidenceUrl": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+    "additionalSources": [
+      "https://www.lush.com/de/de/a/charity-pot-funding-guidelines",
+      "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+      "https://form.jotform.com/LushCharityPot/charity-pot-grant-application"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "rolling",
+    "accessDetail": "UK/Irish guidelines explicitly accept applications at any time without cutoffs; linked Jotform application is live. Only this regional route is confirmed. Allow at least three months before funds are needed.",
+    "amount": "English-language guideline range; separate national teams can have different limits.",
+    "timing": "UK/Irish guidelines explicitly accept applications at any time without cutoffs; linked Jotform application is live. Only this regional route is confirmed. Allow at least three months before funds are needed.",
+    "deadlineDate": null,
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [],
+    "fieldsFilled": 10,
+    "aliasNote": "G4: Possible alias; Lush Charities (Charity Pot) / Lush Charity Pot (Lush Cosmetics’ Charity Pot Program)",
+    "enrichment": {
+      "sourceRecordId": "recgRsCtVcoJ3Of7h",
+      "researchedOn": "2026-10-15",
+      "name": "Lush Charity Pot (Lush Cosmetics’ Charity Pot Program)",
+      "summary": "Lush’s Charity Pot supports small grassroots groups campaigning for human rights, environmental protection and animal protection.",
+      "themes": [
+        "Human rights",
+        "Environment",
+        "Animal protection"
+      ],
+      "regions": [
+        "Africa",
+        "Asia",
+        "Europe",
+        "North America",
+        "Latin America & Caribbean",
+        "Oceania"
+      ],
+      "focus": [
+        "Human rights",
+        "Environment",
+        "Animal protection"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "charity-pot-english-language2026-guidelines",
+          "name": "Charity Pot: English-language 2026 guidelines",
+          "instrument": "grant",
+          "focus": [
+            "Human rights",
+            "Environment",
+            "Animal protection"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Specific country eligibility not established.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Nonprofit organisation",
+              "Informal group"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Annual income below GBP 350,000; entirely or predominantly volunteer-run.",
+              "Overseas projects led and directed by local people."
+            ],
+            "exclusions": [
+              "Individuals",
+              "Religious organisations",
+              "Military organisations"
+            ]
+          },
+          "award": {
+            "currency": "GBP",
+            "min": 100,
+            "max": 10000,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "English-language guideline range; separate national teams can have different limits."
+          },
+          "application": {
+            "route": "rolling",
+            "url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+            "opensOn": "2026-11-01",
+            "closesOn": null,
+            "deadlineInstant": null,
+            "note": "UK/Irish guidelines explicitly accept applications at any time without cutoffs; linked Jotform application is live. Only this regional route is confirmed. Allow at least three months before funds are needed."
+          },
+          "costs": {
+            "supported": [
+              "Campaign project costs",
+              "Occasional justified core costs"
+            ],
+            "excluded": [
+              "Flights",
+              "Carbon trading or offsets",
+              "Student expeditions",
+              "Schools or councils",
+              "Fundraising or sponsorship"
+            ]
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.name",
+                "programs.0.applicants",
+                "programs.0.award",
+                "programs.0.application",
+                "programs.0.costs"
+              ],
+              "url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+              "note": "English-language guidelines state group eligibility, GBP range, future link activation and cost restrictions.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+              "checkedOn": "2026-12-03",
+              "fields": [
+                "application",
+                "unknowns"
+              ],
+              "note": "UK/Irish guidelines explicitly accept applications at any time without cutoffs; linked Jotform application is live. Only this regional route is confirmed."
+            },
+            {
+              "url": "https://form.jotform.com/LushCharityPot/charity-pot-grant-application",
+              "checkedOn": "2026-12-03",
+              "fields": [
+                "application",
+                "unknowns"
+              ],
+              "note": "UK/Irish guidelines explicitly accept applications at any time without cutoffs; linked Jotform application is live. Only this regional route is confirmed."
+            }
+          ],
+          "unknowns": [
+            "Fiscal sponsorship unless explicitly described",
+            "Unstated award terms and cost restrictions require confirmation"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+          "title": "Charity Pot Funding Guidelines — Lush",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.lush.com/de/de/a/charity-pot-funding-guidelines",
+          "title": "Charity Pot Germany — Guidelines",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+          "title": "Charity Pot: English-language 2026 guidelines: freshness review",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://form.jotform.com/LushCharityPot/charity-pot-grant-application",
+          "title": "Charity Pot: English-language 2026 guidelines: freshness review",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "researchNotes": "Current English-language page reviewed after homepage denial. German page says closed and EUR 5,000 maximum; Canada describes prior 2024 sunset. These regional/date differences are not merged into a global offer.",
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+          "note": "Official source describes the mission and activities summarised here.",
+          "checkedOn": "2026-10-15"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "charity-pot-english-language2026-guidelines"
+  }
+}

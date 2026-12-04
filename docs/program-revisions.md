@@ -52,7 +52,7 @@ CI fetches the base commit and runs:
 python3 scripts/revise-program.py --check-base BASE_COMMIT_SHA
 ```
 
-It rejects changes/removal of committed journal entries or archives and verifies each new full-record transition against the actual base or preceding revision and the final catalog. Keep a freshness PR focused: do not combine an unjournaled change to a revised funder with that funder's revision chain.
+It rejects changes to or removal of committed journal entries or archives and verifies each new full-record transition against the actual base or preceding revision and the final catalog. When a release also contains a new discovery archive, the comparison can replay its appended program and sources after the final revision. Every existing field must still match. Keep a freshness PR focused on the terms it revises.
 
 Historical audit tests use the archived before snapshots and inputs through `tests/helpers/audit-revisions.mjs`; their existing hashes and audit assertions remain intact. Current behavior tests continue to use the current catalog. New regression coverage must check the proposed current route, dates, conditions and failure boundaries.
 

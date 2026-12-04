@@ -82,6 +82,23 @@ def rewind_journal(root):
     if not history:
         return
     catalog = read(root, 'dist/data/funders.json')
+    # CodeSupply was appended after the journaled state. Verify and undo that
+    # append on this temporary copy before checking the archived input hashes.
+    discovery = read(root, 'research/maintenance-history/discovery-2026-11-30/preservation.json')
+    addition = discovery['addition']
+    manifest_path = 'research/supplemental-funders.json'
+    conditions_path = 'research/program-conditions.json'
+    manifest = read(root, manifest_path)
+    conditions = read(root, conditions_path)
+    fund = next(row['enrichment'] for row in manifest['funds'] if row['fund']['id'] == discovery['fundId'])
+    if fund['programs'].pop() != addition['program']:
+        raise AssertionError('CodeSupply addition differs from its archive')
+    for rows, expected in ((fund['sources'], addition['sources']), (conditions['conditions'], addition['conditions'])):
+        if rows[-len(expected):] != expected:
+            raise AssertionError('CodeSupply evidence or conditions differ from their archive')
+        del rows[-len(expected):]
+    (root / manifest_path).write_bytes(encoded(manifest))
+    (root / conditions_path).write_bytes(encoded(conditions))
     archives = rename_archives(root)
     for position, revision in reversed(list(enumerate(history))):
         # A rename pass is undone just before the last revision that preceded it.
@@ -94,20 +111,29 @@ def rewind_journal(root):
             (root / edit['path']).write_bytes(encoded(document))
         for path, expected in revision['beforeFileSha256'].items():
             if hashlib.sha256((root / path).read_bytes()).hexdigest() != expected:
-                raise AssertionError('Rewound input differs from its archived hash: ' + path)
+                # Some original inputs escaped Unicode. Recover those exact
+                # bytes, retaining the archived hash as the authority.
+                escaped = (json.dumps(read(root, path), ensure_ascii=True, indent=2) + '\n').encode()
+                if hashlib.sha256(escaped).hexdigest() != expected:
+                    raise AssertionError('Rewound input differs from its archived hash: ' + path)
+                (root / path).write_bytes(escaped)
         index = next(i for i, f in enumerate(catalog['funds']) if f['id'] == revision['fundId'])
         catalog['funds'][index] = revision['priorFundRecord']
         (root / 'research/revisions' / (revision['id'] + '.json')).unlink()
     (root / INDEX).write_bytes(encoded({'version': 1, 'revisions': []}))
     (root / 'dist/data/funders.json').write_text(json.dumps(catalog, ensure_ascii=False, separators=(',', ':')))
     subprocess.run(['python3', 'scripts/import-data.py'], cwd=root, check=True, capture_output=True)
+    cli.validate(root, write_screening=True)
     funds = {f['id']: f for f in read(root, 'dist/data/funders.json')['funds']}
+    expected = {f['id']: f for f in catalog['funds']}
     # A funder revised more than once rewinds to the record before its first revision.
     earliest = {}
     for revision in history:
         earliest.setdefault(revision['fundId'], revision['priorFundRecord'])
     for fund_id, prior in earliest.items():
-        if funds[fund_id] != prior:
+        # The expected archived record also includes the name passes rewound
+        # above. Later revisions began after those passes, older ones before.
+        if funds[fund_id] != expected[fund_id]:
             raise AssertionError('Rewound record differs from its archive: ' + fund_id)
 
 
@@ -336,6 +362,36 @@ class Revisions(unittest.TestCase):
         committed=subprocess.check_output(['git','rev-parse','HEAD'],cwd=self.root,text=True).strip()
         (self.root/INDEX).write_bytes(encoded({'version':1,'revisions':[]}))
         with self.assertRaisesRegex(ValueError,'append-only'):cli.check_base(self.root,committed)
+
+    def test_ci_accepts_an_independent_archived_append_after_a_revision(self):
+        subprocess.run(['git', 'init', '-q'], cwd=self.root, check=True)
+        subprocess.run(['git', 'add', INDEX, 'dist/data/funders.json', 'research/maintenance-history'],
+                       cwd=self.root, check=True)
+        subprocess.run(['git', '-c', 'commit.gpgsign=false', '-c', 'user.name=Fixture',
+                        '-c', 'user.email=fixture@example.invalid', 'commit', '-qm', 'Base catalog'],
+                       cwd=self.root, check=True)
+        base = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=self.root, text=True).strip()
+        proposal = self.proposal()
+        cli.stage(self.root, proposal, True)
+        catalog_path = 'dist/data/funders.json'
+        catalog = read(self.root, catalog_path)
+        fund = next(f for f in catalog['funds'] if f['id'] == proposal['fundId'])
+        discovered = read(self.root, 'research/maintenance-history/discovery-2026-11-30/preservation.json')
+        addition = discovered['addition']
+        fund['enrichment']['programs'].append(addition['program'])
+        fund['enrichment']['sources'].extend(addition['sources'])
+        fund['additionalSources'].extend(s['url'] for s in addition['sources'])
+        (self.root / catalog_path).write_bytes(encoded(catalog))
+        with self.assertRaisesRegex(ValueError, 'final revision result'):
+            cli.check_base(self.root, base)
+        archive = self.root / 'research/maintenance-history/discovery-2030-01-01/preservation.json'
+        archive.parent.mkdir()
+        archive.write_bytes(encoded({'fundId': fund['id'], 'addition': addition}))
+        cli.check_base(self.root, base)
+        fund['enrichment']['programs'][0]['application']['note'] = 'Changed after the revision'
+        (self.root / catalog_path).write_bytes(encoded(catalog))
+        with self.assertRaisesRegex(ValueError, 'final revision result'):
+            cli.check_base(self.root, base)
 
     def test_cli_requires_review_branch_for_local_apply(self):
         subprocess.run(['git','init','-q','-b','main'],cwd=self.root,check=True)

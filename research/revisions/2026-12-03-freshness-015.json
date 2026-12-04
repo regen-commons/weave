@@ -1,0 +1,2022 @@
+{
+  "version": 1,
+  "id": "2026-12-03-freshness-015",
+  "fundId": "recQwDLcdM4kJUZDp",
+  "programId": "9th-regional-call2026-tier1",
+  "expectedFundSha256": "27fd6091937f3b55164fd0049487b7d451ec9f4b84dacedc002ed11ee2345fa8",
+  "reviewedOn": "2026-12-03",
+  "reason": "Regional call FAQ says ninth call is closed and repeats October 31, 2026 at 23:59 GMT with no extensions.",
+  "afterProgram": {
+    "id": "9th-regional-call2026-tier1",
+    "name": "9th Regional Call 2026: Tier1",
+    "instrument": "grant",
+    "focus": [
+      "LGBTQ rights",
+      "West African movements",
+      "activist-led funding"
+    ],
+    "beneficiaries": [],
+    "geography": {
+      "workCountries": [],
+      "applicantCountries": [
+        "BJ",
+        "BF",
+        "CI",
+        "GH",
+        "LR",
+        "ML",
+        "NG",
+        "SN",
+        "TG"
+      ],
+      "scope": "Nine West African focus countries: Benin, Burkina Faso, Côte d’Ivoire, Ghana, Liberia, Mali, Nigeria, Senegal and Togo.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [
+        "LGBTQI-led groups",
+        "LGBTQI-led organizations",
+        "networks/consortia"
+      ],
+      "fiscalSponsorship": "accepted",
+      "requirements": [
+        "At least 2 years of relevant organizing; systems/staff requirements increase by tier.",
+        "LGBTQI leadership and LGBTQI rights as the main purpose; two independent dated/signed reference letters.",
+        "Country-specific regional eligibility applies; active 8 th-cycle 18–36 month grantees cannot reapply in 9 th cycle.",
+        "Annual budget no more thanUS$85,000."
+      ],
+      "exclusions": [
+        "Individuals",
+        "Government agencies",
+        "Political organizations"
+      ]
+    },
+    "award": {
+      "currency": "USD",
+      "min": null,
+      "max": 15000,
+      "durationMonths": null,
+      "basis": "historical",
+      "note": "Explicit total-grant ceilings depend on term: US$5,000 for 6–12 months; US$10,000 for 18–24 months; US$15,000 for 30–36 months. Numeric maximum is the longest-term total, not an annual rate or guaranteed award."
+    },
+    "application": {
+      "route": "closed",
+      "url": "https://isdao.org/en/grants-faq/regional/",
+      "opensOn": null,
+      "closesOn": "2026-10-31",
+      "deadlineInstant": "2026-10-31T23:59:00Z",
+      "note": "Regional call FAQ says ninth call is closed and repeats October 31, 2026 at 23:59 GMT with no extensions."
+    },
+    "costs": {
+      "supported": [
+        "Core operations",
+        "Projects",
+        "Advocacy",
+        "Organizational strengthening",
+        "Priority travel within organizational proposal"
+      ],
+      "excluded": []
+    },
+    "evidence": [
+      {
+        "fields": [
+          "programs.0.focus",
+          "programs.0.geography",
+          "programs.0.applicants",
+          "programs.0.award",
+          "programs.0.application",
+          "programs.0.costs"
+        ],
+        "url": "https://isdao.org/en/grants-faq/regional/",
+        "note": "Reviewed 9 th Regional Call 2026 — Tier 1: Submit the completed 9 th-cycle form, budget and two dated/signed references by email in English or French by October 31, 2026 at 23:59 GMT. Current call is open. At least 2 years of relevant organizing; systems/staff requirements increase by tier.",
+        "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://isdao.org/en/grants-faq/regional/",
+        "checkedOn": "2026-12-03",
+        "fields": [
+          "application",
+          "unknowns",
+          "award.basis"
+        ],
+        "note": "Regional call FAQ says ninth call is closed and repeats October 31, 2026 at 23:59 GMT with no extensions."
+      }
+    ],
+    "unknowns": [
+      "Actual award term depends on requested duration; all reporting obligations must be current.",
+      "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://isdao.org/en/grants-faq/regional/",
+      "title": "9th Regional Call 2026: Tier1: freshness review",
+      "checkedOn": "2026-12-03"
+    }
+  ],
+  "screening": {
+    "conditions": [],
+    "rules": []
+  },
+  "beforeProgram": {
+    "id": "9th-regional-call2026-tier1",
+    "name": "9th Regional Call 2026: Tier1",
+    "instrument": "grant",
+    "focus": [
+      "LGBTQ rights",
+      "West African movements",
+      "activist-led funding"
+    ],
+    "beneficiaries": [],
+    "geography": {
+      "workCountries": [],
+      "applicantCountries": [
+        "BJ",
+        "BF",
+        "CI",
+        "GH",
+        "LR",
+        "ML",
+        "NG",
+        "SN",
+        "TG"
+      ],
+      "scope": "Nine West African focus countries: Benin, Burkina Faso, Côte d’Ivoire, Ghana, Liberia, Mali, Nigeria, Senegal and Togo.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [
+        "LGBTQI-led groups",
+        "LGBTQI-led organizations",
+        "networks/consortia"
+      ],
+      "fiscalSponsorship": "accepted",
+      "requirements": [
+        "At least 2 years of relevant organizing; systems/staff requirements increase by tier.",
+        "LGBTQI leadership and LGBTQI rights as the main purpose; two independent dated/signed reference letters.",
+        "Country-specific regional eligibility applies; active 8 th-cycle 18–36 month grantees cannot reapply in 9 th cycle.",
+        "Annual budget no more thanUS$85,000."
+      ],
+      "exclusions": [
+        "Individuals",
+        "Government agencies",
+        "Political organizations"
+      ]
+    },
+    "award": {
+      "currency": "USD",
+      "min": null,
+      "max": 15000,
+      "durationMonths": null,
+      "basis": "current_offer",
+      "note": "Explicit total-grant ceilings depend on term: US$5,000 for 6–12 months; US$10,000 for 18–24 months; US$15,000 for 30–36 months. Numeric maximum is the longest-term total, not an annual rate or guaranteed award."
+    },
+    "application": {
+      "route": "open",
+      "url": "https://isdao.org/en/grants-faq/regional/",
+      "opensOn": null,
+      "closesOn": "2026-10-31",
+      "deadlineInstant": "2026-10-31T23:59:00Z",
+      "note": "Submit the completed 9 th-cycle form, budget and two dated/signed references by email in English or French by October 31, 2026 at 23:59 GMT. Current call is open."
+    },
+    "costs": {
+      "supported": [
+        "Core operations",
+        "Projects",
+        "Advocacy",
+        "Organizational strengthening",
+        "Priority travel within organizational proposal"
+      ],
+      "excluded": []
+    },
+    "evidence": [
+      {
+        "fields": [
+          "programs.0.focus",
+          "programs.0.geography",
+          "programs.0.applicants",
+          "programs.0.award",
+          "programs.0.application",
+          "programs.0.costs"
+        ],
+        "url": "https://isdao.org/en/grants-faq/regional/",
+        "note": "Reviewed 9 th Regional Call 2026 — Tier 1: Submit the completed 9 th-cycle form, budget and two dated/signed references by email in English or French by October 31, 2026 at 23:59 GMT. Current call is open. At least 2 years of relevant organizing; systems/staff requirements increase by tier.",
+        "checkedOn": "2026-10-15"
+      }
+    ],
+    "unknowns": [
+      "Actual award term depends on requested duration; all reporting obligations must be current."
+    ]
+  },
+  "priorFundRecord": {
+    "id": "recQwDLcdM4kJUZDp",
+    "name": "ISDAO / Initiative Sankofa d’Afrique de l’Ouest",
+    "displayName": "ISDAO / Initiative Sankofa d’Afrique de l’Ouest",
+    "program": "9th Regional Call 2026: Tier1",
+    "description": "An activist-led West African fund strengthening LGBTQ movements through flexible grantmaking, safety, organizational leadership and local philanthropy.",
+    "descriptionBasis": "primary",
+    "sectors": [],
+    "regions": [],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://isdao.org/en/our-identity/",
+    "evidenceUrl": "https://isdao.org/en/our-identity/",
+    "additionalSources": [
+      "https://isdao.org/en/grants-faq/regional/",
+      "https://isdao.org/en/grant/regionales-9e-appel/"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "open",
+    "accessDetail": "Submit the completed 9 th-cycle form, budget and two dated/signed references by email in English or French by October 31, 2026 at 23:59 GMT. Current call is open.",
+    "amount": "Explicit total-grant ceilings depend on term: US$5,000 for 6–12 months; US$10,000 for 18–24 months; US$15,000 for 30–36 months. Numeric maximum is the longest-term total, not an annual rate or guaranteed award.",
+    "timing": "Submit the completed 9 th-cycle form, budget and two dated/signed references by email in English or French by October 31, 2026 at 23:59 GMT. Current call is open.",
+    "deadlineDate": "2026-10-31",
+    "deadlineInstant": "2026-10-31T23:59:00Z",
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [
+      "Website blank",
+      "Sparse record"
+    ],
+    "fieldsFilled": 2,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "recQwDLcdM4kJUZDp",
+      "researchedOn": "2026-10-15",
+      "name": "ISDAO / Initiative Sankofa d’Afrique de l’Ouest",
+      "summary": "An activist-led West African fund strengthening LGBTQ movements through flexible grantmaking, safety, organizational leadership and local philanthropy.",
+      "themes": [],
+      "regions": [],
+      "focus": [
+        "LGBTQ rights",
+        "West African movements",
+        "activist-led funding"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "9th-regional-call2026-tier1",
+          "name": "9th Regional Call 2026: Tier1",
+          "instrument": "grant",
+          "focus": [
+            "LGBTQ rights",
+            "West African movements",
+            "activist-led funding"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [
+              "BJ",
+              "BF",
+              "CI",
+              "GH",
+              "LR",
+              "ML",
+              "NG",
+              "SN",
+              "TG"
+            ],
+            "scope": "Nine West African focus countries: Benin, Burkina Faso, Côte d’Ivoire, Ghana, Liberia, Mali, Nigeria, Senegal and Togo.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "LGBTQI-led groups",
+              "LGBTQI-led organizations",
+              "networks/consortia"
+            ],
+            "fiscalSponsorship": "accepted",
+            "requirements": [
+              "At least 2 years of relevant organizing; systems/staff requirements increase by tier.",
+              "LGBTQI leadership and LGBTQI rights as the main purpose; two independent dated/signed reference letters.",
+              "Country-specific regional eligibility applies; active 8 th-cycle 18–36 month grantees cannot reapply in 9 th cycle.",
+              "Annual budget no more thanUS$85,000."
+            ],
+            "exclusions": [
+              "Individuals",
+              "Government agencies",
+              "Political organizations"
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": null,
+            "max": 15000,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "Explicit total-grant ceilings depend on term: US$5,000 for 6–12 months; US$10,000 for 18–24 months; US$15,000 for 30–36 months. Numeric maximum is the longest-term total, not an annual rate or guaranteed award."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://isdao.org/en/grants-faq/regional/",
+            "opensOn": null,
+            "closesOn": "2026-10-31",
+            "deadlineInstant": "2026-10-31T23:59:00Z",
+            "note": "Submit the completed 9 th-cycle form, budget and two dated/signed references by email in English or French by October 31, 2026 at 23:59 GMT. Current call is open."
+          },
+          "costs": {
+            "supported": [
+              "Core operations",
+              "Projects",
+              "Advocacy",
+              "Organizational strengthening",
+              "Priority travel within organizational proposal"
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.focus",
+                "programs.0.geography",
+                "programs.0.applicants",
+                "programs.0.award",
+                "programs.0.application",
+                "programs.0.costs"
+              ],
+              "url": "https://isdao.org/en/grants-faq/regional/",
+              "note": "Reviewed 9 th Regional Call 2026 — Tier 1: Submit the completed 9 th-cycle form, budget and two dated/signed references by email in English or French by October 31, 2026 at 23:59 GMT. Current call is open. At least 2 years of relevant organizing; systems/staff requirements increase by tier.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "Actual award term depends on requested duration; all reporting obligations must be current."
+          ]
+        },
+        {
+          "id": "9th-regional-call2026-tier2",
+          "name": "9th Regional Call 2026: Tier2",
+          "instrument": "grant",
+          "focus": [
+            "LGBTQ rights",
+            "West African movements",
+            "activist-led funding"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [
+              "BJ",
+              "BF",
+              "CI",
+              "GH",
+              "LR",
+              "ML",
+              "NG",
+              "SN",
+              "TG"
+            ],
+            "scope": "Nine West African focus countries: Benin, Burkina Faso, Côte d’Ivoire, Ghana, Liberia, Mali, Nigeria, Senegal and Togo.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "LGBTQI-led groups",
+              "LGBTQI-led organizations",
+              "networks/consortia"
+            ],
+            "fiscalSponsorship": "accepted",
+            "requirements": [
+              "At least 4 years of relevant organizing; systems/staff requirements increase by tier.",
+              "LGBTQI leadership and LGBTQI rights as the main purpose; two independent dated/signed reference letters.",
+              "Country-specific regional eligibility applies; active 8 th-cycle 18–36 month grantees cannot reapply in 9 th cycle."
+            ],
+            "exclusions": [
+              "Individuals",
+              "Government agencies",
+              "Political organizations"
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": null,
+            "max": 60000,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "Explicit total-grant ceilings depend on term: US$20,000 for 6–12 months; US$40,000 for 18–24 months; US$60,000 for 30–36 months. Numeric maximum is the longest-term total, not an annual rate or guaranteed award."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://isdao.org/en/grants-faq/regional/",
+            "opensOn": null,
+            "closesOn": "2026-10-31",
+            "deadlineInstant": "2026-10-31T23:59:00Z",
+            "note": "Submit the completed 9 th-cycle form, budget and two dated/signed references by email in English or French by October 31, 2026 at 23:59 GMT. Current call is open."
+          },
+          "costs": {
+            "supported": [
+              "Core operations",
+              "Projects",
+              "Advocacy",
+              "Organizational strengthening",
+              "Priority travel within organizational proposal"
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.1.focus",
+                "programs.1.geography",
+                "programs.1.applicants",
+                "programs.1.award",
+                "programs.1.application",
+                "programs.1.costs"
+              ],
+              "url": "https://isdao.org/en/grants-faq/regional/",
+              "note": "Reviewed 9 th Regional Call 2026 — Tier 2: Submit the completed 9 th-cycle form, budget and two dated/signed references by email in English or French by October 31, 2026 at 23:59 GMT. Current call is open. At least 4 years of relevant organizing; systems/staff requirements increase by tier.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "Actual award term depends on requested duration; all reporting obligations must be current."
+          ]
+        },
+        {
+          "id": "9th-regional-call2026-tier3",
+          "name": "9th Regional Call 2026: Tier3",
+          "instrument": "grant",
+          "focus": [
+            "LGBTQ rights",
+            "West African movements",
+            "activist-led funding"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [
+              "BJ",
+              "BF",
+              "CI",
+              "GH",
+              "LR",
+              "ML",
+              "NG",
+              "SN",
+              "TG"
+            ],
+            "scope": "Nine West African focus countries: Benin, Burkina Faso, Côte d’Ivoire, Ghana, Liberia, Mali, Nigeria, Senegal and Togo.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "LGBTQI-led groups",
+              "LGBTQI-led organizations",
+              "networks/consortia"
+            ],
+            "fiscalSponsorship": "accepted",
+            "requirements": [
+              "At least 6 years of relevant organizing; systems/staff requirements increase by tier.",
+              "LGBTQI leadership and LGBTQI rights as the main purpose; two independent dated/signed reference letters.",
+              "Country-specific regional eligibility applies; active 8 th-cycle 18–36 month grantees cannot reapply in 9 th cycle."
+            ],
+            "exclusions": [
+              "Individuals",
+              "Government agencies",
+              "Political organizations"
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": null,
+            "max": 90000,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "Explicit total-grant ceilings depend on term: US$30,000 for 6–12 months; US$60,000 for 18–24 months; US$90,000 for 30–36 months. Numeric maximum is the longest-term total, not an annual rate or guaranteed award."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://isdao.org/en/grants-faq/regional/",
+            "opensOn": null,
+            "closesOn": "2026-10-31",
+            "deadlineInstant": "2026-10-31T23:59:00Z",
+            "note": "Submit the completed 9 th-cycle form, budget and two dated/signed references by email in English or French by October 31, 2026 at 23:59 GMT. Current call is open."
+          },
+          "costs": {
+            "supported": [
+              "Core operations",
+              "Projects",
+              "Advocacy",
+              "Organizational strengthening",
+              "Priority travel within organizational proposal"
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.2.focus",
+                "programs.2.geography",
+                "programs.2.applicants",
+                "programs.2.award",
+                "programs.2.application",
+                "programs.2.costs"
+              ],
+              "url": "https://isdao.org/en/grants-faq/regional/",
+              "note": "Reviewed 9 th Regional Call 2026 — Tier 3: Submit the completed 9 th-cycle form, budget and two dated/signed references by email in English or French by October 31, 2026 at 23:59 GMT. Current call is open. At least 6 years of relevant organizing; systems/staff requirements increase by tier.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "Actual award term depends on requested duration; all reporting obligations must be current."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://isdao.org/en/our-identity/",
+          "title": "Our identity - ISDAO",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://isdao.org/en/grants-faq/regional/",
+          "title": "9 th Regional Call 2026 — Tier 1 — official program guidance",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://isdao.org/en/grant/regionales-9e-appel/",
+          "title": "ISDAO 9 th Regional Call 2026",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus"
+          ],
+          "url": "https://isdao.org/en/our-identity/",
+          "note": "An activist-led West African fund strengthening LGBTQ movements through flexible grantmaking, safety, organizational leadership and local philanthropy.",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "Regional identity is not an exhaustive applicant-country list; individual calls need country and constituency verification. Policy follow-up: Read the current 9 th regional call and English/French FAQ in full. Added October 31, 2026 deadline, three annual tier caps,6–36 month duration logic, leadership/experience rules and explicit fiscal-host access. Annual caps are not mislabeled as total multi-year awards."
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "9th-regional-call2026-tier1",
+    "followUp": {
+      "checkedOn": "2026-10-15",
+      "sourceRecordId": "recQwDLcdM4kJUZDp",
+      "previousStatus": "source_reviewed",
+      "outcome": "program_terms_added",
+      "sources": [
+        {
+          "url": "https://isdao.org/en/grant/regionales-9e-appel/",
+          "title": "ISDAO 9 th Regional Call 2026",
+          "outcome": "policy"
+        },
+        {
+          "url": "https://isdao.org/en/grants-faq/regional/",
+          "title": "9 th Regional Call 2026 — Tier 1 — official program guidance",
+          "outcome": "policy"
+        }
+      ],
+      "notes": "Read the current 9 th regional call and English/French FAQ in full. Added October 31, 2026 deadline, three annual tier caps,6–36 month duration logic, leadership/experience rules and explicit fiscal-host access. Annual caps are not mislabeled as total multi-year awards.",
+      "remainingGaps": [
+        "eligibility"
+      ]
+    }
+  },
+  "retainedSources": [
+    {
+      "url": "https://isdao.org/en/our-identity/",
+      "title": "Our identity - ISDAO",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://isdao.org/en/grants-faq/regional/",
+      "title": "9 th Regional Call 2026 — Tier 1 — official program guidance",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://isdao.org/en/grant/regionales-9e-appel/",
+      "title": "ISDAO 9 th Regional Call 2026",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://isdao.org/en/grants-faq/regional/",
+      "title": "9th Regional Call 2026: Tier1: freshness review",
+      "checkedOn": "2026-12-03"
+    }
+  ],
+  "changedFields": [
+    "award",
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.note",
+    "application.route",
+    "award.basis",
+    "unknowns"
+  ],
+  "edits": [
+    {
+      "path": "research/expanded-1.json",
+      "keys": [
+        94,
+        "programs",
+        0
+      ],
+      "before": {
+        "id": "9th-regional-call2026-tier1",
+        "name": "9th Regional Call 2026: Tier1",
+        "instrument": "grant",
+        "focus": [
+          "LGBTQ rights",
+          "West African movements",
+          "activist-led funding"
+        ],
+        "beneficiaries": [],
+        "geography": {
+          "workCountries": [],
+          "applicantCountries": [
+            "BJ",
+            "BF",
+            "CI",
+            "GH",
+            "LR",
+            "ML",
+            "NG",
+            "SN",
+            "TG"
+          ],
+          "scope": "Nine West African focus countries: Benin, Burkina Faso, Côte d’Ivoire, Ghana, Liberia, Mali, Nigeria, Senegal and Togo.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [
+            "LGBTQI-led groups",
+            "LGBTQI-led organizations",
+            "networks/consortia"
+          ],
+          "fiscalSponsorship": "accepted",
+          "requirements": [
+            "At least 2 years of relevant organizing; systems/staff requirements increase by tier.",
+            "LGBTQI leadership and LGBTQI rights as the main purpose; two independent dated/signed reference letters.",
+            "Country-specific regional eligibility applies; active 8 th-cycle 18–36 month grantees cannot reapply in 9 th cycle.",
+            "Annual budget no more thanUS$85,000."
+          ],
+          "exclusions": [
+            "Individuals",
+            "Government agencies",
+            "Political organizations"
+          ]
+        },
+        "award": {
+          "currency": "USD",
+          "min": null,
+          "max": 15000,
+          "durationMonths": null,
+          "basis": "current_offer",
+          "note": "Explicit total-grant ceilings depend on term: US$5,000 for 6–12 months; US$10,000 for 18–24 months; US$15,000 for 30–36 months. Numeric maximum is the longest-term total, not an annual rate or guaranteed award."
+        },
+        "application": {
+          "route": "open",
+          "url": "https://isdao.org/en/grants-faq/regional/",
+          "opensOn": null,
+          "closesOn": "2026-10-31",
+          "deadlineInstant": "2026-10-31T23:59:00Z",
+          "note": "Submit the completed 9 th-cycle form, budget and two dated/signed references by email in English or French by October 31, 2026 at 23:59 GMT. Current call is open."
+        },
+        "costs": {
+          "supported": [
+            "Core operations",
+            "Projects",
+            "Advocacy",
+            "Organizational strengthening",
+            "Priority travel within organizational proposal"
+          ],
+          "excluded": []
+        },
+        "evidence": [
+          {
+            "fields": [
+              "programs.0.focus",
+              "programs.0.geography",
+              "programs.0.applicants",
+              "programs.0.award",
+              "programs.0.application",
+              "programs.0.costs"
+            ],
+            "url": "https://isdao.org/en/grants-faq/regional/",
+            "note": "Reviewed 9 th Regional Call 2026 — Tier 1: Submit the completed 9 th-cycle form, budget and two dated/signed references by email in English or French by October 31, 2026 at 23:59 GMT. Current call is open. At least 2 years of relevant organizing; systems/staff requirements increase by tier.",
+            "checkedOn": "2026-10-15"
+          }
+        ],
+        "unknowns": [
+          "Actual award term depends on requested duration; all reporting obligations must be current."
+        ]
+      },
+      "after": {
+        "id": "9th-regional-call2026-tier1",
+        "name": "9th Regional Call 2026: Tier1",
+        "instrument": "grant",
+        "focus": [
+          "LGBTQ rights",
+          "West African movements",
+          "activist-led funding"
+        ],
+        "beneficiaries": [],
+        "geography": {
+          "workCountries": [],
+          "applicantCountries": [
+            "BJ",
+            "BF",
+            "CI",
+            "GH",
+            "LR",
+            "ML",
+            "NG",
+            "SN",
+            "TG"
+          ],
+          "scope": "Nine West African focus countries: Benin, Burkina Faso, Côte d’Ivoire, Ghana, Liberia, Mali, Nigeria, Senegal and Togo.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [
+            "LGBTQI-led groups",
+            "LGBTQI-led organizations",
+            "networks/consortia"
+          ],
+          "fiscalSponsorship": "accepted",
+          "requirements": [
+            "At least 2 years of relevant organizing; systems/staff requirements increase by tier.",
+            "LGBTQI leadership and LGBTQI rights as the main purpose; two independent dated/signed reference letters.",
+            "Country-specific regional eligibility applies; active 8 th-cycle 18–36 month grantees cannot reapply in 9 th cycle.",
+            "Annual budget no more thanUS$85,000."
+          ],
+          "exclusions": [
+            "Individuals",
+            "Government agencies",
+            "Political organizations"
+          ]
+        },
+        "award": {
+          "currency": "USD",
+          "min": null,
+          "max": 15000,
+          "durationMonths": null,
+          "basis": "historical",
+          "note": "Explicit total-grant ceilings depend on term: US$5,000 for 6–12 months; US$10,000 for 18–24 months; US$15,000 for 30–36 months. Numeric maximum is the longest-term total, not an annual rate or guaranteed award."
+        },
+        "application": {
+          "route": "closed",
+          "url": "https://isdao.org/en/grants-faq/regional/",
+          "opensOn": null,
+          "closesOn": "2026-10-31",
+          "deadlineInstant": "2026-10-31T23:59:00Z",
+          "note": "Regional call FAQ says ninth call is closed and repeats October 31, 2026 at 23:59 GMT with no extensions."
+        },
+        "costs": {
+          "supported": [
+            "Core operations",
+            "Projects",
+            "Advocacy",
+            "Organizational strengthening",
+            "Priority travel within organizational proposal"
+          ],
+          "excluded": []
+        },
+        "evidence": [
+          {
+            "fields": [
+              "programs.0.focus",
+              "programs.0.geography",
+              "programs.0.applicants",
+              "programs.0.award",
+              "programs.0.application",
+              "programs.0.costs"
+            ],
+            "url": "https://isdao.org/en/grants-faq/regional/",
+            "note": "Reviewed 9 th Regional Call 2026 — Tier 1: Submit the completed 9 th-cycle form, budget and two dated/signed references by email in English or French by October 31, 2026 at 23:59 GMT. Current call is open. At least 2 years of relevant organizing; systems/staff requirements increase by tier.",
+            "checkedOn": "2026-10-15"
+          },
+          {
+            "url": "https://isdao.org/en/grants-faq/regional/",
+            "checkedOn": "2026-12-03",
+            "fields": [
+              "application",
+              "unknowns",
+              "award.basis"
+            ],
+            "note": "Regional call FAQ says ninth call is closed and repeats October 31, 2026 at 23:59 GMT with no extensions."
+          }
+        ],
+        "unknowns": [
+          "Actual award term depends on requested duration; all reporting obligations must be current.",
+          "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+        ]
+      }
+    },
+    {
+      "path": "research/expanded-1.json",
+      "keys": [
+        94,
+        "sources"
+      ],
+      "before": [
+        {
+          "url": "https://isdao.org/en/our-identity/",
+          "title": "Our identity - ISDAO",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://isdao.org/en/grants-faq/regional/",
+          "title": "9 th Regional Call 2026 — Tier 1 — official program guidance",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://isdao.org/en/grant/regionales-9e-appel/",
+          "title": "ISDAO 9 th Regional Call 2026",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "after": [
+        {
+          "url": "https://isdao.org/en/our-identity/",
+          "title": "Our identity - ISDAO",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://isdao.org/en/grants-faq/regional/",
+          "title": "9 th Regional Call 2026 — Tier 1 — official program guidance",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://isdao.org/en/grant/regionales-9e-appel/",
+          "title": "ISDAO 9 th Regional Call 2026",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://isdao.org/en/grants-faq/regional/",
+          "title": "9th Regional Call 2026: Tier1: freshness review",
+          "checkedOn": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "path": "research/expanded-eligibility-1.json",
+      "keys": [
+        "rules"
+      ],
+      "before": [
+        {
+          "fundId": "recGrWuo2s6fUYukL",
+          "programId": "blaustein-group-general-and-project-grants",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual"
+          ],
+          "reason": "Guidance explicitly excludes grants and scholarships to individuals. Fiscal sponsors are separately permitted; no incorporation-country rule inferred.",
+          "sourceUrl": "https://blaufund.org/proposal-guidelines/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recRRbqkhtZtedtrN",
+          "programId": "roots-fund2026",
+          "field": "applicantBaseCountry",
+          "operator": "only",
+          "values": [
+            "GB",
+            "IE"
+          ],
+          "reason": "Closed2026 Roots Fund required applicant groups to be based in UK or Ireland. This rule does not describe future rounds.",
+          "sourceUrl": "https://www.edgefund.org.uk/news",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recRRbqkhtZtedtrN",
+          "programId": "roots-fund2026",
+          "field": "applicantType",
+          "operator": "only",
+          "values": [
+            "informal"
+          ],
+          "reason": "Closed2026 Roots Fund required unregistered grassroots groups and explicitly rejected registered organizations, businesses and individuals.",
+          "sourceUrl": "https://www.edgefund.org.uk/news",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recxrVKX7Bf3WnRPJ",
+          "programId": "catalyst-award",
+          "field": "applicantType",
+          "operator": "only",
+          "values": [
+            "individual"
+          ],
+          "reason": "Catalyst Award is an application by an individual leader; any affiliated organizational grant is attached to that individual award.",
+          "sourceUrl": "https://rachelsnetwork.org/catalyst/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recxrVKX7Bf3WnRPJ",
+          "programId": "catalyst-award",
+          "field": "applicantBaseCountry",
+          "operator": "only",
+          "values": [
+            "US",
+            "AS",
+            "GU",
+            "MP",
+            "PR",
+            "VI"
+          ],
+          "reason": "Applicant must reside in the US, American Indian/Alaska Native areas, or specifically listed US territories. Citizenship is not required; this is residence, not incorporation.",
+          "sourceUrl": "https://rachelsnetwork.org/catalyst/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "reciJ2vBOeJMProix",
+          "programId": "children-and-youth-grantmaking",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual"
+          ],
+          "reason": "Official FAQ states that requests from individuals cannot be fulfilled. Outside-region organizations may be invited, so no universal country screen added.",
+          "sourceUrl": "https://grable.org/apply-for-a-grant/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recw3cebtq8K4YdD0",
+          "programId": "grantmaking-process",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual"
+          ],
+          "reason": "Official policy explicitly excludes grants to individuals and scholarships.",
+          "sourceUrl": "https://www.barrfoundation.org/grantmaking/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recWA2RLqo5VBiPkc",
+          "programId": "resilience-fund",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "business"
+          ],
+          "reason": "Resilience Fund explicitly excludes individuals and businesses; other Mama Cash funds have separate policies.",
+          "sourceUrl": "https://www.mamacash.org/funds/resilience-fund/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recSOtFxphmA2IwmG",
+          "programId": "transforming-systems-grants-influence2026",
+          "field": "workCountries",
+          "operator": "only",
+          "values": [
+            "CA"
+          ],
+          "reason": "The2026 TSG application guide explicitly excludes work outside British Columbia; province-level fit remains a manual check.",
+          "sourceUrl": "https://www.vancouverfoundation.ca/wp-content/uploads/2026/06/2026_TSG_ApplicationGuide.pdf",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recUpaIA3NSYYQY8w",
+          "programId": "community-grants",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "public-body"
+          ],
+          "reason": "Community Grants explicitly excludes individuals and government bodies. CRA registration and collaboration conditions remain manual.",
+          "sourceUrl": "https://www.wpgfdn.org/granting/community-grants/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recARZwlX7o6zaou1",
+          "programId": "disability-justice-fund-for-women-small-grants",
+          "field": "workCountries",
+          "operator": "only",
+          "values": [
+            "GH",
+            "TZ",
+            "UG"
+          ],
+          "reason": "The pilot application explicitly limits initiatives to Ghana, Tanzania and/or Uganda; this is not a funder-wide geographic rule.",
+          "sourceUrl": "https://add.org.uk/wp-content/uploads/2024/07/Application-Form_Main_Editable_FinalFinal.pdf",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recAHSAEltnDtrOEW",
+          "programId": "resilient-futures2026-ideation-grants",
+          "field": "applicantBaseCountry",
+          "operator": "exclude",
+          "values": [
+            "US"
+          ],
+          "reason": "The2026Resilient Futures call explicitly cannot fund applicants based or registered in the United States.",
+          "sourceUrl": "https://www.betterpolitics.foundation/resilient-futures-call-2026",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recAHSAEltnDtrOEW",
+          "programId": "resilient-futures2026-ideation-grants",
+          "field": "registrationCountry",
+          "operator": "exclude",
+          "values": [
+            "US"
+          ],
+          "reason": "The2026Resilient Futures call explicitly cannot fund applicants based or registered in the United States.",
+          "sourceUrl": "https://www.betterpolitics.foundation/resilient-futures-call-2026",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recwTWZ68fvzg0U8S",
+          "programId": "ayni2026-small-grants",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "public-body"
+          ],
+          "reason": "The2026 AYNI guide explicitly excludes individuals and government entities.",
+          "sourceUrl": "https://fimi-iiwf-25176774.hs-sites-eu1.com/hubfs/Call/call_guide_AYNI_Fund_2026_en.pdf?hsCtaAttrib=407903320296",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recwTWZ68fvzg0U8S",
+          "programId": "ayni2026-medium-grants",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "public-body"
+          ],
+          "reason": "The2026 AYNI guide explicitly excludes individuals and government entities.",
+          "sourceUrl": "https://fimi-iiwf-25176774.hs-sites-eu1.com/hubfs/Call/call_guide_AYNI_Fund_2026_en.pdf?hsCtaAttrib=407903320296",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recW0qENgVtZUExIs",
+          "programId": "fy27-youth-environmental-education-track1",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "business"
+          ],
+          "reason": "The FY27 Youth Environmental Education RFP explicitly excludes for-profit organizations.",
+          "sourceUrl": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-1_Final_6.23.26.pdf",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "rec9fBEyvIAOuPbVi",
+          "programId": "climate-smart-communities-initiative2027",
+          "field": "workCountries",
+          "operator": "only",
+          "values": [
+            "US",
+            "PR",
+            "VI",
+            "GU",
+            "MP",
+            "AS"
+          ],
+          "reason": "The2027 CSCI call exhaustively limits projects and partners to US states, DC and the named US territories.",
+          "sourceUrl": "https://climatesmartcommunity.org/Funding/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "rec9fBEyvIAOuPbVi",
+          "programId": "climate-smart-communities-initiative2027",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "public-body"
+          ],
+          "reason": "CSCI explicitly cannot make awards directly to government agencies; the adaptation practitioner receives the award.",
+          "sourceUrl": "https://climatesmartcommunity.org/Funding/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recIHYWXmBakUeMjs",
+          "programId": "survivor-leadership-fund-nepal2026",
+          "field": "applicantBaseCountry",
+          "operator": "only",
+          "values": [
+            "NP"
+          ],
+          "reason": "This2026 Survivor Leadership Fund round explicitly requires the organization to be located and operating within Nepal.",
+          "sourceUrl": "https://www.freedomfund.org/survivor-leadership-fund/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recD5mfbCpYYLj6Cb",
+          "programId": "endowments-loi-grant-process",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "business"
+          ],
+          "reason": "The Endowments grant process expressly excludes individuals and for-profit organizations.",
+          "sourceUrl": "https://www.heinz.org/grants/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recQwDLcdM4kJUZDp",
+          "programId": "9th-regional-call2026-tier1",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "public-body"
+          ],
+          "reason": "ISDAO’s regional FAQ expressly excludes projects from individuals and government agencies.",
+          "sourceUrl": "https://isdao.org/en/grants-faq/regional/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recNRkQyG1uiWaBKN",
+          "programId": "national-grant-making-coordinating-organisation2026",
+          "field": "applicantBaseCountry",
+          "operator": "only",
+          "values": [
+            "KE"
+          ],
+          "reason": "The NCO2026 guide explicitly requires a Kenya-based national NGO/civil-society actor or consultancy firm.",
+          "sourceUrl": "https://kcdf.or.ke/wp-content/uploads/2026/06/Guidlines-for-NCO-2026-Call-for-Proposal.pdf",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recwmLeZDUINrVPsx",
+          "programId": "see-change2024-medwf-call",
+          "field": "registrationCountry",
+          "operator": "only",
+          "values": [
+            "BA",
+            "HR",
+            "CY",
+            "FR",
+            "GR",
+            "IT"
+          ],
+          "reason": "The MedWF-issued SEE CHANGE2024 call expressly requires registration in one of these six countries; other consortium streams are separate.",
+          "sourceUrl": "https://www.medwomensfund.org/docs/eng-see-change-info-and-criteria.pdf",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recSRWwaTeoWoe7nt",
+          "programId": "arts-and-social-economic-justice-grants",
+          "field": "applicantBaseCountry",
+          "operator": "only",
+          "values": [
+            "US"
+          ],
+          "reason": "Opportunity Fund explicitly excludes organizations located outside the United States; fiscal sponsorship must be evaluated using the actual applicant.",
+          "sourceUrl": "https://theopportunityfund.org/application-faqs/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "rec6GLq3XICtk5BjV",
+          "programId": "vkrf-thematic-grantmaking",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "business",
+            "public-body",
+            "individual"
+          ],
+          "reason": "VKRF explicitly excludes for-profit organizations, government organizations and individual support.",
+          "sourceUrl": "https://vkrf.org/what-we-fund",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recz76e8ztw4zbR1M",
+          "programId": "impact-malunga-2026-institutional-strengthening",
+          "field": "applicantBaseCountry",
+          "operator": "only",
+          "values": [
+            "BR"
+          ],
+          "reason": "The closed 2026 call requires headquarters in Pernambuco or Rio Grande do Norte, Brazil.",
+          "sourceUrl": "https://fundoagbara.org.br/wp-content/uploads/2026/06/CHAMADA_PUBLICA-IMPACTO_MALUNGA_REGULAMENTO.pdf",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recFP7B5PK11Bj8lO",
+          "programId": "general-call01-p-g-ffcrdc-2027",
+          "field": "workCountries",
+          "operator": "only",
+          "values": [
+            "CD"
+          ],
+          "reason": "The 2027 call requires women/girls-rights projects in the Democratic Republic of Congo.",
+          "sourceUrl": "https://usercontent.one/wp/www.ffcrdc.org/wp-content/uploads/2026/10/FFC_APPEL-A-PROJET-RKV-CERTIFIE.pdf?media=1747864837",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "rec6CaoLQP7toDdP1",
+          "programId": "ingfoundation-organizational-grantmaking",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual"
+          ],
+          "reason": "The Ing Foundation contact policy explicitly excludes individual funding.",
+          "sourceUrl": "https://www.ing-foundation.org/office/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recWFD4nISK2rVZ9k",
+          "programId": "romahealth-scholarship-final2023-24-cycle",
+          "field": "applicantType",
+          "operator": "only",
+          "values": [
+            "individual"
+          ],
+          "reason": "This closed scholarship call is exclusively for individual Roma students.",
+          "sourceUrl": "https://socialachievement.org/web/files/projects/67/files_en/Call%20for%20Applications%202023-2024%20EN.pdf",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recV7EADgAIUPUwZi",
+          "programId": "pensi-beja-black-researcher-postdoctoral-fellowship-2026",
+          "field": "applicantType",
+          "operator": "only",
+          "values": [
+            "individual"
+          ],
+          "reason": "The joint 2026 postdoctoral fellowship is for individual researchers, not organization projects.",
+          "sourceUrl": "https://institutopensi.org.br/novidades/pensi-beja",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "after": [
+        {
+          "fundId": "recGrWuo2s6fUYukL",
+          "programId": "blaustein-group-general-and-project-grants",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual"
+          ],
+          "reason": "Guidance explicitly excludes grants and scholarships to individuals. Fiscal sponsors are separately permitted; no incorporation-country rule inferred.",
+          "sourceUrl": "https://blaufund.org/proposal-guidelines/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recRRbqkhtZtedtrN",
+          "programId": "roots-fund2026",
+          "field": "applicantBaseCountry",
+          "operator": "only",
+          "values": [
+            "GB",
+            "IE"
+          ],
+          "reason": "Closed2026 Roots Fund required applicant groups to be based in UK or Ireland. This rule does not describe future rounds.",
+          "sourceUrl": "https://www.edgefund.org.uk/news",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recRRbqkhtZtedtrN",
+          "programId": "roots-fund2026",
+          "field": "applicantType",
+          "operator": "only",
+          "values": [
+            "informal"
+          ],
+          "reason": "Closed2026 Roots Fund required unregistered grassroots groups and explicitly rejected registered organizations, businesses and individuals.",
+          "sourceUrl": "https://www.edgefund.org.uk/news",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recxrVKX7Bf3WnRPJ",
+          "programId": "catalyst-award",
+          "field": "applicantType",
+          "operator": "only",
+          "values": [
+            "individual"
+          ],
+          "reason": "Catalyst Award is an application by an individual leader; any affiliated organizational grant is attached to that individual award.",
+          "sourceUrl": "https://rachelsnetwork.org/catalyst/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recxrVKX7Bf3WnRPJ",
+          "programId": "catalyst-award",
+          "field": "applicantBaseCountry",
+          "operator": "only",
+          "values": [
+            "US",
+            "AS",
+            "GU",
+            "MP",
+            "PR",
+            "VI"
+          ],
+          "reason": "Applicant must reside in the US, American Indian/Alaska Native areas, or specifically listed US territories. Citizenship is not required; this is residence, not incorporation.",
+          "sourceUrl": "https://rachelsnetwork.org/catalyst/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "reciJ2vBOeJMProix",
+          "programId": "children-and-youth-grantmaking",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual"
+          ],
+          "reason": "Official FAQ states that requests from individuals cannot be fulfilled. Outside-region organizations may be invited, so no universal country screen added.",
+          "sourceUrl": "https://grable.org/apply-for-a-grant/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recw3cebtq8K4YdD0",
+          "programId": "grantmaking-process",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual"
+          ],
+          "reason": "Official policy explicitly excludes grants to individuals and scholarships.",
+          "sourceUrl": "https://www.barrfoundation.org/grantmaking/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recWA2RLqo5VBiPkc",
+          "programId": "resilience-fund",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "business"
+          ],
+          "reason": "Resilience Fund explicitly excludes individuals and businesses; other Mama Cash funds have separate policies.",
+          "sourceUrl": "https://www.mamacash.org/funds/resilience-fund/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recSOtFxphmA2IwmG",
+          "programId": "transforming-systems-grants-influence2026",
+          "field": "workCountries",
+          "operator": "only",
+          "values": [
+            "CA"
+          ],
+          "reason": "The2026 TSG application guide explicitly excludes work outside British Columbia; province-level fit remains a manual check.",
+          "sourceUrl": "https://www.vancouverfoundation.ca/wp-content/uploads/2026/06/2026_TSG_ApplicationGuide.pdf",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recUpaIA3NSYYQY8w",
+          "programId": "community-grants",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "public-body"
+          ],
+          "reason": "Community Grants explicitly excludes individuals and government bodies. CRA registration and collaboration conditions remain manual.",
+          "sourceUrl": "https://www.wpgfdn.org/granting/community-grants/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recARZwlX7o6zaou1",
+          "programId": "disability-justice-fund-for-women-small-grants",
+          "field": "workCountries",
+          "operator": "only",
+          "values": [
+            "GH",
+            "TZ",
+            "UG"
+          ],
+          "reason": "The pilot application explicitly limits initiatives to Ghana, Tanzania and/or Uganda; this is not a funder-wide geographic rule.",
+          "sourceUrl": "https://add.org.uk/wp-content/uploads/2024/07/Application-Form_Main_Editable_FinalFinal.pdf",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recAHSAEltnDtrOEW",
+          "programId": "resilient-futures2026-ideation-grants",
+          "field": "applicantBaseCountry",
+          "operator": "exclude",
+          "values": [
+            "US"
+          ],
+          "reason": "The2026Resilient Futures call explicitly cannot fund applicants based or registered in the United States.",
+          "sourceUrl": "https://www.betterpolitics.foundation/resilient-futures-call-2026",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recAHSAEltnDtrOEW",
+          "programId": "resilient-futures2026-ideation-grants",
+          "field": "registrationCountry",
+          "operator": "exclude",
+          "values": [
+            "US"
+          ],
+          "reason": "The2026Resilient Futures call explicitly cannot fund applicants based or registered in the United States.",
+          "sourceUrl": "https://www.betterpolitics.foundation/resilient-futures-call-2026",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recwTWZ68fvzg0U8S",
+          "programId": "ayni2026-small-grants",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "public-body"
+          ],
+          "reason": "The2026 AYNI guide explicitly excludes individuals and government entities.",
+          "sourceUrl": "https://fimi-iiwf-25176774.hs-sites-eu1.com/hubfs/Call/call_guide_AYNI_Fund_2026_en.pdf?hsCtaAttrib=407903320296",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recwTWZ68fvzg0U8S",
+          "programId": "ayni2026-medium-grants",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "public-body"
+          ],
+          "reason": "The2026 AYNI guide explicitly excludes individuals and government entities.",
+          "sourceUrl": "https://fimi-iiwf-25176774.hs-sites-eu1.com/hubfs/Call/call_guide_AYNI_Fund_2026_en.pdf?hsCtaAttrib=407903320296",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recW0qENgVtZUExIs",
+          "programId": "fy27-youth-environmental-education-track1",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "business"
+          ],
+          "reason": "The FY27 Youth Environmental Education RFP explicitly excludes for-profit organizations.",
+          "sourceUrl": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-1_Final_6.23.26.pdf",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "rec9fBEyvIAOuPbVi",
+          "programId": "climate-smart-communities-initiative2027",
+          "field": "workCountries",
+          "operator": "only",
+          "values": [
+            "US",
+            "PR",
+            "VI",
+            "GU",
+            "MP",
+            "AS"
+          ],
+          "reason": "The2027 CSCI call exhaustively limits projects and partners to US states, DC and the named US territories.",
+          "sourceUrl": "https://climatesmartcommunity.org/Funding/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "rec9fBEyvIAOuPbVi",
+          "programId": "climate-smart-communities-initiative2027",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "public-body"
+          ],
+          "reason": "CSCI explicitly cannot make awards directly to government agencies; the adaptation practitioner receives the award.",
+          "sourceUrl": "https://climatesmartcommunity.org/Funding/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recIHYWXmBakUeMjs",
+          "programId": "survivor-leadership-fund-nepal2026",
+          "field": "applicantBaseCountry",
+          "operator": "only",
+          "values": [
+            "NP"
+          ],
+          "reason": "This2026 Survivor Leadership Fund round explicitly requires the organization to be located and operating within Nepal.",
+          "sourceUrl": "https://www.freedomfund.org/survivor-leadership-fund/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recD5mfbCpYYLj6Cb",
+          "programId": "endowments-loi-grant-process",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual",
+            "business"
+          ],
+          "reason": "The Endowments grant process expressly excludes individuals and for-profit organizations.",
+          "sourceUrl": "https://www.heinz.org/grants/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recNRkQyG1uiWaBKN",
+          "programId": "national-grant-making-coordinating-organisation2026",
+          "field": "applicantBaseCountry",
+          "operator": "only",
+          "values": [
+            "KE"
+          ],
+          "reason": "The NCO2026 guide explicitly requires a Kenya-based national NGO/civil-society actor or consultancy firm.",
+          "sourceUrl": "https://kcdf.or.ke/wp-content/uploads/2026/06/Guidlines-for-NCO-2026-Call-for-Proposal.pdf",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recwmLeZDUINrVPsx",
+          "programId": "see-change2024-medwf-call",
+          "field": "registrationCountry",
+          "operator": "only",
+          "values": [
+            "BA",
+            "HR",
+            "CY",
+            "FR",
+            "GR",
+            "IT"
+          ],
+          "reason": "The MedWF-issued SEE CHANGE2024 call expressly requires registration in one of these six countries; other consortium streams are separate.",
+          "sourceUrl": "https://www.medwomensfund.org/docs/eng-see-change-info-and-criteria.pdf",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recSRWwaTeoWoe7nt",
+          "programId": "arts-and-social-economic-justice-grants",
+          "field": "applicantBaseCountry",
+          "operator": "only",
+          "values": [
+            "US"
+          ],
+          "reason": "Opportunity Fund explicitly excludes organizations located outside the United States; fiscal sponsorship must be evaluated using the actual applicant.",
+          "sourceUrl": "https://theopportunityfund.org/application-faqs/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "rec6GLq3XICtk5BjV",
+          "programId": "vkrf-thematic-grantmaking",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "business",
+            "public-body",
+            "individual"
+          ],
+          "reason": "VKRF explicitly excludes for-profit organizations, government organizations and individual support.",
+          "sourceUrl": "https://vkrf.org/what-we-fund",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recz76e8ztw4zbR1M",
+          "programId": "impact-malunga-2026-institutional-strengthening",
+          "field": "applicantBaseCountry",
+          "operator": "only",
+          "values": [
+            "BR"
+          ],
+          "reason": "The closed 2026 call requires headquarters in Pernambuco or Rio Grande do Norte, Brazil.",
+          "sourceUrl": "https://fundoagbara.org.br/wp-content/uploads/2026/06/CHAMADA_PUBLICA-IMPACTO_MALUNGA_REGULAMENTO.pdf",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recFP7B5PK11Bj8lO",
+          "programId": "general-call01-p-g-ffcrdc-2027",
+          "field": "workCountries",
+          "operator": "only",
+          "values": [
+            "CD"
+          ],
+          "reason": "The 2027 call requires women/girls-rights projects in the Democratic Republic of Congo.",
+          "sourceUrl": "https://usercontent.one/wp/www.ffcrdc.org/wp-content/uploads/2026/10/FFC_APPEL-A-PROJET-RKV-CERTIFIE.pdf?media=1747864837",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "rec6CaoLQP7toDdP1",
+          "programId": "ingfoundation-organizational-grantmaking",
+          "field": "applicantType",
+          "operator": "exclude",
+          "values": [
+            "individual"
+          ],
+          "reason": "The Ing Foundation contact policy explicitly excludes individual funding.",
+          "sourceUrl": "https://www.ing-foundation.org/office/",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recWFD4nISK2rVZ9k",
+          "programId": "romahealth-scholarship-final2023-24-cycle",
+          "field": "applicantType",
+          "operator": "only",
+          "values": [
+            "individual"
+          ],
+          "reason": "This closed scholarship call is exclusively for individual Roma students.",
+          "sourceUrl": "https://socialachievement.org/web/files/projects/67/files_en/Call%20for%20Applications%202023-2024%20EN.pdf",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "fundId": "recV7EADgAIUPUwZi",
+          "programId": "pensi-beja-black-researcher-postdoctoral-fellowship-2026",
+          "field": "applicantType",
+          "operator": "only",
+          "values": [
+            "individual"
+          ],
+          "reason": "The joint 2026 postdoctoral fellowship is for individual researchers, not organization projects.",
+          "sourceUrl": "https://institutopensi.org.br/novidades/pensi-beja",
+          "checkedOn": "2026-10-15"
+        }
+      ]
+    }
+  ],
+  "beforeFileSha256": {
+    "research/expanded-1.json": "217f1ad6988ec27ae809b23e1724f3f2c77f9b844dde08ccbcb52fa00dd4451a",
+    "research/expanded-eligibility-1.json": "8b673b4e4c08c4f31688cbf2595e0156dced516985bf1f8a889715186eb0027b"
+  },
+  "resultFundRecord": {
+    "id": "recQwDLcdM4kJUZDp",
+    "name": "ISDAO / Initiative Sankofa d’Afrique de l’Ouest",
+    "displayName": "ISDAO / Initiative Sankofa d’Afrique de l’Ouest",
+    "program": "9th Regional Call 2026: Tier1",
+    "description": "An activist-led West African fund strengthening LGBTQ movements through flexible grantmaking, safety, organizational leadership and local philanthropy.",
+    "descriptionBasis": "primary",
+    "sectors": [],
+    "regions": [],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://isdao.org/en/our-identity/",
+    "evidenceUrl": "https://isdao.org/en/our-identity/",
+    "additionalSources": [
+      "https://isdao.org/en/grants-faq/regional/",
+      "https://isdao.org/en/grant/regionales-9e-appel/",
+      "https://isdao.org/en/grants-faq/regional/"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "closed",
+    "accessDetail": "Regional call FAQ says ninth call is closed and repeats October 31, 2026 at 23:59 GMT with no extensions.",
+    "amount": "Explicit total-grant ceilings depend on term: US$5,000 for 6–12 months; US$10,000 for 18–24 months; US$15,000 for 30–36 months. Numeric maximum is the longest-term total, not an annual rate or guaranteed award.",
+    "timing": "Regional call FAQ says ninth call is closed and repeats October 31, 2026 at 23:59 GMT with no extensions.",
+    "deadlineDate": "2026-10-31",
+    "deadlineInstant": "2026-10-31T23:59:00Z",
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [
+      "Website blank",
+      "Sparse record"
+    ],
+    "fieldsFilled": 2,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "recQwDLcdM4kJUZDp",
+      "researchedOn": "2026-10-15",
+      "name": "ISDAO / Initiative Sankofa d’Afrique de l’Ouest",
+      "summary": "An activist-led West African fund strengthening LGBTQ movements through flexible grantmaking, safety, organizational leadership and local philanthropy.",
+      "themes": [],
+      "regions": [],
+      "focus": [
+        "LGBTQ rights",
+        "West African movements",
+        "activist-led funding"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "9th-regional-call2026-tier1",
+          "name": "9th Regional Call 2026: Tier1",
+          "instrument": "grant",
+          "focus": [
+            "LGBTQ rights",
+            "West African movements",
+            "activist-led funding"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [
+              "BJ",
+              "BF",
+              "CI",
+              "GH",
+              "LR",
+              "ML",
+              "NG",
+              "SN",
+              "TG"
+            ],
+            "scope": "Nine West African focus countries: Benin, Burkina Faso, Côte d’Ivoire, Ghana, Liberia, Mali, Nigeria, Senegal and Togo.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "LGBTQI-led groups",
+              "LGBTQI-led organizations",
+              "networks/consortia"
+            ],
+            "fiscalSponsorship": "accepted",
+            "requirements": [
+              "At least 2 years of relevant organizing; systems/staff requirements increase by tier.",
+              "LGBTQI leadership and LGBTQI rights as the main purpose; two independent dated/signed reference letters.",
+              "Country-specific regional eligibility applies; active 8 th-cycle 18–36 month grantees cannot reapply in 9 th cycle.",
+              "Annual budget no more thanUS$85,000."
+            ],
+            "exclusions": [
+              "Individuals",
+              "Government agencies",
+              "Political organizations"
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": null,
+            "max": 15000,
+            "durationMonths": null,
+            "basis": "historical",
+            "note": "Explicit total-grant ceilings depend on term: US$5,000 for 6–12 months; US$10,000 for 18–24 months; US$15,000 for 30–36 months. Numeric maximum is the longest-term total, not an annual rate or guaranteed award."
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://isdao.org/en/grants-faq/regional/",
+            "opensOn": null,
+            "closesOn": "2026-10-31",
+            "deadlineInstant": "2026-10-31T23:59:00Z",
+            "note": "Regional call FAQ says ninth call is closed and repeats October 31, 2026 at 23:59 GMT with no extensions."
+          },
+          "costs": {
+            "supported": [
+              "Core operations",
+              "Projects",
+              "Advocacy",
+              "Organizational strengthening",
+              "Priority travel within organizational proposal"
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.focus",
+                "programs.0.geography",
+                "programs.0.applicants",
+                "programs.0.award",
+                "programs.0.application",
+                "programs.0.costs"
+              ],
+              "url": "https://isdao.org/en/grants-faq/regional/",
+              "note": "Reviewed 9 th Regional Call 2026 — Tier 1: Submit the completed 9 th-cycle form, budget and two dated/signed references by email in English or French by October 31, 2026 at 23:59 GMT. Current call is open. At least 2 years of relevant organizing; systems/staff requirements increase by tier.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "url": "https://isdao.org/en/grants-faq/regional/",
+              "checkedOn": "2026-12-03",
+              "fields": [
+                "application",
+                "unknowns",
+                "award.basis"
+              ],
+              "note": "Regional call FAQ says ninth call is closed and repeats October 31, 2026 at 23:59 GMT with no extensions."
+            }
+          ],
+          "unknowns": [
+            "Actual award term depends on requested duration; all reporting obligations must be current.",
+            "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+          ]
+        },
+        {
+          "id": "9th-regional-call2026-tier2",
+          "name": "9th Regional Call 2026: Tier2",
+          "instrument": "grant",
+          "focus": [
+            "LGBTQ rights",
+            "West African movements",
+            "activist-led funding"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [
+              "BJ",
+              "BF",
+              "CI",
+              "GH",
+              "LR",
+              "ML",
+              "NG",
+              "SN",
+              "TG"
+            ],
+            "scope": "Nine West African focus countries: Benin, Burkina Faso, Côte d’Ivoire, Ghana, Liberia, Mali, Nigeria, Senegal and Togo.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "LGBTQI-led groups",
+              "LGBTQI-led organizations",
+              "networks/consortia"
+            ],
+            "fiscalSponsorship": "accepted",
+            "requirements": [
+              "At least 4 years of relevant organizing; systems/staff requirements increase by tier.",
+              "LGBTQI leadership and LGBTQI rights as the main purpose; two independent dated/signed reference letters.",
+              "Country-specific regional eligibility applies; active 8 th-cycle 18–36 month grantees cannot reapply in 9 th cycle."
+            ],
+            "exclusions": [
+              "Individuals",
+              "Government agencies",
+              "Political organizations"
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": null,
+            "max": 60000,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "Explicit total-grant ceilings depend on term: US$20,000 for 6–12 months; US$40,000 for 18–24 months; US$60,000 for 30–36 months. Numeric maximum is the longest-term total, not an annual rate or guaranteed award."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://isdao.org/en/grants-faq/regional/",
+            "opensOn": null,
+            "closesOn": "2026-10-31",
+            "deadlineInstant": "2026-10-31T23:59:00Z",
+            "note": "Submit the completed 9 th-cycle form, budget and two dated/signed references by email in English or French by October 31, 2026 at 23:59 GMT. Current call is open."
+          },
+          "costs": {
+            "supported": [
+              "Core operations",
+              "Projects",
+              "Advocacy",
+              "Organizational strengthening",
+              "Priority travel within organizational proposal"
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.1.focus",
+                "programs.1.geography",
+                "programs.1.applicants",
+                "programs.1.award",
+                "programs.1.application",
+                "programs.1.costs"
+              ],
+              "url": "https://isdao.org/en/grants-faq/regional/",
+              "note": "Reviewed 9 th Regional Call 2026 — Tier 2: Submit the completed 9 th-cycle form, budget and two dated/signed references by email in English or French by October 31, 2026 at 23:59 GMT. Current call is open. At least 4 years of relevant organizing; systems/staff requirements increase by tier.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "Actual award term depends on requested duration; all reporting obligations must be current."
+          ]
+        },
+        {
+          "id": "9th-regional-call2026-tier3",
+          "name": "9th Regional Call 2026: Tier3",
+          "instrument": "grant",
+          "focus": [
+            "LGBTQ rights",
+            "West African movements",
+            "activist-led funding"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [
+              "BJ",
+              "BF",
+              "CI",
+              "GH",
+              "LR",
+              "ML",
+              "NG",
+              "SN",
+              "TG"
+            ],
+            "scope": "Nine West African focus countries: Benin, Burkina Faso, Côte d’Ivoire, Ghana, Liberia, Mali, Nigeria, Senegal and Togo.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "LGBTQI-led groups",
+              "LGBTQI-led organizations",
+              "networks/consortia"
+            ],
+            "fiscalSponsorship": "accepted",
+            "requirements": [
+              "At least 6 years of relevant organizing; systems/staff requirements increase by tier.",
+              "LGBTQI leadership and LGBTQI rights as the main purpose; two independent dated/signed reference letters.",
+              "Country-specific regional eligibility applies; active 8 th-cycle 18–36 month grantees cannot reapply in 9 th cycle."
+            ],
+            "exclusions": [
+              "Individuals",
+              "Government agencies",
+              "Political organizations"
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": null,
+            "max": 90000,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "Explicit total-grant ceilings depend on term: US$30,000 for 6–12 months; US$60,000 for 18–24 months; US$90,000 for 30–36 months. Numeric maximum is the longest-term total, not an annual rate or guaranteed award."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://isdao.org/en/grants-faq/regional/",
+            "opensOn": null,
+            "closesOn": "2026-10-31",
+            "deadlineInstant": "2026-10-31T23:59:00Z",
+            "note": "Submit the completed 9 th-cycle form, budget and two dated/signed references by email in English or French by October 31, 2026 at 23:59 GMT. Current call is open."
+          },
+          "costs": {
+            "supported": [
+              "Core operations",
+              "Projects",
+              "Advocacy",
+              "Organizational strengthening",
+              "Priority travel within organizational proposal"
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.2.focus",
+                "programs.2.geography",
+                "programs.2.applicants",
+                "programs.2.award",
+                "programs.2.application",
+                "programs.2.costs"
+              ],
+              "url": "https://isdao.org/en/grants-faq/regional/",
+              "note": "Reviewed 9 th Regional Call 2026 — Tier 3: Submit the completed 9 th-cycle form, budget and two dated/signed references by email in English or French by October 31, 2026 at 23:59 GMT. Current call is open. At least 6 years of relevant organizing; systems/staff requirements increase by tier.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "Actual award term depends on requested duration; all reporting obligations must be current."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://isdao.org/en/our-identity/",
+          "title": "Our identity - ISDAO",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://isdao.org/en/grants-faq/regional/",
+          "title": "9 th Regional Call 2026 — Tier 1 — official program guidance",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://isdao.org/en/grant/regionales-9e-appel/",
+          "title": "ISDAO 9 th Regional Call 2026",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://isdao.org/en/grants-faq/regional/",
+          "title": "9th Regional Call 2026: Tier1: freshness review",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus"
+          ],
+          "url": "https://isdao.org/en/our-identity/",
+          "note": "An activist-led West African fund strengthening LGBTQ movements through flexible grantmaking, safety, organizational leadership and local philanthropy.",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "Regional identity is not an exhaustive applicant-country list; individual calls need country and constituency verification. Policy follow-up: Read the current 9 th regional call and English/French FAQ in full. Added October 31, 2026 deadline, three annual tier caps,6–36 month duration logic, leadership/experience rules and explicit fiscal-host access. Annual caps are not mislabeled as total multi-year awards."
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "9th-regional-call2026-tier1",
+    "followUp": {
+      "checkedOn": "2026-10-15",
+      "sourceRecordId": "recQwDLcdM4kJUZDp",
+      "previousStatus": "source_reviewed",
+      "outcome": "program_terms_added",
+      "sources": [
+        {
+          "url": "https://isdao.org/en/grant/regionales-9e-appel/",
+          "title": "ISDAO 9 th Regional Call 2026",
+          "outcome": "policy"
+        },
+        {
+          "url": "https://isdao.org/en/grants-faq/regional/",
+          "title": "9 th Regional Call 2026 — Tier 1 — official program guidance",
+          "outcome": "policy"
+        }
+      ],
+      "notes": "Read the current 9 th regional call and English/French FAQ in full. Added October 31, 2026 deadline, three annual tier caps,6–36 month duration logic, leadership/experience rules and explicit fiscal-host access. Annual caps are not mislabeled as total multi-year awards.",
+      "remainingGaps": [
+        "eligibility"
+      ]
+    }
+  }
+}

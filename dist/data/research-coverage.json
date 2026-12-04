@@ -13,9 +13,9 @@
     "focus": 687,
     "eligibility": 600,
     "numericAward": 187,
-    "currentNumericAward": 87,
+    "currentNumericAward": 72,
     "datedDeadline": 195,
-    "upcomingDatedDeadline": 18,
+    "upcomingDatedDeadline": 17,
     "applicationRoute": 555
   },
   "sourceWarningCount": 5,
@@ -1614,7 +1614,7 @@
       "name": "BC Parks Foundation",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-16",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -1622,11 +1622,12 @@
         "numericAward": false,
         "currentNumericAward": false,
         "datedDeadline": true,
-        "upcomingDatedDeadline": true,
+        "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
         "https://bcparksfoundation.ca/",
+        "https://bcparksfoundation.ca/updates/9-000-bc-students-take-action-for-nature-in-first-year-of-learning-by-nature-grants/",
         "https://bcparksfoundation.ca/updates/9-000-bc-students-take-action-for-nature-in-first-year-of-learning-by-nature-grants/"
       ],
       "retrievals": []
@@ -3677,7 +3678,7 @@
       "name": "Climate Resilience Fund",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -3685,11 +3686,12 @@
         "numericAward": true,
         "currentNumericAward": true,
         "datedDeadline": true,
-        "upcomingDatedDeadline": false,
+        "upcomingDatedDeadline": true,
         "applicationRoute": true
       },
       "sources": [
         "https://www.climateresiliencefund.org/",
+        "https://climatesmartcommunity.org/Funding/",
         "https://climatesmartcommunity.org/Funding/"
       ],
       "retrievals": [],
@@ -4096,20 +4098,21 @@
       "name": "Community Foundation of Puerto Rico",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": true,
-        "currentNumericAward": true,
+        "currentNumericAward": false,
         "datedDeadline": true,
         "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
         "https://www.fcpr.org/",
-        "https://www.fcpr.org/becabenitomasso/"
+        "https://www.fcpr.org/becabenitomasso/",
+        "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf"
       ],
       "retrievals": [],
       "followUp": {
@@ -4174,19 +4177,20 @@
       "name": "Community Foundation of the Mahoning Valley",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": true,
-        "currentNumericAward": true,
+        "currentNumericAward": false,
         "datedDeadline": true,
         "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
         "https://www.cfmv.org/about-us/",
+        "https://www.cfmv.org/grant-opportunities/",
         "https://www.cfmv.org/grant-opportunities/"
       ],
       "retrievals": [],
@@ -7282,13 +7286,13 @@
       "name": "Fonds pour les Femmes Congolaises (FFC) – DRC Women’s Fund",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 5,
+      "sourceCount": 6,
       "programCount": 1,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": true,
-        "currentNumericAward": true,
+        "currentNumericAward": false,
         "datedDeadline": true,
         "upcomingDatedDeadline": false,
         "applicationRoute": true
@@ -7298,7 +7302,8 @@
         "https://www.ffcrdc.org/programmes/",
         "https://www.ffcrdc.org/autonomisation-economique/",
         "https://usercontent.one/wp/www.ffcrdc.org/wp-content/uploads/2026/10/FFC_APPEL-A-PROJET-RKV-CERTIFIE.pdf?media=1747864837",
-        "https://www.ffcrdc.org/appel-a-projet-general-n-01-p-g-ffcrdc-2027/"
+        "https://www.ffcrdc.org/appel-a-projet-general-n-01-p-g-ffcrdc-2027/",
+        "https://usercontent.one/wp/www.ffcrdc.org/wp-content/uploads/2026/10/FFC_APPEL-A-PROJET-RKV-CERTIFIE.pdf?media=1747864837"
       ],
       "retrievals": [],
       "followUp": {
@@ -7954,7 +7959,7 @@
       "name": "Fundación Comunitaria de Puerto Rico (FCPR)",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 5,
+      "sourceCount": 6,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -7970,7 +7975,8 @@
         "https://www.fcpr.org/donativos-y-becas/",
         "https://www.fcpr.org/en/convocatoria-sbia-2026/",
         "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf",
-        "https://www.fcpr.org/en/becabenitomasso/"
+        "https://www.fcpr.org/en/becabenitomasso/",
+        "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf"
       ],
       "retrievals": [],
       "followUp": {
@@ -8270,29 +8276,24 @@
       "name": "Fundo Casa Socioambiental (Casa Socio-Environmental Fund, Brazil)",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 3,
+      "sourceCount": 4,
       "programCount": 2,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": true,
-        "currentNumericAward": true,
+        "currentNumericAward": false,
         "datedDeadline": true,
-        "upcomingDatedDeadline": true,
+        "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
         "https://casa.org.br/chamada-simplificada-fundo-casa-vai-apoiar-ate-100-iniciativas-comunitarias-em-estagio-inicial-ou-em-retomada-de-atividades/",
         "https://casa.org.br/chamadas/apoio-emergencial-incendios-e-resiliencia-climatica-2026/",
-        "https://bd.casa.org.br/CasaDigital/Create?chamadaId=71"
+        "https://bd.casa.org.br/CasaDigital/Create?chamadaId=71",
+        "https://casa.org.br/chamadas/apoio-emergencial-incendios-e-resiliencia-climatica-2026/"
       ],
-      "retrievals": [
-        {
-          "url": "https://casa.org.br/en/calls/",
-          "checkedOn": "2026-11-24",
-          "outcome": "unreachable"
-        }
-      ]
+      "retrievals": []
     },
     {
       "sourceRecordId": "recxh6ndvgIOLOkyS",
@@ -9090,7 +9091,7 @@
       "name": "Guy’s & St Thomas’ Charity (Guy’s & St Thomas’ Foundation)",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 5,
+      "sourceCount": 6,
       "programCount": 2,
       "fields": {
         "focus": true,
@@ -9106,7 +9107,8 @@
         "https://urbanhealth.org.uk/partnerships/become-a-partner",
         "https://www.jrnyconsulting.com/reducinginequalities",
         "https://urbanhealth.org.uk/who-we-are/guys-st-thomas-foundation",
-        "https://urbanhealth.org.uk/wp-content/uploads/2025/12/Delivery-partner-black-maternal-and-mental-health-FAQs.pdf"
+        "https://urbanhealth.org.uk/wp-content/uploads/2025/12/Delivery-partner-black-maternal-and-mental-health-FAQs.pdf",
+        "https://www.jrnyconsulting.com/reducinginequalities"
       ],
       "retrievals": [],
       "followUp": {
@@ -9565,13 +9567,13 @@
       "name": "HER Fund (Hong Kong)",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 3,
+      "sourceCount": 4,
       "programCount": 1,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": true,
-        "currentNumericAward": true,
+        "currentNumericAward": false,
         "datedDeadline": true,
         "upcomingDatedDeadline": false,
         "applicationRoute": true
@@ -9579,6 +9581,7 @@
       "sources": [
         "https://herfund.org.hk/tc/",
         "https://herfund.org.hk/en/article/grant",
+        "https://herfund.org.hk/en/work/events/detail/30041516911100005",
         "https://herfund.org.hk/en/work/events/detail/30041516911100005"
       ],
       "retrievals": [],
@@ -10230,7 +10233,7 @@
       "name": "Indigenous Youth Roots",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 3,
+      "sourceCount": 4,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -10244,7 +10247,8 @@
       "sources": [
         "https://indigenousyouthroots.ca/",
         "https://indigenousyouthroots.ca/creation-community-grants",
-        "https://indigenousyouthroots.ca/faq-items/how-are-funding-decisions-made"
+        "https://indigenousyouthroots.ca/faq-items/how-are-funding-decisions-made",
+        "https://indigenousyouthroots.ca/creation-community-grants"
       ],
       "retrievals": []
     },
@@ -10875,7 +10879,7 @@
       "name": "International Trans Fund (ITF)",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-16",
-      "sourceCount": 1,
+      "sourceCount": 3,
       "programCount": 2,
       "fields": {
         "focus": true,
@@ -10887,6 +10891,8 @@
         "applicationRoute": true
       },
       "sources": [
+        "https://www.transfund.org/apply-for-a-grant",
+        "https://www.transfund.org/apply-for-a-grant",
         "https://www.transfund.org/apply-for-a-grant"
       ],
       "retrievals": []
@@ -10912,20 +10918,45 @@
         "https://www.isocfoundation.org/grant-programme/research-grant-programme/",
         "https://www.isocfoundation.org/grant-programme/community-centered-connectivity/"
       ],
-      "retrievals": []
+      "retrievals": [
+        {
+          "url": "https://www.isocfoundation.org/grant-programme/community-centered-connectivity/",
+          "finalUrl": "https://www.isocfoundation.org/grant-programme/community-centered-connectivity/",
+          "checkedOn": "2026-11-30",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "081704a9b085a0af27679224dbb3b2b5c583fa492b6c975057a648a4cf83cf25"
+        },
+        {
+          "url": "https://www.isocfoundation.org/faq/information-for-prospective-grantees/",
+          "finalUrl": "https://www.isocfoundation.org/faq/information-for-prospective-grantees/",
+          "checkedOn": "2026-11-30",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "6eb953f7a2c4e026486e9a4827210fdcf33c0b6bba9bf7a40e3e371ed5bc85aa"
+        },
+        {
+          "url": "https://www.isocfoundation.org/faq/information-for-current-grantees/",
+          "finalUrl": "https://www.isocfoundation.org/faq/information-for-current-grantees/",
+          "checkedOn": "2026-11-30",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "66a02652e580f03257cb9cd90c60d5aff7f956daef91e5a015c177858749ace3"
+        }
+      ]
     },
     {
       "sourceRecordId": "recQwDLcdM4kJUZDp",
       "name": "ISDAO / Initiative Sankofa d’Afrique de l’Ouest",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 3,
+      "sourceCount": 6,
       "programCount": 3,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": true,
-        "currentNumericAward": true,
+        "currentNumericAward": false,
         "datedDeadline": true,
         "upcomingDatedDeadline": false,
         "applicationRoute": true
@@ -10933,7 +10964,10 @@
       "sources": [
         "https://isdao.org/en/our-identity/",
         "https://isdao.org/en/grants-faq/regional/",
-        "https://isdao.org/en/grant/regionales-9e-appel/"
+        "https://isdao.org/en/grant/regionales-9e-appel/",
+        "https://isdao.org/en/grants-faq/regional/",
+        "https://isdao.org/en/grants-faq/regional/",
+        "https://isdao.org/en/grants-faq/regional/"
       ],
       "retrievals": [],
       "followUp": {
@@ -10985,19 +11019,20 @@
       "name": "Jacobs Foundation",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": true,
-        "currentNumericAward": true,
+        "currentNumericAward": false,
         "datedDeadline": true,
         "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
         "https://jacobsfoundation.org/",
+        "https://jacobsfoundation.org/bold-celebrates-its-10th-birthday-by-launching-the-science-communication-fellowship/",
         "https://jacobsfoundation.org/bold-celebrates-its-10th-birthday-by-launching-the-science-communication-fellowship/"
       ],
       "retrievals": [],
@@ -11257,7 +11292,7 @@
         "numericAward": false,
         "currentNumericAward": false,
         "datedDeadline": true,
-        "upcomingDatedDeadline": true,
+        "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
@@ -12109,13 +12144,13 @@
       "name": "Lever for Change",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 5,
+      "sourceCount": 6,
       "programCount": 1,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": true,
-        "currentNumericAward": true,
+        "currentNumericAward": false,
         "datedDeadline": true,
         "upcomingDatedDeadline": false,
         "applicationRoute": true
@@ -12125,6 +12160,7 @@
         "https://leverforchange.org/about-us/",
         "https://leverforchange.org/open-calls/boundless-san-francisco/",
         "https://boundless-sf.leverforchange.org/rules",
+        "https://boundless-sf.leverforchange.org/timeline",
         "https://boundless-sf.leverforchange.org/timeline"
       ],
       "retrievals": [],
@@ -12377,7 +12413,7 @@
       "name": "Lush Charities (Charity Pot)",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 3,
+      "sourceCount": 5,
       "programCount": 2,
       "fields": {
         "focus": true,
@@ -12391,7 +12427,9 @@
       "sources": [
         "https://weare.lush.com/lush-life/our-giving/",
         "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
-        "https://www.lush.com/au/en/a/au-charity-pot-funding-guidelines"
+        "https://www.lush.com/au/en/a/au-charity-pot-funding-guidelines",
+        "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+        "https://form.jotform.com/LushCharityPot/charity-pot-grant-application"
       ],
       "retrievals": [],
       "followUp": {
@@ -12432,7 +12470,7 @@
       "name": "Lush Charity Pot (Lush Cosmetics’ Charity Pot Program)",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 2,
+      "sourceCount": 4,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -12445,7 +12483,9 @@
       },
       "sources": [
         "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
-        "https://www.lush.com/de/de/a/charity-pot-funding-guidelines"
+        "https://www.lush.com/de/de/a/charity-pot-funding-guidelines",
+        "https://www.lush.com/ie/en/a/charity-pot-funding-guidelines",
+        "https://form.jotform.com/LushCharityPot/charity-pot-grant-application"
       ],
       "retrievals": []
     },
@@ -13136,18 +13176,19 @@
       "name": "MIT Solve",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-16",
-      "sourceCount": 1,
+      "sourceCount": 2,
       "programCount": 1,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": true,
-        "currentNumericAward": true,
+        "currentNumericAward": false,
         "datedDeadline": true,
         "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
+        "https://solve.mit.edu/challenges/2027-global-climate-challenge",
         "https://solve.mit.edu/challenges/2027-global-climate-challenge"
       ],
       "retrievals": []
@@ -15204,13 +15245,13 @@
       "name": "Pisces Foundation",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 3,
+      "sourceCount": 4,
       "programCount": 1,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": true,
-        "currentNumericAward": true,
+        "currentNumericAward": false,
         "datedDeadline": true,
         "upcomingDatedDeadline": false,
         "applicationRoute": true
@@ -15218,6 +15259,7 @@
       "sources": [
         "https://piscesfoundation.org/blog/coming-soon-san-francisco-open-funding-opportunity/",
         "https://piscesfoundation.org/wp-content/uploads/2026/10/SF-Open-Call-Frequently-Asked-Questions_FAQs.pdf",
+        "https://piscesfoundation.org/partners/san-francisco-open-funding-opportunity/",
         "https://piscesfoundation.org/partners/san-francisco-open-funding-opportunity/"
       ],
       "retrievals": []
@@ -16409,19 +16451,20 @@
       "name": "Rockefeller Philanthropy Advisors (RPA)",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-16",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": true,
-        "currentNumericAward": true,
+        "currentNumericAward": false,
         "datedDeadline": true,
         "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
         "https://www.rockpa.org/",
+        "https://www.rockpa.org/visa-foundation/",
         "https://www.rockpa.org/visa-foundation/"
       ],
       "retrievals": [],
@@ -17987,7 +18030,7 @@
       "name": "Susan Thompson Buffett Foundation (STBF)",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 5,
+      "sourceCount": 6,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -17995,7 +18038,7 @@
         "numericAward": false,
         "currentNumericAward": false,
         "datedDeadline": true,
-        "upcomingDatedDeadline": false,
+        "upcomingDatedDeadline": true,
         "applicationRoute": true
       },
       "sources": [
@@ -18003,7 +18046,8 @@
         "https://www.buffettscholarships.org/eligibility-selection",
         "https://www.buffettscholarships.org/applicant-faq",
         "https://www.buffettscholarships.org/applicants",
-        "https://www.buffettscholarships.org/applicant-faq"
+        "https://www.buffettscholarships.org/applicant-faq",
+        "https://www.buffettscholarships.org/applicants"
       ],
       "retrievals": []
     },
@@ -19367,7 +19411,7 @@
       "name": "UHAI – East African Sexual Health and Rights Initiative (EASHRI)",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 3,
+      "sourceCount": 4,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -19381,7 +19425,8 @@
       "sources": [
         "https://drive.google.com/file/d/1Zix33lTuHb-USNh8qqdXEu3_n5YMmk5W/view",
         "https://uhai-eashri.org/mt-content/uploads/2023/01/jan-2023-uhai-eashri-vacancy-programme-assistant-grants-administration.pdf",
-        "https://ke.linkedin.com/company/uhai-eashri"
+        "https://ke.linkedin.com/company/uhai-eashri",
+        "https://docs.google.com/forms/d/e/1FAIpQLScp-VlwI0rIcuLFKpfcNUVSgrAexGv_DjbkrP8ljXyBbeyPpg/viewform?usp=publish-editor"
       ],
       "retrievals": [],
       "followUp": {
@@ -20403,20 +20448,21 @@
       "name": "Wikimedia Foundation",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": true,
-        "currentNumericAward": true,
+        "currentNumericAward": false,
         "datedDeadline": true,
         "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
         "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
-        "https://meta.wikimedia.org/wiki/Grants:Programs/Wikimedia_Community_Fund/Rapid_Fund"
+        "https://meta.wikimedia.org/wiki/Grants:Programs/Wikimedia_Community_Fund/Rapid_Fund",
+        "https://meta.wikimedia.org/wiki/Grants:Project/Rapid"
       ],
       "retrievals": []
     },
@@ -20701,13 +20747,13 @@
       "name": "Women Win",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 6,
+      "sourceCount": 7,
       "programCount": 1,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": true,
-        "currentNumericAward": true,
+        "currentNumericAward": false,
         "datedDeadline": true,
         "upcomingDatedDeadline": false,
         "applicationRoute": true
@@ -20718,7 +20764,8 @@
         "https://www.onsidefund.org/onside-2025",
         "https://www.resiliencefundforwomen.org/apply",
         "https://www.womenwin.org/what-we-do/democratisation-of-philanthropy/",
-        "https://playground.womenwin.org/democratising-philanthropy/experience/"
+        "https://playground.womenwin.org/democratising-philanthropy/experience/",
+        "https://www.resiliencefundforwomen.org/apply"
       ],
       "retrievals": [],
       "followUp": {
@@ -21222,8 +21269,8 @@
       "name": "NLnet Foundation",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 11,
-      "programCount": 5,
+      "sourceCount": 20,
+      "programCount": 6,
       "fields": {
         "focus": true,
         "eligibility": true,
@@ -21244,7 +21291,16 @@
         "https://nlnet.nl/news/2026/20261103-call.html",
         "https://nlnet.nl/restack/guideforapplicants/",
         "https://nlnet.nl/foundation/policies/generativeAI/2.0/",
-        "https://nlnet.nl/restack/faq/"
+        "https://nlnet.nl/restack/faq/",
+        "https://nlnet.nl/news/2026/20260903-call.html",
+        "https://nlnet.nl/restack/",
+        "https://nlnet.nl/codesupply/",
+        "https://nlnet.nl/codesupply/guideforapplicants/",
+        "https://nlnet.nl/codesupply/eligibility/",
+        "https://nlnet.nl/codesupply/faq/",
+        "https://nlnet.nl/foundation/policies/generativeAI/2.0/",
+        "https://nlnet.nl/foundation/",
+        "https://nlnet.nl/propose/"
       ],
       "retrievals": []
     },
@@ -21296,7 +21352,7 @@
       "name": "D-Prize",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 3,
+      "sourceCount": 5,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -21304,12 +21360,14 @@
         "numericAward": true,
         "currentNumericAward": true,
         "datedDeadline": true,
-        "upcomingDatedDeadline": false,
+        "upcomingDatedDeadline": true,
         "applicationRoute": true
       },
       "sources": [
         "https://d-prize.org/",
         "https://d-prize.org/faqs",
+        "https://d-prize.org/extension",
+        "https://d-prize.org/",
         "https://d-prize.org/extension"
       ],
       "retrievals": []
@@ -21319,13 +21377,13 @@
       "name": "Whitley Fund for Nature",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 4,
+      "sourceCount": 5,
       "programCount": 1,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": true,
-        "currentNumericAward": true,
+        "currentNumericAward": false,
         "datedDeadline": true,
         "upcomingDatedDeadline": false,
         "applicationRoute": true
@@ -21334,7 +21392,8 @@
         "https://whitleyaward.org/apply-for-conservation-funding/apply-for-a-whitley-award/",
         "https://whitleyaward.org/apply-for-conservation-funding/eligibility/",
         "https://whitleyaward.org/2026/10/07/a-guide-to-applying-for-a-whitley-award/",
-        "https://d2pmqwflrfqd3y.cloudfront.net/content/uploads/2026/07/30161009/2027-WhitleyAward_EligibleCountries.pdf"
+        "https://d2pmqwflrfqd3y.cloudfront.net/content/uploads/2026/07/30161009/2027-WhitleyAward_EligibleCountries.pdf",
+        "https://whitleyaward.org/apply-for-conservation-funding/apply-for-a-whitley-award/"
       ],
       "retrievals": []
     },
@@ -21389,7 +21448,7 @@
       "name": "Mozilla Foundation",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 5,
+      "sourceCount": 6,
       "programCount": 2,
       "fields": {
         "focus": true,
@@ -21405,7 +21464,8 @@
         "https://www.mozillafoundation.org/ca/what-we-do/grantmaking/incubator/human-scale-ai/call-for-proposals/faqs/",
         "https://www.mozillafoundation.org/documents/501/Mozilla_Foundation_Grant_Eligibility_Guidelines_tNhKrgM.pdf",
         "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
-        "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/"
+        "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/",
+        "https://www.mozillafoundation.org/en/what-we-do/grantmaking/incubator/human-scale-ai/call-for-proposals/"
       ],
       "retrievals": []
     },
@@ -21437,7 +21497,7 @@
       "name": "International Climate Initiative / GIZ",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 2,
+      "sourceCount": 4,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -21445,12 +21505,14 @@
         "numericAward": true,
         "currentNumericAward": true,
         "datedDeadline": true,
-        "upcomingDatedDeadline": false,
+        "upcomingDatedDeadline": true,
         "applicationRoute": true
       },
       "sources": [
         "https://iki-small-grants.de/funding/",
-        "https://iki-small-grants.de/wp-content/uploads/2026/10/Funding-Information-2027-Call-8.pdf"
+        "https://iki-small-grants.de/wp-content/uploads/2026/10/Funding-Information-2027-Call-8.pdf",
+        "https://iki-small-grants.de/funding/",
+        "https://oap.iki-small-grants.de/"
       ],
       "retrievals": []
     },
@@ -21459,7 +21521,7 @@
       "name": "The Awesome Foundation",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -21467,12 +21529,13 @@
         "numericAward": false,
         "currentNumericAward": false,
         "datedDeadline": true,
-        "upcomingDatedDeadline": true,
+        "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
         "https://www.awesomefoundation.org/en/chapters/conservationandclimate",
-        "https://www.awesomefoundation.org/en/faq"
+        "https://www.awesomefoundation.org/en/faq",
+        "https://www.awesomefoundation.org/en/chapters/conservationandclimate"
       ],
       "retrievals": []
     },
@@ -21936,7 +21999,7 @@
       "name": "Zero Foodprint",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -21949,7 +22012,8 @@
       },
       "sources": [
         "https://www.zerofoodprint.org/apply",
-        "https://drive.google.com/file/d/1hXD6faJRzOoUKe5kexyv9l1G2tl5-IOa/view"
+        "https://drive.google.com/file/d/1hXD6faJRzOoUKe5kexyv9l1G2tl5-IOa/view",
+        "https://www.zerofoodprint.org/apply"
       ],
       "retrievals": []
     },
@@ -22465,7 +22529,7 @@
         "numericAward": true,
         "currentNumericAward": true,
         "datedDeadline": true,
-        "upcomingDatedDeadline": true,
+        "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
@@ -23181,7 +23245,7 @@
       "name": "California Public Utilities Commission",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 1,
+      "sourceCount": 2,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -23193,6 +23257,7 @@
         "applicationRoute": true
       },
       "sources": [
+        "https://www.cpuc.ca.gov/capacitygrants",
         "https://www.cpuc.ca.gov/capacitygrants"
       ],
       "retrievals": []
@@ -23289,7 +23354,7 @@
       "name": "Rocket Pool DAO",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -23302,7 +23367,8 @@
       },
       "sources": [
         "https://dao.rocketpool.net/t/round-42-gmc-call-for-grant-applications-deadline-is-november-7/4070",
-        "https://rocketpool.net/governance/grants-management-committee"
+        "https://rocketpool.net/governance/grants-management-committee",
+        "https://dao.rocketpool.net/t/round-42-gmc-call-for-grant-applications-deadline-is-november-7/4070"
       ],
       "retrievals": []
     },
@@ -23442,13 +23508,13 @@
       "name": "Hacker Initiative",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 4,
+      "sourceCount": 5,
       "programCount": 1,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": true,
-        "currentNumericAward": true,
+        "currentNumericAward": false,
         "datedDeadline": true,
         "upcomingDatedDeadline": false,
         "applicationRoute": true
@@ -23457,7 +23523,8 @@
         "https://hackerinitiative.org/",
         "https://docs.google.com/forms/d/e/1FAIpQLSc_6C9WO9PEXS3r1BN_Qq5LOL9xtoEux0pC6xTmxUlpxlanxg/viewform",
         "https://hackerinitiative.org/grant-guidelines/",
-        "https://hackerinitiative.org/application-faq/"
+        "https://hackerinitiative.org/application-faq/",
+        "https://docs.google.com/forms/d/e/1FAIpQLSc_6C9WO9PEXS3r1BN_Qq5LOL9xtoEux0pC6xTmxUlpxlanxg/viewform"
       ],
       "retrievals": []
     },
@@ -23488,7 +23555,7 @@
       "name": "People Powered",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 1,
+      "sourceCount": 2,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -23500,6 +23567,7 @@
         "applicationRoute": true
       },
       "sources": [
+        "https://www.peoplepowered.org/climate-democracy-accelerator",
         "https://www.peoplepowered.org/climate-democracy-accelerator"
       ],
       "retrievals": []
@@ -23535,7 +23603,7 @@
       "name": "Fundo Brasileiro para a Biodiversidade (FUNBIO)",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 2,
       "fields": {
         "focus": true,
@@ -23548,13 +23616,14 @@
       },
       "sources": [
         "https://chamadas.funbio.org.br/floresta-viva-sao-francisco",
-        "https://chamadas.funbio.org.br/articulacao-institucional"
+        "https://chamadas.funbio.org.br/articulacao-institucional",
+        "https://chamadas.funbio.org.br/floresta-viva-sao-francisco"
       ],
       "retrievals": []
     }
   ],
   "notes": "All original and supplemental records have a research disposition. Source overviews, program terms and failed/unresolved checks are distinct. Unknown terms remain unknown. Retrieval entries describe collection, not a claim that terms were verified. Original30 pilot reviews were retained from October14; expanded research was checked October15.",
-  "compiledAt": "2026-11-24T07:19:55.238376+00:00",
+  "compiledAt": "2026-12-03T23:36:03.057374+00:00",
   "fieldDefinitions": {
     "currentNumericAward": "A numeric amount in published program terms, even if that intake is closed; not a promise of current availability.",
     "datedDeadline": "At least one source closing date, including historical or closed calls.",

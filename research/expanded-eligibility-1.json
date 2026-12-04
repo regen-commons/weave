@@ -260,19 +260,6 @@
       "checkedOn": "2026-10-15"
     },
     {
-      "fundId": "recQwDLcdM4kJUZDp",
-      "programId": "9th-regional-call2026-tier1",
-      "field": "applicantType",
-      "operator": "exclude",
-      "values": [
-        "individual",
-        "public-body"
-      ],
-      "reason": "ISDAO’s regional FAQ expressly excludes projects from individuals and government agencies.",
-      "sourceUrl": "https://isdao.org/en/grants-faq/regional/",
-      "checkedOn": "2026-10-15"
-    },
-    {
       "fundId": "recNRkQyG1uiWaBKN",
       "programId": "national-grant-making-coordinating-organisation2026",
       "field": "applicantBaseCountry",
@@ -340,42 +327,6 @@
       "checkedOn": "2026-10-15"
     },
     {
-      "fundId": "recFP7B5PK11Bj8lO",
-      "programId": "general-call01-p-g-ffcrdc-2027",
-      "field": "workCountries",
-      "operator": "only",
-      "values": [
-        "CD"
-      ],
-      "reason": "The 2027 call requires women/girls-rights projects in the Democratic Republic of Congo.",
-      "sourceUrl": "https://usercontent.one/wp/www.ffcrdc.org/wp-content/uploads/2026/10/FFC_APPEL-A-PROJET-RKV-CERTIFIE.pdf?media=1747864837",
-      "checkedOn": "2026-10-15"
-    },
-    {
-      "fundId": "recOXHELOLzKeWy1h",
-      "programId": "benitomass-scholarship-2026-annual-award",
-      "field": "applicantType",
-      "operator": "only",
-      "values": [
-        "individual"
-      ],
-      "reason": "This programme is a scholarship for individual students, not an organization grant.",
-      "sourceUrl": "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf",
-      "checkedOn": "2026-10-15"
-    },
-    {
-      "fundId": "recOXHELOLzKeWy1h",
-      "programId": "benitomass-scholarship-2026-annual-award",
-      "field": "applicantBaseCountry",
-      "operator": "only",
-      "values": [
-        "PR"
-      ],
-      "reason": "The 2026 scholarship requires permanent residence in Puerto Rico; identity and study conditions remain manual.",
-      "sourceUrl": "https://www.fcpr.org/wp-content/uploads/2026/09/Guia-2026-Fondo-de-Becas-Benito-Masso.pdf",
-      "checkedOn": "2026-10-15"
-    },
-    {
       "fundId": "rec6CaoLQP7toDdP1",
       "programId": "ingfoundation-organizational-grantmaking",
       "field": "applicantType",
@@ -397,21 +348,6 @@
       ],
       "reason": "This closed scholarship call is exclusively for individual Roma students.",
       "sourceUrl": "https://socialachievement.org/web/files/projects/67/files_en/Call%20for%20Applications%202023-2024%20EN.pdf",
-      "checkedOn": "2026-10-15"
-    },
-    {
-      "fundId": "rectpu5AusFN6GlTS",
-      "programId": "resiliencefund-forwomen-inglobalvaluechains-2026-round",
-      "field": "applicantBaseCountry",
-      "operator": "only",
-      "values": [
-        "BD",
-        "KH",
-        "IN",
-        "VN"
-      ],
-      "reason": "This 2026 round expressly limits applicant community NGOs to Bangladesh, Cambodia, India, Vietnam.",
-      "sourceUrl": "https://www.resiliencefundforwomen.org/apply",
       "checkedOn": "2026-10-15"
     },
     {

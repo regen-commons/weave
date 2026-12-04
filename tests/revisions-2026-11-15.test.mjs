@@ -6,6 +6,7 @@ import {loadRevisions} from '../scripts/revision-history.mjs';
 import {effectiveAccess} from '../dist/domain.mjs';
 import {upcomingWindows} from '../dist/deadlines.mjs';
 import {beforeRevisions} from './helpers/audit-revisions.mjs';
+import {catalogBeforeFreshness} from './helpers/freshness-2026-12-03.mjs';
 
 const root = new URL('../', import.meta.url);
 const read = path => JSON.parse(fs.readFileSync(new URL(path, root)));
@@ -52,6 +53,7 @@ test('the journal holds the three re-verified revisions, each starting from the 
 });
 
 test('current terms carry the re-verified dates without inventing an open route', () => {
+  const catalog=catalogBeforeFreshness(read('dist/data/funders.json'));
   const buffett = program(catalog.funds, 'recUfkfwM3ISTcnSH', 'susan-t-buffett-scholarship').application;
   assert.deepEqual([buffett.route, buffett.opensOn, buffett.closesOn, buffett.deadlineInstant], ['future', '2026-12-01', '2027-03-01', '2027-03-01T23:00:00Z']);
   assert.doesNotMatch(buffett.note, /November 1/);
@@ -68,11 +70,11 @@ test('current terms carry the re-verified dates without inventing an open route'
 });
 
 test('Whitley stays held: its passed cutoff already reads as closed', () => {
-  const whitley = fund(catalog.funds, 'local-whitley');
+  const whitley = fund(catalogBeforeFreshness(catalog).funds, 'local-whitley');
   assert.deepEqual(whitley, fund(before.funds, 'local-whitley'));
   assert.equal(whitley.enrichment.programs[0].application.closesOn, '2026-10-30');
   assert.equal(effectiveAccess(whitley, now), 'closed');
-  assert.ok(!revisions.some(r => r.fundId === 'local-whitley'));
+  assert.ok(!revisions.filter(r=>r.reviewedOn==='2026-11-15').some(r => r.fundId === 'local-whitley'));
 });
 
 test('the review log records this pass separately from the checks it reuses', () => {

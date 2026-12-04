@@ -1,7 +1,7 @@
 {
   "version": 1,
   "dataset": "fund-ranking-v1",
-  "rankedAt": "2026-11-23T08:31:21.171Z",
+  "rankedAt": "2026-12-03T23:36:03.057Z",
   "depth": 5,
   "collation": "en-US",
   "paths": {
@@ -14,10 +14,10 @@
       "name": "Listening to Nature Taraba",
       "keyword": [
         {"id":"rec6wQIVWX6v3SjAi::climate-and-special-interest-partnerships","name":"Kreitman Foundation: Climate and special-interest partnerships"},
+        {"id":"local-iki::iki-small-grants-2027","name":"International Climate Initiative / GIZ: IKI Small Grants: eighth call 2027"},
         {"id":"local-rufford::rufford-first","name":"The Rufford Foundation: First Rufford Small Grant"},
         {"id":"recXGvyBoEq7aWuGe::clua-alliance-grantmaking","name":"Climate and Land Use Alliance (CLUA): CLUA alliance grantmaking"},
-        {"id":"recS2Rk0zuF9VWK6K::conservation-partnerships","name":"Synchronicity Earth: Conservation partnerships"},
-        {"id":"local-cfh::cfh-project-grants","name":"Conservation, Food and Health Foundation: Conservation, Food and Health project grants"}
+        {"id":"recS2Rk0zuF9VWK6K::conservation-partnerships","name":"Synchronicity Earth: Conservation partnerships"}
       ],
       "funding": [
         {"id":"local-ma-earth::ma-earth-round4","name":"Ma Earth: Ma Earth Round 4"},
@@ -38,10 +38,10 @@
       "name": "Rio Claro Mangrove Restoration",
       "keyword": [
         {"id":"local-cfh::cfh-project-grants","name":"Conservation, Food and Health Foundation: Conservation, Food and Health project grants"},
+        {"id":"local-iki::iki-small-grants-2027","name":"International Climate Initiative / GIZ: IKI Small Grants: eighth call 2027"},
         {"id":"local-pollination::pollination-seed","name":"The Pollination Project: Seed grants"},
         {"id":"local-walmart::walmart-spark-good-cycle3-2026","name":"Walmart: Spark Good Local Grants: cycle 3, 2026"},
-        {"id":"local-rufford::rufford-first","name":"The Rufford Foundation: First Rufford Small Grant"},
-        {"id":"recSZN9ckNi2cuE1y::beni-confiscati-alle-mafie-2026-initiative","name":"Fondazione Con Il Sud: Beni confiscati alle mafie: 2026 initiative"}
+        {"id":"local-rufford::rufford-first","name":"The Rufford Foundation: First Rufford Small Grant"}
       ],
       "funding": [
         {"id":"recS2Rk0zuF9VWK6K::conservation-partnerships","name":"Synchronicity Earth: Conservation partnerships"},
@@ -87,9 +87,9 @@
       "keyword": [
         {"id":"local-cdfw::cdfw-mojave-tortoise-2026","name":"California Department of Fish and Wildlife: Mojave Desert Tortoise Recovery: 2026 call"},
         {"id":"local-california-dwr::ca-urban-streams-2026","name":"California Department of Water Resources: Urban Streams Restoration Program: 2026 solicitation"},
+        {"id":"rec9fBEyvIAOuPbVi::climate-smart-communities-initiative2027","name":"Climate Resilience Fund: Climate Smart Communities Initiative 2027"},
         {"id":"rec9ttY0jGlmSZgaw::louisiana-gulf-coast-grantmaking-project","name":"Deep South Center for Environmental Justice: Louisiana Gulf Coast Grantmaking Project"},
-        {"id":"local-usda-nrcs::nrcs-cig-classic","name":"USDA Natural Resources Conservation Service: Conservation Innovation Grants: Classic"},
-        {"id":"rec9FdEN4bn9T14tO::strategic-grantmaking-and-loi-policy","name":"John D. & Catherine T. MacArthur Foundation: Strategic grantmaking and LOI policy"}
+        {"id":"local-usda-nrcs::nrcs-cig-classic","name":"USDA Natural Resources Conservation Service: Conservation Innovation Grants: Classic"}
       ],
       "funding": [
         {"id":"local-california-dwr::ca-urban-streams-2026","name":"California Department of Water Resources: Urban Streams Restoration Program: 2026 solicitation"},
@@ -133,11 +133,11 @@
     "fr-06": {
       "name": "Circular Supply Chain Traceability Platform",
       "keyword": [
+        {"id":"local-nlnet::nlnet-codesupply-call2-2027","name":"NLnet Foundation: CodeSupply: second call, January 2027"},
         {"id":"local-github-secure-oss::github-secure-oss","name":"GitHub: Secure Open Source Fund"},
         {"id":"recu4Uz6BAlTZmsjv::2027-global-climate-challenge","name":"MIT Solve: 2027 Global Climate Challenge"},
         {"id":"local-arbitrum-foundation::arbifuel","name":"Arbitrum Foundation: ArbiFuel: gas sponsorship"},
-        {"id":"recMeowpS3NjVI8E9::azim-premji-ngo-grants","name":"Azim Premji Foundation: Grants to not-for-profit organisations"},
-        {"id":"local-cdfw::cdfw-golden-mussel-delta-2026","name":"California Department of Fish and Wildlife: Delta golden mussel decontamination and control sites, 2026"}
+        {"id":"recMeowpS3NjVI8E9::azim-premji-ngo-grants","name":"Azim Premji Foundation: Grants to not-for-profit organisations"}
       ],
       "funding": [
         {"id":"recPlQHG3eeKsKSKC::thematic-project-support-grants","name":"SAGE Fund (Strengthening Accountability...): Thematic project-support grants"},
@@ -208,8 +208,8 @@
         {"id":"recL861Z2dFguYZJ1::humanities-in-place","name":"Mellon Foundation: Humanities in Place"},
         {"id":"recngyJvK8E46evcP::katapult-ocean-seed-to-series-b-impact-investment","name":"Katapult: Katapult Ocean: seed to Series B impact investment"},
         {"id":"recMeowpS3NjVI8E9::azim-premji-ngo-grants","name":"Azim Premji Foundation: Grants to not-for-profit organisations"},
-        {"id":"local-funbio::funbio-floresta-viva-sao-francisco-2026","name":"Fundo Brasileiro para a Biodiversidade (FUNBIO): Floresta Viva: Águas do São Francisco, Edital 04/2026"},
-        {"id":"rece79DyyxR5xz6Ik::legacy-rapid-fund","name":"Wikimedia Foundation: Rapid Fund"}
+        {"id":"local-arbitrum-foundation::arbifuel","name":"Arbitrum Foundation: ArbiFuel: gas sponsorship"},
+        {"id":"local-cdfw::cdfw-golden-mussel-delta-2026","name":"California Department of Fish and Wildlife: Delta golden mussel decontamination and control sites, 2026"}
       ],
       "funding": [
         {"id":"recpw4qdfUAaI8McW::prolongar-garabatos-resource-access-2021","name":"Prolongar Foundation: Garabatos: free learning-resource access (2021)"},
@@ -405,17 +405,17 @@
       ],
       "funding": [
         {"id":"local-floss-fund::floss-fund","name":"FLOSS/fund: Open-source sustainability funding"},
+        {"id":"local-nlnet::nlnet-codesupply-call2-2027","name":"NLnet Foundation: CodeSupply: second call, January 2027"},
         {"id":"local-mozilla::mozilla-independent-fellow-2027","name":"Mozilla Foundation: Independent Fellowship 2027–28"},
         {"id":"local-nten::nten-pizzigati","name":"NTEN: Antonio Pizzigati Prize for Software in the Public Interest"},
-        {"id":"recmnSvf4hiLHHe5O::indigenous-led-partnerships","name":"Azimuth World Foundation: Indigenous-led partnerships"},
-        {"id":"rec3apPRRGP4Fqkvw::community-led-systemic-change-partnership-support","name":"Fondation Danielle Mitterrand: Community-led systemic-change partnership support"}
+        {"id":"recmnSvf4hiLHHe5O::indigenous-led-partnerships","name":"Azimuth World Foundation: Indigenous-led partnerships"}
       ],
       "mcp": [
         {"id":"local-floss-fund::floss-fund","name":"FLOSS/fund: Open-source sustainability funding"},
+        {"id":"local-nlnet::nlnet-codesupply-call2-2027","name":"NLnet Foundation: CodeSupply: second call, January 2027"},
         {"id":"local-mozilla::mozilla-independent-fellow-2027","name":"Mozilla Foundation: Independent Fellowship 2027–28"},
         {"id":"local-nten::nten-pizzigati","name":"NTEN: Antonio Pizzigati Prize for Software in the Public Interest"},
-        {"id":"recmnSvf4hiLHHe5O::indigenous-led-partnerships","name":"Azimuth World Foundation: Indigenous-led partnerships"},
-        {"id":"rec3apPRRGP4Fqkvw::community-led-systemic-change-partnership-support","name":"Fondation Danielle Mitterrand: Community-led systemic-change partnership support"}
+        {"id":"recmnSvf4hiLHHe5O::indigenous-led-partnerships","name":"Azimuth World Foundation: Indigenous-led partnerships"}
       ]
     },
     "fr-18": {

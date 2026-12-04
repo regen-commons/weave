@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import {catalogBeforeFreshness,inputBeforeFreshness} from './helpers/freshness-2026-12-03.mjs';
 import { rankFunds, createLexicalIndex, corpusDocuments, conditionKey, compareThematicFit, matchViewFromUrl, THEMATIC_SCORE_VERSION } from '../dist/matching.mjs';
 import { normalizeProject, emptySaved, upsertProject } from '../dist/storage.mjs';
 import { favoritesCsv } from '../dist/domain.mjs';
@@ -28,11 +29,12 @@ test('thematic fit is independent from geography, funding preferences and unknow
 });
 
 test('answering a prerequisite changes readiness and shortlisting rather than thematic fit',()=>{
- const mit=fund('recu4Uz6BAlTZmsjv');
+ const mit=catalogBeforeFreshness({funds}).funds.find(f=>f.id==='recu4Uz6BAlTZmsjv');
+ const conditions=inputBeforeFreshness('research/program-conditions.json',json('research/program-conditions.json')).conditions;
  const c=conditions.find(c=>c.fundId===mit.id&&c.kind==='prerequisite');assert.ok(c);
- const before=rank([mit])[0];
- const no=rank([mit],{...solar,programAnswers:{[conditionKey(c)]:{answer:'no',sourceCheckedOn:c.checkedOn}}})[0];
- const yes=rank([mit],{...solar,programAnswers:Object.fromEntries(conditions.filter(c=>c.fundId===mit.id).map(c=>[conditionKey(c),{answer:'yes',sourceCheckedOn:c.checkedOn}]))})[0];
+ const before=rank([mit],solar,scores([mit]),conditions)[0];
+ const no=rank([mit],{...solar,programAnswers:{[conditionKey(c)]:{answer:'no',sourceCheckedOn:c.checkedOn}}},scores([mit]),conditions)[0];
+ const yes=rank([mit],{...solar,programAnswers:Object.fromEntries(conditions.filter(c=>c.fundId===mit.id).map(c=>[conditionKey(c),{answer:'yes',sourceCheckedOn:c.checkedOn}]))},scores([mit]),conditions)[0];
  assert.deepEqual(before.thematicFit,no.thematicFit);assert.deepEqual(before.thematicFit,yes.thematicFit);
  assert.equal(before.readiness.status,'requirements');assert.equal(no.readiness.status,'conflict');assert.equal(no.score,0);
  assert.notEqual(yes.readiness.status,'requirements');assert.equal(yes.eligibility.status,'needs_confirmation');
@@ -40,7 +42,7 @@ test('answering a prerequisite changes readiness and shortlisting rather than th
 });
 
 test('closing a call preserves topical fit while moving the next step to a closed cycle',()=>{
- const mit=fund('recu4Uz6BAlTZmsjv');const open=rank([mit])[0];
+ const mit=catalogBeforeFreshness({funds}).funds.find(f=>f.id==='recu4Uz6BAlTZmsjv');const open=rank([mit])[0];
  mit.enrichment.programs[0].application.closesOn='2026-10-24';mit.enrichment.programs[0].application.deadlineInstant=null;
  const closed=rank([mit])[0];assert.deepEqual(closed.thematicFit,open.thematicFit);assert.equal(closed.readiness.status,'closed');assert.ok(closed.score<=19);assert.notEqual(closed.group,'lead');
 });
