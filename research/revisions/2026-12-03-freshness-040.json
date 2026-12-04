@@ -1,0 +1,1247 @@
+{
+  "version": 1,
+  "id": "2026-12-03-freshness-040",
+  "fundId": "rec7BaQRplxUJvmmS",
+  "programId": "seed-grants-2026-cycle",
+  "expectedFundSha256": "7302664a95ec758bd2bd4cb8083c59cda267f997b93d5eb1484754e516215a69",
+  "reviewedOn": "2026-12-03",
+  "reason": "Shared SEED/THRIVE call now gives December 7, 2026 cutoff and a live grants-portal route. One grant type per cycle; no time or timezone established.",
+  "afterProgram": {
+    "id": "seed-grants-2026-cycle",
+    "name": "SEED grants: 2026 cycle",
+    "instrument": "grant",
+    "focus": [
+      "Trans rights",
+      "Movement building"
+    ],
+    "beneficiaries": [],
+    "geography": {
+      "workCountries": [],
+      "applicantCountries": [],
+      "scope": "Trans-led groups anywhere in the world.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [
+        "Organizations",
+        "Collectives",
+        "Informal groups"
+      ],
+      "fiscalSponsorship": "unknown",
+      "requirements": [
+        "Trans-led: normally at least 75% of staff, board, spokespeople and/or decision-making body are trans; below this threshold must clearly demonstrate trans control of budget, strategy and direction.",
+        "Operating budget under US$100,000; source excludes budgets above that level.",
+        "Group-based, with primary work improving trans lives and rights.",
+        "Movement building through organizing, advocacy, community building or capacity development, not direct services alone.",
+        "Only one grant type per cycle.",
+        "Group has never received ITF funding."
+      ],
+      "exclusions": [
+        "Individuals"
+      ]
+    },
+    "award": {
+      "currency": "USD",
+      "min": 10000,
+      "max": 25000,
+      "durationMonths": 12,
+      "basis": "current_offer",
+      "note": "SEED grants of USD 10,000–25,000 for one year, for groups not previously funded by ITF."
+    },
+    "application": {
+      "route": "open",
+      "url": "https://www.transfund.org/apply-for-a-grant",
+      "opensOn": "2026-10-06",
+      "closesOn": "2026-12-07",
+      "deadlineInstant": null,
+      "note": "Shared SEED/THRIVE call now gives December 7, 2026 cutoff and a live grants-portal route. One grant type per cycle; no time or timezone established."
+    },
+    "costs": {
+      "supported": [
+        "General support",
+        "Project funding"
+      ],
+      "excluded": []
+    },
+    "evidence": [
+      {
+        "fields": [
+          "programs.0.focus",
+          "programs.0.beneficiaries",
+          "programs.0.geography",
+          "programs.0.applicants",
+          "programs.0.award",
+          "programs.0.application",
+          "programs.0.costs"
+        ],
+        "url": "https://www.transfund.org/apply-for-a-grant",
+        "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+        "checkedOn": "2026-10-15"
+      },
+      {
+        "fields": [
+          "programs.0.applicants"
+        ],
+        "url": "https://www.transfund.org/apply-for-a-grant",
+        "note": "Trans people control key strategic and financial decisions; normally 75% of the relevant governing body is trans, with demonstrated-control exception.",
+        "checkedOn": "2026-10-16"
+      },
+      {
+        "fields": [
+          "programs.0.applicants"
+        ],
+        "url": "https://www.transfund.org/apply-for-a-grant",
+        "note": "Operating budget below US$100,000; confirm treatment of exactly US$100,000.",
+        "checkedOn": "2026-10-16"
+      },
+      {
+        "fields": [
+          "programs.0.applicants"
+        ],
+        "url": "https://www.transfund.org/apply-for-a-grant",
+        "note": "Primary work improves trans lives and rights.",
+        "checkedOn": "2026-10-16"
+      },
+      {
+        "fields": [
+          "programs.0.applicants"
+        ],
+        "url": "https://www.transfund.org/apply-for-a-grant",
+        "note": "Contributes to trans movement building beyond direct service alone.",
+        "checkedOn": "2026-10-16"
+      },
+      {
+        "fields": [
+          "programs.0.applicants"
+        ],
+        "url": "https://www.transfund.org/apply-for-a-grant",
+        "note": "Group has never received ITF funding.",
+        "checkedOn": "2026-10-16"
+      },
+      {
+        "url": "https://www.transfund.org/apply-for-a-grant",
+        "checkedOn": "2026-12-03",
+        "fields": [
+          "application",
+          "unknowns"
+        ],
+        "note": "Shared SEED/THRIVE call now gives December 7, 2026 cutoff and a live grants-portal route. One grant type per cycle; no time or timezone established."
+      }
+    ],
+    "unknowns": [
+      "Full eligibility and fiscal sponsorship must be confirmed with the funder."
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.transfund.org/apply-for-a-grant",
+      "title": "SEED grants: 2026 cycle: freshness review",
+      "checkedOn": "2026-12-03"
+    }
+  ],
+  "beforeProgram": {
+    "id": "seed-grants-2026-cycle",
+    "name": "SEED grants: 2026 cycle",
+    "instrument": "grant",
+    "focus": [
+      "Trans rights",
+      "Movement building"
+    ],
+    "beneficiaries": [],
+    "geography": {
+      "workCountries": [],
+      "applicantCountries": [],
+      "scope": "Trans-led groups anywhere in the world.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [
+        "Organizations",
+        "Collectives",
+        "Informal groups"
+      ],
+      "fiscalSponsorship": "unknown",
+      "requirements": [
+        "Trans-led: normally at least 75% of staff, board, spokespeople and/or decision-making body are trans; below this threshold must clearly demonstrate trans control of budget, strategy and direction.",
+        "Operating budget under US$100,000; source excludes budgets above that level.",
+        "Group-based, with primary work improving trans lives and rights.",
+        "Movement building through organizing, advocacy, community building or capacity development, not direct services alone.",
+        "Only one grant type per cycle.",
+        "Group has never received ITF funding."
+      ],
+      "exclusions": [
+        "Individuals"
+      ]
+    },
+    "award": {
+      "currency": "USD",
+      "min": 10000,
+      "max": 25000,
+      "durationMonths": 12,
+      "basis": "current_offer",
+      "note": "SEED grants of USD 10,000–25,000 for one year, for groups not previously funded by ITF."
+    },
+    "application": {
+      "route": "open",
+      "url": "https://www.transfund.org/apply-for-a-grant",
+      "opensOn": "2026-10-06",
+      "closesOn": "2026-12-01",
+      "deadlineInstant": null,
+      "note": "Create an organizational profile in the grants portal and submit by December 1, 2026; time zone not verified."
+    },
+    "costs": {
+      "supported": [
+        "General support",
+        "Project funding"
+      ],
+      "excluded": []
+    },
+    "evidence": [
+      {
+        "fields": [
+          "programs.0.focus",
+          "programs.0.beneficiaries",
+          "programs.0.geography",
+          "programs.0.applicants",
+          "programs.0.award",
+          "programs.0.application",
+          "programs.0.costs"
+        ],
+        "url": "https://www.transfund.org/apply-for-a-grant",
+        "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+        "checkedOn": "2026-10-15"
+      },
+      {
+        "fields": [
+          "programs.0.applicants"
+        ],
+        "url": "https://www.transfund.org/apply-for-a-grant",
+        "note": "Trans people control key strategic and financial decisions; normally 75% of the relevant governing body is trans, with demonstrated-control exception.",
+        "checkedOn": "2026-10-16"
+      },
+      {
+        "fields": [
+          "programs.0.applicants"
+        ],
+        "url": "https://www.transfund.org/apply-for-a-grant",
+        "note": "Operating budget below US$100,000; confirm treatment of exactly US$100,000.",
+        "checkedOn": "2026-10-16"
+      },
+      {
+        "fields": [
+          "programs.0.applicants"
+        ],
+        "url": "https://www.transfund.org/apply-for-a-grant",
+        "note": "Primary work improves trans lives and rights.",
+        "checkedOn": "2026-10-16"
+      },
+      {
+        "fields": [
+          "programs.0.applicants"
+        ],
+        "url": "https://www.transfund.org/apply-for-a-grant",
+        "note": "Contributes to trans movement building beyond direct service alone.",
+        "checkedOn": "2026-10-16"
+      },
+      {
+        "fields": [
+          "programs.0.applicants"
+        ],
+        "url": "https://www.transfund.org/apply-for-a-grant",
+        "note": "Group has never received ITF funding.",
+        "checkedOn": "2026-10-16"
+      }
+    ],
+    "unknowns": [
+      "Full eligibility and fiscal sponsorship must be confirmed with the funder."
+    ]
+  },
+  "priorFundRecord": {
+    "id": "rec7BaQRplxUJvmmS",
+    "name": "International Trans Fund (ITF)",
+    "displayName": "International Trans Fund (ITF)",
+    "program": "SEED grants: 2026 cycle",
+    "description": "International Trans Fund supports trans-led grassroots groups building trans movements around the world.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Gender & racial equity"
+    ],
+    "regions": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "North America",
+      "Latin America & Caribbean",
+      "Middle East",
+      "Oceania"
+    ],
+    "approaches": [
+      "Participatory",
+      "Equity",
+      "Justice",
+      "Rights",
+      "Power",
+      "Wellbeing",
+      "Frontline defenders",
+      "Grassroots organizing",
+      "Indigenous actors",
+      "Field-building",
+      "Systems change",
+      "Regeneration",
+      "Decolonization",
+      "Enabling conditions",
+      "Networks-of-networks",
+      "Ecosystems",
+      "Peer learning",
+      "Narrative change",
+      "Trust",
+      "Relationships",
+      "Solidarity",
+      "Weaving",
+      "Bridging",
+      "Intersectionality"
+    ],
+    "grantBands": [
+      "Small"
+    ],
+    "website": "https://www.transfund.org",
+    "evidenceUrl": "https://www.transfund.org/apply-for-a-grant",
+    "additionalSources": [],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "open",
+    "accessDetail": "Create an organizational profile in the grants portal and submit by December 1, 2026; time zone not verified.",
+    "amount": "SEED grants of USD 10,000–25,000 for one year, for groups not previously funded by ITF.",
+    "timing": "Create an organizational profile in the grants portal and submit by December 1, 2026; time zone not verified.",
+    "deadlineDate": "2026-12-01",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-16",
+    "qualityFlags": [],
+    "fieldsFilled": 12,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "rec7BaQRplxUJvmmS",
+      "researchedOn": "2026-10-16",
+      "name": "International Trans Fund (ITF)",
+      "summary": "International Trans Fund supports trans-led grassroots groups building trans movements around the world.",
+      "themes": [],
+      "regions": [],
+      "focus": [
+        "Trans rights",
+        "Grassroots movements",
+        "Advocacy",
+        "Community building"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "seed-grants-2026-cycle",
+          "name": "SEED grants: 2026 cycle",
+          "instrument": "grant",
+          "focus": [
+            "Trans rights",
+            "Movement building"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Trans-led groups anywhere in the world.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Organizations",
+              "Collectives",
+              "Informal groups"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Trans-led: normally at least 75% of staff, board, spokespeople and/or decision-making body are trans; below this threshold must clearly demonstrate trans control of budget, strategy and direction.",
+              "Operating budget under US$100,000; source excludes budgets above that level.",
+              "Group-based, with primary work improving trans lives and rights.",
+              "Movement building through organizing, advocacy, community building or capacity development, not direct services alone.",
+              "Only one grant type per cycle.",
+              "Group has never received ITF funding."
+            ],
+            "exclusions": [
+              "Individuals"
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": 10000,
+            "max": 25000,
+            "durationMonths": 12,
+            "basis": "current_offer",
+            "note": "SEED grants of USD 10,000–25,000 for one year, for groups not previously funded by ITF."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://www.transfund.org/apply-for-a-grant",
+            "opensOn": "2026-10-06",
+            "closesOn": "2026-12-01",
+            "deadlineInstant": null,
+            "note": "Create an organizational profile in the grants portal and submit by December 1, 2026; time zone not verified."
+          },
+          "costs": {
+            "supported": [
+              "General support",
+              "Project funding"
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.focus",
+                "programs.0.beneficiaries",
+                "programs.0.geography",
+                "programs.0.applicants",
+                "programs.0.award",
+                "programs.0.application",
+                "programs.0.costs"
+              ],
+              "url": "https://www.transfund.org/apply-for-a-grant",
+              "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "fields": [
+                "programs.0.applicants"
+              ],
+              "url": "https://www.transfund.org/apply-for-a-grant",
+              "note": "Trans people control key strategic and financial decisions; normally 75% of the relevant governing body is trans, with demonstrated-control exception.",
+              "checkedOn": "2026-10-16"
+            },
+            {
+              "fields": [
+                "programs.0.applicants"
+              ],
+              "url": "https://www.transfund.org/apply-for-a-grant",
+              "note": "Operating budget below US$100,000; confirm treatment of exactly US$100,000.",
+              "checkedOn": "2026-10-16"
+            },
+            {
+              "fields": [
+                "programs.0.applicants"
+              ],
+              "url": "https://www.transfund.org/apply-for-a-grant",
+              "note": "Primary work improves trans lives and rights.",
+              "checkedOn": "2026-10-16"
+            },
+            {
+              "fields": [
+                "programs.0.applicants"
+              ],
+              "url": "https://www.transfund.org/apply-for-a-grant",
+              "note": "Contributes to trans movement building beyond direct service alone.",
+              "checkedOn": "2026-10-16"
+            },
+            {
+              "fields": [
+                "programs.0.applicants"
+              ],
+              "url": "https://www.transfund.org/apply-for-a-grant",
+              "note": "Group has never received ITF funding.",
+              "checkedOn": "2026-10-16"
+            }
+          ],
+          "unknowns": [
+            "Full eligibility and fiscal sponsorship must be confirmed with the funder."
+          ]
+        },
+        {
+          "id": "thrive-grants-2026-cycle",
+          "name": "THRIVE grants: 2026 cycle",
+          "instrument": "grant",
+          "focus": [
+            "Trans rights",
+            "Movement building"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Trans-led groups anywhere in the world.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Organizations",
+              "Collectives",
+              "Informal groups"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Trans-led: normally at least 75% of staff, board, spokespeople and/or decision-making body are trans; below this threshold must clearly demonstrate trans control of budget, strategy and direction.",
+              "Operating budget under US$100,000; source excludes budgets above that level.",
+              "Group-based, with primary work improving trans lives and rights.",
+              "Movement building through organizing, advocacy, community building or capacity development, not direct services alone.",
+              "Only one grant type per cycle.",
+              "Previous ITF grantee in good standing."
+            ],
+            "exclusions": [
+              "Individuals"
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": 25000,
+            "max": 50000,
+            "durationMonths": 12,
+            "basis": "current_offer",
+            "note": "THRIVE grants of USD 25,000–50,000 for one year, for previous ITF grantees in good standing."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://www.transfund.org/apply-for-a-grant",
+            "opensOn": "2026-10-06",
+            "closesOn": "2026-12-01",
+            "deadlineInstant": null,
+            "note": "One grant type only per cycle; cannot change grant type after starting in the portal."
+          },
+          "costs": {
+            "supported": [
+              "General support"
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.1.focus",
+                "programs.1.beneficiaries",
+                "programs.1.geography",
+                "programs.1.applicants",
+                "programs.1.award",
+                "programs.1.application",
+                "programs.1.costs"
+              ],
+              "url": "https://www.transfund.org/apply-for-a-grant",
+              "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "fields": [
+                "programs.1.applicants"
+              ],
+              "url": "https://www.transfund.org/apply-for-a-grant",
+              "note": "Trans people control key strategic and financial decisions; normally 75% of the relevant governing body is trans, with demonstrated-control exception.",
+              "checkedOn": "2026-10-16"
+            },
+            {
+              "fields": [
+                "programs.1.applicants"
+              ],
+              "url": "https://www.transfund.org/apply-for-a-grant",
+              "note": "Operating budget below US$100,000; confirm treatment of exactly US$100,000.",
+              "checkedOn": "2026-10-16"
+            },
+            {
+              "fields": [
+                "programs.1.applicants"
+              ],
+              "url": "https://www.transfund.org/apply-for-a-grant",
+              "note": "Primary work improves trans lives and rights.",
+              "checkedOn": "2026-10-16"
+            },
+            {
+              "fields": [
+                "programs.1.applicants"
+              ],
+              "url": "https://www.transfund.org/apply-for-a-grant",
+              "note": "Contributes to trans movement building beyond direct service alone.",
+              "checkedOn": "2026-10-16"
+            },
+            {
+              "fields": [
+                "programs.1.applicants"
+              ],
+              "url": "https://www.transfund.org/apply-for-a-grant",
+              "note": "Previous ITF grantee in good standing.",
+              "checkedOn": "2026-10-16"
+            }
+          ],
+          "unknowns": [
+            "Full eligibility and fiscal sponsorship must be confirmed with the funder."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.transfund.org/apply-for-a-grant",
+          "title": "International Trans Fund (ITF) — official source",
+          "checkedOn": "2026-10-16"
+        }
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus"
+          ],
+          "url": "https://www.transfund.org/apply-for-a-grant",
+          "note": "International Trans Fund supports trans-led grassroots groups building trans movements around the world.",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": ""
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "seed-grants-2026-cycle"
+  },
+  "retainedSources": [
+    {
+      "url": "https://www.transfund.org/apply-for-a-grant",
+      "title": "International Trans Fund (ITF) — official source",
+      "checkedOn": "2026-10-16"
+    },
+    {
+      "url": "https://www.transfund.org/apply-for-a-grant",
+      "title": "SEED grants: 2026 cycle: freshness review",
+      "checkedOn": "2026-12-03"
+    }
+  ],
+  "changedFields": [
+    "application",
+    "evidence"
+  ],
+  "changedPaths": [
+    "application.closesOn",
+    "application.note"
+  ],
+  "edits": [
+    {
+      "path": "research/expanded-2.json",
+      "keys": [
+        93,
+        "programs",
+        0
+      ],
+      "before": {
+        "id": "seed-grants-2026-cycle",
+        "name": "SEED grants: 2026 cycle",
+        "instrument": "grant",
+        "focus": [
+          "Trans rights",
+          "Movement building"
+        ],
+        "beneficiaries": [],
+        "geography": {
+          "workCountries": [],
+          "applicantCountries": [],
+          "scope": "Trans-led groups anywhere in the world.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [
+            "Organizations",
+            "Collectives",
+            "Informal groups"
+          ],
+          "fiscalSponsorship": "unknown",
+          "requirements": [
+            "Trans-led: normally at least 75% of staff, board, spokespeople and/or decision-making body are trans; below this threshold must clearly demonstrate trans control of budget, strategy and direction.",
+            "Operating budget under US$100,000; source excludes budgets above that level.",
+            "Group-based, with primary work improving trans lives and rights.",
+            "Movement building through organizing, advocacy, community building or capacity development, not direct services alone.",
+            "Only one grant type per cycle.",
+            "Group has never received ITF funding."
+          ],
+          "exclusions": [
+            "Individuals"
+          ]
+        },
+        "award": {
+          "currency": "USD",
+          "min": 10000,
+          "max": 25000,
+          "durationMonths": 12,
+          "basis": "current_offer",
+          "note": "SEED grants of USD 10,000–25,000 for one year, for groups not previously funded by ITF."
+        },
+        "application": {
+          "route": "open",
+          "url": "https://www.transfund.org/apply-for-a-grant",
+          "opensOn": "2026-10-06",
+          "closesOn": "2026-12-01",
+          "deadlineInstant": null,
+          "note": "Create an organizational profile in the grants portal and submit by December 1, 2026; time zone not verified."
+        },
+        "costs": {
+          "supported": [
+            "General support",
+            "Project funding"
+          ],
+          "excluded": []
+        },
+        "evidence": [
+          {
+            "fields": [
+              "programs.0.focus",
+              "programs.0.beneficiaries",
+              "programs.0.geography",
+              "programs.0.applicants",
+              "programs.0.award",
+              "programs.0.application",
+              "programs.0.costs"
+            ],
+            "url": "https://www.transfund.org/apply-for-a-grant",
+            "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+            "checkedOn": "2026-10-15"
+          },
+          {
+            "fields": [
+              "programs.0.applicants"
+            ],
+            "url": "https://www.transfund.org/apply-for-a-grant",
+            "note": "Trans people control key strategic and financial decisions; normally 75% of the relevant governing body is trans, with demonstrated-control exception.",
+            "checkedOn": "2026-10-16"
+          },
+          {
+            "fields": [
+              "programs.0.applicants"
+            ],
+            "url": "https://www.transfund.org/apply-for-a-grant",
+            "note": "Operating budget below US$100,000; confirm treatment of exactly US$100,000.",
+            "checkedOn": "2026-10-16"
+          },
+          {
+            "fields": [
+              "programs.0.applicants"
+            ],
+            "url": "https://www.transfund.org/apply-for-a-grant",
+            "note": "Primary work improves trans lives and rights.",
+            "checkedOn": "2026-10-16"
+          },
+          {
+            "fields": [
+              "programs.0.applicants"
+            ],
+            "url": "https://www.transfund.org/apply-for-a-grant",
+            "note": "Contributes to trans movement building beyond direct service alone.",
+            "checkedOn": "2026-10-16"
+          },
+          {
+            "fields": [
+              "programs.0.applicants"
+            ],
+            "url": "https://www.transfund.org/apply-for-a-grant",
+            "note": "Group has never received ITF funding.",
+            "checkedOn": "2026-10-16"
+          }
+        ],
+        "unknowns": [
+          "Full eligibility and fiscal sponsorship must be confirmed with the funder."
+        ]
+      },
+      "after": {
+        "id": "seed-grants-2026-cycle",
+        "name": "SEED grants: 2026 cycle",
+        "instrument": "grant",
+        "focus": [
+          "Trans rights",
+          "Movement building"
+        ],
+        "beneficiaries": [],
+        "geography": {
+          "workCountries": [],
+          "applicantCountries": [],
+          "scope": "Trans-led groups anywhere in the world.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [
+            "Organizations",
+            "Collectives",
+            "Informal groups"
+          ],
+          "fiscalSponsorship": "unknown",
+          "requirements": [
+            "Trans-led: normally at least 75% of staff, board, spokespeople and/or decision-making body are trans; below this threshold must clearly demonstrate trans control of budget, strategy and direction.",
+            "Operating budget under US$100,000; source excludes budgets above that level.",
+            "Group-based, with primary work improving trans lives and rights.",
+            "Movement building through organizing, advocacy, community building or capacity development, not direct services alone.",
+            "Only one grant type per cycle.",
+            "Group has never received ITF funding."
+          ],
+          "exclusions": [
+            "Individuals"
+          ]
+        },
+        "award": {
+          "currency": "USD",
+          "min": 10000,
+          "max": 25000,
+          "durationMonths": 12,
+          "basis": "current_offer",
+          "note": "SEED grants of USD 10,000–25,000 for one year, for groups not previously funded by ITF."
+        },
+        "application": {
+          "route": "open",
+          "url": "https://www.transfund.org/apply-for-a-grant",
+          "opensOn": "2026-10-06",
+          "closesOn": "2026-12-07",
+          "deadlineInstant": null,
+          "note": "Shared SEED/THRIVE call now gives December 7, 2026 cutoff and a live grants-portal route. One grant type per cycle; no time or timezone established."
+        },
+        "costs": {
+          "supported": [
+            "General support",
+            "Project funding"
+          ],
+          "excluded": []
+        },
+        "evidence": [
+          {
+            "fields": [
+              "programs.0.focus",
+              "programs.0.beneficiaries",
+              "programs.0.geography",
+              "programs.0.applicants",
+              "programs.0.award",
+              "programs.0.application",
+              "programs.0.costs"
+            ],
+            "url": "https://www.transfund.org/apply-for-a-grant",
+            "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+            "checkedOn": "2026-10-15"
+          },
+          {
+            "fields": [
+              "programs.0.applicants"
+            ],
+            "url": "https://www.transfund.org/apply-for-a-grant",
+            "note": "Trans people control key strategic and financial decisions; normally 75% of the relevant governing body is trans, with demonstrated-control exception.",
+            "checkedOn": "2026-10-16"
+          },
+          {
+            "fields": [
+              "programs.0.applicants"
+            ],
+            "url": "https://www.transfund.org/apply-for-a-grant",
+            "note": "Operating budget below US$100,000; confirm treatment of exactly US$100,000.",
+            "checkedOn": "2026-10-16"
+          },
+          {
+            "fields": [
+              "programs.0.applicants"
+            ],
+            "url": "https://www.transfund.org/apply-for-a-grant",
+            "note": "Primary work improves trans lives and rights.",
+            "checkedOn": "2026-10-16"
+          },
+          {
+            "fields": [
+              "programs.0.applicants"
+            ],
+            "url": "https://www.transfund.org/apply-for-a-grant",
+            "note": "Contributes to trans movement building beyond direct service alone.",
+            "checkedOn": "2026-10-16"
+          },
+          {
+            "fields": [
+              "programs.0.applicants"
+            ],
+            "url": "https://www.transfund.org/apply-for-a-grant",
+            "note": "Group has never received ITF funding.",
+            "checkedOn": "2026-10-16"
+          },
+          {
+            "url": "https://www.transfund.org/apply-for-a-grant",
+            "checkedOn": "2026-12-03",
+            "fields": [
+              "application",
+              "unknowns"
+            ],
+            "note": "Shared SEED/THRIVE call now gives December 7, 2026 cutoff and a live grants-portal route. One grant type per cycle; no time or timezone established."
+          }
+        ],
+        "unknowns": [
+          "Full eligibility and fiscal sponsorship must be confirmed with the funder."
+        ]
+      }
+    },
+    {
+      "path": "research/expanded-2.json",
+      "keys": [
+        93,
+        "sources"
+      ],
+      "before": [
+        {
+          "url": "https://www.transfund.org/apply-for-a-grant",
+          "title": "International Trans Fund (ITF) — official source",
+          "checkedOn": "2026-10-16"
+        }
+      ],
+      "after": [
+        {
+          "url": "https://www.transfund.org/apply-for-a-grant",
+          "title": "International Trans Fund (ITF) — official source",
+          "checkedOn": "2026-10-16"
+        },
+        {
+          "url": "https://www.transfund.org/apply-for-a-grant",
+          "title": "SEED grants: 2026 cycle: freshness review",
+          "checkedOn": "2026-12-03"
+        }
+      ]
+    }
+  ],
+  "beforeFileSha256": {
+    "research/expanded-2.json": "7dd38d8e54d03e27c9b0531c579eafa75bd1c2fbb2c276beb89b139db8adb415"
+  },
+  "resultFundRecord": {
+    "id": "rec7BaQRplxUJvmmS",
+    "name": "International Trans Fund (ITF)",
+    "displayName": "International Trans Fund (ITF)",
+    "program": "SEED grants: 2026 cycle",
+    "description": "International Trans Fund supports trans-led grassroots groups building trans movements around the world.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Gender & racial equity"
+    ],
+    "regions": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "North America",
+      "Latin America & Caribbean",
+      "Middle East",
+      "Oceania"
+    ],
+    "approaches": [
+      "Participatory",
+      "Equity",
+      "Justice",
+      "Rights",
+      "Power",
+      "Wellbeing",
+      "Frontline defenders",
+      "Grassroots organizing",
+      "Indigenous actors",
+      "Field-building",
+      "Systems change",
+      "Regeneration",
+      "Decolonization",
+      "Enabling conditions",
+      "Networks-of-networks",
+      "Ecosystems",
+      "Peer learning",
+      "Narrative change",
+      "Trust",
+      "Relationships",
+      "Solidarity",
+      "Weaving",
+      "Bridging",
+      "Intersectionality"
+    ],
+    "grantBands": [
+      "Small"
+    ],
+    "website": "https://www.transfund.org",
+    "evidenceUrl": "https://www.transfund.org/apply-for-a-grant",
+    "additionalSources": [
+      "https://www.transfund.org/apply-for-a-grant"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "open",
+    "accessDetail": "Shared SEED/THRIVE call now gives December 7, 2026 cutoff and a live grants-portal route. One grant type per cycle; no time or timezone established.",
+    "amount": "SEED grants of USD 10,000–25,000 for one year, for groups not previously funded by ITF.",
+    "timing": "Shared SEED/THRIVE call now gives December 7, 2026 cutoff and a live grants-portal route. One grant type per cycle; no time or timezone established.",
+    "deadlineDate": "2026-12-07",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-16",
+    "qualityFlags": [],
+    "fieldsFilled": 12,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "rec7BaQRplxUJvmmS",
+      "researchedOn": "2026-10-16",
+      "name": "International Trans Fund (ITF)",
+      "summary": "International Trans Fund supports trans-led grassroots groups building trans movements around the world.",
+      "themes": [],
+      "regions": [],
+      "focus": [
+        "Trans rights",
+        "Grassroots movements",
+        "Advocacy",
+        "Community building"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "seed-grants-2026-cycle",
+          "name": "SEED grants: 2026 cycle",
+          "instrument": "grant",
+          "focus": [
+            "Trans rights",
+            "Movement building"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Trans-led groups anywhere in the world.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Organizations",
+              "Collectives",
+              "Informal groups"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Trans-led: normally at least 75% of staff, board, spokespeople and/or decision-making body are trans; below this threshold must clearly demonstrate trans control of budget, strategy and direction.",
+              "Operating budget under US$100,000; source excludes budgets above that level.",
+              "Group-based, with primary work improving trans lives and rights.",
+              "Movement building through organizing, advocacy, community building or capacity development, not direct services alone.",
+              "Only one grant type per cycle.",
+              "Group has never received ITF funding."
+            ],
+            "exclusions": [
+              "Individuals"
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": 10000,
+            "max": 25000,
+            "durationMonths": 12,
+            "basis": "current_offer",
+            "note": "SEED grants of USD 10,000–25,000 for one year, for groups not previously funded by ITF."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://www.transfund.org/apply-for-a-grant",
+            "opensOn": "2026-10-06",
+            "closesOn": "2026-12-07",
+            "deadlineInstant": null,
+            "note": "Shared SEED/THRIVE call now gives December 7, 2026 cutoff and a live grants-portal route. One grant type per cycle; no time or timezone established."
+          },
+          "costs": {
+            "supported": [
+              "General support",
+              "Project funding"
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.focus",
+                "programs.0.beneficiaries",
+                "programs.0.geography",
+                "programs.0.applicants",
+                "programs.0.award",
+                "programs.0.application",
+                "programs.0.costs"
+              ],
+              "url": "https://www.transfund.org/apply-for-a-grant",
+              "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "fields": [
+                "programs.0.applicants"
+              ],
+              "url": "https://www.transfund.org/apply-for-a-grant",
+              "note": "Trans people control key strategic and financial decisions; normally 75% of the relevant governing body is trans, with demonstrated-control exception.",
+              "checkedOn": "2026-10-16"
+            },
+            {
+              "fields": [
+                "programs.0.applicants"
+              ],
+              "url": "https://www.transfund.org/apply-for-a-grant",
+              "note": "Operating budget below US$100,000; confirm treatment of exactly US$100,000.",
+              "checkedOn": "2026-10-16"
+            },
+            {
+              "fields": [
+                "programs.0.applicants"
+              ],
+              "url": "https://www.transfund.org/apply-for-a-grant",
+              "note": "Primary work improves trans lives and rights.",
+              "checkedOn": "2026-10-16"
+            },
+            {
+              "fields": [
+                "programs.0.applicants"
+              ],
+              "url": "https://www.transfund.org/apply-for-a-grant",
+              "note": "Contributes to trans movement building beyond direct service alone.",
+              "checkedOn": "2026-10-16"
+            },
+            {
+              "fields": [
+                "programs.0.applicants"
+              ],
+              "url": "https://www.transfund.org/apply-for-a-grant",
+              "note": "Group has never received ITF funding.",
+              "checkedOn": "2026-10-16"
+            },
+            {
+              "url": "https://www.transfund.org/apply-for-a-grant",
+              "checkedOn": "2026-12-03",
+              "fields": [
+                "application",
+                "unknowns"
+              ],
+              "note": "Shared SEED/THRIVE call now gives December 7, 2026 cutoff and a live grants-portal route. One grant type per cycle; no time or timezone established."
+            }
+          ],
+          "unknowns": [
+            "Full eligibility and fiscal sponsorship must be confirmed with the funder."
+          ]
+        },
+        {
+          "id": "thrive-grants-2026-cycle",
+          "name": "THRIVE grants: 2026 cycle",
+          "instrument": "grant",
+          "focus": [
+            "Trans rights",
+            "Movement building"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Trans-led groups anywhere in the world.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Organizations",
+              "Collectives",
+              "Informal groups"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Trans-led: normally at least 75% of staff, board, spokespeople and/or decision-making body are trans; below this threshold must clearly demonstrate trans control of budget, strategy and direction.",
+              "Operating budget under US$100,000; source excludes budgets above that level.",
+              "Group-based, with primary work improving trans lives and rights.",
+              "Movement building through organizing, advocacy, community building or capacity development, not direct services alone.",
+              "Only one grant type per cycle.",
+              "Previous ITF grantee in good standing."
+            ],
+            "exclusions": [
+              "Individuals"
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": 25000,
+            "max": 50000,
+            "durationMonths": 12,
+            "basis": "current_offer",
+            "note": "THRIVE grants of USD 25,000–50,000 for one year, for previous ITF grantees in good standing."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://www.transfund.org/apply-for-a-grant",
+            "opensOn": "2026-10-06",
+            "closesOn": "2026-12-01",
+            "deadlineInstant": null,
+            "note": "One grant type only per cycle; cannot change grant type after starting in the portal."
+          },
+          "costs": {
+            "supported": [
+              "General support"
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.1.focus",
+                "programs.1.beneficiaries",
+                "programs.1.geography",
+                "programs.1.applicants",
+                "programs.1.award",
+                "programs.1.application",
+                "programs.1.costs"
+              ],
+              "url": "https://www.transfund.org/apply-for-a-grant",
+              "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "fields": [
+                "programs.1.applicants"
+              ],
+              "url": "https://www.transfund.org/apply-for-a-grant",
+              "note": "Trans people control key strategic and financial decisions; normally 75% of the relevant governing body is trans, with demonstrated-control exception.",
+              "checkedOn": "2026-10-16"
+            },
+            {
+              "fields": [
+                "programs.1.applicants"
+              ],
+              "url": "https://www.transfund.org/apply-for-a-grant",
+              "note": "Operating budget below US$100,000; confirm treatment of exactly US$100,000.",
+              "checkedOn": "2026-10-16"
+            },
+            {
+              "fields": [
+                "programs.1.applicants"
+              ],
+              "url": "https://www.transfund.org/apply-for-a-grant",
+              "note": "Primary work improves trans lives and rights.",
+              "checkedOn": "2026-10-16"
+            },
+            {
+              "fields": [
+                "programs.1.applicants"
+              ],
+              "url": "https://www.transfund.org/apply-for-a-grant",
+              "note": "Contributes to trans movement building beyond direct service alone.",
+              "checkedOn": "2026-10-16"
+            },
+            {
+              "fields": [
+                "programs.1.applicants"
+              ],
+              "url": "https://www.transfund.org/apply-for-a-grant",
+              "note": "Previous ITF grantee in good standing.",
+              "checkedOn": "2026-10-16"
+            }
+          ],
+          "unknowns": [
+            "Full eligibility and fiscal sponsorship must be confirmed with the funder."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.transfund.org/apply-for-a-grant",
+          "title": "International Trans Fund (ITF) — official source",
+          "checkedOn": "2026-10-16"
+        },
+        {
+          "url": "https://www.transfund.org/apply-for-a-grant",
+          "title": "SEED grants: 2026 cycle: freshness review",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus"
+          ],
+          "url": "https://www.transfund.org/apply-for-a-grant",
+          "note": "International Trans Fund supports trans-led grassroots groups building trans movements around the world.",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": ""
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "seed-grants-2026-cycle"
+  }
+}

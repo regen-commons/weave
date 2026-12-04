@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
+import {catalogBeforeFreshness} from "./helpers/freshness-2026-12-03.mjs";
 import {
   ACCESS,
   fold,
@@ -120,6 +121,7 @@ test("project selection organizes shortlists without excluding any source record
   );
 });
 test("dated calls expire without inventing future cycles", () => {
+  const mit=catalogBeforeFreshness(data).funds.find(f=>f.displayName==="MIT Solve");
   assert.equal(effectiveAccess(mit, now), "open");
   assert.equal(mit.deadlineInstant, "2026-11-06T17:00:00Z");
   assert.equal(effectiveAccess(mit, new Date("2026-11-06T16:59:59Z")), "open");

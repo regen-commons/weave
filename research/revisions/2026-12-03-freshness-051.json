@@ -1,0 +1,942 @@
+{
+  "version": 1,
+  "id": "2026-12-03-freshness-051",
+  "fundId": "recUfkfwM3ISTcnSH",
+  "programId": "susan-t-buffett-scholarship",
+  "expectedFundSha256": "02066518f5b163fe676cec582cd5a6e4e541a71984ae8e583abe4d7e7e08de67",
+  "reviewedOn": "2026-12-03",
+  "reason": "Owner explicitly says 2027 application is open and links portal; cutoff March 1, 2027 before 17:00 CST (16:00 MST).",
+  "afterProgram": {
+    "id": "susan-t-buffett-scholarship",
+    "name": "Susan T. Buffett Scholarship",
+    "instrument": "scholarship",
+    "focus": [
+      "Higher education",
+      "Financial access"
+    ],
+    "beneficiaries": [],
+    "geography": {
+      "workCountries": [],
+      "applicantCountries": [
+        "US"
+      ],
+      "scope": "Nebraska residence, secondary qualification and eligible Nebraska public college are all required.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [
+        "Individual student"
+      ],
+      "fiscalSponsorship": "unknown",
+      "requirements": [
+        "Nebraska resident; Nebraska high-school graduate or GED.",
+        "First-time college freshman; minimum 2.0 unweighted GPA; Student Aid Index below 10,000.",
+        "Attend an eligible Nebraska public college; no repeat application after a completed unsuccessful application."
+      ],
+      "exclusions": []
+    },
+    "award": {
+      "currency": null,
+      "min": null,
+      "max": null,
+      "durationMonths": null,
+      "basis": "not_stated",
+      "note": "Term-based tuition/fees and cost-of-attendance support; renewable up to five years at four-year or three years at two-year colleges, subject to conditions."
+    },
+    "application": {
+      "route": "open",
+      "url": "https://www.buffettscholarships.org/applicants",
+      "opensOn": "2026-12-01",
+      "closesOn": "2027-03-01",
+      "deadlineInstant": "2027-03-01T23:00:00Z",
+      "note": "Owner explicitly says 2027 application is open and links portal; cutoff March 1, 2027 before 17:00 CST (16:00 MST)."
+    },
+    "costs": {
+      "supported": [
+        "Eligible college cost of attendance"
+      ],
+      "excluded": [
+        "Private or out-of-state colleges"
+      ]
+    },
+    "evidence": [
+      {
+        "fields": [
+          "programs.0.name",
+          "programs.0.instrument",
+          "programs.0.applicants",
+          "programs.0.geography",
+          "programs.0.application",
+          "programs.0.award",
+          "programs.0.costs"
+        ],
+        "url": "https://www.buffettscholarships.org/applicant-faq",
+        "note": "Program or grantmaking policy provides the stated terms; missing fields remain unknown.",
+        "checkedOn": "2026-10-15"
+      },
+      {
+        "fields": [
+          "application"
+        ],
+        "url": "https://www.buffettscholarships.org/applicants",
+        "note": "Applicant page: the 2027 application opens December 1; deadline March 1, 2027 before 5 p.m. CST / 4 p.m. MST.",
+        "checkedOn": "2026-11-15"
+      },
+      {
+        "fields": [
+          "application"
+        ],
+        "url": "https://www.buffettscholarships.org/applicant-faq",
+        "note": "FAQ: the 2027 online application is available December 1 and due March 1 before 5 p.m. CT / 4 p.m. MT; award notices before May 1.",
+        "checkedOn": "2026-11-15"
+      },
+      {
+        "url": "https://www.buffettscholarships.org/applicants",
+        "checkedOn": "2026-12-03",
+        "fields": [
+          "application",
+          "unknowns"
+        ],
+        "note": "Owner explicitly says 2027 application is open and links portal; cutoff March 1, 2027 before 17:00 CST (16:00 MST)."
+      }
+    ],
+    "unknowns": [
+      "Fiscal sponsorship unless explicitly described",
+      "Unstated award terms and cost restrictions require confirmation"
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.buffettscholarships.org/applicants",
+      "title": "Susan T. Buffett Scholarship: freshness review",
+      "checkedOn": "2026-12-03"
+    }
+  ],
+  "beforeProgram": {
+    "id": "susan-t-buffett-scholarship",
+    "name": "Susan T. Buffett Scholarship",
+    "instrument": "scholarship",
+    "focus": [
+      "Higher education",
+      "Financial access"
+    ],
+    "beneficiaries": [],
+    "geography": {
+      "workCountries": [],
+      "applicantCountries": [
+        "US"
+      ],
+      "scope": "Nebraska residence, secondary qualification and eligible Nebraska public college are all required.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [
+        "Individual student"
+      ],
+      "fiscalSponsorship": "unknown",
+      "requirements": [
+        "Nebraska resident; Nebraska high-school graduate or GED.",
+        "First-time college freshman; minimum 2.0 unweighted GPA; Student Aid Index below 10,000.",
+        "Attend an eligible Nebraska public college; no repeat application after a completed unsuccessful application."
+      ],
+      "exclusions": []
+    },
+    "award": {
+      "currency": null,
+      "min": null,
+      "max": null,
+      "durationMonths": null,
+      "basis": "not_stated",
+      "note": "Term-based tuition/fees and cost-of-attendance support; renewable up to five years at four-year or three years at two-year colleges, subject to conditions."
+    },
+    "application": {
+      "route": "future",
+      "url": "https://www.buffettscholarships.org/applicants",
+      "opensOn": "2026-12-01",
+      "closesOn": "2027-03-01",
+      "deadlineInstant": "2027-03-01T23:00:00Z",
+      "note": "The 2027 application opens December 1 and is due March 1, 2027 before 5 p.m. CST (4 p.m. MST). The pages give December 1 without a year; it opens the cycle due March 1, 2027. Award notices are sent before May 1."
+    },
+    "costs": {
+      "supported": [
+        "Eligible college cost of attendance"
+      ],
+      "excluded": [
+        "Private or out-of-state colleges"
+      ]
+    },
+    "evidence": [
+      {
+        "fields": [
+          "programs.0.name",
+          "programs.0.instrument",
+          "programs.0.applicants",
+          "programs.0.geography",
+          "programs.0.application",
+          "programs.0.award",
+          "programs.0.costs"
+        ],
+        "url": "https://www.buffettscholarships.org/applicant-faq",
+        "note": "Program or grantmaking policy provides the stated terms; missing fields remain unknown.",
+        "checkedOn": "2026-10-15"
+      },
+      {
+        "fields": [
+          "application"
+        ],
+        "url": "https://www.buffettscholarships.org/applicants",
+        "note": "Applicant page: the 2027 application opens December 1; deadline March 1, 2027 before 5 p.m. CST / 4 p.m. MST.",
+        "checkedOn": "2026-11-15"
+      },
+      {
+        "fields": [
+          "application"
+        ],
+        "url": "https://www.buffettscholarships.org/applicant-faq",
+        "note": "FAQ: the 2027 online application is available December 1 and due March 1 before 5 p.m. CT / 4 p.m. MT; award notices before May 1.",
+        "checkedOn": "2026-11-15"
+      }
+    ],
+    "unknowns": [
+      "Fiscal sponsorship unless explicitly described",
+      "Unstated award terms and cost restrictions require confirmation"
+    ]
+  },
+  "priorFundRecord": {
+    "id": "recUfkfwM3ISTcnSH",
+    "name": "Susan Thompson Buffett Foundation (STBF)",
+    "displayName": "Susan Thompson Buffett Foundation (STBF)",
+    "program": "Susan T. Buffett Scholarship",
+    "description": "Provides need-based scholarships for first-time college students living in Nebraska and entering eligible Nebraska public colleges.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Health & wellbeing",
+      "Gender & racial equity",
+      "Education & childhood development"
+    ],
+    "regions": [
+      "North America",
+      "Africa",
+      "Asia",
+      "Latin America & Caribbean"
+    ],
+    "approaches": [
+      "Rights",
+      "Justice",
+      "Equity",
+      "Grassroots organizing",
+      "Movements",
+      "Trust"
+    ],
+    "grantBands": [
+      "Very large"
+    ],
+    "website": "https://www.buffettscholarships.org/applicants",
+    "evidenceUrl": "https://www.buffettscholarships.org/applicants",
+    "additionalSources": [
+      "https://www.buffettscholarships.org/eligibility-selection",
+      "https://www.buffettscholarships.org/applicant-faq",
+      "https://www.buffettscholarships.org/applicants",
+      "https://www.buffettscholarships.org/applicant-faq"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "future",
+    "accessDetail": "The 2027 application opens December 1 and is due March 1, 2027 before 5 p.m. CST (4 p.m. MST). The pages give December 1 without a year; it opens the cycle due March 1, 2027. Award notices are sent before May 1.",
+    "amount": "Term-based tuition/fees and cost-of-attendance support; renewable up to five years at four-year or three years at two-year colleges, subject to conditions.",
+    "timing": "The 2027 application opens December 1 and is due March 1, 2027 before 5 p.m. CST (4 p.m. MST). The pages give December 1 without a year; it opens the cycle due March 1, 2027. Award notices are sent before May 1.",
+    "deadlineDate": "2027-03-01",
+    "deadlineInstant": "2027-03-01T23:00:00Z",
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [
+      "Website is not a valid web URL"
+    ],
+    "fieldsFilled": 10,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "recUfkfwM3ISTcnSH",
+      "researchedOn": "2026-10-15",
+      "name": "Susan Thompson Buffett Foundation (STBF)",
+      "summary": "Provides need-based scholarships for first-time college students living in Nebraska and entering eligible Nebraska public colleges.",
+      "themes": [
+        "Higher education",
+        "Financial access"
+      ],
+      "regions": [
+        "North America",
+        "Africa",
+        "Asia",
+        "Latin America & Caribbean"
+      ],
+      "focus": [
+        "Higher education",
+        "Financial access"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "susan-t-buffett-scholarship",
+          "name": "Susan T. Buffett Scholarship",
+          "instrument": "scholarship",
+          "focus": [
+            "Higher education",
+            "Financial access"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [
+              "US"
+            ],
+            "scope": "Nebraska residence, secondary qualification and eligible Nebraska public college are all required.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Individual student"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Nebraska resident; Nebraska high-school graduate or GED.",
+              "First-time college freshman; minimum 2.0 unweighted GPA; Student Aid Index below 10,000.",
+              "Attend an eligible Nebraska public college; no repeat application after a completed unsuccessful application."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "not_stated",
+            "note": "Term-based tuition/fees and cost-of-attendance support; renewable up to five years at four-year or three years at two-year colleges, subject to conditions."
+          },
+          "application": {
+            "route": "future",
+            "url": "https://www.buffettscholarships.org/applicants",
+            "opensOn": "2026-12-01",
+            "closesOn": "2027-03-01",
+            "deadlineInstant": "2027-03-01T23:00:00Z",
+            "note": "The 2027 application opens December 1 and is due March 1, 2027 before 5 p.m. CST (4 p.m. MST). The pages give December 1 without a year; it opens the cycle due March 1, 2027. Award notices are sent before May 1."
+          },
+          "costs": {
+            "supported": [
+              "Eligible college cost of attendance"
+            ],
+            "excluded": [
+              "Private or out-of-state colleges"
+            ]
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.name",
+                "programs.0.instrument",
+                "programs.0.applicants",
+                "programs.0.geography",
+                "programs.0.application",
+                "programs.0.award",
+                "programs.0.costs"
+              ],
+              "url": "https://www.buffettscholarships.org/applicant-faq",
+              "note": "Program or grantmaking policy provides the stated terms; missing fields remain unknown.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "fields": [
+                "application"
+              ],
+              "url": "https://www.buffettscholarships.org/applicants",
+              "note": "Applicant page: the 2027 application opens December 1; deadline March 1, 2027 before 5 p.m. CST / 4 p.m. MST.",
+              "checkedOn": "2026-11-15"
+            },
+            {
+              "fields": [
+                "application"
+              ],
+              "url": "https://www.buffettscholarships.org/applicant-faq",
+              "note": "FAQ: the 2027 online application is available December 1 and due March 1 before 5 p.m. CT / 4 p.m. MT; award notices before May 1.",
+              "checkedOn": "2026-11-15"
+            }
+          ],
+          "unknowns": [
+            "Fiscal sponsorship unless explicitly described",
+            "Unstated award terms and cost restrictions require confirmation"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.buffettscholarships.org/applicants",
+          "title": "Applicants - The Susan Thompson Buffett Foundation",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.buffettscholarships.org/eligibility-selection",
+          "title": "Eligibility & Selection - The Susan Thompson Buffett Foundation",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.buffettscholarships.org/applicant-faq",
+          "title": "Applicant FAQ - The Susan Thompson Buffett Foundation",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.buffettscholarships.org/applicants",
+          "title": "Applicants: 2027 application dates",
+          "checkedOn": "2026-11-15"
+        },
+        {
+          "url": "https://www.buffettscholarships.org/applicant-faq",
+          "title": "Applicant FAQ: 2027 application dates",
+          "checkedOn": "2026-11-15"
+        }
+      ],
+      "researchNotes": "Scholarship, not organisation project funding. Per-term tables and recipient-specific adjustments do not form a universal award range; listed conflicting scholarships require review.",
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://www.buffettscholarships.org/applicants",
+          "note": "Official source describes the mission and activities summarised here.",
+          "checkedOn": "2026-10-15"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "susan-t-buffett-scholarship"
+  },
+  "retainedSources": [
+    {
+      "url": "https://www.buffettscholarships.org/applicants",
+      "title": "Applicants - The Susan Thompson Buffett Foundation",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://www.buffettscholarships.org/eligibility-selection",
+      "title": "Eligibility & Selection - The Susan Thompson Buffett Foundation",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://www.buffettscholarships.org/applicant-faq",
+      "title": "Applicant FAQ - The Susan Thompson Buffett Foundation",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://www.buffettscholarships.org/applicants",
+      "title": "Applicants: 2027 application dates",
+      "checkedOn": "2026-11-15"
+    },
+    {
+      "url": "https://www.buffettscholarships.org/applicant-faq",
+      "title": "Applicant FAQ: 2027 application dates",
+      "checkedOn": "2026-11-15"
+    },
+    {
+      "url": "https://www.buffettscholarships.org/applicants",
+      "title": "Susan T. Buffett Scholarship: freshness review",
+      "checkedOn": "2026-12-03"
+    }
+  ],
+  "changedFields": [
+    "application",
+    "evidence"
+  ],
+  "changedPaths": [
+    "application.note",
+    "application.route"
+  ],
+  "edits": [
+    {
+      "path": "research/expanded-0.json",
+      "keys": [
+        158,
+        "programs",
+        0
+      ],
+      "before": {
+        "id": "susan-t-buffett-scholarship",
+        "name": "Susan T. Buffett Scholarship",
+        "instrument": "scholarship",
+        "focus": [
+          "Higher education",
+          "Financial access"
+        ],
+        "beneficiaries": [],
+        "geography": {
+          "workCountries": [],
+          "applicantCountries": [
+            "US"
+          ],
+          "scope": "Nebraska residence, secondary qualification and eligible Nebraska public college are all required.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [
+            "Individual student"
+          ],
+          "fiscalSponsorship": "unknown",
+          "requirements": [
+            "Nebraska resident; Nebraska high-school graduate or GED.",
+            "First-time college freshman; minimum 2.0 unweighted GPA; Student Aid Index below 10,000.",
+            "Attend an eligible Nebraska public college; no repeat application after a completed unsuccessful application."
+          ],
+          "exclusions": []
+        },
+        "award": {
+          "currency": null,
+          "min": null,
+          "max": null,
+          "durationMonths": null,
+          "basis": "not_stated",
+          "note": "Term-based tuition/fees and cost-of-attendance support; renewable up to five years at four-year or three years at two-year colleges, subject to conditions."
+        },
+        "application": {
+          "route": "future",
+          "url": "https://www.buffettscholarships.org/applicants",
+          "opensOn": "2026-12-01",
+          "closesOn": "2027-03-01",
+          "deadlineInstant": "2027-03-01T23:00:00Z",
+          "note": "The 2027 application opens December 1 and is due March 1, 2027 before 5 p.m. CST (4 p.m. MST). The pages give December 1 without a year; it opens the cycle due March 1, 2027. Award notices are sent before May 1."
+        },
+        "costs": {
+          "supported": [
+            "Eligible college cost of attendance"
+          ],
+          "excluded": [
+            "Private or out-of-state colleges"
+          ]
+        },
+        "evidence": [
+          {
+            "fields": [
+              "programs.0.name",
+              "programs.0.instrument",
+              "programs.0.applicants",
+              "programs.0.geography",
+              "programs.0.application",
+              "programs.0.award",
+              "programs.0.costs"
+            ],
+            "url": "https://www.buffettscholarships.org/applicant-faq",
+            "note": "Program or grantmaking policy provides the stated terms; missing fields remain unknown.",
+            "checkedOn": "2026-10-15"
+          },
+          {
+            "fields": [
+              "application"
+            ],
+            "url": "https://www.buffettscholarships.org/applicants",
+            "note": "Applicant page: the 2027 application opens December 1; deadline March 1, 2027 before 5 p.m. CST / 4 p.m. MST.",
+            "checkedOn": "2026-11-15"
+          },
+          {
+            "fields": [
+              "application"
+            ],
+            "url": "https://www.buffettscholarships.org/applicant-faq",
+            "note": "FAQ: the 2027 online application is available December 1 and due March 1 before 5 p.m. CT / 4 p.m. MT; award notices before May 1.",
+            "checkedOn": "2026-11-15"
+          }
+        ],
+        "unknowns": [
+          "Fiscal sponsorship unless explicitly described",
+          "Unstated award terms and cost restrictions require confirmation"
+        ]
+      },
+      "after": {
+        "id": "susan-t-buffett-scholarship",
+        "name": "Susan T. Buffett Scholarship",
+        "instrument": "scholarship",
+        "focus": [
+          "Higher education",
+          "Financial access"
+        ],
+        "beneficiaries": [],
+        "geography": {
+          "workCountries": [],
+          "applicantCountries": [
+            "US"
+          ],
+          "scope": "Nebraska residence, secondary qualification and eligible Nebraska public college are all required.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [
+            "Individual student"
+          ],
+          "fiscalSponsorship": "unknown",
+          "requirements": [
+            "Nebraska resident; Nebraska high-school graduate or GED.",
+            "First-time college freshman; minimum 2.0 unweighted GPA; Student Aid Index below 10,000.",
+            "Attend an eligible Nebraska public college; no repeat application after a completed unsuccessful application."
+          ],
+          "exclusions": []
+        },
+        "award": {
+          "currency": null,
+          "min": null,
+          "max": null,
+          "durationMonths": null,
+          "basis": "not_stated",
+          "note": "Term-based tuition/fees and cost-of-attendance support; renewable up to five years at four-year or three years at two-year colleges, subject to conditions."
+        },
+        "application": {
+          "route": "open",
+          "url": "https://www.buffettscholarships.org/applicants",
+          "opensOn": "2026-12-01",
+          "closesOn": "2027-03-01",
+          "deadlineInstant": "2027-03-01T23:00:00Z",
+          "note": "Owner explicitly says 2027 application is open and links portal; cutoff March 1, 2027 before 17:00 CST (16:00 MST)."
+        },
+        "costs": {
+          "supported": [
+            "Eligible college cost of attendance"
+          ],
+          "excluded": [
+            "Private or out-of-state colleges"
+          ]
+        },
+        "evidence": [
+          {
+            "fields": [
+              "programs.0.name",
+              "programs.0.instrument",
+              "programs.0.applicants",
+              "programs.0.geography",
+              "programs.0.application",
+              "programs.0.award",
+              "programs.0.costs"
+            ],
+            "url": "https://www.buffettscholarships.org/applicant-faq",
+            "note": "Program or grantmaking policy provides the stated terms; missing fields remain unknown.",
+            "checkedOn": "2026-10-15"
+          },
+          {
+            "fields": [
+              "application"
+            ],
+            "url": "https://www.buffettscholarships.org/applicants",
+            "note": "Applicant page: the 2027 application opens December 1; deadline March 1, 2027 before 5 p.m. CST / 4 p.m. MST.",
+            "checkedOn": "2026-11-15"
+          },
+          {
+            "fields": [
+              "application"
+            ],
+            "url": "https://www.buffettscholarships.org/applicant-faq",
+            "note": "FAQ: the 2027 online application is available December 1 and due March 1 before 5 p.m. CT / 4 p.m. MT; award notices before May 1.",
+            "checkedOn": "2026-11-15"
+          },
+          {
+            "url": "https://www.buffettscholarships.org/applicants",
+            "checkedOn": "2026-12-03",
+            "fields": [
+              "application",
+              "unknowns"
+            ],
+            "note": "Owner explicitly says 2027 application is open and links portal; cutoff March 1, 2027 before 17:00 CST (16:00 MST)."
+          }
+        ],
+        "unknowns": [
+          "Fiscal sponsorship unless explicitly described",
+          "Unstated award terms and cost restrictions require confirmation"
+        ]
+      }
+    },
+    {
+      "path": "research/expanded-0.json",
+      "keys": [
+        158,
+        "sources"
+      ],
+      "before": [
+        {
+          "url": "https://www.buffettscholarships.org/applicants",
+          "title": "Applicants - The Susan Thompson Buffett Foundation",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.buffettscholarships.org/eligibility-selection",
+          "title": "Eligibility & Selection - The Susan Thompson Buffett Foundation",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.buffettscholarships.org/applicant-faq",
+          "title": "Applicant FAQ - The Susan Thompson Buffett Foundation",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.buffettscholarships.org/applicants",
+          "title": "Applicants: 2027 application dates",
+          "checkedOn": "2026-11-15"
+        },
+        {
+          "url": "https://www.buffettscholarships.org/applicant-faq",
+          "title": "Applicant FAQ: 2027 application dates",
+          "checkedOn": "2026-11-15"
+        }
+      ],
+      "after": [
+        {
+          "url": "https://www.buffettscholarships.org/applicants",
+          "title": "Applicants - The Susan Thompson Buffett Foundation",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.buffettscholarships.org/eligibility-selection",
+          "title": "Eligibility & Selection - The Susan Thompson Buffett Foundation",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.buffettscholarships.org/applicant-faq",
+          "title": "Applicant FAQ - The Susan Thompson Buffett Foundation",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.buffettscholarships.org/applicants",
+          "title": "Applicants: 2027 application dates",
+          "checkedOn": "2026-11-15"
+        },
+        {
+          "url": "https://www.buffettscholarships.org/applicant-faq",
+          "title": "Applicant FAQ: 2027 application dates",
+          "checkedOn": "2026-11-15"
+        },
+        {
+          "url": "https://www.buffettscholarships.org/applicants",
+          "title": "Susan T. Buffett Scholarship: freshness review",
+          "checkedOn": "2026-12-03"
+        }
+      ]
+    }
+  ],
+  "beforeFileSha256": {
+    "research/expanded-0.json": "13ddfdd84976223db4b024f5de3b0a14afdf1460c3c534ad0837e36980db0394"
+  },
+  "resultFundRecord": {
+    "id": "recUfkfwM3ISTcnSH",
+    "name": "Susan Thompson Buffett Foundation (STBF)",
+    "displayName": "Susan Thompson Buffett Foundation (STBF)",
+    "program": "Susan T. Buffett Scholarship",
+    "description": "Provides need-based scholarships for first-time college students living in Nebraska and entering eligible Nebraska public colleges.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Health & wellbeing",
+      "Gender & racial equity",
+      "Education & childhood development"
+    ],
+    "regions": [
+      "North America",
+      "Africa",
+      "Asia",
+      "Latin America & Caribbean"
+    ],
+    "approaches": [
+      "Rights",
+      "Justice",
+      "Equity",
+      "Grassroots organizing",
+      "Movements",
+      "Trust"
+    ],
+    "grantBands": [
+      "Very large"
+    ],
+    "website": "https://www.buffettscholarships.org/applicants",
+    "evidenceUrl": "https://www.buffettscholarships.org/applicants",
+    "additionalSources": [
+      "https://www.buffettscholarships.org/eligibility-selection",
+      "https://www.buffettscholarships.org/applicant-faq",
+      "https://www.buffettscholarships.org/applicants",
+      "https://www.buffettscholarships.org/applicant-faq",
+      "https://www.buffettscholarships.org/applicants"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "open",
+    "accessDetail": "Owner explicitly says 2027 application is open and links portal; cutoff March 1, 2027 before 17:00 CST (16:00 MST).",
+    "amount": "Term-based tuition/fees and cost-of-attendance support; renewable up to five years at four-year or three years at two-year colleges, subject to conditions.",
+    "timing": "Owner explicitly says 2027 application is open and links portal; cutoff March 1, 2027 before 17:00 CST (16:00 MST).",
+    "deadlineDate": "2027-03-01",
+    "deadlineInstant": "2027-03-01T23:00:00Z",
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [
+      "Website is not a valid web URL"
+    ],
+    "fieldsFilled": 10,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "recUfkfwM3ISTcnSH",
+      "researchedOn": "2026-10-15",
+      "name": "Susan Thompson Buffett Foundation (STBF)",
+      "summary": "Provides need-based scholarships for first-time college students living in Nebraska and entering eligible Nebraska public colleges.",
+      "themes": [
+        "Higher education",
+        "Financial access"
+      ],
+      "regions": [
+        "North America",
+        "Africa",
+        "Asia",
+        "Latin America & Caribbean"
+      ],
+      "focus": [
+        "Higher education",
+        "Financial access"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "susan-t-buffett-scholarship",
+          "name": "Susan T. Buffett Scholarship",
+          "instrument": "scholarship",
+          "focus": [
+            "Higher education",
+            "Financial access"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [
+              "US"
+            ],
+            "scope": "Nebraska residence, secondary qualification and eligible Nebraska public college are all required.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Individual student"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Nebraska resident; Nebraska high-school graduate or GED.",
+              "First-time college freshman; minimum 2.0 unweighted GPA; Student Aid Index below 10,000.",
+              "Attend an eligible Nebraska public college; no repeat application after a completed unsuccessful application."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "not_stated",
+            "note": "Term-based tuition/fees and cost-of-attendance support; renewable up to five years at four-year or three years at two-year colleges, subject to conditions."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://www.buffettscholarships.org/applicants",
+            "opensOn": "2026-12-01",
+            "closesOn": "2027-03-01",
+            "deadlineInstant": "2027-03-01T23:00:00Z",
+            "note": "Owner explicitly says 2027 application is open and links portal; cutoff March 1, 2027 before 17:00 CST (16:00 MST)."
+          },
+          "costs": {
+            "supported": [
+              "Eligible college cost of attendance"
+            ],
+            "excluded": [
+              "Private or out-of-state colleges"
+            ]
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.name",
+                "programs.0.instrument",
+                "programs.0.applicants",
+                "programs.0.geography",
+                "programs.0.application",
+                "programs.0.award",
+                "programs.0.costs"
+              ],
+              "url": "https://www.buffettscholarships.org/applicant-faq",
+              "note": "Program or grantmaking policy provides the stated terms; missing fields remain unknown.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "fields": [
+                "application"
+              ],
+              "url": "https://www.buffettscholarships.org/applicants",
+              "note": "Applicant page: the 2027 application opens December 1; deadline March 1, 2027 before 5 p.m. CST / 4 p.m. MST.",
+              "checkedOn": "2026-11-15"
+            },
+            {
+              "fields": [
+                "application"
+              ],
+              "url": "https://www.buffettscholarships.org/applicant-faq",
+              "note": "FAQ: the 2027 online application is available December 1 and due March 1 before 5 p.m. CT / 4 p.m. MT; award notices before May 1.",
+              "checkedOn": "2026-11-15"
+            },
+            {
+              "url": "https://www.buffettscholarships.org/applicants",
+              "checkedOn": "2026-12-03",
+              "fields": [
+                "application",
+                "unknowns"
+              ],
+              "note": "Owner explicitly says 2027 application is open and links portal; cutoff March 1, 2027 before 17:00 CST (16:00 MST)."
+            }
+          ],
+          "unknowns": [
+            "Fiscal sponsorship unless explicitly described",
+            "Unstated award terms and cost restrictions require confirmation"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.buffettscholarships.org/applicants",
+          "title": "Applicants - The Susan Thompson Buffett Foundation",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.buffettscholarships.org/eligibility-selection",
+          "title": "Eligibility & Selection - The Susan Thompson Buffett Foundation",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.buffettscholarships.org/applicant-faq",
+          "title": "Applicant FAQ - The Susan Thompson Buffett Foundation",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.buffettscholarships.org/applicants",
+          "title": "Applicants: 2027 application dates",
+          "checkedOn": "2026-11-15"
+        },
+        {
+          "url": "https://www.buffettscholarships.org/applicant-faq",
+          "title": "Applicant FAQ: 2027 application dates",
+          "checkedOn": "2026-11-15"
+        },
+        {
+          "url": "https://www.buffettscholarships.org/applicants",
+          "title": "Susan T. Buffett Scholarship: freshness review",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "researchNotes": "Scholarship, not organisation project funding. Per-term tables and recipient-specific adjustments do not form a universal award range; listed conflicting scholarships require review.",
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://www.buffettscholarships.org/applicants",
+          "note": "Official source describes the mission and activities summarised here.",
+          "checkedOn": "2026-10-15"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "susan-t-buffett-scholarship"
+  }
+}

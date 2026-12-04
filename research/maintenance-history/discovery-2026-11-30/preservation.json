@@ -1,0 +1,605 @@
+{
+  "runId": "monday-discovery-2026-11-30",
+  "baseCommit": "0799236c6b0caff293630763b09d6870e5e2e4fc",
+  "fundId": "local-nlnet",
+  "addition": {
+    "program": {
+      "id": "nlnet-codesupply-call2-2027",
+      "name": "CodeSupply: second call, January 2027",
+      "instrument": "grant",
+      "focus": [
+        "Open source",
+        "Software supply chain security",
+        "Software packaging metadata"
+      ],
+      "beneficiaries": [
+        "Users and maintainers of open internet infrastructure"
+      ],
+      "geography": {
+        "workCountries": [],
+        "applicantCountries": [],
+        "scope": "Strong European dimension required. The usual route allocates at least 60% of funding to team members from Horizon Europe-eligible countries. Exceptional quality and unique technical expertise can support an exception. No exhaustive work-country list is stated.",
+        "exclusions": []
+      },
+      "applicants": {
+        "types": [
+          "Individuals",
+          "Formal and informal organizations"
+        ],
+        "fiscalSponsorship": "unknown",
+        "requirements": [
+          "English proposal for research and development advancing CodeSupply; scientific results open access and all software and hardware under recognized open source licenses.",
+          "Meet the European-dimension rule. Minors need guardian consent before further negotiations.",
+          "Generative AI cannot write proposals or evaluation answers, except disclosed accessibility assistance. Funded work permits only transparent read-only GenAI use; disclose significant pre-existing AI-generated code."
+        ],
+        "exclusions": [
+          "Consortium partners and staff, NLnet-invested companies, and review committee members, employers, coworkers and relatives are excluded under the conflict rules."
+        ]
+      },
+      "award": {
+        "currency": "EUR",
+        "min": 5000,
+        "max": 50000,
+        "durationMonths": 12,
+        "basis": "current_offer",
+        "note": "First-proposal range. Above EUR 50,000 requires successfully completed earlier work; EUR 60,000 maximum per proposal and per recipient across CodeSupply. EUR 400,000 is the programme pool. Milestone payments follow delivery, with no advance; twelve months is the default, with exceptions."
+      },
+      "application": {
+        "route": "open",
+        "url": "https://nlnet.nl/propose/",
+        "opensOn": "2026-11-03",
+        "closesOn": "2027-01-03",
+        "deadlineInstant": "2027-01-03T11:00:00Z",
+        "note": "Second call closes at noon CET. Select CodeSupply in the form and validate an email address before submission. Later calls depend on remaining budget."
+      },
+      "costs": {
+        "supported": [
+          "Cost-effective R&D, open software/hardware, testing, security audits, documentation, accessibility, standards, relevant events, project management and essential infrastructure."
+        ],
+        "excluded": [
+          "AI usage costs; work completed before the grant; facilities and administration except approved exceptions capped at 25%."
+        ]
+      },
+      "evidence": [
+        {
+          "url": "https://nlnet.nl/codesupply/",
+          "checkedOn": "2026-11-30",
+          "fields": [
+            "name",
+            "focus",
+            "beneficiaries",
+            "application",
+            "award"
+          ],
+          "note": "Second call dates, scope and first-proposal range."
+        },
+        {
+          "url": "https://nlnet.nl/codesupply/guideforapplicants/",
+          "checkedOn": "2026-11-30",
+          "fields": [
+            "applicants",
+            "award"
+          ],
+          "note": "Binding application guide: open outputs, review, award caps and conflicts."
+        },
+        {
+          "url": "https://nlnet.nl/codesupply/eligibility/",
+          "checkedOn": "2026-11-30",
+          "fields": [
+            "geography",
+            "applicants",
+            "costs"
+          ],
+          "note": "Eligible work, European dimension, exception and minors."
+        },
+        {
+          "url": "https://nlnet.nl/codesupply/faq/",
+          "checkedOn": "2026-11-30",
+          "fields": [
+            "applicants",
+            "award",
+            "costs",
+            "unknowns"
+          ],
+          "note": "Individuals and informal groups, milestone payments, duration and cost exclusions. Fiscal sponsorship not specified."
+        },
+        {
+          "url": "https://nlnet.nl/foundation/policies/generativeAI/2.0/",
+          "checkedOn": "2026-11-30",
+          "fields": [
+            "applicants",
+            "costs"
+          ],
+          "note": "Version 2.0 applies to proposals and funded work."
+        },
+        {
+          "url": "https://nlnet.nl/propose/",
+          "checkedOn": "2026-11-30",
+          "fields": [
+            "application"
+          ],
+          "note": "Application form and cutoff read; nothing entered or submitted."
+        }
+      ],
+      "unknowns": [
+        "Fiscal sponsorship terms are not specified. Geographic exceptions, actual award and final delivery dates need individual review. Remaining budget is unknown.",
+        "The FAQ requests disclosure when AI writes proposal text, while the dated GenAI policy prohibits it except for accessibility. This record follows policy version 2.0; disclosure alone is not permission."
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://nlnet.nl/codesupply/",
+        "title": "NLnet CodeSupply: call",
+        "checkedOn": "2026-11-30"
+      },
+      {
+        "url": "https://nlnet.nl/codesupply/guideforapplicants/",
+        "title": "NLnet CodeSupply: guide",
+        "checkedOn": "2026-11-30"
+      },
+      {
+        "url": "https://nlnet.nl/codesupply/eligibility/",
+        "title": "NLnet CodeSupply: eligibility",
+        "checkedOn": "2026-11-30"
+      },
+      {
+        "url": "https://nlnet.nl/codesupply/faq/",
+        "title": "NLnet CodeSupply: faq",
+        "checkedOn": "2026-11-30"
+      },
+      {
+        "url": "https://nlnet.nl/foundation/policies/generativeAI/2.0/",
+        "title": "NLnet CodeSupply: ai",
+        "checkedOn": "2026-11-30"
+      },
+      {
+        "url": "https://nlnet.nl/foundation/",
+        "title": "NLnet CodeSupply: identity",
+        "checkedOn": "2026-11-30"
+      },
+      {
+        "url": "https://nlnet.nl/propose/",
+        "title": "NLnet CodeSupply: apply",
+        "checkedOn": "2026-11-30"
+      }
+    ],
+    "intakeAdditions": [
+      {
+        "id": "discovery-2026-11-30-digitunity",
+        "runId": "monday-discovery-2026-11-30",
+        "name": "Digitunity equipment matching",
+        "discoveryUrl": "https://digitunity.org/about-us/faqs/",
+        "status": "non-cash-program",
+        "initialUnresolved": "Distinguish equipment or materials support from a monetary grant.",
+        "attemptedOn": "2026-11-30",
+        "officialSources": [
+          "https://digitunity.org/about-us/faqs/"
+        ],
+        "programs": [],
+        "findings": [
+          "Equipment matching for eligible US nonprofits, public schools and agencies; services are free but inventory and matching are not guaranteed."
+        ],
+        "unresolved": [
+          "Eligibility documents, delivery and available inventory."
+        ]
+      },
+      {
+        "id": "discovery-2026-11-30-tech-toss",
+        "runId": "monday-discovery-2026-11-30",
+        "name": "Tech Toss technology equipment",
+        "discoveryUrl": "https://www.techtoss.org/apply-for-technology-grant",
+        "status": "non-cash-program",
+        "initialUnresolved": "Distinguish equipment or materials support from a monetary grant.",
+        "attemptedOn": "2026-11-30",
+        "officialSources": [
+          "https://www.techtoss.org/apply-for-technology-grant"
+        ],
+        "programs": [],
+        "findings": [
+          "Refurbished computers and peripherals for eligible Northern California community programs. This is equipment support, not cash."
+        ],
+        "unresolved": [
+          "Inventory, quantities, delivery, application review and site readiness."
+        ]
+      },
+      {
+        "id": "discovery-2026-11-30-human-i-t-cdt",
+        "runId": "monday-discovery-2026-11-30",
+        "name": "Human-I-T California partnership",
+        "discoveryUrl": "https://www.human-i-t.org/cdt/",
+        "status": "non-cash-program",
+        "initialUnresolved": "Distinguish equipment or materials support from a monetary grant.",
+        "attemptedOn": "2026-11-30",
+        "officialSources": [
+          "https://www.human-i-t.org/cdt/"
+        ],
+        "programs": [],
+        "findings": [
+          "Low-cost devices and connectivity support, free digital training and navigation for Californians and community organizations."
+        ],
+        "unresolved": [
+          "Device pricing, eligibility and availability; free devices are not assured."
+        ]
+      },
+      {
+        "id": "discovery-2026-11-30-scrap-sf",
+        "runId": "monday-discovery-2026-11-30",
+        "name": "SCRAP San Francisco materials depot",
+        "discoveryUrl": "https://www.scrap-sf.org/",
+        "status": "non-cash-program",
+        "initialUnresolved": "Distinguish equipment or materials support from a monetary grant.",
+        "attemptedOn": "2026-11-30",
+        "officialSources": [
+          "https://www.scrap-sf.org/"
+        ],
+        "programs": [],
+        "findings": [
+          "Affordable reused art and education materials in San Francisco; purchases support the depot."
+        ],
+        "unresolved": [
+          "Current stock and prices; no cash grant or assured free supplies."
+        ]
+      }
+    ],
+    "conditions": [
+      {
+        "fundId": "local-nlnet",
+        "programId": "nlnet-codesupply-call2-2027",
+        "id": "nlnet-codesupply-call2-2027-requirement-1",
+        "category": "applicant_model",
+        "requirement": "English proposal for research and development advancing CodeSupply; scientific results open access and all software and hardware under recognized open source licenses.",
+        "sourceUrl": "https://nlnet.nl/codesupply/guideforapplicants/",
+        "checkedOn": "2026-11-30",
+        "kind": "prerequisite"
+      },
+      {
+        "fundId": "local-nlnet",
+        "programId": "nlnet-codesupply-call2-2027",
+        "id": "nlnet-codesupply-call2-2027-requirement-2",
+        "category": "geography",
+        "requirement": "Meet the European-dimension rule. Minors need guardian consent before further negotiations.",
+        "sourceUrl": "https://nlnet.nl/codesupply/eligibility/",
+        "checkedOn": "2026-11-30",
+        "kind": "prerequisite"
+      },
+      {
+        "fundId": "local-nlnet",
+        "programId": "nlnet-codesupply-call2-2027",
+        "id": "nlnet-codesupply-call2-2027-requirement-3",
+        "category": "applicant_model",
+        "requirement": "Generative AI cannot write proposals or evaluation answers, except disclosed accessibility assistance. Funded work permits only transparent read-only GenAI use; disclose significant pre-existing AI-generated code.",
+        "sourceUrl": "https://nlnet.nl/foundation/policies/generativeAI/2.0/",
+        "checkedOn": "2026-11-30",
+        "kind": "prerequisite"
+      }
+    ]
+  },
+  "displayChanges": [],
+  "priorTopLevel": {
+    "schemaVersion": 2,
+    "indexedOn": "2026-10-14",
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "reviewedCount": 690,
+    "recordCount": 699,
+    "pilotCount": 30,
+    "baselineCount": 593,
+    "supplementalCount": 106,
+    "enrichedCount": 699,
+    "researchCounts": {
+      "not_a_funder": 18,
+      "program_reviewed": 658,
+      "source_reviewed": 14,
+      "unresolved": 9
+    },
+    "fieldCoverage": {
+      "focus": 687,
+      "eligibility": 600,
+      "numericAward": 187,
+      "currentNumericAward": 87,
+      "datedDeadline": 195,
+      "upcomingDatedDeadline": 18,
+      "applicationRoute": 555
+    },
+    "enrichmentSchema": "./enrichment.schema.json",
+    "researchCheckedOn": "2026-10-29",
+    "sourceWarningCount": 5,
+    "compiledAt": "2026-11-24T07:19:55.238376+00:00",
+    "followUpHistory": [
+      {
+        "passId": "policy-followup-2026-10-15",
+        "checkedOn": "2026-10-15",
+        "targetCount": 349,
+        "previousResearchCounts": {
+          "not_a_funder": 15,
+          "program_reviewed": 229,
+          "source_reviewed": 322,
+          "unresolved": 15,
+          "unreachable": 12
+        },
+        "previousFieldCoverage": {
+          "focus": 564,
+          "eligibility": 198,
+          "numericAward": 61,
+          "currentNumericAward": 35,
+          "datedDeadline": 50,
+          "applicationRoute": 205
+        },
+        "programReviewsAdded": 193,
+        "sourcesRecovered": 12,
+        "outcomes": {
+          "overview_only": 138,
+          "program_terms_added": 193,
+          "identity_unresolved": 14,
+          "source_unavailable": 2,
+          "other_resource": 2
+        },
+        "reportUrl": "./data/research-followup-round-1.json"
+      },
+      {
+        "passId": "policy-followup-2-2026-10-15",
+        "checkedOn": "2026-10-15",
+        "targetCount": 154,
+        "previousResearchCounts": {
+          "not_a_funder": 17,
+          "program_reviewed": 422,
+          "source_reviewed": 138,
+          "unresolved": 14,
+          "unreachable": 2
+        },
+        "previousFieldCoverage": {
+          "focus": 574,
+          "eligibility": 367,
+          "numericAward": 118,
+          "currentNumericAward": 60,
+          "datedDeadline": 110,
+          "upcomingDatedDeadline": 24,
+          "applicationRoute": 373
+        },
+        "programReviewsAdded": 73,
+        "sourcesRecovered": 6,
+        "outcomes": {
+          "overview_only": 70,
+          "identity_unresolved": 9,
+          "program_terms_added": 73,
+          "source_unavailable": 1,
+          "other_resource": 1
+        },
+        "reportUrl": "./data/research-followup-round-2.json"
+      },
+      {
+        "passId": "policy-followup-3-2026-10-15",
+        "checkedOn": "2026-10-15",
+        "targetCount": 80,
+        "previousResearchCounts": {
+          "not_a_funder": 18,
+          "program_reviewed": 495,
+          "source_reviewed": 70,
+          "unresolved": 9,
+          "unreachable": 1
+        },
+        "previousFieldCoverage": {
+          "focus": 580,
+          "eligibility": 437,
+          "numericAward": 137,
+          "currentNumericAward": 64,
+          "datedDeadline": 131,
+          "upcomingDatedDeadline": 28,
+          "applicationRoute": 433
+        },
+        "programReviewsAdded": 29,
+        "sourcesRecovered": 1,
+        "outcomes": {
+          "overview_only": 42,
+          "identity_unresolved": 9,
+          "program_terms_added": 29
+        },
+        "reportUrl": "./data/research-followup-round-3.json"
+      },
+      {
+        "passId": "policy-followup-4-2026-10-15",
+        "checkedOn": "2026-10-15",
+        "targetCount": 51,
+        "previousResearchCounts": {
+          "not_a_funder": 18,
+          "program_reviewed": 524,
+          "source_reviewed": 42,
+          "unresolved": 9
+        },
+        "previousFieldCoverage": {
+          "focus": 581,
+          "eligibility": 466,
+          "numericAward": 144,
+          "currentNumericAward": 65,
+          "datedDeadline": 137,
+          "upcomingDatedDeadline": 28,
+          "applicationRoute": 447
+        },
+        "programReviewsAdded": 11,
+        "sourcesRecovered": 0,
+        "outcomes": {
+          "overview_only": 31,
+          "identity_unresolved": 9,
+          "program_terms_added": 11
+        },
+        "reportUrl": "./data/research-followup-round-4.json"
+      },
+      {
+        "passId": "policy-followup-5-2026-10-15",
+        "checkedOn": "2026-10-15",
+        "targetCount": 40,
+        "previousResearchCounts": {
+          "not_a_funder": 18,
+          "program_reviewed": 535,
+          "source_reviewed": 31,
+          "unresolved": 9
+        },
+        "previousFieldCoverage": {
+          "focus": 581,
+          "eligibility": 476,
+          "numericAward": 144,
+          "currentNumericAward": 65,
+          "datedDeadline": 138,
+          "upcomingDatedDeadline": 26,
+          "applicationRoute": 451
+        },
+        "programReviewsAdded": 5,
+        "sourcesRecovered": 0,
+        "outcomes": {
+          "overview_only": 26,
+          "identity_unresolved": 9,
+          "program_terms_added": 5
+        },
+        "reportUrl": "./data/research-followup-round-5.json"
+      },
+      {
+        "passId": "policy-followup-6-2026-10-15",
+        "checkedOn": "2026-10-15",
+        "targetCount": 35,
+        "previousResearchCounts": {
+          "not_a_funder": 18,
+          "program_reviewed": 540,
+          "source_reviewed": 26,
+          "unresolved": 9
+        },
+        "previousFieldCoverage": {
+          "focus": 581,
+          "eligibility": 481,
+          "numericAward": 144,
+          "currentNumericAward": 65,
+          "datedDeadline": 138,
+          "upcomingDatedDeadline": 26,
+          "applicationRoute": 453
+        },
+        "programReviewsAdded": 2,
+        "sourcesRecovered": 0,
+        "outcomes": {
+          "overview_only": 24,
+          "identity_unresolved": 9,
+          "program_terms_added": 2
+        },
+        "reportUrl": "./data/research-followup-round-6.json"
+      },
+      {
+        "passId": "policy-followup-7-2026-10-15",
+        "checkedOn": "2026-10-15",
+        "targetCount": 33,
+        "previousResearchCounts": {
+          "not_a_funder": 18,
+          "program_reviewed": 542,
+          "source_reviewed": 24,
+          "unresolved": 9
+        },
+        "previousFieldCoverage": {
+          "focus": 581,
+          "eligibility": 483,
+          "numericAward": 144,
+          "currentNumericAward": 65,
+          "datedDeadline": 138,
+          "upcomingDatedDeadline": 26,
+          "applicationRoute": 453
+        },
+        "programReviewsAdded": 4,
+        "sourcesRecovered": 0,
+        "outcomes": {
+          "overview_only": 20,
+          "identity_unresolved": 9,
+          "program_terms_added": 4
+        },
+        "reportUrl": "./data/research-followup-round-7.json"
+      },
+      {
+        "passId": "policy-followup-8-2026-10-15",
+        "checkedOn": "2026-10-15",
+        "targetCount": 29,
+        "previousResearchCounts": {
+          "not_a_funder": 18,
+          "program_reviewed": 546,
+          "source_reviewed": 20,
+          "unresolved": 9
+        },
+        "previousFieldCoverage": {
+          "focus": 581,
+          "eligibility": 487,
+          "numericAward": 144,
+          "currentNumericAward": 65,
+          "datedDeadline": 138,
+          "upcomingDatedDeadline": 26,
+          "applicationRoute": 454
+        },
+        "programReviewsAdded": 5,
+        "sourcesRecovered": 0,
+        "outcomes": {
+          "overview_only": 15,
+          "identity_unresolved": 9,
+          "program_terms_added": 5
+        },
+        "reportUrl": "./data/research-followup-round-8.json"
+      },
+      {
+        "passId": "policy-followup-9-2026-10-15",
+        "checkedOn": "2026-10-15",
+        "targetCount": 24,
+        "previousResearchCounts": {
+          "not_a_funder": 18,
+          "program_reviewed": 551,
+          "source_reviewed": 15,
+          "unresolved": 9
+        },
+        "previousFieldCoverage": {
+          "focus": 581,
+          "eligibility": 492,
+          "numericAward": 144,
+          "currentNumericAward": 65,
+          "datedDeadline": 139,
+          "upcomingDatedDeadline": 26,
+          "applicationRoute": 455
+        },
+        "programReviewsAdded": 1,
+        "sourcesRecovered": 0,
+        "outcomes": {
+          "overview_only": 14,
+          "identity_unresolved": 9,
+          "program_terms_added": 1
+        },
+        "reportUrl": "./data/research-followup-round-9.json"
+      }
+    ],
+    "followUpSummary": {
+      "passId": "policy-followup-10-2026-10-15",
+      "checkedOn": "2026-10-15",
+      "targetCount": 23,
+      "previousResearchCounts": {
+        "not_a_funder": 18,
+        "program_reviewed": 552,
+        "source_reviewed": 14,
+        "unresolved": 9
+      },
+      "previousFieldCoverage": {
+        "focus": 581,
+        "eligibility": 493,
+        "numericAward": 144,
+        "currentNumericAward": 65,
+        "datedDeadline": 140,
+        "upcomingDatedDeadline": 26,
+        "applicationRoute": 456
+      },
+      "programReviewsAdded": 0,
+      "sourcesRecovered": 0,
+      "outcomes": {
+        "overview_only": 14,
+        "identity_unresolved": 9
+      }
+    }
+  },
+  "priorCatalogFundsSha256": "db7d92f4cecab9657605812984cc4ac1f86a5263bc454d8f3efd89c0624e5672",
+  "priorManifestSha256": "66128add48fef31f38de950299ec1364ad9144ee4cbd224611debc206b32931d",
+  "priorIntakeSha256": "9132d94ed23b1789069c98668e2458e7053d734314fb51335e26a45a0c6d0e68",
+  "preservedCounts": {
+    "identities": 699,
+    "programs": 731,
+    "sources": 1853,
+    "logEntries": 754,
+    "runs": 11
+  },
+  "priorConditionsSha256": "99a9d4290fdde98d3399693fb371dad538983ee0e0e57c4bdbfff4d80b30aad3"
+}

@@ -1,0 +1,767 @@
+{
+  "version": 1,
+  "id": "2026-12-03-freshness-014",
+  "fundId": "receRBCqhXdnwDgxQ",
+  "programId": "bold-science-communication-fellowship2026",
+  "expectedFundSha256": "abd317d2c1abe61309555bd6d49158c47dec9c930f1c918fc53d9686dd50a7ce",
+  "reviewedOn": "2026-12-03",
+  "reason": "Owner announcement gives September 1 to October 31, 2026 application window. The cutoff has passed.",
+  "afterProgram": {
+    "id": "bold-science-communication-fellowship2026",
+    "name": "BOLD Science Communication Fellowship 2026",
+    "instrument": "fellowship",
+    "focus": [
+      "Education",
+      "Learning science",
+      "Evidence-based practice"
+    ],
+    "beneficiaries": [],
+    "geography": {
+      "workCountries": [],
+      "applicantCountries": [],
+      "scope": "Researchers worldwide invited; no nationality whitelist inferred.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [
+        "Individual early-career researcher"
+      ],
+      "fiscalSponsorship": "unknown",
+      "requirements": [
+        "Research in child learning and development; science-communication motivation."
+      ],
+      "exclusions": []
+    },
+    "award": {
+      "currency": "CHF",
+      "min": 5000,
+      "max": 5000,
+      "durationMonths": 6,
+      "basis": "historical",
+      "note": "Stipend CHF 5,000 for six-month fellowship; up to three fellows, plus writing/video mentoring."
+    },
+    "application": {
+      "route": "closed",
+      "url": "https://jacobsfoundation.org/bold-celebrates-its-10th-birthday-by-launching-the-science-communication-fellowship/",
+      "opensOn": "2026-09-01",
+      "closesOn": "2026-10-31",
+      "deadlineInstant": null,
+      "note": "Owner announcement gives September 1 to October 31, 2026 application window. The cutoff has passed."
+    },
+    "costs": {
+      "supported": [],
+      "excluded": []
+    },
+    "evidence": [
+      {
+        "fields": [
+          "programs.0.name",
+          "programs.0.instrument",
+          "programs.0.applicants",
+          "programs.0.geography",
+          "programs.0.award",
+          "programs.0.application"
+        ],
+        "url": "https://jacobsfoundation.org/bold-celebrates-its-10th-birthday-by-launching-the-science-communication-fellowship/",
+        "note": "Program or grantmaking policy provides the stated terms; missing fields remain unknown.",
+        "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://jacobsfoundation.org/bold-celebrates-its-10th-birthday-by-launching-the-science-communication-fellowship/",
+        "checkedOn": "2026-12-03",
+        "fields": [
+          "application",
+          "unknowns",
+          "award.basis"
+        ],
+        "note": "Owner announcement gives September 1 to October 31, 2026 application window. The cutoff has passed."
+      }
+    ],
+    "unknowns": [
+      "Detailed career-stage/selection rules in the linked BOLD guidance",
+      "Stipend cost flexibility and reporting conditions",
+      "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://jacobsfoundation.org/bold-celebrates-its-10th-birthday-by-launching-the-science-communication-fellowship/",
+      "title": "BOLD Science Communication Fellowship 2026: freshness review",
+      "checkedOn": "2026-12-03"
+    }
+  ],
+  "screening": {
+    "conditions": [],
+    "rules": []
+  },
+  "beforeProgram": {
+    "id": "bold-science-communication-fellowship2026",
+    "name": "BOLD Science Communication Fellowship 2026",
+    "instrument": "fellowship",
+    "focus": [
+      "Education",
+      "Learning science",
+      "Evidence-based practice"
+    ],
+    "beneficiaries": [],
+    "geography": {
+      "workCountries": [],
+      "applicantCountries": [],
+      "scope": "Researchers worldwide invited; no nationality whitelist inferred.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [
+        "Individual early-career researcher"
+      ],
+      "fiscalSponsorship": "unknown",
+      "requirements": [
+        "Research in child learning and development; science-communication motivation."
+      ],
+      "exclusions": []
+    },
+    "award": {
+      "currency": "CHF",
+      "min": 5000,
+      "max": 5000,
+      "durationMonths": 6,
+      "basis": "current_offer",
+      "note": "Stipend CHF 5,000 for six-month fellowship; up to three fellows, plus writing/video mentoring."
+    },
+    "application": {
+      "route": "open",
+      "url": "https://jacobsfoundation.org/bold-celebrates-its-10th-birthday-by-launching-the-science-communication-fellowship/",
+      "opensOn": "2026-09-01",
+      "closesOn": "2026-10-31",
+      "deadlineInstant": null,
+      "note": "Published 2026 fellowship window 1 September–31 October; detailed selection criteria linked to BOLD."
+    },
+    "costs": {
+      "supported": [],
+      "excluded": []
+    },
+    "evidence": [
+      {
+        "fields": [
+          "programs.0.name",
+          "programs.0.instrument",
+          "programs.0.applicants",
+          "programs.0.geography",
+          "programs.0.award",
+          "programs.0.application"
+        ],
+        "url": "https://jacobsfoundation.org/bold-celebrates-its-10th-birthday-by-launching-the-science-communication-fellowship/",
+        "note": "Program or grantmaking policy provides the stated terms; missing fields remain unknown.",
+        "checkedOn": "2026-10-15"
+      }
+    ],
+    "unknowns": [
+      "Detailed career-stage/selection rules in the linked BOLD guidance",
+      "Stipend cost flexibility and reporting conditions"
+    ]
+  },
+  "priorFundRecord": {
+    "id": "receRBCqhXdnwDgxQ",
+    "name": "Jacobs Foundation",
+    "displayName": "Jacobs Foundation",
+    "program": "BOLD Science Communication Fellowship 2026",
+    "description": "Supports evidence-based education through research, policy, practice and partnerships intended to improve learning for every child.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Education & childhood development",
+      "Children & youth",
+      "Governance & civic engagement",
+      "Economics & finance"
+    ],
+    "regions": [
+      "Europe",
+      "Africa",
+      "Latin America & Caribbean",
+      "Asia"
+    ],
+    "approaches": [
+      "Collaboration",
+      "Coalitions",
+      "Field-building",
+      "Systems change",
+      "Evidence-based",
+      "Networked learning"
+    ],
+    "grantBands": [
+      "Very large"
+    ],
+    "website": "https://jacobsfoundation.org/",
+    "evidenceUrl": "https://jacobsfoundation.org/",
+    "additionalSources": [
+      "https://jacobsfoundation.org/bold-celebrates-its-10th-birthday-by-launching-the-science-communication-fellowship/"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "open",
+    "accessDetail": "Published 2026 fellowship window 1 September–31 October; detailed selection criteria linked to BOLD.",
+    "amount": "Stipend CHF 5,000 for six-month fellowship; up to three fellows, plus writing/video mentoring.",
+    "timing": "Published 2026 fellowship window 1 September–31 October; detailed selection criteria linked to BOLD.",
+    "deadlineDate": "2026-10-31",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [],
+    "fieldsFilled": 12,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "receRBCqhXdnwDgxQ",
+      "researchedOn": "2026-10-15",
+      "name": "Jacobs Foundation",
+      "summary": "Supports evidence-based education through research, policy, practice and partnerships intended to improve learning for every child.",
+      "themes": [
+        "Education",
+        "Learning science",
+        "Evidence-based practice"
+      ],
+      "regions": [
+        "Europe",
+        "Africa",
+        "Latin America & Caribbean",
+        "Asia"
+      ],
+      "focus": [
+        "Education",
+        "Learning science",
+        "Evidence-based practice"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "bold-science-communication-fellowship2026",
+          "name": "BOLD Science Communication Fellowship 2026",
+          "instrument": "fellowship",
+          "focus": [
+            "Education",
+            "Learning science",
+            "Evidence-based practice"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Researchers worldwide invited; no nationality whitelist inferred.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Individual early-career researcher"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Research in child learning and development; science-communication motivation."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "CHF",
+            "min": 5000,
+            "max": 5000,
+            "durationMonths": 6,
+            "basis": "current_offer",
+            "note": "Stipend CHF 5,000 for six-month fellowship; up to three fellows, plus writing/video mentoring."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://jacobsfoundation.org/bold-celebrates-its-10th-birthday-by-launching-the-science-communication-fellowship/",
+            "opensOn": "2026-09-01",
+            "closesOn": "2026-10-31",
+            "deadlineInstant": null,
+            "note": "Published 2026 fellowship window 1 September–31 October; detailed selection criteria linked to BOLD."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.name",
+                "programs.0.instrument",
+                "programs.0.applicants",
+                "programs.0.geography",
+                "programs.0.award",
+                "programs.0.application"
+              ],
+              "url": "https://jacobsfoundation.org/bold-celebrates-its-10th-birthday-by-launching-the-science-communication-fellowship/",
+              "note": "Program or grantmaking policy provides the stated terms; missing fields remain unknown.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "Detailed career-stage/selection rules in the linked BOLD guidance",
+            "Stipend cost flexibility and reporting conditions"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://jacobsfoundation.org/",
+          "title": "Homepage - Jacobs Foundation",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://jacobsfoundation.org/bold-celebrates-its-10th-birthday-by-launching-the-science-communication-fellowship/",
+          "title": "BOLD celebrates its 10 th birthday by launching the Science Communication Fellowship - Jacobs Foundation",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "Reviewed dated foundation announcement. Fellowship distinct from broader foundation grants; detailed career-stage cutoffs still require BOLD guide.",
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://jacobsfoundation.org/",
+          "note": "Official source describes the mission and activities summarised here.",
+          "checkedOn": "2026-10-15"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "bold-science-communication-fellowship2026",
+    "followUp": {
+      "checkedOn": "2026-10-15",
+      "sourceRecordId": "receRBCqhXdnwDgxQ",
+      "previousStatus": "source_reviewed",
+      "outcome": "program_terms_added",
+      "sources": [
+        {
+          "url": "https://jacobsfoundation.org/bold-celebrates-its-10th-birthday-by-launching-the-science-communication-fellowship/",
+          "title": "BOLD Science Communication Fellowship",
+          "outcome": "policy"
+        }
+      ],
+      "notes": "Homepage led to new September 2026 BOLD fellowship announcement. Verified worldwide early-career child-development research eligibility, CHF 5,000 stipend, six months and current October deadline.",
+      "remainingGaps": [
+        "eligibility"
+      ]
+    }
+  },
+  "retainedSources": [
+    {
+      "url": "https://jacobsfoundation.org/",
+      "title": "Homepage - Jacobs Foundation",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://jacobsfoundation.org/bold-celebrates-its-10th-birthday-by-launching-the-science-communication-fellowship/",
+      "title": "BOLD celebrates its 10 th birthday by launching the Science Communication Fellowship - Jacobs Foundation",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://jacobsfoundation.org/bold-celebrates-its-10th-birthday-by-launching-the-science-communication-fellowship/",
+      "title": "BOLD Science Communication Fellowship 2026: freshness review",
+      "checkedOn": "2026-12-03"
+    }
+  ],
+  "changedFields": [
+    "award",
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.note",
+    "application.route",
+    "award.basis",
+    "unknowns"
+  ],
+  "edits": [
+    {
+      "path": "research/expanded-0.json",
+      "keys": [
+        95,
+        "programs",
+        0
+      ],
+      "before": {
+        "id": "bold-science-communication-fellowship2026",
+        "name": "BOLD Science Communication Fellowship 2026",
+        "instrument": "fellowship",
+        "focus": [
+          "Education",
+          "Learning science",
+          "Evidence-based practice"
+        ],
+        "beneficiaries": [],
+        "geography": {
+          "workCountries": [],
+          "applicantCountries": [],
+          "scope": "Researchers worldwide invited; no nationality whitelist inferred.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [
+            "Individual early-career researcher"
+          ],
+          "fiscalSponsorship": "unknown",
+          "requirements": [
+            "Research in child learning and development; science-communication motivation."
+          ],
+          "exclusions": []
+        },
+        "award": {
+          "currency": "CHF",
+          "min": 5000,
+          "max": 5000,
+          "durationMonths": 6,
+          "basis": "current_offer",
+          "note": "Stipend CHF 5,000 for six-month fellowship; up to three fellows, plus writing/video mentoring."
+        },
+        "application": {
+          "route": "open",
+          "url": "https://jacobsfoundation.org/bold-celebrates-its-10th-birthday-by-launching-the-science-communication-fellowship/",
+          "opensOn": "2026-09-01",
+          "closesOn": "2026-10-31",
+          "deadlineInstant": null,
+          "note": "Published 2026 fellowship window 1 September–31 October; detailed selection criteria linked to BOLD."
+        },
+        "costs": {
+          "supported": [],
+          "excluded": []
+        },
+        "evidence": [
+          {
+            "fields": [
+              "programs.0.name",
+              "programs.0.instrument",
+              "programs.0.applicants",
+              "programs.0.geography",
+              "programs.0.award",
+              "programs.0.application"
+            ],
+            "url": "https://jacobsfoundation.org/bold-celebrates-its-10th-birthday-by-launching-the-science-communication-fellowship/",
+            "note": "Program or grantmaking policy provides the stated terms; missing fields remain unknown.",
+            "checkedOn": "2026-10-15"
+          }
+        ],
+        "unknowns": [
+          "Detailed career-stage/selection rules in the linked BOLD guidance",
+          "Stipend cost flexibility and reporting conditions"
+        ]
+      },
+      "after": {
+        "id": "bold-science-communication-fellowship2026",
+        "name": "BOLD Science Communication Fellowship 2026",
+        "instrument": "fellowship",
+        "focus": [
+          "Education",
+          "Learning science",
+          "Evidence-based practice"
+        ],
+        "beneficiaries": [],
+        "geography": {
+          "workCountries": [],
+          "applicantCountries": [],
+          "scope": "Researchers worldwide invited; no nationality whitelist inferred.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [
+            "Individual early-career researcher"
+          ],
+          "fiscalSponsorship": "unknown",
+          "requirements": [
+            "Research in child learning and development; science-communication motivation."
+          ],
+          "exclusions": []
+        },
+        "award": {
+          "currency": "CHF",
+          "min": 5000,
+          "max": 5000,
+          "durationMonths": 6,
+          "basis": "historical",
+          "note": "Stipend CHF 5,000 for six-month fellowship; up to three fellows, plus writing/video mentoring."
+        },
+        "application": {
+          "route": "closed",
+          "url": "https://jacobsfoundation.org/bold-celebrates-its-10th-birthday-by-launching-the-science-communication-fellowship/",
+          "opensOn": "2026-09-01",
+          "closesOn": "2026-10-31",
+          "deadlineInstant": null,
+          "note": "Owner announcement gives September 1 to October 31, 2026 application window. The cutoff has passed."
+        },
+        "costs": {
+          "supported": [],
+          "excluded": []
+        },
+        "evidence": [
+          {
+            "fields": [
+              "programs.0.name",
+              "programs.0.instrument",
+              "programs.0.applicants",
+              "programs.0.geography",
+              "programs.0.award",
+              "programs.0.application"
+            ],
+            "url": "https://jacobsfoundation.org/bold-celebrates-its-10th-birthday-by-launching-the-science-communication-fellowship/",
+            "note": "Program or grantmaking policy provides the stated terms; missing fields remain unknown.",
+            "checkedOn": "2026-10-15"
+          },
+          {
+            "url": "https://jacobsfoundation.org/bold-celebrates-its-10th-birthday-by-launching-the-science-communication-fellowship/",
+            "checkedOn": "2026-12-03",
+            "fields": [
+              "application",
+              "unknowns",
+              "award.basis"
+            ],
+            "note": "Owner announcement gives September 1 to October 31, 2026 application window. The cutoff has passed."
+          }
+        ],
+        "unknowns": [
+          "Detailed career-stage/selection rules in the linked BOLD guidance",
+          "Stipend cost flexibility and reporting conditions",
+          "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+        ]
+      }
+    },
+    {
+      "path": "research/expanded-0.json",
+      "keys": [
+        95,
+        "sources"
+      ],
+      "before": [
+        {
+          "url": "https://jacobsfoundation.org/",
+          "title": "Homepage - Jacobs Foundation",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://jacobsfoundation.org/bold-celebrates-its-10th-birthday-by-launching-the-science-communication-fellowship/",
+          "title": "BOLD celebrates its 10 th birthday by launching the Science Communication Fellowship - Jacobs Foundation",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "after": [
+        {
+          "url": "https://jacobsfoundation.org/",
+          "title": "Homepage - Jacobs Foundation",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://jacobsfoundation.org/bold-celebrates-its-10th-birthday-by-launching-the-science-communication-fellowship/",
+          "title": "BOLD celebrates its 10 th birthday by launching the Science Communication Fellowship - Jacobs Foundation",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://jacobsfoundation.org/bold-celebrates-its-10th-birthday-by-launching-the-science-communication-fellowship/",
+          "title": "BOLD Science Communication Fellowship 2026: freshness review",
+          "checkedOn": "2026-12-03"
+        }
+      ]
+    }
+  ],
+  "beforeFileSha256": {
+    "research/expanded-0.json": "23da94ad08ad027ad16c7d69e48e3be7d5e43c87365403fe7a4a612570a92262"
+  },
+  "resultFundRecord": {
+    "id": "receRBCqhXdnwDgxQ",
+    "name": "Jacobs Foundation",
+    "displayName": "Jacobs Foundation",
+    "program": "BOLD Science Communication Fellowship 2026",
+    "description": "Supports evidence-based education through research, policy, practice and partnerships intended to improve learning for every child.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Education & childhood development",
+      "Children & youth",
+      "Governance & civic engagement",
+      "Economics & finance"
+    ],
+    "regions": [
+      "Europe",
+      "Africa",
+      "Latin America & Caribbean",
+      "Asia"
+    ],
+    "approaches": [
+      "Collaboration",
+      "Coalitions",
+      "Field-building",
+      "Systems change",
+      "Evidence-based",
+      "Networked learning"
+    ],
+    "grantBands": [
+      "Very large"
+    ],
+    "website": "https://jacobsfoundation.org/",
+    "evidenceUrl": "https://jacobsfoundation.org/",
+    "additionalSources": [
+      "https://jacobsfoundation.org/bold-celebrates-its-10th-birthday-by-launching-the-science-communication-fellowship/",
+      "https://jacobsfoundation.org/bold-celebrates-its-10th-birthday-by-launching-the-science-communication-fellowship/"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "closed",
+    "accessDetail": "Owner announcement gives September 1 to October 31, 2026 application window. The cutoff has passed.",
+    "amount": "Stipend CHF 5,000 for six-month fellowship; up to three fellows, plus writing/video mentoring.",
+    "timing": "Owner announcement gives September 1 to October 31, 2026 application window. The cutoff has passed.",
+    "deadlineDate": "2026-10-31",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [],
+    "fieldsFilled": 12,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "receRBCqhXdnwDgxQ",
+      "researchedOn": "2026-10-15",
+      "name": "Jacobs Foundation",
+      "summary": "Supports evidence-based education through research, policy, practice and partnerships intended to improve learning for every child.",
+      "themes": [
+        "Education",
+        "Learning science",
+        "Evidence-based practice"
+      ],
+      "regions": [
+        "Europe",
+        "Africa",
+        "Latin America & Caribbean",
+        "Asia"
+      ],
+      "focus": [
+        "Education",
+        "Learning science",
+        "Evidence-based practice"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "bold-science-communication-fellowship2026",
+          "name": "BOLD Science Communication Fellowship 2026",
+          "instrument": "fellowship",
+          "focus": [
+            "Education",
+            "Learning science",
+            "Evidence-based practice"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Researchers worldwide invited; no nationality whitelist inferred.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Individual early-career researcher"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Research in child learning and development; science-communication motivation."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "CHF",
+            "min": 5000,
+            "max": 5000,
+            "durationMonths": 6,
+            "basis": "historical",
+            "note": "Stipend CHF 5,000 for six-month fellowship; up to three fellows, plus writing/video mentoring."
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://jacobsfoundation.org/bold-celebrates-its-10th-birthday-by-launching-the-science-communication-fellowship/",
+            "opensOn": "2026-09-01",
+            "closesOn": "2026-10-31",
+            "deadlineInstant": null,
+            "note": "Owner announcement gives September 1 to October 31, 2026 application window. The cutoff has passed."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.name",
+                "programs.0.instrument",
+                "programs.0.applicants",
+                "programs.0.geography",
+                "programs.0.award",
+                "programs.0.application"
+              ],
+              "url": "https://jacobsfoundation.org/bold-celebrates-its-10th-birthday-by-launching-the-science-communication-fellowship/",
+              "note": "Program or grantmaking policy provides the stated terms; missing fields remain unknown.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "url": "https://jacobsfoundation.org/bold-celebrates-its-10th-birthday-by-launching-the-science-communication-fellowship/",
+              "checkedOn": "2026-12-03",
+              "fields": [
+                "application",
+                "unknowns",
+                "award.basis"
+              ],
+              "note": "Owner announcement gives September 1 to October 31, 2026 application window. The cutoff has passed."
+            }
+          ],
+          "unknowns": [
+            "Detailed career-stage/selection rules in the linked BOLD guidance",
+            "Stipend cost flexibility and reporting conditions",
+            "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://jacobsfoundation.org/",
+          "title": "Homepage - Jacobs Foundation",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://jacobsfoundation.org/bold-celebrates-its-10th-birthday-by-launching-the-science-communication-fellowship/",
+          "title": "BOLD celebrates its 10 th birthday by launching the Science Communication Fellowship - Jacobs Foundation",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://jacobsfoundation.org/bold-celebrates-its-10th-birthday-by-launching-the-science-communication-fellowship/",
+          "title": "BOLD Science Communication Fellowship 2026: freshness review",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "researchNotes": "Reviewed dated foundation announcement. Fellowship distinct from broader foundation grants; detailed career-stage cutoffs still require BOLD guide.",
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://jacobsfoundation.org/",
+          "note": "Official source describes the mission and activities summarised here.",
+          "checkedOn": "2026-10-15"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "bold-science-communication-fellowship2026",
+    "followUp": {
+      "checkedOn": "2026-10-15",
+      "sourceRecordId": "receRBCqhXdnwDgxQ",
+      "previousStatus": "source_reviewed",
+      "outcome": "program_terms_added",
+      "sources": [
+        {
+          "url": "https://jacobsfoundation.org/bold-celebrates-its-10th-birthday-by-launching-the-science-communication-fellowship/",
+          "title": "BOLD Science Communication Fellowship",
+          "outcome": "policy"
+        }
+      ],
+      "notes": "Homepage led to new September 2026 BOLD fellowship announcement. Verified worldwide early-career child-development research eligibility, CHF 5,000 stipend, six months and current October deadline.",
+      "remainingGaps": [
+        "eligibility"
+      ]
+    }
+  }
+}

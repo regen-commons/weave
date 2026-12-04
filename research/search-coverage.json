@@ -167,6 +167,56 @@
         "material": "2026-11-24"
       },
       "result": "All listed languages searched for money and material support; deadline sweeps completed. UNDP Northern Cape ICCA-GSI call followed to owner; no new open round established."
+    },
+    {
+      "id": "community-energy-digital-inclusion/global",
+      "lastSearchedOn": "2026-11-30",
+      "runId": "monday-discovery-2026-11-30",
+      "forms": {
+        "financial": "2026-11-30",
+        "material": "2026-11-30"
+      },
+      "result": "English, Spanish and French financial/material queries and deadline sweeps completed. Local Energy Scotland held; Belgian call closed. Digitunity recorded as US non-cash support. EIB and New Caledonia leads need recipient-term review. Worldwide eligibility not inferred."
+    },
+    {
+      "id": "culture-community-education/US-CA",
+      "lastSearchedOn": "2026-11-30",
+      "runId": "monday-discovery-2026-11-30",
+      "forms": {
+        "financial": "2026-11-30",
+        "material": "2026-11-30"
+      },
+      "result": "English and Spanish financial/material queries and deadline sweeps completed. Marin prior lead continued, deadline December 4; binding guidelines incomplete. Zellerbach held for current calendar/deduplication. SCRAP recorded as affordable materials resource."
+    },
+    {
+      "id": "open-source-public-goods/ZA",
+      "lastSearchedOn": "2026-11-30",
+      "runId": "monday-discovery-2026-11-30",
+      "forms": {
+        "financial": "2026-11-30",
+        "material": "2026-11-30"
+      },
+      "result": "English financial/material and deadline queries completed. CodeSupply proposed with European-dimension limits, not unconditional South African eligibility. IEEE held for binding rules. M-Lab solicits donations rather than granting equipment."
+    },
+    {
+      "id": "climate-restoration/global",
+      "lastSearchedOn": "2026-11-30",
+      "runId": "monday-discovery-2026-11-30",
+      "forms": {
+        "financial": "2026-11-30",
+        "material": "2026-11-30"
+      },
+      "result": "English, Spanish and French financial/material queries and deadline sweeps completed. Mission Nature and Nature 2050 held; Kunming cutoff passed; CAF retrieval failed. Material queries yielded no verified stand-alone equipment offer."
+    },
+    {
+      "id": "community-energy-digital-inclusion/US-CA",
+      "lastSearchedOn": "2026-11-30",
+      "runId": "monday-discovery-2026-11-30",
+      "forms": {
+        "financial": "2026-11-30",
+        "material": "2026-11-30"
+      },
+      "result": "English and Spanish financial/material queries and deadline sweeps completed. CASF held for complete round/cost review. Tech Toss and Human-I-T recorded as non-cash resources."
     }
   ]
 }

@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import {inputBeforeDiscovery} from './helpers/audit-revisions.mjs';
+import {catalogBeforeFreshness,inputBeforeFreshness} from './helpers/freshness-2026-12-03.mjs';
 import {checkConditions, rankFunds, createLexicalIndex} from '../dist/matching.mjs';
 import {normalizeProject} from '../dist/storage.mjs';
 const read = name => JSON.parse(fs.readFileSync(new URL('../'+name,import.meta.url)));
@@ -28,7 +29,7 @@ test('supplemental import preserves immutable upstream identities and distinct p
 });
 test('closed and conditional future calls stay outside actionable leads',()=>{
  const project=normalizeProject({id:'test',name:'Community work',description:'Traditional arts cultural education nature conservation biodiversity community climate resilience',tags:[]});
- const funds=data.funds.filter(f=>['local-acta','local-iki'].includes(f.id));
+ const funds=catalogBeforeFreshness(data).funds.filter(f=>['local-acta','local-iki'].includes(f.id));
  const ranked=rankFunds(funds,project,createLexicalIndex(funds),[],null,new Date('2026-10-29T12:00:00Z'),conditions);
  assert.equal(funds.find(f=>f.id==='local-acta').access,'closed');
  assert.equal(funds.find(f=>f.id==='local-acta').enrichment.programs[0].award.basis,'historical');
@@ -36,9 +37,10 @@ test('closed and conditional future calls stay outside actionable leads',()=>{
  assert.match(funds.find(f=>f.id==='local-iki').accessDetail,/subject to funding approval/);
  for(const result of ranked) assert.notEqual(result.group,'lead');
 });
-test('new eligibility requirements remain unanswered until the user supplies evidence',()=>{
+test('active eligibility requirements remain unanswered until the user supplies evidence',()=>{
  for(const {fund,enrichment} of manifest.funds){
   for(const p of enrichment.programs){
+   if(p.application.route==='closed') continue;
    const checks=checkConditions({},fund.id,p.id,conditions,'2026-10-29');
    if(p.applicants.requirements.length) assert(checks.length>0);
    assert(checks.every(c=>c.outcome!=='self_reported'));
@@ -86,7 +88,7 @@ test('additional tracks share funder identities without replacing prior program 
  assert.equal(get('local-mozilla').find(p=>p.id==='mozilla-human-scale-ai').award.max,300000);
  assert.equal(get('local-mozilla').find(p=>p.id==='mozilla-independent-fellow-2027').instrument,'fellowship');
  assert.equal(get('local-la-county-arts').length,2);
- const prior=inputBeforeDiscovery('research/supplemental-funders.json',manifest);
+ const prior=inputBeforeDiscovery('research/supplemental-funders.json',inputBeforeFreshness('research/supplemental-funders.json',manifest));
  assert.equal(prior.programAdditions.length,4);
  assert.equal(prior.funds.reduce((n,row)=>n+row.enrichment.programs.length,0)+prior.programAdditions.length,138);
 });

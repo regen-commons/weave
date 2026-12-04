@@ -184,16 +184,6 @@
       "kind": "priority"
     },
     {
-      "fundId": "recEHr45RGvwiObx6",
-      "programId": "learning-by-nature-student-climate-and-biodiversity-leadership-grants",
-      "id": "learning-by-nature-canadian-school",
-      "category": "stage",
-      "requirement": "Canadian K–12 school applies for a student-led climate/biodiversity project on school grounds.",
-      "sourceUrl": "https://bcparksfoundation.ca/updates/9-000-bc-students-take-action-for-nature-in-first-year-of-learning-by-nature-grants/",
-      "checkedOn": "2026-10-16",
-      "kind": "prerequisite"
-    },
-    {
       "fundId": "recGtJ8c8bS1jBMEQ",
       "programId": "rapid-response-grantmaking-ongoing-exploration",
       "id": "liberation-rapid-reparations-work",
@@ -344,16 +334,6 @@
       "kind": "prerequisite"
     },
     {
-      "fundId": "recjYEFuNiQ7m9TcP",
-      "programId": "creation-community-grants-2026-streams",
-      "id": "iyr-indigenous-youth-led",
-      "category": "leadership",
-      "requirement": "Group is comprised of Indigenous youth aged 15–29 and the project is youth-led and community-focused. Indigenous partnerships alone do not establish youth leadership.",
-      "sourceUrl": "https://indigenousyouthroots.ca/creation-community-grants",
-      "checkedOn": "2026-10-15",
-      "kind": "prerequisite"
-    },
-    {
       "fundId": "recB7S1RKY2vqDj9d",
       "programId": "gfcf-community-philanthropy-grants",
       "id": "gfcf-community-philanthropy-model",
@@ -382,26 +362,6 @@
       "category": "geography",
       "kind": "prerequisite",
       "requirement": "British Columbia First Nations communities and the administering Council programme requirements."
-    },
-    {
-      "fundId": "reczCJTknAQMNPYF3",
-      "programId": "community-foundation-general-grants2026",
-      "sourceUrl": "https://www.cfmv.org/grant-opportunities/",
-      "checkedOn": "2026-10-16",
-      "id": "local-benefitCountries-2dcfd9277a",
-      "category": "geography",
-      "kind": "prerequisite",
-      "requirement": "Residents of Mahoning or Trumbull County, Ohio."
-    },
-    {
-      "fundId": "recdKMrhbjABCXgyM",
-      "programId": "san-francisco-collaboration-opportunity-2026",
-      "sourceUrl": "https://piscesfoundation.org/wp-content/uploads/2026/10/SF-Open-Call-Frequently-Asked-Questions_FAQs.pdf",
-      "checkedOn": "2026-10-16",
-      "id": "local-benefitCountries-a32b3cc854",
-      "category": "geography",
-      "kind": "prerequisite",
-      "requirement": "Primary San Francisco benefit and at least one partner whose work primarily focuses there."
     },
     {
       "fundId": "recUpaIA3NSYYQY8w",
@@ -504,66 +464,6 @@
       "checkedOn": "2026-10-16"
     },
     {
-      "id": "solve-functioning-prototype",
-      "fundId": "recu4Uz6BAlTZmsjv",
-      "programId": "2027-global-climate-challenge",
-      "category": "stage",
-      "kind": "prerequisite",
-      "requirement": "Solution has a functioning prototype or a later development stage; concept-stage work belongs only to the separate Indigenous Communities Fellowship.",
-      "sourceUrl": "https://solve.mit.edu/challenges/2027-global-climate-challenge",
-      "checkedOn": "2026-10-16"
-    },
-    {
-      "id": "solve-climate-technology-alignment",
-      "fundId": "recu4Uz6BAlTZmsjv",
-      "programId": "2027-global-climate-challenge",
-      "category": "mission",
-      "kind": "prerequisite",
-      "requirement": "Human-centered technology solution addresses the specific climate challenge; generic technology or routine infrastructure alone does not establish alignment.",
-      "sourceUrl": "https://solve.mit.edu/challenges/2027-global-climate-challenge",
-      "checkedOn": "2026-10-16"
-    },
-    {
-      "id": "rpa-visa-annual-budget",
-      "fundId": "rec9bE8Sue9uIgF4r",
-      "programId": "visa-foundation-us-small-business-growth-and-innovation2026",
-      "category": "budget",
-      "kind": "prerequisite",
-      "requirement": "Annual operating budget is USD 1 million–10 million. A project fundraising goal is not the organization’s operating budget.",
-      "sourceUrl": "https://www.rockpa.org/visa-foundation/",
-      "checkedOn": "2026-10-16"
-    },
-    {
-      "id": "rpa-visa-direct-smb-service",
-      "fundId": "rec9bE8Sue9uIgF4r",
-      "programId": "visa-foundation-us-small-business-growth-and-innovation2026",
-      "category": "mission",
-      "kind": "prerequisite",
-      "requirement": "Applicant directly delivers business support services to currently operating US small or micro businesses.",
-      "sourceUrl": "https://www.rockpa.org/visa-foundation/",
-      "checkedOn": "2026-10-16"
-    },
-    {
-      "id": "rpa-visa-two-years-financials",
-      "fundId": "rec9bE8Sue9uIgF4r",
-      "programId": "visa-foundation-us-small-business-growth-and-innovation2026",
-      "category": "stage",
-      "kind": "prerequisite",
-      "requirement": "Applicant provides two years of audited financial statements and/or IRS Form 990s.",
-      "sourceUrl": "https://www.rockpa.org/visa-foundation/",
-      "checkedOn": "2026-10-16"
-    },
-    {
-      "id": "rpa-visa-legal-status",
-      "fundId": "rec9bE8Sue9uIgF4r",
-      "programId": "visa-foundation-us-small-business-growth-and-innovation2026",
-      "category": "legal",
-      "kind": "prerequisite",
-      "requirement": "Applicant is a compliant US-based 501(c)(3) public charity, or a qualified fiscally sponsored organization meeting all other criteria.",
-      "sourceUrl": "https://www.rockpa.org/visa-foundation/",
-      "checkedOn": "2026-10-16"
-    },
-    {
       "fundId": "recLO2MrB5qYtgi5l",
       "programId": "raf-general-grantmaking",
       "id": "raf-us-funded-component",
@@ -582,36 +482,6 @@
       "requirement": "The actual applicant is a domestic US or affiliated-territory organization or Tribal Nation with 501(c)(3) status or equivalent.",
       "sourceUrl": "https://regenerativeagriculturefoundation.org/our-grants/",
       "checkedOn": "2026-10-25"
-    },
-    {
-      "fundId": "local-nlnet",
-      "programId": "nlnet-restack",
-      "id": "nlnet-restack-requirement-1",
-      "category": "applicant_model",
-      "requirement": "Open outputs; strong European dimension. Standard route: Horizon Europe-eligible team members receive at least 60% of funds.",
-      "sourceUrl": "https://nlnet.nl/restack/eligibility/",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-nlnet",
-      "programId": "nlnet-restack",
-      "id": "nlnet-restack-requirement-2",
-      "category": "applicant_model",
-      "requirement": "October 20 AI policy: no generative-AI proposal writing except accessibility support; project-development LLM/diffusion use limited to read-only.",
-      "sourceUrl": "https://nlnet.nl/news/2026/20261020-AI-policy.html",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-nlnet",
-      "programId": "nlnet-restack",
-      "id": "nlnet-restack-requirement-3",
-      "category": "geography",
-      "requirement": "European dimension required; exceptional quality plus unique expertise can justify proposals outside eligible countries.",
-      "sourceUrl": "https://nlnet.nl/restack/eligibility/",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
     },
     {
       "fundId": "local-ardc",
@@ -704,36 +574,6 @@
       "kind": "prerequisite"
     },
     {
-      "fundId": "local-whitley",
-      "programId": "whitley-2027",
-      "id": "whitley-2027-requirement-1",
-      "category": "applicant_model",
-      "requirement": "Established conservation record; local registered organization or formal university arrangement",
-      "sourceUrl": "https://whitleyaward.org/apply-for-conservation-funding/eligibility/",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-whitley",
-      "programId": "whitley-2027",
-      "id": "whitley-2027-requirement-2",
-      "category": "applicant_model",
-      "requirement": "English application and communication",
-      "sourceUrl": "https://whitleyaward.org/apply-for-conservation-funding/eligibility/",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-whitley",
-      "programId": "whitley-2027",
-      "id": "whitley-2027-requirement-3",
-      "category": "geography",
-      "requirement": "Eligible-country list includes Nigeria, Brazil and South Africa. Normally nationals working in their country; October guidance allows exceptional long-term residents at discretion.",
-      "sourceUrl": "https://d2pmqwflrfqd3y.cloudfront.net/content/uploads/2026/07/30161009/2027-WhitleyAward_EligibleCountries.pdf",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
-    },
-    {
       "fundId": "local-rufford",
       "programId": "rufford-first",
       "id": "rufford-first-requirement-1",
@@ -780,36 +620,6 @@
       "category": "geography",
       "requirement": "Work in Africa, Asia, Caribbean, Latin America and Middle East; high-income applicants may partner locally.",
       "sourceUrl": "https://cfhfoundation.grantsmanagement08.com/",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-mozilla",
-      "programId": "mozilla-human-scale-ai",
-      "id": "mozilla-human-scale-ai-requirement-1",
-      "category": "applicant_model",
-      "requirement": "Working technology with users; AI central to the product",
-      "sourceUrl": "https://www.mozillafoundation.org/ca/what-we-do/grantmaking/incubator/human-scale-ai/call-for-proposals/faqs/",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-mozilla",
-      "programId": "mozilla-human-scale-ai",
-      "id": "mozilla-human-scale-ai-requirement-2",
-      "category": "applicant_model",
-      "requirement": "Charitable public benefit; ability to receive US funds and USD bank transfers",
-      "sourceUrl": "https://www.mozillafoundation.org/ca/what-we-do/grantmaking/incubator/human-scale-ai/call-for-proposals/faqs/",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-mozilla",
-      "programId": "mozilla-human-scale-ai",
-      "id": "mozilla-human-scale-ai-requirement-3",
-      "category": "geography",
-      "requirement": "Global eligibility subject to US funding and sanctions restrictions.",
-      "sourceUrl": "https://www.mozillafoundation.org/documents/501/Mozilla_Foundation_Grant_Eligibility_Guidelines_tNhKrgM.pdf",
       "checkedOn": "2026-10-29",
       "kind": "prerequisite"
     },
@@ -880,26 +690,6 @@
       "category": "geography",
       "requirement": "Applicant based and project implemented in ODA-eligible countries; country-specific eligibility must be checked.",
       "sourceUrl": "https://iki-small-grants.de/wp-content/uploads/2026/10/Funding-Information-2027-Call-8.pdf",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-awesome",
-      "programId": "awesome-conservation-climate",
-      "id": "awesome-conservation-climate-requirement-1",
-      "category": "applicant_model",
-      "requirement": "Innovative idea near implementation; PayPal, Wise or Venmo payment access",
-      "sourceUrl": "https://www.awesomefoundation.org/en/faq",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-awesome",
-      "programId": "awesome-conservation-climate",
-      "id": "awesome-conservation-climate-requirement-2",
-      "category": "geography",
-      "requirement": "Worldwide chapter.",
-      "sourceUrl": "https://www.awesomefoundation.org/en/chapters/conservationandclimate",
       "checkedOn": "2026-10-29",
       "kind": "prerequisite"
     },
@@ -1406,33 +1196,6 @@
       "kind": "prerequisite",
       "requirement": "English fluency; proposal, budget, milestones, CV and references.",
       "sourceUrl": "https://interledger.org/grant/fellowship/",
-      "checkedOn": "2026-10-29"
-    },
-    {
-      "id": "history-requirement-1",
-      "fundId": "local-zero-foodprint",
-      "programId": "zero-foodprint",
-      "kind": "prerequisite",
-      "requirement": "Farm or ranch must produce food or beverages for human consumption in CA, CO, OR or WA.",
-      "sourceUrl": "https://drive.google.com/file/d/1hXD6faJRzOoUKe5kexyv9l1G2tl5-IOa/view",
-      "checkedOn": "2026-10-29"
-    },
-    {
-      "id": "history-requirement-2",
-      "fundId": "local-zero-foodprint",
-      "programId": "zero-foodprint",
-      "kind": "prerequisite",
-      "requirement": "Approved practice, technical assistance provider and owner permission required.",
-      "sourceUrl": "https://drive.google.com/file/d/1hXD6faJRzOoUKe5kexyv9l1G2tl5-IOa/view",
-      "checkedOn": "2026-10-29"
-    },
-    {
-      "id": "history-requirement-3",
-      "fundId": "local-zero-foodprint",
-      "programId": "zero-foodprint",
-      "kind": "prerequisite",
-      "requirement": "Prior Restore obligations must be complete; one award per round and lifetime cap applies.",
-      "sourceUrl": "https://drive.google.com/file/d/1hXD6faJRzOoUKe5kexyv9l1G2tl5-IOa/view",
       "checkedOn": "2026-10-29"
     },
     {
@@ -2431,36 +2194,6 @@
       "checkedOn": "2026-10-29"
     },
     {
-      "id": "cpuc-cea-lat-round3-requirement-1",
-      "fundId": "local-cpuc",
-      "programId": "cpuc-cea-lat-round3",
-      "category": "manual",
-      "kind": "prerequisite",
-      "requirement": "Community-based organization headquartered in ZIP code 91326",
-      "sourceUrl": "https://www.cpuc.ca.gov/capacitygrants",
-      "checkedOn": "2026-10-29"
-    },
-    {
-      "id": "cpuc-cea-lat-round3-requirement-2",
-      "fundId": "local-cpuc",
-      "programId": "cpuc-cea-lat-round3",
-      "category": "manual",
-      "kind": "prerequisite",
-      "requirement": "No previous CEA-LAT funding",
-      "sourceUrl": "https://www.cpuc.ca.gov/capacitygrants",
-      "checkedOn": "2026-10-29"
-    },
-    {
-      "id": "cpuc-cea-lat-round3-requirement-3",
-      "fundId": "local-cpuc",
-      "programId": "cpuc-cea-lat-round3",
-      "category": "manual",
-      "kind": "prerequisite",
-      "requirement": "TECH Clean California outreach and education; full guidelines apply",
-      "sourceUrl": "https://www.cpuc.ca.gov/capacitygrants",
-      "checkedOn": "2026-10-29"
-    },
-    {
       "id": "la-economic-opportunity-grant-requirement-1",
       "fundId": "local-la-economic-opportunity",
       "programId": "la-economic-opportunity-grant",
@@ -2518,26 +2251,6 @@
       "kind": "prerequisite",
       "requirement": "Tech-enabled climate resilience for vulnerable communities, with delivery capacity and sustainable scaling plan",
       "sourceUrl": "https://www.prosperglobalventures.com/blog/call-for-proposals-tech-solutions-for-climate-resilience-in-colombia",
-      "checkedOn": "2026-10-29"
-    },
-    {
-      "id": "rocket-pool-gmc-round42-requirement-1",
-      "fundId": "local-rocket-pool",
-      "programId": "rocket-pool-gmc-round42",
-      "category": "manual",
-      "kind": "prerequisite",
-      "requirement": "Applicant undertakes the proposed work and demonstrates benefit to Rocket Pool",
-      "sourceUrl": "https://dao.rocketpool.net/t/round-42-gmc-call-for-grant-applications-deadline-is-november-7/4070",
-      "checkedOn": "2026-10-29"
-    },
-    {
-      "id": "rocket-pool-gmc-round42-requirement-2",
-      "fundId": "local-rocket-pool",
-      "programId": "rocket-pool-gmc-round42",
-      "category": "manual",
-      "kind": "prerequisite",
-      "requirement": "Post the grant template publicly in the round's official forum thread by the cutoff",
-      "sourceUrl": "https://dao.rocketpool.net/t/round-42-gmc-call-for-grant-applications-deadline-is-november-7/4070",
       "checkedOn": "2026-10-29"
     },
     {
@@ -2721,36 +2434,6 @@
       "kind": "prerequisite"
     },
     {
-      "fundId": "local-hacker-initiative",
-      "programId": "hacker-initiative-signal-noise-2026",
-      "id": "hacker-initiative-signal-noise-2026-requirement-1",
-      "category": "other",
-      "requirement": "Project must advance the hacker community; comply with local law and USD receipt requirements, and obtain adult consent/supervision for minors.",
-      "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSc_6C9WO9PEXS3r1BN_Qq5LOL9xtoEux0pC6xTmxUlpxlanxg/viewform",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-hacker-initiative",
-      "programId": "hacker-initiative-signal-noise-2026",
-      "id": "hacker-initiative-signal-noise-2026-requirement-2",
-      "category": "other",
-      "requirement": "Submit in written English through the official form; one application per project per cycle.",
-      "sourceUrl": "https://hackerinitiative.org/application-faq/",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-hacker-initiative",
-      "programId": "hacker-initiative-signal-noise-2026",
-      "id": "hacker-initiative-signal-noise-2026-requirement-3",
-      "category": "other",
-      "requirement": "Recipients must provide a progress report within two months and final project and spending reports.",
-      "sourceUrl": "https://hackerinitiative.org/application-faq/",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
-    },
-    {
       "fundId": "local-linux-australia",
       "programId": "linux-australia-project-2026",
       "id": "linux-australia-project-2026-requirement-1",
@@ -2881,26 +2564,6 @@
       "kind": "prerequisite"
     },
     {
-      "fundId": "local-funbio",
-      "programId": "funbio-floresta-viva-sao-francisco-2026",
-      "id": "funbio-floresta-viva-sao-francisco-2026-requirement-1",
-      "category": "other",
-      "requirement": "Proponent must have been legally constituted for at least two years.",
-      "sourceUrl": "https://chamadas.funbio.org.br/floresta-viva-sao-francisco",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-funbio",
-      "programId": "funbio-floresta-viva-sao-francisco-2026",
-      "id": "funbio-floresta-viva-sao-francisco-2026-requirement-2",
-      "category": "other",
-      "requirement": "Use the nine required proposal objectives and the official electronic submission route.",
-      "sourceUrl": "https://chamadas.funbio.org.br/floresta-viva-sao-francisco",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
-    },
-    {
       "fundId": "local-nlnet",
       "programId": "nlnet-restack-call2-2027",
       "id": "nlnet-restack-call2-2027-requirement-1",
@@ -2988,6 +2651,36 @@
       "requirement": "Obtain required permits and site access permissions.",
       "sourceUrl": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=247941&inline=",
       "checkedOn": "2026-11-09",
+      "kind": "prerequisite"
+    },
+    {
+      "fundId": "local-nlnet",
+      "programId": "nlnet-codesupply-call2-2027",
+      "id": "nlnet-codesupply-call2-2027-requirement-1",
+      "category": "applicant_model",
+      "requirement": "English proposal for research and development advancing CodeSupply; scientific results open access and all software and hardware under recognized open source licenses.",
+      "sourceUrl": "https://nlnet.nl/codesupply/guideforapplicants/",
+      "checkedOn": "2026-11-30",
+      "kind": "prerequisite"
+    },
+    {
+      "fundId": "local-nlnet",
+      "programId": "nlnet-codesupply-call2-2027",
+      "id": "nlnet-codesupply-call2-2027-requirement-2",
+      "category": "geography",
+      "requirement": "Meet the European-dimension rule. Minors need guardian consent before further negotiations.",
+      "sourceUrl": "https://nlnet.nl/codesupply/eligibility/",
+      "checkedOn": "2026-11-30",
+      "kind": "prerequisite"
+    },
+    {
+      "fundId": "local-nlnet",
+      "programId": "nlnet-codesupply-call2-2027",
+      "id": "nlnet-codesupply-call2-2027-requirement-3",
+      "category": "applicant_model",
+      "requirement": "Generative AI cannot write proposals or evaluation answers, except disclosed accessibility assistance. Funded work permits only transparent read-only GenAI use; disclose significant pre-existing AI-generated code.",
+      "sourceUrl": "https://nlnet.nl/foundation/policies/generativeAI/2.0/",
+      "checkedOn": "2026-11-30",
       "kind": "prerequisite"
     }
   ]

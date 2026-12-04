@@ -1,0 +1,1013 @@
+{
+  "version": 1,
+  "id": "2026-12-03-freshness-036",
+  "fundId": "recTQD6Q18JaLesU1",
+  "programId": "casa-emergencial-incendios-2026",
+  "expectedFundSha256": "c1897b1ed915bb427220680115d5334d785d269f3175c338c8beb8a4c460904a",
+  "reviewedOn": "2026-12-03",
+  "reason": "Owner call section 3.4 gives second-stage cutoff November 26, 2026 at 18:00 Brasilia. Cutoff passed.",
+  "afterProgram": {
+    "id": "casa-emergencial-incendios-2026",
+    "name": "Apoio Emergencial: Incêndios e Resiliência Climática 2026",
+    "instrument": "grant",
+    "focus": [
+      "Community fire response",
+      "Climate resilience"
+    ],
+    "beneficiaries": [
+      "Community and volunteer fire brigades"
+    ],
+    "geography": {
+      "workCountries": [
+        "BR"
+      ],
+      "applicantCountries": [],
+      "scope": "Brazilian biomes; applicant registration-country limits not separately stated.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [
+        "Nonprofit community associations",
+        "Informal groups with nonprofit partner"
+      ],
+      "fiscalSponsorship": "accepted",
+      "requirements": [
+        "2025 institutional budget at most BRL 500,000; one proposal; certified brigade training and institutional documents.",
+        "Partner supplies CNPJ, institutional bank account and legal accountability; at most two sponsored groups, or one alongside its own project.",
+        "Community consent for outside proposers; partner declaration where applicable; Casa conduct policy commitment if selected. Recipients pay applicable taxes."
+      ],
+      "exclusions": [
+        "Outstanding Casa reporting obligations"
+      ]
+    },
+    "award": {
+      "currency": "BRL",
+      "min": 25000,
+      "max": 25000,
+      "durationMonths": 4,
+      "basis": "historical",
+      "note": "BRL 25,000 per project. BRL 350,000 total pool: up to 14 awards, eight Amazon and six other biomes; 90% initially, 10% after reporting."
+    },
+    "application": {
+      "route": "closed",
+      "url": "https://bd.casa.org.br/CasaDigital/Create?chamadaId=71",
+      "opensOn": "2026-11-23",
+      "closesOn": "2026-11-26",
+      "deadlineInstant": "2026-11-26T21:00:00Z",
+      "note": "Owner call section 3.4 gives second-stage cutoff November 26, 2026 at 18:00 Brasilia. Cutoff passed."
+    },
+    "costs": {
+      "supported": [
+        "Supplies, equipment, logistics, insurance and brigade allowances; management/technical services capped at 30%. Institutional regularization may use up to 10%."
+      ],
+      "excluded": [
+        "Transfers to personal accounts or full cash withdrawal."
+      ]
+    },
+    "evidence": [
+      {
+        "fields": [
+          "name",
+          "focus",
+          "beneficiaries",
+          "geography",
+          "applicants",
+          "award",
+          "application",
+          "costs",
+          "unknowns"
+        ],
+        "url": "https://casa.org.br/chamadas/apoio-emergencial-incendios-e-resiliencia-climatica-2026/",
+        "checkedOn": "2026-11-24",
+        "note": "Owner call and FAQ."
+      },
+      {
+        "fields": [
+          "application.url"
+        ],
+        "url": "https://bd.casa.org.br/CasaDigital/Create?chamadaId=71",
+        "checkedOn": "2026-11-24",
+        "note": "Application form retrieved; not submitted."
+      },
+      {
+        "url": "https://casa.org.br/chamadas/apoio-emergencial-incendios-e-resiliencia-climatica-2026/",
+        "checkedOn": "2026-12-03",
+        "fields": [
+          "application",
+          "unknowns",
+          "award.basis"
+        ],
+        "note": "Owner call section 3.4 gives second-stage cutoff November 26, 2026 at 18:00 Brasilia. Cutoff passed."
+      }
+    ],
+    "unknowns": [
+      "Remaining funds; complete cost exclusions. Eligibility requires manual review.",
+      "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://casa.org.br/chamadas/apoio-emergencial-incendios-e-resiliencia-climatica-2026/",
+      "title": "Apoio Emergencial: Incêndios e Resiliência Climática 2026: freshness review",
+      "checkedOn": "2026-12-03"
+    }
+  ],
+  "screening": {
+    "conditions": [],
+    "rules": []
+  },
+  "beforeProgram": {
+    "id": "casa-emergencial-incendios-2026",
+    "name": "Apoio Emergencial: Incêndios e Resiliência Climática 2026",
+    "instrument": "grant",
+    "focus": [
+      "Community fire response",
+      "Climate resilience"
+    ],
+    "beneficiaries": [
+      "Community and volunteer fire brigades"
+    ],
+    "geography": {
+      "workCountries": [
+        "BR"
+      ],
+      "applicantCountries": [],
+      "scope": "Brazilian biomes; applicant registration-country limits not separately stated.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [
+        "Nonprofit community associations",
+        "Informal groups with nonprofit partner"
+      ],
+      "fiscalSponsorship": "accepted",
+      "requirements": [
+        "2025 institutional budget at most BRL 500,000; one proposal; certified brigade training and institutional documents.",
+        "Partner supplies CNPJ, institutional bank account and legal accountability; at most two sponsored groups, or one alongside its own project.",
+        "Community consent for outside proposers; partner declaration where applicable; Casa conduct policy commitment if selected. Recipients pay applicable taxes."
+      ],
+      "exclusions": [
+        "Outstanding Casa reporting obligations"
+      ]
+    },
+    "award": {
+      "currency": "BRL",
+      "min": 25000,
+      "max": 25000,
+      "durationMonths": 4,
+      "basis": "current_offer",
+      "note": "BRL 25,000 per project. BRL 350,000 total pool: up to 14 awards, eight Amazon and six other biomes; 90% initially, 10% after reporting."
+    },
+    "application": {
+      "route": "open",
+      "url": "https://bd.casa.org.br/CasaDigital/Create?chamadaId=71",
+      "opensOn": "2026-11-23",
+      "closesOn": "2026-11-26",
+      "deadlineInstant": "2026-11-26T21:00:00Z",
+      "note": "Second window, 18:00 Brasília. First window November 16–20 retained here. Execution ends March 26, 2027; reporting April 26. Selection depends on remaining funds."
+    },
+    "costs": {
+      "supported": [
+        "Supplies, equipment, logistics, insurance and brigade allowances; management/technical services capped at 30%. Institutional regularization may use up to 10%."
+      ],
+      "excluded": [
+        "Transfers to personal accounts or full cash withdrawal."
+      ]
+    },
+    "evidence": [
+      {
+        "fields": [
+          "name",
+          "focus",
+          "beneficiaries",
+          "geography",
+          "applicants",
+          "award",
+          "application",
+          "costs",
+          "unknowns"
+        ],
+        "url": "https://casa.org.br/chamadas/apoio-emergencial-incendios-e-resiliencia-climatica-2026/",
+        "checkedOn": "2026-11-24",
+        "note": "Owner call and FAQ."
+      },
+      {
+        "fields": [
+          "application.url"
+        ],
+        "url": "https://bd.casa.org.br/CasaDigital/Create?chamadaId=71",
+        "checkedOn": "2026-11-24",
+        "note": "Application form retrieved; not submitted."
+      }
+    ],
+    "unknowns": [
+      "Remaining funds; complete cost exclusions. Eligibility requires manual review."
+    ]
+  },
+  "priorFundRecord": {
+    "id": "recTQD6Q18JaLesU1",
+    "name": "Fundo Casa Socioambiental (Casa Socio-Environmental Fund, Brazil)",
+    "displayName": "Fundo Casa",
+    "program": "Apoio Emergencial: Incêndios e Resiliência Climática 2026",
+    "description": "Provides grassroots socio-environmental funding, including direct support to emerging and restarting community initiatives in Brazil.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Climate & environment",
+      "Indigenous rights",
+      "Food & agriculture",
+      "Gender & racial equity"
+    ],
+    "regions": [
+      "Latin America & Caribbean"
+    ],
+    "approaches": [
+      "Grassroots organizing",
+      "Movements",
+      "Participatory",
+      "Solidarity",
+      "Regeneration",
+      "Justice",
+      "Rights",
+      "Trust",
+      "Power"
+    ],
+    "grantBands": [
+      "Micro"
+    ],
+    "website": "https://casa.org.br/en",
+    "evidenceUrl": "https://casa.org.br/chamada-simplificada-fundo-casa-vai-apoiar-ate-100-iniciativas-comunitarias-em-estagio-inicial-ou-em-retomada-de-atividades/",
+    "additionalSources": [
+      "https://casa.org.br/chamadas/apoio-emergencial-incendios-e-resiliencia-climatica-2026/",
+      "https://bd.casa.org.br/CasaDigital/Create?chamadaId=71"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "open",
+    "accessDetail": "Second window, 18:00 Brasília. First window November 16–20 retained here. Execution ends March 26, 2027; reporting April 26. Selection depends on remaining funds.",
+    "amount": "BRL 25,000 per project. BRL 350,000 total pool: up to 14 awards, eight Amazon and six other biomes; 90% initially, 10% after reporting.",
+    "timing": "Second window, 18:00 Brasília. First window November 16–20 retained here. Execution ends March 26, 2027; reporting April 26. Selection depends on remaining funds.",
+    "deadlineDate": "2026-11-26",
+    "deadlineInstant": "2026-11-26T21:00:00Z",
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [],
+    "fieldsFilled": 10,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "recTQD6Q18JaLesU1",
+      "researchedOn": "2026-10-15",
+      "name": "Fundo Casa Socioambiental (Casa Socio-Environmental Fund, Brazil)",
+      "summary": "Provides grassroots socio-environmental funding, including direct support to emerging and restarting community initiatives in Brazil.",
+      "themes": [],
+      "regions": [],
+      "focus": [
+        "community-led environmental solutions",
+        "territorial rights",
+        "climate resilience",
+        "community livelihoods"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "chamada-simplificada-apoio-direto-a-iniciativas-comunit-rias-2026",
+          "name": "Chamada Simplificada: Apoio Direto a Iniciativas Comunitárias 2026",
+          "instrument": "grant",
+          "focus": [
+            "community-led environmental solutions",
+            "territorial rights",
+            "climate resilience",
+            "community livelihoods"
+          ],
+          "beneficiaries": [
+            "Grassroots and traditional communities"
+          ],
+          "geography": {
+            "workCountries": [
+              "BR"
+            ],
+            "applicantCountries": [],
+            "scope": "Projects throughout Brazil.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "nonprofit"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Nonprofit community-based organizations, associations, formalized collectives or community networks working in Brazil.",
+              "Priority for new or restarting initiatives."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "BRL",
+            "min": null,
+            "max": 20000,
+            "durationMonths": null,
+            "basis": "historical",
+            "note": "Up to BRL 20,000 per initiative. BRL 2 million is the total call pool, not the individual grant maximum."
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://casa.org.br/chamada-simplificada-fundo-casa-vai-apoiar-ate-100-iniciativas-comunitarias-em-estagio-inicial-ou-em-retomada-de-atividades/",
+            "opensOn": null,
+            "closesOn": "2026-07-14",
+            "deadlineInstant": null,
+            "note": "Applications via CasaDigital closed July 14, 2026; results were due September 1."
+          },
+          "costs": {
+            "supported": [
+              "Territorial governance, rights of people and nature, sustainable livelihoods, climate resilience, emergency response, capacity and public-policy participation"
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.focus",
+                "programs.0.beneficiaries",
+                "programs.0.geography",
+                "programs.0.applicants",
+                "programs.0.award",
+                "programs.0.application",
+                "programs.0.costs"
+              ],
+              "url": "https://casa.org.br/chamada-simplificada-fundo-casa-vai-apoiar-ate-100-iniciativas-comunitarias-em-estagio-inicial-ou-em-retomada-de-atividades/",
+              "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "Full eligibility and fiscal sponsorship must be confirmed with the funder."
+          ]
+        },
+        {
+          "id": "casa-emergencial-incendios-2026",
+          "name": "Apoio Emergencial: Incêndios e Resiliência Climática 2026",
+          "instrument": "grant",
+          "focus": [
+            "Community fire response",
+            "Climate resilience"
+          ],
+          "beneficiaries": [
+            "Community and volunteer fire brigades"
+          ],
+          "geography": {
+            "workCountries": [
+              "BR"
+            ],
+            "applicantCountries": [],
+            "scope": "Brazilian biomes; applicant registration-country limits not separately stated.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Nonprofit community associations",
+              "Informal groups with nonprofit partner"
+            ],
+            "fiscalSponsorship": "accepted",
+            "requirements": [
+              "2025 institutional budget at most BRL 500,000; one proposal; certified brigade training and institutional documents.",
+              "Partner supplies CNPJ, institutional bank account and legal accountability; at most two sponsored groups, or one alongside its own project.",
+              "Community consent for outside proposers; partner declaration where applicable; Casa conduct policy commitment if selected. Recipients pay applicable taxes."
+            ],
+            "exclusions": [
+              "Outstanding Casa reporting obligations"
+            ]
+          },
+          "award": {
+            "currency": "BRL",
+            "min": 25000,
+            "max": 25000,
+            "durationMonths": 4,
+            "basis": "current_offer",
+            "note": "BRL 25,000 per project. BRL 350,000 total pool: up to 14 awards, eight Amazon and six other biomes; 90% initially, 10% after reporting."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://bd.casa.org.br/CasaDigital/Create?chamadaId=71",
+            "opensOn": "2026-11-23",
+            "closesOn": "2026-11-26",
+            "deadlineInstant": "2026-11-26T21:00:00Z",
+            "note": "Second window, 18:00 Brasília. First window November 16–20 retained here. Execution ends March 26, 2027; reporting April 26. Selection depends on remaining funds."
+          },
+          "costs": {
+            "supported": [
+              "Supplies, equipment, logistics, insurance and brigade allowances; management/technical services capped at 30%. Institutional regularization may use up to 10%."
+            ],
+            "excluded": [
+              "Transfers to personal accounts or full cash withdrawal."
+            ]
+          },
+          "evidence": [
+            {
+              "fields": [
+                "name",
+                "focus",
+                "beneficiaries",
+                "geography",
+                "applicants",
+                "award",
+                "application",
+                "costs",
+                "unknowns"
+              ],
+              "url": "https://casa.org.br/chamadas/apoio-emergencial-incendios-e-resiliencia-climatica-2026/",
+              "checkedOn": "2026-11-24",
+              "note": "Owner call and FAQ."
+            },
+            {
+              "fields": [
+                "application.url"
+              ],
+              "url": "https://bd.casa.org.br/CasaDigital/Create?chamadaId=71",
+              "checkedOn": "2026-11-24",
+              "note": "Application form retrieved; not submitted."
+            }
+          ],
+          "unknowns": [
+            "Remaining funds; complete cost exclusions. Eligibility requires manual review."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://casa.org.br/chamada-simplificada-fundo-casa-vai-apoiar-ate-100-iniciativas-comunitarias-em-estagio-inicial-ou-em-retomada-de-atividades/",
+          "title": "Fundo Casa — simplified community call, June 2026",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://casa.org.br/chamadas/apoio-emergencial-incendios-e-resiliencia-climatica-2026/",
+          "title": "Casa emergency fire-response call 2026",
+          "checkedOn": "2026-11-24"
+        },
+        {
+          "url": "https://bd.casa.org.br/CasaDigital/Create?chamadaId=71",
+          "title": "CasaDigital application",
+          "checkedOn": "2026-11-24"
+        }
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus"
+          ],
+          "url": "https://casa.org.br/chamada-simplificada-fundo-casa-vai-apoiar-ate-100-iniciativas-comunitarias-em-estagio-inicial-ou-em-retomada-de-atividades/",
+          "note": "Provides grassroots socio-environmental funding, including direct support to emerging and restarting community initiatives in Brazil.",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "The verified 2026 call is closed. Its individual BRL 20,000 ceiling is kept separate from the BRL 2 million total pool. Other Casa calls have separate terms."
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "casa-emergencial-incendios-2026"
+  },
+  "retainedSources": [
+    {
+      "url": "https://casa.org.br/chamada-simplificada-fundo-casa-vai-apoiar-ate-100-iniciativas-comunitarias-em-estagio-inicial-ou-em-retomada-de-atividades/",
+      "title": "Fundo Casa — simplified community call, June 2026",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://casa.org.br/chamadas/apoio-emergencial-incendios-e-resiliencia-climatica-2026/",
+      "title": "Casa emergency fire-response call 2026",
+      "checkedOn": "2026-11-24"
+    },
+    {
+      "url": "https://bd.casa.org.br/CasaDigital/Create?chamadaId=71",
+      "title": "CasaDigital application",
+      "checkedOn": "2026-11-24"
+    },
+    {
+      "url": "https://casa.org.br/chamadas/apoio-emergencial-incendios-e-resiliencia-climatica-2026/",
+      "title": "Apoio Emergencial: Incêndios e Resiliência Climática 2026: freshness review",
+      "checkedOn": "2026-12-03"
+    }
+  ],
+  "changedFields": [
+    "award",
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.note",
+    "application.route",
+    "award.basis",
+    "unknowns"
+  ],
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "programAdditions",
+        4,
+        "program"
+      ],
+      "before": {
+        "id": "casa-emergencial-incendios-2026",
+        "name": "Apoio Emergencial: Incêndios e Resiliência Climática 2026",
+        "instrument": "grant",
+        "focus": [
+          "Community fire response",
+          "Climate resilience"
+        ],
+        "beneficiaries": [
+          "Community and volunteer fire brigades"
+        ],
+        "geography": {
+          "workCountries": [
+            "BR"
+          ],
+          "applicantCountries": [],
+          "scope": "Brazilian biomes; applicant registration-country limits not separately stated.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [
+            "Nonprofit community associations",
+            "Informal groups with nonprofit partner"
+          ],
+          "fiscalSponsorship": "accepted",
+          "requirements": [
+            "2025 institutional budget at most BRL 500,000; one proposal; certified brigade training and institutional documents.",
+            "Partner supplies CNPJ, institutional bank account and legal accountability; at most two sponsored groups, or one alongside its own project.",
+            "Community consent for outside proposers; partner declaration where applicable; Casa conduct policy commitment if selected. Recipients pay applicable taxes."
+          ],
+          "exclusions": [
+            "Outstanding Casa reporting obligations"
+          ]
+        },
+        "award": {
+          "currency": "BRL",
+          "min": 25000,
+          "max": 25000,
+          "durationMonths": 4,
+          "basis": "current_offer",
+          "note": "BRL 25,000 per project. BRL 350,000 total pool: up to 14 awards, eight Amazon and six other biomes; 90% initially, 10% after reporting."
+        },
+        "application": {
+          "route": "open",
+          "url": "https://bd.casa.org.br/CasaDigital/Create?chamadaId=71",
+          "opensOn": "2026-11-23",
+          "closesOn": "2026-11-26",
+          "deadlineInstant": "2026-11-26T21:00:00Z",
+          "note": "Second window, 18:00 Brasília. First window November 16–20 retained here. Execution ends March 26, 2027; reporting April 26. Selection depends on remaining funds."
+        },
+        "costs": {
+          "supported": [
+            "Supplies, equipment, logistics, insurance and brigade allowances; management/technical services capped at 30%. Institutional regularization may use up to 10%."
+          ],
+          "excluded": [
+            "Transfers to personal accounts or full cash withdrawal."
+          ]
+        },
+        "evidence": [
+          {
+            "fields": [
+              "name",
+              "focus",
+              "beneficiaries",
+              "geography",
+              "applicants",
+              "award",
+              "application",
+              "costs",
+              "unknowns"
+            ],
+            "url": "https://casa.org.br/chamadas/apoio-emergencial-incendios-e-resiliencia-climatica-2026/",
+            "checkedOn": "2026-11-24",
+            "note": "Owner call and FAQ."
+          },
+          {
+            "fields": [
+              "application.url"
+            ],
+            "url": "https://bd.casa.org.br/CasaDigital/Create?chamadaId=71",
+            "checkedOn": "2026-11-24",
+            "note": "Application form retrieved; not submitted."
+          }
+        ],
+        "unknowns": [
+          "Remaining funds; complete cost exclusions. Eligibility requires manual review."
+        ]
+      },
+      "after": {
+        "id": "casa-emergencial-incendios-2026",
+        "name": "Apoio Emergencial: Incêndios e Resiliência Climática 2026",
+        "instrument": "grant",
+        "focus": [
+          "Community fire response",
+          "Climate resilience"
+        ],
+        "beneficiaries": [
+          "Community and volunteer fire brigades"
+        ],
+        "geography": {
+          "workCountries": [
+            "BR"
+          ],
+          "applicantCountries": [],
+          "scope": "Brazilian biomes; applicant registration-country limits not separately stated.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [
+            "Nonprofit community associations",
+            "Informal groups with nonprofit partner"
+          ],
+          "fiscalSponsorship": "accepted",
+          "requirements": [
+            "2025 institutional budget at most BRL 500,000; one proposal; certified brigade training and institutional documents.",
+            "Partner supplies CNPJ, institutional bank account and legal accountability; at most two sponsored groups, or one alongside its own project.",
+            "Community consent for outside proposers; partner declaration where applicable; Casa conduct policy commitment if selected. Recipients pay applicable taxes."
+          ],
+          "exclusions": [
+            "Outstanding Casa reporting obligations"
+          ]
+        },
+        "award": {
+          "currency": "BRL",
+          "min": 25000,
+          "max": 25000,
+          "durationMonths": 4,
+          "basis": "historical",
+          "note": "BRL 25,000 per project. BRL 350,000 total pool: up to 14 awards, eight Amazon and six other biomes; 90% initially, 10% after reporting."
+        },
+        "application": {
+          "route": "closed",
+          "url": "https://bd.casa.org.br/CasaDigital/Create?chamadaId=71",
+          "opensOn": "2026-11-23",
+          "closesOn": "2026-11-26",
+          "deadlineInstant": "2026-11-26T21:00:00Z",
+          "note": "Owner call section 3.4 gives second-stage cutoff November 26, 2026 at 18:00 Brasilia. Cutoff passed."
+        },
+        "costs": {
+          "supported": [
+            "Supplies, equipment, logistics, insurance and brigade allowances; management/technical services capped at 30%. Institutional regularization may use up to 10%."
+          ],
+          "excluded": [
+            "Transfers to personal accounts or full cash withdrawal."
+          ]
+        },
+        "evidence": [
+          {
+            "fields": [
+              "name",
+              "focus",
+              "beneficiaries",
+              "geography",
+              "applicants",
+              "award",
+              "application",
+              "costs",
+              "unknowns"
+            ],
+            "url": "https://casa.org.br/chamadas/apoio-emergencial-incendios-e-resiliencia-climatica-2026/",
+            "checkedOn": "2026-11-24",
+            "note": "Owner call and FAQ."
+          },
+          {
+            "fields": [
+              "application.url"
+            ],
+            "url": "https://bd.casa.org.br/CasaDigital/Create?chamadaId=71",
+            "checkedOn": "2026-11-24",
+            "note": "Application form retrieved; not submitted."
+          },
+          {
+            "url": "https://casa.org.br/chamadas/apoio-emergencial-incendios-e-resiliencia-climatica-2026/",
+            "checkedOn": "2026-12-03",
+            "fields": [
+              "application",
+              "unknowns",
+              "award.basis"
+            ],
+            "note": "Owner call section 3.4 gives second-stage cutoff November 26, 2026 at 18:00 Brasilia. Cutoff passed."
+          }
+        ],
+        "unknowns": [
+          "Remaining funds; complete cost exclusions. Eligibility requires manual review.",
+          "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+        ]
+      }
+    },
+    {
+      "path": "research/expanded-2.json",
+      "keys": [
+        70,
+        "sources"
+      ],
+      "before": [
+        {
+          "url": "https://casa.org.br/chamada-simplificada-fundo-casa-vai-apoiar-ate-100-iniciativas-comunitarias-em-estagio-inicial-ou-em-retomada-de-atividades/",
+          "title": "Fundo Casa — simplified community call, June 2026",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "after": [
+        {
+          "url": "https://casa.org.br/chamada-simplificada-fundo-casa-vai-apoiar-ate-100-iniciativas-comunitarias-em-estagio-inicial-ou-em-retomada-de-atividades/",
+          "title": "Fundo Casa — simplified community call, June 2026",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://casa.org.br/chamadas/apoio-emergencial-incendios-e-resiliencia-climatica-2026/",
+          "title": "Casa emergency fire-response call 2026",
+          "checkedOn": "2026-11-24"
+        },
+        {
+          "url": "https://bd.casa.org.br/CasaDigital/Create?chamadaId=71",
+          "title": "CasaDigital application",
+          "checkedOn": "2026-11-24"
+        },
+        {
+          "url": "https://casa.org.br/chamadas/apoio-emergencial-incendios-e-resiliencia-climatica-2026/",
+          "title": "Apoio Emergencial: Incêndios e Resiliência Climática 2026: freshness review",
+          "checkedOn": "2026-12-03"
+        }
+      ]
+    }
+  ],
+  "beforeFileSha256": {
+    "research/expanded-2.json": "c5d29306c0505ef835d9a8a3af3424b65212316162fc6d4985385dc0a0460ddf",
+    "research/supplemental-funders.json": "cf0839cd734abf11cd56cb12287cf0ee8e686982460925728c6183d7ea40d131"
+  },
+  "resultFundRecord": {
+    "id": "recTQD6Q18JaLesU1",
+    "name": "Fundo Casa Socioambiental (Casa Socio-Environmental Fund, Brazil)",
+    "displayName": "Fundo Casa",
+    "program": "Chamada Simplificada: Apoio Direto a Iniciativas Comunitárias 2026",
+    "description": "Provides grassroots socio-environmental funding, including direct support to emerging and restarting community initiatives in Brazil.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Climate & environment",
+      "Indigenous rights",
+      "Food & agriculture",
+      "Gender & racial equity"
+    ],
+    "regions": [
+      "Latin America & Caribbean"
+    ],
+    "approaches": [
+      "Grassroots organizing",
+      "Movements",
+      "Participatory",
+      "Solidarity",
+      "Regeneration",
+      "Justice",
+      "Rights",
+      "Trust",
+      "Power"
+    ],
+    "grantBands": [
+      "Micro"
+    ],
+    "website": "https://casa.org.br/en",
+    "evidenceUrl": "https://casa.org.br/chamada-simplificada-fundo-casa-vai-apoiar-ate-100-iniciativas-comunitarias-em-estagio-inicial-ou-em-retomada-de-atividades/",
+    "additionalSources": [
+      "https://casa.org.br/chamadas/apoio-emergencial-incendios-e-resiliencia-climatica-2026/",
+      "https://bd.casa.org.br/CasaDigital/Create?chamadaId=71",
+      "https://casa.org.br/chamadas/apoio-emergencial-incendios-e-resiliencia-climatica-2026/"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "closed",
+    "accessDetail": "Applications via CasaDigital closed July 14, 2026; results were due September 1.",
+    "amount": "Up to BRL 20,000 per initiative. BRL 2 million is the total call pool, not the individual grant maximum.",
+    "timing": "Applications via CasaDigital closed July 14, 2026; results were due September 1.",
+    "deadlineDate": "2026-07-14",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [],
+    "fieldsFilled": 10,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "recTQD6Q18JaLesU1",
+      "researchedOn": "2026-10-15",
+      "name": "Fundo Casa Socioambiental (Casa Socio-Environmental Fund, Brazil)",
+      "summary": "Provides grassroots socio-environmental funding, including direct support to emerging and restarting community initiatives in Brazil.",
+      "themes": [],
+      "regions": [],
+      "focus": [
+        "community-led environmental solutions",
+        "territorial rights",
+        "climate resilience",
+        "community livelihoods"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "chamada-simplificada-apoio-direto-a-iniciativas-comunit-rias-2026",
+          "name": "Chamada Simplificada: Apoio Direto a Iniciativas Comunitárias 2026",
+          "instrument": "grant",
+          "focus": [
+            "community-led environmental solutions",
+            "territorial rights",
+            "climate resilience",
+            "community livelihoods"
+          ],
+          "beneficiaries": [
+            "Grassroots and traditional communities"
+          ],
+          "geography": {
+            "workCountries": [
+              "BR"
+            ],
+            "applicantCountries": [],
+            "scope": "Projects throughout Brazil.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "nonprofit"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Nonprofit community-based organizations, associations, formalized collectives or community networks working in Brazil.",
+              "Priority for new or restarting initiatives."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "BRL",
+            "min": null,
+            "max": 20000,
+            "durationMonths": null,
+            "basis": "historical",
+            "note": "Up to BRL 20,000 per initiative. BRL 2 million is the total call pool, not the individual grant maximum."
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://casa.org.br/chamada-simplificada-fundo-casa-vai-apoiar-ate-100-iniciativas-comunitarias-em-estagio-inicial-ou-em-retomada-de-atividades/",
+            "opensOn": null,
+            "closesOn": "2026-07-14",
+            "deadlineInstant": null,
+            "note": "Applications via CasaDigital closed July 14, 2026; results were due September 1."
+          },
+          "costs": {
+            "supported": [
+              "Territorial governance, rights of people and nature, sustainable livelihoods, climate resilience, emergency response, capacity and public-policy participation"
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.focus",
+                "programs.0.beneficiaries",
+                "programs.0.geography",
+                "programs.0.applicants",
+                "programs.0.award",
+                "programs.0.application",
+                "programs.0.costs"
+              ],
+              "url": "https://casa.org.br/chamada-simplificada-fundo-casa-vai-apoiar-ate-100-iniciativas-comunitarias-em-estagio-inicial-ou-em-retomada-de-atividades/",
+              "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "Full eligibility and fiscal sponsorship must be confirmed with the funder."
+          ]
+        },
+        {
+          "id": "casa-emergencial-incendios-2026",
+          "name": "Apoio Emergencial: Incêndios e Resiliência Climática 2026",
+          "instrument": "grant",
+          "focus": [
+            "Community fire response",
+            "Climate resilience"
+          ],
+          "beneficiaries": [
+            "Community and volunteer fire brigades"
+          ],
+          "geography": {
+            "workCountries": [
+              "BR"
+            ],
+            "applicantCountries": [],
+            "scope": "Brazilian biomes; applicant registration-country limits not separately stated.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Nonprofit community associations",
+              "Informal groups with nonprofit partner"
+            ],
+            "fiscalSponsorship": "accepted",
+            "requirements": [
+              "2025 institutional budget at most BRL 500,000; one proposal; certified brigade training and institutional documents.",
+              "Partner supplies CNPJ, institutional bank account and legal accountability; at most two sponsored groups, or one alongside its own project.",
+              "Community consent for outside proposers; partner declaration where applicable; Casa conduct policy commitment if selected. Recipients pay applicable taxes."
+            ],
+            "exclusions": [
+              "Outstanding Casa reporting obligations"
+            ]
+          },
+          "award": {
+            "currency": "BRL",
+            "min": 25000,
+            "max": 25000,
+            "durationMonths": 4,
+            "basis": "historical",
+            "note": "BRL 25,000 per project. BRL 350,000 total pool: up to 14 awards, eight Amazon and six other biomes; 90% initially, 10% after reporting."
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://bd.casa.org.br/CasaDigital/Create?chamadaId=71",
+            "opensOn": "2026-11-23",
+            "closesOn": "2026-11-26",
+            "deadlineInstant": "2026-11-26T21:00:00Z",
+            "note": "Owner call section 3.4 gives second-stage cutoff November 26, 2026 at 18:00 Brasilia. Cutoff passed."
+          },
+          "costs": {
+            "supported": [
+              "Supplies, equipment, logistics, insurance and brigade allowances; management/technical services capped at 30%. Institutional regularization may use up to 10%."
+            ],
+            "excluded": [
+              "Transfers to personal accounts or full cash withdrawal."
+            ]
+          },
+          "evidence": [
+            {
+              "fields": [
+                "name",
+                "focus",
+                "beneficiaries",
+                "geography",
+                "applicants",
+                "award",
+                "application",
+                "costs",
+                "unknowns"
+              ],
+              "url": "https://casa.org.br/chamadas/apoio-emergencial-incendios-e-resiliencia-climatica-2026/",
+              "checkedOn": "2026-11-24",
+              "note": "Owner call and FAQ."
+            },
+            {
+              "fields": [
+                "application.url"
+              ],
+              "url": "https://bd.casa.org.br/CasaDigital/Create?chamadaId=71",
+              "checkedOn": "2026-11-24",
+              "note": "Application form retrieved; not submitted."
+            },
+            {
+              "url": "https://casa.org.br/chamadas/apoio-emergencial-incendios-e-resiliencia-climatica-2026/",
+              "checkedOn": "2026-12-03",
+              "fields": [
+                "application",
+                "unknowns",
+                "award.basis"
+              ],
+              "note": "Owner call section 3.4 gives second-stage cutoff November 26, 2026 at 18:00 Brasilia. Cutoff passed."
+            }
+          ],
+          "unknowns": [
+            "Remaining funds; complete cost exclusions. Eligibility requires manual review.",
+            "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://casa.org.br/chamada-simplificada-fundo-casa-vai-apoiar-ate-100-iniciativas-comunitarias-em-estagio-inicial-ou-em-retomada-de-atividades/",
+          "title": "Fundo Casa — simplified community call, June 2026",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://casa.org.br/chamadas/apoio-emergencial-incendios-e-resiliencia-climatica-2026/",
+          "title": "Casa emergency fire-response call 2026",
+          "checkedOn": "2026-11-24"
+        },
+        {
+          "url": "https://bd.casa.org.br/CasaDigital/Create?chamadaId=71",
+          "title": "CasaDigital application",
+          "checkedOn": "2026-11-24"
+        },
+        {
+          "url": "https://casa.org.br/chamadas/apoio-emergencial-incendios-e-resiliencia-climatica-2026/",
+          "title": "Apoio Emergencial: Incêndios e Resiliência Climática 2026: freshness review",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus"
+          ],
+          "url": "https://casa.org.br/chamada-simplificada-fundo-casa-vai-apoiar-ate-100-iniciativas-comunitarias-em-estagio-inicial-ou-em-retomada-de-atividades/",
+          "note": "Provides grassroots socio-environmental funding, including direct support to emerging and restarting community initiatives in Brazil.",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "The verified 2026 call is closed. Its individual BRL 20,000 ceiling is kept separate from the BRL 2 million total pool. Other Casa calls have separate terms."
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "chamada-simplificada-apoio-direto-a-iniciativas-comunit-rias-2026"
+  }
+}

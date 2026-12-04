@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import {catalogBeforeFreshness,inputBeforeFreshness} from './helpers/freshness-2026-12-03.mjs';
 import { rankFunds, createLexicalIndex, corpusDocuments, checkEligibility, conditionKey, validConditions, projectText } from '../dist/matching.mjs';
 import { normalizeProject, emptySaved, upsertProject, readSaved } from '../dist/storage.mjs';
 const json = p => JSON.parse(fs.readFileSync(new URL('../'+p, import.meta.url)));
@@ -112,16 +113,20 @@ test('stale program evidence and future calls cannot present unrestricted high s
 });
 
 test('Canadian school-ground grants reject Nigeria-only projects but leave school identity unconfirmed for Canada work',()=>{
- const f=only('recEHr45RGvwiObx6','learning-by-nature-student-climate-and-biodiversity-leadership-grants');
- assert.equal(rank([f],project,semantic([f]))[0].eligibility.status,'conflict');
- const canada={...project,workCountries:['CA']};const m=rank([f],canada,semantic([f]))[0];
+ const f=catalogBeforeFreshness({funds}).funds.find(f=>f.id==='recEHr45RGvwiObx6');
+ const cs=inputBeforeFreshness('research/program-conditions.json',json('research/program-conditions.json')).conditions;
+ const rs=inputBeforeFreshness('research/expanded-eligibility-3.json',json('research/expanded-eligibility-3.json')).rules;
+ assert.equal(rank([f],project,semantic([f]),cs,rs)[0].eligibility.status,'conflict');
+ const canada={...project,workCountries:['CA']};const m=rank([f],canada,semantic([f]),cs,rs)[0];
  assert.equal(m.eligibility.status,'needs_confirmation');assert.ok(m.score<=39);
 });
 
 test('Visa RPA requires primarily US work independently of applicant base; funding goal is not annual budget',()=>{
- const f=only('rec9bE8Sue9uIgF4r','visa-foundation-us-small-business-growth-and-innovation2026');
- assert.equal(rank([f],project,semantic([f]))[0].eligibility.status,'conflict');
- const us={...project,workCountries:['US'],goalMin:10000,goalMax:50000};const m=rank([f],us,semantic([f]))[0];
+ const f=catalogBeforeFreshness({funds}).funds.find(f=>f.id==='rec9bE8Sue9uIgF4r');
+ const cs=inputBeforeFreshness('research/program-conditions.json',json('research/program-conditions.json')).conditions;
+ const rs=inputBeforeFreshness('research/expanded-eligibility-3.json',json('research/expanded-eligibility-3.json')).rules;
+ assert.equal(rank([f],project,semantic([f]),cs,rs)[0].eligibility.status,'conflict');
+ const us={...project,workCountries:['US'],goalMin:10000,goalMax:50000};const m=rank([f],us,semantic([f]),cs,rs)[0];
  assert.equal(m.eligibility.status,'needs_confirmation');
  assert.ok(m.eligibility.programs[0].checks.some(c=>c.category==='budget'&&c.missing));
 });
