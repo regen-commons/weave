@@ -21310,6 +21310,92 @@
       ],
       "nextReviewOn": "2026-12-14",
       "note": "Complete new-program review; fiscal sponsorship and individual exception remain explicit unknowns. Existing NLnet identity and all previous programs retained. Three source-backed screening prerequisites require applicant confirmation; FAQ/policy conflict retained."
+    },
+    {
+      "runId": "targeted-discovery-2026-12-03",
+      "recordKey": "local-marin-cultural-association::arts-across-marin-2026",
+      "fundId": "local-marin-cultural-association",
+      "programId": "arts-across-marin-2026",
+      "attemptedOn": "2026-12-03",
+      "verifiedOn": "2026-12-03",
+      "fieldVerifiedOn": "2026-12-03",
+      "result": "verified",
+      "fields": [
+        "identity",
+        "name",
+        "instrument",
+        "focus",
+        "geography",
+        "applicants",
+        "award",
+        "application",
+        "costs",
+        "unknowns"
+      ],
+      "sourceUrls": [
+        "https://www.marincultural.org/arts-across-marin-grants",
+        "https://www.marincultural.org/_files/ugd/edbc60_f2af44cb1157499c8be51b4b2b2c1144.pdf",
+        "https://form.jotform.com/Cultural_Marin/mca-arts-across-marin-grant"
+      ],
+      "nextReviewOn": "2026-12-05",
+      "note": "Read binding guidelines and live form before the December 4 cutoff. Fiscal sponsorship is accepted with stated documentation."
+    },
+    {
+      "runId": "targeted-discovery-2026-12-03",
+      "recordKey": "recHkD4BDnZUV7FSg::act-foundation-2027-scale-up-grants",
+      "fundId": "recHkD4BDnZUV7FSg",
+      "programId": "act-foundation-2027-scale-up-grants",
+      "attemptedOn": "2026-12-03",
+      "verifiedOn": "2026-12-03",
+      "fieldVerifiedOn": "2026-12-03",
+      "result": "verified",
+      "fields": [
+        "identity",
+        "name",
+        "instrument",
+        "focus",
+        "geography",
+        "applicants",
+        "award",
+        "application",
+        "costs",
+        "unknowns"
+      ],
+      "sourceUrls": [
+        "https://www.actrustfoundation.org/grant_application",
+        "https://www.actrustfoundation.org/grants",
+        "https://actconnect.actrustfoundation.org/secure/subscriber/programmes/6b0449db6a0818b94dc7b8d4?programmeName=2027%20GRANT%20APPLICATION"
+      ],
+      "nextReviewOn": "2026-12-10",
+      "note": "Official 2027 guideline and the named application route verified. No amount, currency or fiscal sponsorship term published. The closed 2026 round is preserved."
+    },
+    {
+      "runId": "targeted-discovery-2026-12-03",
+      "recordKey": "local-rele-arts-foundation::rele-r2-space-residency",
+      "fundId": "local-rele-arts-foundation",
+      "programId": "rele-r2-space-residency",
+      "attemptedOn": "2026-12-03",
+      "verifiedOn": "2026-12-03",
+      "fieldVerifiedOn": "2026-12-03",
+      "result": "verified",
+      "fields": [
+        "identity",
+        "name",
+        "instrument",
+        "focus",
+        "geography",
+        "applicants",
+        "award",
+        "application",
+        "costs",
+        "unknowns"
+      ],
+      "sourceUrls": [
+        "https://www.releartsfoundation.org/r2-residency-program",
+        "https://www.releartsfoundation.org/"
+      ],
+      "nextReviewOn": "2027-01-02",
+      "note": "Year-round route, stipend and workspace verified. Published stipend uses a dollar sign without a currency code."
     }
   ],
   "runs": [
@@ -32344,6 +32430,643 @@
         "ungradedOwnerPairsAdded": 2,
         "ownerLabelCount": 96
       }
+    },
+    {
+      "id": "targeted-discovery-2026-12-03",
+      "runType": "targeted-discovery",
+      "localDate": "2026-12-03",
+      "researchDate": "2026-12-03",
+      "timeZone": "America/Los_Angeles",
+      "executionNote": "User-requested follow-up to the source registry review. Direct Mac Git access failed DNS resolution; exact remote develop built in an isolated worktree on a short-lived runner. Research dates use the local calendar.",
+      "repository": "regen-commons/weave",
+      "baselineCommit": "6153dd5f6cdc225d0d82089e5ad60606fd91f02b",
+      "defaultBranchCommit": "142957340f144496f482fab68f4d9c5622f7bbd4",
+      "openPullRequestsInspected": [],
+      "pullRequestCrossCheck": "Direct GitHub REST from the isolated runner returned zero open pull requests. GitHub connector confirmed the develop and main SHAs.",
+      "priorRunsRead": [
+        "monday-discovery-2026-11-23-retry",
+        "monday-discovery-2026-11-30"
+      ],
+      "plan": {
+        "mode": "discovery",
+        "requestedCells": [
+          "culture-community-education/NG",
+          "community-energy-digital-inclusion/NG"
+        ],
+        "otherDueCells": [
+          "open-source-public-goods/global",
+          "climate-restoration/US-CA",
+          "culture-community-education/BR"
+        ],
+        "dueRegistrySourceIds": []
+      },
+      "sources": [
+        {
+          "url": "https://www.marincultural.org/arts-across-marin-grants",
+          "attemptedOn": "2026-12-03",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "geography",
+            "applicants",
+            "award",
+            "application",
+            "costs"
+          ],
+          "finding": "The official call and FAQ confirm calendar, five district awards and fiscal sponsorship.",
+          "id": "source-01"
+        },
+        {
+          "url": "https://www.marincultural.org/_files/ugd/edbc60_f2af44cb1157499c8be51b4b2b2c1144.pdf",
+          "attemptedOn": "2026-12-03",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "geography",
+            "applicants",
+            "award",
+            "application",
+            "costs"
+          ],
+          "finding": "Downloaded from the official call and read the PDF. The single district condition and application cutoff are confirmed.",
+          "id": "source-02"
+        },
+        {
+          "url": "https://form.jotform.com/Cultural_Marin/mca-arts-across-marin-grant",
+          "attemptedOn": "2026-12-03",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "applicants",
+            "award",
+            "application"
+          ],
+          "finding": "Loaded the official application form and read required documentation and budget rules.",
+          "id": "source-03"
+        },
+        {
+          "url": "https://www.actrustfoundation.org/grant_application",
+          "attemptedOn": "2026-12-03",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "identity",
+            "geography",
+            "applicants",
+            "award",
+            "application"
+          ],
+          "finding": "Read the binding 2027 guidelines, FAQ and cutoff.",
+          "sourceId": "act-foundation-grants",
+          "id": "source-04"
+        },
+        {
+          "url": "https://www.actrustfoundation.org/grants",
+          "attemptedOn": "2026-12-03",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "award",
+            "application"
+          ],
+          "finding": "Owner grant-cycle page confirms dates, duration and shortlisting.",
+          "sourceId": "act-foundation-grants",
+          "id": "source-05"
+        },
+        {
+          "url": "https://actconnect.actrustfoundation.org/secure/subscriber/programmes/6b0449db6a0818b94dc7b8d4?programmeName=2027%20GRANT%20APPLICATION",
+          "attemptedOn": "2026-12-03",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "application"
+          ],
+          "finding": "Official short link resolves to ACT Connect's 2027 application page; applicant login is part of the route.",
+          "id": "source-06"
+        },
+        {
+          "url": "https://www.releartsfoundation.org/",
+          "attemptedOn": "2026-12-03",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "identity",
+            "geography"
+          ],
+          "finding": "Lagos foundation programmes page identifies and links the residency.",
+          "sourceId": "nigeria-rele-arts",
+          "id": "source-07"
+        },
+        {
+          "url": "https://www.releartsfoundation.org/r2-residency-program",
+          "attemptedOn": "2026-12-03",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "name",
+            "geography",
+            "applicants",
+            "award",
+            "application"
+          ],
+          "finding": "Owner residency terms show continuous intake, the stipend and workspace.",
+          "sourceId": "nigeria-rele-arts",
+          "id": "source-08"
+        },
+        {
+          "url": "https://www.rea.gov.ng/apply",
+          "attemptedOn": "2026-12-03",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "application"
+          ],
+          "finding": "Agency Apply index says the programme windows mentioned are not taking applications.",
+          "sourceId": "nigeria-rea-programmes",
+          "id": "source-09"
+        },
+        {
+          "url": "https://www.nep.rea.gov.ng/apply-dares.html",
+          "attemptedOn": "2026-12-03",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Embedded DARES registration forms do not resolve the conflicting intake indication.",
+          "sourceId": "nigeria-rea-programmes",
+          "id": "source-10"
+        },
+        {
+          "url": "https://uspf.gov.ng/",
+          "attemptedOn": "2026-12-03",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "The official homepage identifies the challenge and lists digital inclusion programmes.",
+          "sourceId": "nigeria-uspf",
+          "id": "source-11"
+        },
+        {
+          "url": "https://www.uspfchangemaker.ng/index.html",
+          "attemptedOn": "2026-12-03",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "application"
+          ],
+          "finding": "Official challenge announced its November 15 deadline; the current rendered challenge details were otherwise limited.",
+          "sourceId": "nigeria-uspf",
+          "id": "source-12"
+        },
+        {
+          "url": "https://delivery.3mtt.gov.ng/?tier=FUNDED",
+          "attemptedOn": "2026-12-03",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "geography",
+            "applicants",
+            "award",
+            "application"
+          ],
+          "finding": "Read Nigeria lead-organization eligibility, cutoff, consent and verified milestone payment terms. Per-Fellow rate is agreed after review.",
+          "sourceId": "nigeria-3mtt-delivery",
+          "id": "source-13"
+        },
+        {
+          "url": "https://fmcide.gov.ng/federal-ministry-opens-3mtt-delivery-network-with-n4-billion-in-partner-funding-to-train-nigerians-for-real-economic-opportunities/",
+          "attemptedOn": "2026-12-03",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "application",
+            "award"
+          ],
+          "finding": "Ministry announcement establishes a budget across cohorts, without an individual award or standard rate.",
+          "sourceId": "nigeria-3mtt-delivery",
+          "id": "source-14"
+        },
+        {
+          "url": "https://www.openartsworld.org/blog/open-arts-fund-call-for-applications-2026",
+          "attemptedOn": "2026-12-03",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "geography",
+            "applicants",
+            "award",
+            "application"
+          ],
+          "finding": "Owner call shows Northern Nigeria/Community Fund routes and November 10 deadline.",
+          "sourceId": "nigeria-open-arts",
+          "id": "source-15"
+        },
+        {
+          "url": "https://princecasper.org/grants/",
+          "attemptedOn": "2026-12-03",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "geography",
+            "applicants",
+            "award",
+            "application"
+          ],
+          "finding": "Owner grant page confirms per-project award tiers and November 6 closure.",
+          "sourceId": "nigeria-prince-casper-grants",
+          "id": "source-16"
+        },
+        {
+          "url": "https://www.undp.org/nigeria/news-centre",
+          "attemptedOn": "2026-12-03",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Official Nigeria newsroom is a continuing source for country calls.",
+          "sourceId": "undp-nigeria-news",
+          "id": "source-17"
+        },
+        {
+          "url": "https://www.undp.org/nigeria/news/call-project-concepts-gef-sgp-operational-phase-8",
+          "attemptedOn": "2026-12-03",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "application"
+          ],
+          "finding": "Official local GEF call is from April 2026 and closed.",
+          "sourceId": "undp-nigeria-news",
+          "id": "source-18"
+        },
+        {
+          "url": "https://www.era.ca/global-technology-grant/nigeria/",
+          "attemptedOn": "2026-12-03",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Owner describes donated equipment for registered Nigerian community-serving organizations.",
+          "id": "source-19"
+        },
+        {
+          "url": "https://www.eeas.europa.eu/node/469567_en?s=125",
+          "attemptedOn": "2026-12-03",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Official EU notice and guidelines provide mentoring and connections to financiers.",
+          "id": "source-20"
+        },
+        {
+          "url": "https://www.eeas.europa.eu/sites/default/files/2026/documents/ReCCAWA_EEC_Appel_a_candidatures.pdf",
+          "attemptedOn": "2026-12-03",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Binding call details show separate Nigeria intake and coaching without an awarded grant.",
+          "id": "source-21"
+        },
+        {
+          "url": "https://scidar.org/art-for-impact/",
+          "attemptedOn": "2026-12-03",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "applicants",
+            "award",
+            "application"
+          ],
+          "finding": "Owner's prize conditions explicitly leave geographic eligibility unconfirmed.",
+          "id": "source-22"
+        },
+        {
+          "url": "https://yinkashonibarefoundation.com/News/NewsDetail/open-call-project-nexus-supported-residencies-2027",
+          "attemptedOn": "2026-12-03",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "application"
+          ],
+          "finding": "Owner terms for Project Nexus 2027 show the December 1 application cutoff.",
+          "id": "source-23"
+        },
+        {
+          "url": "https://ifra-nigeria.org/opportunities/calls-grants",
+          "attemptedOn": "2026-12-03",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Owner list shows IFRA research grants past their deadline and a separate France-to-West Africa research exchange.",
+          "id": "source-24"
+        },
+        {
+          "url": "https://reprcefdng.org/attp/call-for-applications/research-grants-and-capacity-building-programme-for-female-early-career-researchers",
+          "attemptedOn": "2026-12-03",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Public organizer response provides partial course metadata; complete research-grant terms and cutoff timezone were not verified.",
+          "id": "source-25"
+        },
+        {
+          "url": "https://www.britishcouncil.org.ng/programmes/arts/uk-nigeria-season-culture-2028",
+          "attemptedOn": "2026-12-03",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "British Council's expressions of interest were a consultation and closed September 14.",
+          "id": "source-26"
+        },
+        {
+          "url": "https://nltf.gov.ng/funding/",
+          "attemptedOn": "2026-12-03",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Funding information is public; no current verified application window in the reviewed material.",
+          "id": "source-27"
+        }
+      ],
+      "searches": [
+        {
+          "cell": "culture-community-education/NG",
+          "language": "en",
+          "type": "new-call",
+          "formOfCapital": "financial",
+          "query": "Nigeria arts culture grant open call December 2026 January 2027 community education site:britishcouncil.org.ng OR site:goethe.de OR site:africanarts.org.ng OR site:gov.ng",
+          "searchedOn": "2026-12-03",
+          "outcome": "British Council season expression of interest was a closed consultation. Continued owner-domain search."
+        },
+        {
+          "cell": "culture-community-education/NG",
+          "language": "en",
+          "type": "new-call",
+          "formOfCapital": "financial",
+          "query": "Nigeria funding open call December 2026 January 2027 grant community culture education foundation British council Africa No Filter Arts Nigeria",
+          "searchedOn": "2026-12-03",
+          "outcome": "Followed official National Lottery Trust Fund funding page and Prince Casper grant programme. No open intake established on those pages."
+        },
+        {
+          "cell": "culture-community-education/NG",
+          "language": "en",
+          "type": "deadline-sweep",
+          "formOfCapital": "financial",
+          "query": "Nigeria Nigeria grants culture community education \"December\" \"2026\" December deadline arts open call site:ng OR site:org 2027 cultural heritage Nigeria",
+          "searchedOn": "2026-12-03",
+          "outcome": "Followed SCIDaR, IFRA-Nigeria and University of Nigeria research call; geographic, date or award terms blocked individual additions."
+        },
+        {
+          "cell": "culture-community-education/NG",
+          "language": "en",
+          "type": "new-call",
+          "formOfCapital": "financial",
+          "query": "Nigeria grant 2027 December 2026 culture community education \"open call\" Nigerian grants Goethe Nigeria Alliance Française cultural",
+          "searchedOn": "2026-12-03",
+          "outcome": "Prior and international calls surfaced. Reviewed Nigeria-specific owner results and held calls missing current terms."
+        },
+        {
+          "cell": "culture-community-education/NG",
+          "language": "en",
+          "type": "site-scoped",
+          "formOfCapital": "financial",
+          "query": "site:princecasper.org \"2026/2027 Impact Grant\" deadline",
+          "searchedOn": "2026-12-03",
+          "outcome": "Official guidelines say registration closed November 6. New owner source added."
+        },
+        {
+          "cell": "culture-community-education/NG",
+          "language": "en",
+          "type": "deadline-sweep",
+          "formOfCapital": "material",
+          "query": "Nigeria community arts culture education equipment grants in-kind arts space materials December 2026 January 2027 Nigeria artist open call",
+          "searchedOn": "2026-12-03",
+          "outcome": "Open Arts space component identified in a closed round. Rele's residency page confirmed workspace with a stipend. Project Nexus 2027 cutoff passed."
+        },
+        {
+          "cell": "culture-community-education/NG",
+          "language": "en",
+          "type": "site-scoped",
+          "formOfCapital": "material",
+          "query": "site:openartsworld.org OR site:princecasper.org OR site:releartsfoundation.org Nigeria culture education materials space 2026 2027 deadline open call",
+          "searchedOn": "2026-12-03",
+          "outcome": "Read the Open Arts, Prince Casper and Rele programme terms. Rele includes space. No additional standalone material call established."
+        },
+        {
+          "cell": "culture-community-education/NG",
+          "language": "en",
+          "type": "site-scoped",
+          "formOfCapital": "financial",
+          "query": "Rele Arts Foundation The R2 Space residency application \"$500\" official artist Lagos",
+          "searchedOn": "2026-12-03",
+          "outcome": "Official owner programme confirms monthly stipend and year-round intake. Added with currency code unspecified."
+        },
+        {
+          "cell": "culture-community-education/NG",
+          "language": "en",
+          "type": "site-scoped",
+          "formOfCapital": "financial",
+          "query": "site:releartsfoundation.org \"Young Contemporaries\" \"2027\" deadline stipend residency",
+          "searchedOn": "2026-12-03",
+          "outcome": "Named related residency followed to owner and held for current award and route terms."
+        },
+        {
+          "cell": "community-energy-digital-inclusion/NG",
+          "language": "en",
+          "type": "new-call",
+          "formOfCapital": "financial",
+          "query": "Nigeria grant open December 2026 January 2027 digital inclusion rural energy community grants nonprofit site:gov.ng OR site:undp.org OR site:all-on.com",
+          "searchedOn": "2026-12-03",
+          "outcome": "Reached prior UNDP Nigeria GEF call and official REA pages. Continued to specific windows and direct applicants."
+        },
+        {
+          "cell": "community-energy-digital-inclusion/NG",
+          "language": "en",
+          "type": "deadline-sweep",
+          "formOfCapital": "financial",
+          "query": "Nigeria funding open applications December 2026 January 2027 community renewable energy digital inclusion USPF REA All On CcHUB",
+          "searchedOn": "2026-12-03",
+          "outcome": "Followed ACT, USPF, REA and the Energy Enterprise Coach. ACT verified; Challenge closed; DARES intake unresolved; Coach provides non-cash assistance."
+        },
+        {
+          "cell": "community-energy-digital-inclusion/NG",
+          "language": "en",
+          "type": "site-scoped",
+          "formOfCapital": "financial",
+          "query": "Nigeria Rural Electrification Agency DARES applications grant portal active Nigeria official USPF funding call NITDA 2026 December",
+          "searchedOn": "2026-12-03",
+          "outcome": "Official REA and USPF owner sources checked. Some DARES windows expose embedded forms while REA's main portal says intake is closed."
+        },
+        {
+          "cell": "community-energy-digital-inclusion/NG",
+          "language": "en",
+          "type": "site-scoped",
+          "formOfCapital": "financial",
+          "query": "site:uspf.gov.ng Nigeria Changemaker Challenge 2026 December 2026 digital inclusion funding applications official",
+          "searchedOn": "2026-12-03",
+          "outcome": "Official homepage identifies the programme and links to the 2026 challenge; November 15 cutoff passed."
+        },
+        {
+          "cell": "community-energy-digital-inclusion/NG",
+          "language": "en",
+          "type": "reopening",
+          "formOfCapital": "financial",
+          "query": "\"ACT2027GRANTCYCLE\" \"ACT Connect\" 2027 grant portal ACT Foundation",
+          "searchedOn": "2026-12-03",
+          "outcome": "Checked the owner-published 2027 guidelines, grant cycle and the application redirect."
+        },
+        {
+          "cell": "community-energy-digital-inclusion/NG",
+          "language": "en",
+          "type": "site-scoped",
+          "formOfCapital": "financial",
+          "query": "\"Cohort 5\" \"3MTT\" fund consortium official 2026 December site:3mtt.ng OR site:gov.ng OR site:3mtt.nitda.gov.ng",
+          "searchedOn": "2026-12-03",
+          "outcome": "Retrieved public selection and payment terms. Held results-based funding record until instrument classification can be established."
+        },
+        {
+          "cell": "community-energy-digital-inclusion/NG",
+          "language": "en",
+          "type": "deadline-sweep",
+          "formOfCapital": "material",
+          "query": "Nigeria community digital inclusion equipment grants ICT community networks donated devices call November December 2026 January 2027 USPF Nigeria NITDA",
+          "searchedOn": "2026-12-03",
+          "outcome": "ERA offers donated equipment for eligible organizations in Nigeria. No cash grant. USPF equipment programmes are not verified open opportunities."
+        },
+        {
+          "cell": "community-energy-digital-inclusion/NG",
+          "language": "en",
+          "type": "site-scoped",
+          "formOfCapital": "material",
+          "query": "site:rea.gov.ng OR site:uspf.gov.ng community energy mini grid equipment grants Nigeria 2026 2027 December deadline",
+          "searchedOn": "2026-12-03",
+          "outcome": "Official pages describe equipment and productive-use programmes but do not establish a distinct new open grant."
+        }
+      ],
+      "sourceCounts": {
+        "retrieved": 27,
+        "failedCrawlerAttempts": 1
+      },
+      "countDefinition": "Counts distinct owner and official source URLs explicitly logged. The Mac crawler made an additional attempt to the ACT URL already listed.",
+      "crawler": {
+        "command": "python3 scripts/collect-sources.py --batch 0 --ids recHkD4BDnZUV7FSg --overrides overrides.json --pages 3 --force",
+        "outcome": "One ACT seed attempted on the Mac; DNS resolution failed. The official page and portal were retrieved independently."
+      },
+      "appliedAdditions": [
+        {
+          "fundId": "local-marin-cultural-association",
+          "programId": "arts-across-marin-2026",
+          "name": "MCA Arts Across Marin Grants"
+        },
+        {
+          "fundId": "recHkD4BDnZUV7FSg",
+          "programId": "act-foundation-2027-scale-up-grants",
+          "name": "2027 Grant Cycle"
+        },
+        {
+          "fundId": "local-rele-arts-foundation",
+          "programId": "rele-r2-space-residency",
+          "name": "The R2 Space"
+        }
+      ],
+      "appliedRevisions": [],
+      "nonCashResources": [
+        "discovery-2026-12-03-era-nigeria-equipment",
+        "discovery-2026-12-03-reccawa-eec-nigeria"
+      ],
+      "deferredLeads": [
+        {
+          "name": "3MTT Delivery Network: Cohort 5 Funded Delivery Partner",
+          "discoveryUrl": "https://delivery.3mtt.gov.ng/?tier=FUNDED",
+          "status": "held",
+          "reason": "December 14 at 23:59 WAT; Nigeria-registered and operating lead organization. Outcome payments are set by agreement per successful Fellow; the agreement that establishes the funding instrument and fiscal sponsorship rules was not available to review."
+        },
+        {
+          "name": "DARES sub-windows",
+          "discoveryUrl": "https://www.nep.rea.gov.ng/apply-dares.html",
+          "status": "held",
+          "reason": "DARES is already represented. REA's Apply index says intake is closed while DARES lists embedded forms. Confirm a distinct current sub-window with binding application dates and terms before proposing or changing a record."
+        },
+        {
+          "name": "USPF Changemaker Challenge 2026",
+          "discoveryUrl": "https://www.uspfchangemaker.ng/index.html",
+          "status": "closed",
+          "reason": "Official November 15 cutoff passed. Track the next call through USPF."
+        },
+        {
+          "name": "Open Arts Fund and Open Arts Community Fund",
+          "discoveryUrl": "https://www.openartsworld.org/blog/open-arts-fund-call-for-applications-2026",
+          "status": "closed",
+          "reason": "Both 2026 deadlines passed November 10. Future round and workspace access are unannounced."
+        },
+        {
+          "name": "Prince Casper Foundation Impact Grant 2026–27",
+          "discoveryUrl": "https://princecasper.org/grants/",
+          "status": "closed",
+          "reason": "Owner confirms November 6 cutoff passed. Next intake unannounced."
+        },
+        {
+          "name": "Art for Impact",
+          "discoveryUrl": "https://scidar.org/art-for-impact/",
+          "status": "held",
+          "reason": "Organizer confirms December 11 deadline and a NGN 1 million prize, with applicant geographic eligibility explicitly unconfirmed."
+        },
+        {
+          "name": "Project Nexus Supported Residencies 2027",
+          "discoveryUrl": "https://yinkashonibarefoundation.com/News/NewsDetail/open-call-project-nexus-supported-residencies-2027",
+          "status": "closed",
+          "reason": "The owner-published December 1 deadline has passed."
+        },
+        {
+          "name": "Young Contemporaries Residency 2027",
+          "discoveryUrl": "https://www.releartsfoundation.org/",
+          "status": "held",
+          "reason": "Owner homepage lists the application link; current award and binding round terms were not verified."
+        },
+        {
+          "name": "Early Childhood Development and the Future of Work in Africa research funding",
+          "discoveryUrl": "https://reprcefdng.org/attp/call-for-applications/research-grants-and-capacity-building-programme-for-female-early-career-researchers",
+          "status": "held",
+          "reason": "The retrieved owner response exposed limited metadata but no complete call and no reliable applicant geography, award or cutoff timezone."
+        },
+        {
+          "name": "National Lottery Trust Fund funding",
+          "discoveryUrl": "https://nltf.gov.ng/funding/",
+          "status": "held",
+          "reason": "Government directory describes support. A dated or explicitly ongoing application window was not established."
+        }
+      ],
+      "coverageLimitations": [
+        "This was a focused follow-up, not the five-cell Monday routine. The three non-Nigeria due cells remain due.",
+        "Searches were limited to public English-language sources and first-pass owner review. They did not exhaust Nigerian state or municipal channels, and no private groups or partner-only portals were swept.",
+        "Read the public application instructions. No account was created, application submitted or funder contacted."
+      ],
+      "result": "Three programs proposed, including an ACT addition under its existing identity. Eight Nigeria sources added and two previously unsearched cells covered for financial and material support. Two non-cash resources recorded.",
+      "publication": "Draft pull request into develop for review."
     }
   ]
 }

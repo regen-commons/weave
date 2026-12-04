@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "checkedOn": "2026-11-24",
+  "checkedOn": "2026-12-03",
   "about": "The source registry: the funding databases, portals and lists the catalog routines pull leads from. Rules for using it are in .claude/skills/catalog-research/search-playbook.md. A run updates lastUsed for every source it attempts, including failures.",
   "fields": {
     "kind": "government-portal | funder-directory | foundation-database | ecosystem-list | aggregator",
@@ -1328,6 +1328,312 @@
         "on": "2026-11-24",
         "runId": "monday-discovery-2026-11-23-retry",
         "result": "Programs page returned unrendered variables; Brave showed empty filters and Processing, still unresolved on later read. State/grant filtering incomplete."
+      }
+    },
+    {
+      "id": "act-foundation-grants",
+      "name": "Aspire Coronation Trust Foundation grants",
+      "url": "https://www.actrustfoundation.org/grants",
+      "kind": "funder-directory",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "community-energy-digital-inclusion",
+          "climate-restoration"
+        ],
+        "places": [
+          "NG"
+        ],
+        "formsOfCapital": [
+          "financial"
+        ],
+        "languages": [
+          "en"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public call information. Any separate application requirements are set by the owner."
+      },
+      "query": "Check the current grant cycle and open its guidelines and ACT Connect link. Look for updated dates and any separate Changemakers call.",
+      "reliability": {
+        "level": "official",
+        "note": "Program owner or public agency. Read each round's binding terms and separate current intake from archived notices."
+      },
+      "cadenceDays": 7,
+      "status": "active",
+      "lastUsed": {
+        "on": "2026-12-03",
+        "runId": "targeted-discovery-2026-12-03",
+        "result": "2027 scale-up round verified. Application portal requires an account."
+      }
+    },
+    {
+      "id": "nigeria-rea-programmes",
+      "name": "Nigeria Rural Electrification Agency programmes",
+      "url": "https://www.rea.gov.ng/apply",
+      "kind": "government-portal",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "community-energy-digital-inclusion"
+        ],
+        "places": [
+          "NG"
+        ],
+        "formsOfCapital": [
+          "financial",
+          "material"
+        ],
+        "languages": [
+          "en"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public call information. Any separate application requirements are set by the owner."
+      },
+      "query": "Check active intake on REA Apply and follow DARES, mini-grid and productive-use equipment windows to official notices and portals.",
+      "reliability": {
+        "level": "official",
+        "note": "Program owner or public agency. Read each round's binding terms and separate current intake from archived notices."
+      },
+      "cadenceDays": 14,
+      "status": "active",
+      "lastUsed": {
+        "on": "2026-12-03",
+        "runId": "targeted-discovery-2026-12-03",
+        "result": "REA's dashboard shows no active application; DARES shows embedded forms. No distinct, confirmed new round established."
+      }
+    },
+    {
+      "id": "nigeria-uspf",
+      "name": "Nigeria Universal Service Provision Fund",
+      "url": "https://uspf.gov.ng/",
+      "kind": "government-portal",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "community-energy-digital-inclusion"
+        ],
+        "places": [
+          "NG"
+        ],
+        "formsOfCapital": [
+          "financial",
+          "material"
+        ],
+        "languages": [
+          "en"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public call information. Any separate application requirements are set by the owner."
+      },
+      "query": "Check the homepage and news for dated innovation challenges, open project windows and ICT equipment support. Follow the linked call or implementing partner.",
+      "reliability": {
+        "level": "official",
+        "note": "Program owner or public agency. Read each round's binding terms and separate current intake from archived notices."
+      },
+      "cadenceDays": 14,
+      "status": "active",
+      "lastUsed": {
+        "on": "2026-12-03",
+        "runId": "targeted-discovery-2026-12-03",
+        "result": "2026 Changemaker Challenge deadline passed November 15. General programme material does not establish new public intake."
+      }
+    },
+    {
+      "id": "nigeria-3mtt-delivery",
+      "name": "Nigeria 3MTT Delivery Network",
+      "url": "https://delivery.3mtt.gov.ng/?tier=FUNDED",
+      "kind": "government-portal",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "community-energy-digital-inclusion",
+          "culture-community-education"
+        ],
+        "places": [
+          "NG"
+        ],
+        "formsOfCapital": [
+          "financial",
+          "material"
+        ],
+        "languages": [
+          "en"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public call information. Any separate application requirements are set by the owner."
+      },
+      "query": "Check Funded Delivery Partner intake and current cohort terms. Verify the rate basis, cutoff and eligibility in the partner portal and ministry notices.",
+      "reliability": {
+        "level": "official",
+        "note": "Program owner or public agency. Read each round's binding terms and separate current intake from archived notices."
+      },
+      "cadenceDays": 7,
+      "status": "active",
+      "lastUsed": {
+        "on": "2026-12-03",
+        "runId": "targeted-discovery-2026-12-03",
+        "result": "Cohort 5 public cutoff and results-based payments verified. Held pending confirmation of the funding agreement classification."
+      }
+    },
+    {
+      "id": "nigeria-open-arts",
+      "name": "Open Arts funding calls",
+      "url": "https://www.openartsworld.org/blog/open-arts-fund-call-for-applications-2026",
+      "kind": "funder-directory",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "culture-community-education"
+        ],
+        "places": [
+          "NG"
+        ],
+        "formsOfCapital": [
+          "financial",
+          "material"
+        ],
+        "languages": [
+          "en"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public call information. Any separate application requirements are set by the owner."
+      },
+      "query": "Check the owner blog for the Northern Nigeria Open Arts Fund, members' Community Fund and Open Arts Space opportunities. Follow any new announcements.",
+      "reliability": {
+        "level": "official",
+        "note": "Program owner or public agency. Read each round's binding terms and separate current intake from archived notices."
+      },
+      "cadenceDays": 14,
+      "status": "active",
+      "lastUsed": {
+        "on": "2026-12-03",
+        "runId": "targeted-discovery-2026-12-03",
+        "result": "Both 2026 funding streams closed November 10; the Community Fund included event space."
+      }
+    },
+    {
+      "id": "nigeria-prince-casper-grants",
+      "name": "Prince Casper Foundation grants",
+      "url": "https://princecasper.org/grants/",
+      "kind": "funder-directory",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "culture-community-education",
+          "community-energy-digital-inclusion"
+        ],
+        "places": [
+          "NG"
+        ],
+        "formsOfCapital": [
+          "financial"
+        ],
+        "languages": [
+          "en"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public call information. Any separate application requirements are set by the owner."
+      },
+      "query": "Check Impact Grant cycle dates and award tiers for educators serving underserved Nigerian communities. Open the application portal when an intake is advertised.",
+      "reliability": {
+        "level": "official",
+        "note": "Program owner or public agency. Read each round's binding terms and separate current intake from archived notices."
+      },
+      "cadenceDays": 14,
+      "status": "active",
+      "lastUsed": {
+        "on": "2026-12-03",
+        "runId": "targeted-discovery-2026-12-03",
+        "result": "The 2026–27 cycle closed November 6. No later cycle date published."
+      }
+    },
+    {
+      "id": "nigeria-rele-arts",
+      "name": "Rele Arts Foundation programmes",
+      "url": "https://www.releartsfoundation.org/",
+      "kind": "funder-directory",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "culture-community-education"
+        ],
+        "places": [
+          "NG"
+        ],
+        "formsOfCapital": [
+          "financial",
+          "material"
+        ],
+        "languages": [
+          "en"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public call information. Any separate application requirements are set by the owner."
+      },
+      "query": "Check Rele's programme announcements for funded residencies, studio access and dated calls. Read each residency page for stipend and intake terms.",
+      "reliability": {
+        "level": "official",
+        "note": "Program owner or public agency. Read each round's binding terms and separate current intake from archived notices."
+      },
+      "cadenceDays": 14,
+      "status": "active",
+      "lastUsed": {
+        "on": "2026-12-03",
+        "runId": "targeted-discovery-2026-12-03",
+        "result": "The R2 Space stipend, workspace and year-round route verified."
+      }
+    },
+    {
+      "id": "undp-nigeria-news",
+      "name": "UNDP Nigeria news and calls",
+      "url": "https://www.undp.org/nigeria/news-centre",
+      "kind": "government-portal",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "climate-restoration",
+          "community-energy-digital-inclusion",
+          "culture-community-education"
+        ],
+        "places": [
+          "NG"
+        ],
+        "formsOfCapital": [
+          "financial"
+        ],
+        "languages": [
+          "en"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public call information. Any separate application requirements are set by the owner."
+      },
+      "query": "Scan Nigeria news for GEF Small Grants and other calls. Follow programme links to eligibility and the latest terms.",
+      "reliability": {
+        "level": "official",
+        "note": "Program owner or public agency. Read each round's binding terms and separate current intake from archived notices."
+      },
+      "cadenceDays": 14,
+      "status": "active",
+      "lastUsed": {
+        "on": "2026-12-03",
+        "runId": "targeted-discovery-2026-12-03",
+        "result": "Read the prior GEF Small Grants Programme call as evidence of the publishing channel. No new Nigeria GEF deadline verified."
       }
     }
   ]

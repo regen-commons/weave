@@ -6,9 +6,37 @@ const root=new URL('../../',import.meta.url);
 export const freshnessRevisions=loadRevisions(root).filter(r=>r.id.startsWith('2026-12-03-freshness-'));
 export const latestDiscoveryArchive=JSON.parse(fs.readFileSync(new URL('research/maintenance-history/discovery-2026-11-30/preservation.json',root)));
 const {fundId,addition}=latestDiscoveryArchive;
+export const targetedDiscoveryArchive=JSON.parse(fs.readFileSync(
+  new URL('research/maintenance-history/discovery-2026-12-03/preservation.json',root)
+));
+
+function catalogBeforeTargetedDiscovery(data) {
+  const restored=structuredClone(data);
+  const {fundId,addition,newFundIds,priorTopLevel}=targetedDiscoveryArchive;
+  assert.deepEqual(restored.funds.splice(-newFundIds.length).map(f=>f.id),newFundIds);
+  const fund=restored.funds.find(f=>f.id===fundId);
+  assert.deepEqual(fund.enrichment.programs.pop(),addition.program);
+  assert.deepEqual(fund.enrichment.sources.splice(-addition.sources.length),addition.sources);
+  Object.assign(fund,priorTopLevel);
+  return restored;
+}
+
+function inputBeforeTargetedDiscovery(path,value) {
+  const restored=structuredClone(value);
+  const {addition,newFundIds,intakeAdditions,conditionAdditions}=targetedDiscoveryArchive;
+  if(path==='research/supplemental-funders.json') {
+    assert.deepEqual(restored.funds.splice(-newFundIds.length).map(row=>row.fund.id),newFundIds);
+    assert.deepEqual(restored.programAdditions.pop(),addition);
+  } else if(path==='research/history-intake.json') {
+    assert.deepEqual(restored.reviewed.splice(-intakeAdditions.length),intakeAdditions);
+  } else if(path.endsWith('/program-conditions.json')) {
+    assert.deepEqual(restored.conditions.splice(-conditionAdditions.length),conditionAdditions);
+  }
+  return restored;
+}
 
 export function catalogWithoutCodeSupply(data) {
-  const restored=structuredClone(data);
+  const restored=catalogBeforeTargetedDiscovery(data);
   const fund=restored.funds.find(f=>f.id===fundId);
   assert.deepEqual(fund.enrichment.programs.pop(),addition.program,'CodeSupply addition');
   assert.deepEqual(fund.enrichment.sources.splice(-addition.sources.length),addition.sources,'CodeSupply source additions');
@@ -29,7 +57,7 @@ export function catalogBeforeFreshness(data) {
 }
 
 export function inputWithoutCodeSupply(path,value) {
-  const restored=structuredClone(value);
+  const restored=inputBeforeTargetedDiscovery(path,value);
   if(path==='research/supplemental-funders.json') {
     const {enrichment}=restored.funds.find(f=>f.fund.id===fundId);
     assert.deepEqual(enrichment.programs.pop(),addition.program,'CodeSupply addition');
