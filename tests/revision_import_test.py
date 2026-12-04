@@ -363,6 +363,36 @@ class Revisions(unittest.TestCase):
         (self.root/INDEX).write_bytes(encoded({'version':1,'revisions':[]}))
         with self.assertRaisesRegex(ValueError,'append-only'):cli.check_base(self.root,committed)
 
+    def test_ci_accepts_an_independent_archived_append_after_a_revision(self):
+        subprocess.run(['git', 'init', '-q'], cwd=self.root, check=True)
+        subprocess.run(['git', 'add', INDEX, 'dist/data/funders.json', 'research/maintenance-history'],
+                       cwd=self.root, check=True)
+        subprocess.run(['git', '-c', 'commit.gpgsign=false', '-c', 'user.name=Fixture',
+                        '-c', 'user.email=fixture@example.invalid', 'commit', '-qm', 'Base catalog'],
+                       cwd=self.root, check=True)
+        base = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=self.root, text=True).strip()
+        proposal = self.proposal()
+        cli.stage(self.root, proposal, True)
+        catalog_path = 'dist/data/funders.json'
+        catalog = read(self.root, catalog_path)
+        fund = next(f for f in catalog['funds'] if f['id'] == proposal['fundId'])
+        discovered = read(self.root, 'research/maintenance-history/discovery-2026-11-30/preservation.json')
+        addition = discovered['addition']
+        fund['enrichment']['programs'].append(addition['program'])
+        fund['enrichment']['sources'].extend(addition['sources'])
+        fund['additionalSources'].extend(s['url'] for s in addition['sources'])
+        (self.root / catalog_path).write_bytes(encoded(catalog))
+        with self.assertRaisesRegex(ValueError, 'final revision result'):
+            cli.check_base(self.root, base)
+        archive = self.root / 'research/maintenance-history/discovery-2030-01-01/preservation.json'
+        archive.parent.mkdir()
+        archive.write_bytes(encoded({'fundId': fund['id'], 'addition': addition}))
+        cli.check_base(self.root, base)
+        fund['enrichment']['programs'][0]['application']['note'] = 'Changed after the revision'
+        (self.root / catalog_path).write_bytes(encoded(catalog))
+        with self.assertRaisesRegex(ValueError, 'final revision result'):
+            cli.check_base(self.root, base)
+
     def test_cli_requires_review_branch_for_local_apply(self):
         subprocess.run(['git','init','-q','-b','main'],cwd=self.root,check=True)
         proposal=self.root/'proposal.json';proposal.write_bytes(encoded(self.proposal()))

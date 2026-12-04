@@ -1,5 +1,6 @@
 """Prepare an existing-program revision in a local checkout, never publish it."""
 import argparse
+import copy
 import fcntl
 import hashlib
 import json
@@ -17,10 +18,30 @@ def validate(root, write_screening=False):
                    check=True, capture_output=True, text=True)
 
 
+def with_discovery_appends(fund, archives):
+    """Reconstruct additions that landed after this funder's final revision."""
+    additions = [archive['addition'] for archive in archives if archive['fundId'] == fund['id']]
+    if not additions:
+        return fund
+    result = copy.deepcopy(fund)
+    programs = result['enrichment']['programs']
+    sources = result['enrichment']['sources']
+    for addition in additions:
+        program = addition['program']
+        if any(prior['id'] == program['id'] for prior in programs):
+            raise ValueError('Discovery cannot replace a program in a revision result')
+        programs.append(program)
+        sources.extend(addition['sources'])
+    result['additionalSources'] = [source['url'] for source in sources[1:]]
+    return result
+
+
 def check_base(root, base):
     if not re.fullmatch('[0-9a-f]{40}', base):
         raise ValueError('Base must be an exact Git commit SHA')
-    paths = subprocess.check_output(['git', 'ls-tree', '-r', '--name-only', base, 'research/revisions'], cwd=root, text=True).splitlines()
+    paths = set(subprocess.check_output(
+        ['git', 'ls-tree', '-r', '--name-only', base, 'research/revisions', 'research/maintenance-history'],
+        cwd=root, text=True).splitlines())
     old = json.loads(subprocess.check_output(['git', 'show', f'{base}:{INDEX}'], cwd=root)) if INDEX in paths else {'version': 1, 'revisions': []}
     current, _ = load_history(root)
     if current['revisions'][:len(old['revisions'])] != old['revisions']:
@@ -44,8 +65,16 @@ def check_base(root, base):
             expected[revision['fundId']] = result
             changed.add(revision['fundId'])
         actual = {f['id']:f for f in read(root,'dist/data/funders.json')['funds']}
-        if any(actual.get(id) != expected[id] for id in changed):
-            raise ValueError('Catalog does not match the final revision result')
+        archives = [
+            read(root, path.relative_to(root).as_posix())
+            for path in sorted((root / 'research/maintenance-history').glob('discovery-*/preservation.json'))
+            if path.relative_to(root).as_posix() not in paths
+        ]
+        for fund_id in sorted(changed):
+            current = actual.get(fund_id)
+            revised = expected[fund_id]
+            if current != revised and current != with_discovery_appends(revised, archives):
+                raise ValueError('Catalog does not match the final revision result: ' + fund_id)
 
 
 def stage(root, proposal, apply=False):
