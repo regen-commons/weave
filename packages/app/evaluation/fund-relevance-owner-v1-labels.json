@@ -101,6 +101,7 @@
     {"initiative":"owner-tech-and-sun","documentId":"recrKzpKg5F6jsE03::calseed-cohort7-concept-awards","grade":null,"status":"draft","by":"agent: pool","note":"In the pool from 2026-11-24."},
     {"initiative":"owner-green-goods","documentId":"recSXIFrDVPes4gvL::woka-grantmaking","grade":null,"status":"draft","by":"agent: pool","note":"In the pool from 2026-11-24."},
     {"initiative":"owner-green-goods","documentId":"local-nlnet::nlnet-codesupply-call2-2027","grade":null,"status":"draft","by":"agent: pool","note":"In the pool from 2026-11-30."},
-    {"initiative":"owner-tech-and-sun","documentId":"local-nlnet::nlnet-codesupply-call2-2027","grade":null,"status":"draft","by":"agent: pool","note":"In the pool from 2026-11-30."}
+    {"initiative":"owner-tech-and-sun","documentId":"local-nlnet::nlnet-codesupply-call2-2027","grade":null,"status":"draft","by":"agent: pool","note":"In the pool from 2026-11-30."},
+    {"initiative":"owner-green-goods","documentId":"local-clojurists-together::clojurists-together-annual-2027","grade":null,"status":"draft","by":"agent: pool","note":"In the pool from 2026-12-07."}
   ]
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "dataset": "fund-ranking-v1",
-  "rankedAt": "2026-12-04T02:45:00.000Z",
+  "rankedAt": "2026-12-07T17:19:03.323Z",
   "depth": 5,
   "collation": "en-US",
   "paths": {
@@ -85,25 +85,25 @@
     "fr-04": {
       "name": "Sulphur Creek Watershed Restoration",
       "keyword": [
-        {"id":"local-marin-cultural-association::arts-across-marin-2026","name":"Marin Cultural Association: MCA Arts Across Marin Grants"},
+        {"id":"local-california-state-water-board::california-nps-2027","name":"California State Water Resources Control Board: Nonpoint Source Grant Program: 2027"},
         {"id":"local-california-dwr::ca-urban-streams-2026","name":"California Department of Water Resources: Urban Streams Restoration Program: 2026 solicitation"},
         {"id":"rec9fBEyvIAOuPbVi::climate-smart-communities-initiative2027","name":"Climate Resilience Fund: Climate Smart Communities Initiative 2027"},
         {"id":"rec9ttY0jGlmSZgaw::louisiana-gulf-coast-grantmaking-project","name":"Deep South Center for Environmental Justice: Louisiana Gulf Coast Grantmaking Project"},
         {"id":"local-usda-nrcs::nrcs-cig-classic","name":"USDA Natural Resources Conservation Service: Conservation Innovation Grants: Classic"}
       ],
       "funding": [
+        {"id":"local-california-state-water-board::california-nps-2027","name":"California State Water Resources Control Board: Nonpoint Source Grant Program: 2027"},
         {"id":"local-california-dwr::ca-urban-streams-2026","name":"California Department of Water Resources: Urban Streams Restoration Program: 2026 solicitation"},
         {"id":"recu4Uz6BAlTZmsjv::2027-global-climate-challenge","name":"MIT Solve: 2027 Global Climate Challenge"},
         {"id":"local-cdfw::cdfw-mojave-tortoise-2026","name":"California Department of Fish and Wildlife: Mojave Desert Tortoise Recovery: 2026 call"},
-        {"id":"recW0qENgVtZUExIs::fy27-youth-environmental-education-track1","name":"Chesapeake Bay Trust: FY27 Youth Environmental Education: Track1"},
-        {"id":"recW0qENgVtZUExIs::fy27-youth-environmental-education-track2","name":"Chesapeake Bay Trust: FY27 Youth Environmental Education: Track2"}
+        {"id":"recW0qENgVtZUExIs::fy27-youth-environmental-education-track1","name":"Chesapeake Bay Trust: FY27 Youth Environmental Education: Track1"}
       ],
       "mcp": [
+        {"id":"local-california-state-water-board::california-nps-2027","name":"California State Water Resources Control Board: Nonpoint Source Grant Program: 2027"},
         {"id":"local-california-dwr::ca-urban-streams-2026","name":"California Department of Water Resources: Urban Streams Restoration Program: 2026 solicitation"},
         {"id":"recu4Uz6BAlTZmsjv::2027-global-climate-challenge","name":"MIT Solve: 2027 Global Climate Challenge"},
         {"id":"local-cdfw::cdfw-mojave-tortoise-2026","name":"California Department of Fish and Wildlife: Mojave Desert Tortoise Recovery: 2026 call"},
-        {"id":"recW0qENgVtZUExIs::fy27-youth-environmental-education-track1","name":"Chesapeake Bay Trust: FY27 Youth Environmental Education: Track1"},
-        {"id":"recW0qENgVtZUExIs::fy27-youth-environmental-education-track2","name":"Chesapeake Bay Trust: FY27 Youth Environmental Education: Track2"}
+        {"id":"recW0qENgVtZUExIs::fy27-youth-environmental-education-track1","name":"Chesapeake Bay Trust: FY27 Youth Environmental Education: Track1"}
       ]
     },
     "fr-05": {
@@ -113,7 +113,7 @@
         {"id":"recHkD4BDnZUV7FSg::act-foundation-2027-scale-up-grants","name":"ACT Foundation: 2027 Grant Cycle"},
         {"id":"recMeowpS3NjVI8E9::azim-premji-ngo-grants","name":"Azim Premji Foundation: Grants to not-for-profit organisations"},
         {"id":"local-cdfw::cdfw-golden-mussel-delta-2026","name":"California Department of Fish and Wildlife: Delta golden mussel decontamination and control sites, 2026"},
-        {"id":"local-celo::celo-proof-of-ship","name":"Celo: Proof of Ship"}
+        {"id":"local-california-state-water-board::california-nps-2027","name":"California State Water Resources Control Board: Nonpoint Source Grant Program: 2027"}
       ],
       "funding": [
         {"id":"recKwMngX9BIYzaPl::global-movements-partner-travel-support-2023","name":"WhyHunger: Global Movements partner travel support: published 2023 policy"},
@@ -161,7 +161,7 @@
         {"id":"local-mozilla::mozilla-independent-fellow-2027","name":"Mozilla Foundation: Independent Fellowship 2027–28"},
         {"id":"local-gcc::gcc-digital-commons","name":"GCC: Digital Commons funding"},
         {"id":"recp3Jnme6XxSq268::opportunity-grants","name":"Urgent Action Fund for Feminist Activism: Opportunity Grants"},
-        {"id":"local-marin-cultural-association::arts-across-marin-2026","name":"Marin Cultural Association: MCA Arts Across Marin Grants"}
+        {"id":"local-california-dwr::ca-urban-streams-2026","name":"California Department of Water Resources: Urban Streams Restoration Program: 2026 solicitation"}
       ],
       "funding": [
         {"id":"recS2Rk0zuF9VWK6K::conservation-partnerships","name":"Synchronicity Earth: Conservation partnerships"},
@@ -208,8 +208,8 @@
         {"id":"recL861Z2dFguYZJ1::humanities-in-place","name":"Mellon Foundation: Humanities in Place"},
         {"id":"recngyJvK8E46evcP::katapult-ocean-seed-to-series-b-impact-investment","name":"Katapult: Katapult Ocean: seed to Series B impact investment"},
         {"id":"recMeowpS3NjVI8E9::azim-premji-ngo-grants","name":"Azim Premji Foundation: Grants to not-for-profit organisations"},
-        {"id":"local-arbitrum-foundation::arbifuel","name":"Arbitrum Foundation: ArbiFuel: gas sponsorship"},
-        {"id":"recHkD4BDnZUV7FSg::act-foundation-2027-scale-up-grants","name":"ACT Foundation: 2027 Grant Cycle"}
+        {"id":"local-california-state-water-board::california-nps-2027","name":"California State Water Resources Control Board: Nonpoint Source Grant Program: 2027"},
+        {"id":"local-arbitrum-foundation::arbifuel","name":"Arbitrum Foundation: ArbiFuel: gas sponsorship"}
       ],
       "funding": [
         {"id":"recpw4qdfUAaI8McW::prolongar-garabatos-resource-access-2021","name":"Prolongar Foundation: Garabatos: free learning-resource access (2021)"},
@@ -257,7 +257,7 @@
         {"id":"recHkD4BDnZUV7FSg::act-foundation-2027-scale-up-grants","name":"ACT Foundation: 2027 Grant Cycle"},
         {"id":"recMeowpS3NjVI8E9::azim-premji-ngo-grants","name":"Azim Premji Foundation: Grants to not-for-profit organisations"},
         {"id":"local-cdfw::cdfw-golden-mussel-delta-2026","name":"California Department of Fish and Wildlife: Delta golden mussel decontamination and control sites, 2026"},
-        {"id":"local-celo::celo-proof-of-ship","name":"Celo: Proof of Ship"}
+        {"id":"local-california-state-water-board::california-nps-2027","name":"California State Water Resources Control Board: Nonpoint Source Grant Program: 2027"}
       ],
       "funding": [
         {"id":"recS2Rk0zuF9VWK6K::conservation-partnerships","name":"Synchronicity Earth: Conservation partnerships"},
@@ -397,11 +397,11 @@
     "fr-17": {
       "name": "Open Water Points Map",
       "keyword": [
+        {"id":"local-clojurists-together::clojurists-together-annual-2027","name":"Clojurists Together: Annual Funding: 2027"},
         {"id":"local-floss-fund::floss-fund","name":"FLOSS/fund: Open-source sustainability funding"},
         {"id":"local-futo::futo-microgrants","name":"FUTO: FUTO microgrants"},
         {"id":"local-gcc::gcc-digital-commons","name":"GCC: Digital Commons funding"},
-        {"id":"local-geode-labs::geode-labs","name":"Geode Labs: Ethereum community infrastructure grants"},
-        {"id":"local-sovereign-tech::sovereign-tech-fund","name":"Sovereign Tech Agency: Sovereign Tech Fund"}
+        {"id":"local-geode-labs::geode-labs","name":"Geode Labs: Ethereum community infrastructure grants"}
       ],
       "funding": [
         {"id":"local-floss-fund::floss-fund","name":"FLOSS/fund: Open-source sustainability funding"},

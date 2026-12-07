@@ -21396,6 +21396,117 @@
       ],
       "nextReviewOn": "2027-01-02",
       "note": "Year-round route, stipend and workspace verified. Published stipend uses a dollar sign without a currency code."
+    },
+    {
+      "runId": "monday-discovery-2026-12-07",
+      "recordKey": "local-clojurists-together::clojurists-together-annual-2027",
+      "fundId": "local-clojurists-together",
+      "programId": "clojurists-together-annual-2027",
+      "attemptedOn": "2026-12-07",
+      "verifiedOn": "2026-12-07",
+      "fieldVerifiedOn": "2026-12-07",
+      "result": "verified",
+      "fields": [
+        "identity",
+        "name",
+        "instrument",
+        "focus",
+        "geography",
+        "applicants",
+        "award",
+        "application",
+        "costs",
+        "unknowns"
+      ],
+      "sourceUrls": [
+        "https://www.clojuriststogether.org/news/call-for-applications-2027-annual-funding/",
+        "https://www.clojuriststogether.org/open-source/",
+        "https://forms.gle/6kbiJTms2c2J97J3A",
+        "https://www.clojuriststogether.org/faq/",
+        "https://www.clojuriststogether.org/"
+      ],
+      "nextReviewOn": "2026-12-14",
+      "note": "Full review with explicit unknowns; source conflicts and cutoff ambiguity retained."
+    },
+    {
+      "runId": "monday-discovery-2026-12-07",
+      "recordKey": "local-california-state-water-board::california-nps-2027",
+      "fundId": "local-california-state-water-board",
+      "programId": "california-nps-2027",
+      "attemptedOn": "2026-12-07",
+      "verifiedOn": "2026-12-07",
+      "fieldVerifiedOn": "2026-12-07",
+      "result": "verified",
+      "fields": [
+        "identity",
+        "name",
+        "instrument",
+        "focus",
+        "geography",
+        "applicants",
+        "award",
+        "application",
+        "costs",
+        "unknowns"
+      ],
+      "sourceUrls": [
+        "https://www.waterboards.ca.gov/water_issues/programs/nps/319grants.html",
+        "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf",
+        "https://faast.waterboards.ca.gov/",
+        "https://www.waterboards.ca.gov/"
+      ],
+      "nextReviewOn": "2026-12-14",
+      "note": "Full review with explicit unknowns; source conflicts and cutoff ambiguity retained."
+    },
+    {
+      "runId": "monday-discovery-2026-12-07",
+      "recordKey": "local-fundacao-cultural-lages::lages-cultura-viva-tcc-006-2026",
+      "fundId": "local-fundacao-cultural-lages",
+      "programId": "lages-cultura-viva-tcc-006-2026",
+      "attemptedOn": "2026-12-07",
+      "verifiedOn": "2026-12-07",
+      "fieldVerifiedOn": "2026-12-07",
+      "result": "verified",
+      "fields": [
+        "identity",
+        "name",
+        "instrument",
+        "focus",
+        "geography",
+        "applicants",
+        "award",
+        "application",
+        "costs",
+        "unknowns"
+      ],
+      "sourceUrls": [
+        "https://nyc3.digitaloceanspaces.com/apporte2-prod/editals/3266aece-d1f2-4dd9-a870-7cf1af951341/pdf/edital-006-tcc-90b500c8-1795550521825.pdf",
+        "https://nyc3.digitaloceanspaces.com/apporte2-prod/editals/3266aece-d1f2-4dd9-a870-7cf1af951341/downloads/anexo-04---plano-de-trabalho-78f7e339-1795550619580.docx",
+        "https://app.apporteeditais.com.br/edital-publico/3266aece-d1f2-4dd9-a870-7cf1af951341",
+        "https://cultura.lages.sc.gov.br/noticia?id=400",
+        "https://cultura.lages.sc.gov.br/editais",
+        "https://nyc3.digitaloceanspaces.com/apporte2-prod/editals/c7e8988d-41c5-4221-a240-c8af05a60644/pdf/edital-005---premiaaao-cultura-09ad75ff-1795551168222.pdf"
+      ],
+      "nextReviewOn": "2026-12-28",
+      "note": "Full review with explicit unknowns; source conflicts and cutoff ambiguity retained."
+    },
+    {
+      "runId": "monday-discovery-2026-12-07",
+      "recordKey": "local-funbio::funbio-articulacao-institucional-11-2026",
+      "fundId": "local-funbio",
+      "programId": "funbio-articulacao-institucional-11-2026",
+      "attemptedOn": "2026-12-07",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-07",
+      "result": "verified-fields",
+      "fields": [
+        "application"
+      ],
+      "sourceUrls": [
+        "https://chamadas.funbio.org.br/articulacao-institucional"
+      ],
+      "nextReviewOn": "2026-12-10",
+      "note": "Call says closed with December 4 cutoff; directory December 8 conflicts. Existing cutoff unchanged; whole-record date not advanced."
     }
   ],
   "runs": [
@@ -33067,6 +33178,1134 @@
       ],
       "result": "Three programs proposed, including an ACT addition under its existing identity. Eight Nigeria sources added and two previously unsearched cells covered for financial and material support. Two non-cash resources recorded.",
       "publication": "Draft pull request into develop for review."
+    },
+    {
+      "id": "monday-discovery-2026-12-07",
+      "runType": "monday-discovery",
+      "localDate": "2026-12-07",
+      "researchDate": "2026-12-07",
+      "timeZone": "America/Los_Angeles",
+      "executionNote": "Isolated authorized worktree from freshly fetched origin/develop. Mac Python crawler; configured Bun/Node development runtime.",
+      "repository": "regen-commons/weave",
+      "baselineCommit": "6a699340750871028375316cf1e45b74163297e4",
+      "defaultBranchCommit": "1cfa4729fe415bea7ddc0c224d422f4eb007304a",
+      "openPullRequestsInspected": [],
+      "pullRequestCrossCheck": "GitHub connector search and escalated gh api repos/regen-commons/weave/pulls?state=open&per_page=100 returned zero open pull requests.",
+      "priorRunsRead": [
+        "monday-discovery-2026-11-30",
+        "targeted-discovery-2026-12-03"
+      ],
+      "plan": {
+        "dueRegistrySourceIds": [
+          "ca-grants-portal",
+          "funbio-chamadas",
+          "grants-gov",
+          "terra-viva"
+        ],
+        "selectedCells": [
+          "open-source-public-goods/global",
+          "climate-restoration/US-CA",
+          "culture-community-education/BR"
+        ],
+        "allSelectedLanguagesCompleted": true
+      },
+      "sources": [
+        {
+          "id": "source-1",
+          "url": "https://www.grants.ca.gov/",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Read four recent listings; SGM forecast held for binding terms. NPS discovered in cell search and fully reviewed.",
+          "sourceId": "ca-grants-portal"
+        },
+        {
+          "id": "source-2",
+          "url": "https://chamadas.funbio.org.br/",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Directory says December 8 while Articulação owner page says closed with December 4 at 23:45 Brasília cutoff. Existing record already retains December 4; no extension inferred.",
+          "sourceId": "funbio-chamadas"
+        },
+        {
+          "id": "source-3",
+          "url": "https://www.grants.gov/search-grants",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Classic page was a loading shell. Brave loaded Simpler open/forecast results: 1,348 total, first 25 read. California CESU detail reviewed; binding notice remains held.",
+          "sourceId": "grants-gov"
+        },
+        {
+          "id": "source-4",
+          "url": "https://www.terravivagrants.org/category/energy-climate-change/",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Read first energy/climate page and attempted all ten owner links. Some owners inaccessible or terms incomplete. Humboldt owner opens December 7 with an application cap, contrary to aggregator December 6 date.",
+          "sourceId": "terra-viva"
+        },
+        {
+          "id": "source-5",
+          "url": "https://www.grants.ca.gov/grants/sustainable-groundwater-management-grant-program/",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Forecast 2027; owner guideline retrieval failed."
+        },
+        {
+          "id": "source-6",
+          "url": "https://www.grants.ca.gov/grants/special-education-parent-action-network-sepan-grant/",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "not-reviewed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Education listing has February 1 deadline; binding terms not reviewed."
+        },
+        {
+          "id": "source-7",
+          "url": "https://www.grants.ca.gov/grants/2027-active-transportation-program/",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Forecast transportation listing; outside the restoration focus, date conflicts not resolved."
+        },
+        {
+          "id": "source-8",
+          "url": "https://www.grants.ca.gov/grants/fusion-research-and-development-innovation-initiative/",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Fusion research cost-share solicitation outside the selected themes."
+        },
+        {
+          "id": "source-9",
+          "url": "https://water.ca.gov/Work-With-Us/Grants-And-Loans/Sustainable-Groundwater",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "failed",
+          "review": "not-reviewed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Owner retrieval failed."
+        },
+        {
+          "id": "source-10",
+          "url": "https://chamadas.funbio.org.br/articulacao-institucional",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "application"
+          ],
+          "finding": "Owner labels call closed; dated erratum gives December 4 at 23:45 Brasília. Directory December 8 not adopted."
+        },
+        {
+          "id": "source-11",
+          "url": "https://simpler.grants.gov/search",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Brave loaded open and forecasted results; first 25 of 1,348 read."
+        },
+        {
+          "id": "source-12",
+          "url": "https://simpler.grants.gov/opportunity/d73aadd1-0820-44ff-859a-bdd517d1e9ba",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "application",
+            "applicants",
+            "award"
+          ],
+          "finding": "G27AS00057 restricted to participating Californian CESU partners; December 7 at 11:59 p.m. ET; $1-200,000 cooperative agreement. Binding NOFO not reviewed."
+        },
+        {
+          "id": "source-13",
+          "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/international-climate-protection-fellowship",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Owner opens December 7 until 140 applications; aggregator December 6 deadline conflicts. Country list, host and binding programme PDFs remain for follow-up."
+        },
+        {
+          "id": "source-14",
+          "url": "https://fellowship.acumenacademy.org/green-rise-east-africa-fellowship",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "not-reviewed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Owner retrieved; complete award and eligibility terms not reviewed."
+        },
+        {
+          "id": "source-15",
+          "url": "https://halcyonaccelerator.org/climate-innovation-in-mexico-programa-de-innovacion-climatica-en-mexico-2027/",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "failed",
+          "review": "not-reviewed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Owner retrieval failed."
+        },
+        {
+          "id": "source-16",
+          "url": "https://www.climate.columbia.edu/stanley-park-climate-finance-scholarships",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "not-reviewed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Owner retrieved; complete scholarship conditions not reviewed."
+        },
+        {
+          "id": "source-17",
+          "url": "https://www.cambridge-africa.cam.ac.uk/initiatives/2026-call-for-applications/",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "not-reviewed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Owner retrieved; complete round terms not reviewed."
+        },
+        {
+          "id": "source-18",
+          "url": "https://freeelectrons.org/2027-program/",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "not-reviewed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Owner retrieved; complete award and participation terms not reviewed."
+        },
+        {
+          "id": "source-19",
+          "url": "https://earthjournalism.net/opportunities/methane-reporting-workshop-in-jakarta-indonesia",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "failed",
+          "review": "not-reviewed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Owner retrieval failed."
+        },
+        {
+          "id": "source-20",
+          "url": "https://www.international-climate-initiative.com/en/find-funding/small-grants/",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Existing catalog stream; no new whole-record verification."
+        },
+        {
+          "id": "source-21",
+          "url": "https://www.icpac.net/events/youth4climate-services-innovation-hackathon/",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "not-reviewed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Owner retrieved; complete rules not reviewed."
+        },
+        {
+          "id": "source-22",
+          "url": "https://www.international-climate-initiative.com/en/find-funding/medium-grants/",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Owner retrieved; complete binding terms remain held."
+        },
+        {
+          "id": "source-23",
+          "url": "https://www.fondation-free.fr/actualites/appel-a-projets-en-commun-la-tech-libre-saison-2",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Owner cutoff November 30 passed; no reopened intake."
+        },
+        {
+          "id": "source-24",
+          "url": "https://www.atlascloud.ai/docs/es/oss-program",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "failed",
+          "review": "not-reviewed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Spanish cloud-credit owner route could not be retrieved."
+        },
+        {
+          "id": "source-25",
+          "url": "https://interledger.org/grant/digital-financial-services/",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "failed",
+          "review": "not-reviewed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Owner route failed. Search lead suggests December 11; no date imported."
+        },
+        {
+          "id": "source-26",
+          "url": "https://ieeeht.org/wp-content/uploads/2026/11/FAQ-_-GenAI-for-Good-Challenge_-Cities-Edition.pdf",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "FAQ read: team and pilot-city restrictions; December 13 at 23:59 EST; binding Official Rules not read."
+        },
+        {
+          "id": "source-27",
+          "url": "https://www.cultura.sp.gov.br/sec_cultura/Fomento/Fomento_Editais_e_PNAB",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "failed",
+          "review": "not-reviewed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "State portal failed; stale search labels do not establish current calls."
+        },
+        {
+          "id": "source-28",
+          "url": "https://www.gov.br/culturaviva/pt-br/acesso-a-informacao/noticias/minc-divulga-2o-edital-de-selecao-para-fomento-a-rede-de-pontoes-cultura-viva",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "National Pontões call closed October 30."
+        },
+        {
+          "id": "source-29",
+          "url": "https://www.gov.br/cultura/pt-br/assuntos/editais/inscricoes-encerradas/programa-ciclo-de-saberes-com-mestras-e-mestres-das-culturas-tradicionais-e-populares-e-das-artes",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Redirected to closed-call area; November 8 deadline passed."
+        },
+        {
+          "id": "source-30",
+          "url": "https://portais.saocaetanodosul.sp.gov.br/secult/Programas/Detalhe/129/doa%C3%A7%C3%A3o2026",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Solicits donations to municipality, not support offered to applicants."
+        },
+        {
+          "id": "source-31",
+          "url": "https://lagosstate.gov.ng/mist",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "not-reviewed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Official ministry returned only loading shell; LASRIC lead remains unverified."
+        },
+        {
+          "id": "source-32",
+          "url": "https://www.westerncape.gov.za/treasury/article/prosperous-floral-kingdom-2026-mtbps-and-adjustment-budget",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Provincial budget describes allocations and restoration work, not a public application call."
+        },
+        {
+          "id": "source-33",
+          "url": "https://www.london.gov.uk/what-we-do/environment/energy/london-community-energy-fund",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "failed",
+          "review": "not-reviewed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Monthly new-fund lead. Owner retrieval failed; current stream deadline and binding terms held."
+        },
+        {
+          "id": "source-34",
+          "url": "https://cultura.lages.sc.gov.br/",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "failed",
+          "review": "not-reviewed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Homepage retrieval failed; identity verified from municipal announcement instead."
+        },
+        {
+          "id": "source-35",
+          "url": "https://www.gov.br/mcom/pt-br/noticias/2026/novembro/governo-do-brasil-regulamenta-programa-que-transforma-computadores-descartados-em-equipamentos-novos-para-escolas-e-cursos-para-jovens",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Brazil ministry describes refurbished computers for public schools, libraries and community organizations, and training through refurbishment centres. Recipient application procedure, allocation and delivery availability still require verification."
+        },
+        {
+          "id": "source-36",
+          "url": "https://www.solanacenter.org/tool-lending-library",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "San Diego County residents can borrow gardening tools for home, school and community gardens. Published charge is $5 per tool per week, with a paid renewal option; this is not free equipment or a cash grant. Availability, card-on-file and incidental fee conditions apply."
+        },
+        {
+          "id": "source-37",
+          "url": "https://vercel.com/open-source-program",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Owner offers hosting credits and related support for maintained open-source projects, but currently says applications are closed. Next intake is unannounced. No cash award established."
+        },
+        {
+          "id": "source-38",
+          "url": "https://www.clojuriststogether.org/news/call-for-applications-2027-annual-funding/",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "application",
+            "award",
+            "name"
+          ],
+          "finding": "Verified supporting source for Annual Funding: 2027. Dated annual call with five awards and the December 7 deadline."
+        },
+        {
+          "id": "source-39",
+          "url": "https://www.clojuriststogether.org/open-source/",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "applicants",
+            "application",
+            "award",
+            "costs",
+            "focus",
+            "geography",
+            "instrument",
+            "name",
+            "unknowns"
+          ],
+          "finding": "Verified supporting source for Annual Funding: 2027. General application, worldwide payment and maintainer requirements; annual amounts distinguished from quarterly awards."
+        },
+        {
+          "id": "source-40",
+          "url": "https://forms.gle/6kbiJTms2c2J97J3A",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "applicants",
+            "application",
+            "award"
+          ],
+          "finding": "Verified supporting source for Annual Funding: 2027. Annual form read in Brave. No application submitted."
+        },
+        {
+          "id": "source-41",
+          "url": "https://www.clojuriststogether.org/faq/",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "name"
+          ],
+          "finding": "Verified supporting source for Annual Funding: 2027. FAQ identifies a US 501(c)(6) organization."
+        },
+        {
+          "id": "source-42",
+          "url": "https://www.clojuriststogether.org/",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Verified supporting source for Annual Funding: 2027. "
+        },
+        {
+          "id": "source-43",
+          "url": "https://www.waterboards.ca.gov/water_issues/programs/nps/319grants.html",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "application",
+            "award",
+            "focus",
+            "instrument",
+            "name"
+          ],
+          "finding": "Verified supporting source for Nonpoint Source Grant Program: 2027. Owner notice publishes December 18 closing date and project types."
+        },
+        {
+          "id": "source-44",
+          "url": "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "applicants",
+            "application",
+            "award",
+            "costs",
+            "focus",
+            "geography",
+            "instrument",
+            "name",
+            "unknowns"
+          ],
+          "finding": "Verified supporting source for Nonpoint Source Grant Program: 2027. Read minimum requirements, planning and implementation tables, costs, instructions and match provisions. Table visually checked; post-fire exemption distinguished from planning."
+        },
+        {
+          "id": "source-45",
+          "url": "https://faast.waterboards.ca.gov/",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "application"
+          ],
+          "finding": "Verified supporting source for Nonpoint Source Grant Program: 2027. Official application service and account requirement read."
+        },
+        {
+          "id": "source-46",
+          "url": "https://www.waterboards.ca.gov/",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Verified supporting source for Nonpoint Source Grant Program: 2027. "
+        },
+        {
+          "id": "source-47",
+          "url": "https://nyc3.digitaloceanspaces.com/apporte2-prod/editals/3266aece-d1f2-4dd9-a870-7cf1af951341/pdf/edital-006-tcc-90b500c8-1795550521825.pdf",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "applicants",
+            "application",
+            "award",
+            "costs",
+            "focus",
+            "geography",
+            "instrument",
+            "name",
+            "unknowns"
+          ],
+          "finding": "Verified supporting source for Fomento a Projetos Continuados de Pontos de Cultura: Edital 006/2026. Binding 006 call read: instrument, fixed award, certification, exclusions, application, goals, duration and concurrent-funding limits."
+        },
+        {
+          "id": "source-48",
+          "url": "https://nyc3.digitaloceanspaces.com/apporte2-prod/editals/3266aece-d1f2-4dd9-a870-7cf1af951341/downloads/anexo-04---plano-de-trabalho-78f7e339-1795550619580.docx",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "applicants",
+            "costs"
+          ],
+          "finding": "Verified supporting source for Fomento a Projetos Continuados de Pontos de Cultura: Edital 006/2026. Owner-linked work-plan annex read for allowed costs and percentage limits."
+        },
+        {
+          "id": "source-49",
+          "url": "https://app.apporteeditais.com.br/edital-publico/3266aece-d1f2-4dd9-a870-7cf1af951341",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "application",
+            "name"
+          ],
+          "finding": "Verified supporting source for Fomento a Projetos Continuados de Pontos de Cultura: Edital 006/2026. Brave displayed the open application and January 8 at 18:00; no application submitted."
+        },
+        {
+          "id": "source-50",
+          "url": "https://cultura.lages.sc.gov.br/noticia?id=400",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "award",
+            "geography",
+            "name"
+          ],
+          "finding": "Verified supporting source for Fomento a Projetos Continuados de Pontos de Cultura: Edital 006/2026. Municipal announcement identifies Lages scope and the two awards."
+        },
+        {
+          "id": "source-51",
+          "url": "https://cultura.lages.sc.gov.br/editais",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "unknowns"
+          ],
+          "finding": "Verified supporting source for Fomento a Projetos Continuados de Pontos de Cultura: Edital 006/2026. Directory labels conflict with the binding call numbers; conflict retained."
+        },
+        {
+          "id": "source-52",
+          "url": "https://nyc3.digitaloceanspaces.com/apporte2-prod/editals/c7e8988d-41c5-4221-a240-c8af05a60644/pdf/edital-005---premiaaao-cultura-09ad75ff-1795551168222.pdf",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "applicants"
+          ],
+          "finding": "Verified supporting source for Fomento a Projetos Continuados de Pontos de Cultura: Edital 006/2026. Section 1 excludes receiving the 005 prize after selection under the 006 TCC."
+        },
+        {
+          "id": "source-53",
+          "url": "https://nyc3.digitaloceanspaces.com/apporte2-prod/editals/c7e8988d-41c5-4221-a240-c8af05a60644/downloads/anexo-1---categorias-e-cotas-627b59b9-1795551182695.pdf",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "award",
+            "unknowns"
+          ],
+          "finding": "Downloaded and visually read annex: BRL 20,000 per prize, but both category rows say without CNPJ, conflicting with main call. Held."
+        },
+        {
+          "id": "source-54",
+          "url": "https://app.apporteeditais.com.br/edital-publico/c7e8988d-41c5-4221-a240-c8af05a60644",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "application"
+          ],
+          "finding": "Brave application page open; January 8 at 18:00. Binding category conflict blocks proposed addition."
+        },
+        {
+          "id": "source-55",
+          "url": "https://tramits.gencat.cat/es/tramits/tramits-temes/Subvencions-per-a-projectes-de-la-convocatoria-dInnovacio-digital-tecnologica-i-social.-INNOVA-Global-2026-2028.?category=72e7fb98-a82c-11e3-a972-000c29052e2c",
+          "attemptedOn": "2026-12-07",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "application",
+            "geography"
+          ],
+          "finding": "Owner overview read: Catalonia establishment requirement, November 23 to December 21. Binding resolutions not read; held."
+        }
+      ],
+      "searches": [
+        {
+          "cell": "open-source-public-goods/global",
+          "language": "en",
+          "type": "new-call",
+          "formOfCapital": "financial",
+          "query": "open source digital public goods grants call 2026 2027 worldwide maintainers",
+          "searchedOn": "2026-12-07",
+          "outcome": "English, Spanish and French financial and material searches completed. Clojurists annual fellowship proposed; existing NLnet streams deduplicated. Vercel credits closed; IEEE, Interledger and INNOVA held."
+        },
+        {
+          "cell": "open-source-public-goods/global",
+          "language": "en",
+          "type": "new-call",
+          "formOfCapital": "material",
+          "query": "open source projects free cloud credits donated hardware 2026 2027 apply",
+          "searchedOn": "2026-12-07",
+          "outcome": "English, Spanish and French financial and material searches completed. Clojurists annual fellowship proposed; existing NLnet streams deduplicated. Vercel credits closed; IEEE, Interledger and INNOVA held."
+        },
+        {
+          "cell": "open-source-public-goods/global",
+          "language": "en",
+          "type": "deadline-sweep",
+          "formOfCapital": "financial",
+          "query": "open source grants deadline December 2026 January 2027 worldwide",
+          "searchedOn": "2026-12-07",
+          "outcome": "English, Spanish and French financial and material searches completed. Clojurists annual fellowship proposed; existing NLnet streams deduplicated. Vercel credits closed; IEEE, Interledger and INNOVA held."
+        },
+        {
+          "cell": "open-source-public-goods/global",
+          "language": "es",
+          "type": "new-call",
+          "formOfCapital": "financial",
+          "query": "software libre bienes públicos digitales convocatoria subvención 2026 2027 internacional",
+          "searchedOn": "2026-12-07",
+          "outcome": "English, Spanish and French financial and material searches completed. Clojurists annual fellowship proposed; existing NLnet streams deduplicated. Vercel credits closed; IEEE, Interledger and INNOVA held."
+        },
+        {
+          "cell": "open-source-public-goods/global",
+          "language": "es",
+          "type": "new-call",
+          "formOfCapital": "material",
+          "query": "código abierto créditos nube gratuitos equipos donados proyectos 2026 2027",
+          "searchedOn": "2026-12-07",
+          "outcome": "English, Spanish and French financial and material searches completed. Clojurists annual fellowship proposed; existing NLnet streams deduplicated. Vercel credits closed; IEEE, Interledger and INNOVA held."
+        },
+        {
+          "cell": "open-source-public-goods/global",
+          "language": "es",
+          "type": "deadline-sweep",
+          "formOfCapital": "financial",
+          "query": "software libre convocatoria fecha límite diciembre 2026 enero 2027 subvención",
+          "searchedOn": "2026-12-07",
+          "outcome": "English, Spanish and French financial and material searches completed. Clojurists annual fellowship proposed; existing NLnet streams deduplicated. Vercel credits closed; IEEE, Interledger and INNOVA held."
+        },
+        {
+          "cell": "open-source-public-goods/global",
+          "language": "fr",
+          "type": "new-call",
+          "formOfCapital": "financial",
+          "query": "logiciel libre communs numériques appel à projets subvention 2026 2027 international",
+          "searchedOn": "2026-12-07",
+          "outcome": "English, Spanish and French financial and material searches completed. Clojurists annual fellowship proposed; existing NLnet streams deduplicated. Vercel credits closed; IEEE, Interledger and INNOVA held."
+        },
+        {
+          "cell": "open-source-public-goods/global",
+          "language": "fr",
+          "type": "new-call",
+          "formOfCapital": "material",
+          "query": "projets open source crédits cloud gratuits matériel dons 2026 2027",
+          "searchedOn": "2026-12-07",
+          "outcome": "English, Spanish and French financial and material searches completed. Clojurists annual fellowship proposed; existing NLnet streams deduplicated. Vercel credits closed; IEEE, Interledger and INNOVA held."
+        },
+        {
+          "cell": "open-source-public-goods/global",
+          "language": "fr",
+          "type": "deadline-sweep",
+          "formOfCapital": "financial",
+          "query": "logiciel libre appel à projets date limite décembre 2026 janvier 2027",
+          "searchedOn": "2026-12-07",
+          "outcome": "English, Spanish and French financial and material searches completed. Clojurists annual fellowship proposed; existing NLnet streams deduplicated. Vercel credits closed; IEEE, Interledger and INNOVA held."
+        },
+        {
+          "cell": "climate-restoration/US-CA",
+          "language": "en",
+          "type": "new-call",
+          "formOfCapital": "financial",
+          "query": "California restoration watershed biodiversity grants open call 2026 2027 site:ca.gov",
+          "searchedOn": "2026-12-07",
+          "outcome": "English and Spanish financial and material searches completed. NPS 2027 proposed. Urban Streams already represented; future DWR and federal CESU leads held. San Diego paid tool lending recorded separately."
+        },
+        {
+          "cell": "climate-restoration/US-CA",
+          "language": "en",
+          "type": "new-call",
+          "formOfCapital": "material",
+          "query": "California restoration community donated tools equipment grants seedlings 2026 2027",
+          "searchedOn": "2026-12-07",
+          "outcome": "English and Spanish financial and material searches completed. NPS 2027 proposed. Urban Streams already represented; future DWR and federal CESU leads held. San Diego paid tool lending recorded separately."
+        },
+        {
+          "cell": "climate-restoration/US-CA",
+          "language": "en",
+          "type": "deadline-sweep",
+          "formOfCapital": "financial",
+          "query": "California restoration grants deadline December 2026 January 2027",
+          "searchedOn": "2026-12-07",
+          "outcome": "English and Spanish financial and material searches completed. NPS 2027 proposed. Urban Streams already represented; future DWR and federal CESU leads held. San Diego paid tool lending recorded separately."
+        },
+        {
+          "cell": "climate-restoration/US-CA",
+          "language": "es",
+          "type": "new-call",
+          "formOfCapital": "financial",
+          "query": "California restauración cuencas biodiversidad subvenciones convocatoria 2026 2027",
+          "searchedOn": "2026-12-07",
+          "outcome": "English and Spanish financial and material searches completed. NPS 2027 proposed. Urban Streams already represented; future DWR and federal CESU leads held. San Diego paid tool lending recorded separately."
+        },
+        {
+          "cell": "climate-restoration/US-CA",
+          "language": "es",
+          "type": "new-call",
+          "formOfCapital": "material",
+          "query": "California restauración ambiental donación herramientas equipos materiales 2026 2027",
+          "searchedOn": "2026-12-07",
+          "outcome": "English and Spanish financial and material searches completed. NPS 2027 proposed. Urban Streams already represented; future DWR and federal CESU leads held. San Diego paid tool lending recorded separately."
+        },
+        {
+          "cell": "climate-restoration/US-CA",
+          "language": "es",
+          "type": "deadline-sweep",
+          "formOfCapital": "financial",
+          "query": "California restauración subvenciones plazo diciembre 2026 enero 2027",
+          "searchedOn": "2026-12-07",
+          "outcome": "English and Spanish financial and material searches completed. NPS 2027 proposed. Urban Streams already represented; future DWR and federal CESU leads held. San Diego paid tool lending recorded separately."
+        },
+        {
+          "cell": "culture-community-education/BR",
+          "language": "pt",
+          "type": "new-call",
+          "formOfCapital": "financial",
+          "query": "cultura comunitária educação popular edital apoio projetos 2026 2027 Brasil inscrições",
+          "searchedOn": "2026-12-07",
+          "outcome": "Portuguese financial and material searches completed, including municipal Lages and state São Paulo. Lages 006 TCC proposed; 005 prize held for conflicting category labels. National culture calls closed; refurbished computers recorded separately."
+        },
+        {
+          "cell": "culture-community-education/BR",
+          "language": "pt",
+          "type": "new-call",
+          "formOfCapital": "material",
+          "query": "cultura educação comunitária doação equipamentos computadores cessão espaço edital Brasil 2026 2027",
+          "searchedOn": "2026-12-07",
+          "outcome": "Portuguese financial and material searches completed, including municipal Lages and state São Paulo. Lages 006 TCC proposed; 005 prize held for conflicting category labels. National culture calls closed; refurbished computers recorded separately."
+        },
+        {
+          "cell": "culture-community-education/BR",
+          "language": "pt",
+          "type": "deadline-sweep",
+          "formOfCapital": "financial",
+          "query": "pontos cultura educação popular edital inscrições até dezembro 2026 janeiro 2027 Brasil",
+          "searchedOn": "2026-12-07",
+          "outcome": "Portuguese financial and material searches completed, including municipal Lages and state São Paulo. Lages 006 TCC proposed; 005 prize held for conflicting category labels. National culture calls closed; refurbished computers recorded separately."
+        },
+        {
+          "cell": "culture-community-education/BR",
+          "language": "pt",
+          "type": "site-scoped",
+          "formOfCapital": "financial",
+          "query": "site:lages.sc.gov.br cultura editais 005 006 2026 janeiro 2027",
+          "searchedOn": "2026-12-07",
+          "outcome": "Portuguese financial and material searches completed, including municipal Lages and state São Paulo. Lages 006 TCC proposed; 005 prize held for conflicting category labels. National culture calls closed; refurbished computers recorded separately."
+        },
+        {
+          "cell": "culture-community-education/BR",
+          "language": "pt",
+          "type": "site-scoped",
+          "formOfCapital": "financial",
+          "query": "site:cultura.sp.gov.br edital pontos cultura dezembro 2026 janeiro 2027",
+          "searchedOn": "2026-12-07",
+          "outcome": "Portuguese financial and material searches completed, including municipal Lages and state São Paulo. Lages 006 TCC proposed; 005 prize held for conflicting category labels. National culture calls closed; refurbished computers recorded separately."
+        },
+        {
+          "cell": "climate-restoration/US-CA",
+          "language": "en",
+          "type": "site-scoped",
+          "formOfCapital": "material",
+          "query": "California restoration free tool lending library habitat restoration community",
+          "searchedOn": "2026-12-07",
+          "outcome": "English and Spanish financial and material searches completed. NPS 2027 proposed. Urban Streams already represented; future DWR and federal CESU leads held. San Diego paid tool lending recorded separately."
+        },
+        {
+          "type": "new-fund",
+          "formOfCapital": "financial",
+          "query": "open source public goods announces fund call 2026 2027",
+          "searchedOn": "2026-12-07",
+          "outcome": "Monthly or site-scoped search; owner follow-ups and unresolved leads are recorded in this run."
+        },
+        {
+          "type": "new-fund",
+          "formOfCapital": "financial",
+          "query": "climate restoration announces launches fund 2026 2027",
+          "searchedOn": "2026-12-07",
+          "outcome": "Monthly or site-scoped search; owner follow-ups and unresolved leads are recorded in this run."
+        },
+        {
+          "type": "new-fund",
+          "formOfCapital": "financial",
+          "query": "community energy digital inclusion launches fund 2026 2027",
+          "searchedOn": "2026-12-07",
+          "outcome": "Monthly or site-scoped search; owner follow-ups and unresolved leads are recorded in this run."
+        },
+        {
+          "type": "new-fund",
+          "language": "pt",
+          "formOfCapital": "financial",
+          "query": "cultura comunitária educação popular lança fundo edital 2026 2027",
+          "searchedOn": "2026-12-07",
+          "outcome": "Monthly or site-scoped search; owner follow-ups and unresolved leads are recorded in this run."
+        },
+        {
+          "language": "en",
+          "type": "site-scoped",
+          "formOfCapital": "financial",
+          "query": "site:lagosstate.gov.ng technology grant innovation fund 2026 2027",
+          "outcome": "Official ministry page returned a loading shell. LASRIC remains a source lead, not a verified grant.",
+          "searchedOn": "2026-12-07"
+        },
+        {
+          "language": "en",
+          "type": "site-scoped",
+          "formOfCapital": "financial",
+          "query": "South Africa provincial restoration environment community funding 2026 2027 site:gov.za",
+          "outcome": "Western Cape budget names restoration allocations, not a public grant application. Provincial and municipal coverage remains bounded.",
+          "searchedOn": "2026-12-07"
+        }
+      ],
+      "sourceCounts": {
+        "attempted": 55,
+        "failed": 8,
+        "wholeRecordVerifications": 3
+      },
+      "countDefinition": "Explicit source checks listed here; repeated tools are consolidated where practical. Search-only deferred leads and crawler attempts are separate. Retrieved does not imply complete terms review.",
+      "priorCoverage": {
+        "historyPending": 0,
+        "monthlyNewFundSearches": "Four themes searched; out-of-cell leads held without widening the catalog scope."
+      },
+      "crawler": {
+        "command": "python3 scripts/collect-sources.py --batch 0 --ids recOExYwWRXF9whgo --pages 3 --force",
+        "runtime": "Mac Python 3",
+        "result": "One seed completed and three pages retrieved. Collection alone did not advance record verification.",
+        "attempts": [
+          {
+            "url": "https://www.isocfoundation.org/grant-programme/community-centered-connectivity/",
+            "checkedOn": "2026-12-07",
+            "status": 200,
+            "finalUrl": "https://www.isocfoundation.org/grant-programme/community-centered-connectivity/",
+            "contentType": "text/html",
+            "outcome": "retrieved",
+            "sha256": "f327dbe5b123143a99ba6b97576be0cbd68787cba9262f5348ac4d2906bf9456",
+            "characters": 12899,
+            "elapsedSeconds": 0.34
+          },
+          {
+            "url": "https://www.isocfoundation.org/faq/information-for-prospective-grantees/",
+            "checkedOn": "2026-12-07",
+            "status": 200,
+            "finalUrl": "https://www.isocfoundation.org/faq/information-for-prospective-grantees/",
+            "contentType": "text/html",
+            "outcome": "retrieved",
+            "sha256": "9581ba1380e3d777bf8d57c4d9a8dd729da03b3afb23696bfbdffcce6ed66ffa",
+            "characters": 19193,
+            "elapsedSeconds": 0.92
+          },
+          {
+            "url": "https://www.isocfoundation.org/faq/information-for-current-grantees/",
+            "checkedOn": "2026-12-07",
+            "status": 200,
+            "finalUrl": "https://www.isocfoundation.org/faq/information-for-current-grantees/",
+            "contentType": "text/html",
+            "outcome": "retrieved",
+            "sha256": "f5bce89458c11da20c1ace9c878df9aec5caa7f951595af7797225ae2bba1904",
+            "characters": 6003,
+            "elapsedSeconds": 1.02
+          }
+        ]
+      },
+      "appliedAdditions": [
+        {
+          "fundId": "local-clojurists-together",
+          "programId": "clojurists-together-annual-2027"
+        },
+        {
+          "fundId": "local-california-state-water-board",
+          "programId": "california-nps-2027"
+        },
+        {
+          "fundId": "local-fundacao-cultural-lages",
+          "programId": "lages-cultura-viva-tcc-006-2026"
+        }
+      ],
+      "appliedRevisions": [],
+      "nonCashResources": [
+        "discovery-2026-12-07-computadores-inclusao",
+        "discovery-2026-12-07-solana-tool-library",
+        "discovery-2026-12-07-vercel-open-source"
+      ],
+      "deferredLeads": [
+        {
+          "name": "Lages Premiação: Edital 005/2026",
+          "discoveryUrl": "https://app.apporteeditais.com.br/edital-publico/c7e8988d-41c5-4221-a240-c8af05a60644",
+          "status": "held",
+          "reason": "BRL 20,000 prizes, January 8 at 18:00. Need official correction or clarification: main call allocates four with CNPJ and three without; annex labels both rows without CNPJ. No timezone tied explicitly to cutoff."
+        },
+        {
+          "name": "USGS Californian CESU G27AS00057",
+          "discoveryUrl": "https://simpler.grants.gov/opportunity/d73aadd1-0820-44ff-859a-bdd517d1e9ba",
+          "status": "held",
+          "reason": "December 7 at 11:59 p.m. ET. Participating CESU partner restriction. Read binding NOFO and confirm cooperative-agreement classification before adding."
+        },
+        {
+          "name": "International Climate Protection Fellowship",
+          "discoveryUrl": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/international-climate-protection-fellowship",
+          "status": "held",
+          "reason": "Application cap replaces aggregator deadline. Need binding programme PDF, eligible countries and host requirements review."
+        },
+        {
+          "name": "IEEE GenAI for Good: Cities Edition",
+          "discoveryUrl": "https://ieeeht.org/wp-content/uploads/2026/11/FAQ-_-GenAI-for-Good-Challenge_-Cities-Edition.pdf",
+          "status": "held",
+          "reason": "December 13 at 23:59 EST in FAQ; confirm Official Rules, agreement and award stages before adding."
+        },
+        {
+          "name": "Interledger Digital Financial Services 2027",
+          "discoveryUrl": "https://interledger.org/grant/digital-financial-services/",
+          "status": "held",
+          "reason": "Owner route retrieval failed; reported December 11 deadline not verified. Existing Interledger identity must be reused."
+        },
+        {
+          "name": "INNOVA Global 2026–2028",
+          "discoveryUrl": "https://tramits.gencat.cat/es/tramits/tramits-temes/Subvencions-per-a-projectes-de-la-convocatoria-dInnovacio-digital-tecnologica-i-social.-INNOVA-Global-2026-2028.?category=72e7fb98-a82c-11e3-a972-000c29052e2c",
+          "status": "held",
+          "reason": "Official overview read: Catalonia establishment rule despite global title. Binding resolutions, award and fiscal terms remain unreviewed."
+        },
+        {
+          "name": "Sustainable Groundwater Management 2027",
+          "discoveryUrl": "https://www.grants.ca.gov/grants/sustainable-groundwater-management-grant-program/",
+          "status": "held",
+          "reason": "Forecast pool is not a per-project award. Owner terms and opening schedule not retrieved."
+        },
+        {
+          "name": "Watershed Resilience Program",
+          "discoveryUrl": "https://water.ca.gov/Work-With-Us/Grants-And-Loans/Watershed-Resilience-Program",
+          "status": "held",
+          "reason": "Search-only draft-guideline lead; final 2027 terms unverified."
+        },
+        {
+          "name": "California beach restoration",
+          "discoveryUrl": "https://dbw.parks.ca.gov/?page_id=30753",
+          "status": "held",
+          "reason": "Search-only December 15 letter-of-interest lead; owner terms, timezone and full route still need review."
+        },
+        {
+          "name": "California Green Grants",
+          "discoveryUrl": "https://es.greenbusinessca.org/greengrant/",
+          "status": "held",
+          "reason": "Spanish search lead; complete owner terms and exact currency, route and deadline not verified."
+        },
+        {
+          "name": "London Community Energy Fund",
+          "discoveryUrl": "https://www.london.gov.uk/what-we-do/environment/energy/london-community-energy-fund",
+          "status": "held",
+          "reason": "Monthly search lead outside three priority cells. Retrieval failed; follow stream-specific binding terms."
+        },
+        {
+          "name": "LASRIC",
+          "discoveryUrl": "https://lagosstate.gov.ng/mist",
+          "status": "held",
+          "reason": "Nigerian state-channel first pass found ministry listing, but rendered terms not available. No public intake verified."
+        },
+        {
+          "name": "www.grants.ca.gov",
+          "discoveryUrl": "https://www.grants.ca.gov/grants/special-education-parent-action-network-sepan-grant/",
+          "status": "held",
+          "reason": "Education listing has February 1 deadline; binding terms not reviewed."
+        },
+        {
+          "name": "water.ca.gov",
+          "discoveryUrl": "https://water.ca.gov/Work-With-Us/Grants-And-Loans/Sustainable-Groundwater",
+          "status": "held",
+          "reason": "Owner retrieval failed."
+        },
+        {
+          "name": "fellowship.acumenacademy.org",
+          "discoveryUrl": "https://fellowship.acumenacademy.org/green-rise-east-africa-fellowship",
+          "status": "held",
+          "reason": "Owner retrieved; complete award and eligibility terms not reviewed."
+        },
+        {
+          "name": "halcyonaccelerator.org",
+          "discoveryUrl": "https://halcyonaccelerator.org/climate-innovation-in-mexico-programa-de-innovacion-climatica-en-mexico-2027/",
+          "status": "held",
+          "reason": "Owner retrieval failed."
+        },
+        {
+          "name": "www.climate.columbia.edu",
+          "discoveryUrl": "https://www.climate.columbia.edu/stanley-park-climate-finance-scholarships",
+          "status": "held",
+          "reason": "Owner retrieved; complete scholarship conditions not reviewed."
+        },
+        {
+          "name": "www.cambridge-africa.cam.ac.uk",
+          "discoveryUrl": "https://www.cambridge-africa.cam.ac.uk/initiatives/2026-call-for-applications/",
+          "status": "held",
+          "reason": "Owner retrieved; complete round terms not reviewed."
+        },
+        {
+          "name": "freeelectrons.org",
+          "discoveryUrl": "https://freeelectrons.org/2027-program/",
+          "status": "held",
+          "reason": "Owner retrieved; complete award and participation terms not reviewed."
+        },
+        {
+          "name": "earthjournalism.net",
+          "discoveryUrl": "https://earthjournalism.net/opportunities/methane-reporting-workshop-in-jakarta-indonesia",
+          "status": "held",
+          "reason": "Owner retrieval failed."
+        },
+        {
+          "name": "www.icpac.net",
+          "discoveryUrl": "https://www.icpac.net/events/youth4climate-services-innovation-hackathon/",
+          "status": "held",
+          "reason": "Owner retrieved; complete rules not reviewed."
+        },
+        {
+          "name": "cultura.lages.sc.gov.br",
+          "discoveryUrl": "https://cultura.lages.sc.gov.br/",
+          "status": "held",
+          "reason": "Homepage retrieval failed; identity verified from municipal announcement instead."
+        }
+      ],
+      "coverageLimitations": [
+        "All three selected cells covered once in every required language, for financial and material support. Search is not exhaustive.",
+        "CA sweep covered four recent portal listings; federal results first 25 of 1,348; Terra Viva first energy/climate page with ten owner attempts. Complete binding terms were not read for every owner.",
+        "São Paulo portal and several owner pages failed. Lages prize category contradiction remains unresolved. Search snippets and loading shells are not verification.",
+        "First of two bounded extra sweeps for Nigerian state/municipal, Brazilian state/municipal and South African provincial channels completed; municipal Nigeria and wider provincial coverage remain gaps. One further regular sweep is due.",
+        "No country pilot started. Ghana waits until a later Monday after the December 7 report and both production proofs are complete.",
+        "FUNBIO December 4 cutoff preserved; directory conflict logged as partial check without advancing whole-record verification."
+      ],
+      "rollout": {
+        "december7Cells": "search-complete",
+        "extraLocalChannelSweepsCompleted": 1,
+        "nextPilot": "GH",
+        "pilotStatus": "not-started",
+        "publicationReview": "Report prepared separately before authorized release; release evidence and delivery tracked in automation memory."
+      },
+      "result": "Three new programs under three new funders proposed. One contradictory Brazilian prize held. Three non-cash resources recorded separately.",
+      "publication": "Scoped draft PR into develop; one-time release authorized only after publication report and exact-head checks.",
+      "validation": {
+        "catalog": "Import and build passed; 173 catalog tests passed. Exact-head CI will be recorded in the PR and automation memory.",
+        "preservation": "All 701 existing full funder records unchanged; 593 upstream identities and all revision/source history retained.",
+        "browser": "Local Brave: Lages detail and 704-record count checked at 360 and 1280 px; keyboard focus visible and no horizontal overflow.",
+        "ranking": "Updated snapshot matches the first five on all paths for 20 initiatives. One owner-review pair appended with grade null and draft status; no human labels inferred.",
+        "guidanceLimit": "Modern Web Guidance local tooling unavailable: dev-surface runner could not resolve its host module inside the configured runtime. Repository standards used; no package refresh.",
+        "fullCi": "bun install --frozen-lockfile, bun run ci and @weave/app typecheck passed on the prepared worktree. Remote checks must still pass on the published head."
+      }
     }
   ]
 }

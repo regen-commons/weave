@@ -2722,6 +2722,136 @@
       "sourceUrl": "https://www.releartsfoundation.org/r2-residency-program",
       "checkedOn": "2026-12-03",
       "kind": "prerequisite"
+    },
+    {
+      "fundId": "local-clojurists-together",
+      "programId": "clojurists-together-annual-2027",
+      "id": "clojurists-together-annual-2027-requirement-1",
+      "category": "other",
+      "requirement": "Have commit access or recognition as a project maintainer; use a recognized open-source license and benefit the Clojure or ClojureScript community.",
+      "sourceUrl": "https://www.clojuriststogether.org/open-source/",
+      "checkedOn": "2026-12-07",
+      "kind": "prerequisite"
+    },
+    {
+      "fundId": "local-clojurists-together",
+      "programId": "clojurists-together-annual-2027",
+      "id": "clojurists-together-annual-2027-requirement-2",
+      "category": "other",
+      "requirement": "Explain the planned work and other funding. Do not charge two funders for the same work.",
+      "sourceUrl": "https://www.clojuriststogether.org/open-source/",
+      "checkedOn": "2026-12-07",
+      "kind": "prerequisite"
+    },
+    {
+      "fundId": "local-clojurists-together",
+      "programId": "clojurists-together-annual-2027",
+      "id": "clojurists-together-annual-2027-requirement-3",
+      "category": "other",
+      "requirement": "Past recipients must reapply. Annual recipients report every two months.",
+      "sourceUrl": "https://www.clojuriststogether.org/open-source/",
+      "checkedOn": "2026-12-07",
+      "kind": "prerequisite"
+    },
+    {
+      "fundId": "local-california-state-water-board",
+      "programId": "california-nps-2027",
+      "id": "california-nps-2027-requirement-1",
+      "category": "other",
+      "requirement": "Consult the Regional Water Board grant coordinator on the proposal, scope and budget before applying.",
+      "sourceUrl": "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf",
+      "checkedOn": "2026-12-07",
+      "kind": "prerequisite"
+    },
+    {
+      "fundId": "local-california-state-water-board",
+      "programId": "california-nps-2027",
+      "id": "california-nps-2027-requirement-2",
+      "category": "other",
+      "requirement": "Address a program preference and the applicable watershed-plan requirements. Implementation normally follows a nine-element watershed plan; permitted alternatives require approval.",
+      "sourceUrl": "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf",
+      "checkedOn": "2026-12-07",
+      "kind": "prerequisite"
+    },
+    {
+      "fundId": "local-california-state-water-board",
+      "programId": "california-nps-2027",
+      "id": "california-nps-2027-requirement-3",
+      "category": "other",
+      "requirement": "Generally secure a 25% match of total project cost by agreement execution. Eligible septic work requires 75%; post-fire proposals and approved disadvantaged-community waivers have exceptions.",
+      "sourceUrl": "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf",
+      "checkedOn": "2026-12-07",
+      "kind": "prerequisite"
+    },
+    {
+      "fundId": "local-california-state-water-board",
+      "programId": "california-nps-2027",
+      "id": "california-nps-2027-requirement-4",
+      "category": "other",
+      "requirement": "Tribes must provide a limited sovereign-immunity waiver. Projects must meet the applicable environmental, site-access and grant-agreement requirements.",
+      "sourceUrl": "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf",
+      "checkedOn": "2026-12-07",
+      "kind": "prerequisite"
+    },
+    {
+      "fundId": "local-california-state-water-board",
+      "programId": "california-nps-2027",
+      "id": "california-nps-2027-requirement-5",
+      "category": "other",
+      "requirement": "Start between March and June 2028. Complete planning by February 2030 or implementation by August 2031.",
+      "sourceUrl": "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf",
+      "checkedOn": "2026-12-07",
+      "kind": "prerequisite"
+    },
+    {
+      "fundId": "local-fundacao-cultural-lages",
+      "programId": "lages-cultura-viva-tcc-006-2026",
+      "id": "lages-cultura-viva-tcc-006-2026-requirement-1",
+      "category": "other",
+      "requirement": "At least three years of CNPJ registration and cultural activity, relevant prior experience and operational capacity.",
+      "sourceUrl": "https://nyc3.digitaloceanspaces.com/apporte2-prod/editals/3266aece-d1f2-4dd9-a870-7cf1af951341/pdf/edital-006-tcc-90b500c8-1795550521825.pdf",
+      "checkedOn": "2026-12-07",
+      "kind": "prerequisite"
+    },
+    {
+      "fundId": "local-fundacao-cultural-lages",
+      "programId": "lages-cultura-viva-tcc-006-2026",
+      "id": "lages-cultura-viva-tcc-006-2026-requirement-2",
+      "category": "other",
+      "requirement": "Present Cultura Viva certification by the habilitation deadline. Informal groups and individuals cannot apply to this call.",
+      "sourceUrl": "https://nyc3.digitaloceanspaces.com/apporte2-prod/editals/3266aece-d1f2-4dd9-a870-7cf1af951341/pdf/edital-006-tcc-90b500c8-1795550521825.pdf",
+      "checkedOn": "2026-12-07",
+      "kind": "prerequisite"
+    },
+    {
+      "fundId": "local-fundacao-cultural-lages",
+      "programId": "lages-cultura-viva-tcc-006-2026",
+      "id": "lages-cultura-viva-tcc-006-2026-requirement-3",
+      "category": "other",
+      "requirement": "Include continuing free cultural education, artistic or cultural presentation, and documentation and outreach goals, plus accessibility measures.",
+      "sourceUrl": "https://nyc3.digitaloceanspaces.com/apporte2-prod/editals/3266aece-d1f2-4dd9-a870-7cf1af951341/pdf/edital-006-tcc-90b500c8-1795550521825.pdf",
+      "checkedOn": "2026-12-07",
+      "kind": "prerequisite"
+    },
+    {
+      "fundId": "local-fundacao-cultural-lages",
+      "programId": "lages-cultura-viva-tcc-006-2026",
+      "id": "lages-cultura-viva-tcc-006-2026-requirement-4",
+      "category": "other",
+      "requirement": "Submit a work plan and budget for the fixed award. Observe concurrent TCC restrictions and disclose other Cultura Viva funding.",
+      "sourceUrl": "https://nyc3.digitaloceanspaces.com/apporte2-prod/editals/3266aece-d1f2-4dd9-a870-7cf1af951341/pdf/edital-006-tcc-90b500c8-1795550521825.pdf",
+      "checkedOn": "2026-12-07",
+      "kind": "prerequisite"
+    },
+    {
+      "fundId": "local-fundacao-cultural-lages",
+      "programId": "lages-cultura-viva-tcc-006-2026",
+      "id": "lages-cultura-viva-tcc-006-2026-requirement-5",
+      "category": "other",
+      "requirement": "Apply through the entity or its authorized legal representative. Winning this TCC excludes receiving the municipality’s separate Edital 005 prize.",
+      "sourceUrl": "https://nyc3.digitaloceanspaces.com/apporte2-prod/editals/3266aece-d1f2-4dd9-a870-7cf1af951341/pdf/edital-006-tcc-90b500c8-1795550521825.pdf",
+      "checkedOn": "2026-12-07",
+      "kind": "prerequisite"
     }
   ]
 }
