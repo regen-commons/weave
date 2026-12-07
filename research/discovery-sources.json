@@ -48,9 +48,9 @@
       "cadenceDays": 7,
       "status": "active",
       "lastUsed": {
-        "on": "2026-11-30",
-        "runId": "monday-discovery-2026-11-30",
-        "result": "Classic route failed; Simpler search populated 25 of 1,372 open/forecast listings. Two environment opportunities followed. Pagination and binding agency notices incomplete."
+        "on": "2026-12-07",
+        "runId": "monday-discovery-2026-12-07",
+        "result": "Classic page was a loading shell. Brave loaded Simpler open/forecast results: 1,348 total, first 25 read. California CESU detail reviewed; binding notice remains held."
       }
     },
     {
@@ -88,9 +88,9 @@
       "cadenceDays": 7,
       "status": "active",
       "lastUsed": {
-        "on": "2026-11-30",
-        "runId": "monday-discovery-2026-11-30",
-        "result": "Four recent listings reviewed: Duck Stamp and school meal equipment followed; restorative justice and medical loan repayment outside planned themes. Whole portal not enumerated."
+        "on": "2026-12-07",
+        "runId": "monday-discovery-2026-12-07",
+        "result": "Read four recent listings; SGM forecast held for binding terms. NPS discovered in cell search and fully reviewed."
       }
     },
     {
@@ -362,9 +362,9 @@
       "cadenceDays": 7,
       "status": "active",
       "lastUsed": {
-        "on": "2026-11-30",
-        "runId": "monday-discovery-2026-11-30",
-        "result": "Two open calls listed. Both exact programs already represented; current dates unchanged at their call pages."
+        "on": "2026-12-07",
+        "runId": "monday-discovery-2026-12-07",
+        "result": "Directory says December 8 while Articulação owner page says closed with December 4 at 23:45 Brasília cutoff. Existing record already retains December 4; no extension inferred."
       }
     },
     {
@@ -1085,9 +1085,9 @@
       "cadenceDays": 7,
       "status": "active",
       "lastUsed": {
-        "on": "2026-11-30",
-        "runId": "monday-discovery-2026-11-30",
-        "result": "First page read; all ten listed leads followed to owners. No aggregator terms imported."
+        "on": "2026-12-07",
+        "runId": "monday-discovery-2026-12-07",
+        "result": "Read first energy/climate page and attempted all ten owner links. Some owners inaccessible or terms incomplete. Humboldt owner opens December 7 with an application cap, contrary to aggregator December 6 date."
       }
     },
     {
@@ -1634,6 +1634,120 @@
         "on": "2026-12-03",
         "runId": "targeted-discovery-2026-12-03",
         "result": "Read the prior GEF Small Grants Programme call as evidence of the publishing channel. No new Nigeria GEF deadline verified."
+      }
+    },
+    {
+      "id": "clojurists-together-calls",
+      "name": "Clojurists Together funding calls",
+      "url": "https://www.clojuriststogether.org/news/",
+      "kind": "funder-directory",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "open-source-public-goods"
+        ],
+        "places": [
+          "global"
+        ],
+        "formsOfCapital": [
+          "financial",
+          "material"
+        ],
+        "languages": [
+          "en"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public information. Application accounts and requirements are set by the owner."
+      },
+      "query": "Read dated annual and quarterly funding calls, general maintainer terms and the linked application. Keep annual and quarterly awards distinct.",
+      "reliability": {
+        "level": "official",
+        "note": "Owner directory; binding round terms outrank summaries."
+      },
+      "cadenceDays": 14,
+      "status": "active",
+      "lastUsed": {
+        "on": "2026-12-07",
+        "runId": "monday-discovery-2026-12-07",
+        "result": "Official terms and application route reviewed; program proposed with explicit unknowns."
+      }
+    },
+    {
+      "id": "california-water-board-nps",
+      "name": "California State Water Board NPS grants",
+      "url": "https://www.waterboards.ca.gov/water_issues/programs/nps/319grants.html",
+      "kind": "funder-directory",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "climate-restoration"
+        ],
+        "places": [
+          "US-CA"
+        ],
+        "formsOfCapital": [
+          "financial",
+          "material"
+        ],
+        "languages": [
+          "en"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public information. Application accounts and requirements are set by the owner."
+      },
+      "query": "Read the solicitation, annual guidelines and FAAST. Check the exact deadline, regional preferences and separate planning, implementation and post-fire rules.",
+      "reliability": {
+        "level": "official",
+        "note": "Owner directory; binding round terms outrank summaries."
+      },
+      "cadenceDays": 14,
+      "status": "active",
+      "lastUsed": {
+        "on": "2026-12-07",
+        "runId": "monday-discovery-2026-12-07",
+        "result": "Official terms and application route reviewed; program proposed with explicit unknowns."
+      }
+    },
+    {
+      "id": "lages-cultural-calls",
+      "name": "Fundação Cultural de Lages calls",
+      "url": "https://cultura.lages.sc.gov.br/editais",
+      "kind": "funder-directory",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "culture-community-education"
+        ],
+        "places": [
+          "BR"
+        ],
+        "formsOfCapital": [
+          "financial",
+          "material"
+        ],
+        "languages": [
+          "pt"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public information. Application accounts and requirements are set by the owner."
+      },
+      "query": "Read municipal announcements and follow Apporte to binding PDFs and annexes. The directory currently reverses 005/006 labels; use binding call identity and retain conflicts.",
+      "reliability": {
+        "level": "official",
+        "note": "Owner directory; binding round terms outrank summaries."
+      },
+      "cadenceDays": 14,
+      "status": "active",
+      "lastUsed": {
+        "on": "2026-12-07",
+        "runId": "monday-discovery-2026-12-07",
+        "result": "Official terms and application route reviewed; program proposed with explicit unknowns."
       }
     }
   ]

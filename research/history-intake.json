@@ -2423,6 +2423,63 @@
       "unresolved": [
         "Introductions and investment readiness do not establish a cash award."
       ]
+    },
+    {
+      "id": "discovery-2026-12-07-computadores-inclusao",
+      "runId": "monday-discovery-2026-12-07",
+      "name": "Computadores para Inclusão",
+      "discoveryUrl": "https://www.gov.br/mcom/pt-br/noticias/2026/novembro/governo-do-brasil-regulamenta-programa-que-transforma-computadores-descartados-em-equipamentos-novos-para-escolas-e-cursos-para-jovens",
+      "status": "non-cash-program",
+      "initialUnresolved": "Determine whether support includes cash.",
+      "attemptedOn": "2026-12-07",
+      "officialSources": [
+        "https://www.gov.br/mcom/pt-br/noticias/2026/novembro/governo-do-brasil-regulamenta-programa-que-transforma-computadores-descartados-em-equipamentos-novos-para-escolas-e-cursos-para-jovens"
+      ],
+      "programs": [],
+      "findings": [
+        "Brazil ministry describes refurbished computers for public schools, libraries and community organizations, and training through refurbishment centres."
+      ],
+      "unresolved": [
+        "Recipient application procedure, allocation and delivery availability still require verification."
+      ]
+    },
+    {
+      "id": "discovery-2026-12-07-solana-tool-library",
+      "runId": "monday-discovery-2026-12-07",
+      "name": "Solana Center Tool Lending Library",
+      "discoveryUrl": "https://www.solanacenter.org/tool-lending-library",
+      "status": "non-cash-program",
+      "initialUnresolved": "Determine whether support includes cash.",
+      "attemptedOn": "2026-12-07",
+      "officialSources": [
+        "https://www.solanacenter.org/tool-lending-library"
+      ],
+      "programs": [],
+      "findings": [
+        "San Diego County residents can borrow gardening tools for home, school and community gardens. Published charge is $5 per tool per week, with a paid renewal option; this is not free equipment or a cash grant."
+      ],
+      "unresolved": [
+        "Availability, card-on-file and incidental fee conditions apply."
+      ]
+    },
+    {
+      "id": "discovery-2026-12-07-vercel-open-source",
+      "runId": "monday-discovery-2026-12-07",
+      "name": "Vercel Open Source Program",
+      "discoveryUrl": "https://vercel.com/open-source-program",
+      "status": "non-cash-program",
+      "initialUnresolved": "Determine whether support includes cash.",
+      "attemptedOn": "2026-12-07",
+      "officialSources": [
+        "https://vercel.com/open-source-program"
+      ],
+      "programs": [],
+      "findings": [
+        "Owner offers hosting credits and related support for maintained open-source projects, but currently says applications are closed."
+      ],
+      "unresolved": [
+        "Next intake is unannounced. No cash award established."
+      ]
     }
   ],
   "verificationSummary": {

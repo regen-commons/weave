@@ -1,22 +1,22 @@
 {
   "version": 1,
-  "checkedOn": "2026-12-03",
-  "recordCount": 701,
+  "checkedOn": "2026-12-07",
+  "recordCount": 704,
   "baselineCount": 593,
   "researchCounts": {
     "not_a_funder": 18,
-    "program_reviewed": 660,
+    "program_reviewed": 663,
     "source_reviewed": 14,
     "unresolved": 9
   },
   "fieldCoverage": {
-    "focus": 689,
-    "eligibility": 602,
-    "numericAward": 188,
-    "currentNumericAward": 73,
-    "datedDeadline": 196,
-    "upcomingDatedDeadline": 19,
-    "applicationRoute": 557
+    "focus": 692,
+    "eligibility": 605,
+    "numericAward": 190,
+    "currentNumericAward": 75,
+    "datedDeadline": 199,
+    "upcomingDatedDeadline": 18,
+    "applicationRoute": 560
   },
   "sourceWarningCount": 5,
   "records": [
@@ -10921,7 +10921,32 @@
         "https://www.isocfoundation.org/grant-programme/research-grant-programme/",
         "https://www.isocfoundation.org/grant-programme/community-centered-connectivity/"
       ],
-      "retrievals": []
+      "retrievals": [
+        {
+          "url": "https://www.isocfoundation.org/grant-programme/community-centered-connectivity/",
+          "finalUrl": "https://www.isocfoundation.org/grant-programme/community-centered-connectivity/",
+          "checkedOn": "2026-12-07",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "f327dbe5b123143a99ba6b97576be0cbd68787cba9262f5348ac4d2906bf9456"
+        },
+        {
+          "url": "https://www.isocfoundation.org/faq/information-for-prospective-grantees/",
+          "finalUrl": "https://www.isocfoundation.org/faq/information-for-prospective-grantees/",
+          "checkedOn": "2026-12-07",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "9581ba1380e3d777bf8d57c4d9a8dd729da03b3afb23696bfbdffcce6ed66ffa"
+        },
+        {
+          "url": "https://www.isocfoundation.org/faq/information-for-current-grantees/",
+          "finalUrl": "https://www.isocfoundation.org/faq/information-for-current-grantees/",
+          "checkedOn": "2026-12-07",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "f5bce89458c11da20c1ace9c878df9aec5caa7f951595af7797225ae2bba1904"
+        }
+      ]
     },
     {
       "sourceRecordId": "recQwDLcdM4kJUZDp",
@@ -21338,7 +21363,7 @@
         "numericAward": true,
         "currentNumericAward": true,
         "datedDeadline": true,
-        "upcomingDatedDeadline": true,
+        "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
@@ -23541,7 +23566,7 @@
         "numericAward": true,
         "currentNumericAward": true,
         "datedDeadline": true,
-        "upcomingDatedDeadline": true,
+        "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
@@ -23589,7 +23614,7 @@
         "numericAward": true,
         "currentNumericAward": true,
         "datedDeadline": true,
-        "upcomingDatedDeadline": true,
+        "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
@@ -23612,7 +23637,7 @@
         "numericAward": true,
         "currentNumericAward": true,
         "datedDeadline": true,
-        "upcomingDatedDeadline": true,
+        "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
@@ -23644,10 +23669,85 @@
         "https://www.releartsfoundation.org/"
       ],
       "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-clojurists-together",
+      "name": "Clojurists Together",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-07",
+      "sourceCount": 5,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": true,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": true,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.clojuriststogether.org/news/call-for-applications-2027-annual-funding/",
+        "https://www.clojuriststogether.org/open-source/",
+        "https://forms.gle/6kbiJTms2c2J97J3A",
+        "https://www.clojuriststogether.org/faq/",
+        "https://www.clojuriststogether.org/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-california-state-water-board",
+      "name": "California State Water Resources Control Board",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-07",
+      "sourceCount": 4,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": false,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": true,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.waterboards.ca.gov/water_issues/programs/nps/319grants.html",
+        "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf",
+        "https://faast.waterboards.ca.gov/",
+        "https://www.waterboards.ca.gov/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-fundacao-cultural-lages",
+      "name": "Fundação Cultural de Lages",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-07",
+      "sourceCount": 6,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": true,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": true,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://nyc3.digitaloceanspaces.com/apporte2-prod/editals/3266aece-d1f2-4dd9-a870-7cf1af951341/pdf/edital-006-tcc-90b500c8-1795550521825.pdf",
+        "https://nyc3.digitaloceanspaces.com/apporte2-prod/editals/3266aece-d1f2-4dd9-a870-7cf1af951341/downloads/anexo-04---plano-de-trabalho-78f7e339-1795550619580.docx",
+        "https://app.apporteeditais.com.br/edital-publico/3266aece-d1f2-4dd9-a870-7cf1af951341",
+        "https://cultura.lages.sc.gov.br/noticia?id=400",
+        "https://cultura.lages.sc.gov.br/editais",
+        "https://nyc3.digitaloceanspaces.com/apporte2-prod/editals/c7e8988d-41c5-4221-a240-c8af05a60644/pdf/edital-005---premiaaao-cultura-09ad75ff-1795551168222.pdf"
+      ],
+      "retrievals": []
     }
   ],
   "notes": "All original and supplemental records have a research disposition. Source overviews, program terms and failed/unresolved checks are distinct. Unknown terms remain unknown. Retrieval entries describe collection, not a claim that terms were verified. Original30 pilot reviews were retained from October14; expanded research was checked October15.",
-  "compiledAt": "2026-12-04T02:45:00+00:00",
+  "compiledAt": "2026-12-07T17:23:45.011205+00:00",
   "fieldDefinitions": {
     "currentNumericAward": "A numeric amount in published program terms, even if that intake is closed; not a promise of current availability.",
     "datedDeadline": "At least one source closing date, including historical or closed calls.",
