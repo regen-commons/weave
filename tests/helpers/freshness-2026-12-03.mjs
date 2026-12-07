@@ -3,6 +3,9 @@ import fs from 'node:fs';
 import {loadRevisions} from '../../scripts/revision-history.mjs';
 
 const root=new URL('../../',import.meta.url);
+const december7Discovery=JSON.parse(fs.readFileSync(
+  new URL('research/maintenance-history/discovery-2026-12-07/preservation.json',root)
+));
 export const freshnessRevisions=loadRevisions(root).filter(r=>r.id.startsWith('2026-12-03-freshness-'));
 export const latestDiscoveryArchive=JSON.parse(fs.readFileSync(new URL('research/maintenance-history/discovery-2026-11-30/preservation.json',root)));
 const {fundId,addition}=latestDiscoveryArchive;
@@ -12,6 +15,8 @@ export const targetedDiscoveryArchive=JSON.parse(fs.readFileSync(
 
 function catalogBeforeTargetedDiscovery(data) {
   const restored=structuredClone(data);
+  assert.deepEqual(restored.funds.splice(-december7Discovery.newFundIds.length).map(f=>f.id),december7Discovery.newFundIds);
+  Object.assign(restored,december7Discovery.priorTopLevel);
   const {fundId,addition,newFundIds,priorTopLevel}=targetedDiscoveryArchive;
   assert.deepEqual(restored.funds.splice(-newFundIds.length).map(f=>f.id),newFundIds);
   const fund=restored.funds.find(f=>f.id===fundId);
@@ -23,6 +28,13 @@ function catalogBeforeTargetedDiscovery(data) {
 
 function inputBeforeTargetedDiscovery(path,value) {
   const restored=structuredClone(value);
+  if(path==='research/supplemental-funders.json') {
+    assert.deepEqual(restored.funds.splice(-december7Discovery.fundAdditions.length),december7Discovery.fundAdditions);
+  } else if(path==='research/history-intake.json') {
+    assert.deepEqual(restored.reviewed.splice(-december7Discovery.intakeAdditions.length),december7Discovery.intakeAdditions);
+  } else if(path.endsWith('/program-conditions.json')) {
+    assert.deepEqual(restored.conditions.splice(-december7Discovery.conditionAdditions.length),december7Discovery.conditionAdditions);
+  }
   const {addition,newFundIds,intakeAdditions,conditionAdditions}=targetedDiscoveryArchive;
   if(path==='research/supplemental-funders.json') {
     assert.deepEqual(restored.funds.splice(-newFundIds.length).map(row=>row.fund.id),newFundIds);

@@ -19703,6 +19703,654 @@
           }
         ]
       }
+    },
+    {
+      "fund": {
+        "id": "local-clojurists-together",
+        "name": "Clojurists Together",
+        "displayName": "Clojurists Together",
+        "program": "",
+        "description": "US membership organization funding open-source work for the Clojure community.",
+        "descriptionBasis": "primary",
+        "sectors": [
+          "Open source",
+          "Technology"
+        ],
+        "regions": [],
+        "approaches": [],
+        "grantBands": [],
+        "website": "https://www.clojuriststogether.org/",
+        "evidenceUrl": "https://www.clojuriststogether.org/news/call-for-applications-2027-annual-funding/",
+        "additionalSources": [],
+        "sourceUrl": "https://www.clojuriststogether.org/news/call-for-applications-2027-annual-funding/",
+        "access": "unconfirmed",
+        "accessDetail": "",
+        "amount": "",
+        "timing": "",
+        "deadlineDate": null,
+        "deadlineInstant": null,
+        "verifiedOn": "2026-12-07",
+        "qualityFlags": [],
+        "fieldsFilled": 0,
+        "aliasNote": "",
+        "origin": {
+          "kind": "supplemental-research",
+          "batchId": "monday-discovery-2026-12-07",
+          "candidateId": "clojurists-together",
+          "upstreamRecordId": null,
+          "aliases": "Clojurists Together"
+        }
+      },
+      "enrichment": {
+        "sourceRecordId": "local-clojurists-together",
+        "researchedOn": "2026-12-07",
+        "name": "Clojurists Together",
+        "summary": "US membership organization funding open-source work for the Clojure community.",
+        "themes": [
+          "Technology"
+        ],
+        "regions": [],
+        "programs": [
+          {
+            "id": "clojurists-together-annual-2027",
+            "name": "Annual Funding: 2027",
+            "instrument": "fellowship",
+            "focus": [
+              "Open-source maintenance",
+              "Clojure and ClojureScript",
+              "Developer infrastructure"
+            ],
+            "beneficiaries": [],
+            "geography": {
+              "workCountries": [],
+              "applicantCountries": [],
+              "scope": "Maintainers may work from anywhere worldwide, subject to exceptional restrictions including US sanctions. No separate work-country list is published.",
+              "exclusions": [
+                "US sanctions and exceptional payment restrictions"
+              ]
+            },
+            "applicants": {
+              "types": [
+                "Open-source project maintainers"
+              ],
+              "fiscalSponsorship": "unknown",
+              "requirements": [
+                "Have commit access or recognition as a project maintainer; use a recognized open-source license and benefit the Clojure or ClojureScript community.",
+                "Explain the planned work and other funding. Do not charge two funders for the same work.",
+                "Past recipients must reapply. Annual recipients report every two months."
+              ],
+              "exclusions": []
+            },
+            "award": {
+              "currency": "USD",
+              "min": 18000,
+              "max": 18000,
+              "durationMonths": 12,
+              "basis": "current_offer",
+              "note": "Five developers receive USD 1,500 monthly for twelve months. USD 90,000 is the total round pool, not an individual award."
+            },
+            "application": {
+              "route": "open",
+              "opensOn": null,
+              "closesOn": "2026-12-07",
+              "deadlineInstant": null,
+              "url": "https://forms.gle/6kbiJTms2c2J97J3A",
+              "note": "Owner announcement and annual form give December 7, 2026 at midnight Pacific Time. Whether midnight means the start or end of that date is unclear, so no exact UTC cutoff is asserted. Use the annual application linked by the owner."
+            },
+            "costs": {
+              "supported": [
+                "Maintainer time for existing projects, new features or new open-source work"
+              ],
+              "excluded": [
+                "Duplicate payment for the same work"
+              ]
+            },
+            "evidence": [
+              {
+                "url": "https://www.clojuriststogether.org/news/call-for-applications-2027-annual-funding/",
+                "fields": [
+                  "name",
+                  "award",
+                  "application"
+                ],
+                "note": "Dated annual call with five awards and the December 7 deadline.",
+                "checkedOn": "2026-12-07"
+              },
+              {
+                "url": "https://www.clojuriststogether.org/open-source/",
+                "fields": [
+                  "name",
+                  "instrument",
+                  "focus",
+                  "geography",
+                  "applicants",
+                  "award",
+                  "application",
+                  "costs",
+                  "unknowns"
+                ],
+                "note": "General application, worldwide payment and maintainer requirements; annual amounts distinguished from quarterly awards.",
+                "checkedOn": "2026-12-07"
+              },
+              {
+                "url": "https://forms.gle/6kbiJTms2c2J97J3A",
+                "fields": [
+                  "award",
+                  "application",
+                  "applicants"
+                ],
+                "note": "Annual form read in Brave. No application submitted.",
+                "checkedOn": "2026-12-07"
+              },
+              {
+                "url": "https://www.clojuriststogether.org/faq/",
+                "fields": [
+                  "name"
+                ],
+                "note": "FAQ identifies a US 501(c)(6) organization.",
+                "checkedOn": "2026-12-07"
+              }
+            ],
+            "unknowns": [
+              "The published midnight cutoff is ambiguous. Confirm timing before investing application effort.",
+              "Fiscal sponsorship and a detailed cost schedule are not addressed; selected maintainers receive an individual contract."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.clojuriststogether.org/news/call-for-applications-2027-annual-funding/",
+            "title": "2027 annual funding call",
+            "checkedOn": "2026-12-07"
+          },
+          {
+            "url": "https://www.clojuriststogether.org/open-source/",
+            "title": "Application and funding terms",
+            "checkedOn": "2026-12-07"
+          },
+          {
+            "url": "https://forms.gle/6kbiJTms2c2J97J3A",
+            "title": "2027 annual application",
+            "checkedOn": "2026-12-07"
+          },
+          {
+            "url": "https://www.clojuriststogether.org/faq/",
+            "title": "Organization FAQ",
+            "checkedOn": "2026-12-07"
+          },
+          {
+            "url": "https://www.clojuriststogether.org/",
+            "title": "Clojurists Together",
+            "checkedOn": "2026-12-07"
+          }
+        ],
+        "researchNotes": "Official owner terms and application route read on December 7, 2026. Published uncertainties retained; no eligibility decision.",
+        "reviewStatus": "program_reviewed",
+        "focus": [
+          "Open-source maintenance",
+          "Clojure and ClojureScript",
+          "Developer infrastructure"
+        ],
+        "evidence": [
+          {
+            "url": "https://www.clojuriststogether.org/",
+            "fields": [
+              "name",
+              "summary",
+              "focus"
+            ],
+            "note": "Official owner identity and purpose.",
+            "checkedOn": "2026-12-07"
+          }
+        ]
+      }
+    },
+    {
+      "fund": {
+        "id": "local-california-state-water-board",
+        "name": "California State Water Resources Control Board",
+        "displayName": "California State Water Resources Control Board",
+        "program": "",
+        "description": "California public agency administering funding for water quality, including watershed restoration and nonpoint source pollution reduction.",
+        "descriptionBasis": "primary",
+        "sectors": [
+          "Environment",
+          "Water"
+        ],
+        "regions": [],
+        "approaches": [],
+        "grantBands": [],
+        "website": "https://www.waterboards.ca.gov/",
+        "evidenceUrl": "https://www.waterboards.ca.gov/water_issues/programs/nps/319grants.html",
+        "additionalSources": [],
+        "sourceUrl": "https://www.waterboards.ca.gov/water_issues/programs/nps/319grants.html",
+        "access": "unconfirmed",
+        "accessDetail": "",
+        "amount": "",
+        "timing": "",
+        "deadlineDate": null,
+        "deadlineInstant": null,
+        "verifiedOn": "2026-12-07",
+        "qualityFlags": [],
+        "fieldsFilled": 0,
+        "aliasNote": "",
+        "origin": {
+          "kind": "supplemental-research",
+          "batchId": "monday-discovery-2026-12-07",
+          "candidateId": "california-state-water-board",
+          "upstreamRecordId": null,
+          "aliases": "California State Water Resources Control Board"
+        }
+      },
+      "enrichment": {
+        "sourceRecordId": "local-california-state-water-board",
+        "researchedOn": "2026-12-07",
+        "name": "California State Water Resources Control Board",
+        "summary": "California public agency administering funding for water quality, including watershed restoration and nonpoint source pollution reduction.",
+        "themes": [
+          "Environment"
+        ],
+        "regions": [
+          "North America"
+        ],
+        "programs": [
+          {
+            "id": "california-nps-2027",
+            "name": "Nonpoint Source Grant Program: 2027",
+            "instrument": "grant",
+            "focus": [
+              "Watershed restoration",
+              "Nonpoint source pollution",
+              "Water quality",
+              "Post-fire recovery"
+            ],
+            "beneficiaries": [],
+            "geography": {
+              "workCountries": [
+                "US"
+              ],
+              "applicantCountries": [],
+              "scope": "Funded work must address California watersheds and the program preferences. Applicant categories are defined by US legal status; no separate applicant residence or incorporation-country list is published.",
+              "exclusions": []
+            },
+            "applicants": {
+              "types": [
+                "501(c)(3) nonprofits",
+                "Federally recognized tribes",
+                "Federal, state, local or other public agencies",
+                "Public colleges"
+              ],
+              "fiscalSponsorship": "unknown",
+              "requirements": [
+                "Consult the Regional Water Board grant coordinator on the proposal, scope and budget before applying.",
+                "Address a program preference and the applicable watershed-plan requirements. Implementation normally follows a nine-element watershed plan; permitted alternatives require approval.",
+                "Generally secure a 25% match of total project cost by agreement execution. Eligible septic work requires 75%; post-fire proposals and approved disadvantaged-community waivers have exceptions.",
+                "Tribes must provide a limited sovereign-immunity waiver. Projects must meet the applicable environmental, site-access and grant-agreement requirements.",
+                "Start between March and June 2028. Complete planning by February 2030 or implementation by August 2031."
+              ],
+              "exclusions": [
+                "Private entities other than 501(c)(3) nonprofits",
+                "Primarily education or outreach; research studies and pilot projects",
+                "Required permit compliance, enforcement settlements, cannabis production and other activities excluded by section I.D"
+              ]
+            },
+            "award": {
+              "currency": null,
+              "min": null,
+              "max": null,
+              "durationMonths": null,
+              "basis": "current_offer",
+              "note": "Guidelines use a dollar sign without a currency code: planning 50,000 to 250,000; implementation 250,000 to 1,000,000, with discretionary exceptions up to 1,500,000. These are project ranges, not the round pool."
+            },
+            "application": {
+              "route": "open",
+              "opensOn": null,
+              "closesOn": "2026-12-18",
+              "deadlineInstant": "2026-12-19T01:00:00Z",
+              "url": "https://faast.waterboards.ca.gov/",
+              "note": "Submit through FAAST by December 18, 2026 at 5 p.m. PST. A WBKey account is required; use the 2027 Nonpoint Source Clean Water Act section 319 questionnaire and required attachments."
+            },
+            "costs": {
+              "supported": [
+                "Approved engineering, environmental documentation and mitigation",
+                "Project implementation and monitoring",
+                "Eligible indirect costs under grant rules"
+              ],
+              "excluded": [
+                "Proposal preparation",
+                "Non-integral equipment",
+                "Post-completion maintenance",
+                "Costs outside the grant agreement"
+              ]
+            },
+            "evidence": [
+              {
+                "url": "https://www.waterboards.ca.gov/water_issues/programs/nps/319grants.html",
+                "fields": [
+                  "name",
+                  "instrument",
+                  "focus",
+                  "award",
+                  "application"
+                ],
+                "note": "Owner notice publishes December 18 closing date and project types.",
+                "checkedOn": "2026-12-07"
+              },
+              {
+                "url": "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf",
+                "fields": [
+                  "name",
+                  "instrument",
+                  "focus",
+                  "geography",
+                  "applicants",
+                  "award",
+                  "application",
+                  "costs",
+                  "unknowns"
+                ],
+                "note": "Read minimum requirements, planning and implementation tables, costs, instructions and match provisions. Table visually checked; post-fire exemption distinguished from planning.",
+                "checkedOn": "2026-12-07"
+              },
+              {
+                "url": "https://faast.waterboards.ca.gov/",
+                "fields": [
+                  "application"
+                ],
+                "note": "Official application service and account requirement read.",
+                "checkedOn": "2026-12-07"
+              }
+            ],
+            "unknowns": [
+              "Fiscal sponsorship is not addressed in the reviewed guidelines.",
+              "Numeric award fields remain unset because the guidelines do not identify the currency code.",
+              "Regional preferences and watershed-plan alternatives require coordinator review; this summary does not establish project eligibility."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://www.waterboards.ca.gov/water_issues/programs/nps/319grants.html",
+            "title": "Nonpoint source grant funding",
+            "checkedOn": "2026-12-07"
+          },
+          {
+            "url": "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf",
+            "title": "2027 Nonpoint Source Grant Program Guidelines",
+            "checkedOn": "2026-12-07"
+          },
+          {
+            "url": "https://faast.waterboards.ca.gov/",
+            "title": "FAAST application service",
+            "checkedOn": "2026-12-07"
+          },
+          {
+            "url": "https://www.waterboards.ca.gov/",
+            "title": "State Water Resources Control Board",
+            "checkedOn": "2026-12-07"
+          }
+        ],
+        "researchNotes": "Official owner terms and application route read on December 7, 2026. Published uncertainties retained; no eligibility decision.",
+        "reviewStatus": "program_reviewed",
+        "focus": [
+          "Watershed restoration",
+          "Nonpoint source pollution",
+          "Water quality",
+          "Post-fire recovery"
+        ],
+        "evidence": [
+          {
+            "url": "https://www.waterboards.ca.gov/",
+            "fields": [
+              "name",
+              "summary",
+              "focus"
+            ],
+            "note": "Official owner identity and purpose.",
+            "checkedOn": "2026-12-07"
+          }
+        ]
+      }
+    },
+    {
+      "fund": {
+        "id": "local-fundacao-cultural-lages",
+        "name": "Fundação Cultural de Lages",
+        "displayName": "Fundação Cultural de Lages",
+        "program": "",
+        "description": "Municipal cultural foundation in Lages, Santa Catarina, Brazil, supporting local cultural activity and community education.",
+        "descriptionBasis": "primary",
+        "sectors": [
+          "Arts & culture",
+          "Education"
+        ],
+        "regions": [],
+        "approaches": [],
+        "grantBands": [],
+        "website": "https://cultura.lages.sc.gov.br/",
+        "evidenceUrl": "https://nyc3.digitaloceanspaces.com/apporte2-prod/editals/3266aece-d1f2-4dd9-a870-7cf1af951341/pdf/edital-006-tcc-90b500c8-1795550521825.pdf",
+        "additionalSources": [],
+        "sourceUrl": "https://nyc3.digitaloceanspaces.com/apporte2-prod/editals/3266aece-d1f2-4dd9-a870-7cf1af951341/pdf/edital-006-tcc-90b500c8-1795550521825.pdf",
+        "access": "unconfirmed",
+        "accessDetail": "",
+        "amount": "",
+        "timing": "",
+        "deadlineDate": null,
+        "deadlineInstant": null,
+        "verifiedOn": "2026-12-07",
+        "qualityFlags": [],
+        "fieldsFilled": 0,
+        "aliasNote": "",
+        "origin": {
+          "kind": "supplemental-research",
+          "batchId": "monday-discovery-2026-12-07",
+          "candidateId": "fundacao-cultural-lages",
+          "upstreamRecordId": null,
+          "aliases": "Fundação Cultural de Lages"
+        }
+      },
+      "enrichment": {
+        "sourceRecordId": "local-fundacao-cultural-lages",
+        "researchedOn": "2026-12-07",
+        "name": "Fundação Cultural de Lages",
+        "summary": "Municipal cultural foundation in Lages, Santa Catarina, Brazil, supporting local cultural activity and community education.",
+        "themes": [
+          "Arts & Culture"
+        ],
+        "regions": [
+          "Latin America & Caribbean"
+        ],
+        "programs": [
+          {
+            "id": "lages-cultura-viva-tcc-006-2026",
+            "name": "Fomento a Projetos Continuados de Pontos de Cultura: Edital 006/2026",
+            "instrument": "grant",
+            "focus": [
+              "Community culture",
+              "Cultural education",
+              "Local artistic expression",
+              "Cultura Viva"
+            ],
+            "beneficiaries": [],
+            "geography": {
+              "workCountries": [
+                "BR"
+              ],
+              "applicantCountries": [
+                "BR"
+              ],
+              "scope": "Municipal cultural projects in Lages, Santa Catarina, Brazil. The owner announcement describes Lages-based organizations; the call requires Brazilian CNPJ registration and local cultural activity. Confirm the municipal base requirement with the administrator.",
+              "exclusions": []
+            },
+            "applicants": {
+              "types": [
+                "Nonprofit cultural entities with CNPJ and Ponto or Pontão de Cultura certification"
+              ],
+              "fiscalSponsorship": "unknown",
+              "requirements": [
+                "At least three years of CNPJ registration and cultural activity, relevant prior experience and operational capacity.",
+                "Present Cultura Viva certification by the habilitation deadline. Informal groups and individuals cannot apply to this call.",
+                "Include continuing free cultural education, artistic or cultural presentation, and documentation and outreach goals, plus accessibility measures.",
+                "Submit a work plan and budget for the fixed award. Observe concurrent TCC restrictions and disclose other Cultura Viva funding.",
+                "Apply through the entity or its authorized legal representative. Winning this TCC excludes receiving the municipality’s separate Edital 005 prize."
+              ],
+              "exclusions": [
+                "Individuals, informal groups, MEI and for-profit entities",
+                "Education and research institutions, corporate foundations, public bodies and other excluded entities under section 4",
+                "Applicants with prohibited public-office or selection-committee conflicts"
+              ]
+            },
+            "award": {
+              "currency": "BRL",
+              "min": 90000,
+              "max": 90000,
+              "durationMonths": 12,
+              "basis": "current_offer",
+              "note": "Two project awards of BRL 90,000 each; BRL 180,000 total. Twelve-month delivery from receipt, with extension provisions."
+            },
+            "application": {
+              "route": "open",
+              "opensOn": "2026-11-25",
+              "closesOn": "2027-01-08",
+              "deadlineInstant": null,
+              "url": "https://app.apporteeditais.com.br/edital-publico/3266aece-d1f2-4dd9-a870-7cf1af951341",
+              "note": "Free applications through Apporte close January 8, 2027 at 18:00. The platform shows a Brasília clock, but the call does not expressly assign a timezone to the deadline; exact UTC cutoff remains unset."
+            },
+            "costs": {
+              "supported": [
+                "Approved project personnel and necessary travel",
+                "Essential equipment and materials",
+                "Indirect costs up to 20% and publicity up to 20% of the award"
+              ],
+              "excluded": [
+                "Application preparation and fundraising",
+                "Management or administration fees",
+                "Costs outside the project or grant period",
+                "Duplicate charging of the same expense"
+              ]
+            },
+            "evidence": [
+              {
+                "url": "https://nyc3.digitaloceanspaces.com/apporte2-prod/editals/3266aece-d1f2-4dd9-a870-7cf1af951341/pdf/edital-006-tcc-90b500c8-1795550521825.pdf",
+                "fields": [
+                  "name",
+                  "instrument",
+                  "focus",
+                  "geography",
+                  "applicants",
+                  "award",
+                  "application",
+                  "costs",
+                  "unknowns"
+                ],
+                "note": "Binding 006 call read: instrument, fixed award, certification, exclusions, application, goals, duration and concurrent-funding limits.",
+                "checkedOn": "2026-12-07"
+              },
+              {
+                "url": "https://nyc3.digitaloceanspaces.com/apporte2-prod/editals/3266aece-d1f2-4dd9-a870-7cf1af951341/downloads/anexo-04---plano-de-trabalho-78f7e339-1795550619580.docx",
+                "fields": [
+                  "costs",
+                  "applicants"
+                ],
+                "note": "Owner-linked work-plan annex read for allowed costs and percentage limits.",
+                "checkedOn": "2026-12-07"
+              },
+              {
+                "url": "https://app.apporteeditais.com.br/edital-publico/3266aece-d1f2-4dd9-a870-7cf1af951341",
+                "fields": [
+                  "name",
+                  "application"
+                ],
+                "note": "Brave displayed the open application and January 8 at 18:00; no application submitted.",
+                "checkedOn": "2026-12-07"
+              },
+              {
+                "url": "https://cultura.lages.sc.gov.br/noticia?id=400",
+                "fields": [
+                  "name",
+                  "geography",
+                  "award"
+                ],
+                "note": "Municipal announcement identifies Lages scope and the two awards.",
+                "checkedOn": "2026-12-07"
+              },
+              {
+                "url": "https://cultura.lages.sc.gov.br/editais",
+                "fields": [
+                  "unknowns"
+                ],
+                "note": "Directory labels conflict with the binding call numbers; conflict retained.",
+                "checkedOn": "2026-12-07"
+              },
+              {
+                "url": "https://nyc3.digitaloceanspaces.com/apporte2-prod/editals/c7e8988d-41c5-4221-a240-c8af05a60644/pdf/edital-005---premiaaao-cultura-09ad75ff-1795551168222.pdf",
+                "fields": [
+                  "applicants"
+                ],
+                "note": "Section 1 excludes receiving the 005 prize after selection under the 006 TCC.",
+                "checkedOn": "2026-12-07"
+              }
+            ],
+            "unknowns": [
+              "Fiscal sponsorship is not specified; the applicant must satisfy CNPJ and certification requirements itself.",
+              "The municipal directory reverses the 005 and 006 labels. The binding PDF and application page identify this TCC as 006/2026.",
+              "Deadline timezone is not explicit in the binding call."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://nyc3.digitaloceanspaces.com/apporte2-prod/editals/3266aece-d1f2-4dd9-a870-7cf1af951341/pdf/edital-006-tcc-90b500c8-1795550521825.pdf",
+            "title": "Edital 006/2026",
+            "checkedOn": "2026-12-07"
+          },
+          {
+            "url": "https://nyc3.digitaloceanspaces.com/apporte2-prod/editals/3266aece-d1f2-4dd9-a870-7cf1af951341/downloads/anexo-04---plano-de-trabalho-78f7e339-1795550619580.docx",
+            "title": "Anexo 04: Plano de Trabalho",
+            "checkedOn": "2026-12-07"
+          },
+          {
+            "url": "https://app.apporteeditais.com.br/edital-publico/3266aece-d1f2-4dd9-a870-7cf1af951341",
+            "title": "Cultura Viva TCC application",
+            "checkedOn": "2026-12-07"
+          },
+          {
+            "url": "https://cultura.lages.sc.gov.br/noticia?id=400",
+            "title": "Municipal call announcement",
+            "checkedOn": "2026-12-07"
+          },
+          {
+            "url": "https://cultura.lages.sc.gov.br/editais",
+            "title": "Municipal call directory",
+            "checkedOn": "2026-12-07"
+          },
+          {
+            "url": "https://nyc3.digitaloceanspaces.com/apporte2-prod/editals/c7e8988d-41c5-4221-a240-c8af05a60644/pdf/edital-005---premiaaao-cultura-09ad75ff-1795551168222.pdf",
+            "title": "Edital 005/2026: cross-call exclusion",
+            "checkedOn": "2026-12-07"
+          }
+        ],
+        "researchNotes": "Official owner terms and application route read on December 7, 2026. Published uncertainties retained; no eligibility decision.",
+        "reviewStatus": "program_reviewed",
+        "focus": [
+          "Community culture",
+          "Cultural education",
+          "Local artistic expression",
+          "Cultura Viva"
+        ],
+        "evidence": [
+          {
+            "url": "https://cultura.lages.sc.gov.br/noticia?id=400",
+            "fields": [
+              "name",
+              "summary",
+              "focus"
+            ],
+            "note": "Official owner identity and purpose.",
+            "checkedOn": "2026-12-07"
+          }
+        ]
+      }
     }
   ],
   "programAdditions": [

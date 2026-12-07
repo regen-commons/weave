@@ -90,6 +90,17 @@ def rewind_journal(root):
     conditions_path = 'research/program-conditions.json'
     manifest = read(root, manifest_path)
     conditions = read(root, conditions_path)
+    december7 = read(root, 'research/maintenance-history/discovery-2026-12-07/preservation.json')
+    for rows, expected in ((manifest['funds'], december7['fundAdditions']),
+                           (conditions['conditions'], december7['conditionAdditions'])):
+        if rows[-len(expected):] != expected:
+            raise AssertionError('December 7 additions differ from their archive')
+        del rows[-len(expected):]
+    count = len(december7['newFundIds'])
+    if [row['id'] for row in catalog['funds'][-count:]] != december7['newFundIds']:
+        raise AssertionError('December 7 catalog identities differ from their archive')
+    del catalog['funds'][-count:]
+    catalog.update(december7['priorTopLevel'])
     targeted = read(root, 'research/maintenance-history/discovery-2026-12-03/preservation.json')
     targeted_addition = targeted['addition']
     new_fund_count = len(targeted['newFundIds'])

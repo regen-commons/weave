@@ -66,8 +66,8 @@ test('an unrelated open route stays a low thematic fit; strong semantic synonyms
  const unrelated=rank([f],{...p,description:'Ballet orchestral performances',tags:['dance']},scores([f],.15))[0];assert.equal(unrelated.thematicFit.band,'limited');assert.ok(unrelated.thematicFit.score<40);assert.notEqual(unrelated.group,'lead');
 });
 
-test('all 701 records have bounded independent fit metrics and preserve conflict screening',()=>{
- const ranked=rank(funds);assert.equal(ranked.length,701);assert.equal(new Set(ranked.map(m=>m.fund.id)).size,701);
+test('all 704 records have bounded independent fit metrics and preserve conflict screening',()=>{
+ const ranked=rank(funds);assert.equal(ranked.length,704);assert.equal(new Set(ranked.map(m=>m.fund.id)).size,704);
  for(const [i,m] of ranked.entries()){
   assert.ok(m.thematicFit.score===null||Number.isInteger(m.thematicFit.score)&&m.thematicFit.score>=0&&m.thematicFit.score<=100);
   assert.equal(m.thematicFit.version,THEMATIC_SCORE_VERSION);assert.ok(m.readiness.label);
@@ -80,7 +80,7 @@ test('all 701 records have bounded independent fit metrics and preserve conflict
 test('the thematic-fit order puts the highest fit first, unassessed fit last and ties in next-step order',()=>{
  const ranked=rank(funds,solar,null),priority=new Map(ranked.map((m,i)=>[m.fund.id,i]));
  const byFit=[...ranked].sort(compareThematicFit),grade=m=>m.thematicFit.score??-1;
- assert.equal(byFit.length,701);assert.notDeepEqual(byFit.map(m=>m.fund.id),ranked.map(m=>m.fund.id));
+ assert.equal(byFit.length,704);assert.notDeepEqual(byFit.map(m=>m.fund.id),ranked.map(m=>m.fund.id));
  assert.equal(grade(byFit[0]),Math.max(...ranked.map(grade)));assert.equal(byFit.at(-1).thematicFit.score,null);
  for(const [i,m] of byFit.entries()) if(i){
   assert.ok(grade(byFit[i-1])>=grade(m));
