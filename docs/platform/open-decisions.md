@@ -49,10 +49,14 @@ Prototype product proposals, from [DL-019 to DL-021](../../packages/design-syste
 | D20 | Which basin layer? | BasinATLAS under CC BY 4.0, unless HydroBASINS's licence is confirmed for this use. | Phase 1 | Open |
 | D21 | Which KOI node is first contact? | Ask the Regen KOI coordinator and Metagov. Take whichever responds with a test path. | Phase 2 | Open |
 | D22 | Will the Knowledge Commons add Opportunity, Need and Offer classes? | Propose them, with this platform as the fixture source. | Phase 2 | Open |
-| D23 | How long do inactive saved initiatives stay? | Until deleted; define a notice mechanism for accounts without contact email before any inactivity deletion. Contact email is optional and cannot be assumed from Certified sign-in. | Phase 1 | Open |
+| D23 | How long do inactive saved initiatives stay? | Until deleted; define a notice mechanism for accounts without contact email before any inactivity deletion. Contact email is optional and cannot be assumed from Certified sign-in. | Phase 1 | Superseded by D49: private saves retire under DL-155 |
 | D24 | Where is the app hosted? | Vercel, as a new project in the Regen Commons team beside the website and Funding Commons. The team is on Hobby now and moves to Pro (USD 20 per developer seat) once needed, at the latest when grant money pays a builder, because Hobby is for non-commercial use only. | Phase 0 | Decided (afo, 2 November 2026) |
 | D25 | When do we move to paid plans? | Only when the full place layers (2 to 4 GB against Supabase's 500 MB free limit), daily backups or traffic need them: Vercel Pro USD 20 per developer seat once a builder is paid or per-minute cron is needed, Supabase Pro USD 25, Resend Pro USD 20 when daily sends approach 100. Until then a nightly database dump stands in for backups. | Phase 1 | Open |
 | D45 | Should the funder catalog hold programs that offer no money, such as cloud credits, land access, residencies and technical assistance? | Not yet. The catalog's program schema only has instruments of money, so these stay leads with the `non-cash-program` disposition, as the [search playbook](../../.claude/skills/catalog-research/search-playbook.md#terms-by-form-of-capital) says. The maintainer chose this on 23 November 2026. Later, a schema change could let Weave show them under its forms of capital; that touches the importer, matching and the funding page, so it needs its own plan. | After the first release | Open |
+| D47 | Where does Weave read published listings from, for matching and public pages? | Start from Weave's working record of what it published and read back (`weave_workspace.support_listings`), served through `private.weave_public_support_listings`. Later, find listings other apps write by listing each indexed project repository's `com.regencommons.weave.supportListing` collection, or through Jetstream if Hypercerts carries the collection. Never treat a listing as current without its read-back. | Step 5 of the [removal plan](08-accounts-and-saving.md#retiring-private-saves-and-weave-only-sharing) | Decided as recommended (user, 27 November 2026) |
+| D48 | How does a team prepare a need or offer before it is public? | In the group project's shared team draft, in its team workspace: teammates with a Weave grant read it, editors and admins change it together, and its needs and offers are published from it. Publishing needs current group membership and a Weave editor or admin grant. Group publishing stays behind `WEAVE_SUPPORT_GROUP_LIFECYCLE_VERIFIED`. Earlier recommendation, set aside: drafts only on a device or passed on as a downloaded file, with no shared private draft on Weave. | Step 6 of the removal plan | Revised by the user on 28 November 2026: needs and offers drafted under a group project are visible to the team |
+| D49 | What happens to the private saves and shares already in Platform? | End the existing shares when published listings take over matching (step 5). Delete the earlier personal saves in step 7, keeping a group project's team draft. Deleting never withdraws: a need or offer stays public until someone withdraws it, whether its card is deleted or it is removed from a team draft. Editing a published team entry still asks to withdraw its listing. Earlier decision, set aside: keep the saves read-only for at least 60 days after new saves stop, then ask again. | Step 7 of the removal plan | Revised by the user on 28 November 2026: the earlier saves were the team's own test cards, so they are deleted now |
+| D50 | What does a weekly pulse (R23) attach to, now that personal saves are gone? | A linked project with listings currently published, built only from public data. People who can publish for the project opt in: the Certified DID that owns a personal project's repository, or an editor or admin with a Weave grant for a group project. Each types an email address and confirms it; none is read from Certified sign-in. The "still accurate" link records when the project confirmed its listings and never withdraws one. Passed over: a group project's team draft only, a digest computed on the device with no email, and regional pulses only. [Spec 9](05-technical-spec.md#9-pulse-and-email-r23-r24) has the design and the build steps. | Phase 1, before the pulse is built | Decided (the user, 28 November 2026) |
 
 ## Earlier prototype questions
 
@@ -296,6 +300,8 @@ server-assisted matching from entries already shared for that purpose.
 
 ### Certified-only sign-in and private saving
 
+**Superseded in part on 26 November 2026 by DL-155:** Certified stays the only sign-in, but needs and offers now live only on the device, in a group project's shared team draft (D48, revised 28 November 2026) or in public listings, so new private saves stop. See the [removal plan](08-accounts-and-saving.md#retiring-private-saves-and-weave-only-sharing).
+
 Decided by the user on 6 November 2026: Certified is the only Weave sign-in flow.
 The internal Weave account is created or retrieved from the proven Certified
 identity; it has no separate credentials or registration screen. Private saving
@@ -325,6 +331,8 @@ Hosted staging and a second auth review are release gates. This records the user
 direction for the product, not a council vote or a completed deployment.
 
 ### Owner-authored needs and offers are the matching core
+
+**Superseded in part on 26 November 2026 by DL-155:** owners still author every need and offer, but other initiatives find them only once they are published. The audience of signed-in Weave users ends. See the [removal plan](08-accounts-and-saving.md#retiring-private-saves-and-weave-only-sharing).
 
 The user's 8 November direction is to match real needs and offers across
 initiatives. Certified authenticates the person. Weave checks that the person
@@ -370,6 +378,8 @@ require approval from an actor authorized to add them in Certified. A pending
 invite can start before the teammate has a Certified account. After the teammate
 signs in, an admin confirms the resulting identity before granting access.
 
+**Superseded in part on 26 November 2026 by DL-155, and revised by D48 on 28 November 2026:** a group project's team workspace keeps its shared team draft, which teammates with a Weave grant read and editors and admins publish from. Sharing for matching ended in step 5, and personal saves are retired. See the [removal plan](08-accounts-and-saving.md#retiring-private-saves-and-weave-only-sharing).
+
 Needs and offers saved in the team workspace are visible to teammates with
 workspace read access, including before sharing for matching. Personal saves
 outside that workspace stay personal. Any workspace editor can review and
@@ -400,6 +410,8 @@ sharing decisions. See the
 [project integration contract](05-technical-spec.md#certified-project-integration-target).
 
 ### Public support listings in the first release
+
+**Superseded in part on 26 November 2026 by DL-155:** publishing starts from the device draft, or a group project's team draft (D48), with no private save first, and an edit on the device leaves the public listing as it is until the person publishes again or withdraws it. See the [removal plan](08-accounts-and-saving.md#retiring-private-saves-and-weave-only-sharing).
 
 The first user-facing release includes an explicit AT Protocol publish action
 once the team proves consent, authorization and read-back. A listing refers
@@ -432,6 +444,8 @@ Certified write consent, read-back and the `weave-public-support-listings.sql`
 candidate remain unapplied and unproven outside local fixtures.
 
 ### Shared entries and acting on matches
+
+**Superseded in part on 26 November 2026 by DL-155:** matches come from published listings and public evidence, not shared entries. See the [removal plan](08-accounts-and-saving.md#retiring-private-saves-and-weave-only-sharing).
 
 A share with no end date stays discoverable until the team closes or withdraws
 it, subject to the existing checks for the reviewed revision and project

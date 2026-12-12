@@ -5,12 +5,18 @@
  * Every sentence states what the code does today and nothing it does not guarantee:
  * - Sign-in is Certified's. Weave receives an identifier, never the email address, unless the
  *   person adds one for Certified, which Weave passes on and does not keep (`@weave/api` sign-in).
- * - Saving sends the checked card, kept needs and offers and kept funding details, and nothing
- *   else (`src/account/document.ts`). Saved copies are not encrypted in the database.
- * - Team workspaces, sharing for matching and publishing are separate choices with their own
- *   readers (`src/social/LiveExposure.tsx`).
+ * - A team save holds the checked card, kept needs and offers and kept funding details, and nothing
+ *   else (`src/account/document.ts`). Saved copies are not encrypted in the database. Nothing is saved
+ *   privately or shared for matching (DL-155, step 4), and Weave no longer lists, opens, downloads or
+ *   deletes the private saves made before, which Regen Commons deletes (step 7, D49).
+ * - Team workspaces and publishing are separate choices with their own readers, and a share made
+ *   before can be withdrawn (`src/social/LiveExposure.tsx`).
  * - The assistant sends no words to a cloud model. When usage analytics are enabled, Weave's server
- *   sends limited events to PostHog (`src/usage.ts`, `@weave/api` usage).
+ *   sends limited events to PostHog: sign-in and search steps under a random ID per attempt; page
+ *   names and a few actions under a random ID per tab visit that lapses after 30 quiet minutes; a
+ *   browser error's type and Weave's own minified frames, never its message; and the API route and
+ *   error type when a server request fails. No URL, record ID, words, account or IP address is sent
+ *   (`src/usage.ts`, `@weave/api` usage-contract and usage).
  * - Talking uses speech on the device where the browser has it; elsewhere the browser's own speech
  *   service, only after the person agrees (`src/describe/speech.ts`,
  *   `src/describe/speech-consent.ts`). That service is the browser's, and it may send the audio away.
@@ -38,7 +44,7 @@
  *   does not include it (`src/shortlist/store.ts`). To show a shortlisted initiative, the page asks
  *   Weave's server for that one public project, as any list page does, with nothing of the person's
  *   attached (`src/shortlist/use-initiative-lookups.ts`). Exports are made on the device (DL-152, DL-153).
- * - One saved card and one device backup can be deleted. A whole account cannot, yet.
+ * - One device backup can be deleted. A whole account cannot be deleted, yet.
  * Change a sentence here only with the code that makes it true.
  */
 export type Term = readonly [question: string, answer: string];
@@ -46,19 +52,19 @@ export type Term = readonly [question: string, answer: string];
 export const STORAGE_SUMMARY: readonly Term[] = [
   [
     "On this device",
-    "Your draft, conversations, files and backups stay in this browser until you save. Your shortlist of funds and initiatives stays in this browser only.",
+    "Your draft, conversations, files and backups stay in this browser. Only what you make public, or save to a team, leaves it. Your shortlist of funds and initiatives stays in this browser only.",
   ],
   [
     "When you save",
-    "Your checked card, the needs and offers you kept and your funding details go to the Regen Commons database, linked to your Certified sign-in. Conversations and files are not sent.",
+    "Only to a team workspace now: your checked card, the needs and offers you kept and your funding details. Conversations and files are not sent. Weave no longer keeps private saves.",
   ],
   [
     "Who can read a saved copy",
-    "In Weave, only you, and teammates you give access to a team workspace. Saved copies are not encrypted, so the people who run the Regen Commons database could read them.",
+    "In Weave, only the teammates who have access to its team workspace. Saved copies are not encrypted, so the people who run the Regen Commons database could read them.",
   ],
   [
     "Sharing and publishing",
-    "Nothing is shared until you choose it, and you see what leaves first. Sharing for matching reaches signed-in people whose entries fit yours. Publishing on Certified is public.",
+    "Nothing is published until you choose it, and you see what leaves first. Publishing on Certified is public. Weave no longer shares for matching, and shares made before have ended.",
   ],
   [
     "Talking and the assistant",
@@ -66,7 +72,7 @@ export const STORAGE_SUMMARY: readonly Term[] = [
   ],
   [
     "Leaving",
-    "Signing out keeps what is on this device. You can download it and delete backups in Settings, and delete a saved card in Your Initiatives. Deleting a whole account is not available yet.",
+    "Signing out keeps what is on this device. You can download it and delete backups in Settings. Deleting a whole account is not available yet.",
   ],
 ];
 
@@ -74,33 +80,42 @@ export const DATA_POLICY: readonly { title: string; body: readonly string[] }[] 
   {
     title: "What Stays On This Device",
     body: [
-      "Your draft, conversations, files, unfinished edits, assistant records, backups and shortlist are kept in this browser. Settings can download all of it, including files. Saving does not include the shortlist. To show a shortlisted initiative, Weave asks for that public project only, with nothing of yours.",
-      "Clearing this site's data in your browser removes them. Work you have not saved cannot be recovered after that.",
+      "Your draft, conversations, files, unfinished edits, assistant records, backups and shortlist are kept in this browser. Settings can download all of it, including files. To show a shortlisted initiative, Weave asks for that public project only, with nothing of yours.",
+      "Clearing this site's data in your browser removes them. Work you have not downloaded or made public cannot be recovered after that.",
     ],
   },
   {
     title: "Signing In",
     body: [
       "You sign in with Certified, an account service separate from Weave. Certified handles your email address and the code it sends you.",
-      "Weave receives an identifier for your Certified account and keeps you signed in on this browser with two cookies. You stay signed in for up to 30 days, unless you sign out or do not open Weave for 14 days. Weave does not keep your email address. If you choose to add your email before signing in, Weave passes it to Certified, where it appears in the link and may be saved in browser history or request logs.",
+      "Weave receives an identifier for your Certified account and keeps you signed in on this browser with two cookies. You stay signed in for up to 30 days, unless you sign out or do not open Weave for 14 days. Weave does not keep the email address you sign in with. If you choose to add your email before signing in, Weave passes it to Certified, where it appears in the link and may be saved in browser history or request logs.",
     ],
   },
   {
-    title: "Saving",
+    title: "Private Saves",
     body: [
-      "Saving sends your checked card, the needs and offers you kept and your funding details to the Regen Commons database, linked to your Certified account. Conversations, files, unfinished edits and assistant records are not sent.",
-      "In Weave, only you can open a saved copy. Saved copies are not encrypted in the database, so the people who administer it for Regen Commons could read them.",
+      "Weave no longer saves initiatives privately. The private saves made before, each a checked card with the needs and offers you kept and your funding details, can no longer be opened, downloaded or deleted in Weave, and Regen Commons deletes them from its database. What is on this device is not changed.",
     ],
   },
   {
     title: "Teams, Sharing And Publishing",
     body: [
       "Each of these is its own choice, and each shows what leaves before you confirm.",
-      "A team workspace can be read by the teammates who are given access to it. Sharing for matching shows the needs and offers you pick, with your initiative's name, description, places and themes, to other signed-in people whose own shared entries fit. Publishing on Certified creates a public record that anyone, and other apps, can read.",
-      "Opening or linking your Certified projects needs a separate permission, which Certified asks you for. Signing in goes on to that question, except a sign-in to save a card. With it, Weave reads your Certified projects and the groups you belong to for as long as you stay signed in.",
+      "A team workspace can be read by the teammates who are given access to it. Publishing on Certified creates a public record that anyone, and other apps, can read. Weave no longer shares needs and offers with other signed-in people for matching, and those shared before have ended. Other initiatives find yours through your public listings.",
+      "Opening or linking your Certified projects needs a separate permission, which Certified asks you for. Signing in goes on to that question. With it, Weave reads your Certified projects and the groups you belong to for as long as you stay signed in.",
       "Weave also uses that permission to check that you still belong to a group whenever you open or change its team workspace, its sharing, its invitations or who has access. If Certified says you have left the group, Weave stops your access to that workspace.",
       "Weave stores that permission encrypted on its server and can use it for up to 30 days. Signing out ends it: Weave can no longer use it and deletes its stored copy. If that deletion fails, the copy stays encrypted and unusable until it expires.",
       "Two things ask Certified again, for up to one hour each time: reading who else belongs to your group, and changing Certified itself, such as creating a project, adding a member, or publishing or withdrawing a listing.",
+    ],
+  },
+  {
+    title: "Weekly Update",
+    body: [
+      "If you can publish for a project, you can ask for a weekly email about it: new partners for its public listings and funding that closes soon. It is made only from public listings and the fund list, and it is off unless you ask for it.",
+      "Weave keeps the email address you type for this alone, with how often you want the update. It sends one email to confirm the address, and nothing more until you confirm it. Resend delivers these emails for Weave, and keeps its own delivery records.",
+      "Weave deletes the address when you unsubscribe, and within a day once its confirmation goes unused for 24 hours, once you can no longer publish for the project, or if the project's link or your account is removed. For a group project, Weave checks with Certified that you still belong to the group whenever you open the project, and the update stops if you have not opened it for 90 days. Each update's contents hold no address and are deleted after 30 days.",
+      "To limit misuse, Weave counts confirmation emails by a code made from the address with a secret key, not by the address itself, and deletes the count after a day.",
+      "The still accurate link records only the date you confirmed your listings. It never publishes or withdraws anything.",
     ],
   },
   {
@@ -146,15 +161,18 @@ export const DATA_POLICY: readonly { title: string; body: readonly string[] }[] 
   {
     title: "Other Services",
     body: [
-      "Weave may send PostHog the steps you reach when you sign in, search or save an initiative. Each attempt gets a new random code so PostHog can count where attempts stop. The events contain no account details, search words or initiative contents. PostHog can keep these events for up to a year.",
+      "Weave may send PostHog the pages you open and a few steps you take: signing in, searching, saving to a team, publishing and adding to your shortlist. Each page is sent by its name, such as Funding, never by its address or the record on it.",
+      "Each sign-in or search attempt gets its own random code. The rest of a visit shares one random code, which this tab forgets after 30 minutes without activity. PostHog can see where people stop, but it cannot connect one visit to another or to you.",
+      "When something on a page breaks, Weave sends the kind of error and where it happened in Weave's own code, never the error's message, which could contain what you typed. Weave's server also tells PostHog which part of Weave failed when one of its own requests fails.",
+      "The events contain no account details, search words, initiative contents or internet address. PostHog can keep these events for up to a year.",
       "Weave skips these events if your browser sends Global Privacy Control. Session replay and automatic click tracking are off. The services that host Weave and handle sign-in keep their own request logs.",
     ],
   },
   {
     title: "Deleting And Leaving",
     body: [
-      "Signing out ends your session and keeps this device's draft and backups. You can delete device backups in Settings and delete a saved card in Your Initiatives. A card that is still shared or linked to a project is not deleted, and Weave says why.",
-      "Deleting a whole account and downloading the copies saved in it are not available in Weave yet.",
+      "Signing out ends your session and keeps this device's draft and backups. You can delete device backups in Settings.",
+      "Deleting a whole account is not available in Weave yet.",
     ],
   },
 ];
@@ -167,15 +185,16 @@ export const DATA_POLICY: readonly { title: string; body: readonly string[] }[] 
  * use (`SESSION_CAP_SECONDS` and `RENEWAL_SECONDS` in `@weave/api`).
  */
 export const SIGN_IN = {
-  offer: "Sign in with Certified to save your work and open it on another device. In Weave, only you can open what you save.",
-  effect: "Signing in only says who you are. Nothing is saved, loaded or shared until you choose it.",
+  offer: "Sign in with Certified to make your initiative public, or to link a project you already have there. Your draft stays on this device.",
+  effect: "Signing in only says who you are. Nothing is published or loaded until you choose it.",
   /** Said before a sign-in that goes on to project access (DL-137). */
   projectsNext: "Certified will ask to confirm it is you, then to let Weave read your projects for as long as you stay signed in.",
   /** The same, where the page has just said the initiatives are only in this browser. */
   withProjects:
-    "Signing in says who you are, and Certified then asks to let Weave read your projects for as long as you stay signed in. Nothing of yours is saved or shared until you choose it.",
+    "Signing in says who you are, and Certified then asks to let Weave read your projects for as long as you stay signed in. Nothing of yours is published until you choose it.",
+  /** DL-155: nothing is saved privately in Weave any more. A draft leaves the device only as what is made public. */
   saved:
-    "Saving keeps your checked card, needs, offers and kept funding details. Conversations, files, unfinished edits and assistant records stay on this device.",
+    "Conversations, files, unfinished edits and assistant records stay on this device. Making it public sends the needs and offers you choose and your project's details. Saving to a team workspace sends the checked card, needs, offers and funding details.",
   session: "You stay signed in on this browser for up to 30 days. If you do not open Weave for 14 days, you are signed out sooner.",
 } as const;
 

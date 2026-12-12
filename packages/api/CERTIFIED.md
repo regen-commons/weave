@@ -4,8 +4,9 @@ This implements Certified sign-in and private saving on the baseline
 `495e95ae6ea27521f355bc7f10af1488a1e290d9`. Certified is the only intended Weave
 sign-in. This bridge has no email-code, account-linking, migration, private-initiative
 or fixture endpoint. The app uses `/api/sign-in` for the redirect and callback, and
-`/api/account` for explicit private Save, Load and sign-out. Email-code actions are
-removed.
+`/api/account` for the session and sign-out. Private Save, Load, the saved-card list and
+Delete are retired (DL-155, D49): a save, a delete and a read by ID are refused with
+`private_saves_retired`. Email-code actions are removed.
 
 ## Runtime boundary
 
@@ -764,7 +765,9 @@ database fixtures separately from a real Certified browser and write proof.
 
 ### Local team saving and workspace matching
 
-Apply the local `weave-team-content.sql` candidate after the matching and
+A group project keeps its shared team draft here (D48, revised 28 November 2026):
+teammates with a Weave grant read it, and editors and admins save it and publish
+from it. Apply the local `weave-team-content.sql` candidate after the matching and
 project workspace migrations. `POST /api/projects` accepts `team_load` with a
 `workspaceId`, or `team_save` with the same ID, `expectedRevision`,
 `requestId`, and checked `document`. Use revision zero for the first save.
@@ -773,9 +776,11 @@ Load returns `saved` and the current `accessRole` (`viewer`, `editor` or
 Certified session and require current group membership and a Weave grant.
 Use the `membership` consent action if the session has not granted it.
 
-The migration closes the old direct matching RPC path. Release it together
-with the workspace-aware matching handler when the pilot can be enabled.
-Keep the hosted candidate disabled until then. The disposable
+The migration closes the old direct matching RPC path for browser sessions.
+Sharing for matching ended in step 5 of the
+[removal plan](../../docs/platform/08-accounts-and-saving.md#retiring-private-saves-and-weave-only-sharing);
+workspace matching is now `listing_search` on the project's own published
+listings, for members of its workspace. The disposable
 `project-workspaces-postgres.test.ts` suite uses a loopback database named
 `weave_workspace_test` and the checked-in account baseline from the website
 repository. It tests workspace and matching permissions with synthetic
@@ -883,7 +888,12 @@ Hosted personal/group consent, write and independent read-back remain pilot gate
 
 ### Local saved-card deletion
 
-`POST /api/account` with action `delete` removes one personal saved card. The
+Retired in the app and API (DL-155, step 7): `POST /api/account` with action `delete` is now refused
+with `private_saves_retired` before the session is read, and
+`supabase/candidates/weave-retire-private-data.sql` drops `weave.delete_initiative`. What follows
+describes the database command as it stands until that migration.
+
+`POST /api/account` with action `delete` removed one personal saved card. The
 body is exactly `{action, id, expectedRevision, requestId}`, with the same
 same-origin, JSON and 64 KB guards as Save. It calls `weave.delete_initiative`
 with the person's own token. Keep the request ID for retries: a retry returns

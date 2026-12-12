@@ -20,6 +20,11 @@
       "source": "./src/account-contract.ts",
       "default": "./dist/account-contract.js"
     },
+    "./usage-contract": {
+      "types": "./src/usage-contract.ts",
+      "source": "./src/usage-contract.ts",
+      "default": "./dist/usage-contract.js"
+    },
     "./health": {
       "types": "./src/health.ts",
       "source": "./src/health.ts",
@@ -94,6 +99,16 @@
       "types": "./src/project-index-refresh.ts",
       "source": "./src/project-index-refresh.ts",
       "default": "./dist/project-index-refresh.js"
+    },
+    "./pulse-contract": {
+      "types": "./src/pulse-contract.ts",
+      "source": "./src/pulse-contract.ts",
+      "default": "./dist/pulse-contract.js"
+    },
+    "./pulse-run-cron": {
+      "types": "./src/pulse-run-cron.ts",
+      "source": "./src/pulse-run-cron.ts",
+      "default": "./dist/pulse-run-cron.js"
     },
     "./certified-project-client": {
       "types": "./src/certified-project-client.ts",

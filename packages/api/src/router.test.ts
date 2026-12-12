@@ -19,6 +19,7 @@ test("each shared endpoint keeps the methods its own function exported", () => {
     projects: ["POST"],
     "public-initiative": ["GET"],
     "public-projects": ["GET"],
+    pulse: ["POST"],
     "record-image": ["GET", "HEAD"],
     "record-page": ["GET", "HEAD"],
     sitemap: ["GET", "HEAD"],

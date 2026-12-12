@@ -9,10 +9,7 @@ import type { Entries, PublicCard, SocialState, WorkspaceState } from "../social
 
 /** The card's one-line state: where it is kept, and the widest audience that can see any of it. */
 export type CardState = "none" | "device" | "memory" | "saved" | "shared" | "published";
-/**
- * One of the two ways an entry leaves the team: sharing for matching, or publishing.
- * Each is its own explicit action, so each has its own state and line.
- */
+/** Publishing, the one way an entry leaves the team now (DL-155), with its own state and line. */
 export interface Exposure {
   /** `locked` needs an earlier step first; `changed` means the card moved on since; `withdrawing` waits on Certified. */
   readonly state: "locked" | "off" | "on" | "changed" | "withdrawing";
@@ -36,7 +33,6 @@ export interface CardStatus {
   /** Null while the card is unchecked and once the saved copy is current. */
   readonly save: SaveStep | null;
   /** Null where the service is not built, so the page shows no row for it. */
-  readonly sharing: Exposure | null;
   readonly publishing: Exposure | null;
 }
 
@@ -85,7 +81,7 @@ export function chosenEntries(draft: DeviceDraft, entries: Entries) {
       })),
   );
 }
-/** Sharing or publishing an entry needs at least one kind of support; a private save does not. */
+/** Publishing an entry needs at least one kind of support; a team save does not. */
 export function shareable(draft: DeviceDraft, entries: Entries = "all") {
   return chosenEntries(draft, entries).filter((entry) => entry.kinds.length > 0);
 }
@@ -123,43 +119,30 @@ export function publicKey(draft: DeviceDraft, entries: Entries = "all"): string 
   });
 }
 
-/** A team's entries leave from its workspace, so a personal save has to move there first. */
+/** A group project's entries leave from its shared team draft (D48), so the card is saved there first. */
 const TEAM_SAVE_FIRST: Exposure = { state: "locked", line: "Save to the team workspace first.", waits: "save" };
-const SAVE_FIRST: Exposure = { state: "locked", line: "Save your initiative first.", waits: "save" };
 const WORKSPACE_FIRST: Exposure = { state: "locked", line: "Waits for the team workspace.", waits: "workspace" };
-/** The lock a linked project puts on sharing and publishing alike, or null when the entries can leave. */
+/** What a teammate without edit access reads, wherever publishing for a group is refused. */
+export const GROUP_PUBLISH_AUTHORITY = "Only teammates who can edit the team workspace can publish. Ask a workspace admin for edit access.";
+/**
+ * Whether this person may publish for a group project: a Weave editor or admin grant in its team workspace, as
+ * Platform and the API require with current group membership (the user, 28 November 2026). A plain group member
+ * with an editor grant can; an admin or owner of the group with only a viewer grant cannot.
+ */
+export function canPublishForGroup(project: { readonly accessRole?: "viewer" | "editor" | "admin" }): boolean {
+  return project.accessRole === "editor" || project.accessRole === "admin";
+}
+const NO_EDIT_ACCESS: Exposure = { state: "locked", line: GROUP_PUBLISH_AUTHORITY, waits: "authority" };
+/**
+ * The lock a linked project puts on publishing, or null when the entries can leave. A person's own card
+ * publishes straight from the draft (DL-155); a group project waits for its team workspace, then for edit
+ * access in it, then for its team draft.
+ */
 function locked(example: SocialState, project: NonNullable<SocialState["project"]>): Exposure | null {
   if (project.workspace === "absent" || project.workspace === "requested") return WORKSPACE_FIRST;
-  if (!example.saved) return SAVE_FIRST;
-  if (project.workspace === "open" && example.saved.place !== "workspace") return TEAM_SAVE_FIRST;
+  if (project.group && !canPublishForGroup(project)) return NO_EDIT_ACCESS;
+  if (project.workspace === "open" && example.saved?.place !== "workspace") return TEAM_SAVE_FIRST;
   return null;
-}
-function sharingOf(draft: DeviceDraft, example: SocialState): Exposure {
-  const project = example.identity ? example.project : null;
-  if (!project)
-    return { state: "locked", line: "Sharing for matching needs a Certified project.", waits: "project" };
-  const lock = locked(example, project);
-  if (lock) return lock;
-  if (!example.shared)
-    return {
-      state: "off",
-      line: project.group
-        ? "Not shared. Only your team sees your needs and offers."
-        : "Not shared. Only you see your needs and offers.",
-      waits: null,
-    };
-  const { entries, until, key } = example.shared;
-  if (key !== null && key !== publicKey(draft, entries))
-    return {
-      state: "changed",
-      line: "Changed since you shared. The earlier version is out of matching, and your changes stay private until you share again.",
-      waits: null,
-    };
-  return {
-    state: "on",
-    line: `${entryCount(chosenEntries(draft, entries))} shared with people signed in${until ? ` until ${fullDate(until)}` : " until closed or withdrawn"}.`,
-    waits: null,
-  };
 }
 /**
  * Publishing puts needs and offers on Certified as public listings of the project; the project itself
@@ -194,81 +177,50 @@ function publishingOf(draft: DeviceDraft, example: SocialState): Exposure | null
       line: `${entryCount(chosenEntries(draft, published.entries))} published on ${fullDate(published.on)}, for anyone to read.`,
       waits: null,
     };
-  // Publishing authority comes from the Certified group, so a plain member reads why there is no action.
-  if (project.group && project.role === "member")
-    return { state: "locked", line: "Only a group admin or owner can publish on Certified.", waits: "authority" };
   return locked(example, project) ?? { state: "off", line: NOT_PUBLIC_LINE, waits: null };
 }
 
 /** What the saving and sharing section shows: the steps open now, the one to take next, and a line for the rest. */
 export interface OpenSteps {
   /** The step to take next; it alone gets the filled button. Null when nothing waits on the person. */
-  readonly lead: "save" | "workspace" | "project" | "share" | null;
-  /** Sharing has a row once it is open, and while the project it needs is the next step. */
-  readonly sharing: Exposure | null;
+  readonly lead: "save" | "workspace" | null;
   /** Publishing has a row once it is open. */
   readonly publishing: Exposure | null;
-  /** The steps still closed and what opens them, so no row repeats a lock. Empty when none is closed. */
+  /** What opens publishing while it is closed, so no row repeats a lock. Empty when it is open or not offered. */
   readonly later: string;
 }
 const OPENS: Record<"project" | "workspace" | "save", string> = {
-  project: "once you save and link a Certified project",
+  project: "once you link a Certified project",
   workspace: "once the team workspace is set up",
-  save: "once you save",
+  save: "once you save it to the team workspace",
 };
-const open = (exposure: Exposure | null): Exposure | null =>
-  exposure && exposure.state !== "locked" ? exposure : null;
 
 /**
- * Chooses the rows for the saving and sharing section. A closed step gets no row of its own: one
- * line under the open rows says what opens it, so the page never shows a button that cannot be used.
+ * Chooses the rows for the saving and sharing section. A closed step gets no row of its own: one line
+ * says what opens it, so the page never shows a button that cannot be used. Sharing for matching has no
+ * row: it ended with DL-155.
  */
 export function openSteps(status: CardStatus, workspace: WorkspaceState | null): OpenSteps {
-  const waiting = workspace === "absent" || workspace === "requested";
-  const kept = status.state === "saved" || status.state === "shared" || status.state === "published";
-  const shareOpen = open(status.sharing);
-  const lead: OpenSteps["lead"] = status.save
-    ? "save"
-    : waiting
-      ? "workspace"
-      : kept && status.sharing?.waits === "project"
-        ? "project"
-        : shareOpen && shareOpen.state !== "on"
-          ? "share"
-          : null;
-  const sharing = lead === "project" ? status.sharing : shareOpen;
-  const publishing = open(status.publishing);
-  const closedSharing = sharing ? null : status.sharing;
-  const closedPublishing = publishing ? null : status.publishing;
-  const lines: string[] = [];
-  const sharingWaits = closedSharing?.waits;
-  const publishingWaits = closedPublishing?.waits;
-  if (sharingWaits && sharingWaits !== "authority")
-    lines.push(
-      publishingWaits === sharingWaits
-        ? `Sharing for matching and publishing open ${OPENS[sharingWaits]}.`
-        : `Sharing for matching opens ${OPENS[sharingWaits]}.`,
-    );
-  else if (publishingWaits && publishingWaits !== "authority") lines.push(`Publishing opens ${OPENS[publishingWaits]}.`);
+  const lead: OpenSteps["lead"] = status.save ? "save" : workspace === "absent" || workspace === "requested" ? "workspace" : null;
+  const publishing = status.publishing && status.publishing.state !== "locked" ? status.publishing : null;
+  const waits = publishing ? null : status.publishing?.waits;
   // Authority is not a step the person can take, so its own sentence says who can.
-  if (closedPublishing && publishingWaits === "authority") lines.push(closedPublishing.line);
-  return { lead, sharing, publishing, later: lines.join(" ") };
+  const later = !waits ? "" : waits === "authority" ? status.publishing!.line : `Publishing opens ${OPENS[waits]}.`;
+  return { lead, publishing, later };
 }
 
-/** What a card that exists only in this browser says, on its page and on its badge in Your Initiatives. */
-export const NOT_SAVED_YET = "Not saved yet";
 /**
- * What a card says while nobody is signed in and it carries the mark of an earlier save. Whether
- * that copy is current cannot be known signed out, so the card never claims it was not saved.
+ * What a card that exists only in this browser says, on its page and on its badge in Your Initiatives.
+ * Nothing is saved privately any more (DL-155): this device and, once published, the project are its places.
  */
-export const SAVED_SIGNED_OUT = "Saved to an account. Sign in to open the saved copy.";
-/** True for a card that some account saved, seen while nobody is signed in. */
-export const savedSignedOut = (draft: DeviceDraft, signedIn: boolean): boolean => !signedIn && !!draft.account.saved;
+export const NOT_SAVED_YET = "On this device";
+/**
+ * What the live account holds for this card: no session, or a session. Nothing is saved privately any
+ * more, and the earlier private saves are gone (DL-155, D49), so the account holds no copy of a card.
+ */
+export type AccountSave = "signed-out" | "none";
 
-/** What the live account holds for this card: no session, nothing, this version, or an earlier one. */
-export type AccountSave = "signed-out" | "none" | "current" | "changed";
-
-/** Saving does not back up source words or files. Said where the person saves. */
+/** Saving to a team does not back up source words or files. Said where the person saves. */
 const SAVING_LIMIT = "Files and conversations stay on this device.";
 
 export function cardStatus(
@@ -278,42 +230,30 @@ export function cardStatus(
   account: AccountSave,
 ): CardStatus {
   const signed = example ? !!example.identity : account !== "signed-out";
-  const sharing = example ? sharingOf(draft, example) : null;
   const publishing = example ? publishingOf(draft, example) : null;
-  const saved = example
-    ? signed
-      ? example.saved
-      : null
-    : account === "current" || account === "changed"
-      ? { place: "private" as const, key: null }
-      : null;
-  const unsaved =
-    !!saved && (example ? saved.key !== null && saved.key !== publicKey(draft) : account === "changed");
-  // Where a save goes now: the linked project's open workspace, otherwise the person's private saves.
+  // Only a team workspace holds a copy of a card now. The example world still seeds a private save
+  // for its own publishing rules, and the card says what is true of it: it is on this device.
+  const saved = example && signed && example.saved?.place === "workspace" ? example.saved : null;
+  const unsaved = !!saved && saved.key !== null && saved.key !== publicKey(draft);
+  // Where a save goes now: only a linked project's open team workspace, its shared team draft (D48).
   const team = signed && example?.project?.workspace === "open" ? example.project.group : null;
-  const rows = { unsaved, save: saveStep(draft, signed, saved, unsaved, team), sharing, publishing };
+  const rows = { unsaved, save: saveStep(draft, signed, saved, unsaved, team), publishing };
   if (saved) {
-    const group = saved.place === "workspace" ? example?.project?.group : null;
+    const group = example?.project?.group;
     return {
-      state: publishing && publishing.state !== "locked" && publishing.state !== "off"
-        ? "published"
-        : sharing?.state === "on" || sharing?.state === "changed"
-          ? "shared"
-          : "saved",
+      state: publishing && publishing.state !== "locked" && publishing.state !== "off" ? "published" : "saved",
       line: unsaved
-        ? group
-          ? "Changed on this device since you saved. Your team still sees the earlier version."
-          : "Changed on this device since you saved."
+        ? "Changed on this device since you saved. Your team still sees the earlier version."
         : group
           ? `Saved in the ${group} workspace. Teammates with access can see it.`
-          : "Saved privately in Weave. Only you can see it.",
+          : "Saved in the team workspace. Teammates with access can see it.",
       ...rows,
     };
   }
   if (!hasDraft(draft)) return { state: "none", line: "", ...rows };
   if (storage === "memory") return { state: "memory", line: "Not stored on this device yet.", ...rows };
-  // Kept in this browser until the person saves it. The words say what is missing, not where it is.
-  return { state: "device", line: savedSignedOut(draft, signed) ? SAVED_SIGNED_OUT : `${NOT_SAVED_YET}.`, ...rows };
+  // Kept in this browser, whatever an earlier private save left on the draft (DL-155, D49).
+  return { state: "device", line: `${NOT_SAVED_YET}.`, ...rows };
 }
 
 function saveStep(
@@ -323,16 +263,12 @@ function saveStep(
   unsaved: boolean,
   team: string | null,
 ): SaveStep | null {
-  if (!intakeComplete(draft)) return null;
-  if (!signed) return { needs: "sign-in", label: "Sign In To Save", note: "" };
-  // A personal save does not follow the person into a team workspace on its own.
-  const moves = !!saved && !!team && saved.place !== "workspace";
-  if (saved && !unsaved && !moves) return null;
+  // Nothing is saved privately any more (DL-155, step 4). Only a team's open workspace takes its card (D48).
+  if (!intakeComplete(draft) || !signed || !team) return null;
+  if (saved && !unsaved) return null;
   return {
     needs: "save",
-    label: unsaved && !moves ? "Save Changes" : team ? "Save To Team Workspace" : "Save Privately",
-    note: team
-        ? `Teammates with access to the ${team} workspace can see it. ${SAVING_LIMIT}`
-        : `Only you can see it. ${SAVING_LIMIT}`,
+    label: unsaved ? "Save Changes" : "Save To Team Workspace",
+    note: `Teammates with access to the ${team} workspace can see it. ${SAVING_LIMIT}`,
   };
 }

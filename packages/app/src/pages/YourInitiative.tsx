@@ -1,10 +1,6 @@
 import { useEffect, useState } from "react";
-import { SaveAction } from "../account/door.tsx";
 import { SignInButton } from "../account/SignInButton.tsx";
 import { InitiativeRecord } from "../initiative/InitiativeRecord.tsx";
-import { LiveExposure } from "../social/LiveExposure.tsx";
-import { PrivateSaveAction } from "../account/PrivateSaveAction.tsx";
-import { activeInitiative } from "../account/active-initiative.ts";
 import { useAccount } from "../account/context.tsx";
 import { teamWorkspacePath } from "../routes.ts";
 import { useDraft } from "../describe/use-draft.ts";
@@ -23,11 +19,12 @@ import { pathTo } from "../routes.ts";
 import { FUNDING_COMMONS } from "../links.ts";
 import { ExampleSave } from "../social/Door.tsx";
 import { PublishInitiative } from "../initiative/PublishInitiative.tsx";
-import { adoptPlan, readPlan } from "../initiative/publish-plan.ts";
+import { ProjectListings } from "../initiative/ProjectListings.tsx";
+import { adoptPlan, readPlan, takeMakePublic } from "../initiative/publish-plan.ts";
 import { DuplicateNotice } from "../social/DuplicateNotice.tsx";
 import { ProjectAction, WorkspaceRow } from "../social/Project.tsx";
 import { editorStorage, PROJECT_EDITORS, readEditorHandoff } from "../initiative/editor-handoff.ts";
-import { ShareAction } from "../social/Share.tsx";
+import { PublishAction } from "../social/Publish.tsx";
 import { useSocialFixture, useSocial } from "../social/context.tsx";
 import { waitingAction, waitingLine } from "../social/words.ts";
 import { ButtonLink } from "../ui/ButtonLink.tsx";
@@ -51,8 +48,9 @@ export function YourInitiative({ fixture }: { fixture?: FixtureContext }) {
   const social = useSocialFixture();
   const liveSocial = useSocial();
   const account = useAccount();
+  // Partners For You reads again after the card's listings change.
   const [matchVersion, setMatchVersion] = useState(0);
-  // Sharing done from Partners For You, which the sharing row in Saving And Sharing reads again.
+  // Public listings changed by Make It Public, which the rows in Saving And Sharing read again.
   const [sharedVersion, setSharedVersion] = useState(0);
   const { draft, ready, error, controller } = useDraft();
   const status = useCardStatus();
@@ -63,9 +61,13 @@ export function YourInitiative({ fixture }: { fixture?: FixtureContext }) {
   const signedInAs = account.state?.user?.id ?? null;
   useEffect(() => {
     if (!ready || (import.meta.env.DEV && fixture)) return;
-    // Only a plan made before sign-in, or by the account signed in now; another account's stays unshown.
-    if (adoptPlan(readPlan((() => { try { return window.sessionStorage; } catch { return undefined; } })(), draft.id), signedInAs))
-      setPublishing(true);
+    // Only a plan made before sign-in, or by the account signed in now; another account's stays unshown. A private
+    // save opened here through its own Make It Public opens the dialog too (D49).
+    const tab = (() => { try { return window.sessionStorage; } catch { return undefined; } })();
+    // Both are read, so an ask is used up even when a plan opens the dialog, and never opens it on a later visit.
+    const planned = adoptPlan(readPlan(tab, draft.id), signedInAs);
+    const asked = takeMakePublic(tab, draft.id);
+    if (planned || asked) setPublishing(true);
   }, [ready, draft.id, signedInAs]);
   const [retrying, setRetrying] = useState(false);
   const checked = intakeComplete(draft);
@@ -79,7 +81,6 @@ export function YourInitiative({ fixture }: { fixture?: FixtureContext }) {
   // The example funding reads strongest fit first, as the live list does.
   const funds = examples && !empty ? strongestFirst(fixture.funding).slice(0, 2) : [];
   const project = example?.identity ? example.project : liveSocial?.mode === "live" ? liveSocial.state.project : null;
-  const active = activeInitiative(draft.account.saved, account.state?.user?.id);
   const save = status.save;
   // A local hint that this account left for an editor with this card. It proves nothing was published.
   const signedInId = liveSocial?.mode === "live" ? liveSocial.state.identity?.id : undefined;
@@ -159,7 +160,7 @@ export function YourInitiative({ fixture }: { fixture?: FixtureContext }) {
         )}
       </Section>
       <Section id="finish-partners" title="Partners For You">
-        {examples ? <ExamplePartners compact /> : <PartnerExperience refreshVersion={matchVersion} mode="preview" separateActions onShared={() => setSharedVersion(v => v + 1)} />}
+        {examples ? <ExamplePartners compact /> : <PartnerExperience refreshVersion={matchVersion} mode="preview" separateActions />}
       </Section>
     </Stack>
   );
@@ -242,8 +243,8 @@ export function YourInitiative({ fixture }: { fixture?: FixtureContext }) {
               <Panel>
                 <Section id="saving-sharing" title="Saving And Sharing">
                   <DuplicateNotice />
-                  {/* Two destinations come first: this device, where the card is, and a Certified project, where
-                      what the person chooses becomes public. A private save in Weave follows (QA notes, 25 November 2026). */}
+                  {/* Two destinations: this device, where the card is, and a Certified project, where what the person
+                      chooses becomes public (QA notes, 25 November 2026). Private saves are gone (DL-155, D49). */}
                   {!example && (
                     <>
                       <p className="rc-meta">On this device: kept in this browser, where only you can see it.</p>
@@ -258,21 +259,13 @@ export function YourInitiative({ fixture }: { fixture?: FixtureContext }) {
                       </StatusLine>
                     </>
                   )}
-                  <StatusLine
-                    actions={
-                      !save ? undefined : example && save.needs === "save" ? (
-                        <ExampleSave size="sm" onFailed={setSaveMessage} />
-                      ) : !example && account.state?.user ? (
-                        <PrivateSaveAction size="sm" variant="secondary" confirm={save.label === "Save Privately"} onFailed={setSaveMessage}>{save.label}</PrivateSaveAction>
-                      ) : (
-                        <SaveAction variant={example ? "primary" : "secondary"} size="sm">
-                          {save.label}
-                        </SaveAction>
-                      )
-                    }
-                  >
-                    {status.line}
-                  </StatusLine>
+                  {/* Nothing is saved privately any more (DL-155, D49). A card only here needs no second line; a team
+                      workspace still takes its card (D48). */}
+                  {(save || status.state !== "device") && (
+                    <StatusLine actions={save && example ? <ExampleSave size="sm" onFailed={setSaveMessage} /> : undefined}>
+                      {status.line}
+                    </StatusLine>
+                  )}
                   {save?.note && <p className="rc-meta">{save.note}</p>}
                   {saveMessage && (
                     <p className="rc-notice" data-tone="warning" role="alert">
@@ -306,25 +299,13 @@ export function YourInitiative({ fixture }: { fixture?: FixtureContext }) {
                     </StatusLine>
                   )}
                   {!example && project?.workspaceId && project.group && <StatusLine actions={<ButtonLink href={teamWorkspacePath(project.workspaceId)} variant="secondary">Open Team Workspace</ButtonLink>}>Your team workspace is ready. This device card stays private until you choose to save it there.</StatusLine>}
-                  {!example && project?.workspaceId && !project.group && project.workspaceId !== active?.id && <StatusLine actions={<ButtonLink href={pathTo("your-initiatives")} variant="secondary">Open Saved Initiative</ButtonLink>}>This project already has a saved initiative. Your device work stays here until you choose to open it.</StatusLine>}
-                  {!example && project && !project.group && active && project.workspaceId === active.id && <LiveExposure saved={{ id: active.id, revision: active.revision, document: active.document, updatedAt: new Date().toISOString() }} owner={active.owner}
-                    readOnly={status.unsaved} onChanged={() => setMatchVersion(v => v + 1)} refreshVersion={sharedVersion} />}
-                  {project && <WorkspaceRow primary={steps.lead === "workspace"} />}
-                  {steps.sharing && (
-                    <StatusLine
-                      actions={
-                        steps.lead === "project" ? (
-                          <ProjectAction variant="primary" size="sm" />
-                        ) : (
-                          <ShareAction variant={steps.lead === "share" ? "primary" : "secondary"} size="sm" />
-                        )
-                      }
-                    >
-                      {steps.sharing.line}
-                    </StatusLine>
+                  {/* A personal project's listings are found by the project: no saved card is behind them (DL-155, D49). */}
+                  {!example && project && !project.group && (
+                    <ProjectListings projectUri={project.uri} refreshVersion={sharedVersion} />
                   )}
+                  {project && <WorkspaceRow primary={steps.lead === "workspace"} />}
                   {steps.publishing && (
-                    <StatusLine actions={<ShareAction start="publish" variant="secondary" size="sm" />}>
+                    <StatusLine actions={<PublishAction variant="secondary" size="sm" />}>
                       {steps.publishing.line}
                     </StatusLine>
                   )}

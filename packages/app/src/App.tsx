@@ -1,9 +1,8 @@
 import { LiveSocialProvider, SocialFixtureProvider, useSocialFixture } from "./social/context.tsx";
 import { AccountDoorProvider } from "./account/door.tsx";
-import { AccountProvider, useAccount } from "./account/context.tsx";
+import { AccountProvider } from "./account/context.tsx";
 import { ForThisAccount } from "./account/SetAside.tsx";
 import { useSetAside } from "./account/set-aside.ts";
-import { accountKey } from "./account/document.ts";
 import { Suspense, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { readFixtures, EXAMPLE_SUBJECT, type FixtureContext } from "./fixtures.ts";
 import { DraftProvider } from "./describe/context.tsx";
@@ -31,6 +30,7 @@ const Settings = lazyPage(() => import("./pages/Settings.tsx").then((page) => pa
 const Shortlist = lazyPage(() => import("./pages/Shortlist.tsx").then((page) => page.Shortlist));
 const YourInitiative = lazyPage(() => import("./pages/YourInitiative.tsx").then((page) => page.YourInitiative));
 const YourInitiatives = lazyPage(() => import("./pages/YourInitiatives.tsx").then((page) => page.YourInitiatives));
+const WeeklyUpdateLink = lazyPage(() => import("./pages/WeeklyUpdateLink.tsx").then((page) => page.WeeklyUpdateLink));
 
 /** The page code a route draws with: its own page, or the record it opens. */
 function pageFor(route: Route): LazyPage<never> {
@@ -50,6 +50,9 @@ function pageFor(route: Route): LazyPage<never> {
     shortlist: Shortlist,
     "your-initiative": YourInitiative,
     "your-initiatives": YourInitiatives,
+    "update-confirm": WeeklyUpdateLink,
+    "update-unsubscribe": WeeklyUpdateLink,
+    "update-accurate": WeeklyUpdateLink,
   };
   return pages[route.name];
 }
@@ -91,6 +94,7 @@ import {
 } from "./routes.ts";
 import type { Presentation, SheetState } from "./ui/DetailSheet.tsx";
 import { Page } from "./ui/Page.tsx";
+import { reportVisit, usageRoute } from "./usage.ts";
 import { FixtureControls } from "./ui/FixtureControls.tsx";
 import { Heading } from "./ui/Heading.tsx";
 import { NarrowLayout } from "./ui/layouts.tsx";
@@ -139,6 +143,12 @@ function content(route: Route, search: string, fixture?: FixtureContext) {
       return <ForThisAccount><YourInitiative fixture={fixture} /></ForThisAccount>;
     case "your-initiatives":
       return <YourInitiatives fixture={fixture} />;
+    case "update-confirm":
+      return <WeeklyUpdateLink action="confirm" />;
+    case "update-unsubscribe":
+      return <WeeklyUpdateLink action="unsubscribe" />;
+    case "update-accurate":
+      return <WeeklyUpdateLink action="accurate" />;
   }
 }
 /** A record's sheet. It outlives its route for a moment, so it can leave with its motion. */
@@ -225,6 +235,10 @@ export function App() {
   const location = useDrawnLocation();
   const { pathname, search } = splitRoute(location);
   const returning = pathname === "/" && new URLSearchParams(search).has("projectConsent");
+  // One view per page drawn, by the page's name only: a filter or search change is not a new page.
+  useEffect(() => {
+    if (!returning) reportVisit("page-viewed", usageRoute(pathname));
+  }, [pathname, returning]);
   const recovery = useRef<{ href: string; result: Promise<string> } | null>(null);
   useEffect(() => {
     if (routePath() !== "/") return;
@@ -275,14 +289,7 @@ export function App() {
 function AppFrame({ location, fixture }: { location: string; fixture?: FixtureContext }) {
   const social = useSocialFixture();
   const device = useDraft();
-  const account = useAccount();
   const setAside = useSetAside();
-  const saved = device.draft.account.saved;
-  const accountSaved =
-    !!account.state?.user &&
-    account.savedCheck === "present" &&
-    saved?.owner === account.state.user.id &&
-    saved.contentKey === accountKey(device.draft);
   const { pathname, search } = splitRoute(location);
   const route = matchRoute(pathname);
   // A record opened inside the app comes up over the page the person was on, and that page stays as it
@@ -345,7 +352,8 @@ function AppFrame({ location, fixture }: { location: string; fixture?: FixtureCo
   const status = headerStatus({
     page: pageRoute?.name,
     setAside: !!setAside,
-    accountSaved: accountSaved || (import.meta.env.DEV && !!fixture && !!social?.state.saved),
+    // Nothing is saved privately any more (DL-155, D49). In the examples a team workspace can hold the card.
+    accountSaved: import.meta.env.DEV && !!fixture && social?.state.saved?.place === "workspace",
     storage: device.storage,
   });
   return (

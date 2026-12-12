@@ -33,7 +33,7 @@ one account door is the Certified example in `src/social`; without one, the real
 sign-in in `src/account` runs. Without that parameter, development uses the real
 device draft too.
 `import.meta.env.DEV` removes invented records and service simulations from
-production. Account saving uses the same-origin API and stays unavailable until its server configuration is enabled.
+production. Sign-in uses the same-origin API and stays unavailable until its server configuration is enabled.
 
 ## Structure
 
@@ -45,7 +45,7 @@ production. Account saving uses the same-origin API and stays unavailable until 
 | `src/pages/` | Pages composed from `src/ui` |
 | `src/describe/` | Validated device drafts, the IndexedDB store of several drafts and its tab sync, the fill that puts words into the four fields, and local extraction adapters |
 | `src/intake/` | Need/offer contracts, review rules, local extraction and checked-card text |
-| `src/initiative/` | The card's status, one line for where it is kept and one row per action, where it opens, a card started from a Certified project, and the public finish to the intake (`publish-plan.ts`, `publish-run.ts`, `PublishInitiative.tsx`, DL-148) |
+| `src/initiative/` | The card's status, one line for where it is kept and one row per action, where it opens, a card started from a Certified project, and the public finish to the intake (`publish-plan.ts`, `publish-run.ts`, `PublishInitiative.tsx`, DL-148), published from the draft with no private save, and Public Listings, beside a card linked to the project, for checking and withdrawing them by the project alone (`ProjectListings.tsx`, DL-155) |
 | `src/social/` | Shared initiative/project screens, the live account and project adapter, sharing/publication dialogs, and development-only example services. Reminders and account deletion remain examples. |
 | `src/partners/` | Partner suggestions: public evidence matched on the device, shown as direct fits and possible fits, with example teams in development; and the public Certified project list on Initiatives and Home, with the starter sources as its fallback |
 | `src/feedback/` | The Feedback tab and sheet on every page, and what it sends to `/api/feedback` (DL-145) |
@@ -69,10 +69,15 @@ production. Account saving uses the same-origin API and stays unavailable until 
 - The theme follows the system until a person chooses one: in Settings, with the header's switch
   on a wide screen (DL-079), or on a phone's You tab (DL-086). All three read and write it through
   `src/theme.ts`, which also says which of index.html's two `theme-color` tags applies (DL-087).
-- Signing in only identifies the person. Saving, sharing for matching and publishing are
-  separate taps with their own rows. Sharing and publishing first show what leaves and
-  who sees it, and a refusal changes nothing (DL-032).
-- Drafts stay on the device until the person saves. The browser uses same-origin account endpoints; the server calls Supabase only after configuration. The content security policy in `vercel.json` allows only this origin. Widen it only
+- Signing in only identifies the person. Publishing is its own tap with its own row, shows
+  what leaves and who sees it first, and a refusal changes nothing (DL-032). Nothing is saved
+  privately or shared for matching any more (DL-155, step 4): the server refuses both by name.
+  The private saves made before are no longer listed, opened, downloaded or deleted (step 7, D49),
+  and no share is still on. A draft that carries the mark of an earlier private save is a device
+  draft: it reads "On this device" and claims no saved copy, while that mark still decides whose
+  the card is (DL-055). Only a group project's team workspace, its shared team draft, still takes
+  a save (D48).
+- Drafts stay on the device until the person makes them public. The browser uses same-origin account endpoints; the server calls Supabase only after configuration. The content security policy in `vercel.json` allows only this origin. Widen it only
   with the change that needs it, such as the Supabase project or model files.
 - Keep the words a person said or typed, their files and unfinished edits in the device draft. A
   browser keeps several drafts, each under its own ID, and Start An Initiative never replaces

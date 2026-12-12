@@ -1,15 +1,14 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
-import { parseDocument, parseSaved, record, type AccountDocument } from "@weave/api/account-contract";
-import { parseMatchingLeads, parseMatchingPreview, parseMatchingSearch, parseMatchingState } from "@weave/api/matching-contract";
-import { accountFixture, fixtureSession } from "../dev/account-fixture.ts";
+import { parseDocument, record, type AccountDocument } from "@weave/api/account-contract";
+import { parseMatchingSearch, parseMatchingState } from "@weave/api/matching-contract";
+import { accountFixture, fixtureSession, seedFixtureSave } from "../dev/account-fixture.ts";
 import { matchingFixture } from "../dev/matching-fixture.ts";
-import { activeInitiative } from "../src/account/active-initiative.ts";
 import { AccountFailure } from "../src/account/client.ts";
 import { loadedDraft } from "../src/account/document.ts";
 import { EMPTY_ASK } from "../src/intake/contracts.ts";
-import { entryReference, matchingRequest } from "../src/partners/matching-client.ts";
+import { matchingRequest } from "../src/partners/matching-client.ts";
 import { localPartnerQuery, rankLocalPartners } from "../src/partners/match.ts";
 import { PUBLIC_PARTNER_EVIDENCE } from "../src/partners/catalog.ts";
 
@@ -28,13 +27,9 @@ const ask = (title: string) => ({
   id: crypto.randomUUID(),
   value: { ...EMPTY_ASK, title, capitalForms: ["intellectual"] },
 });
-async function save(token: string, accountId: string, id: string, document: AccountDocument, expectedRevision = 0) {
-  const result = await accountFixture.POST(post("/api/account", {
-    action: "save", id, accountId, expectedRevision, requestId: crypto.randomUUID(), document,
-  }, token));
-  assert.equal(result.status, 200);
-  return parseSaved(record(await result.json()).saved);
-}
+/** A private save made before Weave stopped taking them (DL-155, step 4); the account endpoint refuses new ones. */
+const save = (token: string, id: string, document: AccountDocument, expectedRevision = 0) =>
+  seedFixtureSave(token, { id, document, expectedRevision });
 async function matching(token: string, initiativeId: string, input: object, status = 200) {
   const result = await matchingFixture(post("/api/matching", { initiativeId, ...input }, token));
   const data = await result.json();
@@ -43,110 +38,43 @@ async function matching(token: string, initiativeId: string, input: object, stat
   return record(data);
 }
 
-test("private Save, selected sharing, evidence, leads and returning account use the same initiative IDs", async () => {
-  const ownerA = crypto.randomUUID(), ownerB = crypto.randomUUID();
-  const first = fixtureSession(ownerA), second = fixtureSession(ownerB);
+/** The fields a matching command names an entry by. */
+const reference = ({ kind, entryId, revision, shareVersion }: { kind: string; entryId: string; revision: number; shareVersion: number }) =>
+  ({ kind, entryId, revision, shareVersion });
+
+// DL-155: sharing for matching has ended (steps 4 and 5), and Weave no longer parses its commands (step 7).
+// `state` still reads, since a team draft publishes from its entry revisions; every share command is refused by name.
+test("sharing for matching has ended: state still reads, and every share command is refused by name", async () => {
+  const owner = crypto.randomUUID(), token = fixtureSession(owner);
   const need = ask("GPS watershed mapping"), privateNeed = ask("Keep this off the network");
-  const offer = ask("GPS mapping training"), secondNeed = ask("Environmental monitoring");
-  const documentA = { ...base, initiative: { ...base.initiative, name: "Watershed A", links: [] }, needs: [need, privateNeed], offers: [] };
-  const documentB = { ...base, initiative: { ...base.initiative, name: "Mapping B", links: ["https://example.org/project"] }, needs: [secondNeed], offers: [offer] };
-  const a = await save(first, ownerA, crypto.randomUUID(), documentA);
-  const b = await save(second, ownerB, crypto.randomUUID(), documentB);
+  const document = { ...base, initiative: { ...base.initiative, name: "Watershed A", links: [] }, needs: [need, privateNeed], offers: [] };
+  const card = await save(token, crypto.randomUUID(), document);
+  const shared = parseMatchingState(await matching(token, card.id, { action: "state" }));
+  assert.deepEqual(shared.entries.map(({ sharing }) => sharing), ["private", "private"], "nothing is shared");
+  assert.equal((await matching(fixtureSession(crypto.randomUUID()), card.id, { action: "state" }, 404)).error, "not_found");
+  const ref = reference(shared.entries.find(({ entryId }) => entryId === need.id)!);
+  const requestId = crypto.randomUUID();
+  for (const command of [
+    { action: "search" }, { action: "leads" },
+    { action: "set_lead", entry: ref, candidateId: "public:at://did:plc:weave-matching-fixture/org.hypercerts.collection/stream-surveys",
+      disposition: "saved", requestId },
+    { action: "withdraw", entries: [ref], requestId },
+    { action: "preview", initiativeRevision: shared.initiativeRevision, entries: [ref] },
+    { action: "share", reviewId: crypto.randomUUID(), requestId },
+    { action: "renew", reviewId: crypto.randomUUID(), requestId },
+  ]) assert.equal((await matching(token, card.id, command, 410)).error, "matching_shares_retired", command.action);
+  // A malformed one is refused by name too, and nothing above changed the state.
+  assert.equal((await matching(token, card.id, { action: "share", reviewId: "not-an-id", requestId }, 410)).error, "matching_shares_retired");
+  assert.equal((await matching(token, card.id, { action: "state", query: "words" }, 400)).error, "invalid_data");
+  assert.deepEqual(parseMatchingState(await matching(token, card.id, { action: "state" })), shared);
 
-  async function prepare(token: string, initiativeId: string, id: string) {
-    const state = parseMatchingState(await matching(token, initiativeId, { action: "state" }));
-    const selected = state.entries.find(({ entryId }) => entryId === id)!;
-    assert.equal(selected.sharing, "private");
-    const review = parseMatchingPreview(await matching(token, initiativeId, {
-      action: "preview", initiativeRevision: state.initiativeRevision, entries: [entryReference(selected)],
-    }));
-    assert.equal(review.entries.length, 1);
-    assert.equal(review.entries[0]?.entryId, id);
-    assert.equal(review.audience, "weave_users");
-    assert.deepEqual(parseMatchingSearch(await matching(token, initiativeId, { action: "search" })).results, []);
-    return review;
-  }
-  const aReview = await prepare(first, a.id, need.id);
-  const bReview = await prepare(second, b.id, offer.id);
-  assert.equal(Object.hasOwn(bReview.summary, "links"), false);
-  const aCommand = { action: "share", reviewId: aReview.reviewId, requestId: crypto.randomUUID() };
-  const aShare = parseMatchingState(await matching(first, a.id, aCommand));
-  assert.deepEqual(await matching(first, a.id, aCommand), aShare);
-  assert.equal((await matching(first, a.id, { ...aCommand, requestId: crypto.randomUUID() }, 409)).error, "matching_conflict");
-  const bShare = parseMatchingState(await matching(second, b.id, { action: "share", reviewId: bReview.reviewId, requestId: crypto.randomUUID() }));
-  assert.equal((await matching(second, a.id, { action: "state" }, 404)).error, "not_found");
-  assert.equal(aShare.entries.find(({ entryId }) => entryId === privateNeed.id)?.sharing, "private");
-
-  const resultsA = parseMatchingSearch(await matching(first, a.id, { action: "search" }));
-  const resultsB = parseMatchingSearch(await matching(second, b.id, { action: "search" }));
-  assert.ok(resultsA.results.some((match) => match.evidenceKind === "confirmed_offer" && match.evidence.type === "shared" && match.evidence.entryId === offer.id));
-  assert.ok(resultsA.results.some((match) => match.evidenceKind === "inferred_capability" && match.evidence.type === "public"));
-  assert.ok(resultsB.results.some((match) => match.evidenceKind === "confirmed_need" && match.evidence.type === "shared" && match.evidence.entryId === need.id));
-  assert.ok(resultsB.results.some((match) => match.evidenceKind === "potential_use" && match.evidence.type === "public"));
-  assert.ok(resultsA.results.every(({ query }) => query.entryId === need.id));
-  assert.equal(resultsA.coverage.modelVersion, null);
-
-  const candidate = resultsA.results.find(({ evidence }) => evidence.type === "shared" && evidence.entryId === offer.id)!;
-  const aEntry = aShare.entries.find(({ entryId }) => entryId === need.id)!;
-  const saveLead = { action: "set_lead", entry: entryReference(aEntry), candidateId: candidate.candidateId, disposition: "saved", requestId: crypto.randomUUID() };
-  assert.equal(parseMatchingLeads(await matching(first, a.id, saveLead)).leads[0]?.disposition, "saved");
-  const dismiss = { ...saveLead, disposition: "dismissed", requestId: crypto.randomUUID() };
-  assert.equal(parseMatchingLeads(await matching(first, a.id, dismiss)).leads[0]?.disposition, "dismissed");
-  await matching(first, a.id, { ...saveLead, requestId: crypto.randomUUID() });
-
-  const bEntry = bShare.entries.find(({ entryId }) => entryId === offer.id)!;
-  const renew = parseMatchingPreview(await matching(second, b.id, {
-    action: "preview", initiativeRevision: bShare.initiativeRevision, entries: [entryReference(bEntry)],
-  }));
-  const renewed = parseMatchingState(await matching(second, b.id, { action: "renew", reviewId: renew.reviewId, requestId: crypto.randomUUID() }));
-  const withdraw = { action: "withdraw", entries: [entryReference(bEntry)], requestId: crypto.randomUUID() };
-  await matching(second, b.id, withdraw, 409);
-  await matching(second, b.id, { ...withdraw, entries: [entryReference(renewed.entries.find(({ entryId }) => entryId === offer.id)!)], requestId: crypto.randomUUID() });
-  assert.ok(parseMatchingSearch(await matching(first, a.id, { action: "search" })).results.every(({ candidateId }) => candidateId !== candidate.candidateId));
-  assert.equal((await accountFixture.POST(post("/api/account", { action: "sign_out" }, first))).status, 200);
-  assert.equal((await matching(first, a.id, { action: "leads" }, 401)).error, "sign_in_required");
-  const returning = fixtureSession(ownerA);
-  const loaded = await accountFixture.GET(new Request(`${origin}/api/account?id=${a.id}`, { headers: { Cookie: `weave_local_account=${returning}` } }));
-  const draft = loadedDraft(parseSaved(record(await loaded.json()).saved), ownerA);
-  assert.equal(activeInitiative(draft.account.saved, ownerA)?.id, a.id);
-  assert.equal(activeInitiative(draft.account.saved, ownerB), null);
-  assert.deepEqual(draft.needs.items.map(({ id }) => id), [need.id, privateNeed.id]);
-  assert.equal(parseMatchingLeads(await matching(returning, a.id, { action: "leads" })).leads[0]?.evidenceStatus, "unavailable");
-  await save(returning, ownerA, a.id, { ...documentA, needs: [privateNeed] }, a.revision);
-  assert.equal(parseMatchingLeads(await matching(returning, a.id, { action: "leads" })).leads[0]?.entryId, need.id);
-  const remove = {
-    action: "set_lead", entry: { kind: "need", entryId: need.id },
-    candidateId: candidate.candidateId, disposition: "removed", requestId: crypto.randomUUID(),
-  };
-  assert.deepEqual(parseMatchingLeads(await matching(returning, a.id, remove)).leads, []);
-});
-
-test("a private edit after preview invalidates that preview and an edited share requires another review", async () => {
-  const owner = crypto.randomUUID(), id = crypto.randomUUID(), token = fixtureSession(owner);
-  const need = ask("Mapping training");
-  const document = { ...base, needs: [need], offers: [] };
-  const saved = await save(token, owner, id, document);
-  const preview = async () => {
-    const state = parseMatchingState(await matching(token, id, { action: "state" }));
-    return parseMatchingPreview(await matching(token, id, {
-      action: "preview", initiativeRevision: state.initiativeRevision, entries: [entryReference(state.entries[0]!)],
-    }));
-  };
-  const review = await preview();
-  const changed = { ...document, initiative: { ...document.initiative, name: "A more specific name" } };
-  await save(token, owner, id, changed, saved.revision);
-  await matching(token, id, { action: "share", reviewId: review.reviewId, requestId: crypto.randomUUID() }, 409);
-  const current = await preview();
-  const share = parseMatchingState(await matching(token, id, { action: "share", reviewId: current.reviewId, requestId: crypto.randomUUID() }));
-  const edited = { ...changed, needs: [{ ...need, value: { ...need.value, title: "GPS mapping workshop" } }] };
-  await save(token, owner, id, edited, share.initiativeRevision);
-  const state = parseMatchingState(await matching(token, id, { action: "state" }));
-  assert.equal(state.entries[0]?.entryId, need.id);
-  assert.equal(state.entries[0]?.sharing, "needs_review");
-  assert.equal(parseMatchingSearch(await matching(token, id, { action: "search" })).results.length, 0);
-  const next = await preview();
-  await matching(token, id, { action: "renew", reviewId: next.reviewId, requestId: crypto.randomUUID() }, 409);
-  await matching(token, id, { action: "share", reviewId: next.reviewId, requestId: crypto.randomUUID() });
+  // A returning account reads the same state by the same initiative ID, and the account no longer opens the card (D49).
+  assert.equal((await accountFixture.POST(post("/api/account", { action: "sign_out" }, token))).status, 200);
+  assert.equal((await matching(token, card.id, { action: "state" }, 401)).error, "sign_in_required");
+  const returning = fixtureSession(owner);
+  assert.deepEqual(parseMatchingState(await matching(returning, card.id, { action: "state" })), shared);
+  const loaded = await accountFixture.GET(new Request(`${origin}/api/account?id=${card.id}`, { headers: { Cookie: `weave_local_account=${returning}` } }));
+  assert.deepEqual([loaded.status, await loaded.json()], [410, { error: "private_saves_retired" }]);
 });
 
 test("browser client uses no-store POST with cancellation and refuses a response for another initiative", async (t) => {
@@ -188,7 +116,7 @@ test("private Certified suggestions download workspace evidence once and rank bo
   const token = fixtureSession(owner);
   const id = crypto.randomUUID();
   const need = ask("GPS watershed mapping"), offer = ask("Environmental monitoring training");
-  await save(token, owner, id, { ...base, needs: [need], offers: [offer] });
+  await save(token, id, { ...base, needs: [need], offers: [offer] });
   const handler = projectEvidenceFixture(origin);
   const requests: unknown[] = [];
   const originalFetch = globalThis.fetch;
@@ -211,7 +139,10 @@ test("private Certified suggestions download workspace evidence once and rank bo
     assert.deepEqual(requests, [{ action: "public_evidence", workspaceId: id }]);
     const state = parseMatchingState(await matching(token, id, { action: "state" }));
     assert.ok(state.entries.every(({ sharing }) => sharing === "private"));
-    assert.deepEqual(parseMatchingSearch(await matching(token, id, { action: "search" })).results, []);
+    assert.equal((await matching(token, id, { action: "search" }, 410)).error, "matching_shares_retired");
+    // The project's published listings are matched on the server: here the fixture's other project offers training.
+    const listed = parseMatchingSearch(await matching(token, id, { action: "listing_search" }));
+    assert.ok(listed.results.some(({ evidence, query }) => evidence.type === "listing" && query.entryId === need.id));
   } finally {
     globalThis.fetch = originalFetch;
   }
@@ -236,7 +167,7 @@ test("the fixture links a personal project to the saved card, as the workspace c
   const owner = crypto.randomUUID(), other = crypto.randomUUID();
   const token = fixtureSession(owner), otherToken = fixtureSession(other);
   const id = crypto.randomUUID();
-  await save(token, owner, id, { ...base, needs: [ask("GPS watershed mapping")] });
+  await save(token, id, { ...base, needs: [ask("GPS watershed mapping")] });
   const link = { action: "link", projectUri: personal, initiativeId: id, expectedRevision: 1 };
   const linked = { status: "linked", workspaceId: id, accessRole: "admin", projectUri: personal, cid: "bafyfixture" };
 
@@ -349,15 +280,13 @@ test("membership consent returns to the same workspace and finishes once", async
   }
 });
 
-test("team editing shares only selected entries, invalidates edits and denies viewer commands", async () => {
-  const { FIXTURE_TEAM_ID, FIXTURE_TEAM_EDITOR, FIXTURE_SECOND_TEAM_ID, FIXTURE_SECOND_EDITOR,
-    projectEvidenceFixture } = await import("../dev/matching-fixture.ts");
+test("team editing still saves, team state still reads, and nobody on a team can search, keep or withdraw a share", async () => {
+  const { FIXTURE_TEAM_ID, FIXTURE_TEAM_EDITOR, projectEvidenceFixture } = await import("../dev/matching-fixture.ts");
   const { FIXTURE_ACCOUNT_ID } = await import("../dev/account-fixture.ts");
   const { requestTeamWorkspace, saveTeamWorkspace } = await import("../src/partners/team-workspace.ts");
   const { matchingRequest } = await import("../src/partners/matching-client.ts");
   const handler = projectEvidenceFixture(origin);
-  const tokens = { editor: fixtureSession(FIXTURE_TEAM_EDITOR), viewer: fixtureSession(FIXTURE_ACCOUNT_ID),
-    second: fixtureSession(FIXTURE_SECOND_EDITOR) };
+  const tokens = { editor: fixtureSession(FIXTURE_TEAM_EDITOR), viewer: fixtureSession(FIXTURE_ACCOUNT_ID) };
   let token = tokens.editor;
   const signal = new AbortController().signal;
   const original = globalThis.fetch;
@@ -367,6 +296,7 @@ test("team editing shares only selected entries, invalidates edits and denies vi
     return input === "/api/projects" ? handler(request) : matchingFixture(request);
   };
   try {
+    // A group project keeps its shared team draft (D48, revised 28 November 2026).
     let team = (await requestTeamWorkspace(FIXTURE_TEAM_ID, signal)).saved!;
     const need = { ...team.document.needs[0]!, value: { ...team.document.needs[0]!.value,
       title: "GPS watershed mapping", capitalForms: ["intellectual"] } };
@@ -381,55 +311,18 @@ test("team editing shares only selected entries, invalidates edits and denies vi
     await assert.rejects(saveTeamWorkspace(FIXTURE_TEAM_ID, { ...firstSave,
       expectedRevision: team.revision, requestId: crypto.randomUUID() }, signal), { code: "workspace_edit_required" });
 
-    token = tokens.second;
-    const initialSecond = (await requestTeamWorkspace(FIXTURE_SECOND_TEAM_ID, signal)).saved!;
-    const second = await saveTeamWorkspace(FIXTURE_SECOND_TEAM_ID, { expectedRevision: initialSecond.revision,
-      requestId: crypto.randomUUID(), document: { ...initialSecond.document,
-        offers: initialSecond.document.offers.map((entry) => ({ ...entry, value: { ...entry.value,
-          title: "GPS watershed mapping training" } })),
-      } }, signal);
-    const initial = await matchingRequest(second.id, "state", {}, signal);
-    const secondReview = await matchingRequest(second.id, "preview", { initiativeRevision: second.revision,
-      entries: initial.entries.filter(({ kind }) => kind === "offer").map(entryReference) }, signal);
-    await matchingRequest(second.id, "share", { reviewId: secondReview.reviewId, requestId: crypto.randomUUID() }, signal);
-    const findTeam = async () => {
-      token = tokens.second;
-      return (await matchingRequest(second.id, "search", {}, signal)).results.filter(({ counterpart }) => counterpart.id === team.id);
-    };
-    assert.deepEqual(await findTeam(), []);
-    token = tokens.editor;
-    const state = await matchingRequest(team.id, "state", {}, signal);
-    assert.ok(state.entries.every(({ sharing }) => sharing === "private"));
-    const ref = state.entries.find(({ kind }) => kind === "need")!;
-    const review = await matchingRequest(team.id, "preview", { initiativeRevision: team.revision,
-      entries: [entryReference(ref)] }, signal);
-    token = tokens.viewer;
-    await assert.rejects(matchingRequest(team.id, "preview", { initiativeRevision: team.revision,
-      entries: [entryReference(ref)] }, signal), { code: "workspace_edit_required" });
-    await assert.rejects(matchingRequest(team.id, "share", { reviewId: review.reviewId,
-      requestId: crypto.randomUUID() }, signal), { code: "workspace_edit_required" });
-    token = tokens.editor;
-    await matchingRequest(team.id, "share", { reviewId: review.reviewId, requestId: crypto.randomUUID() }, signal);
-    assert.equal((await findTeam()).length, 1);
-    token = tokens.editor;
-    const selected = (await matchingRequest(team.id, "state", {}, signal)).entries.find(({ kind }) => kind === "need")!;
-    const oldReview = await matchingRequest(team.id, "preview", { initiativeRevision: team.revision,
-      entries: [entryReference(selected)] }, signal);
-    team = await saveTeamWorkspace(team.id, { expectedRevision: team.revision, requestId: crypto.randomUUID(),
-      document: { ...team.document, needs: [{ ...need, value: { ...need.value, description: "Updated GPS watershed mapping" } }] } }, signal);
-    assert.deepEqual(await findTeam(), []);
-    token = tokens.editor;
-    await assert.rejects(matchingRequest(team.id, "share", { reviewId: oldReview.reviewId, requestId: crypto.randomUUID() }, signal),
-      { code: "matching_conflict" });
-    const current = (await matchingRequest(team.id, "state", {}, signal)).entries.find(({ kind }) => kind === "need")!;
-    const renewed = await matchingRequest(team.id, "preview", { initiativeRevision: team.revision,
-      entries: [entryReference(current)] }, signal);
-    await matchingRequest(team.id, "share", { reviewId: renewed.reviewId, requestId: crypto.randomUUID() }, signal);
-    assert.equal((await findTeam()).length, 1);
-    token = tokens.editor;
-    const shared = (await matchingRequest(team.id, "state", {}, signal)).entries.find(({ kind }) => kind === "need")!;
-    await matchingRequest(team.id, "withdraw", { entries: [entryReference(shared)], requestId: crypto.randomUUID() }, signal);
-    assert.deepEqual(await findTeam(), []);
+    // Publishing a team's saved card reads its entries' revisions from `state`, and a viewer may search its listings.
+    for (const who of [tokens.editor, tokens.viewer]) {
+      token = who;
+      const state = await matchingRequest(team.id, "state", {}, signal);
+      assert.equal(state.initiativeRevision, team.revision);
+      const listed = await matchingRequest(team.id, "listing_search", {}, signal);
+      assert.ok(listed.results.some(({ evidence, query }) => evidence.type === "listing" && query.entryId === need.id));
+      const ref = reference(state.entries.find(({ kind }) => kind === "need")!);
+      for (const command of [{ action: "search" }, { action: "leads" }, { action: "withdraw", entries: [ref], requestId: crypto.randomUUID() },
+        { action: "preview", initiativeRevision: team.revision, entries: [ref] }])
+        assert.equal((await matching(who, team.id, command, 410)).error, "matching_shares_retired", command.action);
+    }
   } finally {
     globalThis.fetch = original;
   }
@@ -465,4 +358,79 @@ test("a team save review shows the card and its entries, never raw saved fields"
   assert.deepEqual(card.offers.map((offer) => offer.title), base.offers.map((offer) => offer.value.title));
   const unreadable = { ...base, initiative: { ...base.initiative, name: 7 } } as unknown as AccountDocument;
   assert.equal(documentCard(unreadable), null, "a document that cannot show as a card shows nothing rather than failing");
+});
+
+test("a draft's kept need finds another project's published offer in the snapshot, as a direct fit from that project (DL-155)", async () => {
+  const { privatePartnerQueries, projectSuggestions, rankCertifiedSuggestions } = await import("../src/partners/certified-suggestions.ts");
+  const workspace = crypto.randomUUID();
+  const benProject = "at://did:plc:benbbbbbbbbbbbbbbbbbbbbb/org.hypercerts.collection/3mlistingben1";
+  const listing = (title: string, rkey: string) => ({
+    uri: `at://did:plc:benbbbbbbbbbbbbbbbbbbbbb/com.regencommons.weave.supportListing/${rkey}`, cid: `b${"d".repeat(58)}`,
+    projectUri: benProject, projectName: "Ben's seed library", kind: "offer" as const, title, description: "",
+    capitalForms: ["intellectual"], createdAt: new Date(Date.now() - 60_000).toISOString(), expiresAt: null,
+  });
+  const need = ask("Weekend volunteers for our seed library");
+  const queries = privatePartnerQueries(workspace, 0, [need], []);
+  const matches = rankCertifiedSuggestions(workspace, queries, [],
+    [listing("Seed library volunteers on weekends", "3mlstdaaaaaaa"), listing("Bike repair", "3mlstnaaaaaaa")]);
+  assert.deepEqual(matches.map(({ candidateId, evidenceKind, action }) => [candidateId, evidenceKind, action]), [[
+    `listing:at://did:plc:benbbbbbbbbbbbbbbbbbbbbb/com.regencommons.weave.supportListing/3mlstdaaaaaaa`, "confirmed_offer", "open_listing",
+  ]]);
+  const [project] = projectSuggestions(matches, queries);
+  assert.equal(project?.id, benProject);
+  assert.equal(project?.name, "Ben's seed library");
+  assert.equal(project?.fits.length, 1);
+});
+
+test("a project with two published offers that fit one need names that need once (DL-155)", async () => {
+  const { privatePartnerQueries, projectSuggestions, rankCertifiedSuggestions } = await import("../src/partners/certified-suggestions.ts");
+  const workspace = crypto.randomUUID();
+  const benProject = "at://did:plc:benbbbbbbbbbbbbbbbbbbbbb/org.hypercerts.collection/3mlistingben1";
+  const listing = (title: string, rkey: string) => ({
+    uri: `at://did:plc:benbbbbbbbbbbbbbbbbbbbbb/com.regencommons.weave.supportListing/${rkey}`, cid: `b${"d".repeat(58)}`,
+    projectUri: benProject, projectName: "Ben's seed library", kind: "offer" as const, title, description: "",
+    capitalForms: ["intellectual"], createdAt: new Date(Date.now() - 60_000).toISOString(), expiresAt: null,
+  });
+  const queries = privatePartnerQueries(workspace, 0, [ask("Weekend volunteers for our seed library")], []);
+  const matches = rankCertifiedSuggestions(workspace, queries, [], [
+    listing("Seed library volunteers on weekends", "3mlstdaaaaaaa"), listing("Weekend seed library volunteers", "3mlsteaaaaaaa")]);
+  assert.equal(matches.length, 2);
+  const [project] = projectSuggestions(matches, queries);
+  assert.equal(project?.fits.length, 1);
+  assert.equal(project?.fits[0]?.match, matches[0]);
+});
+
+test("the server's listing matches lead, the device's follow, a candidate shows once per entry, and server public evidence stays out (DL-155)", async () => {
+  const { withListingMatches } = await import("../src/partners/certified-suggestions.ts");
+  const query = { kind: "need" as const, entryId: crypto.randomUUID(), revision: 0 };
+  const listing = (rkey: string) => ({ query, candidateId: `listing:at://did:plc:benbbbbbbbbbbbbbbbbbbbbb/com.regencommons.weave.supportListing/${rkey}`,
+    counterpart: { id: "at://did:plc:benbbbbbbbbbbbbbbbbbbbbb/org.hypercerts.collection/3mlistingben1", name: "Ben" },
+    evidenceKind: "confirmed_offer" as const, action: "open_listing" as const, reciprocal: false, reasons: [], unknowns: [],
+    evidence: { type: "listing" as const, uri: `at://did:plc:benbbbbbbbbbbbbbbbbbbbbb/com.regencommons.weave.supportListing/${rkey}`,
+      cid: `b${"d".repeat(58)}`, title: "Offer", passage: "Offer", createdAt: new Date().toISOString(), expiresAt: null } });
+  const publicMatch = (project: string) => ({ ...listing("3mlstxaaaaaaa"), candidateId: `public:${project}`, evidenceKind: "inferred_capability" as const,
+    action: "open_source" as const, evidence: { type: "public" as const, id: project, projectUri: project, projectName: "P", sourceUri: project,
+      sourceUrl: "https://example.org", cid: "c", contentHash: "h", fieldPath: "f", passage: "p", sourceCreatedAt: new Date().toISOString(),
+      sourceIndexedAt: null, fetchedAt: new Date().toISOString(), extractionVersion: "x", kind: "work" as const } });
+  const device = [listing("3mlstdaaaaaaa"), publicMatch("at://did:plc:a/org.hypercerts.collection/1")];
+  const server = [publicMatch("at://did:plc:b/org.hypercerts.collection/2"), listing("3mlsteaaaaaaa"), listing("3mlstdaaaaaaa")];
+  // The server's public evidence never joins: the device ranks public projects by each entry's place and limits.
+  assert.deepEqual(withListingMatches(device, server).map(({ candidateId }) => candidateId.slice(-14)), [
+    "/3mlsteaaaaaaa", "/3mlstdaaaaaaa", "rcerts.collection/1".slice(-14),
+  ]);
+});
+
+test("a server match for an entry this draft no longer holds draws no card, so the empty line shows (DL-155)", async () => {
+  const { privatePartnerQueries, projectSuggestions, withListingMatches } = await import("../src/partners/certified-suggestions.ts");
+  const workspace = crypto.randomUUID();
+  const queries = privatePartnerQueries(workspace, 0, [ask("Weekend volunteers for our seed library")], []);
+  const uri = "at://did:plc:benbbbbbbbbbbbbbbbbbbbbb/com.regencommons.weave.supportListing/3mlstdaaaaaaa";
+  const orphan = { query: { kind: "need" as const, entryId: crypto.randomUUID(), revision: 0 }, candidateId: `listing:${uri}`,
+    counterpart: { id: "at://did:plc:benbbbbbbbbbbbbbbbbbbbbb/org.hypercerts.collection/3mlistingben1", name: "Ben" },
+    evidenceKind: "confirmed_offer" as const, action: "open_listing" as const, reciprocal: false, reasons: [], unknowns: [],
+    evidence: { type: "listing" as const, uri, cid: `b${"d".repeat(58)}`, title: "Offer", passage: "Offer",
+      createdAt: new Date().toISOString(), expiresAt: null } };
+  const matches = withListingMatches([], [orphan]);
+  assert.equal(matches.length, 1);
+  assert.deepEqual(projectSuggestions(matches, queries), []);
 });

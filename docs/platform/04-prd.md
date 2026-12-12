@@ -10,6 +10,11 @@ evidence, including projects that have stated no needs or offers. The
 [build plan and UI handoff](05-technical-spec.md#76-build-plan-and-ui-handoff)
 define completion before interface polish. Inferred fit never asserts availability.
 
+Saving revision, 26 and 28 November 2026 (DL-155, D48): a need or offer lives on a
+person's device, in a group project's shared team draft, or in public as a support
+listing. Personal private saves and sharing for matching with signed-in Weave users
+are retired; see the [removal plan](08-accounts-and-saving.md#retiring-private-saves-and-weave-only-sharing).
+
 Companion documents: [proposal brief](01-proposal-brief.md) · [business model canvas](02-business-model-canvas.md) · [logical architecture](03-logical-architecture.md) · [technical spec](05-technical-spec.md) · [research digest](06-research-digest.md) · [agent scaffolding](07-agent-scaffolding.md) · [saving and accounts](08-accounts-and-saving.md) · [open decisions](open-decisions.md) · [design system](../../DESIGN.md)
 
 The [4 November prototype review](prototype/review-decisions.md) records earlier interface decisions. The Certified and matching decisions in this PRD and [Saving and accounts](08-accounts-and-saving.md) guide the current preview and design handoff.
@@ -73,8 +78,8 @@ Personas are deliberately framed by lens rather than by organisation type, becau
 - Match: a scored, explained suggestion between an initiative and a partner, or an initiative and an opportunity. Opportunity matches show a solo score and a partnership score.
 - Recipe: a partnership forming around an opportunity or a shared problem. It names the base (the opportunity or problem), the ingredients needed (lenses and forms of capital), who has joined, status (forming, drafting, submitted, funded, not this time) and a working doc. This is the Partnerships tab of the hub doc, made live.
 - Place: a bioregion, subrealm, realm, watershed basin, country or a custom named place. Initiatives relate to places as based in, works in, or global.
-- Pulse: the weekly email digest, personal to each initiative and region.
-- Account: the internal Weave record that owns saved initiatives, reached through a proven Certified identity. It is created or retrieved automatically after Certified sign-in, with no separate registration or credentials. It is not membership.
+- Pulse: the weekly email digest for a linked project, or for a region.
+- Account: the internal Weave record for a proven Certified identity, which holds the session, project links and workspace grants, and any private saves made before DL-155 until they are removed (D49). It is created or retrieved automatically after Certified sign-in, with no separate registration or credentials. It is not membership.
 - Member: a Regen Commons member profile (existing data model). A person becomes a member only by choosing to apply.
 - Steward: a council member with the existing steward role; stewards tidy, they do not filter.
 
@@ -108,7 +113,7 @@ Each step must be completable by voice only, by typing only, and by upload only.
 - Recipes: open a recipe from an opportunity or a problem; name the ingredients needed; others join with what they bring; a working doc link; status. Recipes are visible to members by default and optionally public.
 - Places: a bioregion or watershed page lists initiatives, open needs, offers, opportunities with regional scope, and recipes forming. Later it carries a synthesised "needs of this place" summary built from consented records.
 - The live Funding Commons catalog stays working while the app's Funding page is built; its matching panel will use the person's initiative instead of a local project profile.
-- Pulse: a weekly email per initiative: new partners, opportunities closing within three weeks in your themes and places, needs in your watershed you could meet, recipes that need your ingredient, and a one-tap "still accurate" link that refreshes the record's confirmed date.
+- Pulse: a weekly email per linked project with listings currently published: new partners for its listings, opportunities closing within three weeks in its themes and places, and a one-tap "still accurate" link that records when the project confirmed its listings. Needs in your watershed you could meet, and recipes that need your ingredient, join once places and recipes exist.
 
 ### 6.4 Steward experience
 
@@ -128,7 +133,7 @@ Intake and records
 - R2 The four public initiative fields are the only ones asked for. Stage, lenses, themes, beneficiaries, languages and eligibility details are derived from the description, locations and links, and shown in pencil for confirmation or correction. Scale is not a separate field.
 - R3 At most four needs and four offers can be added per initiative, with a counter and an explicit notice if extraction hears more; a list saved with five under the earlier limit stays readable and saveable (DL-111). Each card has Change Details and Remove, and Continue keeps what is still in pencil; every applicable form of capital (multi-select of all eight, shown alike), place scope, timeframe or capacity, exchange terms and status (open, met, withdrawn, expired).
 - R4 Location capture that accepts free text, "global", multiple places, and an optional pin or place search; the system attaches bioregion, subrealm, realm, watershed basin and country, shown as removable chips.
-- R5 Editing after saving with revision history; records show last confirmed date; records unconfirmed for 180 days are marked "may be out of date" and excluded from pulse suggestions until confirmed.
+- R5 Editing with revision history: a device draft keeps its device backups (DL-112), and a group project's team draft keeps its revision; a published listing changes only when it is published again or withdrawn (DL-155); records show last confirmed date; records unconfirmed for 180 days are marked "may be out of date" and excluded from pulse suggestions until confirmed.
 - R6 Import of the September 2026 hub doc rows and the existing local project profiles as unconfirmed records for their owners to claim. Imported records show in pencil until claimed.
 
 AI assistance
@@ -141,11 +146,11 @@ AI assistance
 
 Matching
 
-- R12 Match an owner's needs and offers against current shared Weave entries and permitted public Certified project evidence in the first release. Network participation requires a verified Certified project link and one open shared entry. A counterpart drawn from public evidence can have neither a Weave account nor stated needs or offers. Compare needs with offers/capabilities and offers with needs/evidenced potential uses. Label inferred capability and potential benefit separately from confirmed entries and public statements; explain the particular entry and supporting passage. [Build contract](05-technical-spec.md#72-cross-initiative-matching-r12-r16).
+- R12 Match an owner's needs and offers against published support listings and permitted public Certified project evidence in the first release. A draft is compared on the device; only published listings take part in other initiatives' results (DL-155, which replaces shared Weave entries). A counterpart drawn from public evidence can have neither a Weave account nor stated needs or offers. Compare needs with offers/capabilities and offers with needs/evidenced potential uses. Label inferred capability and potential benefit separately from confirmed entries and public statements; explain the particular entry and supporting passage. [Build contract](05-technical-spec.md#72-cross-initiative-matching-r12-r16).
 - R13 Opportunity matching that reuses the existing thematic-fit, readiness and research-priority engine for the solo score.
 - R14 Partnership scoring through team slots: for each strong-but-gated opportunity, show its partner requirements, candidates per requirement, a team fit and reasons, and one action requesting introductions to the selected partners after confirmation. Support several partners where the fund has several asks, replacing the fixed one-or-two-partner presentation. Funding cards summarise how many asks the list could cover. Private initiatives see counts, never candidate names. The source of structured asks and the scoring contract remain D29; fit is never eligibility.
 - R15 Feedback loop: save, dismiss with reason, and introduction outcomes are recorded and used to tune weights; exposure caps keep any one initiative or funder from dominating pulses.
-- R16 Anyone can browse public initiatives and funding. Opportunity matching can run for device drafts. Personalized partner suggestions require a verified Certified project link and workspace access. Linked initiatives can see named public-source suggestions computed locally against a bounded public snapshot while keeping their entries private. Matching against other representatives’ shared entries requires a Certified session, authority to act in the linked project workspace, and selected shared entries. Both evidence sources belong in Partners; their authorization and processing paths remain distinct. No private Weave records enter another person's results or the public index. A private query or embedding is never silently sent to a server or cloud model.
+- R16 Anyone can browse public initiatives and funding. Opportunity and partner suggestions can run for device drafts, computed locally against a bounded public snapshot of published listings and project evidence, with nothing about the draft sent. Publishing a need or offer requires a Certified session and authority to publish for the project (DL-155). Both evidence sources belong in Partners; their processing paths remain distinct. Since step 5 of the [removal plan](08-accounts-and-saving.md#retiring-private-saves-and-weave-only-sharing), matching on the server takes a project's own published listings as its queries, for members of that project's workspace, and searches other projects' published listings and public project evidence; entries shared with Weave users no longer match, and a partner is kept on the device's shortlist. No unpublished entry enters another person's results or the public index. A private query or embedding is never silently sent to a server or cloud model.
 
 Places and curation
 
@@ -161,7 +166,7 @@ Recipes and introductions
 
 Pulse and notifications
 
-- R23 Opt-in weekly pulse per saved initiative, off by default, with new partners, closing opportunities, regional needs, recipes needing an ingredient, and the "still accurate" confirmation; unsubscribe and frequency controls; regional pulses for stewards and funders who opt in.
+- R23 Opt-in weekly pulse per linked project with listings currently published, off by default ([D50](open-decisions.md#for-the-builders)), built only from public data: new partners for its listings, closing opportunities in its themes and places, and the "still accurate" confirmation of its listings; regional needs and recipes needing an ingredient join once places and recipes exist. Only people who can publish for the project opt in, with an email address they type and confirm. Unsubscribe and frequency controls; regional pulses for stewards and funders who opt in.
 - R24 Future transactional emails: introduction requests and acceptances, recipe updates and steward notices, using separately consented contact details. Certified owns sign-in messages; Weave does not send a saving code or welcome email.
 
 Accounts, membership and access
@@ -169,7 +174,7 @@ Accounts, membership and access
 - R25 Certified is the only Weave sign-in flow for new and returning users. A verified Certified identity establishes the internal Weave account/session through Supabase. No separate Weave registration, password, email-code flow, account linking, migration or fallback identity path. Weave requests no email access for private saving; a public Certified project is not required.
 - R26 A platform profile per account, linked to a Regen Commons member profile only when one exists; a separate "apply for membership" path that pre-fills the six-step application from the initiative, offered in context and never straight after saving.
 - R27 Visibility levels: private, network and public, chosen by the owner, with private as the default; and sharing scopes: open directory networks, knowledge commons, off by default. Changing scope stops future sharing and emits a retraction event to connected networks. Stewards cannot read private initiatives.
-- R28 Access tiers configurable by stewards: open (anyone can browse, Certified users can save and share from an owned initiative), members-first (saving open, matches and pulse for members and people who have applied), members-only (whole platform behind membership). Phase 0 and 1 run open; the council can tighten later without a code change.
+- R28 Access tiers configurable by stewards: open (anyone can browse, Certified users can publish for a project they have authority for), members-first (saving open, matches and pulse for members and people who have applied), members-only (whole platform behind membership). Phase 0 and 1 run open; the council can tighten later without a code change.
 
 Interoperability and knowledge
 
@@ -188,10 +193,10 @@ Saving and accounts
 
 - R36 Saving is separate from signing in and sharing. After Certified sign-in, an explicit Save stores the checked initiative privately. The callback restores the task but never uploads, loads or publishes the draft.
 - R37 Browsing public initiatives, searching funding, preparing device drafts, several in one browser, using local AI, copying draft text, and reading help or privacy pages are available signed out (DL-112).
-- R38 Offer “Sign in with Certified” when the person chooses to save privately or add a need or offer to an owned initiative. Explain the benefit before redirecting. Not now keeps the device draft. Sharing always requires a separate choice.
+- R38 Offer “Sign in with Certified” when the person chooses to make an initiative public or add a need or offer to an owned initiative. Explain the benefit before redirecting. Not now keeps the device draft. Sharing always requires a separate choice.
 - R39 Certified owns its code and consent screens. Weave persists device work before redirecting, resumes the safe return task, and preserves the draft through cancellation, expired state, provider error and a mail-app round trip. A failed handoff offers retry through Certified, not another sign-in method.
-- R40 One Certified identity reaches the same internal account and saved initiatives on return. Signing in never merges or replaces drafts. Save and Load are explicit; Load backs up the complete device draft before replacement. Switching initiatives reuses the active session.
-- R41 A card always says whether it is saved: "Not saved yet" while it exists only in this browser, or where it is saved. The app header says only Saved, or Not saved when this browser could not store the latest changes. Two tabs on one draft never stop each other: the latest edit wins and the replaced version is kept as a device backup (DL-112).
+- R40 One Certified identity reaches the same internal account and saved initiatives on return. Signing in never merges or replaces drafts. Nothing new is saved privately (DL-155); opening a private save made before is explicit and backs up the complete device draft before replacement. Switching initiatives reuses the active session.
+- R41 A card always says where it is: "On this device" while it exists only in this browser, or where it is saved or public. The app header says only Saved, or Not saved when this browser could not store the latest changes. Two tabs on one draft never stop each other: the latest edit wins and the replaced version is kept as a device backup (DL-112).
 - R42 People can export everything and delete their account, which deletes private initiatives and retracts anything shared.
 - R43 Introductions open once the initiative is shared (give to get); an introduction then shows the full card to one recipient after confirmation, without changing its visibility.
 

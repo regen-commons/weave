@@ -1,26 +1,22 @@
 /** Development only. Real HTTP command parsing over ephemeral, fictional matching data. */
 import { createMatchingHandlers } from "@weave/api/matching";
-import {
-  parseMatchingPreview, parseMatchingSearch, matchingCandidateId,
-  type MatchingEntryRef, type MatchingEntryState, type MatchingLead, type MatchingPreview, type MatchingState,
-} from "@weave/api/matching-contract";
-import { PARTNER_ENGINE_VERSION, rankPartnerMatches, type ProjectEvidence, type SharedPartnerEntry } from "@weave/api/partner-matcher";
+import type { MatchingProvider } from "../../api/src/matching-provider.ts";
+import { parseMatchingSearch, type MatchingEntryRef, type MatchingEntryState } from "@weave/api/matching-contract";
+import { PARTNER_ENGINE_VERSION, rankPartnerMatches, type ListingPartnerEntry, type ProjectEvidence } from "@weave/api/partner-matcher";
 import { parseTeamDocument, type AccountDocument, type JsonObject, type SavedInitiative } from "@weave/api/account-contract";
 import { createProjectHandler } from "../../api/src/project-http.ts";
 import { sessionCookies } from "../../api/src/account-http.ts";
 import { AccountError } from "../../api/src/account-provider.ts";
-import { FIXTURE_ACCOUNT_ID, fixtureActor, fixtureDeleted, fixtureInitiative, fixtureReferences } from "./account-fixture.ts";
+import { FIXTURE_ACCOUNT_ID, fixtureActor, fixtureInitiative } from "./account-fixture.ts";
 import accountExample from "../../api/src/test-data/account.json" with { type: "json" };
 
 const DAY = 86_400_000;
 const conflict = (): never => { throw new AccountError(409, "matching_conflict"); };
 const entryKey = ({ kind, entryId }: Pick<MatchingEntryRef, "kind" | "entryId">) => `${kind}:${entryId}`;
-type Row = MatchingEntryState & { value: JsonObject; summary: JsonObject | null; reviewedRevision: number | null };
+/** A saved entry as matching state reports it. Nothing is shared any more (DL-155), so every entry is private. */
+type Row = MatchingEntryState & { value: JsonObject };
 type RecordState = { account: string; revision: number; entries: Map<string, Row> };
 const cards = new Map<string, RecordState>();
-const reviews = new Map<string, { preview: MatchingPreview; until: number }>();
-const requests = new Map<string, { input: string; response: MatchingState | { initiativeId: string; leads: MatchingLead[] } }>();
-const privateLeads = new Map<string, Map<string, MatchingLead>>();
 
 function reconcile(account: string, saved: SavedInitiative) {
   const previous = cards.get(saved.id);
@@ -34,10 +30,7 @@ function reconcile(account: string, saved: SavedInitiative) {
       entries.set(key, {
         kind, entryId, value, status: value.status as Row["status"],
         revision: (old?.revision ?? 0) + (old && !changed ? 0 : 1),
-        shareVersion: old?.shareVersion ?? 0,
-        sharing: changed && old.sharing === "shared" ? "needs_review" : old?.sharing ?? "private",
-        confirmedAt: old?.confirmedAt ?? null, expiresAt: old?.expiresAt ?? null,
-        reviewedRevision: old?.reviewedRevision ?? null, summary: old?.summary ?? null,
+        shareVersion: 0, sharing: "private", confirmedAt: null, expiresAt: null,
       });
     }
   }
@@ -46,16 +39,8 @@ function reconcile(account: string, saved: SavedInitiative) {
   return result;
 }
 
-function entryState({ value: _value, summary: _summary, reviewedRevision: _reviewed, ...state }: Row): MatchingEntryState {
-  return {
-    ...state, sharing: state.sharing === "shared" && state.expiresAt !== null && Date.parse(state.expiresAt) <= Date.now() ? "expired" : state.sharing,
-  };
-}
-
-function projection(initiativeId: string, row: Row): SharedPartnerEntry[] {
-  if (entryState(row).sharing !== "shared" || row.status !== "open" || !row.summary || !row.confirmedAt) return [];
-  const { kind, entryId, revision, value, summary, confirmedAt, expiresAt } = row;
-  return [{ initiativeId, kind, entryId, revision, value, summary, confirmedAt, expiresAt }];
+function entryState({ value: _value, ...state }: Row): MatchingEntryState {
+  return state;
 }
 
 function reviewSummary({ initiative }: AccountDocument) {
@@ -169,13 +154,8 @@ const requested = new Set<string>();
  * same personal project, so each keeps its own link, as each person's own project would have one.
  */
 const soloLinks = new Map<string, string>();
-// Deletion refuses a card that a project link or a support listing still refers to, as the database does.
-// Its sharing for matching and its saved partners go with it (weave-initiative-deletion-stale-references.sql).
-fixtureReferences((id) => [...soloLinks.values()].includes(id)
-  || [...supportRows.values()].some((row) => row.workspaceId === id));
-// A deleted card's entries leave matching and its own partners go with it; other people's partners naming
-// it stay theirs and read as unavailable.
-fixtureDeleted((id) => { cards.delete(id); privateLeads.delete(id); });
+/** The personal links made to publish from a draft, with no saved card behind them (DL-155). */
+const cardlessLinks = new Set<string>();
 const teamSaves = new Map<string, SavedInitiative>();
 const saveRequests = new Map<string, { input: string; saved: SavedInitiative }>();
 export function fixtureTeam(token: string, id: string) {
@@ -239,6 +219,24 @@ function supportCommand(token: string, actor: string, command: SupportCommand) {
   const projectUri = link[0].slice(actor.length + 1), repository = projectUri.split("/")[2]!;
   const rows = () => [...supportRows.values()].filter((row) => row.workspaceId === command.workspaceId);
   if (command.action === "support_state") return { workspaceId: command.workspaceId, listings: rows().map(supportResult), nextCursor: null };
+  if (command.action === "support_review" && "entry" in command) {
+    // As the draft review in weave-publish-from-draft.sql: the record is built from the fields sent, and
+    // no saved revision is named. A listing already public must be withdrawn first.
+    const earlier = supportRows.get(supportKey(command.workspaceId, command.kind, command.entryId));
+    if (earlier && earlier.status !== "withdrawn") throw new AccountError(409, "support_conflict");
+    if (command.expiresAt && Date.parse(command.expiresAt) <= Date.now()) throw new AccountError(400, "invalid_support_command");
+    // Publishing again after a withdrawal keeps the listing's first date, as the SQL does.
+    const { entry } = command, now = new Date().toISOString();
+    const createdAt = typeof earlier?.record.createdAt === "string" ? earlier.record.createdAt : now;
+    const record: JsonObject = { $type: "com.regencommons.weave.supportListing", projectUri, kind: command.kind,
+      ...(command.expiresAt ? { expiresAt: command.expiresAt } : {}), title: entry.title,
+      ...(entry.description ? { description: entry.description } : {}), capitalForms: [...entry.capitalForms],
+      ...(entry.lenses?.length ? { lenses: [...entry.lenses] } : {}), status: "open", createdAt, updatedAt: now };
+    const reviewId = crypto.randomUUID(), until = Date.now() + 10 * 60_000;
+    supportReviews.set(reviewId, { actor, workspaceId: command.workspaceId, kind: command.kind, entryId: command.entryId, record, until });
+    return { reviewId, audience: "public-atproto", destination: repository, record, expectedRevision: 0,
+      expectedEntryRevision: 0, reviewExpiresAt: new Date(until).toISOString() };
+  }
   if (command.action === "support_review") {
     const { saved } = fixtureInitiative(token, command.workspaceId);
     if (saved.revision !== command.expectedRevision) throw new AccountError(409, "support_conflict");
@@ -268,7 +266,9 @@ function supportCommand(token: string, actor: string, command: SupportCommand) {
       throw new AccountError(409, "support_conflict");
     supportReviews.delete(command.reviewId);
     const granted = publishPermission === "granted";
-    const row: SupportRow = { workspaceId: command.workspaceId, kind: review.kind, entryId: review.entryId, rkey: fixtureTid(),
+    // A listing published again after a withdrawal keeps its record key, so its address stays the same.
+    const rkey = supportRows.get(supportKey(command.workspaceId, review.kind, review.entryId))?.rkey ?? fixtureTid();
+    const row: SupportRow = { workspaceId: command.workspaceId, kind: review.kind, entryId: review.entryId, rkey,
       operationId: crypto.randomUUID(), status: granted ? "published" : "publish_pending", record: review.record,
       cid: granted ? fixtureCid() : null, attempted: granted, problem: granted ? null : "authorization_required", repository };
     supportRows.set(supportKey(command.workspaceId, review.kind, review.entryId), row);
@@ -289,6 +289,17 @@ function supportCommand(token: string, actor: string, command: SupportCommand) {
   }
   throw new AccountError(400, "invalid_project_command");
 }
+
+/** Another project's published offer, as Weave's record holds it once read back (DL-155, step 5). */
+const publishedListings = [{
+  kind: "offer", uri: "at://did:plc:weave-matching-fixture/com.regencommons.weave.supportListing/3mfixtureoffr",
+  cid: `b${"f".repeat(58)}`, projectUri: sourceUri, projectName: "Stream Survey Lab (fixture)",
+  record: {
+    $type: "com.regencommons.weave.supportListing", projectUri: sourceUri, kind: "offer",
+    title: "GPS watershed mapping training", description: "A two-day field course for volunteer stream monitors.",
+    capitalForms: ["intellectual"], status: "open", createdAt: "2026-11-20T00:00:00.000Z",
+  },
+}];
 
 export const projectEvidenceFixture = (origin: string) => createProjectHandler({
   origin,
@@ -317,20 +328,25 @@ export const projectEvidenceFixture = (origin: string) => createProjectHandler({
     if (command.action === "list_projects") return { projects: [...fixtureProjects, ...ownProjects(actor.userId)].filter(p =>
       command.target.kind === "personal" ? !p.groupDid : p.groupDid === command.target.groupDid),
       ...(command.target.kind === "group" ? { certifiedRole: command.target.groupDid === groupDid && actor.userId === FIXTURE_TEAM_ADMIN ? "owner" : "member" } : {}) };
-    // As the workspace candidate's link_result: a personal link opens only while its owner's card exists.
+    // As link_result in weave-publish-from-draft.sql: the person whose repository holds the project holds its
+    // personal link, with or without a saved card. Links here are kept per account, so the owner is the actor.
     const token = sessionCookies(false).token(request) ?? "";
     const soloLink = (projectUri: string) => {
       const workspaceId = soloLinks.get(`${actor.userId} ${projectUri}`);
       if (!workspaceId) return null;
-      try { fixtureInitiative(token, workspaceId); } catch { return { status: "access_required" } as const; }
       return { status: "linked", workspaceId, accessRole: "admin", projectUri, cid: "bafyfixture" } as const;
+    };
+    // As discovery: the workspace list names a personal link only with the saved card it is anchored on.
+    const anchored = (workspaceId: string) => {
+      if (cardlessLinks.has(workspaceId)) return false;
+      try { fixtureInitiative(token, workspaceId); return true; } catch { return false; }
     };
     if (command.action === "list_workspaces") return { workspaces: [
       ...(teamRoles.has(actor.userId) ? [{ workspaceId: FIXTURE_TEAM_ID,
         projectUri: groupUri, kind: "group", accessRole: teamRoles.get(actor.userId), project: fixtureProjects[0] }] : []),
       ...[...fixtureProjects, ...ownProjects(actor.userId)].flatMap((project) => {
         const link = soloLink(project.uri);
-        return link?.status === "linked" ? [{ workspaceId: link.workspaceId, projectUri: project.uri, kind: "personal", accessRole: "admin", project }] : [];
+        return link && anchored(link.workspaceId) ? [{ workspaceId: link.workspaceId, projectUri: project.uri, kind: "personal", accessRole: "admin", project }] : [];
       }),
     ], pendingSetups: [] };
     if (command.action === "lookup") {
@@ -339,14 +355,21 @@ export const projectEvidenceFixture = (origin: string) => createProjectHandler({
       return soloLink(command.projectUri)
         ?? { status: requested.has(command.projectUri) ? "pending" : "unlinked", projectUri: command.projectUri };
     }
-    // A personal project links to the person's saved card at its current revision, keeping the card's ID.
-    // A project already linked returns that canonical link, as the workspace candidate does.
+    // A personal project links to the person's saved card at its current revision, keeping the card's ID, or,
+    // to publish from a draft, to no card at a new ID (DL-155). A project already linked returns that
+    // canonical link, as the workspace candidate does.
     if (command.action === "link") {
       const project = [...fixtureProjects, ...ownProjects(actor.userId)].find(({ uri }) => uri === command.projectUri);
       if (!project) throw new AccountError(404, "project_not_found");
       if (project.groupDid) throw new AccountError(400, "invalid_project_command");
       const existing = soloLink(project.uri);
       if (existing) return existing;
+      if (command.initiativeId === undefined) {
+        const workspaceId = crypto.randomUUID();
+        cardlessLinks.add(workspaceId);
+        soloLinks.set(`${actor.userId} ${project.uri}`, workspaceId);
+        return soloLink(project.uri);
+      }
       if (fixtureInitiative(token, command.initiativeId).saved.revision !== command.expectedRevision)
         throw new AccountError(409, "project_conflict");
       soloLinks.set(`${actor.userId} ${project.uri}`, command.initiativeId);
@@ -413,133 +436,32 @@ export const projectEvidenceFixture = (origin: string) => createProjectHandler({
       workspaceId: command.workspaceId, corpusVersion: "certified-fixture", status: "bounded",
       indexedAt: now, availableUntil: new Date(Date.now() + 300_000).toISOString(),
       truncated: false, evidence: publicEvidence.map((row) => ({ ...row, fetchedAt: now })),
+      listings: publishedListings, listingsTruncated: false,
     };
   },
 });
 
-const counterpart: SharedPartnerEntry[] = [{
-  initiativeId: "30000000-0000-4000-8000-000000000001",
-  entryId: "30000000-0000-4000-8000-000000000002",
-  kind: "offer",
-  revision: 1,
-  summary: { name: "Watershed Workshop (fixture)", locations: [], isGlobal: true },
-  value: {
-    title: "Watershed mapping training", description: "Hands-on GPS mapping workshop.",
-    capitalForms: ["intellectual"], placeScope: "anywhere", exchangeTerms: ["open"], status: "open",
+const matchingProvider: MatchingProvider = {
+  async execute(token, command) {
+    const { initiativeId, action } = command;
+    const team = isFixtureTeam(initiativeId) ? fixtureTeam(token, initiativeId) : null;
+    const { account, saved } = team ?? fixtureInitiative(token, initiativeId);
+    // Matching starts from a saved team card; an empty workspace has nothing to match yet.
+    if (!saved) throw new AccountError(404, "not_found");
+    const card = reconcile(team ? initiativeId : account, saved);
+    if (action === "state")
+      return { initiativeId, initiativeRevision: card.revision, entries: [...card.entries.values()].map(entryState) };
+    // DL-155, step 5: partners for the workspace's published listings. The fixture takes the card's open entries
+    // as its listings and matches them against the other project's published offer in the dev snapshot.
+    const queries = [...card.entries.values()].flatMap(({ kind, entryId, status, value }) => status === "open"
+      ? [{ initiativeId, entryId, revision: 0, kind, value, summary: reviewSummary(saved.document) as JsonObject }] : []);
+    const listings: ListingPartnerEntry[] = publishedListings.map(({ kind, uri, cid, projectUri, projectName, record }) => ({
+      kind: kind as "offer", uri, cid, projectUri, projectName, title: record.title, description: record.description,
+      capitalForms: record.capitalForms, createdAt: record.createdAt, expiresAt: null }));
+    return parseMatchingSearch({ initiativeId, results: rankPartnerMatches({ queries, listings }), coverage: {
+      shared: queries.length ? "available" : "not_joined", external: "partial", corpusVersion: "local-fictional-corpus",
+      modelVersion: null, engineVersion: PARTNER_ENGINE_VERSION,
+    } });
   },
-  confirmedAt: new Date().toISOString(),
-  expiresAt: new Date(Date.now() + DAY).toISOString(),
-}];
-
-export const matchingFixture = createMatchingHandlers({
-  secureCookies: false,
-  provider: {
-    async execute(token, command) {
-      const { initiativeId, action } = command;
-      const team = isFixtureTeam(initiativeId) ? fixtureTeam(token, initiativeId) : null;
-      const { account, saved } = team ?? fixtureInitiative(token, initiativeId);
-      // Matching starts from a saved team card; an empty workspace has nothing to match yet.
-      if (!saved) throw new AccountError(404, "not_found");
-      if (team?.accessRole === "viewer" && !["state", "search", "leads"].includes(action))
-        throw new AccountError(403, "workspace_edit_required");
-      const card = reconcile(team ? initiativeId : account, saved);
-      const state = () => ({
-        initiativeId, initiativeRevision: card.revision, entries: [...card.entries.values()].map(entryState),
-      });
-      const select = (refs: MatchingEntryRef[]) => refs.map((ref) => {
-        const row = card.entries.get(entryKey(ref));
-        if (!row || row.revision !== ref.revision || row.shareVersion !== ref.shareVersion) return conflict();
-        return row;
-      });
-      const allShared = () => [...counterpart, ...[...cards.entries()].flatMap(([id, candidate]) =>
-        candidate.account === (team ? initiativeId : account) ? [] : [...candidate.entries.values()].flatMap((row) => projection(id, row)))];
-      const resultLeads = () => ({
-        initiativeId,
-        leads: [...(privateLeads.get(initiativeId)?.values() ?? [])].map((lead): MatchingLead => ({
-          ...lead, evidenceStatus: card.entries.has(entryKey(lead)) &&
-            (lead.candidateId === `public:${sourceUri}` || allShared().some((item) =>
-              lead.candidateId === `weave:${item.initiativeId}:${item.kind}:${item.entryId}`)) ? "current" : "unavailable",
-        })),
-      });
-      const search = (rows: Row[]) => rankPartnerMatches({
-        queries: rows.flatMap((row) => projection(initiativeId, row)), shared: allShared(), publicEvidence,
-      });
-      if (action === "state") return state();
-      if (action === "leads") return resultLeads();
-      if (action === "search") {
-        const rows = command.entries ? select(command.entries) : [...card.entries.values()];
-        if (command.entries && rows.some((row) => !projection(initiativeId, row).length)) return conflict();
-        return parseMatchingSearch({ initiativeId, results: search(rows), coverage: {
-          shared: rows.some((row) => projection(initiativeId, row).length) ? "available" : "not_joined",
-          external: "partial", corpusVersion: "local-fictional-corpus", modelVersion: null, engineVersion: PARTNER_ENGINE_VERSION,
-        } });
-      }
-      if (action === "preview") {
-        if (command.initiativeRevision !== card.revision) return conflict();
-        const rows = select(command.entries);
-        if (rows.some((row) => row.status !== "open" || !(row.value.capitalForms as unknown[]).length)) return conflict();
-        const expiry = command.expiresAt ? Date.parse(command.expiresAt) : null;
-        if (expiry !== null && expiry <= Date.now()) return conflict();
-        const reviewId = crypto.randomUUID();
-        const preview = parseMatchingPreview({
-          initiativeId, reviewId, initiativeRevision: card.revision, audience: "weave_users",
-          summary: reviewSummary(saved.document), expiresAt: expiry === null ? null : new Date(expiry).toISOString(),
-          entries: rows.map(({ kind, entryId, revision, shareVersion, value }) => ({ kind, entryId, revision, shareVersion, value })),
-        });
-        reviews.set(reviewId, { preview, until: Date.now() + 15 * 60_000 });
-        return preview;
-      }
-      if (!("requestId" in command)) return conflict();
-      const key = `${account}/${command.requestId}`;
-      const input = JSON.stringify(command);
-      const previous = requests.get(key);
-      if (previous) {
-        if (previous.input !== input) return conflict();
-        return previous.response;
-      }
-      if (action === "set_lead") {
-        const id = matchingCandidateId(command.candidateId);
-        const leads = privateLeads.get(initiativeId) ?? new Map<string, MatchingLead>();
-        const leadId = `${entryKey(command.entry)}/${id}`;
-        if (command.disposition === "removed") leads.delete(leadId);
-        else {
-          const [row] = select([command.entry]);
-          if (!row || !search([row]).some(({ candidateId }) => candidateId === id)) return conflict();
-          leads.set(leadId, {
-            kind: row.kind, entryId: row.entryId, candidateId: id, disposition: command.disposition,
-            updatedAt: new Date().toISOString(), evidenceStatus: "current",
-          });
-        }
-        privateLeads.set(initiativeId, leads);
-        const response = resultLeads();
-        requests.set(key, { input, response });
-        return response;
-      }
-      if (action === "withdraw") {
-        for (const row of select(command.entries)) {
-          row.sharing = "withdrawn";
-          row.shareVersion++;
-        }
-      } else if (action === "share" || action === "renew") {
-        const review = reviews.get(command.reviewId);
-        if (!review || review.until <= Date.now() || review.preview.initiativeId !== initiativeId ||
-            review.preview.initiativeRevision !== card.revision) return conflict();
-        const rows = select(review.preview.entries);
-        if (rows.some((row) => row.status !== "open" || (action === "renew" &&
-            (row.reviewedRevision !== row.revision || row.sharing === "withdrawn")))) return conflict();
-        for (const row of rows) {
-          row.sharing = "shared";
-          row.shareVersion++;
-          row.reviewedRevision = row.revision;
-          row.summary = review.preview.summary;
-          row.confirmedAt = new Date().toISOString();
-          row.expiresAt = review.preview.expiresAt;
-        }
-        reviews.delete(command.reviewId);
-      }
-      const response = state();
-      requests.set(key, { input, response });
-      return response;
-    },
-  },
-}).POST;
+};
+export const matchingFixture = createMatchingHandlers({ secureCookies: false, provider: matchingProvider }).POST;

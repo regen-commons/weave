@@ -26,6 +26,7 @@ export const ENDPOINTS = {
   mcp: { methods: ["GET", "POST", "DELETE"], load: () => import("./mcp.ts") },
   projects: { methods: ["POST"], load: () => import("./projects.ts") },
   "public-initiative": { methods: ["GET"], load: () => import("./public-initiative.ts") },
+  pulse: { methods: ["POST"], load: () => import("./pulse.ts") },
   "public-projects": { methods: ["GET"], load: () => import("./public-projects.ts") },
   "record-image": { methods: ["GET", "HEAD"], load: () => import("./record-image.ts") },
   "record-page": { methods: ["GET", "HEAD"], load: () => import("./record-page.ts") },

@@ -45,8 +45,8 @@ test("storage failure, competing edits and unavailable sign-in keep the tab and 
   assert.equal(available.getSnapshot().draft.composer, "edited while connecting");
 });
 test("an email-free account is signed in and old email-code protocol responses are rejected", () => {
-  for (const email of [null, undefined, ""]) assert.equal(accountState({ available: true, signIn: "certified", user: { id: "b1000000-0000-4000-8000-000000000001", email }, items: [] }).user?.email, null);
-  assert.throws(() => accountState({ available: true, otpDigits: 8, user: null, items: [] }));
+  for (const email of [null, undefined, ""]) assert.equal(accountState({ available: true, signIn: "certified", user: { id: "b1000000-0000-4000-8000-000000000001", email } }).user?.email, null);
+  assert.throws(() => accountState({ available: true, otpDigits: 8, user: null }));
 });
 test("every callback result has a fixed message; only a finished sign-in is not a failure", () => {
   for (const result of signInResults) {
@@ -80,10 +80,10 @@ test("coming back from Certified opens a dialog only to finish saving or to say 
   assert.equal(doorOnReturn("anything-else", false, false), null);
 });
 
-test("the account dialog offers Save only to the account the card belongs to (DL-055)", () => {
-  // Back from a sign-in that began at Save, as account B on a device holding account A's card.
+test("the account dialog says another account's card is theirs, and offers no Save at all (DL-055, DL-155)", () => {
+  // Signed in as account B on a device holding account A's card.
   assert.equal(doorShows("keep", true, true), "another-accounts-card");
-  assert.equal(doorShows("keep", true, false), "save");
+  assert.equal(doorShows("keep", true, false), "sign-in", "the account's own card shows the account, with nothing to save");
   // Signed out, nothing is set aside and nothing is offered but the sign-in.
   assert.equal(doorShows("keep", false, false), "sign-in");
   for (const intent of ["sign-in", "certified"] as const)
