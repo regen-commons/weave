@@ -1,6 +1,7 @@
 import "@regen-commons/design-system/css";
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
+import { reportBrowserErrors } from "./usage.ts";
 import { applyTheme, readTheme } from "./theme.ts";
 import { App, preloadPage } from "./App.tsx";
 import { connectReviewPage } from "./prototype.ts";
@@ -47,3 +48,5 @@ createRoot(root).render(
 
 // Offline support, once the page has loaded and the browser is idle. The prototype has no worker.
 if (!__WEAVE_PROTOTYPE__) registerWorkerWhenIdle(window);
+// Errors nothing caught, by type and Weave's own frames, when usage reporting is on.
+reportBrowserErrors(window);

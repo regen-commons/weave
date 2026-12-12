@@ -12,7 +12,11 @@
  * - Team workspaces and publishing are separate choices with their own readers, and a share made
  *   before can be withdrawn (`src/social/LiveExposure.tsx`).
  * - The assistant sends no words to a cloud model. When usage analytics are enabled, Weave's server
- *   sends limited events to PostHog (`src/usage.ts`, `@weave/api` usage).
+ *   sends limited events to PostHog: sign-in and search steps under a random ID per attempt; page
+ *   names and a few actions under a random ID per tab visit that lapses after 30 quiet minutes; a
+ *   browser error's type and Weave's own minified frames, never its message; and the API route and
+ *   error type when a server request fails. No URL, record ID, words, account or IP address is sent
+ *   (`src/usage.ts`, `@weave/api` usage-contract and usage).
  * - Talking uses speech on the device where the browser has it; elsewhere the browser's own speech
  *   service, only after the person agrees (`src/describe/speech.ts`,
  *   `src/describe/speech-consent.ts`). That service is the browser's, and it may send the audio away.
@@ -157,7 +161,10 @@ export const DATA_POLICY: readonly { title: string; body: readonly string[] }[] 
   {
     title: "Other Services",
     body: [
-      "Weave may send PostHog the steps you reach when you sign in or search. Each attempt gets a new random code so PostHog can count where attempts stop. The events contain no account details, search words or initiative contents. PostHog can keep these events for up to a year.",
+      "Weave may send PostHog the pages you open and a few steps you take: signing in, searching, saving to a team, publishing and adding to your shortlist. Each page is sent by its name, such as Funding, never by its address or the record on it.",
+      "Each sign-in or search attempt gets its own random code. The rest of a visit shares one random code, which this tab forgets after 30 minutes without activity. PostHog can see where people stop, but it cannot connect one visit to another or to you.",
+      "When something on a page breaks, Weave sends the kind of error and where it happened in Weave's own code, never the error's message, which could contain what you typed. Weave's server also tells PostHog which part of Weave failed when one of its own requests fails.",
+      "The events contain no account details, search words, initiative contents or internet address. PostHog can keep these events for up to a year.",
       "Weave skips these events if your browser sends Global Privacy Control. Session replay and automatic click tracking are off. The services that host Weave and handle sign-in keep their own request logs.",
     ],
   },

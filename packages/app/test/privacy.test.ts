@@ -283,3 +283,15 @@ test("what the copy says about feedback is what the sheet and the server do", ()
   assert.match(read("../api/src/mcp-limit.ts"), /const callers = new Map<string, Count>\(\);/u);
   assert.match(read("../api/src/feedback.test.ts"), /only the feedback leaves: no cookie, no header of the person's, no redirect followed, one fixed address/u);
 });
+
+test("the data policy says what PostHog receives, by the contract's events, and what it never does", () => {
+  const section = DATA_POLICY.find(({ title }) => title === "Other Services")!.body.join(" ");
+  for (const step of ["signing in", "searching", "saving to a team", "publishing", "adding to your shortlist"])
+    assert.match(section, new RegExp(step, "u"));
+  assert.match(section, /never by its address or the record on it/u);
+  assert.match(section, /forgets after 30 minutes without activity/u);
+  assert.match(section, /never the error's message/u);
+  assert.match(section, /no account details, search words, initiative contents or internet address/u);
+  assert.match(section, /Global Privacy Control/u);
+  assert.match(section, /Session replay and automatic click tracking are off/u);
+});

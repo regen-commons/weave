@@ -20,6 +20,11 @@
       "source": "./src/account-contract.ts",
       "default": "./dist/account-contract.js"
     },
+    "./usage-contract": {
+      "types": "./src/usage-contract.ts",
+      "source": "./src/usage-contract.ts",
+      "default": "./dist/usage-contract.js"
+    },
     "./health": {
       "types": "./src/health.ts",
       "source": "./src/health.ts",
