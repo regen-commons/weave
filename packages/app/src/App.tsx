@@ -94,6 +94,7 @@ import {
 } from "./routes.ts";
 import type { Presentation, SheetState } from "./ui/DetailSheet.tsx";
 import { Page } from "./ui/Page.tsx";
+import { reportVisit, usageRoute } from "./usage.ts";
 import { FixtureControls } from "./ui/FixtureControls.tsx";
 import { Heading } from "./ui/Heading.tsx";
 import { NarrowLayout } from "./ui/layouts.tsx";
@@ -234,6 +235,10 @@ export function App() {
   const location = useDrawnLocation();
   const { pathname, search } = splitRoute(location);
   const returning = pathname === "/" && new URLSearchParams(search).has("projectConsent");
+  // One view per page drawn, by the page's name only: a filter or search change is not a new page.
+  useEffect(() => {
+    if (!returning) reportVisit("page-viewed", usageRoute(pathname));
+  }, [pathname, returning]);
   const recovery = useRef<{ href: string; result: Promise<string> } | null>(null);
   useEffect(() => {
     if (routePath() !== "/") return;

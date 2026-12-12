@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { busyProps } from "../account/busy.ts";
 import { useAccount } from "../account/context.tsx";
+import { reportVisit } from "../usage.ts";
 import { AccountFailure, accountMessage } from "../account/client.ts";
 import { SignInButton } from "../account/SignInButton.tsx";
 import { LENS_LABELS } from "../describe/contracts.ts";
@@ -102,10 +103,14 @@ export function PublishInitiative({ open, onClose, onPublished }: { open: boolea
         keep(await prepareListings(plan, browserRequests, signal));
       } else if (step === "publish") {
         const result = await publishListings(plan, browserRequests, signal, keep);
-        if (result.results.some((item) => item.state === "published")) onPublished();
+        const published = result.results.some((item) => item.state === "published");
+        if (published) reportVisit("listings-published");
+        if (result.results.some((item) => item.state === "unconfirmed" || item.state === "conflict")) reportVisit("listings-failed");
+        if (published) onPublished();
       }
     } catch (error) {
       if (current.signal.aborted) return;
+      if (step === "publish" && !(error instanceof AccountFailure && error.code === "project_consent_required")) reportVisit("listings-failed");
       if (error instanceof AccountFailure && error.code === "project_consent_required") setConsent(true);
       else setProblem(error instanceof AccountFailure ? accountMessage(error) : error instanceof Error ? error.message : accountMessage(error));
     } finally {
