@@ -1803,7 +1803,7 @@ The API's `observeApi` also sends `weave-api-failure` for each exception or 5xx:
 
 The server sends no account details, search text, initiative contents, error messages, browser URLs, referrers, cookies, or client IP addresses to PostHog. Person profile processing and GeoIP are off on every event. Weave honors Global Privacy Control and uses no PostHog browser SDK, autocapture, or session replay.
 
-Use a dedicated PostHog Free project with no payment method; Weave's is in its own organization on PostHog's EU cloud (decided 11 December 2026). Set `WEAVE_POSTHOG_HOST` to the project's ingestion host (`https://eu.i.posthog.com`) and `WEAVE_POSTHOG_PROJECT_TOKEN` to its project token in Vercel production. Set `VITE_WEAVE_USAGE_ENABLED=true` when ready to build and release. The endpoint stays inactive without production configuration. Leave project-level automatic capture, exception autocapture and recording disabled.
+Use a dedicated PostHog Free project with no payment method; Weave's is on PostHog's US cloud. Set `WEAVE_POSTHOG_HOST` to the project's ingestion host (`https://us.i.posthog.com` for Weave's) and `WEAVE_POSTHOG_PROJECT_TOKEN` to its project token in Vercel production. Set `VITE_WEAVE_USAGE_ENABLED=true` when ready to build and release. The endpoint stays inactive without production configuration. Leave project-level automatic capture, exception autocapture and recording disabled.
 
 Build ordered funnels from these series with a 30-minute conversion window. Attempt IDs cover one sign-in or search; visit IDs cover the pages and actions of one visit, such as describing an initiative from `new-initiative` through `needs` and `offers` to `team-save-completed`. Neither measures unique people or joins visits.
 
