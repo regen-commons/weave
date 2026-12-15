@@ -286,11 +286,6 @@ function AskSection({
     micTask.current?.abort();
     mic.current?.dispose();
     setListening(false);
-    // Adding again ends the chance to undo earlier removals, and replaces what was said. An Undo that
-    // holds the focus goes with its row, so the line that says what happened takes the focus first.
-    if (document.activeElement?.id.endsWith("-undo")) document.getElementById(part("blocker"))?.focus();
-    setRemovedHere(new Set());
-    setSaidTurn(null);
     const draftId = controller.getSnapshot().draft.id;
     const before = new Set(controller.getSnapshot().draft[kind].turns.map((turn) => turn.id));
     let source: Step;
@@ -306,8 +301,12 @@ function AskSection({
       setNotice("Those words could not be added. They are still in the box.");
       return;
     }
+    // Adding again ends the chance to undo earlier removals, and replaces what was said. An Undo that
+    // holds the focus goes with its row, so the line that says what happened takes the focus first.
+    if (document.activeElement?.id.endsWith("-undo")) document.getElementById(part("blocker"))?.focus();
+    setRemovedHere(new Set());
     const added = source.turns.find((turn) => !before.has(turn.id))?.id;
-    if (via === "voice") setSaidTurn(added ?? null);
+    setSaidTurn(via === "voice" ? (added ?? null) : null);
     const known = new Set(source.items.map((item) => item.sourceKey));
     const abort = new AbortController();
     task.current?.abort();
@@ -678,9 +677,10 @@ function AskSection({
         </ul>
       )}
       {/* What dashed means, for the suggested kinds' Remove buttons only: each suggested card says
-          so at its foot, and the owner asked for the line under the list to go (14 December 2026). */}
+          so at its foot, and the owner asked for the line under the list to go (14 December 2026).
+          `hidden` keeps it out of virtual-cursor browse order while `aria-describedby` still reads it. */}
       {note && (
-        <p className="rc-visually-hidden" id={part("hint")}>
+        <p hidden id={part("hint")}>
           {note}
         </p>
       )}

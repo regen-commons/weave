@@ -20,8 +20,9 @@ test("the status line after an add says how many, and nothing about dashes", () 
   assert.equal(addedStatus(0, "offers"), "Added.");
   const page = read("pages/AskStep.tsx");
   assert.doesNotMatch(page, /Dashed/u, "the visible line about dashed suggestions is gone");
-  // The suggested kinds' Remove still explains what dashed means, to assistive technology only.
-  assert.match(page, /<p className="rc-visually-hidden" id=\{part\("hint"\)\}>\s*\{note\}/u);
+  // The suggested kinds' Remove still explains what dashed means, to assistive technology only,
+  // via `hidden` so `aria-describedby` reads it without leaving an orphaned line in browse order.
+  assert.match(page, /<p hidden id=\{part\("hint"\)\}>\s*\{note\}/u);
   assert.match(page, /noteId=\{note \? part\("hint"\) : undefined\}/u);
   assert.match(read("ui/AskCard.tsx"), /aria-describedby=\{pencil \? noteId : undefined\}/u);
 });
@@ -50,13 +51,15 @@ test("a card removed here shows its Undo, and one removed before does not, thoug
   );
 });
 
-test("the page forgets fresh removals and what was said when the person adds or talks again", () => {
+test("the page forgets fresh removals and what was said only after an add commits, or when talking again", () => {
   const page = read("pages/AskStep.tsx");
-  const add = page.slice(page.indexOf("async function addToList"), page.indexOf("const before = new Set"));
-  assert.match(add, /setRemovedHere\(new Set\(\)\)/u, "Add To List ends the chance to undo earlier removals");
-  assert.match(add, /setSaidTurn\(null\)/u);
+  const add = page.slice(page.indexOf("async function addToList"), page.indexOf("const known = new Set"));
+  const afterCommit = add.slice(add.indexOf("Those words could not be added."));
+  assert.match(afterCommit, /setRemovedHere\(new Set\(\)\)/u, "Add To List ends the chance to undo earlier removals after commit succeeds");
+  assert.match(afterCommit, /setSaidTurn\(via === "voice" \? \(added \?\? null\) : null\)/u);
   // An Undo that holds the focus goes with its row, so the focus moves first.
-  assert.match(add, /activeElement\?\.id\.endsWith\("-undo"\)/u);
+  assert.match(afterCommit, /activeElement\?\.id\.endsWith\("-undo"\)/u);
+  assert.doesNotMatch(add.slice(0, add.indexOf("Those words could not be added.")), /setRemovedHere|setSaidTurn/u, "a failed commit keeps Undo rows and What you said");
   const talk = page.slice(page.indexOf("async function talk()"), page.indexOf("const mode = speechMode"));
   assert.match(talk, /setSaidTurn\(null\)/u, "talking again replaces what was said");
   // The set lives in the list's own state, so leaving the step (Continue, or Back and return) drops it.
@@ -98,8 +101,10 @@ test("Continue keeps the cards as the next page is drawn, so the page leaves loo
   // The change runs inside the update the transition draws, and at once on every path that draws none.
   assert.match(navigate, /const update = \(\) => \{\s*before\?\.\(\);/u);
   assert.match(navigate, /if \(to === here\) \{\s*before\?\.\(\);\s*return;/u);
-  assert.match(navigate, /if \(still\) update\(\);\s*else draw\(update, here, to\);/u);
+  assert.match(navigate, /if \(to === pendingTarget\) return;/u, "a double-click before commit never queues a duplicate pushState");
+  assert.match(navigate, /if \(still\) \{\s*pendingTarget = null;\s*update\(\);\s*\} else draw\(update, here, to\);/u);
   const draw = router.slice(router.indexOf("function draw("), router.indexOf("/** The page on screen"));
   assert.match(draw, /if \(still \|\| !document\.startViewTransition\) \{\s*update\(\);/u, "reduced motion and no view transitions run it at once");
-  assert.match(draw, /document\.startViewTransition\(\(\) => flushSync\(update\)\)/u, "a skipped or cut-short transition still runs its update");
+  assert.match(draw, /document\.startViewTransition\(\(\) => \{\s*if \(mine === drawing\) pendingTarget = null;\s*flushSync\(update\);\s*\}\)/u, "a skipped or cut-short transition still runs its update");
+  assert.match(draw, /transition\.updateCallbackDone\.catch\(\(\) => undefined\)/u, "a throwing callback never leaks an unhandled rejection");
 });

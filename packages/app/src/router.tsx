@@ -86,7 +86,10 @@ function notify(): void {
  * every change where motion is reduced or the browser has no view transitions.
  */
 let drawing = 0;
+/** Target of an in-flight view transition whose update has not committed yet, so a double-click never pushes twice. */
+let pendingTarget: string | null = null;
 function draw(update: () => void, from: string, to: string): void {
+  pendingTarget = null;
   const still = isSheet(from) || isSheet(to) || window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (still || !document.startViewTransition) {
     update();
@@ -95,13 +98,20 @@ function draw(update: () => void, from: string, to: string): void {
   const root = document.documentElement;
   const move: PageMove = pageMove(from, to);
   const mine = ++drawing;
+  pendingTarget = to;
   if (move === "fade") delete root.dataset.pageMove;
   else root.dataset.pageMove = move;
-  const transition = document.startViewTransition(() => flushSync(update));
+  const transition = document.startViewTransition(() => {
+    if (mine === drawing) pendingTarget = null;
+    flushSync(update);
+  });
+  // A throwing `before` callback stops the move cleanly without leaking an unhandled rejection.
+  transition.updateCallbackDone.catch(() => undefined);
   // A transition cut short by the next move, or by the window changing, is not an error.
   transition.ready.catch(() => undefined);
   // The next move may already have named its own.
   const clear = () => {
+    if (mine === drawing) pendingTarget = null;
     if (mine === drawing) delete root.dataset.pageMove;
   };
   transition.finished.then(clear, clear);
@@ -153,6 +163,7 @@ export function navigate(to: string, replace = false, still = false, before?: ()
     before?.();
     return;
   }
+  if (to === pendingTarget) return;
   const visit = nextVisit(here, currentVisit(), to, replace);
   remember(positions, entry, window.scrollY);
   const key = replace ? entry : newKey();
@@ -164,8 +175,10 @@ export function navigate(to: string, replace = false, still = false, before?: ()
     shown = to;
     notify();
   };
-  if (still) update();
-  else draw(update, here, to);
+  if (still) {
+    pendingTarget = null;
+    update();
+  } else draw(update, here, to);
 }
 
 /** Steps back through history, as the back link and a closing sheet do. The step is the app's own, so a phone draws it as a pop. */
