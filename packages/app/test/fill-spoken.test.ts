@@ -68,7 +68,7 @@ test("a web address without https is taken when the words present it as the init
     ["Visit us at seeds.example.org for more.", "https://seeds.example.org"],
     ["Website: example.org", "https://example.org"],
     ["The web address is Seeds.Example.org", "https://Seeds.Example.org"],
-    ["Check out example.org/garden!", "https://example.org/garden"],
+    ["Check us out at example.org/garden!", "https://example.org/garden"],
     // A link with its scheme is still read first, wherever it is.
     ["See https://example.org/a and our site is example.net", "https://example.org/a"],
   ];
@@ -77,13 +77,20 @@ test("a web address without https is taken when the words present it as the init
 
 test("words that only look like a web address are never taken as one", () => {
   for (const said of [
-    // No words that present a site.
+    // No words that present a site as the initiative's own.
     "We work with greengoods.app and others.",
+    "We help farmers apply for grants; they go to gov.uk for forms.",
+    "We partner with local schools who visit khanacademy.org every week.",
+    "Our partner's website is partner.org, and we don't have one yet.",
+    "We visit St.john every summer.",
     "Seeds, tools, e.g. spades, etc. are what we share.",
     "We build it with node.js and deploy it weekly.",
     // A file, an email, a number, a sentence joined without a space, a site still to come.
     "Our website is report.pdf for now.",
     "Our website is index.html.",
+    "Our website is readme.md.",
+    "Our website is data.yaml.",
+    "Our website is St.john.",
     "Our site is info@greengoods.app.",
     "Our website is version 2.5 now.",
     "Our website is great.We also run workshops.",
@@ -106,6 +113,9 @@ test("a global scope said inside a sentence is read, and a denial or a wish is n
     "We don't have a specific area, but we are a global-based company.",
     // The QA sentence itself (14 December 2026).
     "we work across the globe, so we don't have a specific area, but we are a global-based company",
+    "Trabalhamos em todo o mundo.",
+    "Nós atuamos no mundo todo.",
+    "Trabajamos en todo el mundo.",
   ])
     assert.deepEqual(spokenWhere(said), global, said);
   const none = { locations: [], isGlobal: false };
@@ -115,6 +125,15 @@ test("a global scope said inside a sentence is read, and a denial or a wish is n
     "We don't work globally.",
     "We're local, not global.",
     "We hope to go global one day.",
+    "We hope to grow and work globally.",
+    "We'd love to work globally.",
+    "We operate locally rather than globally.",
+    "We stay in one watershed, unlike groups that work globally.",
+    "We tackle a problem that is global.",
+    "We learn from communities around the world.",
+    "Our mission is to address food waste worldwide.",
+    "We are part of a network that operates globally.",
+    "We are a Brazilian project; não trabalhamos no mundo todo.",
     "we want to grow worldwide",
     "We will be worldwide soon.",
     "We work in the global south.",

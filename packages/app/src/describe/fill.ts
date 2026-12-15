@@ -95,18 +95,23 @@ export function clip(text: string, limit: number): string {
 
 /**
  * Words that present what follows as the initiative's own site: "our website is", "website:",
- * "find us at", "visit us on", "check out". A web address is read without https only after them.
+ * "find us at", "visit us on", "check us out at". A web address is read without https only after
+ * self-referential cues, never after bare "visit" or "go to" that may name someone else's site.
  */
 const SITE_CUE =
-  /(?<![\p{L}\p{M}])(?:(?:(?:our|the|my|its)\s+)?(?:website|web\s+site|site|homepage|home\s+page|web\s+address|web\s+page|webpage|url)(?:\s+is|\s*:)|(?:you\s+can\s+)?(?:find|visit|reach)\s+us\s+(?:at|on)|visit|check\s+out|go\s+to|head\s+to)\s+/giu;
+  /(?<![\p{L}\p{M}])(?:(?:our|the|my|its)\s+(?:website|web\s+site|site|homepage|home\s+page|web\s+address|web\s+page|webpage|url)\s+(?:is|:)|(?:website|web\s+site|site|homepage|home\s+page|web\s+address|web\s+page|webpage|url)\s*:|(?:you\s+can\s+)?(?:(?:find|visit|reach)\s+us|check\s+us\s+out)\s+(?:at|on))\s+/giu;
 /**
  * A web address as people say it without https: names joined by dots, ending in a top-level name
  * in small letters, and a path. It is followed by no letter, "@" or further name, so "info@x.org",
  * "great.We" and "2.5" are none.
  */
 const BARE_ADDRESS = /^(?:[\p{L}\d](?:[\p{L}\d-]*[\p{L}\d])?\.)+([a-z]{2,24})(?:\/[^\s<>"']*)?(?![\p{L}\d@-]|\.[\p{L}\d])/u;
-/** Endings that name a file or a library, not a site: "report.pdf", "node.js". */
-const FILE_ENDINGS = new Set("pdf doc docx xls xlsx ppt pptx txt csv htm html js ts jsx tsx json png jpg jpeg gif svg zip mp3 mp4 mov wav".split(" "));
+/** Endings that name a file or a library, not a site: "report.pdf", "node.js", "readme.md". */
+const FILE_ENDINGS = new Set(
+  "pdf doc docx xls xlsx ppt pptx txt csv md yaml yml xml css htm html js ts jsx tsx json py rb sh sql png jpg jpeg gif svg webp avif heic zip gz tar rar mp3 mp4 mov wav epub exe dmg apk ini toml cfg log bak".split(" "),
+);
+/** Title abbreviations that with a trailing word look like a two-part domain ("St.john", "Dr.jones"). */
+const TITLE_ABBR = /^(?:st|ste|mt|ft|dr|mr|mrs|ms|prof|rev|sr|jr|vs)\.[^./]+$/iu;
 
 /**
  * The first complete link in the words, or nothing. A link with its scheme counts wherever it is;
@@ -120,7 +125,7 @@ export function linkIn(text: string): string {
   }
   for (const cue of text.matchAll(SITE_CUE)) {
     const address = text.slice(cue.index + cue[0].length).match(BARE_ADDRESS);
-    if (!address || FILE_ENDINGS.has(address[1]!)) continue;
+    if (!address || FILE_ENDINGS.has(address[1]!) || TITLE_ABBR.test(address[0])) continue;
     const candidate = `https://${address[0].replace(/[.,;:!?)\]]+$/u, "")}`;
     if (LinkSchema.safeParse(candidate).success) return candidate;
   }

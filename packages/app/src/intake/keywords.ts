@@ -103,8 +103,8 @@ export function cardText(words: string): { title: string; description: string | 
   const whole = words.replace(/\s+/gu, " ").trim();
   // The last space within the limit, or the one just after it when a word ends there.
   const space = whole.slice(0, TITLE_LIMIT + 1).lastIndexOf(" ");
-  const title =
-    whole.length <= TITLE_LIMIT ? whole : space > 0 ? whole.slice(0, space).replace(/[\s,;:]+$/u, "") : whole.slice(0, TITLE_LIMIT);
+  const cut = space > 0 ? whole.slice(0, space).replace(/[\s,;:]+$/u, "") : "";
+  const title = whole.length <= TITLE_LIMIT ? whole : cut || whole.slice(0, TITLE_LIMIT).trimEnd();
   // What follows the cut, without the comma or space the title left behind.
   const rest = whole.slice(title.length).replace(/^[\s,;:]+/u, "");
   return { title, description: rest ? rest.slice(0, ASK_DESCRIPTION_LIMIT) : null };

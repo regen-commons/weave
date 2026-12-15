@@ -102,6 +102,7 @@ test("a long need stays one card, its title cut between words and the rest read 
   assert.deepEqual(cardText("Seedlings"), { title: "Seedlings", description: null });
   assert.deepEqual(cardText("word ".repeat(40)), { title: "word ".repeat(28).trim(), description: "word ".repeat(12).trim() });
   assert.deepEqual(cardText("x".repeat(400)), { title: "x".repeat(140), description: "x".repeat(200) }, "one long word is cut where it must be");
+  assert.deepEqual(cardText(`${",".repeat(139)} seedlings`), { title: ",".repeat(139), description: "seedlings" }, "punctuation before a cut never leaves an empty title");
 });
 
 test("the missing kinds of support are named, and a denial still names none", () => {

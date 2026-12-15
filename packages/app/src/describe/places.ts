@@ -513,22 +513,40 @@ const GLOBAL_SCOPE = new RegExp(
     String.raw`|em[ \t]+todo[ \t]+o[ \t]+mundo|no[ \t]+mundo[ \t]+(?:todo|inteiro)|en[ \t]+todo[ \t]+el[ \t]+mundo)(?![\p{L}\p{M}])`,
   "giu",
 );
-/** Where a clause starts, walking back from a global scope: a mark, or a word that joins two clauses. */
-const CLAUSE_START = /[.,;:!?\n]|(?<![\p{L}\p{M}])(?:but|however|although|though|and|so|while|whereas)(?![\p{L}\p{M}])/giu;
-/** Words that deny a scope or say it is still to come: "not global", "we hope to go worldwide". */
-const NOT_YET = /n['’]t(?![\p{L}\p{M}])|(?<![\p{L}\p{M}])(?:not|never|no|hope|hoping|want|wants|wanting|plan|plans|planning|aim|aims|aiming|dream|dreams|wish|would|will|['’]ll|could|might|may|someday|eventually|expand|expanding|grow|growing|scale|scaling|go|going|become|becoming|future)(?![\p{L}\p{M}])/iu;
+/** The initiative as the subject: English "we"/"our"/"I"/"it" and Portuguese/Spanish first-person subjects and verbs. */
+const OWN_SUBJECT_WORDS = String.raw`(?:(?:we|our|us|i|it|its)(?:['’](?:re|s|m|ve))?|nós|nos|nosso|nossa|somos|trabalhamos|atuamos|operamos|apoiamos|servimos|nosotros|nuestro|nuestra|trabajamos|apoyamos)`;
+const OWN_SUBJECT = new RegExp(String.raw`(?<![\p{L}\p{M}])${OWN_SUBJECT_WORDS}(?![\p{L}\p{M}])`, "iu");
+/**
+ * Where a clause starts, walking back from a global scope: punctuation, a contrastive conjunction,
+ * or "and" only when followed by a new subject (so "hope to grow and work globally" keeps "hope").
+ */
+const CLAUSE_START = new RegExp(
+  String.raw`[.,;:!?\n]|(?<![\p{L}\p{M}])(?:but|however|although|though|so|while|whereas|and(?=[ \t]+${OWN_SUBJECT_WORDS}(?![\p{L}\p{M}])))(?![\p{L}\p{M}])`,
+  "giu",
+);
+/** Words that deny a scope, contrast it or say it is still to come: "not global", "we'd love to work globally", "não". */
+const NOT_YET =
+  /(?:n['’]t|['’]d)(?![\p{L}\p{M}])|(?<![\p{L}\p{M}])(?:not|never|no|não|nao|nunca|ainda|todavía|aún|ojalá|hope|hoping|want|wants|wanting|plan|plans|planning|aim|aims|aiming|dream|dreams|wish|aspire|aspires|aspiring|intend|intends|intending|seek|seeks|seeking|strive|strives|striving|would|will|['’]ll|could|might|may|someday|eventually|expand|expanding|grow|growing|scale|scaling|go|going|become|becoming|future|rather[ \t]+than|instead[ \t]+of|unlike|far[ \t]+from|hardly|barely|queremos|esperamos|desejamos|pretendemos)(?![\p{L}\p{M}])/iu;
 /** Words after a scope that say it is still to come: "worldwide soon", "global one day". */
 const LATER = /^[ \t]*(?:yet|soon|one[ \t]+day|someday|eventually|in[ \t]+(?:the[ \t]+)?future|next[ \t]+year)(?![\p{L}\p{M}])/iu;
-/** People someone else has around the world: "partners around the world", "people from all over the world". */
-const OTHERS_BEFORE = /(?<![\p{L}\p{M}])(?:partners|members|customers|users|supporters|followers|friends|donors|funders|people|visitors|students|volunteers|investors|clients|fans|subscribers|readers|from)[ \t]+$/iu;
-/** The initiative as the subject: "we", "our", "I", "it". */
-const OWN_SUBJECT = /(?<![\p{L}\p{M}])(?:we|our|us|i|it|its)(?:['’](?:re|s|m|ve))?(?![\p{L}\p{M}])/iu;
+/**
+ * A clause that talks about a problem, another group or learning from others rather than where the
+ * initiative itself works: "a problem that is global", "address food waste worldwide", "learn from
+ * communities around the world".
+ */
+const ABOUT_OTHER =
+  /(?<![\p{L}\p{M}])(?:that|which|who|whose|tackle|tackling|address|addressing|fight|fighting|combat|combating|solve|solving|reduce|reducing|prevent|preventing|study|studying|document|documenting|learn(?:ing)?[ \t]+from|inspired[ \t]+by|stories[ \t]+(?:of|from)|grants?[ \t]+from|funding[ \t]+from)(?![\p{L}\p{M}])/iu;
+/** People or things someone else has around the world: "partners around the world", "people from all over the world". */
+const OTHERS_BEFORE =
+  /(?<![\p{L}\p{M}])(?:partners|members|customers|users|supporters|followers|friends|donors|funders|people|visitors|students|volunteers|investors|clients|fans|subscribers|readers|groups|organi[sz]ations|orgs|projects|initiatives|farms|gardens|schools|ecosystems|species|farmers|foundations|networks|movements|crisis|crises|problems?|issues?|loss|waste|pollution|warming|from)[ \t]+$/iu;
 
 /**
  * True when the words say the initiative works everywhere: a global scope in a sentence whose
- * subject is the initiative, with no denial or wish in its own clause and no one else's people
- * just before it. "We work across the globe" is; "we are not worldwide yet", "we hope to go
- * global" and "we have partners around the world" are not.
+ * subject is the initiative, with no denial, wish, relative clause or problem-facing verb in its
+ * own clause and no one else's people just before it. "We work across the globe" and "Trabalhamos
+ * em todo o mundo" are; "we are not worldwide yet", "we'd love to work globally", "we hope to grow
+ * and work globally", "we tackle a problem that is global" and "we have partners around the world"
+ * are not.
  */
 export function saysGlobal(words: string): boolean {
   for (const match of words.matchAll(GLOBAL_SCOPE)) {
@@ -540,7 +558,7 @@ export function saysGlobal(words: string): boolean {
     for (const start of sentence.matchAll(CLAUSE_START)) clauseStart = start.index + start[0].length;
     const clause = sentence.slice(clauseStart);
     const after = words.slice(match.index + match[0].length);
-    if (!OWN_SUBJECT.test(sentence) || NOT_YET.test(clause) || OTHERS_BEFORE.test(clause) || LATER.test(after)) continue;
+    if (!OWN_SUBJECT.test(sentence) || NOT_YET.test(clause) || ABOUT_OTHER.test(clause) || OTHERS_BEFORE.test(clause) || LATER.test(after)) continue;
     return true;
   }
   return false;
