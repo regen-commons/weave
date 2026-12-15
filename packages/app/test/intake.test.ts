@@ -48,9 +48,9 @@ import {
   continueStep,
   entryId,
   kindFocus,
-  pencilHint,
   sectionCount,
   suggestedEntry,
+  suggestionNote,
 } from "../src/intake/ask-page.ts";
 import { askExtras } from "../src/intake/presentation.ts";
 const build = (step: AskStep) =>
@@ -617,19 +617,22 @@ test("making cards from a conversation never drops or repeats an entry added by 
   assert.equal(activeItems(step).filter((item) => item.sourceKey === null).length, 2);
 });
 
-test("the needs and offers page counts its lists and says what dashed means", () => {
+test("the needs and offers page counts its lists and tells assistive technology what a dashed kind means", () => {
   const empty = emptyAskStep();
   assert.equal(sectionCount(empty), "0 of 4");
-  assert.equal(pencilHint(empty), "");
-  assert.equal(pencilHint(addEntry(empty, "Something unusual we cannot classify")), "");
+  assert.equal(suggestionNote(empty), "");
+  assert.equal(suggestionNote(addEntry(empty, "Something unusual we cannot classify")), "", "no kind, nothing dashed");
   const quick = addEntry(empty, "Seedlings");
   assert.equal(sectionCount(quick), "1 of 4");
   assert.equal(suggestedEntry(quick.items[0]!), false);
-  assert.equal(pencilHint(quick), "Dashed kinds are suggestions. Remove any that are wrong.");
-  assert.equal(pencilHint(keepPending(quick)), "");
+  const note = "This kind of support is a suggestion. Continue keeps it unless you remove it.";
+  assert.equal(suggestionNote(quick), note);
+  assert.equal(suggestionNote(keepPending(quick)), "", "kept kinds are no longer suggestions");
   const made = seed();
   assert.equal(suggestedEntry(made.items[0]!), true);
-  assert.equal(pencilHint(made), "Dashed cards and kinds are suggestions. Remove any that are wrong.");
+  assert.equal(suggestionNote(made), note);
+  // Said only to assistive technology: the visible line under the list went (14 December 2026).
+  assert.doesNotMatch(suggestionNote(made), /Dashed/u);
   assert.equal(sectionCount(decide(made, made.items[0]!.id, "removed")), `${made.items.length - 1} of 4`);
   assert.equal(entryId("x", "details"), "ask-x-details");
 });

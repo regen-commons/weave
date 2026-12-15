@@ -141,14 +141,23 @@ export const currentVisit = (): Visit | null => readVisit(window.history.state);
  * Moves to `to`. `still` moves without a page transition: for an address that stands for another,
  * such as /start/new for step 1 of a new card, there is no move to draw, and a transition would
  * wait for a frame that a tab opened in the background does not draw until it is shown.
+ * `before` is a change that belongs to leaving, such as a step's Continue keeping its cards. It
+ * runs in the same update that draws the next page, so the page being left is captured as it
+ * looked. A view transition runs its update even when it is skipped or cut short by the next
+ * move, and a move drawn at once, with reduced motion or without view transitions, runs it at
+ * once, so the change is made every way the move goes. If it throws, the page does not move.
  */
-export function navigate(to: string, replace = false, still = false): void {
+export function navigate(to: string, replace = false, still = false, before?: () => void): void {
   const here = currentRoute();
-  if (to === here) return;
+  if (to === here) {
+    before?.();
+    return;
+  }
   const visit = nextVisit(here, currentVisit(), to, replace);
   remember(positions, entry, window.scrollY);
   const key = replace ? entry : newKey();
   const update = () => {
+    before?.();
     window.history[replace ? "replaceState" : "pushState"]({ ...visit, key }, "", address(to));
     entry = key;
     returning = false;

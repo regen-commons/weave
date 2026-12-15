@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { Fragment, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { flushSync } from "react-dom";
 import { revise } from "../describe/contracts.ts";
 import { cloudSession } from "../describe/speech-cloud.ts";
@@ -12,13 +12,16 @@ import { useDraft } from "../describe/use-draft.ts";
 import { draftText, previewFields } from "../describe/view.ts";
 import { exampleConsent, exampleOutcome, exampleSpeech, type FixtureContext, type SpeechExample } from "../fixtures.ts";
 import {
+  addedStatus,
   cardsNote,
   changeKind,
   continueStep,
   entryId,
   kindFocus,
-  pencilHint,
+  lastSaid,
   sectionCount,
+  shownItems,
+  suggestionNote,
   type Blocker,
 } from "../intake/ask-page.ts";
 import { ASK_LIMIT, ASK_LIMIT_HELP, type AskItem, type AskKind, type AskStep as Step } from "../intake/contracts.ts";
@@ -88,8 +91,12 @@ export function AskStep({ kind, fixture: example }: { kind: AskKind; fixture?: F
   function next() {
     const result = continueStep(controller.getSnapshot().draft[kind]);
     if (result.ok) {
-      controller.change((latest) => revise(latest, { [kind]: result.step }));
-      navigate(fixtureHref(pathTo(page.next), routeSearch(), import.meta.env.DEV));
+      // The cards are kept as the next page is drawn, not before: kept first, they would turn from
+      // dashed to solid on screen and then fade out. The router runs the change in the same update
+      // as the move, and at once where it draws no transition, so the kept list is saved either way.
+      navigate(fixtureHref(pathTo(page.next), routeSearch(), import.meta.env.DEV), false, false, () =>
+        controller.change((latest) => revise(latest, { [kind]: result.step })),
+      );
       return;
     }
     // Rendered now, so the line that says why can take the focus.
@@ -208,9 +215,22 @@ function AskSection({
   const update = (change: (step: Step) => Step) =>
     controller.change((current) => revise(current, { [kind]: change(current[kind]) }))[kind];
   const full = activeItems(step).length >= ASK_LIMIT;
-  const hint = pencilHint(step);
+  const note = suggestionNote(step);
   const stale = cardsNote(step);
   const held = busy || listening;
+  // Removals made since the person came to this step and last added to the list. Only these show a
+  // row with Undo; the rest stay in the draft, out of sight, so their words are not suggested again.
+  // An example of a removal shows its row, as a removal just made would.
+  const [removedHere, setRemovedHere] = useState<ReadonlySet<string>>(() =>
+    import.meta.env.DEV && example?.intake === "removed"
+      ? new Set(step.items.filter((item) => item.decision === "removed").map((item) => item.id))
+      : new Set(),
+  );
+  // The turn the last recording added, shown read-only under the box so it can be copied, until the
+  // person talks or adds again. The words are the draft's own: nothing more is stored.
+  const [saidTurn, setSaidTurn] = useState<string | null>(null);
+  const said = lastSaid(step, saidTurn);
+  const shown = shownItems(step, removedHere);
   useEffect(() => {
     setBusy(example?.intake === "loading");
     setNotice(
@@ -242,7 +262,8 @@ function AskSection({
       focusIntent.current = null;
     }
   }, [step.editor, step.items]);
-  useEffect(() => {
+  // Before the browser paints, so Continue is held in the same frame as Stop and the held cards.
+  useLayoutEffect(() => {
     onWorking(held);
   }, [held]);
   function perform(action: () => void): boolean {
@@ -265,6 +286,11 @@ function AskSection({
     micTask.current?.abort();
     mic.current?.dispose();
     setListening(false);
+    // Adding again ends the chance to undo earlier removals, and replaces what was said. An Undo that
+    // holds the focus goes with its row, so the line that says what happened takes the focus first.
+    if (document.activeElement?.id.endsWith("-undo")) document.getElementById(part("blocker"))?.focus();
+    setRemovedHere(new Set());
+    setSaidTurn(null);
     const draftId = controller.getSnapshot().draft.id;
     const before = new Set(controller.getSnapshot().draft[kind].turns.map((turn) => turn.id));
     let source: Step;
@@ -281,6 +307,7 @@ function AskSection({
       return;
     }
     const added = source.turns.find((turn) => !before.has(turn.id))?.id;
+    if (via === "voice") setSaidTurn(added ?? null);
     const known = new Set(source.items.map((item) => item.sourceKey));
     const abort = new AbortController();
     task.current?.abort();
@@ -327,7 +354,7 @@ function AskSection({
               ? "No new cards were found in those words. Your list is unchanged."
               : read.omitted > 0
                 ? "The list holds four, so not everything fit. Remove one and add again to bring in another."
-                : `${fresh ? `${fresh} ${one.toLowerCase()}${fresh === 1 ? "" : "s"} added.` : "Added."} Dashed cards and kinds are suggestions. Remove any that are wrong.`,
+                : addedStatus(fresh, kind),
             result.lastBuild.fallback ? "The browser model could not finish, so these are keyword cards." : "",
             unread ? `${unread} ${unread === 1 ? "file was" : "files were"} kept but not read.` : "",
           ]
@@ -396,6 +423,8 @@ function AskSection({
   async function talk() {
     setNotice("");
     setSpeechLimitNotice("");
+    // Talking again replaces what was said last.
+    setSaidTurn(null);
     const mode = speechMode(speech.state);
     if (!mode) return;
     const showSpeechProblem = (code: SpeechProblem, retryAt?: number) => {
@@ -494,6 +523,19 @@ function AskSection({
       speech.check();
     }
   }
+  /** Copies what was said, and says so in the step's status line, afresh each time so it is announced again. */
+  async function copySaid(text: string) {
+    setNotice("");
+    let words = "This browser could not copy. Select the words to copy them.";
+    try {
+      if (!navigator.clipboard) throw new Error("No clipboard");
+      await navigator.clipboard.writeText(text);
+      words = "Copied.";
+    } catch {
+      // The words are on the page, so they can still be selected and copied by hand.
+    }
+    requestAnimationFrame(() => setNotice(words));
+  }
   function stop() {
     if (import.meta.env.DEV && fixture) {
       setListening(false);
@@ -569,16 +611,45 @@ function AskSection({
         statusId={part("blocker")}
         disabled={full}
         actionReady={!!stale}
+        // What the last recording added, so it can be copied once it has left the box for the list.
+        // One line for each thing heard, as the box held them.
+        footer={
+          said && (
+            <>
+              <p className="rc-meta" id={part("said")}>
+                What you said:
+                {said.split("\n").map((line, at) => (
+                  <Fragment key={at}>
+                    <br />
+                    {line}
+                  </Fragment>
+                ))}
+              </p>
+              <div className="rc-action-bar">
+                <button
+                  className="rc-button"
+                  data-variant="quiet"
+                  data-size="sm"
+                  type="button"
+                  aria-describedby={part("said")}
+                  onClick={() => void copySaid(said)}
+                >
+                  Copy
+                </button>
+              </div>
+            </>
+          )
+        }
       />
-      {step.items.length > 0 && (
+      {shown.length > 0 && (
         <ul className="rc-ask-list" aria-label={need ? "Your needs" : "Your offers"}>
-          {step.items.map((item) => (
+          {shown.map((item) => (
             <li key={item.id}>
               <AskCard
                 item={item}
                 kind={kind}
                 disabled={held}
-                noteId={hint ? part("hint") : undefined}
+                noteId={note ? part("hint") : undefined}
                 onKind={(key) =>
                   perform(() => {
                     focusIntent.current = kindFocus(item.id, item.value.capitalForms, key);
@@ -590,6 +661,7 @@ function AskSection({
                   perform(() => {
                     focusIntent.current = entryId(item.id, "undo");
                     update((current) => decide(current, item.id, "removed"));
+                    setRemovedHere((ids) => new Set(ids).add(item.id));
                     setNotice("Removed. Undo is on the card.");
                   })
                 }
@@ -605,9 +677,11 @@ function AskSection({
           ))}
         </ul>
       )}
-      {hint && (
-        <p className="rc-meta" id={part("hint")}>
-          {hint}
+      {/* What dashed means, for the suggested kinds' Remove buttons only: each suggested card says
+          so at its foot, and the owner asked for the line under the list to go (14 December 2026). */}
+      {note && (
+        <p className="rc-visually-hidden" id={part("hint")}>
+          {note}
         </p>
       )}
       {/* No file makes a need or offer card yet, so files are added on step 1 only (24 November 2026).
