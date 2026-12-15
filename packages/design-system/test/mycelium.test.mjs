@@ -10,6 +10,7 @@ import {
   growsFromPointer,
   growsOnItsOwn,
   growsTrails,
+  restsAtOnce,
   inColumn,
   logoNetwork,
   marginSpot,
@@ -135,8 +136,11 @@ test("the mask over the resting network has the same shares at the column's edge
   assert.deepEqual(restStops(column, 0), [[0, 1], [1, 1]]);
 });
 
-test("a mouse or a finger leaves trails every 45 px, and never under reduced motion (DL-106)", () => {
+test("a mouse leaves trails every 45 px; a finger, a pen and reduced motion leave none (DL-106, 14 December 2026)", () => {
   assert.equal(growsTrails(false), true);
+  assert.equal(growsTrails(false, "mouse"), true);
+  assert.equal(growsTrails(false, "touch"), false, "a finger grows nothing: it cost a phone most of a scroll");
+  assert.equal(growsTrails(false, "pen"), false);
   assert.equal(growsTrails(true), false, "reduced motion keeps it at rest");
   assert.equal(movedEnough(null, { x: 10, y: 10 }), true, "the first move grows one");
   assert.equal(movedEnough({ x: 0, y: 0 }, { x: 44, y: 0 }), false);
@@ -144,9 +148,13 @@ test("a mouse or a finger leaves trails every 45 px, and never under reduced mot
   assert.equal(movedEnough({ x: 0, y: 0 }, { x: 27, y: 36 }), true, "in any direction");
 });
 
-test("tufts grow on their own on a phone and a desk, never under reduced motion, and wait while a mouse is moving", () => {
-  assert.equal(growsOnItsOwn(false), true, "a phone and a desk grow tufts on their own");
+test("tufts grow on their own on a desk, never on a phone or under reduced motion, and wait while a mouse is moving", () => {
+  assert.equal(growsOnItsOwn(false), true, "a desk grows tufts on their own");
+  assert.equal(growsOnItsOwn(false, false), false, "a phone's network is a still picture");
   assert.equal(growsOnItsOwn(true), false, "reduced motion keeps it at rest");
+  assert.equal(restsAtOnce(false, true), false, "a desk's resting network grows in");
+  assert.equal(restsAtOnce(false, false), true, "a phone's is drawn at rest at once");
+  assert.equal(restsAtOnce(true, true), true, "and so is one under reduced motion");
   assert.equal(mouseAtRest(Infinity), true, "no mouse has moved");
   assert.equal(mouseAtRest(500), false, "a mouse that just moved grows them instead");
   assert.equal(mouseAtRest(5000), true, "and once it rests they grow again");
@@ -287,7 +295,7 @@ test("a mouse leaves a trail that is faded, never cleared and restored, and draw
   assert.equal(view.frame, null, "and nothing is drawn after it");
   assert.equal(painted.operations.includes("destination-out"), false, "with no trail there is nothing to fade");
 
-  send("mousemove", { clientX: 300, clientY: 300 });
+  send("pointermove", { pointerType: "mouse", clientX: 300, clientY: 300 });
   assert.ok(view.frame, "a move over the page starts drawing");
   const life = run();
   const longest = Math.ceil((DEPTHS[2].opacity / DEPTHS[2].fadeRate) * LINGER);
@@ -295,24 +303,32 @@ test("a mouse leaves a trail that is faded, never cleared and restored, and draw
   assert.equal(view.frame, null, "nothing runs once the trail has gone");
   assert.ok(painted.operations.includes("destination-out"), "the trail was rubbed out a little each frame");
 
-  send("mousemove", { clientX: 320, clientY: 300 });
+  send("pointermove", { pointerType: "mouse", clientX: 320, clientY: 300 });
   assert.equal(view.frame, null, "a move of under 45 px grows nothing");
-  send("mousemove", { clientX: 400, clientY: 300 });
+  send("pointermove", { pointerType: "mouse", clientX: 400, clientY: 300 });
   assert.ok(view.frame, "and a further one does");
-  send("mousemove", { clientX: 5000, clientY: 300 });
+  send("pointermove", { pointerType: "mouse", clientX: 5000, clientY: 300 });
   growth.dispose();
 });
 
-test("a finger leaves a trail where it moves, as on the website", () => {
-  const { canvas, view, run, send } = stage({ width: 390, height: 844, finePointer: true });
+test("a finger leaves no trail, and a phone draws its resting network once, at rest (14 December 2026)", () => {
+  const { canvas, view, painted, send } = stage({ width: 390, height: 844, finePointer: false });
   const growth = growMycelium(canvas);
-  run();
-  send("touchmove", { touches: [{ clientX: 120, clientY: 500 }] });
-  assert.ok(view.frame, "a finger moving over the page starts drawing");
-  run();
-  send("touchmove", { touches: [] });
-  assert.equal(view.frame, null, "a touch that has ended grows nothing");
+  assert.equal(view.frame, null, "no frame is asked for: the network is drawn at rest at once");
+  assert.ok(painted.images >= 1, "and it is on the canvas");
+  send("pointermove", { pointerType: "touch", clientX: 120, clientY: 500 });
+  assert.equal(view.frame, null, "a finger moving over the page draws nothing");
+  assert.equal(view.timers.filter(Boolean).length, 0, "and nothing is set to grow on its own");
   growth.dispose();
+  // A desk's touch screen is a finger too; its mouse still grows trails.
+  const desk = stage({ finePointer: true });
+  const onDesk = growMycelium(desk.canvas);
+  desk.run();
+  desk.send("pointermove", { pointerType: "touch", clientX: 300, clientY: 300 });
+  assert.equal(desk.view.frame, null, "a finger on a desk's screen grows nothing");
+  desk.send("pointermove", { pointerType: "mouse", clientX: 300, clientY: 300 });
+  assert.ok(desk.view.frame, "its mouse does");
+  onDesk.dispose();
 });
 
 test("under reduced motion the resting network is drawn at once and nothing ever moves", () => {
@@ -320,8 +336,8 @@ test("under reduced motion the resting network is drawn at once and nothing ever
   const growth = growMycelium(canvas);
   assert.equal(view.frame, null, "no frame is asked for");
   assert.ok(painted.images >= 1, "the resting network is on the canvas");
-  send("mousemove", { clientX: 300, clientY: 300 });
-  send("touchmove", { touches: [{ clientX: 120, clientY: 500 }] });
+  send("pointermove", { pointerType: "mouse", clientX: 300, clientY: 300 });
+  send("pointermove", { pointerType: "touch", clientX: 120, clientY: 500 });
   assert.equal(view.frame, null, "a mouse and a finger grow nothing");
   assert.equal(view.timers.filter(Boolean).length, 0, "and nothing is set to grow on its own");
   growth.dispose();
@@ -336,7 +352,7 @@ test("a tuft grows on its own on a desk too, but not while the mouse is growing 
   waits();
   assert.ok(desk.view.frame, "and then grows it");
   desk.run();
-  desk.send("mousemove", { clientX: 300, clientY: 300 });
+  desk.send("pointermove", { pointerType: "mouse", clientX: 300, clientY: 300 });
   desk.run();
   const next = desk.view.timers.filter(Boolean).at(-1);
   next();
@@ -345,11 +361,8 @@ test("a tuft grows on its own on a desk too, but not while the mouse is growing 
 
   const phone = stage({ width: 390, height: 844, finePointer: false });
   const onPhone = growMycelium(phone.canvas);
-  phone.run();
-  const [grows] = phone.view.timers.filter(Boolean);
-  assert.ok(grows, "a phone waits to grow one");
-  grows();
-  assert.ok(phone.view.frame, "and then grows it");
+  assert.equal(phone.run(), 0, "a phone's network is drawn at rest");
+  assert.equal(phone.view.timers.filter(Boolean).length, 0, "and a phone grows none on its own (14 December 2026)");
   onPhone.dispose();
 });
 
@@ -370,7 +383,7 @@ test("growth on its own ends five seconds after a page opens, and a mouse still 
   assert.equal(view.frame, null, "and then nothing moves");
   const waiting = view.timers.filter((timer) => timer && timer !== own && timer !== end);
   assert.equal(waiting.length, 0, "and nothing is set to grow on its own again");
-  send("mousemove", { clientX: 300, clientY: 300 });
+  send("pointermove", { pointerType: "mouse", clientX: 300, clientY: 300 });
   assert.ok(view.frame, "a mouse still leaves its trail");
   growth.dispose();
 
@@ -437,7 +450,7 @@ test("motion turned on within the app's five seconds ends with them, and nothing
 test("disposing stops drawing and leaves no listener, observer or timer behind", () => {
   const { canvas, view, listeners, send } = stage({ finePointer: false });
   const growth = growMycelium(canvas);
-  send("mousemove", { clientX: 300, clientY: 300 });
+  send("pointermove", { pointerType: "mouse", clientX: 300, clientY: 300 });
   assert.ok(listeners.size > 0 && view.observers > 0);
   growth.dispose();
   assert.equal(view.frame, null);
@@ -481,17 +494,16 @@ test("on a quiet page a mouse over the fields grows nothing, and one in the marg
   const { canvas, view, run, send } = stage({ inset: 80 });
   const growth = growMycelium(canvas, { quiet: true });
   run();
-  send("mousemove", { clientX: 640, clientY: 300 });
+  send("pointermove", { pointerType: "mouse", clientX: 640, clientY: 300 });
   assert.equal(view.frame, null, "over the column");
-  send("mousemove", { clientX: 30, clientY: 300 });
+  send("pointermove", { pointerType: "mouse", clientX: 30, clientY: 300 });
   assert.ok(view.frame, "in the margin");
   growth.dispose();
 
   const phone = stage({ width: 360, height: 780, finePointer: false, inset: 0 });
   const onPhone = growMycelium(phone.canvas, { quiet: () => true });
   phone.run();
-  const [grows] = phone.view.timers.filter(Boolean);
-  grows();
-  assert.equal(phone.view.frame, null, "a phone's form step grows nothing on its own");
+  assert.equal(phone.view.timers.filter(Boolean).length, 0, "a phone's form step grows nothing on its own");
+  assert.equal(phone.view.frame, null);
   onPhone.dispose();
 });
