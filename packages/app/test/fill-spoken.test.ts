@@ -104,6 +104,8 @@ test("a global scope said inside a sentence is read, and a denial or a wish is n
     "We work around the world.",
     "We work not only locally but globally.",
     "We don't have a specific area, but we are a global-based company.",
+    // The QA sentence itself (14 December 2026).
+    "we work across the globe, so we don't have a specific area, but we are a global-based company",
   ])
     assert.deepEqual(spokenWhere(said), global, said);
   const none = { locations: [], isGlobal: false };
