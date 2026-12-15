@@ -48,6 +48,13 @@ test("a list that is loading holds its layout with the bar and card skeletons, n
   const exportWaiting = exportMenu.slice(exportMenu.indexOf("if (waiting)"), exportMenu.indexOf("  return (\n    <>"));
   assert.match(exportWaiting, /type="button" aria-disabled="true">/u);
   assert.doesNotMatch(exportWaiting, /popoverTarget|onClick|\bdisabled[>\s}]/u);
+  // A single facet waiting for its values (Funding's Fit while ranking runs) waits the same way.
+  const facetWaiting = bar.slice(bar.indexOf("if (facet.waiting)"), bar.indexOf("  return (\n    <>\n      <button\n        className=\"rc-button\"\n        data-variant=\"secondary\"\n        data-filter=\"one\""));
+  assert.match(facetWaiting, /data-menu\s+type="button"\s+aria-disabled="true"/u);
+  assert.doesNotMatch(facetWaiting, /popoverTarget|onClick|\bdisabled[>\s}]/u);
+  const funding = read("pages/Funding.tsx");
+  assert.match(funding, /facet\.key === "group" && !personalized \? \{ \.\.\.facet, waiting: true \} : facet/u, "Fit waits until ranking results exist");
+  assert.match(funding, /workspace\.state === "loading" \|\| \(workspace\.state === "ready" && catalog\.personalized\)/u, "workspace fit expectation never reads the device draft");
   assert.match(bar, /<span aria-hidden="true">\s*<span className="rc-skeleton" data-shape="hold">/u);
   assert.match(bar, /<span role="status" aria-atomic="true" className=\{loading \? "rc-visually-hidden" : undefined\}>/u);
   assert.match(read("pages/YourInitiative.tsx"), /<DraftSkeleton \/>/u);
