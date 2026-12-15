@@ -43,6 +43,11 @@ test("a list that is loading holds its layout with the bar and card skeletons, n
   const waiting = bar.slice(bar.indexOf("{loading && controls ? ("), bar.indexOf(") : controls ? (")).replace(/^\s*\/\/.*$/gmu, "");
   assert.equal(waiting.match(/aria-disabled="true"/gu)?.length, 3, "Filters, each filter and Sort");
   assert.doesNotMatch(waiting, /\bdisabled[>\s}]/u, "never the greyed-out disabled look");
+  // Export, last in Funding's row and on the shortlist, waits the same way, with no menu to open.
+  const exportMenu = read("export/ExportMenu.tsx");
+  const exportWaiting = exportMenu.slice(exportMenu.indexOf("if (waiting)"), exportMenu.indexOf("  return (\n    <>"));
+  assert.match(exportWaiting, /type="button" aria-disabled="true">/u);
+  assert.doesNotMatch(exportWaiting, /popoverTarget|onClick|\bdisabled[>\s}]/u);
   assert.match(bar, /<span aria-hidden="true">\s*<span className="rc-skeleton" data-shape="hold">/u);
   assert.match(bar, /<span role="status" aria-atomic="true" className=\{loading \? "rc-visually-hidden" : undefined\}>/u);
   assert.match(read("pages/YourInitiative.tsx"), /<DraftSkeleton \/>/u);
