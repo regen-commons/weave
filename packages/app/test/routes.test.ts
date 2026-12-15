@@ -19,12 +19,9 @@ import {
   breadcrumbTrail,
 } from "../src/routes.ts";
 
-test("each route has a unique path and name; device and team routes use the same initiative page title", () => {
-  for (const key of ["path", "name"] as const)
+test("each route has a unique path, name and title", () => {
+  for (const key of ["path", "name", "title"] as const)
     assert.equal(new Set(ROUTES.map((route) => route[key])).size, ROUTES.length, key);
-  assert.deepEqual(ROUTES.filter(route => route.title === "Your Initiative").map(route => route.name), ["your-initiative", "team-workspace"]);
-  const otherTitles = ROUTES.filter(route => route.title !== "Your Initiative").map(route => route.title);
-  assert.equal(new Set(otherTitles).size, otherTitles.length);
   assert.deepEqual(
     INTAKE_STEPS.map((step) => step.route),
     ["initiative", "needs", "offers", "your-initiative"],
@@ -277,7 +274,10 @@ test("a team workspace opens only from a canonical workspace identifier", async 
   const path = teamWorkspacePath(id);
   assert.equal(matchRoute(path)?.name, "team-workspace");
   assert.equal(matchRoute(path)?.id, id);
-  assert.equal(documentTitle(matchRoute(path)), "Your Initiative | Weave");
+  // Until it opens the workspace has no name of its own; then the page names its initiative.
+  assert.equal(documentTitle(matchRoute(path)), "Team Workspace | Weave");
+  assert.equal(documentTitle(matchRoute(path), "Watershed Team"), "Watershed Team | Weave");
+  assert.deepEqual(breadcrumbTrail(matchRoute(path)), [{ label: "Your Initiatives", href: "/your-initiatives" }]);
   assert.equal(returnTask(path), path);
   for (const value of ["/workspaces/unknown", `${path}/other`, `${path}?return=//example.org`]) {
     assert.equal(matchRoute(value), undefined);
