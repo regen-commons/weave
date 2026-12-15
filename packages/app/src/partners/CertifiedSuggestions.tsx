@@ -3,7 +3,7 @@ import type { PublicEvidenceSnapshot } from "@weave/api/matching-contract";
 import type { PartnerEntry } from "@weave/api/partner-matcher";
 import type { RankedPartnerMatch } from "@weave/api/partner-ranking";
 import { AccountFailure } from "../account/client.ts";
-import { CardGrid } from "../ui/Card.tsx";
+import { Card, CardGrid } from "../ui/Card.tsx";
 import { availabilityUnknownForAll, entryLine, FIT_BASIS, fitLead, fitStrength, strongestFit } from "./groups.ts";
 import { Fit } from "../ui/Fit.tsx";
 import { Icon } from "../ui/Icon.tsx";
@@ -168,7 +168,7 @@ export function CertifiedSuggestions({ workspaceId, queries, waiting = [], compa
                 : "Public Certified evidence is unavailable right now."}</p>
             {matches && cards}
           </>
-        ) : !matches ? <CardGridSkeleton kind="partner" count={compact ? 2 : 3} label="Checking public Certified evidence" /> : (
+        ) : !matches ? <CardGridSkeleton kind="certified-partner" count={compact ? 2 : 3} label="Checking public Certified evidence" /> : (
           <>
             <p className="rc-meta">
               Compared on this device with a limited set of public Certified projects and their public needs and offers.
@@ -211,8 +211,7 @@ function ProjectCard({ project, Title, onShortlist }: {
   const onlyPartial = project.fits.every(({ match }) => match.partial);
   const unknownForAll = availabilityUnknownForAll(project.fits);
   return (
-    // The listing card's markup (ui/Card.tsx) with the long-title variant, which Card does not pass on.
-    <article className="rc-card" data-layout="listing" data-title="long">
+    <Card titleLines={3}>
       <Fit level={strength} explanation={onlyPartial ? "Public evidence covers part of the need." : FIT_BASIS[strength]}
         label={onlyPartial ? "Partial fit" : undefined} />
       <Title className="rc-card-title">{project.name}</Title>
@@ -250,6 +249,6 @@ function ProjectCard({ project, Title, onShortlist }: {
           </ButtonLink>
         </div>
       )}
-    </article>
+    </Card>
   );
 }
