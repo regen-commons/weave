@@ -58,6 +58,11 @@ reaches it as fast.
   recording of up to 3 MB, and still requires the same-origin `Origin` header. It
   needs no sign-in and stores or logs no audio, transcript or raw address. Its server-only
   quota uses a short-lived keyed digest of the connection address and a shared daily count.
+- `/api/fill` sends a person's words to the same provider to be sorted into fields or need
+  and offer cards (D35, 14 December 2026). It has the same guards as `/api/transcribe`
+  with its own agreement header, reads at most 64 KB of JSON, shares cloud speech's quota,
+  and stores or logs neither the words nor the answer. A name, place, link or the global
+  flag comes back only where the words state it, checked after the model answers.
 - `/api/feedback` is the one endpoint that posts to another site: the feedback sheet's message,
   kinds and page path, to the Regen Commons website's fixed `/api/feedback`, so it reaches the
   stewards' desk (DL-145). It forwards no cookie, header or address of the person's and logs only

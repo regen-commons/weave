@@ -19,6 +19,7 @@ type Handler = (request: Request) => Response | Promise<Response>;
  */
 export const ENDPOINTS = {
   feedback: { methods: ["POST"], load: () => import("./feedback.ts") },
+  fill: { methods: ["GET", "POST"], load: () => import("./fill.ts") },
   health: { methods: ["GET"], load: () => import("./health.ts") },
   "initiatives-page": { methods: ["GET", "HEAD"], load: () => import("./initiatives-page.ts") },
   matching: { methods: ["POST"], load: () => import("./matching.ts") },
@@ -83,7 +84,7 @@ const notFound = () => new Response(null, { status: 404 });
 /**
  * A router over these endpoints. A request is handed to its endpoint's own handler untouched: the same
  * method, headers (Origin, Content-Type, cookies and the rest) and abort signal, its body as the stream it
- * came as (never read, parsed or capped here: cloud speech reads up to 3 MB of audio itself), at its
+ * came as (never read, parsed or capped here: cloud speech reads up to 3 MB of audio itself, and cloud fill its own 64 KB of words), at its
  * endpoint's own address on the same origin. The handler's response goes back as it is, Set-Cookie
  * headers and all, so a session the handler's wrapper renewed reaches the browser.
  */

@@ -170,6 +170,11 @@
       "source": "./src/transcribe-contract.ts",
       "default": "./dist/transcribe-contract.js"
     },
+    "./fill-contract": {
+      "types": "./src/fill-contract.ts",
+      "source": "./src/fill-contract.ts",
+      "default": "./dist/fill-contract.js"
+    },
     "./feedback-contract": {
       "types": "./src/feedback-contract.ts",
       "source": "./src/feedback-contract.ts",
