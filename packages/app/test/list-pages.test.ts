@@ -36,9 +36,13 @@ test("Funding and every form of Initiatives use the one filter bar, straight und
 test("a list that is loading holds its layout with the bar and card skeletons, never a line of text that leaves", () => {
   for (const page of ["pages/Funding.tsx", "pages/ListPage.tsx", "partners/PublicProjects.tsx", "pages/Home.tsx"])
     assert.match(read(page), /<CardGridSkeleton\b/u, page);
-  // The bar's own buttons wait in their row at their own sizes, and the count line keeps its room (DL-104).
+  // The bar's own buttons wait in their row at their own sizes and in their own look, and the count line
+  // keeps its room (DL-104). They say they cannot be pressed yet with aria-disabled: a disabled button is
+  // drawn greyed out, and the row would change its look when the list arrives (14 December 2026).
   const bar = read("ui/FilterBar.tsx");
-  assert.match(bar, /data-filter="one" data-menu type="button" disabled>/u);
+  const waiting = bar.slice(bar.indexOf("{loading && controls ? ("), bar.indexOf(") : controls ? (")).replace(/^\s*\/\/.*$/gmu, "");
+  assert.equal(waiting.match(/aria-disabled="true"/gu)?.length, 3, "Filters, each filter and Sort");
+  assert.doesNotMatch(waiting, /\bdisabled[>\s}]/u, "never the greyed-out disabled look");
   assert.match(bar, /<span aria-hidden="true">\s*<span className="rc-skeleton" data-shape="hold">/u);
   assert.match(bar, /<span role="status" aria-atomic="true" className=\{loading \? "rc-visually-hidden" : undefined\}>/u);
   assert.match(read("pages/YourInitiative.tsx"), /<DraftSkeleton \/>/u);

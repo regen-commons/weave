@@ -165,13 +165,13 @@
 }
 /* Pressed, a button takes the look a pointer over it gives, on every device. The hover looks
    themselves follow the variants, for devices that hover (DL-087). */
-.rc-button[data-variant="primary"]:active:not(:disabled, [aria-busy="true"]) {
+.rc-button[data-variant="primary"]:active:not(:disabled, [aria-busy="true"], [aria-disabled="true"]) {
   background: var(--action-hover);
   color: var(--on-action-hover);
 }
 
 .rc-button[data-variant="secondary"] { border-color: var(--control-line); }
-.rc-button[data-variant="secondary"]:active:not(:disabled, [aria-busy="true"]) {
+.rc-button[data-variant="secondary"]:active:not(:disabled, [aria-busy="true"], [aria-disabled="true"]) {
   background: var(--surface-tint);
   border-color: var(--on-surface);
 }
@@ -185,7 +185,7 @@
   text-decoration: underline;
   text-underline-offset: 0.18em;
 }
-.rc-button[data-variant="quiet"]:active:not(:disabled, [aria-busy="true"]) {
+.rc-button[data-variant="quiet"]:active:not(:disabled, [aria-busy="true"], [aria-disabled="true"]) {
   color: var(--link-hover);
   text-decoration-thickness: var(--border-thick);
 }
@@ -195,24 +195,24 @@
   background: var(--danger);
   color: var(--on-danger);
 }
-.rc-button[data-variant="danger"]:active:not(:disabled, [aria-busy="true"]) {
+.rc-button[data-variant="danger"]:active:not(:disabled, [aria-busy="true"], [aria-disabled="true"]) {
   background: var(--danger-hover);
   color: var(--on-danger-hover);
 }
 @media (hover: hover) {
-  .rc-button[data-variant="primary"]:hover:not(:disabled, [aria-busy="true"]) {
+  .rc-button[data-variant="primary"]:hover:not(:disabled, [aria-busy="true"], [aria-disabled="true"]) {
     background: var(--action-hover);
     color: var(--on-action-hover);
   }
-  .rc-button[data-variant="secondary"]:hover:not(:disabled, [aria-busy="true"]) {
+  .rc-button[data-variant="secondary"]:hover:not(:disabled, [aria-busy="true"], [aria-disabled="true"]) {
     background: var(--surface-tint);
     border-color: var(--on-surface);
   }
-  .rc-button[data-variant="quiet"]:hover:not(:disabled, [aria-busy="true"]) {
+  .rc-button[data-variant="quiet"]:hover:not(:disabled, [aria-busy="true"], [aria-disabled="true"]) {
     color: var(--link-hover);
     text-decoration-thickness: var(--border-thick);
   }
-  .rc-button[data-variant="danger"]:hover:not(:disabled, [aria-busy="true"]) {
+  .rc-button[data-variant="danger"]:hover:not(:disabled, [aria-busy="true"], [aria-disabled="true"]) {
     background: var(--danger-hover);
     color: var(--on-danger-hover);
   }
@@ -224,6 +224,10 @@
   color: var(--text-muted);
   cursor: not-allowed;
 }
+/* A button that cannot be pressed yet (`aria-disabled`), such as a filter waiting for its list, keeps
+   its own look, so the row it sits in does not change when it is ready; it takes no hover or press
+   look, and the pointer stays an arrow. */
+.rc-button[aria-disabled="true"] { cursor: default; }
 .rc-button[aria-busy="true"] { cursor: progress; }
 /* A busy button that must not move what is beside it (`data-busy="keep"`) keeps its label, its
    colours and its width while a press is carried out. Its spinner takes the label's place; the
@@ -661,7 +665,7 @@ button.rc-chip {
    change at once; only the give is eased. */
 @media (prefers-reduced-motion: no-preference) {
   .rc-button, .rc-icon-button, .rc-chip { transition: scale var(--duration-fast) var(--ease-out); }
-  :is(.rc-button, .rc-icon-button):active:not(:disabled, [aria-busy="true"]),
+  :is(.rc-button, .rc-icon-button):active:not(:disabled, [aria-busy="true"], [aria-disabled="true"]),
   :is(label, button, a).rc-chip:active { scale: 0.98; }
 }
 /* Types of work: the capital recipe with a line icon in place of the glyph tile (DL-065). Colour

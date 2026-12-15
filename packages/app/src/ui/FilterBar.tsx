@@ -418,20 +418,39 @@ export function FilterBar({
         </div>
       </form>
       {loading && controls ? (
-        // The real buttons, waiting: the same words at the same sizes, so the row is the one that stays.
+        // The real buttons, waiting: the same words, sizes and look, so the row is the one that stays.
+        // `aria-disabled`, not `disabled`: a disabled button is drawn greyed out, and the row would then
+        // change its look when the list arrives. These say they cannot be pressed yet and do nothing.
         <div className="rc-filter-controls">
-          <button className="rc-button" data-variant="secondary" data-filter="all" type="button" disabled>
+          <button
+            className="rc-button"
+            data-variant="secondary"
+            data-filter="all"
+            data-active={narrowed > 0 || !!ordered}
+            type="button"
+            aria-disabled="true"
+          >
             <Icon name="filter" size="sm" />
             {sheetLabel}{narrowed > 0 ? ` (${narrowed})` : ""}
           </button>
           {facets.map((facet) => (
-            <button key={facet.key} className="rc-button" data-variant="secondary" data-filter="one" data-menu type="button" disabled>
+            <button
+              key={facet.key}
+              className="rc-button"
+              data-variant="secondary"
+              data-filter="one"
+              data-facet={facet.key}
+              data-active={narrowing(facet) > 0}
+              data-menu
+              type="button"
+              aria-disabled="true"
+            >
               {facet.label}
               {narrowing(facet) > 0 ? ` (${narrowing(facet)})` : ""}
             </button>
           ))}
           {sort && (
-            <button className="rc-button" data-variant="secondary" data-filter="one" data-menu type="button" disabled>
+            <button className="rc-button" data-variant="secondary" data-filter="one" data-active={!!ordered} data-menu type="button" aria-disabled="true">
               Sort
             </button>
           )}
@@ -479,7 +498,9 @@ export function FilterBar({
       {/* The count, the fact about the whole list and what follows run on as one sentence, in room
           set for them: a line on a wide screen and two on a phone, so the bar is one height loading
           and loaded (DL-108) and the cards start higher (DL-153). While the list loads the words are
-          for assistive technology and the eye gets the shapes of the words to come. */}
+          for assistive technology and the eye gets the shapes of the words to come. GET /initiatives finds
+          this line, as the build draws it while loading, and draws the list's own count in its place
+          (@weave/api list-first-view): a change to its markup there needs a change here. */}
       <p className="rc-meta">
         <span role="status" aria-atomic="true" className={loading ? "rc-visually-hidden" : undefined}>
           {loading ? `Loading ${noun}` : countLine}
