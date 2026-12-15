@@ -333,6 +333,18 @@ test("a place, a name and the global flag must be stated as whole words, in any 
   assert.equal(states("Working in Lisbon.", "lisbon"), true);
 });
 
+test("the globe counts as global only in a phrase that says so, and only when the model says true", () => {
+  const flag = (text: string, isGlobal: boolean) => {
+    const result = checkedFill(parseFillRequest({ mode: "describe", text, language: null }), { name: "", description: "", places: [], isGlobal, links: [], lenses: [] });
+    return result.mode === "describe" && result.isGlobal;
+  };
+  for (const text of ["We work across the globe.", "Partners around the globe.", "Members all over the globe."]) {
+    assert.equal(flag(text, true), true, text);
+    assert.equal(flag(text, false), false, `${text}: the words alone never set it`);
+  }
+  assert.equal(flag("We perform at the Globe Theatre in London.", true), false, "a place called the Globe is not global work");
+});
+
 test("a link is kept as the words wrote it, or as its bare domain, never with a path the model added", () => {
   assert.equal(statedLink("Find us at orchard.org", "https://orchard.org/team"), "https://orchard.org");
   assert.equal(statedLink("Find us at www.orchard.org/team", "https://www.orchard.org/team"), "https://www.orchard.org/team");

@@ -47,6 +47,7 @@ export function states(words: string, phrase: string): boolean {
  */
 const GLOBAL_WORDS = [
   "global", "globally", "worldwide", "world-wide", "world wide", "around the world", "all over the world", "across the world",
+  "across the globe", "around the globe", "all over the globe",
   "international", "internationally", "mundial", "todo el mundo", "todo o mundo", "internacional", "monde entier", "mondial",
   "weltweit", "mondiale", "in tutto il mondo",
 ];
