@@ -513,8 +513,12 @@ const GLOBAL_SCOPE = new RegExp(
     String.raw`|em[ \t]+todo[ \t]+o[ \t]+mundo|no[ \t]+mundo[ \t]+(?:todo|inteiro)|en[ \t]+todo[ \t]+el[ \t]+mundo)(?![\p{L}\p{M}])`,
   "giu",
 );
-/** The initiative as the subject: English "we"/"our"/"I"/"it" and Portuguese/Spanish first-person subjects and verbs. */
-const OWN_SUBJECT_WORDS = String.raw`(?:(?:we|our|us|i|it|its)(?:['’](?:re|s|m|ve))?|nós|nos|nosso|nossa|somos|trabalhamos|atuamos|operamos|apoiamos|servimos|nosotros|nuestro|nuestra|trabajamos|apoyamos)`;
+/**
+ * The initiative as the subject: English "we"/"our"/"I"/"it" and Portuguese/Spanish first-person
+ * subjects and verbs. "Nos" is left out: it is also "us" and the Portuguese "in the", so "a seca
+ * nos preocupa" says nothing of where the initiative works.
+ */
+const OWN_SUBJECT_WORDS = String.raw`(?:(?:we|our|us|i|it|its)(?:['’](?:re|s|m|ve))?|nós|nosso|nossa|somos|trabalhamos|atuamos|operamos|apoiamos|servimos|nosotros|nuestro|nuestra|trabajamos|apoyamos)`;
 const OWN_SUBJECT = new RegExp(String.raw`(?<![\p{L}\p{M}])${OWN_SUBJECT_WORDS}(?![\p{L}\p{M}])`, "iu");
 /**
  * Where a clause starts, walking back from a global scope: punctuation, a contrastive conjunction,

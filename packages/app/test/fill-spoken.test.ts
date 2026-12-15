@@ -134,6 +134,9 @@ test("a global scope said inside a sentence is read, and a denial or a wish is n
     "Our mission is to address food waste worldwide.",
     "We are part of a network that operates globally.",
     "We are a Brazilian project; não trabalhamos no mundo todo.",
+    // "Nos" is "us" here: the drought and the problem are worldwide, not the initiative's work.
+    "A seca nos preocupa e existe no mundo todo.",
+    "Os visitantes nos procuram, e o problema existe no mundo todo.",
     "we want to grow worldwide",
     "We will be worldwide soon.",
     "We work in the global south.",
@@ -142,6 +145,10 @@ test("a global scope said inside a sentence is read, and a denial or a wish is n
     "People from all over the world visit.",
   ])
     assert.deepEqual(spokenWhere(said), none, said);
+});
+
+test("a worldwide problem said beside a stated name leaves Where empty", () => {
+  assert.equal(fill("Somos a Horta Vila Nova. A seca nos preocupa e existe no mundo todo.").form.where, "");
 });
 
 test("a stated place stays when a global scope is said beside it", () => {
