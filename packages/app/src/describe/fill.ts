@@ -18,6 +18,8 @@ import { DETAIL_KEYS, detailValues, keptValues } from "./details.ts";
 import { editsFromForm, formFrom, parseRecordForm } from "./forms.ts";
 import { STAGE_LABELS } from "../listing.ts";
 import { previewFields } from "./view.ts";
+import { saysGlobal } from "./places.ts";
+import { onlyCourtesy, withoutClosingThanks } from "../intake/spoken.ts";
 
 /**
  * A problem with what the person typed, said in a sentence the page can show as it is. `field`
@@ -91,10 +93,35 @@ export function clip(text: string, limit: number): string {
   return cut.slice(0, limit).replace(/\s+\S*$/u, "");
 }
 
-/** The first complete link in the words, or nothing. Only a link the person gave is ever proposed. */
+/**
+ * Words that present what follows as the initiative's own site: "our website is", "website:",
+ * "find us at", "visit us on", "check out". A web address is read without https only after them.
+ */
+const SITE_CUE =
+  /(?<![\p{L}\p{M}])(?:(?:(?:our|the|my|its)\s+)?(?:website|web\s+site|site|homepage|home\s+page|web\s+address|web\s+page|webpage|url)(?:\s+is|\s*:)|(?:you\s+can\s+)?(?:find|visit|reach)\s+us\s+(?:at|on)|visit|check\s+out|go\s+to|head\s+to)\s+/giu;
+/**
+ * A web address as people say it without https: names joined by dots, ending in a top-level name
+ * in small letters, and a path. It is followed by no letter, "@" or further name, so "info@x.org",
+ * "great.We" and "2.5" are none.
+ */
+const BARE_ADDRESS = /^(?:[\p{L}\d](?:[\p{L}\d-]*[\p{L}\d])?\.)+([a-z]{2,24})(?:\/[^\s<>"']*)?(?![\p{L}\d@-]|\.[\p{L}\d])/u;
+/** Endings that name a file or a library, not a site: "report.pdf", "node.js". */
+const FILE_ENDINGS = new Set("pdf doc docx xls xlsx ppt pptx txt csv htm html js ts jsx tsx json png jpg jpeg gif svg zip mp3 mp4 mov wav".split(" "));
+
+/**
+ * The first complete link in the words, or nothing. A link with its scheme counts wherever it is;
+ * an address without one ("greengoods.app") counts only where the words present it as their site
+ * (`SITE_CUE`), and gets https:// in front. Only a link the person gave is ever proposed.
+ */
 export function linkIn(text: string): string {
   for (const match of text.matchAll(/https?:\/\/[^\s<>"']+/giu)) {
     const candidate = match[0].replace(/[.,;:!?)\]]+$/u, "");
+    if (LinkSchema.safeParse(candidate).success) return candidate;
+  }
+  for (const cue of text.matchAll(SITE_CUE)) {
+    const address = text.slice(cue.index + cue[0].length).match(BARE_ADDRESS);
+    if (!address || FILE_ENDINGS.has(address[1]!)) continue;
+    const candidate = `https://${address[0].replace(/[.,;:!?)\]]+$/u, "")}`;
     if (LinkSchema.safeParse(candidate).success) return candidate;
   }
   return "";
@@ -178,6 +205,69 @@ export function withoutLinkPointers(text: string, links: readonly string[]): str
   return (tailed.join(" ").trim() ? tailed : plain).join(" ");
 }
 
+/** A link as two sentences may give it: without its scheme, "www." and a closing slash, in small letters. */
+const bareLink = (link: string) =>
+  link.trim().toLocaleLowerCase().replace(/^https?:\/\//u, "").replace(/^www\./u, "").replace(/\/$/u, "");
+/** Words that only present a link, beside the pointing words: "Our website is …", "The web address is …". */
+const PRESENTS = new Set([...POINTER, "is", "it's", "it’s", "called", "address", "url", "you"]);
+/** "We don't have a specific area": said of a card whose Where is Global, it adds nothing. */
+const NO_AREA =
+  /(?:(?<![\p{L}\p{M}])no|n['’]t\s+have\s+(?:a|any|one))\s+(?:(?:specific|particular|single|fixed|set|one)\s+)?(?:area|place|location|region|base|country)(?![\p{L}\p{M}])/iu;
+/** The clauses of a sentence: at its commas, and before "and", "so" and "but". */
+const clauses = (sentence: string) =>
+  sentence
+    .split(/,\s*|\s+(?=(?:and|so|but)\s)/iu)
+    .map((part) => part.replace(/^(?:(?:and|so|but)\s+)+/iu, "").replace(/[.!?]+$/u, "").trim())
+    .filter(Boolean);
+
+/**
+ * About it without the words the other fields now hold, or that only thank the listener: a
+ * sentence that is only the card's name as written ("Green Goods."), a sentence whose every clause only gives
+ * the card's link ("Our website is greengoods.app") or says it works everywhere when Where says
+ * Global ("we work across the globe, so we don't have a specific area"), a sentence that only
+ * greets or thanks, and thanks said at the very end without a full stop. A sentence that says
+ * anything else stays whole, and About it is never emptied by this.
+ */
+export function withoutUsedWords(
+  text: string,
+  { name, links, isGlobal }: { name: string; links: readonly string[]; isGlobal: boolean },
+): string {
+  const held = new Set(links.map(bareLink));
+  // Only a name written as one, each word with its capital, is left out: a first sentence the name
+  // rules took whole ("Soy de la Red Semillas") may be the description, and stays.
+  const written = name.trim().split(/\s+/u);
+  const plainName = written.length <= 5 && written.every((word) => /^[\p{Lu}\p{Nd}]/u.test(word)) ? name.trim().toLocaleLowerCase() : "";
+  const givesLink = (clause: string) => {
+    const tokens = clause.split(/\s+/u).map((token) => token.replace(/[.,;:!?)\]]+$/u, ""));
+    return (
+      tokens.some((token) => held.has(bareLink(token))) &&
+      tokens.every((token) => held.has(bareLink(token)) || PRESENTS.has(token.toLocaleLowerCase()))
+    );
+  };
+  const kept = text.split(/(?<=[.!?])\s+/u).filter((sentence) => {
+    if (onlyCourtesy(sentence)) return false;
+    if (plainName && sentence.replace(/[.!?]+$/u, "").trim().toLocaleLowerCase() === plainName) return false;
+    const parts = clauses(sentence);
+    const used = parts.map((part) => (givesLink(part) || (isGlobal && saysGlobal(part)) ? "used" : isGlobal && NO_AREA.test(part) ? "adds" : ""));
+    return !(used.includes("used") && used.every(Boolean));
+  });
+  const cleaned = withoutClosingThanks(kept.join(" ")).trim();
+  return cleaned || text;
+}
+
+/** Words that only start the talking: "So, Green Goods", "Yeah so Green Goods", "Okay, this is". */
+const TALK_START = /^(?:(?:so|yeah|yes|okay|ok|well|right|alright|um|uh|hi|hello|hey)(?![\p{L}\p{M}'’-])[\s,]+)+/iu;
+/**
+ * A name without the words that only start the talking, when they are set off by a comma or more
+ * than one is said. "Well Spring" keeps its first word.
+ */
+function withoutTalkStart(name: string): string {
+  const start = name.match(TALK_START)?.[0] ?? "";
+  const rest = name.slice(start.length);
+  const words = start.split(/[\s,]+/u).filter(Boolean).length;
+  return start && rest && (start.includes(",") || words > 1) ? rest : name;
+}
+
 /** What a fill did, so the page can say it in one line. */
 export interface FillResult {
   readonly draft: DeviceDraft;
@@ -201,7 +291,7 @@ export function fillFields(
   const before = fieldsForm(draft);
   const proposed: RecordForm = {
     // "we are the seed library" names the Seed library: a name starts with a capital and no article.
-    name: suggestion.name.trim().replace(/^the\s+/u, "").replace(/^\p{Ll}/u, (letter) => letter.toLocaleUpperCase()),
+    name: withoutTalkStart(suggestion.name.trim()).replace(/^the\s+/u, "").replace(/^\p{Ll}/u, (letter) => letter.toLocaleUpperCase()),
     where: suggestion.isGlobal ? "Global" : suggestion.locations.join("; "),
     about: "",
     links: linkIn(said),
@@ -212,7 +302,9 @@ export function fillFields(
   // About it that only points at a link the card holds says nothing the link field does not.
   const keepsLink = !!proposed.links && (!mainLink(before) || filled.has("links"));
   const cardLinks = [keepsLink ? proposed.links : mainLink(before), ...otherLinks(before)].filter(Boolean);
-  proposed.about = clip(withoutLinkPointers(suggestion.description, cardLinks), ABOUT_LIMIT);
+  // About it leaves out what Name, Where and the link now hold, and thanks to the listener.
+  const used = { name: proposed.name, links: cardLinks, isGlobal: suggestion.isGlobal };
+  proposed.about = clip(withoutUsedWords(withoutLinkPointers(suggestion.description, cardLinks), used), ABOUT_LIMIT);
   const fields: FieldKey[] = [];
   for (const key of FIELDS) {
     const current = key === "links" ? mainLink(before) : before[key].trim();

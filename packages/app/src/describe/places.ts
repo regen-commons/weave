@@ -501,6 +501,51 @@ function spokenPlace(rest: string, afterThe = false): SpokenPlace | null {
   return { place: segments.map(titledPlace).join(", "), list, known, country: !!found };
 }
 
+/**
+ * Words that say the work happens everywhere: "across the globe", "globally", "worldwide", "all
+ * over the world", "global-based", "we are global". "The global south", "global warming" and "a
+ * global network" name something else, so "global" alone counts only as "we are global".
+ */
+const GLOBAL_SCOPE = new RegExp(
+  String.raw`(?<![\p{L}\p{M}-])(?:(?:across|around|throughout|all[ \t]+over|all[ \t]+around|all[ \t]+across)[ \t]+the[ \t]+(?:globe|world|planet)` +
+    String.raw`|globally(?:[ \t-]+based)?|world-?wide|global[ \t-]+based` +
+    String.raw`|(?:are|is|am|['’]re|['’]s)(?:[ \t]+(?:fully|truly|entirely))?[ \t]+global(?![\p{L}\p{M}-])(?![ \t]+(?:south|north|majority|warming|challenges?|problems?|issues?|crisis|economy|markets?|goals?|scale|level|network|movement))` +
+    String.raw`|em[ \t]+todo[ \t]+o[ \t]+mundo|no[ \t]+mundo[ \t]+(?:todo|inteiro)|en[ \t]+todo[ \t]+el[ \t]+mundo)(?![\p{L}\p{M}])`,
+  "giu",
+);
+/** Where a clause starts, walking back from a global scope: a mark, or a word that joins two clauses. */
+const CLAUSE_START = /[.,;:!?\n]|(?<![\p{L}\p{M}])(?:but|however|although|though|and|so|while|whereas)(?![\p{L}\p{M}])/giu;
+/** Words that deny a scope or say it is still to come: "not global", "we hope to go worldwide". */
+const NOT_YET = /n['’]t(?![\p{L}\p{M}])|(?<![\p{L}\p{M}])(?:not|never|no|hope|hoping|want|wants|wanting|plan|plans|planning|aim|aims|aiming|dream|dreams|wish|would|will|['’]ll|could|might|may|someday|eventually|expand|expanding|grow|growing|scale|scaling|go|going|become|becoming|future)(?![\p{L}\p{M}])/iu;
+/** Words after a scope that say it is still to come: "worldwide soon", "global one day". */
+const LATER = /^[ \t]*(?:yet|soon|one[ \t]+day|someday|eventually|in[ \t]+(?:the[ \t]+)?future|next[ \t]+year)(?![\p{L}\p{M}])/iu;
+/** People someone else has around the world: "partners around the world", "people from all over the world". */
+const OTHERS_BEFORE = /(?<![\p{L}\p{M}])(?:partners|members|customers|users|supporters|followers|friends|donors|funders|people|visitors|students|volunteers|investors|clients|fans|subscribers|readers|from)[ \t]+$/iu;
+/** The initiative as the subject: "we", "our", "I", "it". */
+const OWN_SUBJECT = /(?<![\p{L}\p{M}])(?:we|our|us|i|it|its)(?:['’](?:re|s|m|ve))?(?![\p{L}\p{M}])/iu;
+
+/**
+ * True when the words say the initiative works everywhere: a global scope in a sentence whose
+ * subject is the initiative, with no denial or wish in its own clause and no one else's people
+ * just before it. "We work across the globe" is; "we are not worldwide yet", "we hope to go
+ * global" and "we have partners around the world" are not.
+ */
+export function saysGlobal(words: string): boolean {
+  for (const match of words.matchAll(GLOBAL_SCOPE)) {
+    // The sentence before the scope, read no further back than a subject is looked for elsewhere.
+    const from = Math.max(0, match.index - BEFORE);
+    const sentenceStart = Math.max(from, ...[".", "!", "?", "\n"].map((mark) => words.lastIndexOf(mark, match.index - 1) + 1));
+    const sentence = words.slice(sentenceStart, match.index);
+    let clauseStart = 0;
+    for (const start of sentence.matchAll(CLAUSE_START)) clauseStart = start.index + start[0].length;
+    const clause = sentence.slice(clauseStart);
+    const after = words.slice(match.index + match[0].length);
+    if (!OWN_SUBJECT.test(sentence) || NOT_YET.test(clause) || OTHERS_BEFORE.test(clause) || LATER.test(after)) continue;
+    return true;
+  }
+  return false;
+}
+
 /** Who a spoken "based in" is about: "we are", "we're a seed library", "our garden is", or the card's name. */
 function spokenSubject(name: string): RegExp {
   // "Our initiative, the Green Corridor Project, is": its name may be set off by commas. "Green
@@ -574,6 +619,7 @@ function within(small: readonly string[], big: readonly string[]): boolean {
  * place leaves Where empty. It is for words `statedWhere` found no place in, and it gives the
  * place the capitals and comma a written place has. Nothing is added. `own` is the part of the
  * words the person said or typed themself: only there is "we work in" read, as `workLocatives` says.
+ * Words that mention no place and say the initiative works everywhere (`saysGlobal`) give Global.
  */
 export function spokenWhere(words: string, name = "", own = ""): StatedWhere {
   const text = heard(readable(words));
@@ -636,6 +682,9 @@ export function spokenWhere(words: string, name = "", own = ""): StatedWhere {
       stated.push(found.place);
     }
   }
+  // "We work across the globe": the whole world, said only where no place is mentioned at all, so a
+  // place stated beside it stays the card's.
+  if (!mentioned.length && saysGlobal(text)) return { locations: [], isGlobal: true };
   // Every place the words locate something in must be the same one: "Nairobi" and "Nairobi, Kenya" are.
   const best = stated.reduce((longest, next) => (placeWords(next).length > placeWords(longest).length ? next : longest), "");
   if (!best || !mentioned.every((place) => within(placeWords(place), placeWords(best)))) return NONE;

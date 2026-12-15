@@ -13,6 +13,25 @@ const END = String.raw`(?!${LETTER}|['’-])`;
 const START = String.raw`(?<!${LETTER}|['’])`;
 const APOSTROPHE = String.raw`['’]`;
 
+/** Thanks said to whoever listens: "thank you", "thanks so much", "thank you for listening". */
+const THANKS = String.raw`(?:thanks|thank\s+you|many\s+thanks|cheers|gracias|obrigad[oa])(?:\s+(?:so|very)\s+much|\s+a\s+lot|\s+(?:all|everyone|again|guys))*(?:\s+for\s+(?:listening|your\s+time|having\s+me|reading|your\s+help))?`;
+/**
+ * A sentence that only greets or thanks: "Thank you.", "Okay, thanks so much!", "Hi there". It
+ * asks for nothing, offers nothing and says nothing about the initiative.
+ */
+const COURTESY_ONLY = new RegExp(
+  String.raw`^(?:(?:ok(?:ay)?|so|well|and|yeah|right)[\s,]+)*(?:${THANKS}|(?:hi|hello|hey|olá|oi|hola)(?:\s+(?:there|all|everyone|team|todos))?|that['’]s\s+(?:it|all)|bye|goodbye)[\s.!,]*$`,
+  "iu",
+);
+export const onlyCourtesy = (sentence: string): boolean => COURTESY_ONLY.test(sentence.trim());
+/** Thanks that end words said without a full stop before it: "… for families thank you". */
+const CLOSING_THANKS = new RegExp(String.raw`(?<=${LETTER}|[)'’"])[\s,]+(${THANKS}[\s.!]*)$`, "iu");
+/** The words without thanks said at their very end, or the words as they were when that is all they hold. */
+export function withoutClosingThanks(text: string): string {
+  const found = CLOSING_THANKS.exec(text);
+  return found ? text.slice(0, found.index) : text;
+}
+
 /** Sounds of thinking a recognizer writes as words. */
 const FILLER = /^(?:u+m+|u+h+|u+h+m+|e+r+m*|h+m+|a+h+)[,.]?$/iu;
 
