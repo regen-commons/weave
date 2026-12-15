@@ -59,8 +59,8 @@ export function TeamWorkspace({ workspaceId }: { workspaceId: string }) {
  */
 const ROLE_LINE: Record<TeamWorkspaceState["accessRole"], string> = {
   viewer: "You can view this team workspace. A workspace admin can give you editing access.",
-  editor: "In this team workspace you can change the needs and offers.",
-  admin: "In this team workspace you can change the needs and offers and manage teammates.",
+  editor: "You can change the needs and offers in this team workspace.",
+  admin: "You can change the needs and offers in this team workspace, and manage teammates.",
 };
 
 /**
