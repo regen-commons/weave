@@ -176,6 +176,10 @@ export function Funding({ fixture, search }: { fixture?: FixtureContext; search:
   const expectsFit = catalog.subjectKnown && catalog.personalized && !browsing;
   const awaitingFit = workspace.state === "loading" ||
     (expectsFit && !catalog.results && !catalog.error && fundingOrder(filters.sort, true) === "fit");
+  // The fit's own filter and order are in the bar from the moment fit is expected, not from when the
+  // ranking lands, so the bar's row does not grow under a person already reading it. They wait with
+  // the list, and go only if the ranking fails, when the list says so above the cards.
+  const fitShown = personalized || (expectsFit && !catalog.error);
   const searchText = visibleFilters.search.trim();
   type MeasuredSearch = { text: string; report: ReturnType<typeof beginSearchUsage> };
   const [measuredSearch, setMeasuredSearch] = useState<MeasuredSearch | null>(null);
@@ -320,9 +324,9 @@ export function Funding({ fixture, search }: { fixture?: FixtureContext; search:
             things={THINGS}
             search={visibleFilters.search}
             onSearch={(search) => setFilters((current) => ({ ...current, search }))}
-            facets={fundingFacets(vocabulary, visibleFilters, personalized)}
+            facets={fundingFacets(vocabulary, { ...visibleFilters, group: fitShown ? filters.group : "" }, fitShown)}
             onFacet={(key, chosen) => setFilters((current) => applyFundingFacet(current, key, chosen))}
-            sort={{ value: visibleFilters.sort, options: fundingSorts(personalized), defaultValue: fundingOrder("", personalized) }}
+            sort={{ value: fundingOrder(filters.sort, fitShown), options: fundingSorts(fitShown), defaultValue: fundingOrder("", fitShown) }}
             onSort={(sort) => setFilters((current) => ({ ...current, sort }))}
             count={selected.length}
             total={entries.length}
