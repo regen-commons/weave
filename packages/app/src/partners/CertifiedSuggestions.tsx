@@ -3,7 +3,7 @@ import type { PublicEvidenceSnapshot } from "@weave/api/matching-contract";
 import type { PartnerEntry } from "@weave/api/partner-matcher";
 import type { RankedPartnerMatch } from "@weave/api/partner-ranking";
 import { AccountFailure } from "../account/client.ts";
-import { Card, CardGrid } from "../ui/Card.tsx";
+import { CardGrid } from "../ui/Card.tsx";
 import { availabilityUnknownForAll, entryLine, FIT_BASIS, fitLead, fitStrength, strongestFit } from "./groups.ts";
 import { Fit } from "../ui/Fit.tsx";
 import { Icon } from "../ui/Icon.tsx";
@@ -195,7 +195,8 @@ export function CertifiedSuggestions({ workspaceId, queries, waiting = [], compa
 
 /**
  * One project (DL-052, DL-064): how strong its best fit is, each of the person's needs and offers it
- * fits and which way, then the project's own words once and why each fits on request.
+ * fits and which way, and why each fits on request. The project's own words are on its own page, not on
+ * the card. Its name often runs long, so its title keeps three lines.
  */
 function ProjectCard({ project, Title, onShortlist }: {
   project: ProjectSuggestion; Title: "h3" | "h4" | "h5" | "h6";
@@ -210,7 +211,8 @@ function ProjectCard({ project, Title, onShortlist }: {
   const onlyPartial = project.fits.every(({ match }) => match.partial);
   const unknownForAll = availabilityUnknownForAll(project.fits);
   return (
-    <Card>
+    // The listing card's markup (ui/Card.tsx) with the long-title variant, which Card does not pass on.
+    <article className="rc-card" data-layout="listing" data-title="long">
       <Fit level={strength} explanation={onlyPartial ? "Public evidence covers part of the need." : FIT_BASIS[strength]}
         label={onlyPartial ? "Partial fit" : undefined} />
       <Title className="rc-card-title">{project.name}</Title>
@@ -232,7 +234,6 @@ function ProjectCard({ project, Title, onShortlist }: {
       </ul>
       {project.fits.map(({ query, match }) => match.partial && <PartialFitDetails key={query.entryId} partial={match.partial} />)}
       {unknownForAll && <p className="rc-meta">Availability is unknown.</p>}
-      {project.passages.map(({ text }) => <blockquote className="rc-prose" key={text}>{text}</blockquote>)}
       <details className="rc-stack">
         <summary>{several ? "Why these fit" : "Why this fits"}</summary>
         {project.fits.map(({ query, match }) => (
@@ -249,6 +250,6 @@ function ProjectCard({ project, Title, onShortlist }: {
           </ButtonLink>
         </div>
       )}
-    </Card>
+    </article>
   );
 }
