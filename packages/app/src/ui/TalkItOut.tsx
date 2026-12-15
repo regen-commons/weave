@@ -5,8 +5,10 @@ import {
   BROWSER_SPEECH_NOTICE,
   CLOUD_SPEECH_NOTICE,
   DISCARD_RECORDING,
-  recordingLabel,
+  MICROPHONE_WAIT_NOTICE_MS,
+  discardState,
   holdsTalkRoom,
+  talkBoxLabel,
   speechProblem,
   type SpeechSetupState,
   talkControls,
@@ -58,6 +60,7 @@ export function TalkItOut({
   actionReady = false,
   secondary = false,
   actions,
+  footer,
 }: {
   speech: SpeechSetup;
   listening: boolean;
@@ -99,6 +102,8 @@ export function TalkItOut({
   secondary?: boolean;
   /** More to do with the words' sources, beside the action: such as Add Files on the describe step. */
   actions?: ReactNode;
+  /** Under the action, close to the box: such as what the last recording added, on the needs and offers steps. */
+  footer?: ReactNode;
 }) {
   const id = useId();
   const [choosing, setChoosing] = useState(false);
@@ -145,6 +150,23 @@ export function TalkItOut({
     return () => clearInterval(timer);
   }, [since]);
   const elapsed = since === null ? 0 : Math.max(0, (clock - since) / 1000);
+  // Most microphones open within a moment. Only a longer wait is said, so a quick start goes
+  // straight from Talk It Out to Recording, with nothing shown and swapped on the way.
+  const opening = recording?.phase === "starting";
+  const [waited, setWaited] = useState(false);
+  if (!opening && waited) setWaited(false);
+  useEffect(() => {
+    if (!opening) return;
+    const timer = setTimeout(() => setWaited(true), MICROPHONE_WAIT_NOTICE_MS);
+    return () => clearTimeout(timer);
+  }, [opening]);
+  const discard = discardState({ cloud, listening, stopping, phase: recording?.phase ?? null });
+  const discardButton = useRef<HTMLButtonElement>(null);
+  // A Discard held while it has the focus, as when the time limit sends the recording, would drop
+  // the focus to the page, so it goes back to the button that now says Finishing.
+  useEffect(() => {
+    if (discard === "held" && document.activeElement === discardButton.current) talkButton.current?.focus();
+  }, [discard]);
   const talkButton = useRef<HTMLButtonElement>(null);
   const box = useRef<HTMLTextAreaElement>(null);
   // While listening, the newest words stay in view inside the box.
@@ -154,7 +176,8 @@ export function TalkItOut({
   const controls = talkControls(state, {
     listening,
     stopping,
-    starting: recording?.phase === "starting",
+    starting: opening && waited,
+    opening: opening && !waited,
     setUpHere: speech.setUpHere,
     asking: speech.asking,
     secondary,
@@ -231,14 +254,19 @@ export function TalkItOut({
               Speaking In {names.of(language) ?? language}
             </button>
           )}
-          {/* While a recording is made, the way to drop it unsent. Stop sends it; this never does. */}
-          {recording?.phase === "recording" && !stopping && (
+          {/* While a recording is opened or made, the way to drop it unsent. Stop sends it; this never
+              does. Its room is there from the press of Talk It Out to the end, held unseen once there
+              is nothing to drop, so the line beside the button keeps one shape throughout. */}
+          {discard !== "none" && (
             <button
               className="rc-button"
               data-variant="quiet"
               data-size="sm"
-              data-voice-discard=""
+              ref={discardButton}
+              data-voice-discard={discard === "held" ? "held" : ""}
               type="button"
+              disabled={discard === "held"}
+              aria-hidden={discard === "held" || undefined}
               onClick={() => {
                 cloudSession.discard();
                 // The button goes away with the recording, so the focus goes back to Talk It Out.
@@ -252,11 +280,14 @@ export function TalkItOut({
       </div>
       <div className="rc-field">
         <label htmlFor={`${id}-box`}>
-          {!listening || stopping
-            ? boxLabel
-            : !recording
-              ? "Listening"
-              : recordingLabel(recording.phase === "starting" ? "starting" : since === null ? "example" : "recording", elapsed)}
+          {talkBoxLabel(boxLabel, {
+            listening,
+            stopping,
+            phase: recording?.phase ?? null,
+            waited,
+            since,
+            elapsedSeconds: elapsed,
+          })}
         </label>
         {hint && (
           <p className="rc-hint" id={`${id}-hint`}>
@@ -306,6 +337,7 @@ export function TalkItOut({
           <span role="alert">{problem ?? ""}</span>
         </p>
       </div>
+      {footer}
       {/* Asked in a dialog, so choosing a language never pushes the page down. */}
       <TaskDialog title="Speaking Language" open={choosing} onClose={() => setChoosing(false)}>
         <div className="rc-stack">
