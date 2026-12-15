@@ -9,7 +9,7 @@ import {
   type AskKind,
   type AskStep,
 } from "./contracts.ts";
-import { askText, chunksFrom, suggestKinds } from "./keywords.ts";
+import { cardText, chunksFrom, suggestKinds } from "./keywords.ts";
 import { activeItems, fingerprint, PROJECT_PAGE_SOURCE } from "./state.ts";
 
 /** At most this many needs and this many offers come from a project page, so the person's own still fit. */
@@ -89,8 +89,8 @@ function entry(text: string, kind: AskKind): AskFields | null {
   const value = AskSuggestionSchema.safeParse({
     ...EMPTY_ASK,
     // A long statement keeps its opening words as the title, cut between words by the one rule
-    // every card's title follows (`askText`), and all of it below.
-    title: askText(title).title,
+    // every card's title follows (`cardText`), and all of it below.
+    title: cardText(title).title,
     description: long ? words.slice(0, ASK_DESCRIPTION_LIMIT) : null,
     capitalForms: suggestKinds(words),
   });

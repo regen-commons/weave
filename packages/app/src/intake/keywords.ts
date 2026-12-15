@@ -95,19 +95,19 @@ export function suggestEntryKinds(title: string, description: string | null): (k
 const TITLE_LIMIT = 140;
 /**
  * A card's title and description from the words it came from. The title is the words when they
- * fit, and otherwise as many of them as fit, cut between words. The description is left empty
- * when it would only repeat the title or start with it, since the card then reads as said twice;
- * the words as said stay in the step's own record.
+ * fit, and the description is then empty. Otherwise the title is as many words as fit, cut
+ * between words, and the description reads on from the cut, up to its own limit: nothing is said
+ * twice and nothing that fits is lost.
  */
-export function askText(words: string, description = words): { title: string; description: string | null } {
+export function cardText(words: string): { title: string; description: string | null } {
   const whole = words.replace(/\s+/gu, " ").trim();
   // The last space within the limit, or the one just after it when a word ends there.
   const space = whole.slice(0, TITLE_LIMIT + 1).lastIndexOf(" ");
   const title =
     whole.length <= TITLE_LIMIT ? whole : space > 0 ? whole.slice(0, space).replace(/[\s,;:]+$/u, "") : whole.slice(0, TITLE_LIMIT);
-  const plain = (text: string) => text.toLocaleLowerCase().replace(/[^\p{L}\p{M}\p{N}]+/gu, " ").trim();
-  const below = description.replace(/\s+/gu, " ").trim();
-  return { title, description: !below || plain(below).startsWith(plain(title)) ? null : below.slice(0, ASK_DESCRIPTION_LIMIT) };
+  // What follows the cut, without the comma or space the title left behind.
+  const rest = whole.slice(title.length).replace(/^[\s,;:]+/u, "");
+  return { title, description: rest ? rest.slice(0, ASK_DESCRIPTION_LIMIT) : null };
 }
 export function chunksFrom(text: string, sourceId: string, kind?: AskKind): AskChunk[] {
   return (
@@ -149,7 +149,7 @@ export function keywordExtraction(chunks: AskChunk[], kind: AskKind): AskExtract
     const capitalForms = suggestKinds(text);
     // A card starts with a capital, as a label does, and leaves out the "we need" the list's
     // heading already says. The rest is the person's words, as many as a title holds.
-    const { title, description } = askText(cardTitle(text));
+    const { title, description } = cardText(cardTitle(text));
     return {
       sourceKey: chunk.key,
       value: {

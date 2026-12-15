@@ -1,10 +1,10 @@
 // Needs and offers said aloud in the 14 December 2026 QA pass, and the cards they should make: one
-// card for each thing said, its own words as the title, no title repeated as its description, no
+// card for each thing said, its own words as the title and the rest below it, nothing said twice, no
 // card for thanks, and the kinds of support the words name.
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { emptyAskStep, type AskKind } from "../src/intake/contracts.ts";
-import { askText, chunksFrom, keywordExtraction, suggestKinds } from "../src/intake/keywords.ts";
+import { cardText, chunksFrom, keywordExtraction, suggestKinds } from "../src/intake/keywords.ts";
 import { listPieces } from "../src/intake/typed-list.ts";
 import { cardTitle, onlyCourtesy, spokenLines, spokenList } from "../src/intake/spoken.ts";
 import { answerStep, reconcile } from "../src/intake/state.ts";
@@ -88,18 +88,20 @@ test("two needs said in one breath, with a closing thanks, make two cards with t
   ]);
 });
 
-test("a long need stays one card, its title cut between words and not repeated below it", () => {
+test("a long need stays one card, its title cut between words and the rest read on below it", () => {
   const [card, ...rest] = cards(LONG_NEED);
   assert.deepEqual(rest, []);
   assert.ok(card!.title.length <= 140);
   assert.ok(LONG_NEED.toLocaleLowerCase().includes(card!.title.toLocaleLowerCase()), "the title is the person's words");
   assert.match(card!.title, /what they do$/u, "cut after a whole word, without the comma after it");
-  assert.equal(card!.description, null);
+  // The description reads on from the cut: nothing said twice, nothing lost.
+  assert.equal(card!.description, "verify it with their neighbours, and show funders a trusted record of their impact over time.");
+  assert.equal(`${card!.title}, ${card!.description}`.toLocaleLowerCase(), LONG_NEED.replace(/^We need /u, "").toLocaleLowerCase());
   assert.deepEqual(card!.kinds, ["intellectual", "experiential", "financial"]);
-  // The one rule for a card's text: a title that fits is the words, and a description only adds.
-  assert.deepEqual(askText("Seedlings"), { title: "Seedlings", description: null });
-  assert.deepEqual(askText("word ".repeat(40)), { title: "word ".repeat(28).trim(), description: null });
-  assert.equal(askText("x".repeat(300)).title, "x".repeat(140), "one long word is cut where it must be");
+  // The one rule for a card's text: a title that fits is the words, and a longer one goes on below.
+  assert.deepEqual(cardText("Seedlings"), { title: "Seedlings", description: null });
+  assert.deepEqual(cardText("word ".repeat(40)), { title: "word ".repeat(28).trim(), description: "word ".repeat(12).trim() });
+  assert.deepEqual(cardText("x".repeat(400)), { title: "x".repeat(140), description: "x".repeat(200) }, "one long word is cut where it must be");
 });
 
 test("the missing kinds of support are named, and a denial still names none", () => {

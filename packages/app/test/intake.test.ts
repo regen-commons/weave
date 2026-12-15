@@ -274,10 +274,10 @@ test("a description written now is held to 200 characters, and an earlier longer
   assert.throws(() => keepEditor(open(earlier, `${"e".repeat(599)}!`), "needs"), /200 characters/);
   // Words and quick adds are cut to the limit.
   // A card read from words no longer repeats its title below it (QA, 14 December 2026): the title
-  // holds as many as fit, and the description is left empty rather than the same words again.
+  // holds as many as fit, and the description reads on from there, held to its 200 characters.
   const read = keywordExtraction([{ key: "a:0", text: "w".repeat(500) }], "needs").items[0]!.value;
-  assert.equal(read.title.length, 140);
-  assert.equal(read.description, null);
+  assert.equal(read.title, `W${"w".repeat(139)}`, "a title starts with a capital");
+  assert.equal(read.description, "w".repeat(200));
 });
 test("unfinished answer/link/editor input survives storage and text recovery without silently committing other fields", async () => {
   let step = seed();
