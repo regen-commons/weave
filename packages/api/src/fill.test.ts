@@ -331,6 +331,8 @@ test("a place, a name and the global flag must be stated as whole words, in any 
   assert.equal(result.isGlobal, true, "mundial states it");
   assert.equal(states("Working in Lisbonne", "Lisbon"), false);
   assert.equal(states("Working in Lisbon.", "lisbon"), true);
+  assert.equal(states("\u{1D400}Lisbon", "Lisbon"), false, "an astral letter adjacent to a word is still part of a word");
+  assert.equal(states("Lisbon\u{104B0}", "Lisbon"), false);
 });
 
 test("the globe counts as global only in a phrase that says so, and only when the model says true", () => {
@@ -343,14 +345,30 @@ test("the globe counts as global only in a phrase that says so, and only when th
     assert.equal(flag(text, false), false, `${text}: the words alone never set it`);
   }
   assert.equal(flag("We perform at the Globe Theatre in London.", true), false, "a place called the Globe is not global work");
+  assert.equal(flag("We are a non-global local group.", true), false, "a hyphenated negation is not global work");
 });
 
 test("a link is kept as the words wrote it, or as its bare domain, never with a path the model added", () => {
   assert.equal(statedLink("Find us at orchard.org", "https://orchard.org/team"), "https://orchard.org");
+  assert.equal(statedLink("Find us at orchard.org.", "https://orchard.org"), "https://orchard.org");
   assert.equal(statedLink("Find us at www.orchard.org/team", "https://www.orchard.org/team"), "https://www.orchard.org/team");
   assert.equal(statedLink("Find us at orchard.org", "www.orchard.org"), "https://orchard.org");
   assert.equal(statedLink("Find us at orchard.org", "https://orchard.org:8443"), "https://orchard.org");
   assert.equal(statedLink("Find us at myorchard.org", "orchard.org"), null);
+  assert.equal(statedLink("Find us at my-orchard.org", "https://orchard.org"), null);
+  assert.equal(statedLink("Find us at sub.orchard.org", "https://orchard.org"), null);
+  assert.equal(statedLink("Find us at orchard.org.br", "https://orchard.org"), null);
+  assert.equal(statedLink("Find us at orchard.org.evil.com", "https://orchard.org"), null);
+  assert.equal(statedLink("Contact ana@gmail.com", "https://gmail.com"), null);
+  assert.equal(statedLink("Visit https://myorchard.org/team", "https://orchard.org/team"), null);
+  assert.equal(statedLink("Visit https://orchard.org/team-members", "https://orchard.org/t"), "https://orchard.org");
+  assert.equal(statedLink("See https://example.com/orchard.org", "https://orchard.org"), null);
+  assert.equal(statedLink("Visit hortadagraça.org", "https://hortadagraca.org"), null);
+  assert.equal(statedLink("Visit café.org", "https://cafe.org"), null);
+  assert.equal(statedLink("Visit café.org", "https://café.org"), "https://xn--caf-dma.org");
+  assert.equal(statedLink("See https://orchard.org", "http://orchard.org"), "https://orchard.org");
+  assert.equal(statedLink("See https://orchard.org/team", "http://orchard.org/team"), "https://orchard.org/team");
+  assert.equal(statedLink("See http://orchard.org/team", "http://orchard.org/team"), "http://orchard.org/team");
   assert.equal(statedLink("No address here", "https://orchard.org"), null);
   assert.equal(statedLink("Mail us at orchard", "https://orchard"), null);
   assert.equal(statedLink("ftp.orchard.org", "ftp://ftp.orchard.org"), null);

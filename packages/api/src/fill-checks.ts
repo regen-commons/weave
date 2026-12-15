@@ -26,19 +26,18 @@ export function normalized(value: string): string {
   return value.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase().replace(/\s+/gu, " ").trim();
 }
 
-const letter = /[\p{L}\p{N}]/u;
+const escapeRegex = (value: string) => value.replace(/[.*+?^${}()|[\]\\]/gu, "\\$&");
 
-/** Whether the words state a phrase as whole words, not as part of a longer word. */
-export function states(words: string, phrase: string): boolean {
+/**
+ * Whether the words state a phrase as whole words, not as part of a longer word. Uses Unicode
+ * code-point boundaries so astral letters never split across UTF-16 code units.
+ */
+export function states(words: string, phrase: string, { noHyphenBefore = false } = {}): boolean {
   const said = normalized(words);
   const wanted = normalized(phrase);
   if (!wanted) return false;
-  for (let at = said.indexOf(wanted); at >= 0; at = said.indexOf(wanted, at + 1)) {
-    const before = said[at - 1];
-    const after = said[at + wanted.length];
-    if ((before === undefined || !letter.test(before)) && (after === undefined || !letter.test(after))) return true;
-  }
-  return false;
+  const before = noHyphenBefore ? String.raw`[\p{L}\p{N}-]` : String.raw`[\p{L}\p{N}]`;
+  return new RegExp(String.raw`(?<!${before})${escapeRegex(wanted)}(?![\p{L}\p{N}])`, "u").test(said);
 }
 
 /**
@@ -57,9 +56,33 @@ const clean = (value: unknown): string => (typeof value === "string" ? value.rep
 const list = (value: unknown): unknown[] => (Array.isArray(value) ? value : []);
 
 /**
+ * Finds `needle` in NFC case-folded `said` at true URL/domain boundaries (never after letters,
+ * digits, marks, `.`, `_`, `@`, `-` or a path `/`, and never followed by a continuing host/path
+ * token). Returns the protocol the words wrote before it (`"http:"` only if written as `http://`).
+ */
+function matchAddress(said: string, needle: string, fullAddress: boolean): "http:" | "https:" | null {
+  if (!needle) return null;
+  const after = fullAddress
+    ? String.raw`(?=$|[\s,;!?)\]"'<>]|\/(?:$|[\s.,;!?)\]"'<>])|\.(?:$|[\s,;!?)\]"'<>]))`
+    : String.raw`(?![\p{L}\p{N}\p{M}_-]|\.(?=[\p{L}\p{N}\p{M}]))`;
+  const pattern = new RegExp(
+    String.raw`(?<![\p{L}\p{N}\p{M}._@/-])(https?:\/\/)?${escapeRegex(needle)}${after}`,
+    "gu",
+  );
+  let matched: "http:" | "https:" | null = null;
+  for (const hit of said.matchAll(pattern)) {
+    const scheme = hit[1];
+    if (scheme === "https://") return "https:";
+    matched = scheme === "http://" ? "http:" : "https:";
+  }
+  return matched;
+}
+
+/**
  * A web address the model proposed, kept only as the words wrote it. If the words hold the whole
  * address it is kept; if they hold only its domain, only the domain is kept, never a path the
- * model added. Anything else is dropped.
+ * model added. Accents are never stripped, email/subdomain/hyphen lookalikes are rejected, and
+ * `http://` is kept only when the words explicitly wrote `http://`. Anything else is dropped.
  */
 export function statedLink(words: string, proposed: string): string | null {
   const candidate = /^[a-z][a-z0-9+.-]*:/iu.test(proposed) ? proposed : `https://${proposed}`;
@@ -67,15 +90,31 @@ export function statedLink(words: string, proposed: string): string | null {
   const url = new URL(candidate);
   const host = url.hostname.toLowerCase();
   if (!host.includes(".") || host.startsWith(".") || host.endsWith(".")) return null;
-  const said = words.toLowerCase();
-  const address = proposed.replace(/^[a-z][a-z0-9+.-]*:\/\//iu, "").replace(/\/+$/u, "").toLowerCase();
+  const said = words.normalize("NFC").toLowerCase();
+  const withoutScheme = proposed.normalize("NFC").replace(/^[a-z][a-z0-9+.-]*:\/\//iu, "").toLowerCase();
+  const address = withoutScheme.replace(/\/+$/u, "");
   if (address.includes("/") || url.search || url.hash) {
-    if (said.includes(address)) return url.href;
+    const protocol = matchAddress(said, address, true);
+    if (protocol) {
+      const kept = new URL(url.href);
+      kept.protocol = protocol === "http:" && url.protocol === "http:" ? "http:" : "https:";
+      return kept.href;
+    }
   }
   // Only the domain as the words wrote it, with or without "www.", and no port the model added.
+  const rawHost = (withoutScheme.split(/[/?#]/u, 1)[0] ?? "").replace(/:\d+$/u, "");
+  const hostForms = [...new Set([host, rawHost])].filter((value) => value.includes(".") && !value.startsWith(".") && !value.endsWith("."));
+  for (const form of hostForms) {
+    const protocol = matchAddress(said, form, false);
+    if (protocol) return `${protocol === "http:" && url.protocol === "http:" ? "http:" : "https:"}//${host}`;
+  }
   const bare = host.replace(/^www\./u, "");
-  if (states(words, host)) return `${url.protocol}//${host}`;
-  return states(words, bare) ? `${url.protocol}//${bare}` : null;
+  const bareForms = [...new Set([bare, rawHost.replace(/^www\./u, "")])].filter((value) => value.includes(".") && !value.startsWith(".") && !value.endsWith("."));
+  for (const form of bareForms) {
+    const protocol = matchAddress(said, form, false);
+    if (protocol) return `${protocol === "http:" && url.protocol === "http:" ? "http:" : "https:"}//${bare}`;
+  }
+  return null;
 }
 
 function describe(words: string, output: Record<string, unknown>): FillResult {
@@ -98,7 +137,7 @@ function describe(words: string, output: Record<string, unknown>): FillResult {
     name: states(words, name) ? name : "",
     description: clean(output.description).slice(0, FILL_FIELDS.description),
     places,
-    isGlobal: output.isGlobal === true && GLOBAL_WORDS.some((phrase) => states(words, phrase)),
+    isGlobal: output.isGlobal === true && GLOBAL_WORDS.some((phrase) => states(words, phrase, { noHyphenBefore: true })),
     links,
     lenses,
   };
