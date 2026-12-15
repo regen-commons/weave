@@ -19,6 +19,9 @@ export function FirstFunding({ workspace }: { workspace?: { subject: FundingSubj
   // A checked card is compared as soon as the catalog is here; until its ranking lands it is still
   // loading, never "not compared", even for the moment between the two.
   const waiting = loading || ranking || (personalized && !results && !error);
+  // Funding opens on the same ranking, so the link offers more of these fits where there are more
+  // than the two shown; otherwise it is the whole catalog, and says so.
+  const more = !!fits && fits.well + fits.possible > fits.first.length;
   return (
     <>
       {waiting ? (
@@ -56,7 +59,7 @@ export function FirstFunding({ workspace }: { workspace?: { subject: FundingSubj
         <p>{fits ? fundingFitsLine(fits) : "This card is not compared with funding yet."}</p>
       )}
       <ButtonLink href={search ? `/funding?${search}` : "/funding"} variant="secondary">
-        Browse All Funding
+        {more ? "See More Funds That Fit" : "Browse All Funding"}
       </ButtonLink>
     </>
   );

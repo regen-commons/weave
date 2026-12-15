@@ -95,7 +95,8 @@ for (const project of [greenGoods, techAndSun]) {
       await expect(previewLinks).toHaveCount(2);
       const expected = await previewLinks.allTextContents();
       const firstFit = await preview.locator(".rc-fit").first().innerText();
-      const browse = preview.getByRole("link", { name: "Browse All Funding" });
+      // It offers more of these fits where more than the two shown fit, and the whole catalog otherwise.
+      const browse = preview.getByRole("link", { name: /^(See More Funds That Fit|Browse All Funding)$/u });
       await expect(browse).toHaveAttribute("href", `/funding?workspace=${project.id}`);
       await expect(previewLinks.first()).toHaveAttribute("href", new RegExp(`workspace=${project.id}`, "u"));
       await browse.focus();
