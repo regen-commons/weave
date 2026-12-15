@@ -252,8 +252,12 @@ test("the ledger takes a cloud row, and every row and draft stored before still 
   assert.deepEqual(RunSchema.parse(row), row);
   assert.throws(() => RunSchema.parse({ ...row, cloudWords: -1 }));
   assert.throws(() => RunSchema.parse({ ...row, cloudWords: 1.5 }));
+  // Every row stored before cloud fill existed still reads as it was.
+  for (const engine of ["keywords", "browser", "fixture"]) {
+    const stored = { ...row, engine, model: "Stored before", cloudWords: 0 };
+    assert.deepEqual(RunSchema.parse(stored), stored, engine);
+  }
   const earlier = { ...row, engine: "browser", cloudWords: 0 };
-  assert.deepEqual(RunSchema.parse(earlier), earlier);
   assert.throws(() => RunSchema.parse({ ...earlier, cloudWords: 3 }), "an engine on the device never records cloud words");
   const stored = { ...draft(), runs: [earlier], lastBuild: { engine: "browser", unreadFiles: 0, sourceCharacters: 10, files: [], fallback: false } };
   assert.doesNotThrow(() => DeviceDraftSchema.parse(stored));
