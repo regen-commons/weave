@@ -98,6 +98,16 @@ export function apiRoutes(): Plugin {
 }
 
 /**
+ * The PDF maker (export), and pdf.js and its worker (reading a PDF in describe): files the service worker
+ * leaves out of its first download and keeps once a page has loaded them. The small module that loads
+ * pdf.js stays in the first download, so a PDF added offline is kept unread instead of stopping the read.
+ */
+const PDF_CHUNKS = ["**/pdf-document-*.js", "**/pdfjs-*.js", "**/pdf.worker.min-*.mjs"];
+/** pdf.js's own chunk is called `pdfjs-`, apart from `pdf-` (describe/pdf.ts), so PDF_CHUNKS can name it. */
+const chunkFileNames = (chunk: { moduleIds: readonly string[] }): string =>
+  chunk.moduleIds.some((id) => id.includes("/node_modules/pdfjs-dist/")) ? "assets/pdfjs-[hash].js" : "assets/[name]-[hash].js";
+
+/**
  * `--mode prototype` builds the app with its development examples for the review page in
  * docs/platform/prototype/preview: relative paths, routes in the URL fragment and no service
  * worker. Run it with NODE_ENV=development (`bun run prototype`) so the examples are included.
@@ -113,7 +123,7 @@ export default defineConfig(({ mode }) => {
     // font-src 'self' in vercel.json), so the production build never inlines an asset as a data: URI.
     build: prototype
       ? { outDir: "dist-prototype", emptyOutDir: true, assetsInlineLimit: (file: string) => (file.endsWith(".woff2") ? true : undefined) }
-      : { assetsInlineLimit: 0 },
+      : { assetsInlineLimit: 0, rolldownOptions: { output: { chunkFileNames } } },
     resolve: { conditions: ["source", ...defaultClientConditions] },
     preview: { headers: previewSecurityHeaders() },
     plugins: [
@@ -139,7 +149,16 @@ export default defineConfig(({ mode }) => {
           globPatterns: ["**/*.{js,mjs,css,html,svg,woff2,webmanifest}", "assets/*.json"],
           // The PDF maker loads only when someone asks for a PDF, so an installed app does not
           // download it ahead of time on a phone's connection (DL-153). CSV export works offline.
-          globIgnores: ["**/pdf-document-*.js"],
+          // The PDF reader and its worker load only when someone adds a PDF to describe an initiative,
+          // and were half a megabyte, gzipped, of every first visit's download (14 December 2026).
+          globIgnores: [...PDF_CHUNKS],
+          // Each of them is kept once it has loaded, so it works offline from then on. Their names
+          // carry their content's hash, so a kept copy is never out of date.
+          runtimeCaching: [{
+            urlPattern: ({ url, sameOrigin }) => sameOrigin && /^\/assets\/(pdf-document|pdfjs)-[\w-]+\.js$|^\/assets\/pdf\.worker\.min-[\w-]+\.mjs$/u.test(url.pathname),
+            handler: "CacheFirst",
+            options: { cacheName: "weave-pdf", expiration: { maxEntries: 8 } },
+          }],
           // Only the imported public catalog release and screening assets, never device drafts.
           maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
           navigateFallback: "/index.html",
