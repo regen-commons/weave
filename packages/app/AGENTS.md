@@ -135,9 +135,11 @@ production. Sign-in uses the same-origin API and stays unavailable until its ser
   That module is the only place the app records or sends audio, and a test fails if
   another does. No example records or sends anything: an example of cloud speech shows
   its words and stops there, and `WEAVE_CLOUD_SPEECH_FIXTURE=true` on the dev server
-  answers a real local recording with fixed words. App-downloaded models and cloud
-  structuring of words stay behind their unavailable adapters until D32 and D35 are
-  approved. PDF text runs in a same-origin Worker; unread
+  answers a real local recording with fixed words. App-downloaded models stay behind
+  their unavailable adapter until D32 is approved. Cloud fill (`src/describe/fill-cloud.ts`,
+  D35 approved 14 December 2026) sends words once through `/api/fill`, but only when a
+  page passes it, and no page does yet: its agreement notice, ledger row and Settings
+  control come first. PDF text runs in a same-origin Worker; unread
   files and pages remain explicitly unread, with original bytes retained.
 - Server code belongs in `@weave/api`. A file in `api/` is a single re-export, and
   the entry test fails on anything else.
