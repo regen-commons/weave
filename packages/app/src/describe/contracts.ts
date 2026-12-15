@@ -82,14 +82,16 @@ export const DerivedEditsSchema = z.partial(
 export const RunSchema = z.strictObject({
   id: z.uuid(),
   step: z.enum(["initiative", "needs", "offers"]),
-  engine: z.enum(["keywords", "browser", "fixture"]),
+  /** `cloud` is cloud fill (D35, 14 December 2026), the one engine that sends words off the device. */
+  engine: z.enum(["keywords", "browser", "fixture", "cloud"]),
   model: z.string().check(z.maxLength(80)),
   at: z.iso.datetime(),
   words: z.int().check(z.gte(0)),
-  cloudWords: z.literal(0),
+  /** How many of the words left the device. Zero for every engine but cloud fill. */
+  cloudWords: z.int().check(z.gte(0)),
   status: z.enum(["complete", "failed", "cancelled"]),
   latencyMs: z.int().check(z.gte(0)),
-});
+}).check(z.refine((run) => run.engine === "cloud" || run.cloudWords === 0, "Only cloud fill sends words off the device."));
 export type AiRun = z.infer<typeof RunSchema>;
 /**
  * How long About it can be when written now (DL-111). A card saved before that may hold up to
@@ -163,7 +165,7 @@ export const DeviceDraftSchema = z.strictObject({
   assistantPromptDismissed: z.boolean(),
   lastBuild: z.nullable(
     z.strictObject({
-      engine: z.enum(["keywords", "browser", "manual"]),
+      engine: z.enum(["keywords", "browser", "cloud", "manual"]),
       unreadFiles: z.int().check(z.gte(0)),
       sourceCharacters: z.int().check(z.gte(0)),
       files: z._default(z.array(FileReadSchema), []),
