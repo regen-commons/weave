@@ -3,18 +3,31 @@ import { availableBrowser, browserExtract } from "./engines.ts";
 import { saidText } from "./fill.ts";
 import type { KeywordResult } from "./keywords.ts";
 
+/** What an engine is told besides the words. */
+export interface RefineContext {
+  /** The keyword card, so an engine that proposes only some fields keeps the rest. */
+  readonly base: Initiative;
+  /** Called with the number of words just before they leave the device. Engines on the device never call it. */
+  sent(words: number): void;
+}
+
 /**
  * One way of turning a person's words into a card, beyond the keyword rules every fill starts
- * with. Today the only one is the browser's built-in model, which runs on this device. Consented
- * cloud structuring (D35) is not built: when it is, it is one more engine in the list a page
- * passes in, behind its own consent, and nothing here changes.
+ * with: the browser's built-in model, which runs on this device, and cloud fill (`fill-cloud.ts`,
+ * D35 as approved on 14 December 2026), which sends the words to the provider its agreement
+ * names. A page passes cloud fill in only for a person who agreed to it.
  */
 export interface StructureEngine {
   readonly engine: Exclude<AiRun["engine"], "keywords" | "fixture">;
   /** The name the AI ledger records for it. */
   readonly model: string;
+  /**
+   * Whether the places and the global flag it proposes are checked against the words, as cloud
+   * fill's server checks them. Those from an engine that is not are never used.
+   */
+  readonly statesPlaces?: boolean;
   /** Reads the same words and returns a fuller card, or throws. A failure keeps the keyword card. */
-  refine(text: string, signal: AbortSignal): Promise<Initiative>;
+  refine(text: string, signal: AbortSignal, context?: RefineContext): Promise<Initiative>;
 }
 
 /** The browser's own model, already on this device. It is never downloaded from here. */
@@ -29,15 +42,38 @@ export async function deviceEngines(): Promise<StructureEngine[]> {
   return (await availableBrowser()) ? [browserEngine] : [];
 }
 
+/**
+ * The engines to try, with cloud fill after any on the device, but only when a page passes it.
+ * Nothing passes it yet: the agreement notice, its ledger row and its Settings control come first.
+ */
+export async function structureEngines({ cloud }: { cloud?: StructureEngine } = {}): Promise<StructureEngine[]> {
+  return [...(await deviceEngines()), ...(cloud ? [cloud] : [])];
+}
+
 export interface StructureAttempt {
   readonly engine: AiRun["engine"];
   readonly model: string;
   readonly status: AiRun["status"];
   readonly latencyMs: number;
+  /** How many words left the device in this attempt, whether or not it succeeded. None when absent. */
+  readonly cloudWords?: number;
 }
+/**
+ * A fill stopped after some of its words had left the device. It is a cancel like any other, so a
+ * page that checks for an `AbortError` treats it as one, and it carries the attempts so far, so
+ * the AI ledger can still record the words that left.
+ */
+export class StructureCancelled extends DOMException {
+  readonly attempts: readonly StructureAttempt[];
+  constructor(attempts: readonly StructureAttempt[]) {
+    super("The fill was stopped after its words were sent.", "AbortError");
+    this.attempts = attempts;
+  }
+}
+
 export interface Structured {
   readonly suggestion: Initiative;
-  /** How many words were read, for the AI ledger. No words leave the device. */
+  /** How many words were read, for the AI ledger. Each attempt says how many of them left the device. */
   readonly words: number;
   readonly attempts: readonly StructureAttempt[];
   readonly lastBuild: NonNullable<DeviceDraft["lastBuild"]>;
@@ -82,20 +118,39 @@ export async function structureWords(
   let fallback = false;
   for (const candidate of await ready) {
     const from = now();
+    let cloudWords = 0;
+    const context: RefineContext = { base: result.suggestion, sent: (words) => void (cloudWords += Math.max(0, Math.floor(words))) };
+    const sent = () => (cloudWords ? { cloudWords } : {});
     try {
-      const refined = await candidate.refine(result.text, signal);
+      const refined = await candidate.refine(result.text, signal, context);
       signal.throwIfAborted();
       // A place is proposed only where the person's words state one, so the keyword rules keep it.
-      suggestion = { ...refined, locations: result.suggestion.locations, isGlobal: result.suggestion.isGlobal };
+      // An engine whose places are checked against the words adds them where the rules found none.
+      const keywordPlaces = result.suggestion.locations.length > 0;
+      suggestion = candidate.statesPlaces
+        ? {
+            ...refined,
+            locations: keywordPlaces ? result.suggestion.locations : refined.locations,
+            isGlobal: result.suggestion.isGlobal || refined.isGlobal,
+          }
+        : { ...refined, locations: result.suggestion.locations, isGlobal: result.suggestion.isGlobal };
       engine = candidate.engine;
       fallback = false;
-      attempts.push({ engine: candidate.engine, model: candidate.model, status: "complete", latencyMs: Math.max(0, Math.round(now() - from)) });
+      attempts.push({ engine: candidate.engine, model: candidate.model, status: "complete", latencyMs: Math.max(0, Math.round(now() - from)), ...sent() });
       break;
     } catch (error) {
-      signal.throwIfAborted();
-      if (error instanceof DOMException && error.name === "AbortError") throw error;
+      // Words that left before a cancel or a failure still left, and the ledger says so.
+      if (signal.aborted || (error instanceof DOMException && error.name === "AbortError")) {
+        if (cloudWords)
+          throw new StructureCancelled([
+            ...attempts,
+            { engine: candidate.engine, model: candidate.model, status: "cancelled", latencyMs: Math.max(0, Math.round(now() - from)), cloudWords },
+          ]);
+        signal.throwIfAborted();
+        throw error;
+      }
       fallback = true;
-      attempts.push({ engine: candidate.engine, model: candidate.model, status: "failed", latencyMs: Math.max(0, Math.round(now() - from)) });
+      attempts.push({ engine: candidate.engine, model: candidate.model, status: "failed", latencyMs: Math.max(0, Math.round(now() - from)), ...sent() });
     }
   }
   return {
@@ -106,7 +161,7 @@ export async function structureWords(
   };
 }
 
-/** The AI ledger rows for one fill. Every row records zero cloud words. */
+/** The AI ledger rows for one fill. A row records the words that left the device in its attempt: none, but for cloud fill. */
 export function ledgerRows(step: AiRun["step"], attempts: readonly StructureAttempt[], words: number): AiRun[] {
   return attempts.map((attempt) => ({
     id: crypto.randomUUID(),
@@ -115,7 +170,7 @@ export function ledgerRows(step: AiRun["step"], attempts: readonly StructureAtte
     model: attempt.model,
     at: new Date().toISOString(),
     words,
-    cloudWords: 0,
+    cloudWords: attempt.cloudWords ?? 0,
     status: attempt.status,
     latencyMs: attempt.latencyMs,
   }));

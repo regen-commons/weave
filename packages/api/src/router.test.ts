@@ -3,6 +3,9 @@ import test from "node:test";
 import type { AccountProvider } from "./account-provider.ts";
 import { withRenewedSession } from "./account-session.ts";
 import { createRouter, DELETE, ENDPOINTS, GET, HEAD, POST, ROUTE_KEY, routeOf } from "./router.ts";
+import { createFillHandlers } from "./fill.ts";
+import { CLOUD_FILL } from "./fill-contract.ts";
+import type { FillProvider } from "./fill-provider.ts";
 import { createTranscribeHandlers } from "./transcribe.ts";
 import { CLOUD_SPEECH } from "./transcribe-contract.ts";
 import type { SpeechProvider } from "./transcribe-provider.ts";
@@ -12,6 +15,7 @@ const ORIGIN = "https://weave.example";
 test("each shared endpoint keeps the methods its own function exported", () => {
   assert.deepEqual(Object.fromEntries(Object.entries(ENDPOINTS).map(([name, { methods }]) => [name, [...methods]])), {
     feedback: ["POST"],
+    fill: ["GET", "POST"],
     health: ["GET"],
     "initiatives-page": ["GET", "HEAD"],
     matching: ["POST"],
@@ -175,4 +179,42 @@ test("a record's picture is an endpoint of its own, at its own address and throu
     assert.equal(found?.endpoint, "record-image", path);
     assert.equal(found?.url.href, `${ORIGIN}/api/record-image?kind=funding&id=local-people-powered&v=0123456789abcdef`, path);
   }
+});
+
+test("words reach cloud fill through the router with their origin and agreement intact, and other methods are refused", async () => {
+  const words = { mode: "describe", text: "We are Orchard Learning Circle in Lisbon.", language: null };
+  const received: unknown[] = [];
+  const fill: FillProvider = {
+    async fill(request) {
+      received.push(request);
+      return { name: "Orchard Learning Circle", description: "", places: ["Lisbon"], isGlobal: false, links: [], lenses: [] };
+    },
+  };
+  const router = createRouter({
+    fill: { methods: ["GET", "POST"], load: async () => createFillHandlers({ provider: fill, quota: async () => ({ allowed: true }) }) },
+  });
+  const post = (headers: Record<string, string>) => router(new Request(`${ORIGIN}/api/router?${ROUTE_KEY}=fill`, {
+    method: "POST", body: JSON.stringify(words), headers: { "content-type": "application/json", ...headers },
+  }));
+  const response = await post({ origin: ORIGIN, [CLOUD_FILL.agreementHeader]: CLOUD_FILL.agreement });
+  assert.equal(response.status, 200, "the handler's own-origin, agreement and JSON checks all pass");
+  assert.equal(response.headers.get("cache-control"), "no-store");
+  assert.deepEqual(await response.json(), { mode: "describe", name: "Orchard Learning Circle", description: "", places: ["Lisbon"], isGlobal: false, links: [], lenses: [] });
+  assert.deepEqual(received, [words]);
+  const speechOnly = await post({ origin: ORIGIN, [CLOUD_SPEECH.agreementHeader]: CLOUD_SPEECH.agreement });
+  assert.deepEqual([speechOnly.status, await speechOnly.json()], [403, { error: "agreement_required" }]);
+  const elsewhere = await post({ origin: "https://elsewhere.example", [CLOUD_FILL.agreementHeader]: CLOUD_FILL.agreement });
+  assert.deepEqual([elsewhere.status, await elsewhere.json()], [403, { error: "origin_required" }]);
+  assert.equal(received.length, 1);
+  const status = await router(new Request(`${ORIGIN}/api/fill`));
+  assert.deepEqual(await status.json(), { enabled: true, maxCharacters: CLOUD_FILL.maxCharacters, maxBytes: CLOUD_FILL.maxBytes });
+  for (const method of ["PUT", "PATCH", "DELETE", "HEAD"]) {
+    const refused = await router(new Request(`${ORIGIN}/api/router?${ROUTE_KEY}=fill`, { method }));
+    assert.equal(refused.status, 405, method);
+  }
+  // The real module is what the router loads, and with nothing configured it is off.
+  const real = await ENDPOINTS.fill.load();
+  assert.equal(real.POST, (await import("./fill.ts")).POST);
+  assert.equal(((await (await GET(new Request(`${ORIGIN}/api/router?${ROUTE_KEY}=fill`))).json()) as { enabled: boolean }).enabled, false);
+  assert.deepEqual(routeOf(new URL(`/api/fill?${ROUTE_KEY}=transcribe`, ORIGIN)), { endpoint: "fill", url: new URL("/api/fill", ORIGIN) });
 });
