@@ -20,6 +20,7 @@
     "eval:extraction": "node --conditions=source evaluation/extraction.ts",
     "e2e": "playwright test",
     "lighthouse": "lhci autorun",
+    "lighthouse:desktop": "lhci autorun --config=lighthouserc.desktop.json",
     "prototype": "node scripts/copy-brand.mjs && NODE_ENV=development vite build --mode prototype"
   },
   "dependencies": {
