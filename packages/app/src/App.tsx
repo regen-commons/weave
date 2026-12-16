@@ -3,7 +3,7 @@ import { AccountDoorProvider } from "./account/door.tsx";
 import { AccountProvider } from "./account/context.tsx";
 import { ForThisAccount } from "./account/SetAside.tsx";
 import { useSetAside } from "./account/set-aside.ts";
-import { Suspense, useEffect, useLayoutEffect, useRef, useState } from "react";
+import { Suspense, useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { readFixtures, EXAMPLE_SUBJECT, type FixtureContext } from "./fixtures.ts";
 import { DraftProvider } from "./describe/context.tsx";
 import { useDraft } from "./describe/use-draft.ts";
@@ -93,7 +93,7 @@ import {
   type Route,
 } from "./routes.ts";
 import type { Presentation, SheetState } from "./ui/DetailSheet.tsx";
-import { Page } from "./ui/Page.tsx";
+import { Page, PageNameContext } from "./ui/Page.tsx";
 import { reportVisit, usageRoute } from "./usage.ts";
 import { FixtureControls } from "./ui/FixtureControls.tsx";
 import { Heading } from "./ui/Heading.tsx";
@@ -334,9 +334,14 @@ function AppFrame({ location, fixture }: { location: string; fixture?: FixtureCo
   useEffect(() => {
     if (wasReturn()) settleScroll();
   }, []);
+  // A page that names itself once it knows how (usePageName), such as a team workspace. The name
+  // belongs to the page it was given on, so another page never shows it.
+  const [named, setNamed] = useState<{ path: string; name: string } | null>(null);
+  const pageName = named?.path === pagePath ? named.name : undefined;
+  const namePage = useCallback((name: string | undefined) => setNamed(name ? { path: pagePath, name } : null), [pagePath]);
   useEffect(() => {
     // A record, open as a sheet or as a page, names the document itself.
-    if (!route?.sheet) document.title = documentTitle(pageRoute);
+    if (!route?.sheet) document.title = documentTitle(pageRoute, pageName);
     const before = last.current;
     if (before.location === location) return;
     // The landing page's canonical link and JSON-LD would now name the wrong page.
@@ -348,7 +353,7 @@ function AppFrame({ location, fixture }: { location: string; fixture?: FixtureCo
     if (before.pagePath === pagePath && wroteQuietly(location)) return;
     settleScroll();
     document.querySelector<HTMLElement>("main h1")?.focus({ preventScroll: true });
-  }, [location, route?.name]);
+  }, [location, route?.name, pageName]);
   const status = headerStatus({
     page: pageRoute?.name,
     setAside: !!setAside,
@@ -357,31 +362,34 @@ function AppFrame({ location, fixture }: { location: string; fixture?: FixtureCo
     storage: device.storage,
   });
   return (
-    <Page
-      pathname={pagePath}
-      form={pageRoute?.form ?? true}
-      status={status}
-      back={back}
-      current={pageRoute?.name}
-      sheet={
-        shown && !shown.dismissed
-          ? <Suspense fallback={null}>{recordBody(
-              shown.route,
-              shown.search,
-              { open: !!sheetRoute && shown.location === location, onClose: sheetClosed },
-              "sheet",
-              fixture,
-            )}</Suspense>
-          : null
-      }
-      runs={device.draft.runs}
-      after={
-        import.meta.env.DEV &&
-        fixture &&
-        !(__WEAVE_PROTOTYPE__ && window.parent !== window) && <FixtureControls fixture={fixture} />
-      }
-    >
-      {pageRoute ? <Suspense fallback={null}>{content(pageRoute, pageLocation.search, fixture)}</Suspense> : <NotFound />}
-    </Page>
+    <PageNameContext.Provider value={namePage}>
+      <Page
+        pathname={pagePath}
+        name={pageName}
+        form={pageRoute?.form ?? true}
+        status={status}
+        back={back}
+        current={pageRoute?.name}
+        sheet={
+          shown && !shown.dismissed
+            ? <Suspense fallback={null}>{recordBody(
+                shown.route,
+                shown.search,
+                { open: !!sheetRoute && shown.location === location, onClose: sheetClosed },
+                "sheet",
+                fixture,
+              )}</Suspense>
+            : null
+        }
+        runs={device.draft.runs}
+        after={
+          import.meta.env.DEV &&
+          fixture &&
+          !(__WEAVE_PROTOTYPE__ && window.parent !== window) && <FixtureControls fixture={fixture} />
+        }
+      >
+        {pageRoute ? <Suspense fallback={null}>{content(pageRoute, pageLocation.search, fixture)}</Suspense> : <NotFound />}
+      </Page>
+    </PageNameContext.Provider>
   );
 }

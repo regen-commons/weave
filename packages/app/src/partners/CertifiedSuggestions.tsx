@@ -168,7 +168,7 @@ export function CertifiedSuggestions({ workspaceId, queries, waiting = [], compa
                 : "Public Certified evidence is unavailable right now."}</p>
             {matches && cards}
           </>
-        ) : !matches ? <CardGridSkeleton kind="partner" count={compact ? 2 : 3} label="Checking public Certified evidence" /> : (
+        ) : !matches ? <CardGridSkeleton kind="certified-partner" count={compact ? 2 : 3} label="Checking public Certified evidence" /> : (
           <>
             <p className="rc-meta">
               Compared on this device with a limited set of public Certified projects and their public needs and offers.
@@ -195,7 +195,8 @@ export function CertifiedSuggestions({ workspaceId, queries, waiting = [], compa
 
 /**
  * One project (DL-052, DL-064): how strong its best fit is, each of the person's needs and offers it
- * fits and which way, then the project's own words once and why each fits on request.
+ * fits and which way, and why each fits on request. The project's own words are on its own page, not on
+ * the card. Its name often runs long, so its title keeps three lines.
  */
 function ProjectCard({ project, Title, onShortlist }: {
   project: ProjectSuggestion; Title: "h3" | "h4" | "h5" | "h6";
@@ -210,7 +211,7 @@ function ProjectCard({ project, Title, onShortlist }: {
   const onlyPartial = project.fits.every(({ match }) => match.partial);
   const unknownForAll = availabilityUnknownForAll(project.fits);
   return (
-    <Card>
+    <Card titleLines={3}>
       <Fit level={strength} explanation={onlyPartial ? "Public evidence covers part of the need." : FIT_BASIS[strength]}
         label={onlyPartial ? "Partial fit" : undefined} />
       <Title className="rc-card-title">{project.name}</Title>
@@ -232,7 +233,6 @@ function ProjectCard({ project, Title, onShortlist }: {
       </ul>
       {project.fits.map(({ query, match }) => match.partial && <PartialFitDetails key={query.entryId} partial={match.partial} />)}
       {unknownForAll && <p className="rc-meta">Availability is unknown.</p>}
-      {project.passages.map(({ text }) => <blockquote className="rc-prose" key={text}>{text}</blockquote>)}
       <details className="rc-stack">
         <summary>{several ? "Why these fit" : "Why this fits"}</summary>
         {project.fits.map(({ query, match }) => (
