@@ -74,6 +74,18 @@ const routeReady = (location: string): boolean => pagesAt(location).every((page)
 /** Fetches the code for the pages at an address. The app waits for it before its first draw. */
 export async function preloadPage(location: string): Promise<void> {
   await Promise.all(pagesAt(location).map((page) => page.preload()));
+  // Start the catalog worker as soon as a funding route's code arrives, before React mounts.
+  if (typeof Worker === "undefined") return;
+  const { pathname, search } = splitRoute(location);
+  const route = matchRoute(pathname);
+  if (route?.name === "funding") {
+    void import("./funding/client.ts").then(({ loadCatalog }) => loadCatalog().catch(() => {}));
+  } else if (route?.name === "opportunity" && route.id) {
+    const programId = new URLSearchParams(search).get("program");
+    void import("./funding/client.ts").then(({ loadOpportunityEntry }) =>
+      loadOpportunityEntry(route.id!, programId).catch(() => {}),
+    );
+  }
 }
 import {
   currentVisit,

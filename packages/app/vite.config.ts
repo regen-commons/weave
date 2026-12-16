@@ -108,6 +108,30 @@ const chunkFileNames = (chunk: { moduleIds: readonly string[] }): string =>
   chunk.moduleIds.some((id) => id.includes("/node_modules/pdfjs-dist/")) ? "assets/pdfjs-[hash].js" : "assets/[name]-[hash].js";
 
 /**
+ * Allowlists for grouping tiny shared modules into two landing chunks (`shell` for entry
+ * code and `browse` for schema-free list/card helpers) so Slow 4G does not pay 60+ HTTP/1.1
+ * round-trips for 200-byte modules. `includeDependenciesRecursively: false` guarantees heavy
+ * lazy chunks (Zod, matching, partner ranking, PDF, first-funds data) can never leak in.
+ */
+const SHELL_SHARED =
+  /\/packages\/api\/(?:src|dist)\/(?:account-contract|page-preview|list-first-view|public-projects-contract|record-first-view|usage-contract)\.(?:ts|js)$|\/packages\/app\/src\/(?:routes|router|links|public-origin|usage|theme|theme-color|first-view|record-first-view|landing-head|lazy-page|not-found-meta|capitals|dates|scroll-memory)\.ts$|\/packages\/app\/src\/router\.tsx$|\/packages\/app\/src\/account\/(?:context|door|SignInButton|SessionEndedNotice|busy|client|consent-chain|ownership|session-end|session-events|set-aside|SetAside|sign-in|warm)\.(?:ts|tsx)$|\/packages\/app\/src\/describe\/(?:blank|checked-hint|context|draft-context|use-draft)\.(?:ts|tsx)$|\/packages\/app\/src\/funding\/query\.ts$|\/packages\/app\/src\/initiative\/(?:header-status|ProjectConsent)\.(?:ts|tsx)$|\/packages\/app\/src\/install\/prompt\.ts$|\/packages\/app\/src\/social\/(?:context|project-choice)\.(?:ts|tsx)$|\/packages\/app\/src\/ui\/(?:AppHeader|BackLink|BottomNav|ButtonLink|CardSkeleton|Footer|Heading|Icon|Logo|Page|ThemeSwitch|dock|information-context|layouts|sections)\.(?:ts|tsx)$|\/packages\/app\/src\/feedback\/Feedback\.tsx$/u;
+
+const BROWSE_SHARED =
+  /\/dist\/(?:domain|storage)\.mjs$|\/packages\/design-system\/behaviors\/(?:overlays|carousel|sheet)\.js$|\/packages\/app\/src\/(?:filters|home|listing|describe-door|list-more)\.ts$|\/packages\/app\/src\/describe\/(?:details|start-new)\.ts$|\/packages\/app\/src\/intake\/(?:finish|reviewable)\.ts$|\/packages\/app\/src\/initiative\/(?:list|status|use-card-status|use-drafts)\.ts$|\/packages\/app\/src\/shortlist\/(?:items|store|use-shortlist|ShortlistButton|ShortlistCount)\.(?:ts|tsx)$|\/packages\/app\/src\/funding\/(?:change|client|deadline|details|entry-fund|facets|first-funds|fit|select|source|subject|workspace)\.(?:ts|tsx)$|\/packages\/app\/src\/partners\/(?:public-project|public-projects|PublicProjects|SharingReview)\.(?:ts|tsx)$|\/packages\/app\/src\/ui\/(?:Card|DescribePrompt|DetailSheet|Dialog|EmptyState|FilterBar|Fit|ListEnd|ListingCard|Media|NumberedList|OpportunityCard|RadioMenu|Section|ShareMenu|StatusLine|Tag|TileGrid|Tooltip|WorkTag|focus|section-level)\.(?:ts|tsx)$|\/packages\/app\/src\/record-share\.ts$/u;
+
+const codeSplitting = {
+  includeDependenciesRecursively: false,
+  groups: [
+    { name: "pdfjs", test: /\/node_modules\/pdfjs-dist\//u, priority: 50 },
+    { name: "pdf-document", test: /\/src\/export\/pdf-document\.ts$|\/node_modules\/(?:pdf-lib|@pdf-lib|pako)\//u, priority: 50 },
+    { name: "partner-ranking", test: /\/partner-(?:ranking|locality-data|concepts)/u, priority: 40 },
+    { name: "validation", test: /\/node_modules\/zod\/|\/src\/validation\.ts$/u, priority: 40 },
+    { name: "shell", test: SHELL_SHARED, priority: 25 },
+    { name: "browse", test: BROWSE_SHARED, priority: 20 },
+  ],
+};
+
+/**
  * `--mode prototype` builds the app with its development examples for the review page in
  * docs/platform/prototype/preview: relative paths, routes in the URL fragment and no service
  * worker. Run it with NODE_ENV=development (`bun run prototype`) so the examples are included.
@@ -123,7 +147,7 @@ export default defineConfig(({ mode }) => {
     // font-src 'self' in vercel.json), so the production build never inlines an asset as a data: URI.
     build: prototype
       ? { outDir: "dist-prototype", emptyOutDir: true, assetsInlineLimit: (file: string) => (file.endsWith(".woff2") ? true : undefined) }
-      : { assetsInlineLimit: 0, rolldownOptions: { output: { chunkFileNames } } },
+      : { assetsInlineLimit: 0, rolldownOptions: { output: { chunkFileNames, codeSplitting } } },
     resolve: { conditions: ["source", ...defaultClientConditions] },
     preview: { headers: previewSecurityHeaders() },
     plugins: [
