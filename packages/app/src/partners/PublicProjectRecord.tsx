@@ -1,13 +1,15 @@
 import { useEffect, useMemo, useState } from "react";
-import { useSetAside } from "../account/set-aside.ts";
-import { useDraft } from "../describe/use-draft.ts";
-import { hasDraft } from "../describe/view.ts";
-import { cardName } from "../initiative/status.ts";
+import type { PublicInitiative, PublicInitiativeLink, PublicSupportListing } from "@weave/api/public-initiative-contract";
+import { CAPITALS } from "../capitals.ts";
+import { useComparison } from "../initiative/use-comparison.ts";
+import { RecordDescription, RecordOverview } from "../ui/RecordOverview.tsx";
+import { RecordComparison } from "../ui/RecordComparison.tsx";
+import { LinesSkeleton } from "../ui/CardSkeleton.tsx";
+import type { ProjectSuggestion } from "./certified-suggestions.ts";
 import { initiativeShare } from "../record-share.ts";
 import { pathTo } from "../routes.ts";
 import { ButtonLink } from "../ui/ButtonLink.tsx";
-import { DetailSheet, RecordLead, RecordSkeleton, recordSectionLevel, type Presentation, type SheetState } from "../ui/DetailSheet.tsx";
-import { sectionTag, type SectionTag } from "../ui/section-level.ts";
+import { DetailSheet, RecordLead, RecordSkeleton, type Presentation, type SheetState } from "../ui/DetailSheet.tsx";
 import { DescribeDoor } from "../ui/DescribePrompt.tsx";
 import { Fit } from "../ui/Fit.tsx";
 import { Icon } from "../ui/Icon.tsx";
@@ -16,17 +18,13 @@ import { ShareMenu } from "../ui/ShareMenu.tsx";
 import { InitiativeShortlistButton, SHORTLIST_FULL } from "../shortlist/ShortlistButton.tsx";
 import { entryLine, FIT_BASIS, fitLead, fitStrength, strongestFit } from "./groups.ts";
 import { MatchDetails, PartialFitDetails } from "./FitDetails.tsx";
-import { contactLine, missingLine, projectAddress, projectPassages, rememberedProject, requestPublicProject } from "./public-project.ts";
-import { projectFit } from "./public-project-fit.ts";
-import { sharedByLine, type PublicProjectCard } from "./public-projects.ts";
+import { missingLine, projectAddress, projectPassages, rememberedProject, requestPublicProject } from "./public-project.ts";
+import { projectFit, publishedSubject } from "./public-project-fit.ts";
+import { keyLabel, type PublicProjectCard } from "./public-projects.ts";
 import { MatchingDate } from "./SharingReview.tsx";
 import { recordFirstView } from "../record-first-view.ts";
-import { PublicAsks } from "../ui/PublicAsks.tsx";
-import { Media } from "../ui/Media.tsx";
-import { StepLayout } from "../ui/layouts.tsx";
 import { Tag } from "../ui/Tag.tsx";
-import { keyLabel } from "./public-projects.ts";
-import { initialsOf, publicAsk, requestPublicInitiative, type InitiativeLookup } from "./public-initiative.ts";
+import { publicAsk, requestPublicInitiative, type InitiativeLookup } from "./public-initiative.ts";
 
 type Loaded =
   | { status: "loading" }
@@ -70,9 +68,23 @@ export function PublicProjectRecord({ uri, sheet, presentation }: { uri: string;
   useEffect(() => {
     if (sheet.open || presentation === "page") document.title = `${title} | Weave`;
   }, [title, sheet.open, presentation]);
-  const Section = sectionTag(recordSectionLevel(presentation));
+  const card = loaded.status === "found" ? loaded.card : null;
+  const [detail, retry] = useInitiativeDetail(card?.uri);
+  const links = detail.status === "found" ? detail.initiative.project.publisherLinks : [];
+  const [primary] = links;
+  const [shortlistFull, setShortlistFull] = useState(false);
+  const footer = card && path ? (
+    <ShareMenu
+      share={initiativeShare({ name: card.name, path })}
+      primary={primary ? (
+        <ButtonLink href={primary.url} variant="primary"><Icon name="globe" /><span data-label="">{primary.label}</span></ButtonLink>
+      ) : null}
+      before={<InitiativeShortlistButton project={card} place="button" onChange={change => setShortlistFull(change === "full")} />}
+      note={shortlistFull ? SHORTLIST_FULL : ""}
+    />
+  ) : null;
   return (
-    <DetailSheet title={title} state={sheet} presentation={presentation} wide>
+    <DetailSheet title={title} state={sheet} presentation={presentation} footer={footer}>
       {loaded.status === "loading" ? (
         <>
           {firstView && <RecordLead summary={firstView.summary} />}
@@ -103,7 +115,7 @@ export function PublicProjectRecord({ uri, sheet, presentation }: { uri: string;
           </div>
         </>
       ) : (
-        <ProjectBody card={loaded.card} Section={Section} />
+        <ProjectBody card={loaded.card} detail={detail} retry={retry} links={links} />
       )}
     </DetailSheet>
   );
@@ -116,10 +128,10 @@ type Detail = { status: "loading" } | InitiativeLookup | { status: "failed" };
  * list, and never kept: only current, confirmed public needs and offers of exactly this project are shown, so
  * one withdrawn or expired since is gone when the page opens again.
  */
-function useInitiativeDetail(uri: string): [Detail, () => void] {
+function useInitiativeDetail(uri: string | undefined): [Detail, () => void] {
   const [detail, setDetail] = useState<Detail>({ status: "loading" });
   useEffect(() => {
-    if (detail.status !== "loading") return;
+    if (!uri || detail.status !== "loading") return;
     const controller = new AbortController();
     requestPublicInitiative(uri, controller.signal).then(
       (lookup) => { if (!controller.signal.aborted) setDetail(lookup); },
@@ -130,199 +142,156 @@ function useInitiativeDetail(uri: string): [Detail, () => void] {
   return [detail, () => setDetail({ status: "loading" })];
 }
 
-/**
- * A public initiative's page (DL-151, Direction 1 of 25 November 2026): its mark beside who shared it, where
- * and its focus; its own words and what it needs and can offer in the main column; whether it could
- * partner with the person's initiative, its links, Share, how to reach it and the small print in the rail
- * beside them on a wide screen, under them on a phone.
- */
-function ProjectBody({ card, Section }: { card: PublicProjectCard; Section: SectionTag }) {
-  const line = sharedByLine(card);
-  const path = projectAddress(card.uri);
-  const [detail, retry] = useInitiativeDetail(card.uri);
-  const [shortlistFull, setShortlistFull] = useState(false);
+/** A fresh public answer supplies both the rows on screen and the evidence compared with them. */
+function ProjectBody({ card, detail, retry, links }: {
+  card: PublicProjectCard; detail: Detail; retry: () => void; links: readonly PublicInitiativeLink[];
+}) {
+  const comparison = useComparison({ projectUri: card.uri });
   const found = detail.status === "found" ? detail.initiative : null;
-  // The fuller description, once the initiative's own answer is here; the list's opening words until then.
-  const passages = found?.project.description.length ? found.project.description : projectPassages(card);
-  const focus = found ? [...new Set([...found.project.focus, ...found.project.organizationTypes])] : [];
-  const main = (
+  const project = found?.project;
+  const passages = project?.description.length ? project.description : projectPassages(card);
+  const byline = [project?.publisher ?? card.publisher, ...(project?.organizationTypes.map(keyLabel) ?? [])].filter(Boolean);
+  const place = project?.place ?? card.place;
+  const focus = project?.focus.map(keyLabel) ?? [];
+  const moreFocus = place ? focus : focus.slice(1);
+  const { card: own, published } = comparison;
+  const fit = useMemo(() => {
+    if (!found || (!own && !published)) return null;
+    const subject = published ? publishedSubject(published) : own && {
+      id: own.id,
+      revision: 0,
+      needs: own.needs.items.filter(item => item.decision === "kept"),
+      offers: own.offers.items.filter(item => item.decision === "kept"),
+      card: own.confirmed,
+    };
+    return subject ? projectFit(card, subject, Date.now(), found) : null;
+  }, [card, found, own, published]);
+  const pairs = new Set(fit?.fits.flatMap(({ match }) =>
+    match.evidence.type === "listing" ? [match.evidence.uri] : []));
+  return (
     <>
-      {passages.map((passage) => (
-        <p className="rc-prose" key={passage}>
-          {passage}
-        </p>
-      ))}
+      {byline.length > 0 && <p className="rc-card-meta">{byline.join(", ")}</p>}
+      {(place || focus.length > 0) && (
+        <RecordOverview kind="initiative" value={place || focus[0]!}>
+          {moreFocus.length > 0 && (
+            <p className="rc-meta"><Icon name="sprout" size="sm" /> {moreFocus.join(", ")}</p>
+          )}
+        </RecordOverview>
+      )}
+      <RecordDescription passages={passages} />
       {detail.status === "loading" ? (
-        <p className="rc-meta" role="status">Checking what this initiative needs and can offer.</p>
+        <LinesSkeleton label="Checking public needs and offers" lines={2} />
       ) : detail.status === "failed" ? (
         <section className="rc-notice" data-tone="warning" aria-label="Needs and offers">
           <div className="rc-notice-body">
-            <p>Weave could not check what this initiative needs and can offer.</p>
-            <div className="rc-action-bar">
-              <button type="button" className="rc-button" data-variant="secondary" onClick={retry}>Try Again</button>
-            </div>
+            <p>{navigator.onLine ? "Weave couldn’t check the latest needs and offers." : "Reconnect to check the latest needs and offers."}</p>
+            <button type="button" className="rc-button" data-variant="secondary" onClick={retry}>Try Again</button>
           </div>
         </section>
       ) : found ? (
         <>
-          <PublicAsks kind="needs" asks={found.needs.map(publicAsk)} />
-          <PublicAsks kind="offers" asks={found.offers.map(publicAsk)} />
-          {(found.needs.length > 0 || found.offers.length > 0) && (
-            <p className="rc-meta">Published by Weave to the project's own Certified repository. Anyone can read them.</p>
+          <RecordComparison comparison={comparison}>
+            {fit ? <ProjectFitPanel fit={fit} initiative={found} /> :
+              <p className="rc-meta">{comparison.choice?.name} has no open needs or offers to compare.</p>}
+          </RecordComparison>
+          {(["needs", "offers"] as const).map(kind =>
+            found[kind].filter(entry => !pairs.has(entry.uri)).map(entry => (
+              <details className="rc-record-details" key={entry.uri}>
+                <summary>
+                  <Icon name={kind === "needs" ? "need" : "offer"} />
+                  <span>{kind === "needs" ? "They need" : "They offer"} <strong>{entry.title}</strong></span>
+                </summary>
+                <ListingTerms listing={entry} />
+              </details>
+            )),
           )}
+          {comparison.empty && <div className="rc-action-bar"><DescribeDoor variant="secondary" /></div>}
         </>
       ) : null}
-    </>
-  );
-  const rail = (
-    <>
-      <section className="rc-stack">
-        <Section className="rc-heading" data-size="section">
-          Could It Partner With Your Initiative?
-        </Section>
-        <ProjectFitPanel card={card} />
-      </section>
-      {found && found.project.publisherLinks.length > 0 && (
-        <section className="rc-stack">
-          <Section className="rc-heading" data-size="section">Links</Section>
-          <div className="rc-action-bar" data-layout="rows">
-            {found.project.publisherLinks.map((link) => (
-              <ButtonLink key={link.url} href={link.url} variant="quiet">{link.label}</ButtonLink>
-            ))}
-          </div>
-        </section>
-      )}
-      {/* Keeping and sending share a row (DL-153). */}
-      {path && (
-        <ShareMenu
-          share={initiativeShare({ name: card.name, path })}
-          before={<InitiativeShortlistButton project={card} place="button" onChange={(change) => setShortlistFull(change === "full")} />}
-          note={shortlistFull ? SHORTLIST_FULL : ""}
-        />
-      )}
-      <section className="rc-stack">
-        <Section className="rc-heading" data-size="section">
-          Get In Touch
-        </Section>
-        <p>{contactLine(found ? found.project.publisherLinks.length > 0 : null)}</p>
-      </section>
-      <p className="rc-meta">
-        Shared on Certified on <MatchingDate value={card.sharedAt} />. Weave last checked it on <MatchingDate value={card.checkedAt} />.
-      </p>
-      {/* The record's raw data is for people checking or building on it, so it waits behind its own line
-          instead of standing as a way to learn about the initiative (DL-154). */}
-      <details className="rc-stack">
-        <summary>Where this comes from</summary>
-        <p className="rc-meta">
-          {card.publisher ? `${card.publisher} published` : "Its publisher published"} this initiative as a public record on Certified,
-          in the open Hypercerts format. Weave reads it from there and shows it here.
-        </p>
-        <p className="rc-meta">
-          <Link href={card.sourceUrl}>Open the raw record (JSON)</Link>
-        </p>
-      </details>
-    </>
-  );
-  return (
-    <>
-      <div className="rc-record-head">
-        <Media thumb initials={initialsOf(card.name)} />
-        <div className="rc-record-head-text">
-          {line && <p className="rc-card-meta">{line}</p>}
-          {focus.length > 0 && (
-            <ul className="rc-tag-list" aria-label="Focus">
-              {focus.map((key) => <li key={key}><Tag>{keyLabel(key)}</Tag></li>)}
-            </ul>
-          )}
+      {links.length > 1 && (
+        <div className="rc-action-bar">
+          {links.slice(1).map(link => <Link key={link.url} href={link.url}>{link.label}</Link>)}
         </div>
-      </div>
-      <StepLayout wide aside={rail}>{main}</StepLayout>
+      )}
+      <details className="rc-record-details">
+        <summary>About this project<span className="rc-meta">Checked <MatchingDate value={project?.checkedAt ?? card.checkedAt} /></span></summary>
+        <div className="rc-stack">
+          <p className="rc-meta">
+            Shared on Certified on <MatchingDate value={project?.sharedAt ?? card.sharedAt} />.
+            Last checked on <MatchingDate value={project?.checkedAt ?? card.checkedAt} />.
+          </p>
+          {!!(found?.needs.length || found?.offers.length) && (
+            <p className="rc-meta">Weave confirmed these public listings on the project’s Certified record.</p>
+          )}
+          <Link href={card.sourceUrl}>Open the raw record (JSON)</Link>
+        </div>
+      </details>
     </>
   );
 }
 
-/**
- * Whether this project could partner with the initiative on this device, worked out here from the card's
- * kept needs and offers and the project's words. A card that belongs to another account is not read.
- */
-function ProjectFitPanel({ card }: { card: PublicProjectCard }) {
-  const { draft } = useDraft();
-  const setAside = useSetAside();
-  const own = !setAside && hasDraft(draft);
-  const fit = useMemo(
-    () =>
-      own
-        ? projectFit(card, {
-            id: draft.id,
-            revision: 0,
-            needs: draft.needs.items.filter(({ decision }) => decision === "kept"),
-            offers: draft.offers.items.filter(({ decision }) => decision === "kept"),
-            card: draft.confirmed,
-          })
-        : null,
-    [own, card, draft.id, draft.needs.items, draft.offers.items, draft.confirmed],
-  );
-  if (!fit)
-    return (
-      <>
-        <p>
-          {own
-            ? `Add what ${cardName(draft)} needs and offers to see whether this initiative could partner with it.`
-            : "Describe your initiative, with what it needs and offers, to see whether this one could partner with it."}
-        </p>
-        <div className="rc-action-bar">
-          <DescribeDoor variant="secondary" />
+function ListingTerms({ listing }: { listing: PublicSupportListing }) {
+  const ask = publicAsk(listing);
+  return (
+    <div className="rc-stack">
+      {ask.description && <p className="rc-prose">{ask.description}</p>}
+      <p className="rc-meta">{ask.terms}</p>
+      {ask.capitals.length > 0 && (
+        <div className="rc-tag-list">
+          {CAPITALS.filter(capital => ask.capitals.includes(capital.key)).map(capital =>
+            <Tag key={capital.key} capital={capital} />)}
         </div>
-      </>
-    );
-  if (!fit.fits.length)
-    return (
-      <p>
-        Nothing in this initiative's own words matches what {cardName(draft)} needs or offers. Weave compared only the words on its
-        card, so it may still be worth a look.
-      </p>
-    );
+      )}
+    </div>
+  );
+}
+
+function ProjectFitPanel({ fit, initiative }: { fit: ProjectSuggestion; initiative: PublicInitiative }) {
+  if (!fit.fits.length) return <p className="rc-meta">No clear fit with this initiative’s public work or listings.</p>;
   const strength = strongestFit(fit.fits.map(({ match }) => fitStrength(match.evidenceKind, match.reciprocal)));
   const onlyPartial = fit.fits.every(({ match }) => match.partial);
-  const several = fit.fits.length > 1;
   return (
     <>
-      <Fit level={strength} explanation={onlyPartial ? "Public evidence covers part of the need." : FIT_BASIS[strength]}
-        label={onlyPartial ? "Partial fit" : undefined} />
-      <ul className="rc-reasons">
-        {fit.fits.map(({ query, match }) => {
-          const { direction, lead } = fitLead(match.evidenceKind);
-          return (
-            <li className="rc-reason" key={`${query.kind}:${query.entryId}`}>
-              <Icon name={direction === "they-offer" ? "offer" : "need"} size="sm" />
-              <span>
-                {match.partial ? "They cover part of your need" : lead}: <strong>{String(query.value.title)}</strong>
-              </span>
-            </li>
-          );
-        })}
-      </ul>
-      {fit.fits.map(({ query, match }) => match.partial && (
-        <div key={query.entryId} className="rc-stack">
-          {several && <p><strong>{entryLine(query.kind, String(query.value.title))}</strong></p>}
-          {match.evidence.type === "public" && <blockquote className="rc-prose">{match.evidence.passage}</blockquote>}
-          <PartialFitDetails partial={match.partial} />
-        </div>
-      ))}
-      <details className="rc-stack">
-        <summary>{several ? "Why these fit" : "Why this fits"}</summary>
-        {fit.fits.map(({ query, match }) => (
-          <div className="rc-stack" key={`${query.kind}:${query.entryId}`}>
-            {several && (
-              <p>
+      <div className="rc-comparison-result">
+        <Fit level={strength} explanation={onlyPartial ? "Public evidence covers part of the need." : FIT_BASIS[strength]}
+          label={onlyPartial ? "Partial fit" : undefined} />
+        <details>
+          <summary>Why this fits</summary>
+          <div className="rc-stack">
+            {fit.fits.map(({ query, match }) => (
+              <div className="rc-stack" key={`${query.kind}:${query.entryId}`}>
                 <strong>{entryLine(query.kind, String(query.value.title))}</strong>
-              </p>
-            )}
-            <MatchDetails match={match} />
+                {match.evidence.type === "public" && <blockquote className="rc-prose">{match.evidence.passage}</blockquote>}
+                {match.partial && <PartialFitDetails partial={match.partial} />}
+                <MatchDetails match={match} />
+              </div>
+            ))}
+            <p className="rc-meta">Weave compared these on this device.</p>
           </div>
-        ))}
-      </details>
-      <p className="rc-meta">Compared on this device with {cardName(draft)}. Nothing about your initiative left it.</p>
+        </details>
+      </div>
+      {fit.fits.map(({ query, match }) => {
+        const key = `${query.kind}:${query.entryId}`;
+        const evidence = match.evidence;
+        if (evidence.type !== "listing") return (
+          <p key={key} className="rc-meta">
+            {match.partial ? "They cover part of your need" : fitLead(match.evidenceKind).lead}: {String(query.value.title)}.
+            {" "}{query.kind === "need" ? "Check availability with them." : "They haven’t asked for this."}
+          </p>
+        );
+        const theyNeed = query.kind === "offer";
+        const item = (theyNeed ? initiative.needs : initiative.offers).find(entry => entry.uri === evidence.uri);
+        return (
+          <details className="rc-exchange" key={key}>
+            <summary>
+              <span>{theyNeed ? "They need" : "They offer"}<strong>{evidence.title}</strong></span>
+              <Icon name="connection" />
+              <span>{theyNeed ? "You offer" : "You need"}<strong>{String(query.value.title)}</strong></span>
+            </summary>
+            {item && <ListingTerms listing={item} />}
+          </details>
+        );
+      })}
     </>
   );
 }

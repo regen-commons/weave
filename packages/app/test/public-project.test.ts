@@ -2,10 +2,10 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import type { PublicProjectCard, PublicProjectPage } from "@weave/api/public-projects-contract";
 import {
-  contactLine, missingLine, projectAddress, projectPassages, projectSlug, projectUriOf, publicProjectPath, rememberedProject, rememberProject,
+  missingLine, projectAddress, projectPassages, projectSlug, projectUriOf, publicProjectPath, rememberedProject, rememberProject,
   requestPublicProject,
 } from "../src/partners/public-project.ts";
-import { projectFit } from "../src/partners/public-project-fit.ts";
+import { projectFit, publishedSubject } from "../src/partners/public-project-fit.ts";
 import { matchRoute } from "../src/routes.ts";
 
 // The shape every project the index listed on 22 November 2026 has: a PLC account and a timestamp record key.
@@ -61,14 +61,6 @@ test("a project opened from a link is read from the list by its address, and onl
   assert.doesNotMatch(missingLine("off"), /withdrawn/, "a list that is off never reads as a withdrawal");
 });
 
-test("Get In Touch points to the publisher's own links, never to the record's raw data", () => {
-  assert.equal(contactLine(null), "Weave makes no introductions yet.", "nothing is promised before the initiative answers");
-  assert.match(contactLine(true), /Their own links may say how to reach them\.$/u);
-  assert.match(contactLine(false), /has shared no links to reach it\.$/u);
-  for (const line of [contactLine(null), contactLine(true), contactLine(false)])
-    assert.doesNotMatch(line, /record|Certified/u, line);
-});
-
 test("a card opened from a list shows at once, and the tab keeps only a few pages of them", () => {
   rememberProject(card());
   assert.deepEqual(rememberedProject(URI), card());
@@ -98,4 +90,32 @@ test("fit with the person's initiative is worked out on the device from its open
   assert.equal(projectFit(card(), initiative([item("n1", "Native seedlings", "closed")])), null);
   // Words that share nothing: a comparison with no fits, said as such.
   assert.deepEqual(projectFit(card(), initiative([item("n1", "Accounting software licences")]))?.fits, []);
+});
+
+test("a direct exchange uses both projects’ published listings and never treats a description as a listing", () => {
+  const now = Date.parse("2026-12-16T00:00:00Z");
+  const listing = (title: string, id: string) => ({
+    title, uri: URI + id, cid: "example", createdAt: "2026-11-01T00:00:00Z", expiresAt: null,
+    updatedAt: null, description: null, capitalForms: [],
+  });
+  const project = { ...card(URI, []), description: [], focus: [], organizationTypes: [], publisherLinks: [] };
+  const detail = {
+    project, checkedAt: project.checkedAt,
+    needs: [listing("Planting volunteers", "1")], offers: [listing("Native seedlings", "2")],
+  };
+  const own = publishedSubject({
+    ...detail, project: { ...project, uri: "another-project" },
+    offers: [listing("Planting volunteers", "3")], needs: [listing("Native seedlings", "4")],
+  });
+  const compare = (other: Parameters<typeof projectFit>[3]) => projectFit(card(URI, []), own, now, other)?.fits;
+  const direct = compare(detail);
+  assert.equal(direct?.length, 2);
+  assert.ok(direct?.every(({ match }) => match.reciprocal && match.evidence.type === "listing"));
+  assert.deepEqual(compare({ ...detail, project: { ...project, uri: "unrelated" } }), []);
+  assert.deepEqual(compare({ ...detail, needs: [], offers: [] }), []);
+  const expired = { ...detail.offers[0]!, expiresAt: "2026-12-01T00:00:00Z" };
+  const oneWay = compare({ ...detail, offers: [expired] });
+  assert.equal(oneWay?.length, 1);
+  assert.equal(oneWay?.[0]?.match.reciprocal, false);
+  assert.deepEqual(projectFit(card(), publishedSubject(detail), now, detail)?.fits, []);
 });

@@ -124,9 +124,12 @@ for (const project of [greenGoods, techAndSun]) {
 
       await fundLinks.first().click();
       const details = page.getByRole("dialog");
-      await expect(details.getByText(`Showing what fits ${project.name}.`)).toBeVisible();
+      const compare = details.getByRole("combobox", { name: "Compare with" });
+      await expect(compare.locator("option:checked")).toContainText(project.name);
       await expect(details.locator(".rc-fit")).toHaveText(firstFit);
-      await expect(details.locator("select")).toHaveCount(0);
+      await expect(details.locator("select[id^=condition-]")).toHaveCount(0);
+      await compare.selectOption("none");
+      await expect(details.locator(".rc-fit")).toHaveCount(0);
       await page.goBack();
       await expect(main.getByText(`Showing what fits ${project.name}.`)).toBeVisible();
       await expect(fundLinks.first()).toHaveText(expected[0]!);
@@ -145,9 +148,9 @@ for (const project of [greenGoods, techAndSun]) {
       const detailHref = await fundLinks.first().getAttribute("href");
       expect(detailHref).toContain(`workspace=${project.id}`);
       await page.goto(detailHref!);
-      await expect(main.getByText(`Showing what fits ${project.name}.`)).toBeVisible();
+      await expect(main.getByRole("combobox", { name: "Compare with" }).locator("option:checked")).toContainText(project.name);
       await expect(main.locator(".rc-fit")).toHaveText(firstFit);
-      await expect(main.locator("select")).toHaveCount(0);
+      await expect(main.locator("select[id^=condition-]")).toHaveCount(0);
       expect(await deviceState(page)).toEqual(before);
     });
   }
@@ -158,8 +161,55 @@ test("a refused workspace comparison leaves the existing draft intact", async ({
   await describeByTyping(page);
   const before = await deviceState(page);
   await page.goto(`/funding?workspace=${techAndSun.id}`);
-  await expect(page.getByText("Weave could not open this workspace to compare funding.")).toBeVisible();
+  await expect(page.getByText("Weave could not open this workspace for comparison.")).toBeVisible();
   await expect(page.getByText("Showing what fits River Keepers.")).toHaveCount(0);
   await expect(page.getByRole("button", { name: "Edit Details" })).toHaveCount(0);
   expect(await deviceState(page)).toEqual(before);
+});
+
+test("a public card compares current listings without opening or saving a different initiative", async ({ page }) => {
+  const did = "did:plc:aaaaaaaaaaaaaaaaaaaaaaaa";
+  const key = "3n2t7jfkyl72j";
+  const uri = `at://${did}/org.hypercerts.collection/${key}`;
+  const path = `/initiatives/${did.slice(8)}-${key}`;
+  const checkedAt = "2026-11-21T00:00:00.000Z";
+  const project = {
+    uri, name: "Valley Nursery", sharedAt: checkedAt, checkedAt, sourceUrl: "https://api.hypercerts.dev/record",
+    publisher: "Valley Growers", place: "Nairobi",
+  };
+  const listing = (id: string, title: string, capital: string) => ({
+    uri: `at://${did}/com.regencommons.weave.supportListing/3n2t7jfkyl72${id}`, title, cid: "b" + "a".repeat(40),
+    description: null, capitalForms: [capital], createdAt: checkedAt, expiresAt: null, updatedAt: null,
+  });
+  let withdrawn = false;
+  await fixtureAccount(page, greenGoods);
+  await page.route("**/api/public-projects?**", route => route.fulfill({ json: {
+    index: { status: "bounded", checkedAt, total: 1 }, next: null,
+    projects: [{ ...project, passages: ["We restore stream banks."] }],
+  } }));
+  await page.route("**/api/public-initiative?**", route => route.fulfill({ json: {
+    project: { ...project, description: ["We restore stream banks."], publisherLinks: [], organizationTypes: [], focus: [] },
+    checkedAt, needs: withdrawn ? [] : [listing("a", "Composting workshop", "experiential")],
+    offers: withdrawn ? [] : [listing("b", "200 native seedlings", "living")],
+  } }));
+  await describeByTyping(page);
+  const before = await deviceState(page);
+  await page.goto(path);
+  const main = page.getByRole("main");
+  const picker = main.getByRole("combobox", { name: "Compare with" });
+  await expect(picker.locator("option:checked")).toHaveText("River Keepers");
+  await expect(main.locator(".rc-exchange")).toHaveCount(2);
+  await expect(main.locator(".rc-fit")).toHaveText("Strong fit");
+  await expect(main.getByText("Get In Touch")).toHaveCount(0);
+  await picker.selectOption({ label: "Green Goods (team)" });
+  await expect(main.getByText(/no open needs or offers to compare/u)).toBeVisible();
+  await expect(main.locator(".rc-exchange")).toHaveCount(0);
+  await expect(main.getByText("200 native seedlings")).toBeVisible();
+  expect(await deviceState(page)).toEqual(before);
+  withdrawn = true;
+  await page.reload();
+  await expect(picker.locator("option:checked")).toHaveText("River Keepers");
+  await expect(main.getByText("200 native seedlings")).toHaveCount(0);
+  await expect(main.getByText("Nothing listed yet.")).toHaveCount(0);
+  await expect(main.getByText("Describe Your Initiative")).toHaveCount(0);
 });

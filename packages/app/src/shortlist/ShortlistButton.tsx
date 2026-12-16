@@ -30,9 +30,10 @@ export function ShortlistToggle({
   if (place === "button")
     return (
       // Its words change with its state, so it is not also marked pressed: a toggle keeps one name.
-      <button className="rc-button" data-variant="secondary" type="button" onClick={onPress}>
+      <button className="rc-button" data-variant="secondary" type="button" onClick={onPress}
+        aria-label={on ? "On Your Shortlist" : "Add To Shortlist"} data-saved={on || undefined}>
         <Icon name={on ? "bookmarked" : "bookmark"} size="sm" />
-        {on ? "On Your Shortlist" : "Add To Shortlist"}
+        <span>{on ? "On Your Shortlist" : "Add To Shortlist"}</span>
       </button>
     );
   return (

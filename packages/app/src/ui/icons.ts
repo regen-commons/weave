@@ -31,6 +31,7 @@ export const ICON_NAMES = [
   "pencil-note",
   "settings",
   "filter",
+  "connection",
   "share",
   "bookmark",
   "bookmarked",

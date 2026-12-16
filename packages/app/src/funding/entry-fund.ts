@@ -123,6 +123,27 @@ export function awardLabel(award: Program["award"] | undefined): string {
   return "See award details";
 }
 
+/** Only a verified, current per-award figure gets the large type. Keep qualifications in full. */
+export function awardOverview(fund: Pick<Fund, "amount">, program: Program | null) {
+  const award = program?.award;
+  const label = awardLabel(award);
+  const note = fund.amount.trim();
+  if (!award) return {
+    label: "Award", value: note && note.length <= 40 ? note : "Amount unverified",
+    note: note.length > 40 ? note : "",
+  };
+  if (award.basis === "historical") return { label: "Award", value: "Past terms only", note };
+  if (award.basis !== "current_offer" || !award.currency || (award.min === null && award.max === null)) return {
+    label: "Award", value: award.basis === "current_offer" ? "See award terms" : "Not stated", note,
+  };
+  const maximum = award.min === null && award.max !== null;
+  return {
+    label: maximum ? "Maximum award" : "Award",
+    value: maximum ? label.replace(/^Up to /u, "") : label,
+    note: award.note && note !== label ? note : "",
+  };
+}
+
 const FUNDING_KINDS: Record<string, string | undefined> = {
   grant: "Grant",
   investment: "Investment",

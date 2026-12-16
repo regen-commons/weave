@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <!-- Section illustrations. The record overview supplies their theme and paper colours. -->
+  <symbol id="funding" viewBox="0 0 300 140" preserveAspectRatio="xMaxYMax meet" aria-hidden="true">
+    <defs><linearGradient id="stream-fund-wash"><stop offset="0" stop-color="white" stop-opacity="0"/><stop offset=".30" stop-color="white"/></linearGradient><mask id="stream-fund-fade"><rect width="300" height="140" fill="url(#stream-fund-wash)"/></mask>
+    <path id="stream-fund-fir" d="M0-50 -2-41 -1-42 -4-36 -2-37 -6-31 -2-32 -7-26 -4-27 -9-20 -4-21 -10-15 -5-16 -12-9 -6-10 -13-3 -5-5 -7-2 -1-4 -1 1 1 1 1-4 7-1 6-5 12-3 6-10 10-9 4-17 9-15 5-21 8-20 3-28 7-26 3-32 6-30 2-37 4-36 1-43 2-41Z"/>
+    </defs><g mask="url(#stream-fund-fade)">
+    <circle cx="185" cy="46" r="27" fill="var(--art-sun)" opacity=".82"/>
+    <g fill="none" stroke="var(--art-sun)" stroke-linecap="round" stroke-width=".8" opacity=".8">
+    <path transform="rotate(-82 185 46)" d="M185 14v-8"/>
+    <path transform="rotate(-73 185 46)" d="M185 14v-4"/>
+    <path transform="rotate(-64 185 46)" d="M185 14v-8"/>
+    <path transform="rotate(-55 185 46)" d="M185 14v-4"/>
+    <path transform="rotate(-46 185 46)" d="M185 14v-8"/>
+    <path transform="rotate(-37 185 46)" d="M185 14v-4"/>
+    <path transform="rotate(-28 185 46)" d="M185 14v-8"/>
+    <path transform="rotate(-19 185 46)" d="M185 14v-4"/>
+    <path transform="rotate(-10 185 46)" d="M185 14v-8"/>
+    <path transform="rotate(-1 185 46)" d="M185 14v-4"/>
+    <path transform="rotate(8 185 46)" d="M185 14v-8"/>
+    <path transform="rotate(17 185 46)" d="M185 14v-4"/>
+    <path transform="rotate(26 185 46)" d="M185 14v-8"/>
+    <path transform="rotate(35 185 46)" d="M185 14v-4"/>
+    <path transform="rotate(44 185 46)" d="M185 14v-8"/>
+    <path transform="rotate(53 185 46)" d="M185 14v-4"/>
+    <path transform="rotate(62 185 46)" d="M185 14v-8"/>
+    <path transform="rotate(71 185 46)" d="M185 14v-4"/>
+    <path transform="rotate(80 185 46)" d="M185 14v-8"/>
+    <path d="M74 37h59m-47-5h24m22-9h24m63 8h57m-65-4h19M38 51h87m-8-6h29"/>
+    </g><path fill="var(--hero)" d="M0 65 80 43 106 46 127 37 139 42 149 39 176 54 203 44 233 54 300 25V140H0Z"/>
+    <path fill="var(--art-mid)" opacity=".22" d="M0 65 80 43 106 46 127 37 139 42 149 39 176 54 203 44 233 54 300 25V140H0Z"/>
+    <path d="M40 57 80 43 106 46 127 37 139 42 149 39 176 54 203 44 233 54 300 25" stroke="var(--art-mid)" fill="none" stroke-width="1.2" opacity=".65"/>
+    <path d="M0 64Q62 36 118 60T222 59Q262 51 300 36V140H0" fill="var(--art-mid)" opacity=".38"/>
+    <path d="M0 79Q62 49 121 69T241 69Q268 63 300 43V140H0Z" fill="var(--art-mid)" opacity=".45"/>
+    <g opacity=".53">
+    <g fill="var(--art-deep)">
+      <use href="#stream-fund-fir" transform="translate(55 83) scale(0.435)"/>
+      <use href="#stream-fund-fir" transform="translate(61 84.526) scale(0.534)"/>
+      <use href="#stream-fund-fir" transform="translate(67 79.012) scale(0.38)"/>
+      <use href="#stream-fund-fir" transform="translate(73 83.881) scale(0.389)"/>
+      <use href="#stream-fund-fir" transform="translate(79 80.477) scale(0.535)"/>
+      <use href="#stream-fund-fir" transform="translate(85 78.89) scale(0.427)"/>
+      <use href="#stream-fund-fir" transform="translate(91 82.897) scale(0.338)"/>
+      <use href="#stream-fund-fir" transform="translate(97 76.837) scale(0.525)"/>
+      <use href="#stream-fund-fir" transform="translate(103 80.03) scale(0.467)"/>
+      <use href="#stream-fund-fir" transform="translate(109 79.644) scale(0.284)"/>
+      <use href="#stream-fund-fir" transform="translate(115 75.283) scale(0.505)"/>
+      <use href="#stream-fund-fir" transform="translate(121 80.363) scale(0.499)"/>
+      <use href="#stream-fund-fir" transform="translate(127 75.495) scale(0.271)"/>
+      <use href="#stream-fund-fir" transform="translate(133 75.857) scale(0.475)"/>
+      <use href="#stream-fund-fir" transform="translate(139 78.453) scale(0.521)"/>
+      <use href="#stream-fund-fir" transform="translate(145 72.525) scale(0.326)"/>
+    </g><g fill="var(--art-deep)">
+      <use href="#stream-fund-fir" transform="translate(210 84) scale(0.517)"/>
+      <use href="#stream-fund-fir" transform="translate(216 85.526) scale(0.587)"/>
+      <use href="#stream-fund-fir" transform="translate(222 80.012) scale(0.382)"/>
+      <use href="#stream-fund-fir" transform="translate(228 84.881) scale(0.472)"/>
+      <use href="#stream-fund-fir" transform="translate(234 81.477) scale(0.597)"/>
+      <use href="#stream-fund-fir" transform="translate(240 79.89) scale(0.439)"/>
+      <use href="#stream-fund-fir" transform="translate(246 83.897) scale(0.419)"/>
+      <use href="#stream-fund-fir" transform="translate(252 77.837) scale(0.595)"/>
+      <use href="#stream-fund-fir" transform="translate(258 81.03) scale(0.489)"/>
+      <use href="#stream-fund-fir" transform="translate(264 80.644) scale(0.361)"/>
+      <use href="#stream-fund-fir" transform="translate(270 76.283) scale(0.58)"/>
+      <use href="#stream-fund-fir" transform="translate(276 81.363) scale(0.531)"/>
+      <use href="#stream-fund-fir" transform="translate(282 76.495) scale(0.3)"/>
+      <use href="#stream-fund-fir" transform="translate(288 76.857) scale(0.555)"/>
+      <use href="#stream-fund-fir" transform="translate(294 79.453) scale(0.564)"/>
+    </g></g>
+    <path d="M0 83Q67 62 134 80T230 80L300 61V140H0" fill="var(--art-mid)"/>
+    <path d="M156 79C175 82 215 78 211 85S151 92 156 97C168 104 244 98 238 113Q236 123 156 140H21C65 123 197 122 203 113S126 110 124 99C120 87 196 88 199 84L156 80Z" fill="var(--art-paper)"/>
+    <path d="M144 84h38m-15 11h25m-15 3h11m-21 8h18m15 7h22m-39 4h26m-84 12h64m-75 5h31m18-10h31" stroke="var(--art-mid)" stroke-width="1" opacity=".75"/>
+    <g fill="var(--art-deep)">
+      <use href="#stream-fund-fir" transform="translate(38 106) scale(0.906)"/>
+      <use href="#stream-fund-fir" transform="translate(45 107.526) scale(1.033)"/>
+      <use href="#stream-fund-fir" transform="translate(52 102.012) scale(0.677)"/>
+      <use href="#stream-fund-fir" transform="translate(59 106.881) scale(0.825)"/>
+      <use href="#stream-fund-fir" transform="translate(66 103.477) scale(1.05)"/>
+      <use href="#stream-fund-fir" transform="translate(73 101.89) scale(0.776)"/>
+      <use href="#stream-fund-fir" transform="translate(80 105.897) scale(0.732)"/>
+      <use href="#stream-fund-fir" transform="translate(87 99.837) scale(1.045)"/>
+      <use href="#stream-fund-fir" transform="translate(94 103.03) scale(0.864)"/>
+      <use href="#stream-fund-fir" transform="translate(101 102.644) scale(0.63)"/>
+    </g><path d="M0 103Q54 83 101 99T161 115Q55 124 29 140H0Z" fill="var(--art-deep)"/>
+    <path d="M190 140C235 123 282 105 229 98Q211 95 198 94Q264 85 300 57V140Z" fill="var(--art-deep)"/>
+    <g fill="var(--art-deep)">
+      <use href="#stream-fund-fir" transform="translate(225 97) scale(1.025)"/>
+      <use href="#stream-fund-fir" transform="translate(237 98.526) scale(1.379)"/>
+      <use href="#stream-fund-fir" transform="translate(249 93.012) scale(1.079)"/>
+      <use href="#stream-fund-fir" transform="translate(261 97.881) scale(0.896)"/>
+      <use href="#stream-fund-fir" transform="translate(273 94.477) scale(1.359)"/>
+      <use href="#stream-fund-fir" transform="translate(285 92.89) scale(1.186)"/>
+      <use href="#stream-fund-fir" transform="translate(297 96.897) scale(0.757)"/>
+    </g><path d="M9 114Q61 100 118 113M10 120Q60 106 94 113m156-18q34-9 62-23m-53 33q14-8 48-15m-60 35q21-14 58-18m-50 24q23-13 45-15M45 127l64-12" fill="none" stroke="var(--art-paper)" stroke-width=".8" opacity=".55"/>
+    <path d="M95 22q6-1 9 4 3-6 10-6m-37 2q4 0 6 3 2-4 6-4m22-9q4 0 6 3 3-4 7-4" fill="none" stroke="var(--art-deep)" stroke-width="1.4" stroke-linecap="round"/>
+    </g></symbol>
+<symbol id="initiative" viewBox="0 0 216 126" aria-hidden="true">
+    <defs><g id="leaf-project">
+    <path d="M0 0Q-8-17-4-42Q0-61-4-76Q7-68 10-49Q14-23 0 0Z" fill="var(--art-paper)" stroke="var(--art-deep)" stroke-width="1.1"/>
+    <path d="M0-1Q10-36-3-75Q19-50 0-1Z" fill="var(--art-mid)" opacity=".62"/>
+    <path d="M0 6Q10-38-3-74" stroke="var(--art-deep)" fill="none" stroke-width="1.2"/>
+    <path d="M2-10l-5-11m6 4-6-12m6 6-6-13m6 7-6-13m6 7-5-13m4 7-3-12m3 5-3-12m2 6-3-12M3-18l5-11m-5 4 7-13m-7 6 6-12m-6 5 5-11m-6 5 4-11m-5 5 3-10" fill="none" stroke="var(--art-deep)" stroke-width=".7"/>
+    </g></defs>
+    <g fill="none" stroke="var(--art-mid)" stroke-width=".8" opacity=".4">
+    <path d="M1 118Q60 90 130 106T225 74"/>
+    <path d="M1 122Q60 93 130 110T225 78"/>
+    <path d="M1 126Q60 96 130 114T225 82"/>
+    <path d="M1 130Q60 99 130 118T225 86"/>
+    <path d="M1 134Q60 102 130 122T225 90"/>
+    <path d="M1 138Q60 105 130 126T225 94"/>
+    <path d="M1 142Q60 108 130 130T225 98"/>
+    <path d="M1 146Q60 111 130 134T225 102"/>
+    </g><g fill="none" stroke="var(--art-deep)" stroke-linecap="round">
+    <path d="M224 128C193 95 156 75 126 60S65 35 29 28" stroke-width="2.6"/>
+    <path d="M224 130Q179 89 135 95T52 82M161 79Q145 58 106 20M190 100Q176 60 196 9M84 43Q65 45 45 58" stroke-width="1.5"/>
+    </g>
+      <use href="#leaf-project" transform="translate(69 37) rotate(-61) scale(0.82 0.82)" opacity="1"/>
+      <use href="#leaf-project" transform="translate(77 42) rotate(-98) scale(-0.73 0.73)" opacity="1"/>
+      <use href="#leaf-project" transform="translate(52 55) rotate(-117) scale(0.61 0.61)" opacity="1"/>
+      <use href="#leaf-project" transform="translate(101 50) rotate(-41) scale(-0.78 0.78)" opacity="1"/>
+      <use href="#leaf-project" transform="translate(105 51) rotate(-112) scale(0.88 0.88)" opacity="1"/>
+      <use href="#leaf-project" transform="translate(135 65) rotate(-125) scale(-0.72 0.72)" opacity="1"/>
+      <use href="#leaf-project" transform="translate(115 30) rotate(-34) scale(0.55 0.55)" opacity="1"/>
+      <use href="#leaf-project" transform="translate(134 51) rotate(3) scale(-0.75 0.75)" opacity="1"/>
+      <use href="#leaf-project" transform="translate(153 70) rotate(10) scale(0.94 0.94)" opacity="1"/>
+      <use href="#leaf-project" transform="translate(190 31) rotate(36) scale(-0.68 0.68)" opacity="0.7"/>
+      <use href="#leaf-project" transform="translate(184 51) rotate(-15) scale(0.89 0.89)" opacity="1"/>
+      <use href="#leaf-project" transform="translate(184 70) rotate(39) scale(0.75 0.75)" opacity="1"/>
+      <use href="#leaf-project" transform="translate(188 94) rotate(56) scale(-0.74 0.74)" opacity="1"/>
+      <use href="#leaf-project" transform="translate(75 91) rotate(-76) scale(-0.8 0.8)" opacity="0.7"/>
+      <use href="#leaf-project" transform="translate(114 96) rotate(-112) scale(0.98 0.98)" opacity="1"/>
+      <use href="#leaf-project" transform="translate(138 95) rotate(-78) scale(-0.68 0.68)" opacity="1"/>
+      <use href="#leaf-project" transform="translate(158 96) rotate(-121) scale(-0.89 0.89)" opacity="1"/>
+      <use href="#leaf-project" transform="translate(182 102) rotate(-132) scale(0.8 0.8)" opacity="1"/>
+    <g stroke="var(--art-deep)" fill="var(--art-sun)" stroke-width="1">
+    <path fill="none" d="m160 80-2-25m0 14 8-8m-9 2-6-5m-9 37-7 13m7-13 4 14"/><ellipse cx="158" cy="53" rx="2.5" ry="4"/>
+    <circle cx="166" cy="60" r="3"/>
+    <circle cx="151" cy="57" r="3"/>
+    <circle cx="134" cy="109" r="3.5"/>
+    <circle cx="146" cy="110" r="3"/>
+    </g></symbol>
+</svg>
