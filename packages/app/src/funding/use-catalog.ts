@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { startTransition, useEffect, useState } from "react";
 import { hasCheckedCard } from "../describe/checked-hint.ts";
 import type { Bundle, Entry, Evaluation } from "./contracts.ts";
 import {
@@ -71,13 +71,16 @@ export function useCatalogBundle(example?: Bundle, { idle = false, enabled = tru
     const load = () => {
       void loadCatalog(attempt > 0)
         .then((value) => {
-          if (active) setBundle(value);
+          if (!active) return;
+          startTransition(() => {
+            setBundle(value);
+            setLoading(false);
+          });
         })
         .catch(() => {
-          if (active) setFailed(true);
-        })
-        .finally(() => {
-          if (active) setLoading(false);
+          if (!active) return;
+          setFailed(true);
+          setLoading(false);
         });
     };
     let cancel = () => {};
@@ -121,13 +124,16 @@ export function useClosingSoon(example?: Bundle, { idle = false }: { idle?: bool
     const load = () => {
       void loadClosingSoon(new Date(), attempt > 0)
         .then((result) => {
-          if (active) setValue(result);
+          if (!active) return;
+          startTransition(() => {
+            setValue(result);
+            setLoading(false);
+          });
         })
         .catch(() => {
-          if (active) setFailed(true);
-        })
-        .finally(() => {
-          if (active) setLoading(false);
+          if (!active) return;
+          setFailed(true);
+          setLoading(false);
         });
     };
     let cancel = () => {};
@@ -196,13 +202,16 @@ export function useOpportunityEntry(
     setFailed(false);
     void loadOpportunityEntry(fundId, programId, attempt > 0)
       .then((value) => {
-        if (active) setRecord(value);
+        if (!active) return;
+        startTransition(() => {
+          setRecord(value);
+          setLoading(false);
+        });
       })
       .catch(() => {
-        if (active) setFailed(true);
-      })
-      .finally(() => {
-        if (active) setLoading(false);
+        if (!active) return;
+        setFailed(true);
+        setLoading(false);
       });
     return () => {
       active = false;
