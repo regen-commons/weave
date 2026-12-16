@@ -302,17 +302,7 @@ export function reviewStep(step: AskStep): AskStep {
     throw new Error("Your words changed. Make cards again before continuing.");
   return AskStepSchema.parse({ ...step, reviewedVersion: step.inputVersion });
 }
-export function stepHasWords(step: AskStep): boolean {
-  return !!(
-    step.turns.length ||
-    step.composer ||
-    step.pendingLink ||
-    step.links.length ||
-    step.attachments.length ||
-    step.items.length ||
-    step.editor
-  );
-}
+export { stepHasWords } from "../describe/blank.ts";
 /** How each card's state reads in the copy of the words, for a person and not a program. */
 const DECISION_WORDS = { kept: "Kept card", pencil: "Card to check", removed: "Removed card" } as const;
 export function stepText(step: AskStep, kind: AskKind): string {

@@ -102,6 +102,9 @@ const holderOf = () => globalThis as unknown as Record<string, unknown>;
  * yet, the answer under way is left for `takeFirstPage`.
  */
 export function takeReadFirstPage(path: string, holder: Record<string, unknown> = holderOf()): PublicProjectPage | undefined {
+  // The Initiatives page from the server carries its first page as JSON in <head> (list-first-view),
+  // which stays intact while the app takes over #root, so the list reads it lazily when it mounts.
+  if (!(FIRST_PAGE_GLOBAL in holder) && typeof document !== "undefined") keepServedFirstPage(document, holder);
   const early = holder[FIRST_PAGE_GLOBAL] as Partial<FirstPageHeadStart> | undefined;
   if (!early || typeof early !== "object" || early.path !== path || early.page === undefined) return undefined;
   delete holder[FIRST_PAGE_GLOBAL];

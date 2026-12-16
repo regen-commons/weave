@@ -10,7 +10,8 @@ import {
 import { validConditions } from "../../../../dist/matching.mjs";
 import { ACCESS } from "../../../../dist/domain.mjs";
 import type { IconName } from "../ui/icons.ts";
-import { BROWSING, FUNDING_QUERY, FUNDING_WORKSPACE, readBrowsing } from "./select.ts";
+import { fundingBackHref, fundingSearch, legacyFundingHref } from "./query.ts";
+export { fundingBackHref, fundingSearch, legacyFundingHref };
 
 export function parseBundle(catalog: unknown, rules: unknown, conditions: unknown): Bundle {
   const parsed = CatalogSchema.parse(catalog);
@@ -120,23 +121,6 @@ export function fundingEyebrow(program: Pick<Program, "instrument" | "award"> | 
   if (program?.award.basis !== "current_offer" || award === "See award details") return kind;
   return `${kind}, ${/^(Up to|From) /.test(award) ? award.charAt(0).toLowerCase() + award.slice(1) : award}`;
 }
-export function fundingSearch(search: string): URLSearchParams {
-  const source = new URLSearchParams(search),
-    result = new URLSearchParams();
-  for (const key of FUNDING_QUERY.one) {
-    const value = source.get(key);
-    if (value) result.set(key, value);
-  }
-  for (const key of FUNDING_QUERY.many) for (const value of source.getAll(key)) if (value) result.append(key, value);
-  const workspace = source.get(FUNDING_WORKSPACE);
-  if (workspace !== null) result.set(FUNDING_WORKSPACE, workspace);
-  if (readBrowsing(search)) result.set(BROWSING.key, BROWSING.value);
-  return result;
-}
-export function fundingBackHref(search: string): string {
-  const query = fundingSearch(search).toString();
-  return `/funding${query ? `?${query}` : ""}`;
-}
 export function opportunityHref(entry: Entry, search = ""): string {
   const query = new URLSearchParams();
   if (entry.program) query.set("program", entry.program.id);
@@ -152,12 +136,4 @@ export function findEntry(entries: Entry[], fundId: string, programId: string | 
         entry.fund.id === fundId && (programId === null ? !entry.program : entry.program?.id === programId),
     ) ?? (programId === null ? entries.find((entry) => entry.fund.id === fundId) : undefined)
   );
-}
-export function legacyFundingHref(search: string): string | null {
-  const params = new URLSearchParams(search),
-    fund = params.get("fund"),
-    program = params.get("program");
-  const valid = (value: string) => /^[a-zA-Z0-9_-]+$/u.test(value);
-  if (!fund || !valid(fund) || (program !== null && !valid(program))) return null;
-  return `/funding/${fund}${program ? `?program=${encodeURIComponent(program)}` : ""}`;
 }

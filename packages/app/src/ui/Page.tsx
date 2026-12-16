@@ -1,5 +1,5 @@
 import { InformationContext } from "./information-context.ts";
-import { createContext, useContext, useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
+import { createContext, lazy, Suspense, useContext, useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
 import { breadcrumbTrail, matchRoute, navLabel, type BackTarget, type RouteName } from "../routes.ts";
 import type { SaveStatus } from "../initiative/header-status.ts";
 import { AppHeader } from "./AppHeader.tsx";
@@ -11,9 +11,13 @@ import { DockContext, StepBarContext } from "./dock.ts";
 import { Breadcrumbs } from "./Breadcrumbs.tsx";
 import { Footer } from "./Footer.tsx";
 import { Feedback } from "../feedback/Feedback.tsx";
-import { InformationDialog, type Information } from "./InformationDialog.tsx";
+import type { Information } from "./InformationDialog.tsx";
 import { Mycelium } from "./Mycelium.tsx";
 import { SessionEndedNotice, useSessionEndedNotice } from "../account/SessionEndedNotice.tsx";
+
+const LazyInformationDialog = lazy(() =>
+  import("./InformationDialog.tsx").then((module) => ({ default: module.InformationDialog })),
+);
 
 /** Hears the page's own name, once the page knows it (`usePageName`). */
 export const PageNameContext = createContext<(name: string | undefined) => void>(() => {});
@@ -119,12 +123,16 @@ export function Page({
         {!form && <BottomNav pathname={pathname} />}
         {/* After the page's own content and navigation, so the keyboard reaches it last (DL-145). */}
         <Feedback pathname={pathname} form={form} />
-        <InformationDialog
-          runs={runs}
-          information={information}
-          onClose={() => setInformation(null)}
-          onPolicy={() => setInformation("policy")}
-        />
+        {information && (
+          <Suspense fallback={null}>
+            <LazyInformationDialog
+              runs={runs}
+              information={information}
+              onClose={() => setInformation(null)}
+              onPolicy={() => setInformation("policy")}
+            />
+          </Suspense>
+        )}
         {sheet}
       </div>
       </StepBarContext.Provider>

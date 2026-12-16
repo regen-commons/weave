@@ -1,9 +1,11 @@
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { lazy, Suspense, useEffect, useRef, useState, type ReactNode } from "react";
 import { useSocialFixture } from "../social/context.tsx";
-import { AccountMenu } from "../account/AccountMenu.tsx";
 import { useAccount } from "../account/context.tsx";
 import { useAccountDoor } from "../account/door.tsx";
 import { SignInButton } from "../account/SignInButton.tsx";
+
+const loadAccountMenu = () => import("../account/AccountMenu.tsx").then((module) => ({ default: module.AccountMenu }));
+const LazyAccountMenu = lazy(loadAccountMenu);
 import type { SaveStatus } from "../initiative/header-status.ts";
 import { Link } from "../router.tsx";
 import { matchRoute, pathTo, type BackTarget } from "../routes.ts";
@@ -43,9 +45,13 @@ export function AppHeader({
   back: BackTarget | null;
 }) {
   const openAccount = useAccountDoor();
-  const { state, checkingAccount } = useAccount();
+  const { state, checkingAccount, expectsAccount } = useAccount();
   const social = useSocialFixture();
   const signedIn = !!state?.user || (import.meta.env.DEV && !!social?.state.identity);
+  // Warm the account menu while verifying an expected session so it appears with no wait once confirmed.
+  useEffect(() => {
+    if (expectsAccount || signedIn) void loadAccountMenu();
+  }, [expectsAccount, signedIn]);
   const route = matchRoute(pathname);
   const current = route?.section;
   // Signing out from the account's menu removes the menu, so Sign in takes the focus it held and
@@ -99,7 +105,11 @@ export function AppHeader({
         {/* A wide screen gives a signed-in person the account's menu, which holds Settings; signed
             out, Settings is in the footer (DL-070). A phone's bar has neither that nor a gear: its
             You tab holds the account, the theme and the way to Settings (DL-086). */}
-        {signedIn && <AccountMenu current={route?.name} onSignedOut={setSignedOut} />}
+        {signedIn && (
+          <Suspense fallback={null}>
+            <LazyAccountMenu current={route?.name} onSignedOut={setSignedOut} />
+          </Suspense>
+        )}
         <p className="rc-visually-hidden" role="status">
           {signedIn ? "" : signedOut || ended}
         </p>

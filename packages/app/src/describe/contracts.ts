@@ -202,42 +202,8 @@ export const QUESTIONS = [
 export function nextQuestion(draft: DeviceDraft): string {
   return QUESTIONS[Math.min(draft.turns.length, QUESTIONS.length - 1)]!;
 }
-export function newDraft(): DeviceDraft {
-  return {
-    version: 1,
-    id: crypto.randomUUID(),
-    revision: 0,
-    mark: crypto.randomUUID(),
-    inputVersion: 0,
-    updatedAt: new Date().toISOString(),
-    pendingLink: "",
-    answerEdits: {},
-    reviewEdits: {},
-    composer: "",
-    turns: [],
-    links: [],
-    attachments: [],
-    proposal: null,
-    proposalVersion: null,
-    publicEdits: {},
-    derivedEdits: {},
-    kept: [],
-    removed: [],
-    assistant: "keywords",
-    assistantPromptDismissed: false,
-    lastBuild: null,
-    confirmed: null,
-    form: null,
-    filled: [],
-    runs: [],
-    mode: "fields",
-    needs: emptyAskStep(),
-    offers: emptyAskStep(),
-    funding: emptyFundingDetails(),
-    partnerLeads: [],
-    account: { saved: null, pending: null },
-  };
-}
+import { newDraft } from "./blank.ts";
+export { newDraft };
 export function revise(draft: DeviceDraft, change: Partial<DeviceDraft>, input = false): DeviceDraft {
   const links = [...new Set(change.links ?? change.publicEdits?.links ?? draft.links)];
   const publicEdits = { ...(change.publicEdits ?? draft.publicEdits), links };

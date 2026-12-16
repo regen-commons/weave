@@ -131,19 +131,8 @@ export const FundingFormSchema = z.strictObject({
   usBenefitStates: z.string().check(z.maxLength(200)),
 });
 export type FundingForm = z.infer<typeof FundingFormSchema>;
-export const emptyFundingForm = (): FundingForm => ({
-  workCountries: "",
-  benefitCountries: "",
-  applicantBaseCountry: "",
-  registrationCountry: "",
-  applicantType: "unknown",
-  fundingInstruments: [],
-  goalMin: "",
-  goalMax: "",
-  currency: "",
-  usWorkStates: "",
-  usBenefitStates: "",
-});
+import { emptyFundingDetails, emptyFundingForm } from "../describe/blank.ts";
+export { emptyFundingDetails, emptyFundingForm };
 export const FundingDetailsSchema = z.strictObject({
   form: z._default(FundingFormSchema, emptyFundingForm),
   editor: z._default(z.nullable(FundingFormSchema), null),
@@ -152,7 +141,6 @@ export const FundingDetailsSchema = z.strictObject({
     {},
   ),
 });
-export const emptyFundingDetails = () => FundingDetailsSchema.parse({});
 export type FundingDetails = z.infer<typeof FundingDetailsSchema>;
 
 export const EvaluationSchema = z.object({

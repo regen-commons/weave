@@ -69,28 +69,24 @@ export const emptyFundingFilters: FundingFilters = {
   sort: "",
 };
 
-/** The filters as an address carries them: one value each, or one entry per chosen value. */
-export const FUNDING_QUERY = {
-  one: ["q", "closing", "group", "sort"],
-  many: ["access", "region", "theme", "kind"],
-} as const;
-
-/**
- * The address's mark for browsing funding with no initiative compared, so a person who chose it
- * keeps it on the way to a fund and back. It is not a filter: Clear Filters leaves it alone.
- */
-export const BROWSING = { key: "initiative", value: "none" } as const;
-export const readBrowsing = (search: string) => new URLSearchParams(search).get(BROWSING.key) === BROWSING.value;
-export const FUNDING_WORKSPACE = "workspace";
-export const readFundingWorkspace = (search: string) => new URLSearchParams(search).get(FUNDING_WORKSPACE);
-
-export function workspaceFundingSearch(workspaceId: string): string {
-  return new URLSearchParams({ [FUNDING_WORKSPACE]: workspaceId }).toString();
-}
-export function writeBrowsing(browsing: boolean, params: URLSearchParams): void {
-  if (browsing) params.set(BROWSING.key, BROWSING.value);
-  else params.delete(BROWSING.key);
-}
+import {
+  BROWSING,
+  FUNDING_QUERY,
+  FUNDING_WORKSPACE,
+  readBrowsing,
+  readFundingWorkspace,
+  workspaceFundingSearch,
+  writeBrowsing,
+} from "./query.ts";
+export {
+  BROWSING,
+  FUNDING_QUERY,
+  FUNDING_WORKSPACE,
+  readBrowsing,
+  readFundingWorkspace,
+  workspaceFundingSearch,
+  writeBrowsing,
+};
 
 /**
  * The list's address for these choices, keeping the rest of the address it was given. The page works

@@ -160,26 +160,8 @@ export const AskStepSchema = z
     ),
   );
 export type AskStep = z.infer<typeof AskStepSchema>;
-export function emptyAskStep(): AskStep {
-  return {
-    mode: "conversation",
-    turns: [],
-    composer: "",
-    answerEdits: {},
-    attachments: [],
-    links: [],
-    pendingLink: "",
-    items: [],
-    editor: null,
-    inputVersion: 0,
-    builtVersion: null,
-    reviewedVersion: null,
-    heard: 0,
-    omitted: 0,
-    moneyNudgeSeen: false,
-    lastBuild: null,
-  };
-}
+import { emptyAskStep } from "../describe/blank.ts";
+export { emptyAskStep };
 export const AskExtractionSchema = z
   .strictObject({
     items: z
