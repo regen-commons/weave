@@ -1,11 +1,10 @@
 import { effectiveAccess } from "../../../../dist/domain.mjs";
-import { programFund } from "../../../../dist/matching.mjs";
 import type { PublicProjectCard } from "@weave/api/public-projects-contract";
 import { projectSlug } from "@weave/api/public-projects-contract";
-import { opportunityHref } from "../funding/catalog.ts";
-import { FundSchema, type Entry } from "../funding/contracts.ts";
+import { entryFund, opportunityHref } from "../funding/entry-fund.ts";
+import type { Entry } from "../funding/contracts.ts";
 import { closingDay, deadlineSign } from "../funding/deadline.ts";
-import { fullDate } from "../home.ts";
+import { fullDate } from "../dates.ts";
 import type { FundItem, InitiativeItem } from "./items.ts";
 
 /**
@@ -55,7 +54,7 @@ export function fundRows(
     const entry = byId.get(item.id);
     if (!entry)
       return { id: item.id, name: item.name, href: null, by: item.funder, when: "No longer in the catalog.", soon: false, state: "gone" };
-    const fund = FundSchema.parse(programFund(entry.fund, entry.program));
+    const fund = entryFund(entry.fund, entry.program);
     const name = entry.program?.name ?? fund.displayName;
     const closed = effectiveAccess(fund, now) === "closed";
     const sign = fund.deadlineDate ? deadlineSign(closingDay(fund.deadlineDate, fund.deadlineInstant), closed, now) : null;

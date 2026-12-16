@@ -1,10 +1,10 @@
 import { beginSearchUsage } from "../usage.ts";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { lazy, Suspense, useEffect, useMemo, useRef, useState } from "react";
 import { uuid } from "@weave/api/account-contract";
 import { useDraft } from "../describe/use-draft.ts";
 import type { FixtureContext } from "../fixtures.ts";
 import { fundingFixture, teamFixture } from "../fixtures.ts";
-import { catalogEntries, researchSnapshotDate } from "../funding/catalog.ts";
+import { catalogEntries, researchSnapshotDate } from "../funding/entry-fund.ts";
 import { lastChoiceWins } from "../funding/change.ts";
 import { applyFundingFacet, fundingFacets, fundingSorts, fundingVocabulary } from "../funding/facets.ts";
 import {
@@ -35,15 +35,20 @@ import { Heading } from "../ui/Heading.tsx";
 import { ListLayout } from "../ui/layouts.tsx";
 import { OpportunityCard } from "../ui/OpportunityCard.tsx";
 import { FilterBar } from "../ui/FilterBar.tsx";
-import { FundingProfile } from "../ui/FundingProfile.tsx";
 import { EmptyState } from "../ui/EmptyState.tsx";
 import { RadioMenu } from "../ui/RadioMenu.tsx";
 import { StatusLine } from "../ui/StatusLine.tsx";
-import { fullDate } from "../home.ts";
+import { fullDate } from "../dates.ts";
 import { replaceRouteQuietly, routePath, routeSearch } from "../router.tsx";
 import { DescribePrompt } from "../ui/DescribePrompt.tsx";
-import { SuggestFund } from "../funding/SuggestFund.tsx";
 import { ButtonLink } from "../ui/ButtonLink.tsx";
+
+const LazyFundingProfile = lazy(() =>
+  import("../ui/FundingProfile.tsx").then((module) => ({ default: module.FundingProfile })),
+);
+const LazySuggestFund = import.meta.env.DEV
+  ? lazy(() => import("../funding/SuggestFund.tsx").then((module) => ({ default: module.SuggestFund })))
+  : () => null;
 import { FUNDING_COMMONS } from "../links.ts";
 import { firstAddOfVisit } from "../shortlist/use-shortlist.ts";
 import { SHORTLIST_FULL, type ShortlistChange } from "../shortlist/ShortlistButton.tsx";
@@ -410,7 +415,11 @@ export function Funding({ fixture, search }: { fixture?: FixtureContext; search:
               )}
             </StatusLine>
           )}
-          {canEditDetails && <FundingProfile open={editing} onClose={() => setEditing(false)} />}
+          {canEditDetails && editing && (
+            <Suspense fallback={null}>
+              <LazyFundingProfile open={editing} onClose={() => setEditing(false)} />
+            </Suspense>
+          )}
           {changeProblem && (
             <p className="rc-notice" data-tone="warning" role="alert">
               {changeProblem}
@@ -480,7 +489,11 @@ export function Funding({ fixture, search }: { fixture?: FixtureContext; search:
               Try fewer filters or another search.
             </EmptyState>
           )}
-          {import.meta.env.DEV && example && !loading && <SuggestFund />}
+          {import.meta.env.DEV && example && !loading && (
+            <Suspense fallback={null}>
+              <LazySuggestFund />
+            </Suspense>
+          )}
         </>
       )}
     </ListLayout>

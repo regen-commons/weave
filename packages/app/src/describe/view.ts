@@ -1,6 +1,7 @@
 import { EMPTY_INITIATIVE, SuggestionSchema, type DeviceDraft, type Initiative } from "./contracts.ts";
 import { keptDetails } from "./details.ts";
-import { stepHasWords, stepText } from "../intake/state.ts";
+import { stepText } from "../intake/state.ts";
+export { hasDraft } from "./blank.ts";
 import type { FundingDetails, FundingForm } from "../funding/contracts.ts";
 import { APPLICANT_TYPES, countryList } from "../funding/details.ts";
 /**
@@ -22,19 +23,6 @@ export function previewFields(draft: DeviceDraft): Initiative {
     ...keptDetails(draft),
     confidence: base.confidence,
   });
-}
-export function hasDraft(draft: DeviceDraft): boolean {
-  return !!(
-    stepHasWords(draft.needs) ||
-    stepHasWords(draft.offers) ||
-    draft.turns.length ||
-    draft.composer ||
-    draft.pendingLink ||
-    draft.links.length ||
-    draft.attachments.length ||
-    (draft.form && Object.values(draft.form).some((value) => value.trim())) ||
-    draft.confirmed
-  );
 }
 /**
  * One set of funding details as lines labeled the way the Details For Funding dialog labels its

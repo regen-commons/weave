@@ -1,5 +1,5 @@
 import { certifiedHandle, record, uuid } from "@weave/api/account-contract";
-import { fullDate } from "../home.ts";
+import { fullDate } from "../dates.ts";
 
 export const invitationStatuses: Record<string, string> = {
   pending: "Waiting to be claimed", claimed: "Ready for your review", approved: "Access approved", revoked: "Invitation revoked", expired: "Invitation expired",

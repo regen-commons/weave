@@ -1,7 +1,8 @@
 import type { Entry } from "./funding/contracts.ts";
-import { timeToClose } from "./funding/select.ts";
+import { timeToClose } from "./funding/deadline.ts";
+import { fullDate } from "./dates.ts";
+export { fullDate };
 import type { ListingRecord } from "./listing.ts";
-import type { RouteName } from "./routes.ts";
 
 const DAY = 86_400_000;
 function calendarDay(value: string | undefined): number | undefined {
@@ -60,16 +61,8 @@ export function fundingPreviews(entries: readonly Entry[], now: Date) {
   return { upcoming, closingSoon };
 }
 
-export function fullDate(iso: string, dateStyle: "medium" | "long" = "long"): string {
-  return new Intl.DateTimeFormat("en-GB", { dateStyle, timeZone: "UTC" }).format(
-    new Date(`${iso}T00:00:00Z`),
-  );
-}
-
-/** The resume link is named for where it goes: the initiative's own page once nothing is left to add. */
-export function resumeLabel(route: RouteName): string {
-  return route === "your-initiative" ? "Open Your Initiative" : "Continue Your Initiative";
-}
+import { resumeLabel } from "./describe/start-new.ts";
+export { resumeLabel };
 
 /**
  * The second door is named for what it opens. It names Certified only where a Certified project

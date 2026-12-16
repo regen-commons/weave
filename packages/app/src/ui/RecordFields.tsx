@@ -1,6 +1,6 @@
 import { useId, type ReactNode } from "react";
-import { ABOUT_LIMIT, type FieldKey, type RecordForm } from "../describe/contracts.ts";
-import { mainLink, nearLimit, otherLinks, withMainLink } from "../describe/fill.ts";
+import type { FieldKey, RecordForm } from "../describe/contracts.ts";
+import { ABOUT_LIMIT, mainLink, nearLimit, otherLinks, withMainLink } from "../describe/said.ts";
 
 /** Said under a field that holds what Weave filled in from the person's words. */
 const FROM_WORDS = "From what you said.";

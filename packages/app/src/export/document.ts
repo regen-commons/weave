@@ -1,4 +1,4 @@
-import { fullDate } from "../home.ts";
+import { fullDate } from "../dates.ts";
 
 /**
  * What an export is made of, before it becomes a file (DL-152, DL-153). Funds and initiatives each

@@ -1,4 +1,4 @@
-import { LENS_LABELS } from "../describe/contracts.ts";
+import { LENS_LABELS } from "../describe/blank.ts";
 import { Icon } from "./Icon.tsx";
 import type { IconName } from "./icons.ts";
 import { Tooltip } from "./Tooltip.tsx";

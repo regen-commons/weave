@@ -72,7 +72,7 @@ test("the website's own form is named with this page, for when Weave cannot pass
 });
 
 test("the sheet sends the page's path, never its query, keeps one key per set of words, and every page has the tab", () => {
-  const sheet = read("src/feedback/Feedback.tsx");
+  const sheet = read("src/feedback/FeedbackSheet.tsx");
   assert.match(sheet, /feedbackBody\(\{ message, categories, pathname, honeypot:/u);
   assert.match(sheet, /if \(request\.current\?\.body !== body\) request\.current = \{ body, key: crypto\.randomUUID\(\) \};/u);
   assert.match(sheet, /<div hidden>/u, "the hidden field is never shown");

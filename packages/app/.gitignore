@@ -5,3 +5,4 @@ dist-prototype/
 test-results/
 playwright-report/
 .lighthouseci/
+.lighthouseci-desktop/

@@ -3,7 +3,7 @@ import { useEffect } from "react";
 import type { ListingRecord } from "../listing.ts";
 import type { FixtureContext } from "../fixtures.ts";
 import { STAGE_LABELS } from "../listing.ts";
-import { fullDate } from "../home.ts";
+import { fullDate } from "../dates.ts";
 import { currentRoute, navigate } from "../router.tsx";
 import { routeWith } from "../routes.ts";
 import { DetailSheet, recordSectionLevel, type Presentation, type SheetState } from "../ui/DetailSheet.tsx";

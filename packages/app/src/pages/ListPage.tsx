@@ -1,8 +1,13 @@
-import { ExamplePartners } from "../partners/ExamplePartners.tsx";
-import { PartnerExperience } from "../partners/PartnerExperience.tsx";
 import { PublicProjects } from "../partners/PublicProjects.tsx";
-import { useState } from "react";
+import { lazy, Suspense, useState } from "react";
 import type { FixtureContext } from "../fixtures.ts";
+
+const LazyPartnerExperience = lazy(() =>
+  import("../partners/PartnerExperience.tsx").then((module) => ({ default: module.PartnerExperience })),
+);
+const LazyExamplePartners = import.meta.env.DEV
+  ? lazy(() => import("../partners/ExamplePartners.tsx").then((module) => ({ default: module.ExamplePartners })))
+  : () => null;
 import { EMPTY_FILTERS, applyListFacet, listFacets, listSorts, selectRecords, type CapitalKey } from "../listing.ts";
 import { currentRoute, navigate, routeSearch } from "../router.tsx";
 import { pathTo, routeWith } from "../routes.ts";
@@ -50,7 +55,13 @@ export function ListPage({
     return (
       <ListLayout>
         <Heading level={1} size="page">{title}</Heading>
-        {partners ? <PartnerExperience mode="matches" /> : <PublicProjects />}
+        {partners ? (
+          <Suspense fallback={null}>
+            <LazyPartnerExperience mode="matches" />
+          </Suspense>
+        ) : (
+          <PublicProjects />
+        )}
       </ListLayout>
     );
   }
@@ -90,7 +101,9 @@ export function ListPage({
           <CardGridSkeleton kind={kind === "funding" ? "funding" : "initiative"} count={6} />
         </section>
       ) : partners ? (
-        <ExamplePartners />
+        <Suspense fallback={null}>
+          <LazyExamplePartners />
+        </Suspense>
       ) : !records.length ? (
         <EmptyState
           title={kind === "funding" ? "Funding is in the current directory" : "No initiatives here yet"}

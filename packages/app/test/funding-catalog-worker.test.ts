@@ -31,6 +31,11 @@ test("the catalog worker answers each page with what it shows, from the one cata
   )!;
   const ranked = answerCatalog(bundle, { id: 3, sources, retry: false, kind: "rank", project });
   assert.deepEqual(ranked, evaluateCatalog(bundle, project), "ranking the worker's own copy is the same ranking");
+  const sample = catalogEntries(bundle).find((entry) => entry.program !== null)!;
+  const one = answerCatalog(bundle, { id: 4, sources, retry: false, kind: "entry", fundId: sample.fund.id, programId: sample.program!.id });
+  assert.ok("entry" in one && one.entry?.id === sample.id && Array.isArray(one.conditions) && typeof one.researchDate === "string");
+  const missing = answerCatalog(bundle, { id: 5, sources, retry: false, kind: "entry", fundId: "no-such-fund", programId: null });
+  assert.ok("entry" in missing && missing.entry === null && missing.conditions.length === 0);
 });
 
 test("a request the worker cannot read is refused, never guessed at", () => {
@@ -38,6 +43,8 @@ test("a request the worker cannot read is refused, never guessed at", () => {
   assert.equal(CatalogRequestSchema.safeParse({ id: 1, sources, retry: false, kind: "closing-soon", now: "soon" }).success, false);
   assert.equal(CatalogRequestSchema.safeParse({ id: 1, retry: false, kind: "bundle" }).success, false, "it is told where the files are");
   assert.equal(CatalogRequestSchema.safeParse({ id: 1, sources, retry: false, kind: "rank", project: { name: "x" } }).success, false);
+  assert.equal(CatalogRequestSchema.safeParse({ id: 1, sources, retry: false, kind: "entry", fundId: 42, programId: null }).success, false);
+  assert.equal(CatalogRequestSchema.safeParse({ id: 1, sources, retry: false, kind: "entry", fundId: "local-nlnet", programId: null }).success, true);
   assert.equal(CatalogRequestSchema.safeParse({ id: 1, sources, retry: true, kind: "bundle" }).success, true);
 });
 

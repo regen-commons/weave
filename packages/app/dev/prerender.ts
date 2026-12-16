@@ -17,6 +17,7 @@ import { fileURLToPath } from "node:url";
 import { promisify } from "node:util";
 import { LIST_FIRST_VIEW_PATH, LIST_PAGE_FILE } from "@weave/api/list-first-view";
 import { withPagePreview } from "@weave/api/page-preview";
+import { parseRecordPreviews, RECORD_PREVIEWS_FILE } from "@weave/api/record-page-http";
 import { matchRoute, ROUTES, type RouteName } from "../src/routes.ts";
 import { LINK_PREVIEWS, pagePreview } from "./link-previews.ts";
 
@@ -208,15 +209,29 @@ export function prerender(): Plugin {
       // The page with an empty root, for addresses whose page is drawn in the browser alone, such
       // as the record pages GET /api/record-page writes, so they never carry Home's first view.
       this.emitFile({ type: "asset", fileName: SHELL_FILE, source: shell });
+      const built = bundle as unknown as Built;
       const views = await drawFirstViews(root, [...FIRST_VIEWS.map((view) => view.path), RETURNING_PATH]);
       for (const { path, file } of FIRST_VIEWS) {
         const route = matchRoute(path);
         if (!route) throw new Error(`${path} is not a route.`);
-        const hints = pageChunks(bundle as unknown as Built, PAGE_MODULES[route.name]);
+        const hints = pageChunks(built, PAGE_MODULES[route.name]);
         const page = (html: string) => withModuleHints(withFirstView(html, path, views[path]!), hints, base);
         const existing = bundle[file];
         if (existing?.type === "asset" && typeof existing.source === "string") existing.source = page(existing.source);
         else this.emitFile({ type: "asset", fileName: file, source: page(unlistedPage(shell)) });
+      }
+      // Give dynamic record pages (/funding/:id and /initiatives/:id) their page chunks ahead of time.
+      const records = bundle[RECORD_PREVIEWS_FILE];
+      if (records?.type === "asset" && typeof records.source === "string") {
+        const parsed = JSON.parse(records.source) as Record<string, unknown>;
+        const enriched = parseRecordPreviews({
+          ...parsed,
+          hints: {
+            funding: pageChunks(built, PAGE_MODULES.opportunity).map((file) => `${base}${file}`),
+            initiatives: pageChunks(built, PAGE_MODULES["initiative-detail"]).map((file) => `${base}${file}`),
+          },
+        });
+        records.source = JSON.stringify(enriched);
       }
       // Home's file alone: Certified sends a person back to Home's address.
       if (home.type === "asset" && typeof home.source === "string") home.source = withReturningView(home.source, views[RETURNING_PATH]!);

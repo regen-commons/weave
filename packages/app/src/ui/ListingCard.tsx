@@ -2,7 +2,7 @@ import type { ListingRecord } from "../listing.ts";
 import { CAPITALS } from "../capitals.ts";
 import { Tag } from "./Tag.tsx";
 import { STAGE_LABELS } from "../listing.ts";
-import { fullDate } from "../home.ts";
+import { fullDate } from "../dates.ts";
 import { Link } from "../router.tsx";
 import { recordPath } from "../routes.ts";
 import { Card } from "./Card.tsx";

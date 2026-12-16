@@ -4,7 +4,7 @@ import type { AccountState } from "../account/client.ts";
 import { AccountFailure, accountMessage, accountRequest } from "../account/client.ts";
 import { AnotherAccountsCard, belongsToAnotherAccount } from "../account/document.ts";
 import { withConfirmedSession } from "../account/session-end.ts";
-import type { DraftController } from "../describe/controller.ts";
+import type { DraftStore } from "../describe/controller.ts";
 import { hasDraft } from "../describe/view.ts";
 import { projectLocations, projectPage, setupPage, workspacePage, type PublicProject } from "../initiative/projects-client.ts";
 import { chosenProjectUri, projectChoiceKey, projectChoosers } from "./project-choice.ts";
@@ -24,7 +24,7 @@ export type LiveSocialService = Pick<SocialService,
   status(): { loading: boolean; problem: string | null; consent: boolean };
 };
 type Group = { groupDid: string; role: "owner" | "admin" | "member"; displayName?: string; handle?: string };
-type Options = { account: AccountState; controller: DraftController; refreshAccount(): Promise<AccountState>;
+type Options = { account: AccountState; controller: DraftStore; refreshAccount(): Promise<AccountState>;
   /** Asks /api/account, which renews the session, after the projects endpoint refused a request. Defaults to `refreshAccount`. */
   confirmAccount?(): Promise<AccountState>;
   request?: typeof accountRequest; storage?: Pick<Storage, "getItem" | "setItem" | "removeItem"> & Partial<Pick<Storage, "length" | "key">>;

@@ -1,11 +1,11 @@
 import { beginUsage, rememberSignInUsage, reportUsage, takeSignInUsage } from "../usage.ts";
 import { signInResults, type SignInResult } from "@weave/api/account-contract";
-import type { DraftController } from "../describe/controller.ts";
+import type { DraftStore } from "../describe/controller.ts";
 import { AccountFailure } from "./client.ts";
 
 /** Do not leave this tab until every device edit is durable, including during the request. */
 export async function continueToCertified(
-  controller: DraftController,
+  controller: DraftStore,
   returnTo: string,
   start: (returnTo: string) => Promise<Record<string, unknown>>,
   navigate: (target: string) => void,

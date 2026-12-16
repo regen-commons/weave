@@ -8,7 +8,8 @@ for any change to the app, the API, the design system, the catalog or the lockfi
 ```sh
 bun run --filter @weave/api build && bun run --filter @weave/app build   # after every change
 bun run --filter @weave/app e2e          # flows, axe and screenshots (Chromium)
-bun run --filter @weave/app lighthouse   # Lighthouse budgets
+bun run --filter @weave/app lighthouse          # Lighthouse budgets (mobile)
+bun run --filter @weave/app lighthouse:desktop  # Lighthouse budgets (desktop)
 ```
 
 The first run on a machine may need `./node_modules/.bin/playwright install chromium` in
@@ -51,13 +52,16 @@ person's browser does.
   rule, its impact and the elements.
 - **`screenshots.spec.ts`**: the flow's five key steps at 360 and 1280, against the
   pictures in `screenshots/`, with the background growth hidden.
-- **`../lighthouserc.json`**: Lighthouse 13.6 on mobile, the median of three runs, on seven
-  routes. Accessibility and best practices must be 100 everywhere, SEO 100 on the
-  public pages (the private ones are kept out of search on purpose), layout shift at most
-  0.1, and each route's performance at least its budget. Largest contentful paint over 2 s,
-  the PRD's bar, is a warning for now. `test/lighthouse-config.test.ts`, in the ordinary
-  app tests, fails if an address loses its budget, since Lighthouse CI drops a budget whose
-  pattern matches nothing without a word.
+- **`../lighthouserc.json` and `../lighthouserc.desktop.json`**: Lighthouse 13.6 on mobile
+  and desktop, the median of three runs, on seven routes. Accessibility and best practices
+  must be 100 everywhere, SEO 100 on the public pages (the private ones are kept out of
+  search on purpose), layout shift at most 0.1, and each route's performance at least its
+  budget (90 to 92 on mobile, 82 on `/initiatives` while Certified is off locally, and 95 on
+  desktop). Largest contentful paint over 2 s, the PRD's bar, is an error on all seven routes
+  on desktop and on six routes on mobile; mobile `/initiatives` warns while local and CI
+  serving run with Certified off. `test/lighthouse-config.test.ts`, in the ordinary app tests,
+  fails if an address loses its budget, since Lighthouse CI drops a budget whose pattern
+  matches nothing without a word.
 
 | Route | Budget | Local, one run | GitHub, median of 3 (two runs) | LCP on GitHub |
 |---|---:|---:|---:|---:|

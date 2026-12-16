@@ -9,7 +9,7 @@ import { Fit } from "../ui/Fit.tsx";
 import { Icon } from "../ui/Icon.tsx";
 import { MatchDetails, PartialFitDetails } from "./FitDetails.tsx";
 import { MatchingDate } from "./SharingReview.tsx";
-import { projectSuggestions, rankCertifiedSuggestions, withListingMatches, type ProjectSuggestion } from "./certified-suggestions.ts";
+import { projectSuggestions, withListingMatches, type ProjectSuggestion } from "./certified-suggestions.ts";
 import { matchingRequest, requestPublicEvidence, type NetworkMatch } from "./matching-client.ts";
 import { InitiativeShortlistButton, SHORTLIST_FULL, type ShortlistChange } from "../shortlist/ShortlistButton.tsx";
 import { CardGridSkeleton } from "../ui/CardSkeleton.tsx";
@@ -92,7 +92,10 @@ export function CertifiedSuggestions({ workspaceId, queries, waiting = [], compa
   useEffect(() => {
     if (!snapshot) return;
     const input = [workspaceId, queries, snapshot.evidence, snapshot.listings] as const;
-    const show = (matches: RankedPartnerMatch[]) => setRanked({ snapshot, queries, matches });
+    let active = true;
+    const show = (matches: RankedPartnerMatch[]) => {
+      if (active) setRanked({ snapshot, queries, matches });
+    };
     let worker: Worker | undefined;
     let timeout: ReturnType<typeof setTimeout> | undefined;
     const stop = () => {
@@ -101,7 +104,9 @@ export function CertifiedSuggestions({ workspaceId, queries, waiting = [], compa
     };
     const fallback = () => {
       stop();
-      show(rankCertifiedSuggestions(...input));
+      void import("./certified-suggestions-rank.ts").then(({ rankCertifiedSuggestions }) => {
+        show(rankCertifiedSuggestions(...input));
+      });
     };
     try {
       worker = new Worker(new URL("./certified-suggestions-worker.ts", import.meta.url), { type: "module" });
@@ -115,7 +120,10 @@ export function CertifiedSuggestions({ workspaceId, queries, waiting = [], compa
     } catch {
       fallback();
     }
-    return stop;
+    return () => {
+      active = false;
+      stop();
+    };
   }, [workspaceId, snapshot, queries]);
 
   const ranks = snapshot && ranked?.snapshot === snapshot && ranked.queries === queries ? ranked.matches : null;

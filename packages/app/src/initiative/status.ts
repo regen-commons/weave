@@ -1,9 +1,10 @@
 import type { DeviceDraft } from "../describe/contracts.ts";
 import type { DeviceStorage } from "../describe/controller.ts";
-import { hasDraft, previewFields } from "../describe/view.ts";
-import { fullDate } from "../home.ts";
+import { hasDraft } from "../describe/blank.ts";
+import { previewFields } from "../describe/details.ts";
+import { fullDate } from "../dates.ts";
 import { intakeComplete } from "../intake/finish.ts";
-import { reviewStep } from "../intake/state.ts";
+import { stepReviewable } from "../intake/reviewable.ts";
 import type { RouteName } from "../routes.ts";
 import type { Entries, PublicCard, SocialState, WorkspaceState } from "../social/fixture.ts";
 
@@ -43,11 +44,7 @@ export function cardName(draft: DeviceDraft): string {
 /** Where to open the card: its page once checked, otherwise the step it is waiting on. */
 /** A step's list is checked as it stands now, by the rule `intakeComplete` applies to both. */
 function stepChecked(draft: DeviceDraft, kind: "needs" | "offers"): boolean {
-  try {
-    return draft[kind].reviewedVersion === draft[kind].inputVersion && reviewStep(draft[kind]).reviewedVersion === draft[kind].inputVersion;
-  } catch {
-    return false;
-  }
+  return draft[kind].reviewedVersion === draft[kind].inputVersion && stepReviewable(draft[kind]);
 }
 /** Where a card is waiting: its first step that is not done. Needs and offers are two steps. */
 export function cardRoute(draft: DeviceDraft): RouteName {

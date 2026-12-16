@@ -1,5 +1,4 @@
 import { useEffect, useRef } from "react";
-import { growMycelium } from "@regen-commons/design-system/mycelium";
 import { afterPaint } from "./after-paint.ts";
 
 /**
@@ -29,11 +28,16 @@ export function Mycelium({ extent, home = false, quiet = false }: { extent?: "pa
     if (!canvas) return;
     // Started after the next paint: growing measures the canvas and every thread's anchor, and done
     // in the task that drew the page those reads forced the browser to lay the page out early.
+    let disposed = false;
     let growth: { dispose(): void } | undefined;
     const cancel = afterPaint(window, () => {
-      growth = growMycelium(canvas, { depth: () => depth.current, quiet: () => still.current });
+      void import("@regen-commons/design-system/mycelium").then(({ growMycelium }) => {
+        if (disposed) return;
+        growth = growMycelium(canvas, { depth: () => depth.current, quiet: () => still.current });
+      });
     });
     return () => {
+      disposed = true;
       cancel();
       growth?.dispose();
     };

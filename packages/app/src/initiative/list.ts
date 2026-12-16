@@ -1,6 +1,6 @@
 import type { DeviceDraft } from "../describe/contracts.ts";
-import { hasDraft } from "../describe/view.ts";
-import { projectSource } from "../intake/project-page.ts";
+import { hasDraft } from "../describe/blank.ts";
+import { projectSource } from "../intake/reviewable.ts";
 
 /**
  * The drafts in this browser that the list shows: the tab's own as it reads now, then the others,

@@ -1,7 +1,7 @@
 import { LENSES, record, uuid } from "@weave/api/account-contract";
 import { LENS_LABELS } from "../describe/contracts.ts";
 import { CAPITALS } from "../capitals.ts";
-import { fullDate } from "../home.ts";
+import { fullDate } from "../dates.ts";
 
 export const publicSupportStatuses: Record<string, string> = {
   published: "Public on AT Protocol", publish_pending: "Publication awaiting confirmation",

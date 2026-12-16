@@ -1,5 +1,5 @@
 import type { DeviceDraft } from "./contracts.ts";
-import type { DraftController } from "./controller.ts";
+import type { DraftStore } from "./controller.ts";
 
 /**
  * Whether this device's draft held a checked card when it was last open: a flag only, with nothing
@@ -39,7 +39,7 @@ function writeCheckedHint(checked: boolean, storage: HintStorage | undefined): v
  * Keeps the flag in step with the tab's draft once storage has opened, writing only when it
  * changes. Returns what stops it.
  */
-export function keepCheckedHint(controller: DraftController, storage: HintStorage | undefined = deviceStorage()): () => void {
+export function keepCheckedHint(controller: DraftStore, storage: HintStorage | undefined = deviceStorage()): () => void {
   let last: boolean | null = null;
   const follow = () => {
     const { ready, draft } = controller.getSnapshot();

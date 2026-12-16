@@ -1,6 +1,6 @@
-import type { DraftController } from "../describe/controller.ts";
+import type { DraftStore } from "../describe/controller.ts";
 import { projectCreationKey } from "./project-creation.ts";
-import { belongsToAnotherAccount } from "../account/document.ts";
+import { belongsToAnotherAccount } from "../account/ownership.ts";
 import { record } from "@weave/api/account-contract";
 
 /** Stable entry points only. No draft fields, identity tokens or invented return parameters. */
@@ -36,7 +36,7 @@ export function finishEditorHandoff(storage: Pick<Storage, "removeItem"> | undef
   try { storage?.removeItem(editorHandoffKey(owner, draftId)); } catch { /* Keep the draft and current selection. */ }
 }
 export async function beginEditorHandoff({ controller, storage, owner, editor, signal, isCurrent, navigate }: {
-  controller: DraftController;
+  controller: DraftStore;
   storage: HandoffStorage | undefined;
   owner: string;
   editor: ProjectEditor;

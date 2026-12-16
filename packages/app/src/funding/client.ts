@@ -1,15 +1,10 @@
-import { z } from "../validation.ts";
 import catalogUrl from "../../../../dist/data/funders.json?url";
 import rulesUrl from "../../../../dist/data/eligibility-rules.json?url";
 import conditionsUrl from "../../../../dist/data/program-conditions.json?url";
-import {
-  closingSoonOf,
-  readCatalog,
-  type CatalogRequest,
-  type CatalogSources,
-  type ClosingSoon,
-} from "./catalog-requests.ts";
-import { EvaluationSchema, type Bundle } from "./contracts.ts";
+import { fundingPreviews } from "../home.ts";
+import { catalogEntries, findEntry, researchSnapshotDate } from "./entry-fund.ts";
+import type { CatalogRequest, CatalogSources, ClosingSoon, EntryResult } from "./catalog-requests.ts";
+import type { Bundle, Evaluation } from "./contracts.ts";
 import type { Project } from "./engine.ts";
 
 const sources = (): CatalogSources => ({
@@ -17,6 +12,25 @@ const sources = (): CatalogSources => ({
   rules: new URL(rulesUrl, location.href).href,
   conditions: new URL(conditionsUrl, location.href).href,
 });
+
+const readCatalog = (input: CatalogSources): Promise<Bundle> =>
+  import("./catalog-requests.ts").then((module) => module.readCatalog(input));
+
+const closingSoonOf = (bundle: Bundle, now: Date): ClosingSoon => fundingPreviews(catalogEntries(bundle), now);
+
+function entryFromBundle(bundle: Bundle, fundId: string, programId: string | null): EntryResult {
+  const entry = findEntry(catalogEntries(bundle), fundId, programId) ?? null;
+  const conditions = entry
+    ? (bundle.conditions?.filter(
+        (condition) => condition.fundId === entry.fund.id && condition.programId === entry.program?.id,
+      ) ?? [])
+    : [];
+  return { entry, conditions, researchDate: researchSnapshotDate(bundle.catalog) };
+}
+
+async function parseEvaluations(value: unknown): Promise<Evaluation[]> {
+  return (await import("./catalog-requests.ts")).parseEvaluations(value);
+}
 
 /**
  * One worker reads and checks the catalog for the whole session and answers each page with what it
@@ -99,6 +113,22 @@ export function loadCatalog(retry = false): Promise<Bundle> {
 }
 
 /**
+ * One opportunity record, without copying the 3.6 MB catalog onto the main thread. When the page
+ * already holds the catalog it answers at once; otherwise only this record and its conditions
+ * cross back from the worker.
+ */
+export async function loadOpportunityEntry(
+  fundId: string,
+  programId: string | null,
+  retry = false,
+): Promise<EntryResult> {
+  if (ready && !retry) return entryFromBundle(ready, fundId, programId);
+  const port = catalogWorker();
+  if (!port) return entryFromBundle(await loadCatalog(retry), fundId, programId);
+  return (await ask(port, { kind: "entry", fundId, programId, retry })) as EntryResult;
+}
+
+/**
  * Home's closing-soon strip. Where the page already holds the catalog it works it out at once;
  * otherwise only the four cards and the count come back from the worker, never the catalog.
  */
@@ -109,17 +139,21 @@ export async function loadClosingSoon(now: Date, retry = false): Promise<Closing
   return (await ask(port, { kind: "closing-soon", now: now.toISOString(), retry })) as ClosingSoon;
 }
 
-export async function rankCatalog(bundle: Bundle, project: Project, signal: AbortSignal) {
+/** Ranks the catalog the shared worker already holds, without transferring the bundle to the page. */
+export async function rankInWorker(project: Project, signal: AbortSignal): Promise<Evaluation[]> {
+  signal.throwIfAborted();
+  const port = catalogWorker();
+  if (!port) return (await import("./engine.ts")).evaluateCatalog(await loadCatalog(), project);
+  return parseEvaluations(await ask(port, { kind: "rank", project, retry: false }, signal));
+}
+
+export async function rankCatalog(bundle: Bundle, project: Project, signal: AbortSignal): Promise<Evaluation[]> {
   signal.throwIfAborted();
   if (typeof Worker === "undefined") return (await import("./engine.ts")).evaluateCatalog(bundle, project);
   const port = bundle === shared ? catalogWorker() : null;
-  if (port) {
-    const parsed = z.array(EvaluationSchema).safeParse(await ask(port, { kind: "rank", project, retry: false }, signal));
-    if (parsed.success) return parsed.data;
-    throw new Error("The local matching result could not be checked.");
-  }
+  if (port) return parseEvaluations(await ask(port, { kind: "rank", project, retry: false }, signal));
   // A bundle the worker does not hold, such as the example world's, goes to a worker of its own.
-  return new Promise<z.infer<typeof EvaluationSchema>[]>((resolve, reject) => {
+  const raw = await new Promise<unknown>((resolve, reject) => {
     const ranker = new Worker(new URL("./rank-worker.ts", import.meta.url), { type: "module" });
     const cleanup = () => {
       ranker.terminate();
@@ -132,8 +166,7 @@ export async function rankCatalog(bundle: Bundle, project: Project, signal: Abor
     signal.addEventListener("abort", abort, { once: true });
     ranker.onmessage = (event) => {
       cleanup();
-      const parsed = z.array(EvaluationSchema).safeParse(event.data?.results);
-      if (event.data?.ok && parsed.success) resolve(parsed.data);
+      if (event.data?.ok) resolve(event.data.results);
       else reject(new Error("The local matching result could not be checked."));
     };
     ranker.onerror = () => {
@@ -156,4 +189,5 @@ export async function rankCatalog(bundle: Bundle, project: Project, signal: Abor
       reject(new Error("The local matcher could not receive your card."));
     }
   });
+  return parseEvaluations(raw);
 }

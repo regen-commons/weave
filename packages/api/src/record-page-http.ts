@@ -12,12 +12,19 @@ import type { RecordImageWords } from "./record-image-drawing.ts";
  * What the build writes beside index.html for this handler: the two sections' previews, the breadcrumbs
  * the app draws above a record's heading, and each fund's words.
  */
+export interface RecordHints {
+  /** Built module chunks each record page needs beyond the app shell, as `/assets/...` paths. */
+  readonly funding: readonly string[];
+  readonly initiatives: readonly string[];
+}
+
 export interface RecordPreviews {
   readonly sections: { readonly funding: PagePreview; readonly initiatives: PagePreview };
   readonly crumbs: { readonly funding: RecordCrumbs; readonly initiatives: RecordCrumbs };
   /** The public pages a sitemap lists besides the records, as full addresses. */
   readonly pages: readonly string[];
   readonly funds: Readonly<Record<string, FundWords>>;
+  readonly hints?: RecordHints;
 }
 export interface FundWords {
   readonly name: string;
@@ -71,6 +78,21 @@ function recordCrumbs(value: unknown): RecordCrumbs {
   return { trail, current: text(o.current, 100) };
 }
 
+/** A built asset path on the site itself, such as /assets/Opportunity-abc.js. */
+const assetPath = (value: unknown): string =>
+  typeof value === "string" && /^\/assets\/[A-Za-z0-9._-]{1,200}$/u.test(value) ? value : fail();
+const assetList = (value: unknown): string[] =>
+  Array.isArray(value) && value.length <= 200 ? value.map(assetPath) : fail();
+function recordHints(value: unknown): RecordHints | undefined {
+  if (value === undefined) return undefined;
+  if (!value || typeof value !== "object") return fail();
+  const o = value as Record<string, unknown>;
+  return {
+    funding: assetList(o.funding),
+    initiatives: assetList(o.initiatives),
+  };
+}
+
 /** Reads the build's file, refusing anything not exactly as the build writes it. */
 export function parseRecordPreviews(value: unknown): RecordPreviews {
   if (!value || typeof value !== "object") return fail();
@@ -94,10 +116,11 @@ export function parseRecordPreviews(value: unknown): RecordPreviews {
   }
   if (!Array.isArray(o.pages)) return fail();
   const pages = o.pages.map((page: unknown) => address(page));
+  const hints = recordHints(o.hints);
   return {
     sections: { funding: pagePreview(sections.funding), initiatives: pagePreview(sections.initiatives) },
     crumbs: { funding: recordCrumbs(crumbs.funding), initiatives: recordCrumbs(crumbs.initiatives) },
-    pages, funds,
+    pages, funds, ...(hints ? { hints } : {}),
   };
 }
 
@@ -242,10 +265,27 @@ function page(status: number, html: string, cache: Record<string, string>): Resp
  * and naming one would fold the record into it. A page whose head is not the one expected goes as it
  * came, without those, uncached.
  */
-function withPreview(status: number, html: string, preview: PagePreview, cache: Record<string, string>, record?: RecordPage): Response {
+function withRecordHints(html: string, hints: RecordHints | undefined, section: "funding" | "initiatives"): string {
+  if (!hints) return html;
+  const tags = hints[section].map((file) => `    <link rel="modulepreload" crossorigin href="${file}">\n`).join("");
+  return tags ? html.replace("</head>", () => `${tags}  </head>`) : html;
+}
+
+function withPreview(
+  status: number,
+  html: string,
+  preview: PagePreview,
+  cache: Record<string, string>,
+  record?: RecordPage,
+  hints?: RecordHints,
+): Response {
   try {
     return page(status, record
-      ? withRecordFirstView(withPagePreview(html, record.preview, { structuredData: record.structuredData }), record.firstView)
+      ? withRecordHints(
+          withRecordFirstView(withPagePreview(html, record.preview, { structuredData: record.structuredData }), record.firstView),
+          hints,
+          record.firstView.section,
+        )
       : withoutPageHead(withPagePreview(html, preview)), cache);
   } catch {
     return page(status, withoutPageHead(html), NOT_CACHED);
@@ -305,14 +345,14 @@ export function createRecordPageHandler(options: {
     if (ask.kind === "funding") {
       const found = fundPage(previews, ask);
       const record = found && await pictured(found);
-      return record ? withPreview(200, html, record.preview, CACHED, record) : withPreview(404, html, previews.sections.funding, CACHED);
+      return record ? withPreview(200, html, record.preview, CACHED, record, previews.hints) : withPreview(404, html, previews.sections.funding, CACHED);
     }
     let card: PublicProjectCard | null;
     try { card = await withDeadline(options.project(ask.uri), lookupTimeoutMs); }
     catch { return withPreview(200, html, previews.sections.initiatives, NOT_CACHED); }
     const record = card && await pictured(initiativePage(previews, ask, card));
     return record
-      ? withPreview(200, html, record.preview, CACHED, record)
+      ? withPreview(200, html, record.preview, CACHED, record, previews.hints)
       : withPreview(404, html, previews.sections.initiatives, CACHED);
   }
   return async (request: Request): Promise<Response> => {

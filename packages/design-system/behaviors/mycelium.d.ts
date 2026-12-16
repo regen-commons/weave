@@ -66,9 +66,11 @@ export function inColumn(x: number, column: { left: number; right: number }): bo
 export function marginSpot(column: { left: number; right: number }, width: number, pick: number): number | null;
 /** The same shares as the stops of a mask across a region this wide: a place from 0 to 1 and its share. */
 export function restStops(column: { left: number; right: number }, width: number, under?: number): [number, number][];
-/** A mouse or a finger leaves trails behind the page unless motion is reduced. */
-export function growsTrails(reducedMotion: boolean): boolean;
-/** Whether a mouse or a finger has travelled far enough since the last tuft to grow another. */
+/** A mouse leaves trails behind the page unless motion is reduced; a finger or a pen leaves none. */
+export function growsTrails(reducedMotion: boolean, pointerType?: string): boolean;
+/** The resting network is drawn at rest at once under reduced motion and without a fine pointer, as on a phone. */
+export function restsAtOnce(reducedMotion: boolean, finePointer?: boolean): boolean;
+/** Whether a mouse has travelled far enough since the last tuft to grow another. */
 export function movedEnough(from: { x: number; y: number } | null, to: { x: number; y: number }): boolean;
 /** How strongly a tuft is drawn each frame at an age in frames. */
 export function tuftStrength(age: number, depth: Depth): number;
@@ -92,8 +94,8 @@ export function advance(branches: Branch[], width: number, height: number, rando
 export function settle(branches: Branch[], width: number, height: number, random: () => number, density: Density): Branch[];
 /** Only a mouse on a fine pointer, with motion allowed, grows the logo. */
 export function growsFromPointer(pointerType: string, finePointer: boolean, reducedMotion: boolean): boolean;
-/** With motion allowed, tufts grow on their own, on a phone and on a desk. */
-export function growsOnItsOwn(reducedMotion: boolean): boolean;
+/** With motion allowed, tufts grow on their own on a desk with a fine pointer; a phone's network is still. */
+export function growsOnItsOwn(reducedMotion: boolean, finePointer?: boolean): boolean;
 /** How long after the app opens, in milliseconds, a tuft may still grow on its own: five seconds (WCAG 2.2.2). */
 export const OWN_GROWTH_FOR: number;
 /** Whether a tuft may still grow on its own, so many milliseconds after the app opened. */
