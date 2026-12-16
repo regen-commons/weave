@@ -3,12 +3,14 @@ import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { test } from "node:test";
 import { effectiveAccess } from "../../../dist/domain.mjs";
-import { programFund } from "../../../dist/matching.mjs";
+import { MATCH_GROUPS as SHARED_MATCH_GROUPS, programFund } from "../../../dist/matching.mjs";
 import { firstFunds, FIRST_FUNDS_MODULE } from "../dev/first-funds.ts";
 import { accessSign, catalogEntries, fundingEyebrow, parseBundle } from "../src/funding/catalog.ts";
+import { entryFund, MATCH_GROUPS } from "../src/funding/entry-fund.ts";
 import { FundSchema, type Entry } from "../src/funding/contracts.ts";
 import { closingDay, deadlineSign } from "../src/funding/deadline.ts";
 import {
+  closingSoonFromFirstFunds,
   FIRST_FUNDS_KEPT,
   FIRST_FUNDS_SHOWN,
   firstEntry,
@@ -16,6 +18,7 @@ import {
   firstPage,
   isFirstView,
 } from "../src/funding/first-funds.ts";
+import { fundingPreviews } from "../src/home.ts";
 import { emptyFundingFilters, filterFunding, timeToClose } from "../src/funding/select.ts";
 
 const read = (name: string): unknown =>
@@ -73,6 +76,25 @@ test("on the build day and days later, the first cards are the start of the full
   }
   assert.equal(firstPage(file, built).length, FIRST_FUNDS_SHOWN, "a fresh build fills whole rows");
   assert.deepEqual(firstPage(file, days(400)), [], "with every kept call closed, the page waits for the catalog");
+});
+
+test("Home's closing-soon strip matches the full catalog from the build snapshot while fresh, and falls back when stale", () => {
+  for (const now of [built, days(1), days(7), days(14)]) {
+    const fromBuild = closingSoonFromFirstFunds(file, now);
+    const full = fundingPreviews(entries, now);
+    assert.ok(fromBuild, `fresh snapshot answers on day ${now.toISOString().slice(0, 10)}`);
+    assert.deepEqual(fromBuild.upcoming.map((entry) => entry.id), full.upcoming.map((entry) => entry.id));
+    assert.equal(fromBuild.closingSoon, full.closingSoon);
+  }
+  assert.equal(closingSoonFromFirstFunds(file, days(-1)), undefined, "before build time falls back to worker");
+  assert.equal(closingSoonFromFirstFunds(file, days(400)), undefined, "stale build falls back to worker");
+});
+
+test("entryFund and MATCH_GROUPS stay identical to dist/matching.mjs across the whole catalog", () => {
+  assert.deepEqual(MATCH_GROUPS, SHARED_MATCH_GROUPS);
+  for (const entry of entries) {
+    assert.deepEqual(entryFund(entry.fund, entry.program), FundSchema.parse(programFund(entry.fund, entry.program)), entry.id);
+  }
 });
 
 test("only the list's own first view takes the first cards", () => {

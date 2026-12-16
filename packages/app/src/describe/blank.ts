@@ -1,6 +1,37 @@
-import type { DeviceDraft } from "./contracts.ts";
+import type { DerivedKey, DeviceDraft, Initiative } from "./contracts.ts";
 import type { AskStep } from "../intake/contracts.ts";
 import type { FundingDetails, FundingForm } from "../funding/contracts.ts";
+
+export const DERIVED_LABELS: Record<DerivedKey, string> = {
+  stage: "Stage",
+  lenses: "Type of work",
+  themes: "Themes",
+  beneficiaries: "Who it serves",
+  languages: "Languages",
+};
+
+export const LENS_LABELS = {
+  art_culture: "Art and culture",
+  research: "Research",
+  technology: "Technology",
+  place_based: "Place-based",
+  learning: "Learning and education",
+  funders: "Funders",
+} as const;
+
+export const EMPTY_INITIATIVE: Initiative = {
+  name: "",
+  locations: [],
+  isGlobal: false,
+  description: "",
+  links: [],
+  stage: null,
+  lenses: [],
+  themes: [],
+  beneficiaries: [],
+  languages: [],
+  confidence: 0,
+};
 
 /**
  * Schema-free constructors and empty-state checks for device drafts. Kept apart from

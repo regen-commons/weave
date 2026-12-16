@@ -1,21 +1,17 @@
 import { askText } from "./presentation.ts";
 import type { DeviceDraft } from "../describe/contracts.ts";
 import type { AskFields, AskKind } from "./contracts.ts";
-import { reviewStep } from "./state.ts";
+import { stepReviewable } from "./reviewable.ts";
 export function intakeComplete(draft: DeviceDraft): boolean {
-  try {
-    return (
-      !!draft.confirmed &&
-      draft.proposalVersion === draft.inputVersion &&
-      (["needs", "offers"] as const).every(
-        (kind) =>
-          draft[kind].reviewedVersion === draft[kind].inputVersion &&
-          reviewStep(draft[kind]).reviewedVersion === draft[kind].inputVersion,
-      )
-    );
-  } catch {
-    return false;
-  }
+  return (
+    !!draft.confirmed &&
+    draft.proposalVersion === draft.inputVersion &&
+    (["needs", "offers"] as const).every(
+      (kind) =>
+        draft[kind].reviewedVersion === draft[kind].inputVersion &&
+        stepReviewable(draft[kind]),
+    )
+  );
 }
 export function keptAsks(draft: Pick<DeviceDraft, AskKind>, kind: AskKind): AskFields[] {
   return draft[kind].items.filter((item) => item.decision === "kept").map((item) => item.value);

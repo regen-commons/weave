@@ -4,18 +4,15 @@ import { partnerAccessOf } from "../social/fixture.ts";
 import { useEffect, useMemo, useState } from "react";
 import { ACCESS, effectiveAccess } from "../../../../dist/domain.mjs";
 import { fundingSourceUrl } from "../funding/source.ts";
-import { programFund } from "../../../../dist/matching.mjs";
-import { FundSchema } from "../funding/contracts.ts";
-import { catalogEntries, findEntry, researchSnapshotDate } from "../funding/catalog.ts";
-import { readBrowsing, readFundingWorkspace } from "../funding/select.ts";
+import { entryFund } from "../funding/entry-fund.ts";
+import { readBrowsing, readFundingWorkspace } from "../funding/query.ts";
 import { useWorkspaceFunding } from "../funding/workspace.ts";
 import { deadlineSentence } from "../funding/deadline.ts";
-import { useCatalog } from "../funding/use-catalog.ts";
+import { useOpportunityEntry } from "../funding/use-catalog.ts";
 import { fundingFixture, teamFixture, type FixtureContext } from "../fixtures.ts";
 import { useDraft } from "../describe/use-draft.ts";
 import { useSetAside } from "../account/set-aside.ts";
-import { revise } from "../describe/contracts.ts";
-import { fullDate } from "../home.ts";
+import { fullDate } from "../dates.ts";
 import { pathTo } from "../routes.ts";
 import { ButtonLink } from "../ui/ButtonLink.tsx";
 import { DetailSheet, RecordLead, RecordSkeleton, recordSectionLevel, type Presentation, type SheetState } from "../ui/DetailSheet.tsx";
@@ -58,7 +55,10 @@ export function Opportunity({
   const workspaceId = readFundingWorkspace(search);
   const workspace = useWorkspaceFunding(browsing ? null : workspaceId);
   const workspaceCard = workspace.state === "ready" ? workspace.card : undefined;
-  const catalog = useCatalog(example, workspaceCard, {
+  const query = new URLSearchParams(search);
+  const programId = query.get("program"),
+    team = query.get("team");
+  const catalog = useOpportunityEntry(fundId, programId, example, workspaceCard, {
     compare: !browsing && (workspaceId === null || !!workspaceCard),
   }),
     device = useDraft(),
@@ -68,10 +68,7 @@ export function Opportunity({
   const shortlist = useFundShortlist();
   const [shortlistFull, setShortlistFull] = useState(false);
   // Continue the card in progress, or start one: this page never reopens a card under a "describe" label.
-  const query = new URLSearchParams(search);
-  const programId = query.get("program"),
-    team = query.get("team");
-  const entry = catalog.bundle ? findEntry(catalogEntries(catalog.bundle), fundId, programId) : undefined;
+  const entry = catalog.entry;
   // Opened from a link, the page came with the fund's heading and summary, which stay while it loads.
   const firstView = presentation === "page" ? recordFirstView(`/funding/${fundId}`, programId) : undefined;
   const title = catalog.loading
@@ -106,7 +103,7 @@ export function Opportunity({
         )}
       </DetailSheet>
     );
-  const fund = FundSchema.parse(programFund(entry.fund, entry.program)),
+  const fund = entryFund(entry.fund, entry.program),
     program = entry.program,
     result = catalog.results?.find((value) => value.documentId === entry.id);
   const access = effectiveAccess(fund);
@@ -114,11 +111,8 @@ export function Opportunity({
   const url =
     program?.evidence.map((evidence) => fundingSourceUrl(fund, evidence.url)).find(Boolean) ||
     fundingSourceUrl(fund, fund.evidenceUrl);
-  const conditions =
-    catalog.bundle!.conditions?.filter(
-      (condition) => condition.fundId === fund.id && condition.programId === program?.id,
-    ) ?? [];
-  const researchDate = researchSnapshotDate(catalog.bundle!.catalog);
+  const conditions = catalog.conditions;
+  const researchDate = catalog.researchDate;
   const asks = import.meta.env.DEV && example ? teamFixture(team) : null;
   // The next step depends on the person: describe the work first, then go to the funder.
   const described = (workspaceId === null || !!workspaceCard) && catalog.personalized;
@@ -282,7 +276,11 @@ export function Opportunity({
                           sourceCheckedOn: condition.checkedOn,
                         };
                       else delete answers[key];
-                      return revise(current, { funding: { ...current.funding, programAnswers: answers } });
+                      return {
+                        ...current,
+                        funding: { ...current.funding, programAnswers: answers },
+                        updatedAt: new Date().toISOString(),
+                      };
                     });
                   }}
                 >

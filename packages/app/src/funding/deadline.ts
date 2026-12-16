@@ -4,7 +4,9 @@
  * Days are counted to the end of the closing day in UTC, as the Closing filter counts them, and
  * as `effectiveAccess` in the shared domain module decides that a call has closed.
  */
-import { utcDate } from "../../../../dist/domain.mjs";
+import { effectiveAccess, utcDate } from "../../../../dist/domain.mjs";
+import type { Entry } from "./contracts.ts";
+import { entryFund } from "./entry-fund.ts";
 
 /** From this many days left, a deadline counts as close and its tag is toned. */
 export const DEADLINE_SOON_DAYS = 14;
@@ -43,7 +45,17 @@ export interface DeadlineSign {
 }
 
 /**
- * The deadline tag's words for a call closing on `day` (see `closingDay`). `closed` is
+ * Time left to apply, to the end of the closing day in UTC (see `closingDay`). NaN when the call
+ * states no closing date or has closed, so the closing filter and Home's previews both leave it out.
+ */
+export function timeToClose(entry: Entry, now = new Date()): number {
+  const application = entry.program?.application;
+  if (!application?.closesOn || effectiveAccess(entryFund(entry.fund, entry.program), now) === "closed")
+    return Number.NaN;
+  return closingDayEnds(closingDay(application.closesOn, application.deadlineInstant)) - now.getTime();
+}
+
+/** The deadline tag's words for a call closing on `day` (see `closingDay`). `closed` is
  * `effectiveAccess`'s reading of the call, which also knows an exact closing moment.
  */
 export function deadlineSign(day: string, closed: boolean, now: Date): DeadlineSign {

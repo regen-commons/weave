@@ -1,10 +1,10 @@
 import { busyProps } from "../account/busy.ts";
 import { useAccount } from "../account/context.tsx";
-import { belongsToAnotherAccount } from "../account/document.ts";
+import { belongsToAnotherAccount } from "../account/ownership.ts";
 import { useSetAside } from "../account/set-aside.ts";
 import { useEffect, useId, useState } from "react";
 import { useDraft } from "../describe/use-draft.ts";
-import { hasDraft } from "../describe/view.ts";
+import { hasDraft } from "../describe/blank.ts";
 import type { DraftBackup } from "../describe/repository.ts";
 import {
   backupDeleteWarning,

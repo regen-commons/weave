@@ -33,34 +33,8 @@ export const InitiativeSchema = z.extend(SuggestionSchema, {
   name: z.string().check(z.trim(), z.minLength(1, "Add a name for your initiative."), z.maxLength(200)),
 });
 export type Initiative = z.infer<typeof SuggestionSchema>;
-export const DERIVED_LABELS: Record<DerivedKey, string> = {
-  stage: "Stage",
-  lenses: "Type of work",
-  themes: "Themes",
-  beneficiaries: "Who it serves",
-  languages: "Languages",
-};
-export const LENS_LABELS = {
-  art_culture: "Art and culture",
-  research: "Research",
-  technology: "Technology",
-  place_based: "Place-based",
-  learning: "Learning and education",
-  funders: "Funders",
-} as const;
-export const EMPTY_INITIATIVE: Initiative = {
-  name: "",
-  locations: [],
-  isGlobal: false,
-  description: "",
-  links: [],
-  stage: null,
-  lenses: [],
-  themes: [],
-  beneficiaries: [],
-  languages: [],
-  confidence: 0,
-};
+import { DERIVED_LABELS, EMPTY_INITIATIVE, LENS_LABELS } from "./blank.ts";
+export { DERIVED_LABELS, EMPTY_INITIATIVE, LENS_LABELS };
 export const PublicEditsSchema = z.partial(
   z.pick(SuggestionSchema, {
     name: true,

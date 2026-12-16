@@ -120,10 +120,15 @@ test("the research snapshot date follows the latest dated source check, not the 
   for (const page of ["Funding", "Opportunity"]) {
     const source = readFileSync(new URL(`../src/pages/${page}.tsx`, import.meta.url), "utf8");
     assert.doesNotMatch(source, /researchCheckedOn/, `${page} shows the derived date`);
-    assert.match(source, /researchSnapshotDate\(/, page);
+    assert.match(source, page === "Funding" ? /researchSnapshotDate\(/ : /catalog\.researchDate/, page);
     assert.match(source, /check date unknown\./, `${page} says when the date is unknown`);
     assert.doesNotMatch(source, /(?:Research|Catalog) snapshot/, `${page} names the date as the latest check, not a whole-catalog snapshot`);
   }
+  assert.match(
+    readFileSync(new URL("../src/funding/catalog-requests.ts", import.meta.url), "utf8"),
+    /researchSnapshotDate\(/,
+    "Opportunity's worker lookup derives the latest check date with researchSnapshotDate",
+  );
 });
 test("a snapshot with no usable research date says so instead of inventing one", () => {
   const sample = structuredClone(bundle.catalog.funds.find((fund) => fund.enrichment.programs.length)!);

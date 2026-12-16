@@ -1,5 +1,7 @@
 import type { Entry } from "./funding/contracts.ts";
-import { timeToClose } from "./funding/select.ts";
+import { timeToClose } from "./funding/deadline.ts";
+import { fullDate } from "./dates.ts";
+export { fullDate };
 import type { ListingRecord } from "./listing.ts";
 import type { RouteName } from "./routes.ts";
 
@@ -58,12 +60,6 @@ export function fundingPreviews(entries: readonly Entry[], now: Date) {
     .map(({ entry }) => entry);
   const closingSoon = open.filter(({ left }) => left <= CLOSING_SOON_DAYS * DAY).length;
   return { upcoming, closingSoon };
-}
-
-export function fullDate(iso: string, dateStyle: "medium" | "long" = "long"): string {
-  return new Intl.DateTimeFormat("en-GB", { dateStyle, timeZone: "UTC" }).format(
-    new Date(`${iso}T00:00:00Z`),
-  );
 }
 
 /** The resume link is named for where it goes: the initiative's own page once nothing is left to add. */

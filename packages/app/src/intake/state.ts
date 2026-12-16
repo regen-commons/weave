@@ -17,13 +17,11 @@ import {
   type AskStep,
 } from "./contracts.ts";
 
+import { fromProjectPage, PROJECT_PAGE_SOURCE, reviewBlocker } from "./reviewable.ts";
+export { fromProjectPage, PROJECT_PAGE_SOURCE };
+
 export const activeItems = (step: AskStep) => step.items.filter((item) => item.decision !== "removed");
 export const fingerprint = (text: string) => text.trim().toLocaleLowerCase().replace(/\s+/gu, " ");
-/** Suggestions from a linked Certified project's page carry this prefix in their source key. */
-export const PROJECT_PAGE_SOURCE = "project:";
-/** An entry suggested from a linked project's public description, not from the person's words. */
-export const fromProjectPage = (item: Pick<AskItem, "sourceKey">): boolean =>
-  item.sourceKey?.startsWith(PROJECT_PAGE_SOURCE) ?? false;
 /**
  * Entries that making cards again keeps: every decided entry, every entry added by hand and
  * every suggestion from a project page. None of them came from the words being read again.
@@ -293,13 +291,8 @@ export function keepEditor(step: AskStep, kind: AskKind): AskStep {
  * pencil without unchecking it: they leave nothing until kept, and Continue on the page keeps them.
  */
 export function reviewStep(step: AskStep): AskStep {
-  if (step.editor || Object.keys(step.answerEdits).length || step.composer.trim() || step.pendingLink.trim())
-    throw new Error("Keep or cancel unfinished changes before continuing.");
-  if (step.items.some((item) => item.decision === "pencil" && !fromProjectPage(item)))
-    throw new Error("Keep, change or remove every card in pencil.");
-  const hasSource = step.turns.length || step.attachments.length;
-  if (step.mode === "conversation" && hasSource && step.builtVersion !== step.inputVersion)
-    throw new Error("Your words changed. Make cards again before continuing.");
+  const blocker = reviewBlocker(step);
+  if (blocker) throw new Error(blocker);
   return AskStepSchema.parse({ ...step, reviewedVersion: step.inputVersion });
 }
 export { stepHasWords } from "../describe/blank.ts";

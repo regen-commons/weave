@@ -1,6 +1,6 @@
 import { beginSearchUsage } from "../usage.ts";
-import { useEffect, useRef, useState } from "react";
-import { fullDate } from "../home.ts";
+import { lazy, Suspense, useEffect, useRef, useState } from "react";
+import { fullDate } from "../dates.ts";
 import { Link, replaceRouteQuietly, routePath, routeSearch } from "../router.tsx";
 import { Card, CardGrid } from "../ui/Card.tsx";
 import { CardGridSkeleton } from "../ui/CardSkeleton.tsx";
@@ -9,7 +9,9 @@ import { FilterBar } from "../ui/FilterBar.tsx";
 import { keepFocusOnPage } from "../ui/focus.ts";
 import { ListEnd, ListEndHold, useAddedFocus } from "../ui/ListEnd.tsx";
 import { Icon } from "../ui/Icon.tsx";
-import { PartnerDiscovery } from "./PartnerDiscovery.tsx";
+const LazyPartnerDiscovery = lazy(() =>
+  import("./PartnerDiscovery.tsx").then((module) => ({ default: module.PartnerDiscovery })),
+);
 import { projectAddress, rememberProject } from "./public-project.ts";
 import { MatchingDate } from "./SharingReview.tsx";
 import { InitiativeShortlistButton, SHORTLIST_FULL, type ShortlistChange } from "../shortlist/ShortlistButton.tsx";
@@ -276,7 +278,9 @@ export function PublicProjects() {
             </div>
           </section>
         )}
-        <PartnerDiscovery mode="browse" search={search} onSearch={setSearch} />
+        <Suspense fallback={<CardGridSkeleton kind="initiative" count={6} />}>
+          <LazyPartnerDiscovery mode="browse" search={search} onSearch={setSearch} />
+        </Suspense>
       </div>
     );
   }
