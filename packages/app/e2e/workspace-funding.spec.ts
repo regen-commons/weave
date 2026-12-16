@@ -18,6 +18,50 @@ const techAndSun = {
 
 test.use({ serviceWorkers: "block" });
 
+test("a direct funding link paints the program facts before JavaScript and keeps them while the catalog loads", async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  const script = Promise.withResolvers<void>();
+  const catalog = Promise.withResolvers<void>();
+  await page.route(/\/assets\/index-[^/]+\.js$/u, async route => {
+    await script.promise;
+    await route.continue();
+  });
+  // The catalog request is made by a worker, so intercept it on the context.
+  await page.context().route(/\/assets\/funders-[^/]+\.json$/u, async route => {
+    await catalog.promise;
+    await route.continue();
+  });
+  const facts = page.locator(".rc-record-facts");
+  const award = page.locator(".rc-record-overview");
+  const position = () => facts.evaluate(element => Math.round(element.getBoundingClientRect().top));
+  try {
+    await page.goto("/funding/local-nlnet", { waitUntil: "commit" });
+    await expect(page.locator("#root[data-first-view]")).toBeAttached();
+    await expect(facts).toBeVisible();
+    await expect(award).toBeVisible();
+    await expect(page.getByRole("main")).toHaveCSS("animation-name", "none");
+    await page.evaluate(() => document.fonts.ready.then(() => undefined));
+    const top = await position();
+    const words = await facts.locator("p").allTextContents();
+    const terms = await award.locator("p").allTextContents();
+    expect(words[0]?.trim()).toBeTruthy();
+    expect(terms.length).toBeGreaterThan(1);
+    script.resolve();
+    await expect(page.locator("[data-loading=record]")).toBeAttached();
+    await expect(facts.locator("p")).toHaveText(words);
+    await expect(award.locator("p")).toHaveText(terms);
+    expect(await position()).toBe(top);
+    catalog.resolve();
+    await expect(page.locator("[data-loading=record]")).toHaveCount(0);
+    await expect(facts.locator("p")).toHaveText(words);
+    await expect(award.locator("p")).toHaveText(terms);
+    expect(await position()).toBe(top);
+  } finally {
+    script.resolve();
+    catalog.resolve();
+  }
+});
+
 async function fixtureAccount(page: Page, project: typeof greenGoods) {
   const repoDid = "did:plc:fundingworkspacefixture";
   const uri = `at://${repoDid}/org.hypercerts.collection/funding-qa`;

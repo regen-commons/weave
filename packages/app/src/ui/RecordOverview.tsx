@@ -1,3 +1,4 @@
+import { recordIntro } from "@weave/api/record-first-view";
 import type { ReactNode } from "react";
 
 /** Lead fact and supporting lines, with section artwork that never stands for a project's photo. */
@@ -25,14 +26,14 @@ export function RecordOverview({ kind, label, value, children }: {
 export function RecordDescription({ passages }: { passages: readonly string[] }) {
   const [first, ...rest] = passages.filter(text => text.trim());
   if (!first) return null;
-  const split = first.length > 220 ? first.lastIndexOf(" ", 220) : -1;
-  if (split < 1 && !rest.length) return <p className="rc-prose">{first}</p>;
+  const intro = recordIntro(first);
+  if (intro === first && !rest.length) return <p className="rc-prose">{first}</p>;
   return (
-    <div className="rc-record-description" data-truncated={split > 0 || undefined}>
-      <p className="rc-prose">{split > 0 ? first.slice(0, split) + "…" : first}</p>
+    <div className="rc-record-description" data-truncated={intro !== first || undefined}>
+      <p className="rc-prose">{intro}</p>
       <details>
         <summary><span>Read more</span><span>Show less</span></summary>
-        {split > 0 && <p className="rc-prose">{first}</p>}
+        {intro !== first && <p className="rc-prose">{first}</p>}
         {rest.map((text, index) => <p key={index} className="rc-prose">{text}</p>)}
       </details>
     </div>

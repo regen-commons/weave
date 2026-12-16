@@ -1,3 +1,5 @@
+import type { FundingLead } from "@weave/api/record-first-view";
+import { fullDate } from "../dates.ts";
 import { ACCESS } from "../../../../dist/domain.mjs";
 import type { IconName } from "../ui/icons.ts";
 import type { Bundle, Catalog, Entry, Fund, Program } from "./contracts.ts";
@@ -141,6 +143,31 @@ export function awardOverview(fund: Pick<Fund, "amount">, program: Program | nul
     label: maximum ? "Maximum award" : "Award",
     value: maximum ? label.replace(/^Up to /u, "") : label,
     note: award.note && note !== label ? note : "",
+  };
+}
+
+/** Public, time-independent facts for a link's first paint and the same record in the app.
+ * The current access sign, screening answers and matches never come from the built preview. */
+export function fundingOverview(fund: Fund, program: Program | null, conditions: Bundle["conditions"]): {
+  lead: FundingLead; awardNote: string;
+} {
+  const award = awardOverview(fund, program);
+  const partner = conditions?.find(c => c.fundId === fund.id && c.programId === program?.id &&
+    c.category === "partner" && c.kind === "prerequisite");
+  const types = program?.applicants.types.join(", ");
+  const first = program?.applicants.requirements[0];
+  const applicants = types ? types.charAt(0).toUpperCase() + types.slice(1) : first || "Applicant types unverified";
+  const requirement = partner?.requirement ?? first;
+  return {
+    lead: {
+      label: award.label,
+      value: award.value,
+      deadline: fund.deadlineDate ? `Deadline ${fullDate(fund.deadlineDate)}` : fund.access === "rolling" ? "" : "Deadline unverified",
+      place: program?.geography.scope || fund.regions.join(", ") || "Scope unverified",
+      applicants,
+      requirement: requirement && requirement !== applicants ? requirement : "",
+    },
+    awardNote: award.note,
   };
 }
 

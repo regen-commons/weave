@@ -1,4 +1,4 @@
-// A record's page sent from a link carries its first view as HTML: the record's heading and summary,
+// A record's page sent from a link carries its first view as HTML: the record's heading, summary and funding facts,
 // drawn by GET /api/record-page before the app's script has arrived, so the page has its words at once.
 // The server also writes the same words as JSON beside that view. The app reads them here before it
 // draws, and a record still loading shows them under the same heading, so the heading and summary stay
@@ -6,6 +6,7 @@
 import {
   FIRST_VIEW_SUMMARY_MAX,
   FIRST_VIEW_TITLE_MAX,
+  parseFundingLead,
   RECORD_FIRST_VIEW_ID,
   RECORD_FIRST_VIEW_PATH,
   type RecordFirstViewWords,
@@ -34,7 +35,9 @@ export function parseRecordFirstView(text: string | null | undefined): RecordFir
     summary = words(o.summary, FIRST_VIEW_SUMMARY_MAX);
   if (typeof o.path !== "string" || !RECORD_FIRST_VIEW_PATH.test(o.path) || !title || summary === undefined) return undefined;
   if (o.program !== null && (typeof o.program !== "string" || !o.program)) return undefined;
-  return { path: o.path, program: o.program, title, summary: summary.trim() };
+  const funding = o.path.startsWith("/funding/") ? parseFundingLead(o.funding) : undefined;
+  if (o.funding !== undefined && !funding) return undefined;
+  return { path: o.path, program: o.program, title, summary: summary.trim(), ...(funding && { funding }) };
 }
 
 /** The element the app's root may hold the JSON in. */

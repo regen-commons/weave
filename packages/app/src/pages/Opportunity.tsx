@@ -4,7 +4,8 @@ import { partnerAccessOf } from "../social/fixture.ts";
 import { useEffect, useMemo, useState } from "react";
 import { ACCESS, effectiveAccess } from "../../../../dist/domain.mjs";
 import { fundingSourceUrl } from "../funding/source.ts";
-import { awardOverview, entryFund } from "../funding/entry-fund.ts";
+import type { FundingLead } from "@weave/api/record-first-view";
+import { entryFund, fundingOverview } from "../funding/entry-fund.ts";
 import { readBrowsing, readFundingWorkspace } from "../funding/query.ts";
 import { useComparison } from "../initiative/use-comparison.ts";
 import { RecordComparison } from "../ui/RecordComparison.tsx";
@@ -27,6 +28,23 @@ import { DescribeDoor } from "../ui/DescribePrompt.tsx";
 import { recordFirstView } from "../record-first-view.ts";
 import { FundShortlistButton, SHORTLIST_FULL, SHORTLIST_NOT_KEPT } from "../shortlist/ShortlistButton.tsx";
 import { useFundShortlist } from "../shortlist/use-shortlist.ts";
+
+/** Keep the server's facts on screen while the catalog worker loads the full entry. */
+function FundingIntro({ lead, description }: { lead: FundingLead; description: string }) {
+  return (
+    <>
+      <RecordOverview kind="funding" label={lead.label} value={lead.value}>
+        {lead.deadline && <p className="rc-meta">{lead.deadline}</p>}
+      </RecordOverview>
+      <RecordDescription passages={[description]} />
+      <div className="rc-record-facts">
+        <p><Icon name="place" size="sm" />{lead.place}</p>
+        <p><Icon name="people" size="sm" />{lead.applicants}</p>
+        {lead.requirement && <p data-tone="warning"><Icon name="alert" size="sm" />{lead.requirement}</p>}
+      </div>
+    </>
+  );
+}
 
 /**
  * One funding opportunity, opened over the page the person was on. `search` is the query it was
@@ -81,7 +99,8 @@ export function Opportunity({
       <DetailSheet title={title} state={sheet} presentation={presentation}>
         {catalog.loading ? (
           <>
-            {firstView && <RecordLead summary={firstView.summary} />}
+            {firstView && <RecordLead summary={firstView.funding ? "" : firstView.summary} />}
+            {firstView?.funding && <FundingIntro lead={firstView.funding} description={firstView.summary} />}
             <RecordSkeleton label="Opening the catalog copy" />
           </>
         ) : (
@@ -111,14 +130,8 @@ export function Opportunity({
   const researchDate = catalog.researchDate;
   const asks = import.meta.env.DEV && example && team ? teamFixture(team) : null;
   const funding = comparison.card?.funding;
-  const award = awardOverview(fund, program);
-  const place = program?.geography.scope || fund.regions.join(", ") || "Scope unverified";
+  const { lead, awardNote } = fundingOverview(fund, program, conditions);
   const applicants = program?.applicants;
-  const partner = conditions.find(condition => condition.category === "partner" && condition.kind === "prerequisite");
-  const types = applicants?.types.join(", ");
-  const firstRequirement = applicants?.requirements[0];
-  const applicantLine = types ? types.charAt(0).toUpperCase() + types.slice(1) : firstRequirement || "Applicant types unverified";
-  const requirement = partner?.requirement ?? firstRequirement;
   const fundingActions = (
     <ShareMenu
       share={fundShare({ id: entry.fund.id, name: entry.fund.displayName }, program ? { id: program.id, name: program.name } : null)}
@@ -158,19 +171,7 @@ export function Opportunity({
         {title !== fund.displayName && <span>{fund.displayName} </span>}
         <span data-open={access === "open" || access === "rolling" || undefined}>{ACCESS[access]?.label ?? "Route unverified"}</span>
       </p>
-      <RecordOverview kind="funding" label={award.label} value={award.value}>
-        {(fund.deadlineDate || access !== "rolling") && (
-          <p className="rc-meta">{fund.deadlineDate ? `Deadline ${fullDate(fund.deadlineDate)}` : "Deadline unverified"}</p>
-        )}
-      </RecordOverview>
-      <RecordDescription passages={[fund.description]} />
-      <div className="rc-record-facts">
-        <p><Icon name="place" size="sm" />{place}</p>
-        <p><Icon name="people" size="sm" />{applicantLine}</p>
-        {requirement && requirement !== applicantLine && (
-          <p data-tone="warning"><Icon name="alert" size="sm" />{requirement}</p>
-        )}
-      </div>
+      <FundingIntro lead={lead} description={fund.description} />
       {comparison.empty && <div className="rc-action-bar"><DescribeDoor variant="secondary" /></div>}
       <RecordComparison comparison={comparison}>
         {catalog.ranking ? (
@@ -219,7 +220,7 @@ export function Opportunity({
             )}
             <div><dt>Application route</dt><dd>{program?.application.note || fund.timing || "Route unverified"}</dd></div>
             {fund.deadlineDate && <div><dt>Closing time</dt><dd>{deadlineSentence(fund.deadlineDate, fund.deadlineInstant)}</dd></div>}
-            {award.note && <div><dt>Award terms</dt><dd>{award.note}</dd></div>}
+            {awardNote && <div><dt>Award terms</dt><dd>{awardNote}</dd></div>}
           </dl>
           <p className="rc-meta">Check eligibility with the funder before you apply.</p>
           {conditions.map((condition) => {
