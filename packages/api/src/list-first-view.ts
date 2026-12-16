@@ -4,7 +4,9 @@
 // @weave/app); GET /initiatives draws the first page of cards in its place, with the same markup the
 // app's own cards have (src/partners/PublicProjects.tsx), and carries the same page as JSON in the head.
 // The app reads that JSON before its first draw (src/partners/public-projects.ts), so its first draw has
-// the same cards, it sends no request for them, and replacing this view moves nothing.
+// the same cards, it sends no request for them, and replacing this view moves nothing. The filter bar
+// above the cards is drawn ready too, with the count and the date the app's first draw shows, so the
+// bar does not change from its loading look under cards already there (14 December 2026).
 import { escapeHtml, scriptJson } from "./page-preview.ts";
 import { projectSlug, type PublicProjectCard, type PublicProjectPage } from "./public-projects-contract.ts";
 
@@ -30,9 +32,38 @@ export interface ListFirstPage {
 
 /** The skeleton grid the build draws where the cards go: one list, hidden from assistive technology. */
 const SKELETON_GRID = /<ul class="rc-card-grid" aria-hidden="true">[\s\S]*?<\/ul>/gu;
+/**
+ * The bar's count line as the build draws it while the list loads: the words for assistive technology,
+ * then the shapes of the words to come, to the line's end (FilterBar in the app).
+ */
+const WAITING_COUNT = /<p class="rc-meta"><span role="status" aria-atomic="true" class="rc-visually-hidden">Loading initiatives<\/span>[\s\S]*?<\/p>/gu;
+/** The list and its bar as the build draws them while the list loads, both busy, and as they are once it has. */
+const BUSY_LIST = '<div class="rc-stack" aria-busy="true"><section class="rc-filter-bar" aria-label="Filter initiatives" aria-busy="true">';
+const READY_LIST = '<div class="rc-stack"><section class="rc-filter-bar" aria-label="Filter initiatives">';
 /** The view the build drew for the list, which is the only one cards go into. */
 const LIST_ROOT = `<div id="root" data-first-view="${LIST_FIRST_VIEW_PATH}"`;
 const HEAD = "<head>";
+
+const count = (total: number) => new Intl.NumberFormat("en-GB").format(total);
+
+/**
+ * The sentence after the list's count that says how current it is. The app's bar says it, and so does
+ * this page's first view, from the same page.
+ */
+export function indexLine(index: PublicProjectPage["index"], formatDate: (iso: string) => string): string {
+  if (index.status === "stale" && index.checkedAt)
+    return `Last checked on ${formatDate(index.checkedAt)}. The list may be out of date.`;
+  if (index.status === "bounded" && index.checkedAt) return `Checked on ${formatDate(index.checkedAt)}.`;
+  return "The latest check did not finish, so some projects may be missing.";
+}
+
+/** How many projects the list holds, or how many match a search or its filters, as one whole sentence. */
+export function countLine(total: number, searching: boolean, filters = 0): string {
+  const filter = filters > 1 ? "filters" : "filter";
+  const what = searching && filters ? `your search and ${filter}` : searching ? "your search" : `your ${filter}`;
+  if (searching || filters) return total === 1 ? `1 project matches ${what}.` : `${count(total)} projects match ${what}.`;
+  return total === 1 ? "1 project shared on Certified." : `${count(total)} projects shared on Certified.`;
+}
 
 const UTC_DAY = new Intl.DateTimeFormat("en-GB", { dateStyle: "long", timeZone: "UTC" });
 /** A day as the app's cards write it: the date's UTC day, in words. */
@@ -74,6 +105,27 @@ export function listCardHtml(card: PublicProjectCard): string {
   );
 }
 
+/**
+ * The bar's count line once the list's first page is here, as the app draws it: how many projects, when
+ * the list was checked, and the empty place for the shortlist's count, which the app fills from the device.
+ */
+export function countLineHtml(page: PublicProjectPage): string {
+  return `<p class="rc-meta"><span role="status" aria-atomic="true">${escapeHtml(countLine(page.index.total, false))}</span>` +
+    ` <span data-part="note">${escapeHtml(indexLine(page.index, day))}</span>` +
+    ` <span data-part="after" role="status"></span></p>`;
+}
+
+/**
+ * The build's bar made ready for the page: no longer busy, and its count line saying what the app's first
+ * draw will say. Where the bar is not exactly the one the build draws, it is left as it came: still
+ * waiting, which the app's first draw then settles.
+ */
+function readyBar(html: string, page: PublicProjectPage): string {
+  const waiting = html.match(WAITING_COUNT) ?? [];
+  if (waiting.length !== 1 || html.split(BUSY_LIST).length !== 2) return html;
+  return html.replace(BUSY_LIST, () => READY_LIST).replace(WAITING_COUNT, () => countLineHtml(page));
+}
+
 /** Whether a page is one the list shows as cards: switched on and holding projects. */
 export const drawsCards = (page: PublicProjectPage): boolean =>
   page.index.status !== "off" && page.projects.length > 0;
@@ -97,13 +149,15 @@ function skeletonGrid(html: string): string | null {
  * script, so every script finds it and the app's first draw has the cards, and, where the page is the
  * build's view of the list, the cards in place of its skeleton grid. A page whose root holds anything
  * else, such as the app's empty root, gets the JSON alone: nothing is drawn into it. A page with more or
- * fewer than one head, or a list the app would not show as cards, goes as it came. Nothing else on the
- * page changes: its head, the build's view around the cards and the list's end are kept.
+ * fewer than one head, or a list the app would not show as cards, goes as it came. With the cards, the
+ * filter bar above them is drawn ready, with the page's count and date (`readyBar`). Nothing else on the
+ * page changes: its head, the rest of the build's view and the list's end are kept.
  */
 export function withListFirstPage(html: string, page: PublicProjectPage): string {
   if (!drawsCards(page) || html.split(HEAD).length !== 2) return html;
   const data: ListFirstPage = { path: LIST_FIRST_PAGE_REQUEST, page };
   const withData = html.replace(HEAD, () => `${HEAD}\n    <script type="application/json" id="${LIST_FIRST_PAGE_ID}">${scriptJson(data)}</script>`);
   const grid = skeletonGrid(withData);
-  return grid ? withData.replace(grid, () => `<ul class="rc-card-grid">${page.projects.map(listCardHtml).join("")}</ul>`) : withData;
+  if (!grid) return withData;
+  return readyBar(withData.replace(grid, () => `<ul class="rc-card-grid">${page.projects.map(listCardHtml).join("")}</ul>`), page);
 }

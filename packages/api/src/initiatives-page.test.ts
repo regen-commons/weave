@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { createInitiativesPageHandler, LIST_LOOKUP_TIMEOUT_MS } from "./initiatives-page-http.ts";
-import { asksFirstPage, LIST_FIRST_PAGE_ID, LIST_FIRST_PAGE_REQUEST, listCardHtml, withListFirstPage } from "./list-first-view.ts";
+import { asksFirstPage, countLine, indexLine, LIST_FIRST_PAGE_ID, LIST_FIRST_PAGE_REQUEST, listCardHtml, withListFirstPage } from "./list-first-view.ts";
 import { parsePublicProjectPage, type PublicProjectCard, type PublicProjectPage } from "./public-projects-contract.ts";
 
 const uri = (n: number) => `at://did:plc:${"a".repeat(23)}${String.fromCharCode(97 + n)}/org.hypercerts.collection/3n2t7jfkyl72${String.fromCharCode(97 + n)}`;
@@ -14,14 +14,23 @@ const card = (n: number, over: Partial<PublicProjectCard> = {}): PublicProjectCa
 const page = (cards: PublicProjectCard[], over: Partial<PublicProjectPage["index"]> = {}): PublicProjectPage =>
   parsePublicProjectPage({ index: { status: "bounded", checkedAt: "2026-11-15T04:01:00.000Z", total: 994, ...over }, projects: cards, next: null });
 
+/** The filter bar as the app's FilterBar draws it while the list loads: its buttons waiting and its count line in shapes. */
+const WAITING_BAR = [
+  '<div class="rc-stack" aria-busy="true"><section class="rc-filter-bar" aria-label="Filter initiatives" aria-busy="true">',
+  '<div class="rc-filter-controls"><button class="rc-button" data-variant="secondary" data-filter="all" data-active="false" type="button" aria-disabled="true">Filters</button></div>',
+  '<p class="rc-meta"><span role="status" aria-atomic="true" class="rc-visually-hidden">Loading initiatives</span><span aria-hidden="true">',
+  '<span class="rc-skeleton" data-shape="hold">0 of 0 initiatives</span></span> <span data-part="note" aria-hidden="true">',
+  '<span class="rc-skeleton" data-shape="hold">Checked on 00 November 0000.</span></span></p></section>',
+].join("");
 /** The build's page for the list, as dev/prerender.ts draws it: a view with a skeleton where the cards go. */
 const BUILT = [
   "<!doctype html>", '<html lang="en">', "  <head>", '    <meta charset="utf-8">', "    <title>Initiatives | Weave</title>",
   '    <link rel="canonical" href="https://weave.regencommons.com/initiatives">',
   '    <script src="/assets/first-page-abc12345.js" async fetchpriority="high"></script>', "  </head>", "  <body>",
   '    <div id="root" data-first-view="/initiatives" inert><main><h1 class="rc-heading">Initiatives</h1>',
+  WAITING_BAR,
   '<ul class="rc-card-grid" aria-hidden="true"><li><article class="rc-card rc-skeleton"></article></li><li><article class="rc-card rc-skeleton"></article></li></ul>',
-  '<div class="rc-list-end"></div></main></div>', "  </body>", "</html>",
+  '<div class="rc-list-end"></div></div></main></div>', "  </body>", "</html>",
 ].join("\n");
 
 /** The JSON the page carries, read as the app reads it. */
@@ -40,6 +49,27 @@ test("the list's page gets its first cards in place of the skeleton, and the sam
   for (const kept of ['<link rel="canonical" href="https://weave.regencommons.com/initiatives">', '<div id="root" data-first-view="/initiatives" inert>',
     '<h1 class="rc-heading">Initiatives</h1>', '<div class="rc-list-end"></div>', "<title>Initiatives | Weave</title>"])
     assert.ok(html.includes(kept), `keeps ${kept}`);
+});
+
+test("the filter bar over the cards is drawn ready, with the count and date the app's first draw shows", () => {
+  const first = page([card(1), card(2)]);
+  const html = withListFirstPage(BUILT, first);
+  assert.ok(html.includes('<div class="rc-stack"><section class="rc-filter-bar" aria-label="Filter initiatives">'), "neither busy");
+  assert.doesNotMatch(html, /aria-busy/u);
+  assert.ok(html.includes('<p class="rc-meta"><span role="status" aria-atomic="true">994 projects shared on Certified.</span>' +
+    ' <span data-part="note">Checked on 15 November 2026.</span> <span data-part="after" role="status"></span></p>'));
+  assert.ok(html.includes('aria-disabled="true">Filters</button>'), "the buttons are left as the build drew them");
+  // The app's words, from the same functions: a list whose last check stopped early says so, and the count reads as a number.
+  assert.equal(countLine(1108, false), "1,108 projects shared on Certified.");
+  const partial = withListFirstPage(BUILT, page([card(1)], { status: "partial", total: 1 }));
+  assert.ok(partial.includes(`<span role="status" aria-atomic="true">1 project shared on Certified.</span> <span data-part="note">${
+    indexLine({ status: "partial", checkedAt: null, total: 1 }, String)}</span>`));
+  // A bar that is not the one the build draws is left waiting; the cards still go in.
+  for (const changed of [BUILT.replace("Loading initiatives", "Loading"), BUILT.replace('<div class="rc-stack" aria-busy="true">', '<div class="rc-stack">')]) {
+    const served = withListFirstPage(changed, first);
+    assert.match(served, /rc-skeleton" data-shape="hold">0 of 0 initiatives/u);
+    assert.equal(served.match(/data-kind="initiative"/gu)?.length, 2);
+  }
 });
 
 test("a card is the app's card: its link, who and where, its words and its two days", () => {

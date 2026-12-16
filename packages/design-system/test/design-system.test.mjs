@@ -345,7 +345,8 @@ test("hover styles are asked for only where the device hovers, and a press has i
   assert.match(base, /-webkit-tap-highlight-color: transparent;\s*touch-action: manipulation;/, "base.css clears the tap flash and the double-tap delay once");
   const atoms = stripComments(read("packages/design-system/css/atoms.css"));
   for (const variant of ["primary", "secondary", "quiet", "danger"])
-    assert.ok(atoms.includes(`.rc-button[data-variant="${variant}"]:active:not(:disabled, [aria-busy="true"])`), `a pressed ${variant} button has a state`);
+    assert.ok(atoms.includes(`.rc-button[data-variant="${variant}"]:active:not(:disabled, [aria-busy="true"], [aria-disabled="true"])`),
+      `a pressed ${variant} button has a state, and one that cannot be pressed yet keeps its own look`);
   assert.match(stripComments(read("packages/design-system/css/organisms.css")), /\.rc-bottom-nav > a:active \{/, "a pressed tab has a state");
 });
 

@@ -343,8 +343,8 @@
 /* The threads pass under whatever is on the page. A card and a field cover them with their own
    fill; an outlined button sitting on the page takes the page's fill there, so they pass under it
    too and never through its words. One inside a card, a notice or a dialog sits on that fill and
-   keeps its own clear one. */
-:is(.rc-page-body:has(> .rc-mycelium), .rc-main:has(.rc-mycelium)) .rc-button[data-variant="secondary"]:not(:hover, :disabled, .rc-card *, .rc-notice *, .rc-dialog *) { background: var(--surface); }
+   keeps its own clear one. One that cannot be pressed yet takes no hover look, so it keeps the fill. */
+:is(.rc-page-body:has(> .rc-mycelium), .rc-main:has(.rc-mycelium)) .rc-button[data-variant="secondary"]:is(:not(:hover), [aria-disabled="true"]):not(:disabled, .rc-card *, .rc-notice *, .rc-dialog *) { background: var(--surface); }
 /* Under a finger the hover state stays on after a tap. There the button keeps the page's fill
    until it is pressed again, so the threads never show through it (DL-087). */
 @media (hover: none) {

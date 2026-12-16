@@ -229,21 +229,9 @@ export function rememberIndex(storage: Pick<Storage, "setItem" | "removeItem"> |
 
 const count = (total: number) => new Intl.NumberFormat("en-GB").format(total);
 
-/** The sentence after the count that says how current the list is. */
-export function indexLine(index: PublicProjectPage["index"], formatDate: (iso: string) => string): string {
-  if (index.status === "stale" && index.checkedAt)
-    return `Last checked on ${formatDate(index.checkedAt)}. The list may be out of date.`;
-  if (index.status === "bounded" && index.checkedAt) return `Checked on ${formatDate(index.checkedAt)}.`;
-  return "The latest check did not finish, so some projects may be missing.";
-}
-
-/** How many projects the list holds, or how many match a search or its filters, as one whole sentence. */
-export function countLine(total: number, searching: boolean, filters = 0): string {
-  const filter = filters > 1 ? "filters" : "filter";
-  const what = searching && filters ? `your search and ${filter}` : searching ? "your search" : `your ${filter}`;
-  if (searching || filters) return total === 1 ? `1 project matches ${what}.` : `${count(total)} projects match ${what}.`;
-  return total === 1 ? "1 project shared on Certified." : `${count(total)} projects shared on Certified.`;
-}
+// The count and the sentence after it are the server's words too: GET /initiatives draws them into the
+// page with its first cards, so the page's first view and the app's first draw say the same thing.
+export { countLine, indexLine } from "@weave/api/list-first-view";
 
 /** What an empty list says, and what its one button takes away. */
 export function emptyList(searching: boolean, filters: number): { title: string; body: string; action: string } {
@@ -295,15 +283,15 @@ export const organizationTypeLabel = keyLabel;
 /**
  * One filter with a short list to pick one from, whose first option means no filter (DL-081). It offers
  * only the values the list names, and a value chosen through an address stays on offer so it can be taken
- * off. A list that names none, as one from before the filter, has no such filter. Before the first page
- * answers (`"waiting"`) the filter is drawn waiting, so the bar does not grow when the list arrives
- * (DL-108).
+ * off. Before the first page answers (`"waiting"`) the filter is drawn waiting, and it stays drawn once the
+ * list arrives, even where the list names no value for it: then it offers its "any" choice alone. A
+ * button that came and went with the data would change the bar's row after the first paint, and on a
+ * phone it would turn the sheet's button from Filters into Sort (DL-108).
  */
 function pickOne(facet: { key: string; label: string; any: string }, offered: readonly string[] | undefined | "waiting",
   chosen: string | null): Facet[] {
   const values = offered === "waiting" ? [] : [...offered ?? []];
   if (chosen && !values.includes(chosen)) values.push(chosen);
-  if (!values.length && offered !== "waiting") return [];
   return [{
     key: facet.key,
     label: facet.label,

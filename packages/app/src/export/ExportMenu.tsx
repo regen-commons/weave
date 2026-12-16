@@ -66,9 +66,11 @@ export function ExportMenu({
   }
 
   if (!shown) return null;
+  // Waiting, the button is in its own look, as the filter bar's waiting buttons are, so the row does not
+  // change when the records arrive. It says it cannot be pressed yet, and has no menu to open.
   if (waiting)
     return (
-      <button className="rc-button" data-variant="secondary" data-size={size} data-menu type="button" disabled>
+      <button className="rc-button" data-variant="secondary" data-size={size} data-menu type="button" aria-disabled="true">
         <Icon name="download" size="sm" />
         Export
       </button>
