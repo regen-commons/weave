@@ -7,7 +7,8 @@ import { Icon } from "./Icon.tsx";
 /**
  * Ask card molecule: one need or offer in the person's words, with its kinds of support as
  * chips. A dashed chip, or a whole dashed card, is a suggestion until the page's Continue
- * keeps it, so the card has no Keep of its own. A kind is taken off here and put on in Change
+ * keeps it, so the card has no Keep of its own. A removed card is a row with Undo, which the page
+ * shows only while the removal is fresh: on the step it was made on, before the next Add To List. A kind is taken off here and put on in Change
  * Details, which opens over the page, so nothing on the card opens and pushes the list (DL-113).
  */
 export function AskCard({
@@ -23,7 +24,7 @@ export function AskCard({
   item: AskItem;
   kind: AskKind;
   disabled: boolean;
-  /** The line under the list that says what dashed means, when the list has one. */
+  /** The line, said only to assistive technology, that says what a dashed kind means. */
   noteId?: string;
   onKind(kind: CapitalForm): void;
   onMore(): void;

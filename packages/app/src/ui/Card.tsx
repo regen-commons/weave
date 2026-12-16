@@ -5,14 +5,16 @@ import { bounceAtEdges } from "@regen-commons/design-system/carousel";
  * Listing card molecule; content comes from pages, actions sit at the bottom. `kind` keeps a record's
  * own colour wherever the card appears, such as funding gold (DL-050).
  */
-export function Card({ kind, rows, children }: {
+export function Card({ kind, rows, titleLines, children }: {
   kind?: "funding" | "initiative";
   /** `fixed`: every part keeps a set number of lines, so each card of its kind is the same height (DL-108). */
   rows?: "fixed";
+  /** `3`: a card whose names run long, such as a partner's, keeps three title lines instead of two. */
+  titleLines?: 3;
   children: ReactNode;
 }) {
   return (
-    <article className="rc-card" data-layout="listing" data-kind={kind} data-rows={rows}>
+    <article className="rc-card" data-layout="listing" data-kind={kind} data-rows={rows} data-title-lines={titleLines}>
       {children}
     </article>
   );

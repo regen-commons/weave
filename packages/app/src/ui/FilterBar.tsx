@@ -54,9 +54,26 @@ function FilterMenu({ facet, name, onChange }: { facet: Facet; name: string; onC
   const trigger = useRef<HTMLButtonElement>(null);
   const panel = useRef<HTMLDivElement>(null);
   useEffect(() => {
-    if (trigger.current && panel.current) return connectPopover(trigger.current, panel.current);
-  }, []);
+    if (!facet.waiting && trigger.current && panel.current) return connectPopover(trigger.current, panel.current);
+  }, [facet.waiting]);
   const count = narrowing(facet);
+  if (facet.waiting) {
+    return (
+      <button
+        className="rc-button"
+        data-variant="secondary"
+        data-filter="one"
+        data-facet={facet.key}
+        data-active={count > 0}
+        data-menu
+        type="button"
+        aria-disabled="true"
+      >
+        {facet.label}
+        {count > 0 ? ` (${count})` : ""}
+      </button>
+    );
+  }
   return (
     <>
       <button
@@ -554,7 +571,7 @@ export function FilterBar({
             </fieldset>
           )}
           {facets.map((facet) => (
-            <fieldset key={facet.key}>
+            <fieldset key={facet.key} disabled={facet.waiting}>
               <legend>{facet.label}</legend>
               <div className="rc-chip-group">
                 <Options facet={facet} name={`${id}-${facet.key}-sheet`} chips onChange={onFacet} />

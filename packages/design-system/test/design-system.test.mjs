@@ -674,6 +674,14 @@ test("the count line and the list end keep set room, and no section is a band (D
   for (const file of CSS_FILES) assert.doesNotMatch(read(file), /data-band/, file);
 });
 
+test("a three-line-title card keeps three title lines and reserves them side by side; other listing cards keep two", () => {
+  const molecules = stripComments(read("packages/design-system/css/molecules.css"));
+  assert.ok(molecules.includes('.rc-card[data-layout="listing"][data-title-lines="3"] .rc-card-title { -webkit-line-clamp: 3; line-clamp: 3; }'));
+  assert.match(molecules, /@container \(min-width: 37\.5rem\) \{\s*\.rc-card\[data-layout="listing"\] \.rc-card-title \{ min-block-size: 2lh; \}\s*\.rc-card\[data-layout="listing"\]\[data-title-lines="3"\] \.rc-card-title \{ min-block-size: 3lh; \}\s*\}/);
+  // The shared clamp is unchanged: only the variant takes a third line.
+  assert.match(molecules, /\.rc-card\[data-layout="listing"\] \.rc-card-title \{[^}]*line-clamp: 2;/);
+});
+
 test("on a phone a fixed-row card keeps two summary lines, kept and cut alike (DL-109)", () => {
   const molecules = stripComments(read("packages/design-system/css/molecules.css"));
   assert.match(molecules, /@container \(width < 37\.5rem\) \{\s*\.rc-card\[data-rows="fixed"\] > \.rc-card-summary \{ min-block-size: 2lh; -webkit-line-clamp: 2; line-clamp: 2; \}\s*\}/);

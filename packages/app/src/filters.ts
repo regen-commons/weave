@@ -15,6 +15,8 @@ export interface Facet {
   readonly options: readonly FacetOption[];
   /** The values that narrow the list. A "one" facet holds at most one, and none is its first option. */
   readonly chosen: readonly string[];
+  /** The values this filter depends on are still arriving, so its button waits in its settled look. */
+  readonly waiting?: boolean;
   /** A second, single choice that narrows this one, such as where to look for a kind of support. */
   readonly scope?: Facet;
 }

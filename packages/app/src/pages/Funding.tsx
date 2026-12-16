@@ -173,13 +173,21 @@ export function Funding({ fixture, search }: { fixture?: FixtureContext; search:
   useEffect(() => setLimit(BATCH), [filters]);
   const added = useAddedFocus(Math.min(limit, selected.length));
   // With an initiative compared, the list's own order is its fit, which the ranking gives.
-  const expectsFit = catalog.subjectKnown && catalog.personalized && !browsing;
+  // For a team workspace address, fit is expected while the workspace loads and never read from the device draft.
+  const expectsFit = !browsing && (
+    workspaceId !== null
+      ? workspace.state === "loading" || (workspace.state === "ready" && catalog.personalized)
+      : catalog.subjectKnown && catalog.personalized
+  );
   const awaitingFit = workspace.state === "loading" ||
     (expectsFit && !catalog.results && !catalog.error && fundingOrder(filters.sort, true) === "fit");
   // The fit's own filter and order are in the bar from the moment fit is expected, not from when the
-  // ranking lands, so the bar's row does not grow under a person already reading it. They wait with
-  // the list, and go only if the ranking fails, when the list says so above the cards.
+  // ranking lands, so the bar's row does not grow under a person already reading it. The Fit filter
+  // waits in its settled look until ranking finishes, and goes only if ranking fails.
   const fitShown = personalized || (expectsFit && !catalog.error);
+  const facets = fundingFacets(vocabulary, visibleFilters, fitShown).map(
+    (facet) => (facet.key === "group" && !personalized ? { ...facet, waiting: true } : facet),
+  );
   const searchText = visibleFilters.search.trim();
   type MeasuredSearch = { text: string; report: ReturnType<typeof beginSearchUsage> };
   const [measuredSearch, setMeasuredSearch] = useState<MeasuredSearch | null>(null);
@@ -324,7 +332,7 @@ export function Funding({ fixture, search }: { fixture?: FixtureContext; search:
             things={THINGS}
             search={visibleFilters.search}
             onSearch={(search) => setFilters((current) => ({ ...current, search }))}
-            facets={fundingFacets(vocabulary, { ...visibleFilters, group: fitShown ? filters.group : "" }, fitShown)}
+            facets={facets}
             onFacet={(key, chosen) => setFilters((current) => applyFundingFacet(current, key, chosen))}
             sort={{ value: fundingOrder(filters.sort, fitShown), options: fundingSorts(fitShown), defaultValue: fundingOrder("", fitShown) }}
             onSort={(sort) => setFilters((current) => ({ ...current, sort }))}

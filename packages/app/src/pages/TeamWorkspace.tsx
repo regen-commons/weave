@@ -28,6 +28,7 @@ import { loadedDraft } from "../account/document.ts";
 import { LiveExposure } from "../social/LiveExposure.tsx";
 import { rememberWorkspace } from "../initiative/workspace-resume.ts";
 import { DraftSkeleton } from "../ui/CardSkeleton.tsx";
+import { usePageName } from "../ui/Page.tsx";
 
 const subscribeOnline = (notify: () => void) => {
   window.addEventListener("online", notify);
@@ -51,18 +52,26 @@ export function TeamWorkspace({ workspaceId }: { workspaceId: string }) {
   );
 }
 
-/** What each person can do here, in one line, so a viewer knows why nothing can be changed. */
+/**
+ * What each person can do here, in one line, so a viewer knows why nothing can be changed. It also
+ * says this is the team's workspace, which a phone shows nowhere else above the fold: it has the
+ * app bar's back link and no breadcrumb.
+ */
 const ROLE_LINE: Record<TeamWorkspaceState["accessRole"], string> = {
-  viewer: "You can view this workspace. A workspace admin can give you editing access.",
-  editor: "You can change the team's needs and offers.",
-  admin: "You can change the team's needs and offers and manage teammates.",
+  viewer: "You can view this team workspace. A workspace admin can give you editing access.",
+  editor: "You can change the needs and offers in this team workspace.",
+  admin: "You can change the needs and offers in this team workspace, and manage teammates.",
 };
 
-/** Once the workspace opens the page names its initiative, echoing the name that led here. */
+/**
+ * Once the workspace opens the page names its initiative, echoing the name that led here, and the
+ * breadcrumb and the tab title name it too (DL-080: no eyebrow repeats the trail). Until then all
+ * three read Team Workspace.
+ */
 function WorkspaceHeading({ name, role }: { name?: string; role?: TeamWorkspaceState["accessRole"] }) {
+  usePageName(name);
   return (
     <div className="rc-stack">
-      {name && <p className="rc-eyebrow">Team workspace</p>}
       <Heading level={1} size="page">{name ?? "Team Workspace"}</Heading>
       {role && <p>{ROLE_LINE[role]}</p>}
     </div>

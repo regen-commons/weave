@@ -9,7 +9,7 @@ function Hold({ children }: { children: ReactNode }) {
   );
 }
 
-type SkeletonKind = "funding" | "initiative" | "project" | "partner" | "own";
+type SkeletonKind = "funding" | "initiative" | "project" | "partner" | "certified-partner" | "own";
 
 /**
  * One card's shape, built from the parts the loaded card has, in their own classes and with the
@@ -101,6 +101,34 @@ function SkeletonCard({ kind, matched }: { kind: SkeletonKind; matched?: boolean
         </p>
         <p className="rc-time">
           <Hold>Shared 00 November 0000</Hold>
+        </p>
+      </div>
+    );
+  // A suggested Certified project in Partners For You (partners/CertifiedSuggestions.tsx): its fit, a
+  // name in the three title lines its card keeps, one reason and the line that opens why it fits. Side
+  // by side both keep the title's three lines. The other partner lists keep the plain shape below.
+  if (kind === "certified-partner")
+    return (
+      <div className="rc-card" data-layout="listing" data-title-lines="3">
+        <span className="rc-tooltip-wrap">
+          <span className="rc-tooltip-trigger">
+            <span className="rc-fit">
+              <Hold>Good fit</Hold>
+            </span>
+          </span>
+        </span>
+        <p className="rc-card-title">
+          <Hold>Name of a partner project</Hold>
+        </p>
+        <ul className="rc-reasons">
+          <li className="rc-reason">
+            <span>
+              <Hold>They offer what you need: one of your needs</Hold>
+            </span>
+          </li>
+        </ul>
+        <p>
+          <Hold>Why this fits</Hold>
         </p>
       </div>
     );
