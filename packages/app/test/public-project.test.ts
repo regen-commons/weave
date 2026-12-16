@@ -2,9 +2,10 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import type { PublicProjectCard, PublicProjectPage } from "@weave/api/public-projects-contract";
 import {
-  contactLine, missingLine, projectAddress, projectFit, projectPassages, projectSlug, projectUriOf, publicProjectPath, rememberedProject, rememberProject,
+  contactLine, missingLine, projectAddress, projectPassages, projectSlug, projectUriOf, publicProjectPath, rememberedProject, rememberProject,
   requestPublicProject,
 } from "../src/partners/public-project.ts";
+import { projectFit } from "../src/partners/public-project-fit.ts";
 import { matchRoute } from "../src/routes.ts";
 
 // The shape every project the index listed on 22 November 2026 has: a PLC account and a timestamp record key.
