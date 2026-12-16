@@ -26,13 +26,41 @@ export const suggestionSource = (item: AskItem): string =>
 /** The element id of one part of an entry card, so focus can return to it after a change. */
 export const entryId = (id: string, part: string): string => `ask-${id}-${part}`;
 
-/** The one line under a list that says what dashed means. Empty when nothing in the list is dashed. */
-export function pencilHint(step: AskStep): string {
-  const pencil = step.items.filter((item) => item.decision === "pencil");
-  if (pencil.some(suggestedEntry)) return "Dashed cards and kinds are suggestions. Remove any that are wrong.";
-  if (pencil.some((item) => item.value.capitalForms.length > 0))
-    return "Dashed kinds are suggestions. Remove any that are wrong.";
-  return "";
+/**
+ * What a dashed kind of support means, said only to assistive technology by each suggested kind's
+ * Remove (14 December 2026: the owner asked for the visible line to go). Each suggested card
+ * already says "Suggested from your words" at its foot. Empty when no kind on the list is dashed.
+ */
+export function suggestionNote(step: AskStep): string {
+  return step.items.some((item) => item.decision === "pencil" && item.value.capitalForms.length > 0)
+    ? "This kind of support is a suggestion. Continue keeps it unless you remove it."
+    : "";
+}
+
+/** What the status line says once a reading has added cards: how many, by the list's own noun. */
+export function addedStatus(fresh: number, kind: AskKind): string {
+  if (!fresh) return "Added.";
+  const one = kind === "needs" ? "need" : "offer";
+  return `${fresh} ${one}${fresh === 1 ? "" : "s"} added.`;
+}
+
+/**
+ * The cards a list shows. A removed card stays in the draft, so the same words are never suggested
+ * again, but its row with Undo shows only for a removal made since the person came to the step and
+ * last added to the list: `removedHere` is that set, which the page forgets on leaving the step
+ * and on the next Add To List.
+ */
+export const shownItems = (step: AskStep, removedHere: ReadonlySet<string>): AskItem[] =>
+  step.items.filter((item) => item.decision !== "removed" || removedHere.has(item.id));
+
+/**
+ * The words the last recording added to the list, read-only so they can be copied, while that
+ * turn is still on the list. Empty once the words went back into the box, as after a failed reading.
+ */
+export function lastSaid(step: AskStep, turnId: string | null): string {
+  if (!turnId) return "";
+  const turn = step.turns.find((item) => item.id === turnId);
+  return turn?.via === "voice" ? turn.text : "";
 }
 
 /**

@@ -425,6 +425,69 @@ export const recordingLabel = (
 /** Drops the recording being made, unsent. Shown beside the line only while cloud speech records. */
 export const DISCARD_RECORDING = "Discard";
 
+/**
+ * How long the browser may take to open the microphone before Talk It Out says it is waiting for it.
+ * Most opens take less, and a line shown and swapped within a moment read as a glitch (14 December
+ * 2026), so a quick open goes straight from Talk It Out to Recording.
+ */
+export const MICROPHONE_WAIT_NOTICE_MS = 300;
+
+/** Where a cloud recording stands, as Talk It Out reads it from the session; null for the other ways of talking. */
+export type RecordingPhase = "idle" | "starting" | "recording" | "sending";
+
+/**
+ * The box's label while Talk It Out is pressed. Cloud speech shows no words while it records, so the
+ * label counts the time instead. Until the browser opens the microphone nothing is recorded: for
+ * the first moment the label stays as it was, and after `MICROPHONE_WAIT_NOTICE_MS` it says it is
+ * waiting. An example records nothing (its session stays idle), so it says only Recording.
+ */
+export function talkBoxLabel(
+  label: string,
+  {
+    listening,
+    stopping,
+    phase,
+    waited,
+    since,
+    elapsedSeconds,
+  }: {
+    listening: boolean;
+    stopping: boolean;
+    phase: RecordingPhase | null;
+    /** The microphone has taken longer than `MICROPHONE_WAIT_NOTICE_MS` to open. */
+    waited: boolean;
+    /** When this recording began, or null before it has. */
+    since: number | null;
+    elapsedSeconds: number;
+  },
+): string {
+  if (!listening || stopping) return label;
+  if (phase === null) return "Listening";
+  if (phase === "starting") return waited ? recordingLabel("starting") : label;
+  return recordingLabel(since === null ? "example" : "recording", elapsedSeconds);
+}
+
+/**
+ * Discard while cloud speech listens: `live` while there is a recording to drop, being opened or
+ * made, and `held` once Stop has sent it or in an example, which records nothing. A held Discard
+ * keeps its room unseen, so the line beside the button keeps one shape from Talk It Out to Stop to
+ * Finishing (14 December 2026). `none` for the other ways of talking and when not listening.
+ */
+export function discardState({
+  cloud,
+  listening,
+  stopping,
+  phase,
+}: {
+  cloud: boolean;
+  listening: boolean;
+  stopping: boolean;
+  phase: RecordingPhase | null;
+}): "none" | "held" | "live" {
+  if (!cloud || !listening) return "none";
+  return !stopping && (phase === "starting" || phase === "recording") ? "live" : "held";
+}
+
 const SILENT: TalkControls = { action: null, label: "", note: "", language: false, mode: null, agreement: false };
 
 /**
@@ -444,6 +507,7 @@ export function talkControls(
     listening = false,
     stopping = false,
     starting = false,
+    opening = false,
     setUpHere = false,
     asking = false,
     secondary = false,
@@ -453,8 +517,13 @@ export function talkControls(
     listening?: boolean;
     /** Stop was pressed and the recognizer has not ended yet. Only read while listening. */
     stopping?: boolean;
-    /** Cloud speech only: the browser has not opened the microphone yet, so nothing is being recorded. */
+    /**
+     * Cloud speech only: the browser has not opened the microphone yet, so nothing is being
+     * recorded, and it has taken longer than `MICROPHONE_WAIT_NOTICE_MS`.
+     */
     starting?: boolean;
+    /** Cloud speech only: the microphone is being opened and the wait is still short, so the line says nothing yet. */
+    opening?: boolean;
     setUpHere?: boolean;
     asking?: boolean;
     /**
@@ -487,8 +556,11 @@ export function talkControls(
         mode === "cloud"
           ? starting
             ? "Waiting for the microphone. Nothing is recorded yet."
-            : // Short, so Discard fits beside it in the room the line always keeps.
-              "Recording. Nothing is sent yet."
+            : opening
+              ? // The line's room is kept, so the words that follow arrive without moving anything.
+                ""
+              : // Short, so Discard fits beside it in the room the line always keeps.
+                "Recording. Nothing is sent yet."
           : mode === "browser"
             ? "Listening. Your browser's speech service turns your voice into text."
             : "Listening on this device. Audio is not sent to a server.",
