@@ -116,8 +116,11 @@ const chunkFileNames = (chunk: { moduleIds: readonly string[] }): string =>
 const SHELL_SHARED =
   /\/packages\/api\/(?:src|dist)\/(?:account-contract|page-preview|list-first-view|public-projects-contract|record-first-view|usage-contract)\.(?:ts|js)$|\/packages\/app\/src\/(?:routes|router|links|public-origin|usage|theme|theme-color|first-view|record-first-view|landing-head|lazy-page|not-found-meta|capitals|dates|scroll-memory)\.ts$|\/packages\/app\/src\/router\.tsx$|\/packages\/app\/src\/account\/(?:context|door|SignInButton|SessionEndedNotice|busy|client|consent-chain|ownership|session-end|session-events|set-aside|SetAside|sign-in|warm)\.(?:ts|tsx)$|\/packages\/app\/src\/describe\/(?:blank|checked-hint|context|draft-context|use-draft)\.(?:ts|tsx)$|\/packages\/app\/src\/funding\/query\.ts$|\/packages\/app\/src\/initiative\/(?:header-status|ProjectConsent)\.(?:ts|tsx)$|\/packages\/app\/src\/install\/prompt\.ts$|\/packages\/app\/src\/social\/(?:context|project-choice)\.(?:ts|tsx)$|\/packages\/app\/src\/ui\/(?:AppHeader|BackLink|BottomNav|ButtonLink|CardSkeleton|Footer|Heading|Icon|Logo|Page|ThemeSwitch|dock|information-context|layouts|sections)\.(?:ts|tsx)$|\/packages\/app\/src\/feedback\/Feedback\.tsx$/u;
 
-const BROWSE_SHARED =
-  /\/dist\/(?:domain|storage)\.mjs$|\/packages\/design-system\/behaviors\/(?:overlays|carousel|sheet)\.js$|\/packages\/app\/src\/(?:filters|home|listing|describe-door|list-more)\.ts$|\/packages\/app\/src\/describe\/(?:details|start-new)\.ts$|\/packages\/app\/src\/intake\/(?:finish|reviewable)\.ts$|\/packages\/app\/src\/initiative\/(?:list|status|use-card-status|use-drafts)\.ts$|\/packages\/app\/src\/shortlist\/(?:items|store|use-shortlist|ShortlistButton|ShortlistCount)\.(?:ts|tsx)$|\/packages\/app\/src\/funding\/(?:change|client|deadline|details|entry-fund|facets|first-funds|fit|select|source|subject|workspace)\.(?:ts|tsx)$|\/packages\/app\/src\/partners\/(?:public-project|public-projects|PublicProjects|SharingReview)\.(?:ts|tsx)$|\/packages\/app\/src\/ui\/(?:Card|DescribePrompt|DetailSheet|Dialog|EmptyState|FilterBar|Fit|ListEnd|ListingCard|Media|NumberedList|OpportunityCard|RadioMenu|Section|ShareMenu|StatusLine|Tag|TileGrid|Tooltip|WorkTag|focus|section-level)\.(?:ts|tsx)$|\/packages\/app\/src\/record-share\.ts$/u;
+const UI_SHARED =
+  /\/packages\/design-system\/behaviors\/(?:carousel|overlays|sheet)\.js$|\/packages\/app\/src\/listing\.ts$|\/packages\/app\/src\/describe\/(?:details|said|start-new)\.ts$|\/packages\/app\/src\/intake\/(?:finish|reviewable)\.ts$|\/packages\/app\/src\/initiative\/(?:list|status|use-card-status|use-drafts)\.ts$|\/packages\/app\/src\/shortlist\/(?:items|store|use-shortlist)\.(?:ts|tsx)$|\/packages\/app\/src\/ui\/(?:Card|Dialog|EmptyState|NumberedList|Section|StatusLine|Tag|TaskDialog|Tooltip|WorkTag|focus|section-level)\.(?:ts|tsx)$|\/packages\/app\/src\/data\/privacy\.ts$|\/packages\/app\/src\/install\/InstallGuide\.tsx$/u;
+
+const LISTS_SHARED =
+  /\/dist\/(?:domain|storage)\.mjs$|\/packages\/app\/src\/(?:filters|home|list-more)\.ts$|\/packages\/app\/src\/funding\/(?:change|client|deadline|details|entry-fund|facets|first-funds|fit|select|source|subject|workspace)\.(?:ts|tsx)$|\/packages\/app\/src\/partners\/(?:public-project|public-projects|PublicProjects|SharingReview)\.(?:ts|tsx)$|\/packages\/app\/src\/shortlist\/(?:ShortlistButton|ShortlistCount)\.(?:ts|tsx)$|\/packages\/app\/src\/ui\/(?:DescribePrompt|DetailSheet|FilterBar|Fit|ListEnd|ListingCard|Media|OpportunityCard|RadioMenu|ShareMenu|TileGrid|describe-door)\.(?:ts|tsx)$|\/packages\/app\/src\/record-share\.ts$/u;
 
 const codeSplitting = {
   includeDependenciesRecursively: false,
@@ -127,7 +130,8 @@ const codeSplitting = {
     { name: "partner-ranking", test: /\/partner-(?:ranking|locality-data|concepts)/u, priority: 40 },
     { name: "validation", test: /\/node_modules\/zod\/|\/src\/validation\.ts$/u, priority: 40 },
     { name: "shell", test: SHELL_SHARED, priority: 25 },
-    { name: "browse", test: BROWSE_SHARED, priority: 20 },
+    { name: "ui", test: UI_SHARED, priority: 22 },
+    { name: "lists", test: LISTS_SHARED, priority: 20 },
   ],
 };
 

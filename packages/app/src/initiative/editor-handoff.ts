@@ -1,6 +1,6 @@
 import type { DraftStore } from "../describe/controller.ts";
 import { projectCreationKey } from "./project-creation.ts";
-import { belongsToAnotherAccount } from "../account/document.ts";
+import { belongsToAnotherAccount } from "../account/ownership.ts";
 import { record } from "@weave/api/account-contract";
 
 /** Stable entry points only. No draft fields, identity tokens or invented return parameters. */

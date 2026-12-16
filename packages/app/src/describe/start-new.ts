@@ -1,7 +1,11 @@
-import { resumeLabel } from "../home.ts";
 import { pathTo, type RouteName } from "../routes.ts";
 import type { DeviceDraft } from "./contracts.ts";
 import type { DraftStore } from "./controller.ts";
+
+/** The resume link is named for where it goes: the initiative's own page once nothing is left to add. */
+export function resumeLabel(route: RouteName): string {
+  return route === "your-initiative" ? "Open Your Initiative" : "Continue Your Initiative";
+}
 
 /**
  * Starts a new initiative in this tab, the way every "Start An Initiative" does: the drafts

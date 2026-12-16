@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import type { Initiative } from "../describe/contracts.ts";
-import { LENS_LABELS } from "../describe/contracts.ts";
+import { LENS_LABELS } from "../describe/blank.ts";
 import { WorkTag } from "./WorkTag.tsx";
 import { STAGE_LABELS } from "../listing.ts";
 /** Card preview: it fills in while the person talks; it is not an account or public record. */

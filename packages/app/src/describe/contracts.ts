@@ -67,11 +67,7 @@ export const RunSchema = z.strictObject({
   latencyMs: z.int().check(z.gte(0)),
 }).check(z.refine((run) => run.engine === "cloud" || run.cloudWords === 0, "Only cloud fill sends words off the device."));
 export type AiRun = z.infer<typeof RunSchema>;
-/**
- * How long About it can be when written now (DL-111). A card saved before that may hold up to
- * 800 characters, which the schemas still accept so it stays readable and saveable.
- */
-export const ABOUT_LIMIT = 400;
+export { ABOUT_LIMIT } from "./said.ts";
 /** The four public fields as the describe step shows them. */
 export const FieldKeySchema = z.enum(["name", "where", "about", "links"]);
 export type FieldKey = z.infer<typeof FieldKeySchema>;
