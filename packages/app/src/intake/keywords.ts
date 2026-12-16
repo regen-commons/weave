@@ -20,17 +20,22 @@ export function wholeWords(keywords: RegExp, symbols?: RegExp): RegExp {
   const words = `(?<!${WORD})(?:${keywords.source.replaceAll(String.raw`\w`, WORD)})(?!${WORD})`;
   return new RegExp(symbols ? `${words}|${symbols.source}` : words, "iu");
 }
+// Words for people, outreach, software and checking (14 December 2026) go to the forms of capital
+// the PRD names: people who help and their reach are Social, a craft is Experiential, a tool or
+// platform is Intellectual and Material ("a tool or dataset"), and verifying is Intellectual.
 const BANKS = {
   living: wholeWords(/living|land|water|rainwater|seed\w*|soil|topsoil|tree\w*|plant\w*|nursery|terra|mudas|sementes|água/),
   material: wholeWords(
-    /tool\w*|equipment\w*|equipamento\w*|machine\w*|máquina\w*|tractor\w*|trator\w*|pumps?|shovel\w*|spade\w*|wheelbarrow\w*|greenhouse\w*|estufa\w*|irrigation|vehicle\w*|fenc\w*|trucks?|building|venue|materials?|ferramenta\w*|cerca\w*/,
+    /tool\w*|equipment\w*|equipamento\w*|machine\w*|máquina\w*|tractor\w*|trator\w*|pumps?|shovel\w*|spade\w*|wheelbarrow\w*|greenhouse\w*|estufa\w*|irrigation|vehicle\w*|fenc\w*|trucks?|building|venue|materials?|ferramenta\w*|cerca\w*|software|platforms?|apps?|plataforma\w*/,
   ),
-  intellectual: wholeWords(/intellectual|map\w*|data|research|method\w*|template|review\w*|knowledge|pesquisa|dados/),
+  intellectual: wholeWords(
+    /intellectual|map\w*|data|research|method\w*|template|review\w*|knowledge|pesquisa|dados|software|platforms?|apps?|plataforma\w*|verif\w*|audit\w*|monitoring|evaluat\w*|assessment\w*|verificação/,
+  ),
   experiential: wholeWords(
-    /experiential|teach\w*|train\w*|workshop\w*|skills?|know-how|experience|learn\w*|oficina\w*/,
+    /experiential|teach\w*|train\w*|workshop\w*|skills?|know-how|experience|learn\w*|oficina\w*|developers?|engineers?|programmers?|coders?|designers?/,
   ),
   social: wholeWords(
-    /social|introduction\w*|connect\w*|partner\w*|co-applicant|volunteer\w*|fiscal host|network\w*|parceir\w*|voluntári\w*/,
+    /social|introduction\w*|connect\w*|partner\w*|co-applicant|volunteer\w*|fiscal host|network\w*|parceir\w*|voluntári\w*|developers?|engineers?|programmers?|coders?|designers?|labou?r|labou?rers?|workers?|helpers?|staff|marketing|outreach|promot\w*|publicity|communications|comms|awareness|divulgação/,
   ),
   financial: wholeWords(
     /financial|money|funding|grant\w*|cash|budget|donat\w*|usd|eur|brl|dinheiro|reais/,
@@ -86,6 +91,24 @@ export function suggestEntryKinds(title: string, description: string | null): (k
  * into its items and a pasted description is read from its sentences that ask for this step
  * (`typed-list.ts`); without one, the words are split at lines, sentences and some commas.
  */
+/** The longest title a card holds. */
+const TITLE_LIMIT = 140;
+/**
+ * A card's title and description from the words it came from. The title is the words when they
+ * fit, and the description is then empty. Otherwise the title is as many words as fit, cut
+ * between words, and the description reads on from the cut, up to its own limit: nothing is said
+ * twice and nothing that fits is lost.
+ */
+export function cardText(words: string): { title: string; description: string | null } {
+  const whole = words.replace(/\s+/gu, " ").trim();
+  // The last space within the limit, or the one just after it when a word ends there.
+  const space = whole.slice(0, TITLE_LIMIT + 1).lastIndexOf(" ");
+  const cut = space > 0 ? whole.slice(0, space).replace(/[\s,;:]+$/u, "") : "";
+  const title = whole.length <= TITLE_LIMIT ? whole : cut || whole.slice(0, TITLE_LIMIT).trimEnd();
+  // What follows the cut, without the comma or space the title left behind.
+  const rest = whole.slice(title.length).replace(/^[\s,;:]+/u, "");
+  return { title, description: rest ? rest.slice(0, ASK_DESCRIPTION_LIMIT) : null };
+}
 export function chunksFrom(text: string, sourceId: string, kind?: AskKind): AskChunk[] {
   return (
     kind
@@ -125,14 +148,14 @@ export function keywordExtraction(chunks: AskChunk[], kind: AskKind): AskExtract
     const text = chunk.text;
     const capitalForms = suggestKinds(text);
     // A card starts with a capital, as a label does, and leaves out the "we need" the list's
-    // heading already says. The rest is the person's words; a long card keeps more in its description.
-    const words = cardTitle(text);
+    // heading already says. The rest is the person's words, as many as a title holds.
+    const { title, description } = cardText(cardTitle(text));
     return {
       sourceKey: chunk.key,
       value: {
         ...EMPTY_ASK,
-        title: words.slice(0, 140),
-        description: words.slice(0, ASK_DESCRIPTION_LIMIT),
+        title,
+        description,
         capitalForms,
         placeScope: /\b(anywhere|online|remote|em qualquer lugar)\b/iu.test(text)
           ? ("anywhere" as const)

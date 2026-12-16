@@ -10,6 +10,7 @@
  * words out, never rewords, and each card is a suggestion the person checks.
  */
 import type { AskKind } from "./contracts.ts";
+import { COUNTED_NEED, COUNTED_OFFER, onlyCourtesy } from "./spoken.ts";
 
 /** Lines, semicolons and sentence ends, as the step always split a box. */
 const SENTENCES = /(?:\r?\n)+|;\s*|(?<=[.!?])\s+(?=[A-ZÀ-Þ])/iu;
@@ -29,7 +30,9 @@ const NEED_LEAD = new RegExp(
     String.raw`(?:(?:we|i)${ADVERB}\s+(?:need|needs|require|lack|want|could\s+use|would\s+(?:like|love))` +
     String.raw`|(?:we|i)(?:['’]re|['’]m|\s+are|\s+am)${ADVERB}\s+(?:looking\s+for|in\s+need\s+of|missing|seeking)|(?:we|i)['’]d${ADVERB}\s+(?:like|love)` +
     String.raw`|what\s+we\s+(?:most\s+)?need\s+(?:most\s+)?is|our\s+(?:biggest\s+|main\s+|greatest\s+|first\s+|top\s+)?needs?\s+(?:is|are)` +
-    String.raw`|(?:nós\s+)?(?:também\s+)?precisamos(?:\s+de)?|(?:nosotros\s+)?(?:también\s+)?(?:necesitamos|requerimos)|nos\s+(?:hace\s+|hacen\s+)?falta(?:n)?)` +
+    String.raw`|(?:nós\s+)?(?:também\s+)?precisamos(?:\s+de)?|(?:nosotros\s+)?(?:también\s+)?(?:necesitamos|requerimos)|nos\s+(?:hace\s+|hacen\s+)?falta(?:n)?` +
+    // "The first thing we need is", "the second is": a counted need.
+    String.raw`|${COUNTED_NEED})` +
     NOT_LETTER +
     // "We would love to share our seed bank" gives; it asks for nothing.
     String.raw`(?!\s+to\s+(?:offer|share|lend|host|teach|give|provide|run|bring|contribute)${NOT_LETTER})`,
@@ -43,7 +46,9 @@ const OFFER_LEAD = new RegExp(
     String.raw`|(?:we|i)(?:['’]re|['’]m|['’]d\s+be|\s+are|\s+am|\s+would\s+be)(?:\s+also)?\s+(?:happy|glad|able|willing)\s+to\s+(?:offer|share|lend|host|teach|give|provide|run|bring)` +
     String.raw`|(?:we|i)(?:\s+would|['’]d|\s+also)*\s+(?:love|like|want|be\s+glad|be\s+happy)\s+to\s+(?:offer|share|lend|host|teach|give|provide|run|bring|contribute)` +
     String.raw`|what\s+we\s+(?:can\s+)?offer\s+is` +
-    String.raw`|(?:nós\s+)?(?:também\s+)?(?:oferecemos|podemos\s+(?:oferecer|compartilhar|emprestar))|(?:nosotros\s+)?(?:también\s+)?(?:ofrecemos|podemos\s+(?:ofrecer|prestar|compartir)))` +
+    String.raw`|(?:nós\s+)?(?:também\s+)?(?:oferecemos|podemos\s+(?:oferecer|compartilhar|emprestar))|(?:nosotros\s+)?(?:también\s+)?(?:ofrecemos|podemos\s+(?:ofrecer|prestar|compartir))` +
+    // "The first thing we can offer is", "the second is": a counted offer.
+    String.raw`|${COUNTED_OFFER})` +
     NOT_LETTER,
   "iu",
 );
@@ -144,6 +149,8 @@ function trimEnd(text: string, characters: string): string {
 const withoutEndMarks = (text: string) => trimEnd(text, ".!?");
 /** A bare list is short: a long sentence with commas is prose, split only as before. */
 const LIST_WORDS = 20;
+/** Words that open a clause of their own, after which a comma goes on inside it. */
+const CLAUSE_OPENS = /(?<![\p{L}\p{M}])(?:so\s+that|because|which|who|whose|where|when|while|whereas|although|though|if|unless|until)(?![\p{L}\p{M}])/iu;
 
 /** Where "and" joins two things in one item: each "and" before a new thing. */
 function andSplit(text: string, kind: AskKind): string[] | null {
@@ -231,7 +238,10 @@ function itemsOf(sentence: string, lead: RegExp, kind: AskKind): string[] {
   const opening = sentence.match(lead)?.[0] ?? "";
   const body = withoutEndMarks(sentence.slice(opening.length).replace(/^[\s,:]+/u, "").trimEnd());
   // A colon or brackets hold a list inside one thing: "Kitchen equipment (pots, pans and knives)", "People: volunteers and a coordinator".
-  const items = /[:(]/u.test(body) ? null : (listItems(body, kind) ?? andSplit(body, kind));
+  // A long sentence whose first part opens a clause ("so that people can record, verify and show")
+  // keeps its commas inside that clause.
+  const clause = words(body) > LIST_WORDS && CLAUSE_OPENS.test(body.split(",")[0]!);
+  const items = /[:(]/u.test(body) || clause ? null : (listItems(body, kind) ?? andSplit(body, kind));
   if (!items) return sentence.split(NEW_THING_COMMA);
   // The first item keeps the words that opened the sentence, which its card's title leaves out.
   // "Workshops, our calendar, and a greenhouse" split at its "and" leaves the comma before it behind.
@@ -253,6 +263,8 @@ export function listPieces(text: string, kind: AskKind): string[] {
   const pieces: string[] = [];
   for (const raw of sentences) {
     const trimmed = raw.trim();
+    // "Thank you.", "Thanks so much!": thanks or a greeting alone makes no card, whatever else the box says.
+    if (onlyCourtesy(trimmed)) continue;
     // "Hello, we need a pump": the greeting is left out when what follows asks.
     const greeted = trimmed.replace(GREETING, "");
     const sentence = greeted !== trimmed && lead.test(greeted) ? greeted : trimmed;

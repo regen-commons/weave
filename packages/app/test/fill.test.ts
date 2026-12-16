@@ -141,7 +141,9 @@ test("About it is cut to 400 characters at a sentence, and a link is read only w
   assert.ok(fieldsForm(filled).about.length <= ABOUT_LIMIT);
   assert.ok(filled.proposal!.description.length <= ABOUT_LIMIT, "nothing longer is kept on offer");
   assert.equal(linkIn("Find us at https://example.org/a, or call."), "https://example.org/a");
-  assert.equal(linkIn("our site is example.org"), "", "a guess is never made into a link");
+  // Words that present an address as the site give it (QA, 14 December 2026); an address alone is still a guess.
+  assert.equal(linkIn("our site is example.org"), "https://example.org");
+  assert.equal(linkIn("we partner with example.org"), "", "a guess is never made into a link");
   assert.equal(linkIn("see https://user:secret@example.org/x and https://example.org/y."), "https://example.org/y");
   assert.equal(nearLimit(100, ABOUT_LIMIT), "");
   assert.equal(nearLimit(320, ABOUT_LIMIT), "320 of 400");
