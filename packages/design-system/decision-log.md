@@ -1356,3 +1356,9 @@ Each email link opens a doorway page of its own (`/updates/confirm`, `/updates/u
 A record sheet keeps the title and Close aligned and uses the available height above its actions. Only record sheets get the extra room on phones. An opportunity leads with the award and deadline. An initiative shows place and focus when supplied. Leave empty needs, offers and contact sections out. Use the publisher’s own links and keep the raw record in the source details.
 
 Compare with changes only this record. Start with the current initiative or the choice on Funding, including No initiative. Pair direct matches with the current published listings. A project description can suggest a possible fit. Never imply an introduction, eligibility or a commitment.
+
+## DL-158: Card shortlist toggles belong on lists and match views, not Home previews
+
+**Status:** the user's decision, 16 December 2026 ("I don't even think we should show on the homepage. I think it should only show up in the list", then "Number 2 go ahead and implement" to wire shortlist feedback on Your Initiative's matched funds). Refines DL-152 and DL-153.
+
+The corner bookmark toggle (`rc-card-toggle`) appears on a listing card only when the host view provides shortlist feedback (`onShortlist`), so a person always sees where a bookmarked record went and any storage or capacity warning. Home's preview strips (Funding Closing Soon and Recently Shared) omit `onShortlist`, keeping their cards clean single-target doorways while reclaiming the top-right title width through `.rc-card:has(> .rc-card-toggle)`. Opening any card from Home still offers Add To Shortlist on its detail sheet or page. Funding, Initiatives, Partners and Funding That Fits on Your Initiative and team workspaces keep the card toggle wired to shortlist feedback.
