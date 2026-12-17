@@ -71,6 +71,24 @@ def rewind_names(root, catalog, archive):
             program_name(fund['id'], program)
 
 
+def rewind_revision(root, catalog, revision):
+    for edit in reversed(revision['edits']):
+        document = read(root, edit['path'])
+        replace(document, edit['keys'], edit['before'])
+        (root / edit['path']).write_bytes(encoded(document))
+    for path, expected in revision['beforeFileSha256'].items():
+        if hashlib.sha256((root / path).read_bytes()).hexdigest() != expected:
+            # Some original inputs escaped Unicode. Recover those exact
+            # bytes, retaining the archived hash as the authority.
+            escaped = (json.dumps(read(root, path), ensure_ascii=True, indent=2) + '\n').encode()
+            if hashlib.sha256(escaped).hexdigest() != expected:
+                raise AssertionError('Rewound input differs from its archived hash: ' + path)
+            (root / path).write_bytes(escaped)
+    index = next(i for i, f in enumerate(catalog['funds']) if f['id'] == revision['fundId'])
+    catalog['funds'][index] = revision['priorFundRecord']
+    (root / 'research/revisions' / (revision['id'] + '.json')).unlink()
+
+
 def rewind_journal(root):
     """Return a copy to the empty journal the synthetic replays start from.
 
@@ -82,6 +100,8 @@ def rewind_journal(root):
     if not history:
         return
     catalog = read(root, 'dist/data/funders.json')
+    while history and history[-1]['reviewedOn'] > '2026-12-07':
+        rewind_revision(root, catalog, history.pop())
     # CodeSupply was appended after the journaled state. Verify and undo that
     # append on this temporary copy before checking the archived input hashes.
     discovery = read(root, 'research/maintenance-history/discovery-2026-11-30/preservation.json')
@@ -138,21 +158,7 @@ def rewind_journal(root):
         for archive in archives:
             if position == archive['journalLengthAtRename'] - 1:
                 rewind_names(root, catalog, archive)
-        for edit in reversed(revision['edits']):
-            document = read(root, edit['path'])
-            replace(document, edit['keys'], edit['before'])
-            (root / edit['path']).write_bytes(encoded(document))
-        for path, expected in revision['beforeFileSha256'].items():
-            if hashlib.sha256((root / path).read_bytes()).hexdigest() != expected:
-                # Some original inputs escaped Unicode. Recover those exact
-                # bytes, retaining the archived hash as the authority.
-                escaped = (json.dumps(read(root, path), ensure_ascii=True, indent=2) + '\n').encode()
-                if hashlib.sha256(escaped).hexdigest() != expected:
-                    raise AssertionError('Rewound input differs from its archived hash: ' + path)
-                (root / path).write_bytes(escaped)
-        index = next(i for i, f in enumerate(catalog['funds']) if f['id'] == revision['fundId'])
-        catalog['funds'][index] = revision['priorFundRecord']
-        (root / 'research/revisions' / (revision['id'] + '.json')).unlink()
+        rewind_revision(root, catalog, revision)
     (root / INDEX).write_bytes(encoded({'version': 1, 'revisions': []}))
     (root / 'dist/data/funders.json').write_text(json.dumps(catalog, ensure_ascii=False, separators=(',', ':')))
     subprocess.run(['python3', 'scripts/import-data.py'], cwd=root, check=True, capture_output=True)

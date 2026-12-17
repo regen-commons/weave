@@ -34,7 +34,7 @@ export function inputBeforeDiscovery(path,value) {
 // the November 15 appends that preceded the journal.
 export function beforeRevisions(data) {
   const restored=beforeDiscovery(data);
-  for(const revision of loadRevisions(root).filter(r=>!r.id.startsWith('2026-12-03-freshness-')).reverse()) {
+  for(const revision of loadRevisions(root).filter(r=>r.reviewedOn<'2026-12-03').reverse()) {
     const index=restored.funds.findIndex(f=>f.id===revision.fundId);
     restored.funds[index]=structuredClone(revision.priorFundRecord);
   }
@@ -47,7 +47,7 @@ const appendsUndone={
 };
 export function auditInput(path) {
   const current=JSON.parse(fs.readFileSync(new URL(path,root)));
-  const beforeRevisions=inputBeforeRevisions(path,root,inputWithoutCodeSupply(path,current));
+  const beforeRevisions=inputBeforeRevisions(path,root,inputWithoutCodeSupply(path,current),'2026-12-07');
   return (appendsUndone[path]??(value=>value))(inputBeforeNames(path,inputBeforeDiscovery(path,beforeRevisions)));
 }
 

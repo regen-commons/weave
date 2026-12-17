@@ -4,106 +4,6 @@
   "notes": "Bounded source-backed prerequisite coverage. Unmapped requirements remain manual; unknown does not mean ineligible. Priority criteria never become hard exclusions.",
   "conditions": [
     {
-      "fundId": "rec7BaQRplxUJvmmS",
-      "programId": "seed-grants-2026-cycle",
-      "id": "itf-seed-trans-led",
-      "category": "leadership",
-      "requirement": "Trans people control key strategic and financial decisions; normally 75% of the relevant governing body is trans, with demonstrated-control exception.",
-      "sourceUrl": "https://www.transfund.org/apply-for-a-grant",
-      "checkedOn": "2026-10-16",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "rec7BaQRplxUJvmmS",
-      "programId": "seed-grants-2026-cycle",
-      "id": "itf-seed-operating-budget",
-      "category": "budget",
-      "requirement": "Operating budget below US$100,000; confirm treatment of exactly US$100,000.",
-      "sourceUrl": "https://www.transfund.org/apply-for-a-grant",
-      "checkedOn": "2026-10-16",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "rec7BaQRplxUJvmmS",
-      "programId": "seed-grants-2026-cycle",
-      "id": "itf-seed-trans-primary-work",
-      "category": "mission",
-      "requirement": "Primary work improves trans lives and rights.",
-      "sourceUrl": "https://www.transfund.org/apply-for-a-grant",
-      "checkedOn": "2026-10-16",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "rec7BaQRplxUJvmmS",
-      "programId": "seed-grants-2026-cycle",
-      "id": "itf-seed-movement-building",
-      "category": "mission",
-      "requirement": "Contributes to trans movement building beyond direct service alone.",
-      "sourceUrl": "https://www.transfund.org/apply-for-a-grant",
-      "checkedOn": "2026-10-16",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "rec7BaQRplxUJvmmS",
-      "programId": "thrive-grants-2026-cycle",
-      "id": "itf-thrive-trans-led",
-      "category": "leadership",
-      "requirement": "Trans people control key strategic and financial decisions; normally 75% of the relevant governing body is trans, with demonstrated-control exception.",
-      "sourceUrl": "https://www.transfund.org/apply-for-a-grant",
-      "checkedOn": "2026-10-16",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "rec7BaQRplxUJvmmS",
-      "programId": "thrive-grants-2026-cycle",
-      "id": "itf-thrive-operating-budget",
-      "category": "budget",
-      "requirement": "Operating budget below US$100,000; confirm treatment of exactly US$100,000.",
-      "sourceUrl": "https://www.transfund.org/apply-for-a-grant",
-      "checkedOn": "2026-10-16",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "rec7BaQRplxUJvmmS",
-      "programId": "thrive-grants-2026-cycle",
-      "id": "itf-thrive-trans-primary-work",
-      "category": "mission",
-      "requirement": "Primary work improves trans lives and rights.",
-      "sourceUrl": "https://www.transfund.org/apply-for-a-grant",
-      "checkedOn": "2026-10-16",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "rec7BaQRplxUJvmmS",
-      "programId": "thrive-grants-2026-cycle",
-      "id": "itf-thrive-movement-building",
-      "category": "mission",
-      "requirement": "Contributes to trans movement building beyond direct service alone.",
-      "sourceUrl": "https://www.transfund.org/apply-for-a-grant",
-      "checkedOn": "2026-10-16",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "rec7BaQRplxUJvmmS",
-      "programId": "seed-grants-2026-cycle",
-      "id": "itf-seed-no-prior-grant",
-      "category": "history",
-      "requirement": "Group has never received ITF funding.",
-      "sourceUrl": "https://www.transfund.org/apply-for-a-grant",
-      "checkedOn": "2026-10-16",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "rec7BaQRplxUJvmmS",
-      "programId": "thrive-grants-2026-cycle",
-      "id": "itf-thrive-prior-grantee",
-      "category": "history",
-      "requirement": "Previous ITF grantee in good standing.",
-      "sourceUrl": "https://www.transfund.org/apply-for-a-grant",
-      "checkedOn": "2026-10-16",
-      "kind": "prerequisite"
-    },
-    {
       "fundId": "recwNYbgyirnLcv6X",
       "programId": "development-fund-phaseii",
       "id": "npn-development-prior-creation-award",
@@ -364,16 +264,6 @@
       "requirement": "British Columbia First Nations communities and the administering Council programme requirements."
     },
     {
-      "fundId": "recUpaIA3NSYYQY8w",
-      "programId": "community-grants",
-      "sourceUrl": "https://www.wpgfdn.org/granting/community-grants/",
-      "checkedOn": "2026-10-16",
-      "id": "local-benefitCountries-9fa554b1af",
-      "category": "geography",
-      "kind": "prerequisite",
-      "requirement": "Primary benefit to Winnipeg residents."
-    },
-    {
       "fundId": "recAZhC8LmcCyhMB2",
       "programId": "communities-grant",
       "sourceUrl": "https://ernestcooktrust.org.uk/wp-content/uploads/Communities-Grant-06.2026-1.pdf",
@@ -540,36 +430,6 @@
       "category": "geography",
       "requirement": "Global program; foreign organizations undergo equivalency review.",
       "sourceUrl": "https://www.cisco.com/site/us/en/about/purpose/community-resilience/investments/global-impact-cash-grants.html",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-d-prize",
-      "programId": "d-prize-2026",
-      "id": "d-prize-2026-requirement-1",
-      "category": "applicant_model",
-      "requirement": "Applicants 18+; distribution of a proven listed intervention; full-time venture plan",
-      "sourceUrl": "https://d-prize.org/faqs",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-d-prize",
-      "programId": "d-prize-2026",
-      "id": "d-prize-2026-requirement-2",
-      "category": "applicant_model",
-      "requirement": "Two-page concept plus resumes; English submission",
-      "sourceUrl": "https://d-prize.org/faqs",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-d-prize",
-      "programId": "d-prize-2026",
-      "id": "d-prize-2026-requirement-3",
-      "category": "geography",
-      "requirement": "Worldwide applicants; distribution in communities experiencing extreme poverty.",
-      "sourceUrl": "https://d-prize.org/faqs",
       "checkedOn": "2026-10-29",
       "kind": "prerequisite"
     },
@@ -1884,56 +1744,6 @@
       "checkedOn": "2026-10-29"
     },
     {
-      "id": "la-near-2027-28-requirement-1",
-      "fundId": "local-la-city-cultural-affairs",
-      "programId": "la-near-2027-28",
-      "category": "manual",
-      "kind": "prerequisite",
-      "requirement": "Independent LA County artist; not enrolled in a degree/certificate program during the grant cycle",
-      "sourceUrl": "https://culture.lacity.gov/grants/near-co-op",
-      "checkedOn": "2026-10-29"
-    },
-    {
-      "id": "la-near-2027-28-requirement-2",
-      "fundId": "local-la-city-cultural-affairs",
-      "programId": "la-near-2027-28",
-      "category": "manual",
-      "kind": "prerequisite",
-      "requirement": "200 hours, 11 workshops and public finale; host letters and eligible non-arts venue",
-      "sourceUrl": "https://culture.lacity.gov/grants/near-co-op",
-      "checkedOn": "2026-10-29"
-    },
-    {
-      "id": "la-near-2027-28-requirement-3",
-      "fundId": "local-la-city-cultural-affairs",
-      "programId": "la-near-2027-28",
-      "category": "manual",
-      "kind": "prerequisite",
-      "requirement": "Lead artist named once across NEAR/CO-UP; prior DCA contracts in good standing",
-      "sourceUrl": "https://culture.lacity.gov/grants/near-co-op",
-      "checkedOn": "2026-10-29"
-    },
-    {
-      "id": "la-co-up-2027-28-requirement-1",
-      "fundId": "local-la-city-cultural-affairs",
-      "programId": "la-co-up-2027-28",
-      "category": "manual",
-      "kind": "prerequisite",
-      "requirement": "Social justice nonprofit with at least $100,000 operating budget and 20% advocacy resources; arts nonprofits cannot lead",
-      "sourceUrl": "https://culture.lacity.gov/grants/near-co-op",
-      "checkedOn": "2026-10-29"
-    },
-    {
-      "id": "la-co-up-2027-28-requirement-2",
-      "fundId": "local-la-city-cultural-affairs",
-      "programId": "la-co-up-2027-28",
-      "category": "manual",
-      "kind": "prerequisite",
-      "requirement": "New independent teaching-artist collaboration; 200 hours, 11 workshops, finale and host letters",
-      "sourceUrl": "https://culture.lacity.gov/grants/near-co-op",
-      "checkedOn": "2026-10-29"
-    },
-    {
       "id": "la-outdoor-festivals-2027-28-requirement-1",
       "fundId": "local-la-city-cultural-affairs",
       "programId": "la-outdoor-festivals-2027-28",
@@ -1981,26 +1791,6 @@
       "kind": "prerequisite",
       "requirement": "Allow 3–5 months for event planning",
       "sourceUrl": "https://dcaredesign.org/artsactivate/",
-      "checkedOn": "2026-10-29"
-    },
-    {
-      "id": "cnra-youth-access-round4-requirement-1",
-      "fundId": "local-california-natural-resources",
-      "programId": "cnra-youth-access-round4",
-      "category": "manual",
-      "kind": "prerequisite",
-      "requirement": "State/local public agency, nonprofit or California Native American tribe",
-      "sourceUrl": "https://water.ca.gov/CNRAHome/grants/youth",
-      "checkedOn": "2026-10-29"
-    },
-    {
-      "id": "cnra-youth-access-round4-requirement-2",
-      "fundId": "local-california-natural-resources",
-      "programId": "cnra-youth-access-round4",
-      "category": "manual",
-      "kind": "prerequisite",
-      "requirement": "Concept proposal first; full proposal only after invitation",
-      "sourceUrl": "https://water.ca.gov/CNRAHome/grants/youth",
       "checkedOn": "2026-10-29"
     },
     {
@@ -2434,136 +2224,6 @@
       "kind": "prerequisite"
     },
     {
-      "fundId": "local-linux-australia",
-      "programId": "linux-australia-project-2026",
-      "id": "linux-australia-project-2026-requirement-1",
-      "category": "other",
-      "requirement": "Applicant must be a Linux Australia member and submit through the member login.",
-      "sourceUrl": "https://linux.org.au/grants-program/",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-linux-australia",
-      "programId": "linux-australia-project-2026",
-      "id": "linux-australia-project-2026-requirement-2",
-      "category": "other",
-      "requirement": "Outputs should use an appropriate open licence; explain community benefit and the requested budget.",
-      "sourceUrl": "https://linux.org.au/grants-program/",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-linux-australia",
-      "programId": "linux-australia-project-2026",
-      "id": "linux-australia-project-2026-requirement-3",
-      "category": "other",
-      "requirement": "Hardware-development requests are limited to one such grant per individual/group per cycle; a final project report is required.",
-      "sourceUrl": "https://linux.org.au/wp-content/uploads/2021/02/linux_australia_grants_guidelines.pdf",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-linux-australia",
-      "programId": "linux-australia-community-2026",
-      "id": "linux-australia-community-2026-requirement-1",
-      "category": "other",
-      "requirement": "Applicant must be a Linux Australia member and submit through the member login.",
-      "sourceUrl": "https://linux.org.au/grants-program/",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-linux-australia",
-      "programId": "linux-australia-community-2026",
-      "id": "linux-australia-community-2026-requirement-2",
-      "category": "other",
-      "requirement": "Outputs should use an appropriate open licence; explain community benefit and the requested budget.",
-      "sourceUrl": "https://linux.org.au/grants-program/",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-linux-australia",
-      "programId": "linux-australia-community-2026",
-      "id": "linux-australia-community-2026-requirement-3",
-      "category": "other",
-      "requirement": "Hardware-development requests are limited to one such grant per individual/group per cycle; a final project report is required.",
-      "sourceUrl": "https://linux.org.au/wp-content/uploads/2021/02/linux_australia_grants_guidelines.pdf",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-people-powered",
-      "programId": "people-powered-cda-2027",
-      "id": "people-powered-cda-2027-requirement-1",
-      "category": "other",
-      "requirement": "Government and civil society partnership required; grant recipient must be a registered nonprofit with at least one year of operations/fundraising, paid staff and a board/advisory body.",
-      "sourceUrl": "https://www.peoplepowered.org/climate-democracy-accelerator",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-people-powered",
-      "programId": "people-powered-cda-2027",
-      "id": "people-powered-cda-2027-requirement-2",
-      "category": "other",
-      "requirement": "Recipient must supply at least 12 months of financial evidence and accept USD international transfers; Indian recipients need FCRA registration.",
-      "sourceUrl": "https://www.peoplepowered.org/climate-democracy-accelerator",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-people-powered",
-      "programId": "people-powered-cda-2027",
-      "id": "people-powered-cda-2027-requirement-3",
-      "category": "other",
-      "requirement": "Lead participant needs English, French, Portuguese or Spanish proficiency and must complete training and a participatory renewable-energy or regenerative-agriculture action plan.",
-      "sourceUrl": "https://www.peoplepowered.org/climate-democracy-accelerator",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-people-powered",
-      "programId": "people-powered-cda-2027",
-      "id": "people-powered-cda-2027-requirement-4",
-      "category": "other",
-      "requirement": "Former participants may join a coalition but cannot lead it.",
-      "sourceUrl": "https://www.peoplepowered.org/climate-democracy-accelerator",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-cdfw",
-      "programId": "cdfw-mojave-tortoise-2026",
-      "id": "cdfw-mojave-tortoise-2026-requirement-1",
-      "category": "other",
-      "requirement": "Project must operate within the California priority area and demonstrate measurable tortoise recovery outcomes.",
-      "sourceUrl": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=247793&inline=",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-cdfw",
-      "programId": "cdfw-mojave-tortoise-2026",
-      "id": "cdfw-mojave-tortoise-2026-requirement-2",
-      "category": "other",
-      "requirement": "Secure required permits and site access; all work and final invoices are due March 15, 2029.",
-      "sourceUrl": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=247793&inline=",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-cdfw",
-      "programId": "cdfw-mojave-tortoise-2026",
-      "id": "cdfw-mojave-tortoise-2026-requirement-3",
-      "category": "other",
-      "requirement": "Submit complete forms and supporting documents through CDFW WebGrants and comply with grant agreement requirements.",
-      "sourceUrl": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=247793&inline=",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
-    },
-    {
       "fundId": "local-nlnet",
       "programId": "nlnet-restack-call2-2027",
       "id": "nlnet-restack-call2-2027-requirement-1",
@@ -2604,56 +2264,6 @@
       "kind": "prerequisite"
     },
     {
-      "fundId": "local-funbio",
-      "programId": "funbio-articulacao-institucional-11-2026",
-      "id": "funbio-articulacao-institucional-11-2026-requirement-1",
-      "category": "other",
-      "requirement": "Provide a counterpart contribution of at least 10% of the proposal value.",
-      "sourceUrl": "https://chamadas.funbio.org.br/articulacao-institucional",
-      "checkedOn": "2026-11-15",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-funbio",
-      "programId": "funbio-articulacao-institucional-11-2026",
-      "id": "funbio-articulacao-institucional-11-2026-requirement-2",
-      "category": "other",
-      "requirement": "The proposal must strengthen coordination and integration between institutions for environmental governance on the Paraná coast.",
-      "sourceUrl": "https://chamadas.funbio.org.br/articulacao-institucional",
-      "checkedOn": "2026-11-15",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-cdfw",
-      "programId": "cdfw-golden-mussel-delta-2026",
-      "id": "cdfw-golden-mussel-delta-2026-requirement-1",
-      "category": "other",
-      "requirement": "Project must be on or centrally located to Delta waterways and support the five Delta counties.",
-      "sourceUrl": "https://www.grants.ca.gov/grants/delta-based-decontamination-control-sites-to-prevent-the-spread-of-golden-mussel/",
-      "checkedOn": "2026-11-15",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-cdfw",
-      "programId": "cdfw-golden-mussel-delta-2026",
-      "id": "cdfw-golden-mussel-delta-2026-requirement-2",
-      "category": "other",
-      "requirement": "Register in CDFW WebGrants and apply under Invasive Mussel Response.",
-      "sourceUrl": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=247941&inline=",
-      "checkedOn": "2026-11-09",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-cdfw",
-      "programId": "cdfw-golden-mussel-delta-2026",
-      "id": "cdfw-golden-mussel-delta-2026-requirement-3",
-      "category": "other",
-      "requirement": "Obtain required permits and site access permissions.",
-      "sourceUrl": "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=247941&inline=",
-      "checkedOn": "2026-11-09",
-      "kind": "prerequisite"
-    },
-    {
       "fundId": "local-nlnet",
       "programId": "nlnet-codesupply-call2-2027",
       "id": "nlnet-codesupply-call2-2027-requirement-1",
@@ -2684,16 +2294,6 @@
       "kind": "prerequisite"
     },
     {
-      "fundId": "local-marin-cultural-association",
-      "programId": "arts-across-marin-2026",
-      "id": "arts-across-marin-2026-eligibility-1",
-      "category": "applicant_model",
-      "requirement": "Applicants are based in Marin County. Apply in the supervisorial district where activities will mainly occur and engage or benefit district residents.",
-      "sourceUrl": "https://www.marincultural.org/_files/ugd/edbc60_f2af44cb1157499c8be51b4b2b2c1144.pdf",
-      "checkedOn": "2026-12-03",
-      "kind": "prerequisite"
-    },
-    {
       "fundId": "recHkD4BDnZUV7FSg",
       "programId": "act-foundation-2027-scale-up-grants",
       "id": "act-foundation-2027-scale-up-grants-eligibility-2",
@@ -2721,36 +2321,6 @@
       "requirement": "Applicants are professional arts practitioners from Africa or its diaspora and need a working knowledge of English for the Lagos residency.",
       "sourceUrl": "https://www.releartsfoundation.org/r2-residency-program",
       "checkedOn": "2026-12-03",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-clojurists-together",
-      "programId": "clojurists-together-annual-2027",
-      "id": "clojurists-together-annual-2027-requirement-1",
-      "category": "other",
-      "requirement": "Have commit access or recognition as a project maintainer; use a recognized open-source license and benefit the Clojure or ClojureScript community.",
-      "sourceUrl": "https://www.clojuriststogether.org/open-source/",
-      "checkedOn": "2026-12-07",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-clojurists-together",
-      "programId": "clojurists-together-annual-2027",
-      "id": "clojurists-together-annual-2027-requirement-2",
-      "category": "other",
-      "requirement": "Explain the planned work and other funding. Do not charge two funders for the same work.",
-      "sourceUrl": "https://www.clojuriststogether.org/open-source/",
-      "checkedOn": "2026-12-07",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-clojurists-together",
-      "programId": "clojurists-together-annual-2027",
-      "id": "clojurists-together-annual-2027-requirement-3",
-      "category": "other",
-      "requirement": "Past recipients must reapply. Annual recipients report every two months.",
-      "sourceUrl": "https://www.clojuriststogether.org/open-source/",
-      "checkedOn": "2026-12-07",
       "kind": "prerequisite"
     },
     {

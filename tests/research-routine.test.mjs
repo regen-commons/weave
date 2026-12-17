@@ -1,7 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {discoveryPlan, freshnessPlan} from '../scripts/research-plan.mjs';
+import {execFileSync} from 'node:child_process';
+import {deadlinePlan, discoveryPlan, freshnessPlan} from '../scripts/research-plan.mjs';
 import {nameProblems} from '../scripts/research-validation.mjs';
 
 const read = path => JSON.parse(fs.readFileSync(new URL('../'+path, import.meta.url)));
@@ -11,6 +12,35 @@ const coverage = read('research/search-coverage.json');
 const intervals = read('research/review-intervals.json');
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
 const cellIds = new Set(coverage.themes.flatMap(theme => coverage.places.map(place => theme.id+'/'+place.id)));
+
+test('public feed adapters, retries, matching and offline evidence boundaries', () => {
+  execFileSync('python3',['tests/discover_feeds_test.py'],{cwd:new URL('../', import.meta.url)});
+});
+
+test('December 16 priority revisions keep superseded terms and retire obsolete checks', () => {
+  const log = read('research/maintenance-review-log.json');
+  const run = log.runs.find(r=>r.id==='priority-review-2026-12-16');
+  const entries = log.entries.filter(e=>e.runId===run.id);
+  assert.deepEqual(entries.map(e=>e.recordKey),run.plan.orderedRecordKeys);
+  assert.equal(new Set(entries.map(e=>e.recordKey)).size,37);
+  assert.ok(entries.every(e=>e.verifiedOn===null));
+  for(const e of entries.filter(e=>e.retrieval==='failed')) {
+    assert.equal(e.fieldVerifiedOn,null);
+    assert.deepEqual(e.fields,[]);
+  }
+  const revisions=run.appliedRevisions.map(id=>read('research/revisions/'+id+'.json'));
+  const retired=revisions.filter(r=>r.afterProgram.application.route==='closed');
+  assert.equal(retired.length,18);
+  for(const r of retired) {
+    assert.equal(r.beforeProgram.application.closesOn,r.afterProgram.application.closesOn);
+    assert.deepEqual(r.screening,{conditions:[],rules:[]});
+    assert.notEqual(r.afterProgram.award.basis,'current_offer');
+  }
+  const act=revisions.find(r=>r.programId==='act-foundation-2027-scale-up-grants');
+  assert.equal(act.beforeProgram.application.deadlineInstant,'2026-12-18T22:59:00Z');
+  assert.equal(act.afterProgram.application.deadlineInstant,'2026-12-20T22:59:00Z');
+  assert.equal(act.sources.length,2);
+});
 
 test('every registry source says what it covers, how to reach it and how far to trust it', () => {
   const themes = new Set(coverage.themes.map(theme => theme.id));
@@ -96,6 +126,22 @@ const catalog = {funds: [
   {id: 'f2', name: 'Two', verifiedOn: '2026-07-01', enrichment: {programs: []}},
 ]};
 const failed = attemptedOn => ({fundId: 'f1', programId: 'flaky', attemptedOn, verifiedOn: null, result: 'failed'});
+
+test('manual first-use limit never displaces a feed or a previously searched source', () => {
+  const registry = {firstUsePerRun:1, sources:[...fixture.registry.sources,
+    {...fixture.registry.sources[2],id:'untried'}, {...fixture.registry.sources[2],id:'feed',feed:'https://example.org/'}]};
+  const plan=discoveryPlan({...fixture,registry,asOf:'2026-11-15'});
+  assert.equal(plan.sourcesDue,4);
+  assert.deepEqual(plan.sources.map(s=>s.id),['feed','new','weekly']);
+});
+
+test('daily monitor keeps recent checks, past active cutoffs and announced openings in view', () => {
+  const copy=structuredClone(catalog);
+  const rounds=copy.funds[0].enrichment.programs;
+  for(const date of ['2026-12-11','2026-12-12']) rounds.push(program(date,{route:'future',opensOn:date},'2026-11-20'));
+  assert.deepEqual(deadlinePlan({catalog:copy,intervals,asOf:'2026-11-20'}).deadlines.map(r=>r.id),
+    ['f1::passed','f1::checked','f1::closing','f1::2026-12-11']);
+});
 const log = {entries: [failed('2026-11-05'), failed('2026-11-12'), failed('2026-11-19'),
   {fundId: 'f1', programId: 'recent-closed', attemptedOn: '2026-10-01', verifiedOn: '2026-10-01', result: 'verified', nextReviewOn: '2026-11-15'}]};
 
@@ -112,6 +158,38 @@ test('a failed retrieval never counts as a verification', () => {
   const plan = freshnessPlan({catalog, log, intervals, asOf: '2026-11-20'});
   const flaky = [...plan.priority, ...plan.oldestDue].find(record => record.programId === 'flaky');
   assert.equal(flaky.lastVerifiedOn, '2026-11-18');
+});
+
+test('only a current cutoff check can defer a deadline reminder', () => {
+  const round = program('near', {route:'open', closesOn:'2026-12-18'}, '2026-12-02');
+  round.evidence[0].fields = ['programs.0.application'];
+  round.evidence.push({checkedOn:'2026-12-15',fields:['award']});
+  const catalog = {funds:[{id:'owner',enrichment:{programs:[round]}}]};
+  const check = (fields, result='partial') => freshnessPlan({catalog, intervals, asOf:'2026-12-16',
+    log:{entries:[{fundId:'owner',programId:'near',attemptedOn:'2026-12-15',
+      fieldVerifiedOn:'2026-12-15',fields,result}]}}).priority.length;
+  assert.equal(check(['award']), 1);
+  assert.equal(check(['application.note','application.route','application.url']), 1);
+  assert.equal(check(['application.closesOn'], 'failed'), 1);
+  assert.equal(check(['application.closesOn']), 0);
+  assert.equal(check(['application']), 0);
+  const due = freshnessPlan({catalog,intervals,asOf:'2026-12-16',log:{entries:[]}}).priority[0];
+  assert.equal(due.lastVerifiedOn,'2026-12-02');
+  assert.equal(due.lastCutoffCheckOn,'2026-12-02');
+  assert.equal(due.lastFieldCheckOn,'2026-12-15');
+  assert.equal(due.dueOn,'2027-01-01');
+});
+
+test('weekly reviews reserve space outside the last pass and rotate follow-ups', () => {
+  const catalog = {funds:Array.from({length:8}, (_,i)=>({id:'fund'+i, verifiedOn:'2026-01-01'}))};
+  const entries = [0,1,2,3].map(i=>({fundId:'fund'+i,runId:'last',attemptedOn:'2026-12-03',result:'partial'}));
+  const plan = () => freshnessPlan({catalog, intervals:{...intervals, oldestDuePerRun:5, followupsPerRun:2},
+    asOf:'2026-12-16',log:{entries,runs:[{id:'last',runType:'thursday-freshness',localDate:'2026-12-03'}]}});
+  assert.deepEqual(plan().oldestDue.map(r=>r.fundId), ['fund0','fund1','fund4','fund5','fund6']);
+  entries.push({fundId:'fund0',attemptedOn:'2026-12-15',result:'failed'});
+  assert.deepEqual(plan().oldestDue.map(r=>r.fundId), ['fund1','fund2','fund4','fund5','fund6']);
+  entries.length=1;
+  assert.equal(new Set(plan().oldestDue.map(r=>r.id)).size,5);
 });
 
 test('the verification standard states the intervals the planner applies', () => {

@@ -1,0 +1,748 @@
+{
+  "version": 1,
+  "id": "2026-12-16-priority-024",
+  "fundId": "recSZN9ckNi2cuE1y",
+  "programId": "beni-confiscati-alle-mafie-2026-initiative",
+  "expectedFundSha256": "04ad4e18fadc150fec43e2c0c1d91a7c593daa6b3e83729b1c1290a48c1e0a7a",
+  "reviewedOn": "2026-12-16",
+  "reason": "The published December 10, 2026 deadline has passed. The funder allowed changes based on available resources. No later date appeared in the notice.",
+  "afterProgram": {
+    "id": "beni-confiscati-alle-mafie-2026-initiative",
+    "name": "Beni confiscati alle mafie: 2026 initiative",
+    "instrument": "grant",
+    "focus": [
+      "community assets",
+      "anti-mafia social reuse",
+      "local development"
+    ],
+    "beneficiaries": [],
+    "geography": {
+      "workCountries": [
+        "IT"
+      ],
+      "applicantCountries": [],
+      "scope": "Confiscated assets in Basilicata, Calabria, Campania, Puglia, Sardinia or Sicily.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [],
+      "fiscalSponsorship": "unknown",
+      "requirements": [
+        "Third-sector-led partnership of at least three organizations, at least two from the third sector.",
+        "First engagement in this civil-network pathway; asset not previously funded by the foundation.",
+        "Sustainable social, cultural or economic reuse for local community benefit."
+      ],
+      "exclusions": []
+    },
+    "award": {
+      "currency": "EUR",
+      "min": null,
+      "max": 400000,
+      "durationMonths": null,
+      "basis": "historical",
+      "note": "Maximum EUR 400,000 per selected project; EUR 2 million is the total 2026 allocation."
+    },
+    "application": {
+      "route": "closed",
+      "url": "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+      "opensOn": null,
+      "closesOn": "2026-12-10",
+      "deadlineInstant": null,
+      "note": "The published December 10, 2026 deadline has passed. The funder allowed changes based on available resources. No later date appeared in the notice."
+    },
+    "costs": {
+      "supported": [],
+      "excluded": []
+    },
+    "evidence": [
+      {
+        "fields": [
+          "programs.0.focus",
+          "programs.0.beneficiaries",
+          "programs.0.geography",
+          "programs.0.applicants",
+          "programs.0.award",
+          "programs.0.application",
+          "programs.0.costs"
+        ],
+        "url": "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+        "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+        "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+        "checkedOn": "2026-12-16",
+        "fields": [
+          "application.route",
+          "application.note",
+          "award.basis"
+        ],
+        "note": "The published December 10, 2026 deadline has passed. The funder allowed changes based on available resources. No later date appeared in the notice."
+      }
+    ],
+    "unknowns": [
+      "Lead-applicant registration/history and any co-financing conditions require the full regulation.",
+      "Fiscal sponsorship and the deadline’s cutoff time are not addressed in the reviewed summary."
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+      "checkedOn": "2026-12-16",
+      "title": "Fondazione Con Il Sud funding notice"
+    }
+  ],
+  "screening": {
+    "conditions": [],
+    "rules": []
+  },
+  "beforeProgram": {
+    "id": "beni-confiscati-alle-mafie-2026-initiative",
+    "name": "Beni confiscati alle mafie: 2026 initiative",
+    "instrument": "grant",
+    "focus": [
+      "community assets",
+      "anti-mafia social reuse",
+      "local development"
+    ],
+    "beneficiaries": [],
+    "geography": {
+      "workCountries": [
+        "IT"
+      ],
+      "applicantCountries": [],
+      "scope": "Confiscated assets in Basilicata, Calabria, Campania, Puglia, Sardinia or Sicily.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [],
+      "fiscalSponsorship": "unknown",
+      "requirements": [
+        "Third-sector-led partnership of at least three organizations, at least two from the third sector.",
+        "First engagement in this civil-network pathway; asset not previously funded by the foundation.",
+        "Sustainable social, cultural or economic reuse for local community benefit."
+      ],
+      "exclusions": []
+    },
+    "award": {
+      "currency": "EUR",
+      "min": null,
+      "max": 400000,
+      "durationMonths": null,
+      "basis": "current_offer",
+      "note": "Maximum EUR 400,000 per selected project; EUR 2 million is the total 2026 allocation."
+    },
+    "application": {
+      "route": "open",
+      "url": "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+      "opensOn": null,
+      "closesOn": "2026-12-10",
+      "deadlineInstant": null,
+      "note": "Initial abstract then supported executive-proposal development; closing may change with remaining resources."
+    },
+    "costs": {
+      "supported": [],
+      "excluded": []
+    },
+    "evidence": [
+      {
+        "fields": [
+          "programs.0.focus",
+          "programs.0.beneficiaries",
+          "programs.0.geography",
+          "programs.0.applicants",
+          "programs.0.award",
+          "programs.0.application",
+          "programs.0.costs"
+        ],
+        "url": "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+        "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+        "checkedOn": "2026-10-15"
+      }
+    ],
+    "unknowns": [
+      "Lead-applicant registration/history and any co-financing conditions require the full regulation.",
+      "Fiscal sponsorship and the deadline’s cutoff time are not addressed in the reviewed summary."
+    ]
+  },
+  "priorFundRecord": {
+    "id": "recSZN9ckNi2cuE1y",
+    "name": "Fondazione Con Il Sud",
+    "displayName": "Fondazione Con Il Sud",
+    "program": "Beni confiscati alle mafie: 2026 initiative",
+    "description": "Fondazione Con il Sud supports social cohesion and development in southern Italy through third-sector and community initiatives.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Employment & livelihoods",
+      "Education & childhood development",
+      "Governance & civic engagement",
+      "Livelihoods, employment & opportunity",
+      "Business & entrepreneurship"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "approaches": [
+      "Networks",
+      "Collaboration",
+      "Place-based"
+    ],
+    "grantBands": [
+      "Medium",
+      "Large"
+    ],
+    "website": "https://www.fondazioneconilsud.it",
+    "evidenceUrl": "https://www.fondazioneconilsud.it/bilancio-di-missione/",
+    "additionalSources": [
+      "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "open",
+    "accessDetail": "Initial abstract then supported executive-proposal development; closing may change with remaining resources.",
+    "amount": "Maximum EUR 400,000 per selected project; EUR 2 million is the total 2026 allocation.",
+    "timing": "Initial abstract then supported executive-proposal development; closing may change with remaining resources.",
+    "deadlineDate": "2026-12-10",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [],
+    "fieldsFilled": 12,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "recSZN9ckNi2cuE1y",
+      "researchedOn": "2026-10-15",
+      "name": "Fondazione Con Il Sud",
+      "summary": "Fondazione Con il Sud supports social cohesion and development in southern Italy through third-sector and community initiatives.",
+      "themes": [],
+      "regions": [],
+      "focus": [
+        "Social cohesion",
+        "Southern Italy",
+        "Third-sector development"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "beni-confiscati-alle-mafie-2026-initiative",
+          "name": "Beni confiscati alle mafie: 2026 initiative",
+          "instrument": "grant",
+          "focus": [
+            "community assets",
+            "anti-mafia social reuse",
+            "local development"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [
+              "IT"
+            ],
+            "applicantCountries": [],
+            "scope": "Confiscated assets in Basilicata, Calabria, Campania, Puglia, Sardinia or Sicily.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Third-sector-led partnership of at least three organizations, at least two from the third sector.",
+              "First engagement in this civil-network pathway; asset not previously funded by the foundation.",
+              "Sustainable social, cultural or economic reuse for local community benefit."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "EUR",
+            "min": null,
+            "max": 400000,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "Maximum EUR 400,000 per selected project; EUR 2 million is the total 2026 allocation."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+            "opensOn": null,
+            "closesOn": "2026-12-10",
+            "deadlineInstant": null,
+            "note": "Initial abstract then supported executive-proposal development; closing may change with remaining resources."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.focus",
+                "programs.0.beneficiaries",
+                "programs.0.geography",
+                "programs.0.applicants",
+                "programs.0.award",
+                "programs.0.application",
+                "programs.0.costs"
+              ],
+              "url": "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+              "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "Lead-applicant registration/history and any co-financing conditions require the full regulation.",
+            "Fiscal sponsorship and the deadline’s cutoff time are not addressed in the reviewed summary."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.fondazioneconilsud.it/bilancio-di-missione/",
+          "title": "Fondazione Con Il Sud — official source",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+          "title": "Beni confiscati alle mafie — 2026 initiative — official policy",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus"
+          ],
+          "url": "https://www.fondazioneconilsud.it/bilancio-di-missione/",
+          "note": "Fondazione Con il Sud supports social cohesion and development in southern Italy through third-sector and community initiatives.",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "Followed an Italian selected-project news item to the current 2026 regulation page. Verified active December deadline, explicit per-project ceiling and partnership/asset limits, separating the total pool and historical recipients."
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "beni-confiscati-alle-mafie-2026-initiative",
+    "followUp": {
+      "checkedOn": "2026-10-15",
+      "sourceRecordId": "recSZN9ckNi2cuE1y",
+      "previousStatus": "source_reviewed",
+      "outcome": "program_terms_added",
+      "sources": [
+        {
+          "url": "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+          "title": "Beni confiscati alle mafie — 2026 initiative",
+          "outcome": "policy"
+        }
+      ],
+      "notes": "Followed an Italian selected-project news item to the current 2026 regulation page. Verified active December deadline, explicit per-project ceiling and partnership/asset limits, separating the total pool and historical recipients.",
+      "remainingGaps": []
+    }
+  },
+  "retainedSources": [
+    {
+      "url": "https://www.fondazioneconilsud.it/bilancio-di-missione/",
+      "title": "Fondazione Con Il Sud — official source",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+      "title": "Beni confiscati alle mafie — 2026 initiative — official policy",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+      "checkedOn": "2026-12-16",
+      "title": "Fondazione Con Il Sud funding notice"
+    }
+  ],
+  "changedFields": [
+    "award",
+    "application",
+    "evidence"
+  ],
+  "changedPaths": [
+    "application.note",
+    "application.route",
+    "award.basis"
+  ],
+  "edits": [
+    {
+      "path": "research/expanded-2.json",
+      "keys": [
+        60,
+        "programs",
+        0
+      ],
+      "before": {
+        "id": "beni-confiscati-alle-mafie-2026-initiative",
+        "name": "Beni confiscati alle mafie: 2026 initiative",
+        "instrument": "grant",
+        "focus": [
+          "community assets",
+          "anti-mafia social reuse",
+          "local development"
+        ],
+        "beneficiaries": [],
+        "geography": {
+          "workCountries": [
+            "IT"
+          ],
+          "applicantCountries": [],
+          "scope": "Confiscated assets in Basilicata, Calabria, Campania, Puglia, Sardinia or Sicily.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [],
+          "fiscalSponsorship": "unknown",
+          "requirements": [
+            "Third-sector-led partnership of at least three organizations, at least two from the third sector.",
+            "First engagement in this civil-network pathway; asset not previously funded by the foundation.",
+            "Sustainable social, cultural or economic reuse for local community benefit."
+          ],
+          "exclusions": []
+        },
+        "award": {
+          "currency": "EUR",
+          "min": null,
+          "max": 400000,
+          "durationMonths": null,
+          "basis": "current_offer",
+          "note": "Maximum EUR 400,000 per selected project; EUR 2 million is the total 2026 allocation."
+        },
+        "application": {
+          "route": "open",
+          "url": "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+          "opensOn": null,
+          "closesOn": "2026-12-10",
+          "deadlineInstant": null,
+          "note": "Initial abstract then supported executive-proposal development; closing may change with remaining resources."
+        },
+        "costs": {
+          "supported": [],
+          "excluded": []
+        },
+        "evidence": [
+          {
+            "fields": [
+              "programs.0.focus",
+              "programs.0.beneficiaries",
+              "programs.0.geography",
+              "programs.0.applicants",
+              "programs.0.award",
+              "programs.0.application",
+              "programs.0.costs"
+            ],
+            "url": "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+            "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+            "checkedOn": "2026-10-15"
+          }
+        ],
+        "unknowns": [
+          "Lead-applicant registration/history and any co-financing conditions require the full regulation.",
+          "Fiscal sponsorship and the deadline’s cutoff time are not addressed in the reviewed summary."
+        ]
+      },
+      "after": {
+        "id": "beni-confiscati-alle-mafie-2026-initiative",
+        "name": "Beni confiscati alle mafie: 2026 initiative",
+        "instrument": "grant",
+        "focus": [
+          "community assets",
+          "anti-mafia social reuse",
+          "local development"
+        ],
+        "beneficiaries": [],
+        "geography": {
+          "workCountries": [
+            "IT"
+          ],
+          "applicantCountries": [],
+          "scope": "Confiscated assets in Basilicata, Calabria, Campania, Puglia, Sardinia or Sicily.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [],
+          "fiscalSponsorship": "unknown",
+          "requirements": [
+            "Third-sector-led partnership of at least three organizations, at least two from the third sector.",
+            "First engagement in this civil-network pathway; asset not previously funded by the foundation.",
+            "Sustainable social, cultural or economic reuse for local community benefit."
+          ],
+          "exclusions": []
+        },
+        "award": {
+          "currency": "EUR",
+          "min": null,
+          "max": 400000,
+          "durationMonths": null,
+          "basis": "historical",
+          "note": "Maximum EUR 400,000 per selected project; EUR 2 million is the total 2026 allocation."
+        },
+        "application": {
+          "route": "closed",
+          "url": "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+          "opensOn": null,
+          "closesOn": "2026-12-10",
+          "deadlineInstant": null,
+          "note": "The published December 10, 2026 deadline has passed. The funder allowed changes based on available resources. No later date appeared in the notice."
+        },
+        "costs": {
+          "supported": [],
+          "excluded": []
+        },
+        "evidence": [
+          {
+            "fields": [
+              "programs.0.focus",
+              "programs.0.beneficiaries",
+              "programs.0.geography",
+              "programs.0.applicants",
+              "programs.0.award",
+              "programs.0.application",
+              "programs.0.costs"
+            ],
+            "url": "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+            "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+            "checkedOn": "2026-10-15"
+          },
+          {
+            "url": "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+            "checkedOn": "2026-12-16",
+            "fields": [
+              "application.route",
+              "application.note",
+              "award.basis"
+            ],
+            "note": "The published December 10, 2026 deadline has passed. The funder allowed changes based on available resources. No later date appeared in the notice."
+          }
+        ],
+        "unknowns": [
+          "Lead-applicant registration/history and any co-financing conditions require the full regulation.",
+          "Fiscal sponsorship and the deadline’s cutoff time are not addressed in the reviewed summary."
+        ]
+      }
+    },
+    {
+      "path": "research/expanded-2.json",
+      "keys": [
+        60,
+        "sources"
+      ],
+      "before": [
+        {
+          "url": "https://www.fondazioneconilsud.it/bilancio-di-missione/",
+          "title": "Fondazione Con Il Sud — official source",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+          "title": "Beni confiscati alle mafie — 2026 initiative — official policy",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "after": [
+        {
+          "url": "https://www.fondazioneconilsud.it/bilancio-di-missione/",
+          "title": "Fondazione Con Il Sud — official source",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+          "title": "Beni confiscati alle mafie — 2026 initiative — official policy",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+          "checkedOn": "2026-12-16",
+          "title": "Fondazione Con Il Sud funding notice"
+        }
+      ]
+    }
+  ],
+  "beforeFileSha256": {
+    "research/expanded-2.json": "a9a51fbab5365248d1859df3630cabba2a76ff25de92a6b2dc8c6647e2ac4dd2"
+  },
+  "resultFundRecord": {
+    "id": "recSZN9ckNi2cuE1y",
+    "name": "Fondazione Con Il Sud",
+    "displayName": "Fondazione Con Il Sud",
+    "program": "Beni confiscati alle mafie: 2026 initiative",
+    "description": "Fondazione Con il Sud supports social cohesion and development in southern Italy through third-sector and community initiatives.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Employment & livelihoods",
+      "Education & childhood development",
+      "Governance & civic engagement",
+      "Livelihoods, employment & opportunity",
+      "Business & entrepreneurship"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "approaches": [
+      "Networks",
+      "Collaboration",
+      "Place-based"
+    ],
+    "grantBands": [
+      "Medium",
+      "Large"
+    ],
+    "website": "https://www.fondazioneconilsud.it",
+    "evidenceUrl": "https://www.fondazioneconilsud.it/bilancio-di-missione/",
+    "additionalSources": [
+      "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+      "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "closed",
+    "accessDetail": "The published December 10, 2026 deadline has passed. The funder allowed changes based on available resources. No later date appeared in the notice.",
+    "amount": "Maximum EUR 400,000 per selected project; EUR 2 million is the total 2026 allocation.",
+    "timing": "The published December 10, 2026 deadline has passed. The funder allowed changes based on available resources. No later date appeared in the notice.",
+    "deadlineDate": "2026-12-10",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [],
+    "fieldsFilled": 12,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "recSZN9ckNi2cuE1y",
+      "researchedOn": "2026-10-15",
+      "name": "Fondazione Con Il Sud",
+      "summary": "Fondazione Con il Sud supports social cohesion and development in southern Italy through third-sector and community initiatives.",
+      "themes": [],
+      "regions": [],
+      "focus": [
+        "Social cohesion",
+        "Southern Italy",
+        "Third-sector development"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "beni-confiscati-alle-mafie-2026-initiative",
+          "name": "Beni confiscati alle mafie: 2026 initiative",
+          "instrument": "grant",
+          "focus": [
+            "community assets",
+            "anti-mafia social reuse",
+            "local development"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [
+              "IT"
+            ],
+            "applicantCountries": [],
+            "scope": "Confiscated assets in Basilicata, Calabria, Campania, Puglia, Sardinia or Sicily.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Third-sector-led partnership of at least three organizations, at least two from the third sector.",
+              "First engagement in this civil-network pathway; asset not previously funded by the foundation.",
+              "Sustainable social, cultural or economic reuse for local community benefit."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "EUR",
+            "min": null,
+            "max": 400000,
+            "durationMonths": null,
+            "basis": "historical",
+            "note": "Maximum EUR 400,000 per selected project; EUR 2 million is the total 2026 allocation."
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+            "opensOn": null,
+            "closesOn": "2026-12-10",
+            "deadlineInstant": null,
+            "note": "The published December 10, 2026 deadline has passed. The funder allowed changes based on available resources. No later date appeared in the notice."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.focus",
+                "programs.0.beneficiaries",
+                "programs.0.geography",
+                "programs.0.applicants",
+                "programs.0.award",
+                "programs.0.application",
+                "programs.0.costs"
+              ],
+              "url": "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+              "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "url": "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+              "checkedOn": "2026-12-16",
+              "fields": [
+                "application.route",
+                "application.note",
+                "award.basis"
+              ],
+              "note": "The published December 10, 2026 deadline has passed. The funder allowed changes based on available resources. No later date appeared in the notice."
+            }
+          ],
+          "unknowns": [
+            "Lead-applicant registration/history and any co-financing conditions require the full regulation.",
+            "Fiscal sponsorship and the deadline’s cutoff time are not addressed in the reviewed summary."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.fondazioneconilsud.it/bilancio-di-missione/",
+          "title": "Fondazione Con Il Sud — official source",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+          "title": "Beni confiscati alle mafie — 2026 initiative — official policy",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+          "checkedOn": "2026-12-16",
+          "title": "Fondazione Con Il Sud funding notice"
+        }
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus"
+          ],
+          "url": "https://www.fondazioneconilsud.it/bilancio-di-missione/",
+          "note": "Fondazione Con il Sud supports social cohesion and development in southern Italy through third-sector and community initiatives.",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "Followed an Italian selected-project news item to the current 2026 regulation page. Verified active December deadline, explicit per-project ceiling and partnership/asset limits, separating the total pool and historical recipients."
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "beni-confiscati-alle-mafie-2026-initiative",
+    "followUp": {
+      "checkedOn": "2026-10-15",
+      "sourceRecordId": "recSZN9ckNi2cuE1y",
+      "previousStatus": "source_reviewed",
+      "outcome": "program_terms_added",
+      "sources": [
+        {
+          "url": "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+          "title": "Beni confiscati alle mafie — 2026 initiative",
+          "outcome": "policy"
+        }
+      ],
+      "notes": "Followed an Italian selected-project news item to the current 2026 regulation page. Verified active December deadline, explicit per-project ceiling and partnership/asset limits, separating the total pool and historical recipients.",
+      "remainingGaps": []
+    }
+  }
+}

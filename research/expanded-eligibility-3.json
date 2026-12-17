@@ -39,19 +39,6 @@
       "localRequirement": "British Columbia First Nations communities and the administering Council programme requirements."
     },
     {
-      "fundId": "recUpaIA3NSYYQY8w",
-      "programId": "community-grants",
-      "field": "benefitCountries",
-      "operator": "only",
-      "values": [
-        "CA"
-      ],
-      "sourceUrl": "https://www.wpgfdn.org/granting/community-grants/",
-      "checkedOn": "2026-10-16",
-      "reason": "Community Grants must primarily benefit Winnipeg residents, including projects taking place elsewhere. Canadian benefit alone is insufficient.",
-      "localRequirement": "Primary benefit to Winnipeg residents."
-    },
-    {
       "fundId": "reclxU78tRp1kn2rw",
       "programId": "liveability-sustainability-innovations",
       "field": "benefitCountries",

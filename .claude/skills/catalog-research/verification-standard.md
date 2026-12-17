@@ -96,7 +96,7 @@ read those too.
 
 | What | Recheck within |
 |---|---|
-| A program closing within 21 days | 7 days of the last field check |
+| A program closing within 21 days | 7 days of the last cutoff check |
 | Route and dates of an `open`, `rolling`, `inquiry`, `future`, `unconfirmed` or `unverified` program | 30 days |
 | Route of a `closed`, `relationship`, `restricted` or `directory` program, or a funder with no program | 90 days |
 | Eligibility, award, geography and costs of an active program | 90 days, and whenever a new round opens |
@@ -106,7 +106,12 @@ read those too.
 A run can set an earlier `nextReviewOn` for one record, such as an unresolved conflict
 or a call due to open. It cannot set a later one than the interval gives.
 
-Past these limits a record is overdue, not wrong. Report what is overdue. Never
+Only a whole review, an application review or a check of the closing date or
+deadline instant resets the closing reminder. Checking an amount, an application
+link or an opening date cannot defer it. Daily monitoring still includes recent
+checks so that an amendment can be caught before the next weekly review.
+
+Past these limits a record is overdue. Report what is overdue. Never
 advance a date to clear the queue.
 
 ## Recording a check

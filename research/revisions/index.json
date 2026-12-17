@@ -215,6 +215,101 @@
       "id": "2026-12-03-freshness-116",
       "path": "research/revisions/2026-12-03-freshness-116.json",
       "sha256": "9d5931c6ff2c9d2cb5d5c367fe2a45b10fef4a9edd17b730c20d8d6756b69ee3"
+    },
+    {
+      "id": "2026-12-16-priority-008",
+      "path": "research/revisions/2026-12-16-priority-008.json",
+      "sha256": "5b3025974bbde02b1165e3e4033c1bbb5ce061e1ce62932c9e04c7d49863f0e6"
+    },
+    {
+      "id": "2026-12-16-priority-009",
+      "path": "research/revisions/2026-12-16-priority-009.json",
+      "sha256": "3efc44ebf27daf1dc73c8bf289bfa63fc209256732436aea3f20e17b08609831"
+    },
+    {
+      "id": "2026-12-16-priority-010",
+      "path": "research/revisions/2026-12-16-priority-010.json",
+      "sha256": "9a90a99b45ef00af1b1d351b56f98f6dc3d5b72914b7b9976ca03ddf59da41f5"
+    },
+    {
+      "id": "2026-12-16-priority-012",
+      "path": "research/revisions/2026-12-16-priority-012.json",
+      "sha256": "1ebc9bba0788b9f6e03fec8e9400e80cbfb77fc2eb4daf7a6af3a6d217a229f0"
+    },
+    {
+      "id": "2026-12-16-priority-013",
+      "path": "research/revisions/2026-12-16-priority-013.json",
+      "sha256": "9d81c420f8320f605d82498da42e2d1b0dbd2c1e3cfd2f2ae0dc353176a59a30"
+    },
+    {
+      "id": "2026-12-16-priority-014",
+      "path": "research/revisions/2026-12-16-priority-014.json",
+      "sha256": "1902c5e9c6a65f2c6769f505cc160ca7470cd73488c4df9631812202a1775b84"
+    },
+    {
+      "id": "2026-12-16-priority-016",
+      "path": "research/revisions/2026-12-16-priority-016.json",
+      "sha256": "64f2e5825dd1c9f302edf7a2f5c19e6dd76caad4f08c11b3ca70af0f06d596af"
+    },
+    {
+      "id": "2026-12-16-priority-017",
+      "path": "research/revisions/2026-12-16-priority-017.json",
+      "sha256": "7101aff55315e54bc5cfc67891301b07f80216b7595fbd630c84b51e4443868d"
+    },
+    {
+      "id": "2026-12-16-priority-018",
+      "path": "research/revisions/2026-12-16-priority-018.json",
+      "sha256": "3d04c8b1fd901d8943fab2f55b354448e37bee05a2f4331f2dd0ecc480031076"
+    },
+    {
+      "id": "2026-12-16-priority-019",
+      "path": "research/revisions/2026-12-16-priority-019.json",
+      "sha256": "703d1753b046180708947782021c07501e078b031d7eb024196985a4b613b9fa"
+    },
+    {
+      "id": "2026-12-16-priority-020",
+      "path": "research/revisions/2026-12-16-priority-020.json",
+      "sha256": "949a76f10eb51ec73693b00a323d344f40e71342bb31167c59773621fd1df240"
+    },
+    {
+      "id": "2026-12-16-priority-021",
+      "path": "research/revisions/2026-12-16-priority-021.json",
+      "sha256": "efe6a4073fcb38f02c4b45da6d98e823071184b568492639d6804f1c32c76ab0"
+    },
+    {
+      "id": "2026-12-16-priority-022",
+      "path": "research/revisions/2026-12-16-priority-022.json",
+      "sha256": "22f70bf9361d2f6542853ef5076c0c18856aa0817c6c66a48a052d4220cb423e"
+    },
+    {
+      "id": "2026-12-16-priority-023",
+      "path": "research/revisions/2026-12-16-priority-023.json",
+      "sha256": "b4e3116c658fd6ead31b4ba554e003e66201c57dbdafb8b12d3a250900d48d35"
+    },
+    {
+      "id": "2026-12-16-priority-024",
+      "path": "research/revisions/2026-12-16-priority-024.json",
+      "sha256": "93b3d6c57b116fe2b7287000771e43edcd71a345084524fa96584e4415e906fe"
+    },
+    {
+      "id": "2026-12-16-priority-025",
+      "path": "research/revisions/2026-12-16-priority-025.json",
+      "sha256": "963784002175db7d12bafe10074d8b4895c98f5dd946c2571ee0e18cbfca3802"
+    },
+    {
+      "id": "2026-12-16-priority-030",
+      "path": "research/revisions/2026-12-16-priority-030.json",
+      "sha256": "78e21dc23ca8216e4cb7ac3ec9cd6acb5df3ebb1fa629a1286c5fd9c419b034b"
+    },
+    {
+      "id": "2026-12-16-priority-006",
+      "path": "research/revisions/2026-12-16-priority-006.json",
+      "sha256": "2dc1be88045828bf30bf6d4791bb3ab16134ac0d3cc90bc72302eb9511485ebc"
+    },
+    {
+      "id": "2026-12-16-priority-007",
+      "path": "research/revisions/2026-12-16-priority-007.json",
+      "sha256": "7f993ba7ed3037d79a9607da68d9866258cf6e3da0b925505b4a3e489bae4c3f"
     }
   ]
 }

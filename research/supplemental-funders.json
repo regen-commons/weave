@@ -1184,16 +1184,16 @@
               "min": null,
               "max": 20000,
               "durationMonths": 3,
-              "basis": "current_offer",
+              "basis": "historical",
               "note": "Up to USD 20,000 for an initial pilot; a seed grant awarded through competition."
             },
             "application": {
-              "route": "open",
+              "route": "closed",
               "url": "https://d-prize.org/",
               "opensOn": "2026-09-14",
               "closesOn": "2026-12-06",
               "deadlineInstant": null,
-              "note": "Owner extension page offers December 6, 2026 to applicants who register for extra time. Main call says midnight PT; ambiguity remains, exact instant stays null."
+              "note": "The extended application window for registered applicants ended December 6, 2026. The meaning of midnight remains uncertain."
             },
             "costs": {
               "supported": [],
@@ -1249,6 +1249,16 @@
                   "unknowns"
                 ],
                 "note": "Owner extension page offers December 6, 2026 to applicants who register for extra time. Main call says midnight PT; ambiguity remains, exact instant stays null."
+              },
+              {
+                "url": "https://d-prize.org/extension",
+                "checkedOn": "2026-12-16",
+                "fields": [
+                  "application.route",
+                  "application.note",
+                  "award.basis"
+                ],
+                "note": "The extended application window for registered applicants ended December 6, 2026. The meaning of midnight remains uncertain."
               }
             ],
             "unknowns": [
@@ -1282,6 +1292,11 @@
             "url": "https://d-prize.org/extension",
             "title": "D-Prize: Fall 2026 competition: freshness review",
             "checkedOn": "2026-12-03"
+          },
+          {
+            "url": "https://d-prize.org/extension",
+            "checkedOn": "2026-12-16",
+            "title": "D-Prize funding notice"
           }
         ],
         "researchNotes": "Official program terms checked October 29, 2026. Eligibility requires applicant-level review; closed and conditional future rounds remain labeled. Deadline timezone: Pacific Time; literal midnight wording. ",
@@ -14545,16 +14560,16 @@
               "min": 12000,
               "max": 12000,
               "durationMonths": null,
-              "basis": "current_offer",
+              "basis": "historical",
               "note": ""
             },
             "application": {
-              "route": "open",
+              "route": "closed",
               "url": "https://culture.lacity.gov/grants/near-co-op",
               "opensOn": null,
               "closesOn": "2026-10-30",
               "deadlineInstant": null,
-              "note": "October 30, 11:59 pm; timezone not explicit. Reimbursement contract, subject to city budget."
+              "note": "The City of Los Angeles marks both NEAR and CO-UP closed. The October 30, 2026 deadline was 11:59 p.m. with no stated time zone."
             },
             "costs": {
               "supported": [],
@@ -14572,6 +14587,16 @@
                 "url": "https://culture.lacity.gov/grants/near-co-op",
                 "note": "Official program evidence for the stated terms; limits and source conflicts remain in application notes and unknowns.",
                 "checkedOn": "2026-10-29"
+              },
+              {
+                "url": "https://culture.lacity.gov/grants/near-co-op",
+                "checkedOn": "2026-12-16",
+                "fields": [
+                  "application.route",
+                  "application.note",
+                  "award.basis"
+                ],
+                "note": "The City of Los Angeles marks both NEAR and CO-UP closed. The October 30, 2026 deadline was 11:59 p.m. with no stated time zone."
               }
             ],
             "unknowns": [
@@ -14609,16 +14634,16 @@
               "min": 15000,
               "max": 15000,
               "durationMonths": null,
-              "basis": "current_offer",
+              "basis": "historical",
               "note": ""
             },
             "application": {
-              "route": "open",
+              "route": "closed",
               "url": "https://culture.lacity.gov/grants/near-co-op",
               "opensOn": null,
               "closesOn": "2026-10-30",
               "deadlineInstant": null,
-              "note": "October 30, 11:59 pm; timezone unstated. Reimbursement: $12,000 artist/$3,000 administration; budget contingent."
+              "note": "The City of Los Angeles marks both NEAR and CO-UP closed. The October 30, 2026 deadline was 11:59 p.m. with no stated time zone."
             },
             "costs": {
               "supported": [],
@@ -14636,6 +14661,16 @@
                 "url": "https://culture.lacity.gov/grants/near-co-op",
                 "note": "Official program evidence for the stated terms; limits and source conflicts remain in application notes and unknowns.",
                 "checkedOn": "2026-10-29"
+              },
+              {
+                "url": "https://culture.lacity.gov/grants/near-co-op",
+                "checkedOn": "2026-12-16",
+                "fields": [
+                  "application.route",
+                  "application.note",
+                  "award.basis"
+                ],
+                "note": "The City of Los Angeles marks both NEAR and CO-UP closed. The October 30, 2026 deadline was 11:59 p.m. with no stated time zone."
               }
             ],
             "unknowns": [
@@ -14810,6 +14845,11 @@
             "url": "https://dcaredesign.org/artsactivate/",
             "title": "Public-Space Activation Fund — intake unconfirmed",
             "checkedOn": "2026-10-29"
+          },
+          {
+            "url": "https://culture.lacity.gov/grants/near-co-op",
+            "checkedOn": "2026-12-16",
+            "title": "Los Angeles Department of Cultural Affairs funding notice"
           }
         ],
         "researchNotes": "Public official-source review of historical leads. This records the named programs only; closed rounds and unresolved terms remain explicit.",
@@ -14918,12 +14958,12 @@
               "note": "Approximately USD 15 million available for the round, not a per-award amount."
             },
             "application": {
-              "route": "open",
+              "route": "closed",
               "url": "https://water.ca.gov/CNRAHome/grants/youth",
               "opensOn": "2026-09-21",
               "closesOn": "2026-11-04",
               "deadlineInstant": null,
-              "note": "Concepts due November 4, 2026; source says midnight without an explicit timezone. January invitations and March 2027 full proposals are later stages. Source indexed successfully; direct retrieval subsequently returned 403."
+              "note": "California’s official grants data lists round 4 as closed. The November 4 concept deadline has passed. Later invitations do not reopen intake."
             },
             "costs": {
               "supported": [],
@@ -14949,6 +14989,15 @@
                 "url": "https://raptr.resources.ca.gov/GrantDefinitions/PublicIndex",
                 "note": "Supplementary official context; see application notes for the source comparison.",
                 "checkedOn": "2026-10-29"
+              },
+              {
+                "url": "https://data.ca.gov/%40california-state-library/california-grants-portal",
+                "checkedOn": "2026-12-16",
+                "fields": [
+                  "application.route",
+                  "application.note"
+                ],
+                "note": "California’s official grants data lists round 4 as closed. The November 4 concept deadline has passed. Later invitations do not reopen intake."
               }
             ],
             "unknowns": [
@@ -14967,6 +15016,11 @@
             "url": "https://raptr.resources.ca.gov/GrantDefinitions/PublicIndex",
             "title": "Youth Community Access — round 4 — supplementary official evidence",
             "checkedOn": "2026-10-29"
+          },
+          {
+            "url": "https://data.ca.gov/%40california-state-library/california-grants-portal",
+            "checkedOn": "2026-12-16",
+            "title": "California Natural Resources Agency funding notice"
           }
         ],
         "researchNotes": "Public official-source review of historical leads. This records the named programs only; closed rounds and unresolved terms remain explicit.",
@@ -18442,16 +18496,16 @@
               "min": null,
               "max": null,
               "durationMonths": null,
-              "basis": "current_offer",
+              "basis": "historical",
               "note": "No per-grant limit specified. The 2026 $30k pool is shared across grants and sponsorships. Guidelines describe prior awards under AUD 5,000; that is historical, not a current cap or confirmed 2026 denomination."
             },
             "application": {
-              "route": "open",
+              "route": "closed",
               "url": "https://linux.org.au/grants-program/",
               "opensOn": null,
               "closesOn": "2026-11-15",
               "deadlineInstant": "2026-11-16T11:59:00Z",
-              "note": "Closes November 15, 23:59 anywhere on Earth (UTC−12). Two-week public consultation precedes Council review. Completion by year-end is a general aim; timelines are negotiable."
+              "note": "Linux Australia marks its grants program closed. The 2026 project round has ended."
             },
             "costs": {
               "supported": [
@@ -18484,6 +18538,16 @@
                 ],
                 "note": "Linked submission guidelines: budget justification, no individual award bounds, historical AUD examples and hardware conditions.",
                 "checkedOn": "2026-10-29"
+              },
+              {
+                "url": "https://linux.org.au/grants-program/",
+                "checkedOn": "2026-12-16",
+                "fields": [
+                  "application.route",
+                  "application.note",
+                  "award.basis"
+                ],
+                "note": "Linux Australia marks its grants program closed. The 2026 project round has ended."
               }
             ],
             "unknowns": [
@@ -18526,16 +18590,16 @@
               "min": null,
               "max": null,
               "durationMonths": null,
-              "basis": "current_offer",
+              "basis": "historical",
               "note": "No per-grant limit specified. The 2026 $30k pool is shared across grants and sponsorships. Guidelines describe prior awards under AUD 5,000; that is historical, not a current cap or confirmed 2026 denomination."
             },
             "application": {
-              "route": "open",
+              "route": "closed",
               "url": "https://linux.org.au/grants-program/",
               "opensOn": null,
               "closesOn": "2026-11-15",
               "deadlineInstant": "2026-11-16T11:59:00Z",
-              "note": "Closes November 15, 23:59 anywhere on Earth (UTC−12). Two-week public consultation precedes Council review. Completion by year-end is a general aim; timelines are negotiable."
+              "note": "Linux Australia marks its grants program closed. The 2026 community round has ended."
             },
             "costs": {
               "supported": [
@@ -18568,6 +18632,16 @@
                 ],
                 "note": "Linked submission guidelines: budget justification, no individual award bounds, historical AUD examples and hardware conditions.",
                 "checkedOn": "2026-10-29"
+              },
+              {
+                "url": "https://linux.org.au/grants-program/",
+                "checkedOn": "2026-12-16",
+                "fields": [
+                  "application.route",
+                  "application.note",
+                  "award.basis"
+                ],
+                "note": "Linux Australia marks its grants program closed. The 2026 community round has ended."
               }
             ],
             "unknowns": [
@@ -18587,6 +18661,11 @@
             "url": "https://linux.org.au/wp-content/uploads/2021/02/linux_australia_grants_guidelines.pdf",
             "title": "Linux Australia — official terms",
             "checkedOn": "2026-10-29"
+          },
+          {
+            "url": "https://linux.org.au/grants-program/",
+            "checkedOn": "2026-12-16",
+            "title": "Linux Australia funding notice"
           }
         ],
         "researchNotes": "Manual discovery test; only cited fields reviewed. Unknowns and source conflicts remain explicit.",
@@ -18695,16 +18774,16 @@
               "min": 10000,
               "max": 10000,
               "durationMonths": 12,
-              "basis": "current_offer",
+              "basis": "historical",
               "note": "Implementation grant follows completion of program requirements; six top plans receive an additional USD 15,000 award. Six-month training is followed by 12 months of implementation."
             },
             "application": {
-              "route": "open",
+              "route": "closed",
               "url": "https://www.peoplepowered.org/climate-democracy-accelerator",
               "opensOn": "2026-10-07",
               "closesOn": "2026-12-04",
               "deadlineInstant": "2026-12-04T23:59:00Z",
-              "note": "Owner extends the March 2027 cohort application period to December 4, 2026 at 23:59 UTC."
+              "note": "The March cohort application window ended on December 4, 2026 at 23:59 UTC."
             },
             "costs": {
               "supported": [],
@@ -18731,6 +18810,16 @@
                   "unknowns"
                 ],
                 "note": "Owner extends the March 2027 cohort application period to December 4, 2026 at 23:59 UTC."
+              },
+              {
+                "url": "https://www.peoplepowered.org/climate-democracy-accelerator",
+                "checkedOn": "2026-12-16",
+                "fields": [
+                  "application.route",
+                  "application.note",
+                  "award.basis"
+                ],
+                "note": "The March cohort application window ended on December 4, 2026 at 23:59 UTC."
               }
             ],
             "unknowns": [
@@ -18749,6 +18838,11 @@
             "url": "https://www.peoplepowered.org/climate-democracy-accelerator",
             "title": "Climate Democracy Accelerator: March 2027 cohort: freshness review",
             "checkedOn": "2026-12-03"
+          },
+          {
+            "url": "https://www.peoplepowered.org/climate-democracy-accelerator",
+            "checkedOn": "2026-12-16",
+            "title": "People Powered funding notice"
           }
         ],
         "researchNotes": "Manual discovery test; only cited fields reviewed. Unknowns and source conflicts remain explicit.",
@@ -18860,16 +18954,16 @@
               "min": null,
               "max": null,
               "durationMonths": null,
-              "basis": "current_offer",
+              "basis": "historical",
               "note": "The $2 million allocation is a program pool. Per-award amount and explicit currency denomination are not established. Generally reimbursed; qualifying nonprofits and federally recognized Tribes may request conditional advances."
             },
             "application": {
-              "route": "open",
+              "route": "closed",
               "url": "https://wildlife.ca.gov/Grants/Restoration-Grants",
               "opensOn": "2026-10-21",
               "closesOn": "2026-12-03",
               "deadlineInstant": null,
-              "note": "Official call and guidelines agree on December 3. Portal displays 04:00 without a timezone; exact cutoff remains unverified. Award and workshop schedules differ across source sections."
+              "note": "The agency index confirms the December 3, 2026 deadline has passed. The cutoff time zone remains unconfirmed."
             },
             "costs": {
               "supported": [
@@ -18911,6 +19005,16 @@
                 ],
                 "note": "October 2026 PDF body reviewed, including sections 3–10; stale PDF metadata title is not the document title.",
                 "checkedOn": "2026-10-29"
+              },
+              {
+                "url": "https://wildlife.ca.gov/Grants/Restoration-Grants",
+                "checkedOn": "2026-12-16",
+                "fields": [
+                  "application.route",
+                  "application.note",
+                  "award.basis"
+                ],
+                "note": "The agency index confirms the December 3, 2026 deadline has passed. The cutoff time zone remains unconfirmed."
               }
             ],
             "unknowns": [
@@ -18960,16 +19064,16 @@
               "min": null,
               "max": null,
               "durationMonths": null,
-              "basis": "current_offer",
+              "basis": "historical",
               "note": "USD 6 million is the total programme funding; the amount per award depends on the proposal. Paid by reimbursement, with advances of up to 25% for qualified nonprofits and federally recognized Tribes when essential. Cost share is encouraged but not required."
             },
             "application": {
-              "route": "open",
+              "route": "closed",
               "url": "https://wildlife.ca.gov/Conservation/Invasives/Species/Golden-Mussel",
               "opensOn": "2026-11-03",
               "closesOn": "2026-12-15",
               "deadlineInstant": null,
-              "note": "Due December 15, 2026 at 4 p.m. The guidelines say Pacific Time in the schedule and PDT elsewhere, and the state listing gives no timezone, so no exact cutoff is stored. Apply in CDFW WebGrants (watershedgrants.wildlife.ca.gov)."
+              "note": "The state portal lists this round as closed. The agency also gives December 15 as the cutoff. The prior time zone conflict remains unresolved."
             },
             "costs": {
               "supported": [
@@ -19014,6 +19118,26 @@
                 ],
                 "note": "CDFW golden mussel page linking the current call.",
                 "checkedOn": "2026-11-09"
+              },
+              {
+                "url": "https://www.grants.ca.gov/grants/delta-based-decontamination-control-sites-to-prevent-the-spread-of-golden-mussel/",
+                "checkedOn": "2026-12-16",
+                "fields": [
+                  "application.route",
+                  "application.note",
+                  "award.basis"
+                ],
+                "note": "The state portal lists this round as closed. The agency also gives December 15 as the cutoff. The prior time zone conflict remains unresolved."
+              },
+              {
+                "url": "https://wildlife.ca.gov/Grants/Restoration-Grants",
+                "checkedOn": "2026-12-16",
+                "fields": [
+                  "application.route",
+                  "application.note",
+                  "award.basis"
+                ],
+                "note": "The state portal lists this round as closed. The agency also gives December 15 as the cutoff. The prior time zone conflict remains unresolved."
               }
             ],
             "unknowns": [
@@ -19054,6 +19178,16 @@
             "url": "https://wildlife.ca.gov/Conservation/Invasives/Species/Golden-Mussel",
             "title": "CDFW golden mussel page",
             "checkedOn": "2026-11-09"
+          },
+          {
+            "url": "https://wildlife.ca.gov/Grants/Restoration-Grants",
+            "checkedOn": "2026-12-16",
+            "title": "California Department of Fish and Wildlife funding notice"
+          },
+          {
+            "url": "https://www.grants.ca.gov/grants/delta-based-decontamination-control-sites-to-prevent-the-spread-of-golden-mussel/",
+            "checkedOn": "2026-12-16",
+            "title": "California Department of Fish and Wildlife funding notice"
           }
         ],
         "researchNotes": "Manual discovery test; only cited fields reviewed. Unknowns and source conflicts remain explicit.",
@@ -19243,16 +19377,16 @@
               "min": null,
               "max": 1000000,
               "durationMonths": 24,
-              "basis": "current_offer",
+              "basis": "historical",
               "note": "Up to BRL 1,000,000 for one selected proposal, with a counterpart of at least 10%. Errata 01/2026 sets project duration at 24 months instead of 30."
             },
             "application": {
-              "route": "open",
+              "route": "closed",
               "url": "https://chamadas.funbio.org.br/articulacao-institucional",
               "opensOn": null,
               "closesOn": "2026-12-04",
               "deadlineInstant": "2026-12-05T02:45:00Z",
-              "note": "Submit by December 4, 2026 at 23:45 Brasília time (UTC-3). Errata 01/2026 of November 6 moved the deadline from November 23 and the question deadline to November 27. Submit through the proposal portal linked from the call page."
+              "note": "The program page no longer accepts submissions. Its amended December 4, 2026 deadline at 23:45 Brasília time has passed."
             },
             "costs": {
               "supported": [],
@@ -19270,6 +19404,16 @@
                 ],
                 "note": "Official call page with Errata 01/2026 of November 6. The target-audience list is cut off on the page, and the regulation download returned no readable text.",
                 "checkedOn": "2026-11-15"
+              },
+              {
+                "url": "https://chamadas.funbio.org.br/articulacao-institucional",
+                "checkedOn": "2026-12-16",
+                "fields": [
+                  "application.route",
+                  "application.note",
+                  "award.basis"
+                ],
+                "note": "The program page no longer accepts submissions. Its amended December 4, 2026 deadline at 23:45 Brasília time has passed."
               }
             ],
             "unknowns": [
@@ -19294,6 +19438,11 @@
             "url": "https://chamadas.funbio.org.br/floresta-viva-sao-francisco",
             "title": "Floresta Viva: Águas do São Francisco, Edital 04/2026: freshness review",
             "checkedOn": "2026-12-03"
+          },
+          {
+            "url": "https://chamadas.funbio.org.br/articulacao-institucional",
+            "checkedOn": "2026-12-16",
+            "title": "Fundo Brasileiro para a Biodiversidade (FUNBIO) funding notice"
           }
         ],
         "researchNotes": "Manual discovery test; only cited fields reviewed. Unknowns and source conflicts remain explicit.",
@@ -19413,16 +19562,16 @@
               "min": 10000,
               "max": 10000,
               "durationMonths": 12,
-              "basis": "current_offer",
+              "basis": "historical",
               "note": "Five USD 10,000 grants, one in each Marin supervisorial district. Matching funds are optional."
             },
             "application": {
-              "route": "open",
+              "route": "closed",
               "opensOn": "2026-09-21",
               "closesOn": "2026-12-04",
               "deadlineInstant": "2026-12-05T01:00:00Z",
               "url": "https://form.jotform.com/Cultural_Marin/mca-arts-across-marin-grant",
-              "note": "Apply through the association's linked form by December 4 at 5 p.m. Pacific. The form requests a project budget totaling USD 10,000 in grant funds."
+              "note": "The association lists December 4, 2026 at 5 p.m. Pacific as the closing time for this round."
             },
             "costs": {
               "supported": [
@@ -19481,6 +19630,16 @@
                 ],
                 "note": "Official form confirms a one-district application, sponsor documentation, award budget and no matching requirement.",
                 "checkedOn": "2026-12-03"
+              },
+              {
+                "url": "https://www.marincultural.org/arts-across-marin-grants",
+                "checkedOn": "2026-12-16",
+                "fields": [
+                  "application.route",
+                  "application.note",
+                  "award.basis"
+                ],
+                "note": "The association lists December 4, 2026 at 5 p.m. Pacific as the closing time for this round."
               }
             ],
             "unknowns": [
@@ -19508,6 +19667,11 @@
             "url": "https://www.marincultural.org/",
             "title": "Marin Cultural Association",
             "checkedOn": "2026-12-03"
+          },
+          {
+            "url": "https://www.marincultural.org/arts-across-marin-grants",
+            "checkedOn": "2026-12-16",
+            "title": "Marin Cultural Association funding notice"
           }
         ],
         "researchNotes": "Verified on owner pages during targeted discovery.",
@@ -19786,16 +19950,16 @@
               "min": 18000,
               "max": 18000,
               "durationMonths": 12,
-              "basis": "current_offer",
+              "basis": "historical",
               "note": "Five developers receive USD 1,500 monthly for twelve months. USD 90,000 is the total round pool, not an individual award."
             },
             "application": {
-              "route": "open",
+              "route": "closed",
               "opensOn": null,
               "closesOn": "2026-12-07",
               "deadlineInstant": null,
               "url": "https://forms.gle/6kbiJTms2c2J97J3A",
-              "note": "Owner announcement and annual form give December 7, 2026 at midnight Pacific Time. Whether midnight means the start or end of that date is unclear, so no exact UTC cutoff is asserted. Use the annual application linked by the owner."
+              "note": "The annual call closed December 7, 2026. The announcement says midnight Pacific without specifying the start or end of the day."
             },
             "costs": {
               "supported": [
@@ -19849,6 +20013,16 @@
                 ],
                 "note": "FAQ identifies a US 501(c)(6) organization.",
                 "checkedOn": "2026-12-07"
+              },
+              {
+                "url": "https://www.clojuriststogether.org/news/call-for-applications-2027-annual-funding/",
+                "checkedOn": "2026-12-16",
+                "fields": [
+                  "application.route",
+                  "application.note",
+                  "award.basis"
+                ],
+                "note": "The annual call closed December 7, 2026. The announcement says midnight Pacific without specifying the start or end of the day."
               }
             ],
             "unknowns": [
@@ -19882,6 +20056,11 @@
             "url": "https://www.clojuriststogether.org/",
             "title": "Clojurists Together",
             "checkedOn": "2026-12-07"
+          },
+          {
+            "url": "https://www.clojuriststogether.org/news/call-for-applications-2027-annual-funding/",
+            "checkedOn": "2026-12-16",
+            "title": "Clojurists Together funding notice"
           }
         ],
         "researchNotes": "Official owner terms and application route read on December 7, 2026. Published uncertainties retained; no eligibility decision.",
@@ -20933,10 +21112,10 @@
         "application": {
           "route": "open",
           "opensOn": "2026-11-30",
-          "closesOn": "2026-12-18",
-          "deadlineInstant": "2026-12-18T22:59:00Z",
+          "closesOn": "2026-12-20",
+          "deadlineInstant": "2026-12-20T22:59:00Z",
           "url": "https://www.actrustfoundation.org/grant_application",
-          "note": "The call links to ACT Connect. Initial applications close December 18 at 11:59 p.m. WAT. Shortlisted applicants are invited to prepare a full proposal and budget."
+          "note": "Initial applications close December 20, 2026 at 11:59 p.m. WAT through ACT Connect. Shortlisted applicants are invited to submit a full proposal and budget."
         },
         "costs": {
           "supported": [],
@@ -20976,6 +21155,26 @@
             ],
             "note": "Official Apply Now link resolved to ACT Connect's 2027 application page. Application flow requires an applicant account.",
             "checkedOn": "2026-12-03"
+          },
+          {
+            "url": "https://www.actrustfoundation.org/grant_application",
+            "checkedOn": "2026-12-16",
+            "fields": [
+              "application.closesOn",
+              "application.deadlineInstant",
+              "application.note"
+            ],
+            "note": "Initial applications close December 20, 2026 at 11:59 p.m. WAT through ACT Connect. Shortlisted applicants are invited to submit a full proposal and budget."
+          },
+          {
+            "url": "https://www.actrustfoundation.org/grants",
+            "checkedOn": "2026-12-16",
+            "fields": [
+              "application.closesOn",
+              "application.deadlineInstant",
+              "application.note"
+            ],
+            "note": "Initial applications close December 20, 2026 at 11:59 p.m. WAT through ACT Connect. Shortlisted applicants are invited to submit a full proposal and budget."
           }
         ],
         "unknowns": [
