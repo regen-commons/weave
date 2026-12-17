@@ -10,6 +10,7 @@ import {
 
 import { flushSync } from "react-dom";
 import { leavesWeave } from "./links.ts";
+import { hasAppUpdate, shouldReloadOnNavigate } from "./register-worker.ts";
 import { readPositions, remember, resumesPage, writePositions } from "./scroll-memory.ts";
 
 const listeners = new Set<() => void>();
@@ -164,6 +165,11 @@ export function navigate(to: string, replace = false, still = false, before?: ()
     return;
   }
   if (to === pendingTarget) return;
+  if (shouldReloadOnNavigate(here, to, { updateAvailable: hasAppUpdate(), hasBefore: Boolean(before), prototype: __WEAVE_PROTOTYPE__ })) {
+    keepPositions();
+    window.location[replace ? "replace" : "assign"](to);
+    return;
+  }
   const visit = nextVisit(here, currentVisit(), to, replace);
   remember(positions, entry, window.scrollY);
   const key = replace ? entry : newKey();

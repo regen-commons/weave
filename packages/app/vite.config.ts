@@ -18,6 +18,7 @@ import { fontPreloads } from "./dev/font-preloads.ts";
 import { linkPreviews } from "./dev/link-previews.ts";
 import { firstFunds } from "./dev/first-funds.ts";
 import { prerender } from "./dev/prerender.ts";
+import { buildVersion } from "./dev/build-version.ts";
 import { appManifest } from "./dev/manifest.ts";
 import { themeColor } from "./dev/theme-color.ts";
 import { isolateFixtureProjectOAuth } from "./dev/fixture-oauth-isolation.ts";
@@ -114,7 +115,7 @@ const chunkFileNames = (chunk: { moduleIds: readonly string[] }): string =>
  * lazy chunks (Zod, matching, partner ranking, PDF, first-funds data) can never leak in.
  */
 const SHELL_SHARED =
-  /\/packages\/api\/(?:src|dist)\/(?:account-contract|page-preview|list-first-view|public-projects-contract|record-first-view|usage-contract)\.(?:ts|js)$|\/packages\/app\/src\/(?:routes|router|links|public-origin|usage|theme|theme-color|first-view|record-first-view|landing-head|lazy-page|not-found-meta|capitals|dates|scroll-memory)\.ts$|\/packages\/app\/src\/router\.tsx$|\/packages\/app\/src\/account\/(?:context|door|SignInButton|SessionEndedNotice|busy|client|consent-chain|ownership|session-end|session-events|set-aside|SetAside|sign-in|warm)\.(?:ts|tsx)$|\/packages\/app\/src\/describe\/(?:blank|checked-hint|context|draft-context|use-draft)\.(?:ts|tsx)$|\/packages\/app\/src\/funding\/query\.ts$|\/packages\/app\/src\/initiative\/(?:header-status|ProjectConsent)\.(?:ts|tsx)$|\/packages\/app\/src\/install\/prompt\.ts$|\/packages\/app\/src\/social\/(?:context|project-choice)\.(?:ts|tsx)$|\/packages\/app\/src\/ui\/(?:AppHeader|BackLink|BottomNav|ButtonLink|CardSkeleton|Footer|Heading|Icon|Logo|Page|ThemeSwitch|dock|information-context|layouts|sections)\.(?:ts|tsx)$|\/packages\/app\/src\/feedback\/Feedback\.tsx$/u;
+  /\/packages\/api\/(?:src|dist)\/(?:account-contract|page-preview|list-first-view|public-projects-contract|record-first-view|usage-contract)\.(?:ts|js)$|\/packages\/app\/src\/(?:routes|router|links|public-origin|register-worker|usage|theme|theme-color|first-view|record-first-view|landing-head|lazy-page|not-found-meta|capitals|dates|scroll-memory)\.ts$|\/packages\/app\/src\/router\.tsx$|\/packages\/app\/src\/account\/(?:context|door|SignInButton|SessionEndedNotice|busy|client|consent-chain|ownership|session-end|session-events|set-aside|SetAside|sign-in|warm)\.(?:ts|tsx)$|\/packages\/app\/src\/describe\/(?:blank|checked-hint|context|draft-context|use-draft)\.(?:ts|tsx)$|\/packages\/app\/src\/funding\/query\.ts$|\/packages\/app\/src\/initiative\/(?:header-status|ProjectConsent)\.(?:ts|tsx)$|\/packages\/app\/src\/install\/prompt\.ts$|\/packages\/app\/src\/social\/(?:context|project-choice)\.(?:ts|tsx)$|\/packages\/app\/src\/ui\/(?:AppHeader|BackLink|BottomNav|ButtonLink|CardSkeleton|Footer|Heading|Icon|Logo|Page|ThemeSwitch|UpdateNotice|dock|information-context|layouts|sections)\.(?:ts|tsx)$|\/packages\/app\/src\/feedback\/Feedback\.tsx$/u;
 
 const UI_SHARED =
   /\/packages\/design-system\/behaviors\/(?:carousel|overlays|sheet)\.js$|\/packages\/app\/src\/listing\.ts$|\/packages\/app\/src\/describe\/(?:details|said|start-new)\.ts$|\/packages\/app\/src\/intake\/(?:finish|reviewable)\.ts$|\/packages\/app\/src\/initiative\/(?:list|status|use-card-status|use-drafts)\.ts$|\/packages\/app\/src\/shortlist\/(?:items|store|use-shortlist)\.(?:ts|tsx)$|\/packages\/app\/src\/ui\/(?:Card|Dialog|EmptyState|NumberedList|Section|StatusLine|Tag|TaskDialog|Tooltip|WorkTag|focus|section-level)\.(?:ts|tsx)$|\/packages\/app\/src\/data\/privacy\.ts$|\/packages\/app\/src\/install\/InstallGuide\.tsx$/u;
@@ -162,7 +163,7 @@ export default defineConfig(({ mode }) => {
       // After the preloads, the theme colours and the first-page script, so each section's copy of
       // index.html carries them too. The first views go into each copy once the link previews have
       // made it (dev/prerender.ts).
-      ...(prototype ? [] : [fontPreloads(), themeColor(), firstPage(), linkPreviews(), prerender()]),
+      ...(prototype ? [] : [fontPreloads(), themeColor(), firstPage(), linkPreviews(), prerender(), buildVersion()]),
       ...(prototype ? [] : [VitePWA({
         registerType: "autoUpdate",
         // The app registers the worker itself, once the page has loaded and the browser is idle
@@ -174,25 +175,49 @@ export default defineConfig(({ mode }) => {
           // code itself; without them a new version waits until every tab is closed.
           skipWaiting: true,
           clientsClaim: true,
-          globPatterns: ["**/*.{js,mjs,css,html,svg,woff2,webmanifest}", "assets/*.json"],
+          // Keep page HTML out of precache so online navigations go network-first and return
+          // the latest deploy on a single refresh. Only shell.html and version.json are precached
+          // alongside hashed assets so offline navigation always matches the cached assets.
+          globPatterns: ["shell.html", "version.json", "**/*.{js,mjs,css,svg,woff2,webmanifest}", "assets/*.json"],
           // The PDF maker loads only when someone asks for a PDF, so an installed app does not
           // download it ahead of time on a phone's connection (DL-153). CSV export works offline.
           // The PDF reader and its worker load only when someone adds a PDF to describe an initiative,
           // and were half a megabyte, gzipped, of every first visit's download (14 December 2026).
           globIgnores: [...PDF_CHUNKS],
-          // Each of them is kept once it has loaded, so it works offline from then on. Their names
-          // carry their content's hash, so a kept copy is never out of date.
-          runtimeCaching: [{
-            urlPattern: ({ url, sameOrigin }) => sameOrigin && /^\/assets\/(pdf-document|pdfjs)-[\w-]+\.js$|^\/assets\/pdf\.worker\.min-[\w-]+\.mjs$/u.test(url.pathname),
-            handler: "CacheFirst",
-            options: { cacheName: "weave-pdf", expiration: { maxEntries: 8 } },
-          }],
+          // Disable Workbox's cache-first NavigationRoute so navigations hit the network first
+          // via the runtimeCaching rule below, falling back to precached shell.html offline.
+          navigateFallback: null,
+          runtimeCaching: [
+            {
+              // Network-first page navigations: online visits and refreshes immediately receive
+              // the newest HTML and hashed assets; offline or stalled connections fall back to
+              // the active worker's precached shell.html.
+              urlPattern: ({ request, url, sameOrigin }) =>
+                sameOrigin &&
+                request.mode === "navigate" &&
+                !/^\/api\//u.test(url.pathname) &&
+                !/^\/[^?]*\.[a-z0-9]+$/iu.test(url.pathname),
+              handler: "NetworkFirst",
+              options: {
+                cacheName: "weave-navigations",
+                networkTimeoutSeconds: 3,
+                // Never persist page HTML in a separate runtime cache whose script hashes could
+                // outlive precache cleanup; offline navigations always fall back to the active
+                // worker's precached shell.html so HTML and cached assets stay in lockstep.
+                cacheableResponse: { statuses: [0] },
+                precacheFallback: { fallbackURL: "/shell.html" },
+              },
+            },
+            {
+              // Each PDF chunk is kept once it has loaded, so it works offline from then on.
+              // Their names carry their content's hash, so a kept copy is never out of date.
+              urlPattern: ({ url, sameOrigin }) => sameOrigin && /^\/assets\/(pdf-document|pdfjs)-[\w-]+\.js$|^\/assets\/pdf\.worker\.min-[\w-]+\.mjs$/u.test(url.pathname),
+              handler: "CacheFirst",
+              options: { cacheName: "weave-pdf", expiration: { maxEntries: 8 } },
+            },
+          ],
           // Only the imported public catalog release and screening assets, never device drafts.
           maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
-          navigateFallback: "/index.html",
-          // A file such as /llms.txt or /robots.txt is fetched from the network, not answered
-          // with the app; no page address ends in a file extension.
-          navigateFallbackDenylist: [/^\/api\//, /^\/[^?]*\.[a-z0-9]+$/i],
         },
       })]),
     ],
