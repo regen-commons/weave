@@ -1,10 +1,10 @@
 import type { Plugin } from "vite";
-import { readFileSync } from "node:fs";
-import { join } from "node:path";
 import { pageTags, withPagePreview, type PagePreview } from "@weave/api/page-preview";
 import { LIST_PAGE_FILE } from "@weave/api/list-first-view";
 import { parseRecordPreviews, RECORD_PREVIEWS_FILE, type RecordPreviews } from "@weave/api/record-page-http";
-import { CatalogSchema } from "../src/funding/contracts.ts";
+import type { Bundle, Program } from "../src/funding/contracts.ts";
+import { entryFund, fundingOverview } from "../src/funding/entry-fund.ts";
+import { readFundingBundle } from "./first-funds.ts";
 import { PUBLIC_ORIGIN } from "../src/public-origin.ts";
 import { breadcrumbTrail, navLabel, pathTo, ROUTES, type RouteName } from "../src/routes.ts";
 
@@ -110,16 +110,21 @@ export function previewFile(preview: LinkPreview): string {
 /**
  * What GET /api/record-page needs to give a fund or an initiative its own preview (22 November 2026): the
  * Funding and Initiatives previews it starts from, and each fund's name, description and program names
- * from the catalog this build bundles. Read back through the API's own parser, so a file it would refuse
+ * and public opening facts from this build's catalog. Read through the API parser, so a file it would refuse
  * fails the build instead of every record's preview.
  */
-export function recordPreviews(catalog: unknown, origin = PUBLIC_ORIGIN): RecordPreviews {
+export function recordPreviews({ catalog, conditions }: Bundle, origin = PUBLIC_ORIGIN): RecordPreviews {
   const section = (route: RouteName) => pagePreview(LINK_PREVIEWS.find((preview) => preview.route === route)!, origin);
-  const funds = CatalogSchema.parse(catalog).funds.map((fund) => [fund.id, {
-    name: fund.displayName,
-    description: fund.description,
-    programs: (fund.enrichment as { programs?: { id: string; name: string }[] }).programs?.map(({ id, name }) => ({ id, name })) ?? [],
-  }] as const);
+  const funds = catalog.funds.map(fund => {
+    const programs = fund.enrichment.programs;
+    const lead = (program: Program | null) => fundingOverview(entryFund(fund, program), program, conditions).lead;
+    return [fund.id, {
+      name: fund.displayName,
+      description: fund.description,
+      programs: programs.map(program => ({ id: program.id, name: program.name, lead: lead(program) })),
+      ...(programs.length ? {} : { lead: lead(null) }),
+    }] as const;
+  });
   // The breadcrumbs the app draws above a record's heading, from the record routes' own trail.
   const crumbs = (name: RouteName) => ({ trail: breadcrumbTrail(ROUTES.find((route) => route.name === name)), current: navLabel(name) });
   return parseRecordPreviews({
@@ -135,9 +140,6 @@ export function recordPreviews(catalog: unknown, origin = PUBLIC_ORIGIN): Record
  * index. Your Initiatives and the steps of describing an initiative ask not to be, so they are left out.
  */
 export const SITEMAP_PAGES: readonly RouteName[] = LINK_PREVIEWS.filter(({ indexed }) => indexed !== false).map(({ route }) => route);
-
-/** The catalog the app bundles, from the repository's built data. */
-const CATALOG = "../../dist/data/funders.json";
 
 /**
  * Gives index.html Home's preview, and in a build writes each other section's copy of it, and the
@@ -162,8 +164,8 @@ export function linkPreviews(origin = PUBLIC_ORIGIN): Plugin {
         throw new Error("index.html was not built before its link previews.");
       for (const preview of sections)
         this.emitFile({ type: "asset", fileName: previewFile(preview), source: withPreview(built.source, preview, origin) });
-      const catalog: unknown = JSON.parse(readFileSync(join(root, CATALOG), "utf8"));
-      this.emitFile({ type: "asset", fileName: RECORD_PREVIEWS_FILE, source: JSON.stringify(recordPreviews(catalog, origin)) });
+      const funding = readFundingBundle(root);
+      this.emitFile({ type: "asset", fileName: RECORD_PREVIEWS_FILE, source: JSON.stringify(recordPreviews(funding, origin)) });
     },
   };
 }

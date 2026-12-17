@@ -1,3 +1,5 @@
+import type { FundingLead } from "@weave/api/record-first-view";
+import { fullDate } from "../dates.ts";
 import { ACCESS } from "../../../../dist/domain.mjs";
 import type { IconName } from "../ui/icons.ts";
 import type { Bundle, Catalog, Entry, Fund, Program } from "./contracts.ts";
@@ -121,6 +123,52 @@ export function awardLabel(award: Program["award"] | undefined): string {
   if (max !== null) return `Up to ${currency} ${amount(max)}`;
   if (min !== null) return `From ${currency} ${amount(min)}`;
   return "See award details";
+}
+
+/** Only a verified, current per-award figure gets the large type. Keep qualifications in full. */
+export function awardOverview(fund: Pick<Fund, "amount">, program: Program | null) {
+  const award = program?.award;
+  const label = awardLabel(award);
+  const note = fund.amount.trim();
+  if (!award) return {
+    label: "Award", value: note && note.length <= 40 ? note : "Amount unverified",
+    note: note.length > 40 ? note : "",
+  };
+  if (award.basis === "historical") return { label: "Award", value: "Past terms only", note };
+  if (award.basis !== "current_offer" || !award.currency || (award.min === null && award.max === null)) return {
+    label: "Award", value: award.basis === "current_offer" ? "See award terms" : "Not stated", note,
+  };
+  const maximum = award.min === null && award.max !== null;
+  return {
+    label: maximum ? "Maximum award" : "Award",
+    value: maximum ? label.replace(/^Up to /u, "") : label,
+    note: award.note && note !== label ? note : "",
+  };
+}
+
+/** Public, time-independent facts for a link's first paint and the same record in the app.
+ * The current access sign, screening answers and matches never come from the built preview. */
+export function fundingOverview(fund: Fund, program: Program | null, conditions: Bundle["conditions"]): {
+  lead: FundingLead; awardNote: string;
+} {
+  const award = awardOverview(fund, program);
+  const partner = conditions?.find(c => c.fundId === fund.id && c.programId === program?.id &&
+    c.category === "partner" && c.kind === "prerequisite");
+  const types = program?.applicants.types.join(", ");
+  const first = program?.applicants.requirements[0];
+  const applicants = types ? types.charAt(0).toUpperCase() + types.slice(1) : first || "Applicant types unverified";
+  const requirement = partner?.requirement ?? first;
+  return {
+    lead: {
+      label: award.label,
+      value: award.value,
+      deadline: fund.deadlineDate ? `Deadline ${fullDate(fund.deadlineDate)}` : fund.access === "rolling" ? "" : "Deadline unverified",
+      place: program?.geography.scope || fund.regions.join(", ") || "Scope unverified",
+      applicants,
+      requirement: requirement && requirement !== applicants ? requirement : "",
+    },
+    awardNote: award.note,
+  };
 }
 
 const FUNDING_KINDS: Record<string, string | undefined> = {

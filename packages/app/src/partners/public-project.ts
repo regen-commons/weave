@@ -59,14 +59,3 @@ export function missingLine(status: "missing" | "off"): string {
     ? "Shared initiatives are not switched on here yet, so this one cannot be shown."
     : "This initiative is not on the public list. Its publisher may have withdrawn it, or Weave may not have read it yet.";
 }
-
-/**
- * How to reach the initiative, said honestly: Weave makes no introductions, so the way is the publisher's
- * own links where it shared any (DL-154). Null while its own answer has not come.
- */
-export function contactLine(hasLinks: boolean | null): string {
-  if (hasLinks === null) return "Weave makes no introductions yet.";
-  return hasLinks
-    ? "Weave makes no introductions yet. Their own links may say how to reach them."
-    : "Weave makes no introductions yet, and this initiative has shared no links to reach it.";
-}

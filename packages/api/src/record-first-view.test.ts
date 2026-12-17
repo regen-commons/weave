@@ -81,7 +81,7 @@ test("a fund's page arrives with its heading and summary where the app draws the
     summary: "Participatory climate policy training & <b>implementation</b> funding.",
   });
   // On a wide screen the app's breadcrumbs sit above the heading, so the view draws them too, as links.
-  assert.ok(html.includes('<main class="rc-main"><nav class="rc-breadcrumbs" aria-label="Breadcrumb" data-from="wide"><ol><li><a href="/funding">Funding</a></li><li aria-current="page">Opportunity</li></ol></nav><div class="rc-narrow"><h1'));
+  assert.ok(html.includes('<main class="rc-main" data-move="return"><nav class="rc-breadcrumbs" aria-label="Breadcrumb" data-from="wide"><ol><li><a href="/funding">Funding</a></li><li aria-current="page">Opportunity</li></ol></nav><div class="rc-narrow"><h1'));
   // The line a loaded fund shows under its heading keeps its room, unseen and unread, so the summary does not move.
   assert.match(html, /<\/h1><p class="rc-card-meta" aria-hidden="true"><span class="rc-skeleton" data-shape="hold">[^<]+<\/span><\/p><p class="rc-prose">/);
   // The program the address asked for is the one the words are for: none asked, none named.
@@ -91,6 +91,44 @@ test("a fund's page arrives with its heading and summary where the app draws the
   // A fund with no words of its own has a heading and no summary.
   const quiet = root(await (await get("?kind=funding&id=quiet")).text());
   assert.deepEqual([quiet.heading, quiet.summary, (quiet.words as { summary: unknown }).summary], ["Quiet Fund", undefined, ""]);
+});
+
+test("the requested program's public facts arrive as escaped HTML and matching JSON before the catalog", async () => {
+  const lead = {
+    label: "Maximum award", value: "EUR 50,000", deadline: "Deadline 3 January 2027",
+    place: hostile, applicants: "Individuals & groups", requirement: "Work with a local nonprofit.",
+  };
+  const first = { ...lead, place: "First program only", requirement: "", deadline: "" };
+  const built = parseRecordPreviews({ ...previews, funds: {
+    river: {
+      name: "River Fund", description: "Trees for riverbanks. ".repeat(18),
+      programs: [{ id: "first", name: "Trees", lead: first }, { id: "second", name: "Seeds", lead }],
+    },
+    solo: { name: "Solo", description: "", programs: [], lead: first },
+  } });
+  const h = handler({ previews: async () => built });
+  const page = await (await get("?kind=funding&id=river&program=second", h)).text();
+  assert.ok(page.includes('<p class="rc-record-value">EUR 50,000</p>'));
+  assert.ok(page.includes("Deadline 3 January 2027"));
+  assert.ok(page.includes("Individuals &amp; groups"));
+  assert.ok(page.includes("Work with a local nonprofit."));
+  assert.ok(page.includes("Forest &lt;/script&gt;&lt;script&gt;alert(1)&lt;/script&gt;"));
+  assert.ok(page.includes("Read more"));
+  assert.ok(!page.includes("First program only"));
+  assert.equal(root(page).scripts, 2, "no markup from a catalog field can introduce a script");
+  assert.deepEqual((root(page).words as RecordFirstView).funding, lead);
+  for (const id of ["river", "solo"]) {
+    const html = await (await get(`?kind=funding&id=${id}`, h)).text();
+    assert.ok(html.includes("First program only"));
+    assert.ok(!html.includes('data-tone="warning"'));
+    assert.deepEqual((root(html).words as RecordFirstView).funding, first);
+  }
+  const missing = await get("?kind=funding&id=river&program=unknown", h);
+  assert.equal(missing.status, 404);
+  assert.ok(!(await missing.text()).includes("rc-record-facts"));
+  assert.throws(() => parseRecordPreviews({ ...built, funds: {
+    bad: { name: "Bad", description: "", programs: [], lead: { ...lead, place: 1 } },
+  } }), /invalid_record_previews/u);
 });
 
 test("a member's words are text in the view and data in the JSON, never markup or script", async () => {

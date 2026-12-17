@@ -26,6 +26,20 @@ test("the words the server drew are the words the app shows while the record loa
   });
 });
 
+test("funding facts stay on the exact program during loading and malformed facts are refused", () => {
+  const funding = {
+    label: "Award", value: "Past terms only", deadline: "", place: "Valley & coast",
+    applicants: "Community groups", requirement: "",
+  };
+  keepRecordFirstView(drawnRoot(withRecordFirstView('<div id="root"></div>', { ...view, funding })));
+  assert.deepEqual(recordFirstView(FUND, view.program)?.funding, funding);
+  assert.equal(recordFirstView(FUND, null), undefined);
+  assert.equal(recordFirstView(FUND, "another"), undefined);
+  for (const bad of [null, [], {}, { ...funding, place: 1 }, { ...funding, requirement: "x".repeat(4001) }])
+    assert.equal(parseRecordFirstView(JSON.stringify({ ...view, funding: bad })), undefined);
+  assert.equal(parseRecordFirstView(JSON.stringify({ ...view, path: "/initiatives/example", funding })), undefined);
+});
+
 test("another record, or the same fund's other program, has none of them", () => {
   keepRecordFirstView(drawnRoot(withRecordFirstView('<div id="root"></div>', view)));
   assert.equal(recordFirstView(FUND, null), undefined);

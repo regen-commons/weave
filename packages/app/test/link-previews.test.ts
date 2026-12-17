@@ -1,5 +1,7 @@
 import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
+import { readFundingBundle } from "../dev/first-funds.ts";
 import { test } from "node:test";
 import {
   LINK_PREVIEWS,
@@ -144,8 +146,9 @@ test("the record page function is deployed with the built files it reads", async
 });
 
 test("the build gives each fund's words and the two sections' previews to the record pages", () => {
-  const catalog = JSON.parse(readFileSync(new URL("../../../dist/data/funders.json", import.meta.url), "utf8")) as { funds: { id: string }[] };
-  const previews = recordPreviews(catalog);
+  const bundle = readFundingBundle(fileURLToPath(new URL("../", import.meta.url)));
+  const { catalog } = bundle;
+  const previews = recordPreviews(bundle);
   assert.equal(Object.keys(previews.funds).length, catalog.funds.length);
   assert.equal(previews.sections.funding.image, `${PUBLIC_ORIGIN}/share/funding.png`);
   assert.equal(previews.sections.initiatives.url, `${PUBLIC_ORIGIN}/initiatives`);
@@ -154,6 +157,19 @@ test("the build gives each fund's words and the two sections' previews to the re
   assert.deepEqual(previews.pages, [`${PUBLIC_ORIGIN}/`, `${PUBLIC_ORIGIN}/initiatives`, `${PUBLIC_ORIGIN}/funding`],
     "the sitemap's pages: the public sections, not the person's own or the describe steps");
   assert.ok(JSON.stringify(previews).length < 600_000, "small enough to read on every cold start");
+  for (const fund of catalog.funds) {
+    const built = previews.funds[fund.id]!;
+    if (!fund.enrichment.programs.length) assert.ok(built.lead, fund.id);
+    for (const program of fund.enrichment.programs) {
+      const lead = built.programs.find(item => item.id === program.id)?.lead;
+      assert.ok(lead, program.id);
+      assert.equal(lead.place, program.geography.scope || fund.regions.join(", ") || "Scope unverified");
+      if (program.award.basis === "historical") assert.equal(lead.value, "Past terms only");
+      const partner = bundle.conditions?.find(c => c.fundId === fund.id && c.programId === program.id &&
+        c.category === "partner" && c.kind === "prerequisite");
+      if (partner) assert.ok([lead.applicants, lead.requirement].includes(partner.requirement));
+    }
+  }
   // A record's first view draws the breadcrumbs the app draws above its heading, from the routes' own trail.
   assert.deepEqual(previews.crumbs, {
     funding: { trail: breadcrumbTrail(matchRoute("/funding/some-fund")), current: navLabel("opportunity") },

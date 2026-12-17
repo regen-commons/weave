@@ -5,7 +5,7 @@
 import { parseProjectUri } from "./project-uri.ts";
 import { DESCRIPTION_MAX, previewLine, PUBLIC_ORIGIN, withoutPageHead, withPagePreview, type PagePreview, type StructuredData } from "./page-preview.ts";
 import { projectPassages, projectUriOf, type PublicProjectCard } from "./public-projects-contract.ts";
-import { withRecordFirstView, type RecordCrumbs, type RecordFirstView } from "./record-first-view.ts";
+import { parseFundingLead, withRecordFirstView, type FundingLead, type RecordCrumbs, type RecordFirstView } from "./record-first-view.ts";
 import type { RecordImageWords } from "./record-image-drawing.ts";
 
 /**
@@ -30,7 +30,9 @@ export interface FundWords {
   readonly name: string;
   readonly description: string;
   /** The fund's programs in the catalog's order: a fund's address without one opens the first, as the app does. */
-  readonly programs: readonly { readonly id: string; readonly name: string }[];
+  readonly programs: readonly { readonly id: string; readonly name: string; readonly lead?: FundingLead }[];
+  /** Only funds without programs have their own lead. */
+  readonly lead?: FundingLead;
 }
 
 export const RECORD_PREVIEWS_FILE = "share/records.json";
@@ -93,6 +95,13 @@ function recordHints(value: unknown): RecordHints | undefined {
   };
 }
 
+/** Older builds have only a title and summary. Reject malformed facts rather than serving them. */
+function leadFields(input: unknown): { lead?: FundingLead } {
+  if (input === undefined) return {};
+  const lead = parseFundingLead(input);
+  return lead ? { lead } : fail();
+}
+
 /** Reads the build's file, refusing anything not exactly as the build writes it. */
 export function parseRecordPreviews(value: unknown): RecordPreviews {
   if (!value || typeof value !== "object") return fail();
@@ -107,12 +116,12 @@ export function parseRecordPreviews(value: unknown): RecordPreviews {
     if (!Array.isArray(f.programs)) return fail();
     const programs = f.programs.map((program: unknown) => {
       const o = program && typeof program === "object" ? program as Record<string, unknown> : fail();
-      return { id: typeof o.id === "string" && PROGRAM_ID.test(o.id) ? o.id : fail(), name: text(o.name, NAME_MAX) };
+      return { id: typeof o.id === "string" && PROGRAM_ID.test(o.id) ? o.id : fail(), name: text(o.name, NAME_MAX), ...leadFields(o.lead) };
     });
     if (new Set(programs.map(({ id }) => id)).size !== programs.length) return fail();
     // A fund may have no description yet, but what it has must be words.
     const description = typeof f.description === "string" ? f.description.slice(0, TEXT_MAX) : fail();
-    funds[id] = { name: text(f.name, NAME_MAX), description, programs };
+    funds[id] = { name: text(f.name, NAME_MAX), description, programs, ...leadFields(f.lead) };
   }
   if (!Array.isArray(o.pages)) return fail();
   const pages = o.pages.map((page: unknown) => address(page));
@@ -192,6 +201,7 @@ export function fundPage(previews: RecordPreviews, ask: Extract<RecordAsk, { kin
   // As the app: a named program must be one of the fund's, and no program means the fund's first.
   const entry = ask.program !== null ? fund.programs.find(({ id }) => id === ask.program) : fund.programs[0];
   if (ask.program !== null && !entry) return null;
+  const funding = entry ? entry.lead : fund.lead;
   const program = entry?.name;
   const name = (program ?? fund.name).replace(/\s+/gu, " ").trim();
   const words = fund.description.trim() || `Funding for regenerative work from ${fund.name}.`;
@@ -207,7 +217,7 @@ export function fundPage(previews: RecordPreviews, ask: Extract<RecordAsk, { kin
     preview,
     firstView: {
       section: "funding", crumbs: previews.crumbs.funding,
-      path: `/funding/${ask.id}`, program: ask.program, title: name, summary: fund.description,
+      path: `/funding/${ask.id}`, program: ask.program, title: name, summary: fund.description, ...(funding && { funding }),
     },
     // A program's picture names its fund under its own name; a fund's names nothing more.
     picture: {

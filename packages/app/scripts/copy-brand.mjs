@@ -7,6 +7,7 @@ import { fileURLToPath } from "node:url";
 
 const FILES = [
   "icons.svg",
+  "records.svg",
   "logo/favicon.svg",
   "logo/mark.svg",
   "logo/apple-touch-icon.png",

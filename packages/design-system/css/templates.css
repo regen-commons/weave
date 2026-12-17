@@ -137,6 +137,7 @@
   min-inline-size: 0;
 }
 /* Sections of a page: 40 px apart on a phone, 56 on a wide screen and 80 on a large desktop. */
+.rc-comparison > .rc-stack, .rc-exchange > .rc-stack { gap: var(--space-2); }
 .rc-stack[data-gap="wide"] { gap: var(--space-7); }
 @container (min-width: 56.25rem) {
   .rc-stack[data-gap="wide"] { gap: var(--space-8); }
@@ -228,6 +229,12 @@
   display: grid;
   gap: var(--space-5);
   max-inline-size: var(--form-width);
+}
+
+.rc-narrow:has(> .rc-record-overview, > .rc-action-bar[data-layout="record"]) {
+  max-inline-size: var(--list-width);
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-4);
 }
 
 /* Home and doorways: measure the backdrop against the full page while keeping content inset. */

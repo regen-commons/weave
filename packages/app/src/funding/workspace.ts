@@ -40,10 +40,10 @@ export function useWorkspaceFunding(id: string | null): WorkspaceFunding {
       if (abort.signal.aborted) return;
       const code = error instanceof AccountFailure ? error.code : "";
       const message = code === "project_consent_required"
-        ? "Confirm Certified access in the workspace to see its funding fits."
+        ? "Confirm Certified access in the workspace to see its matches."
         : code === "sign_in_required"
-          ? "Sign in to see funding fits for this workspace."
-          : "Weave could not open this workspace to compare funding.";
+          ? "Sign in to compare this workspace."
+          : "Weave could not open this workspace for comparison.";
       setLoaded({ id, owner, result: { state: "unavailable", message } });
     });
     return () => {
@@ -53,7 +53,7 @@ export function useWorkspaceFunding(id: string | null): WorkspaceFunding {
   }, [id, owner, confirm]);
 
   if (id === null) return { state: "device" };
-  if (!uuid(id)) return { state: "unavailable", message: "Weave could not open this workspace to compare funding." };
-  if (state && !owner) return { state: "unavailable", message: "Sign in to see funding fits for this workspace." };
+  if (!uuid(id)) return { state: "unavailable", message: "Weave could not open this workspace for comparison." };
+  if (state && !owner) return { state: "unavailable", message: "Sign in to compare this workspace." };
   return loaded?.id === id && loaded.owner === owner ? loaded.result : { state: "loading" };
 }

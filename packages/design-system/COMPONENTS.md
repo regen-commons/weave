@@ -44,6 +44,8 @@ Status words are separate from the stage names (Seed, Sprout) used for initiativ
 | Visually hidden | `rc-visually-hidden` | stable | Text only for assistive technology |  |  | step-needs, your-initiatives |
 
 | Media | `rc-media` | stable | Supplied image, or a placeholder that shows an icon only and is named for assistive technology where it stands for a picture; fixed aspect ratio | `data-size`: thumb, wide. `data-content="initials"`: a record's mark drawn from its name, decorative beside its heading (DL-151) | No third-party app images until D30. Under 900 px a list card does not draw the placeholder, nor the loading shape that holds its place (DL-090) | funding, home, initiatives |
+| Record overview | `rc-record-overview` | candidate | The lead fact (`rc-record-value`) and section illustration. `rc-record-description` keeps long passages available. `rc-record-facts` holds the application facts and `rc-record-details` discloses terms and dates | `data-kind`: funding, initiative | The original source owns the amount and its qualifications | library only |
+| Comparison | `rc-comparison` | candidate | One record's `rc-comparison-picker` and `rc-comparison-result`. A paired listing (`rc-exchange`) connects a published need or offer with its counterpart | | A description alone supports only a possible fit | library only |
 | Record head | `rc-record-head` | candidate | A public record's mark beside who shared it, where, and its focus. Part: `rc-record-head-text` | Media `data-size="thumb"` with `data-content="initials"` until D30 | One byline and one tag list | initiatives |
 
 ## Molecules
@@ -243,7 +245,7 @@ Finish became Your initiative, the page a person comes back to (see the contract
 
 Funding uses the existing catalog's thematic fit, readiness, research-priority groups and sourced reasons without changing its rubric. Fit is a word and bar, never a numeric promise. Unknown fit remains unassessed. Visitors can browse the whole catalog without invented ranking. Program links preserve the fund and program identities. Closed cycles, unverified offers and funding resources stay distinct and searchable. Source dates, unknowns and official links remain visible.
 
-An opportunity opens as a detail sheet over the list. It has one link out, Open the funder's page, and one primary that follows the person's state: Describe your initiative until a card is described, then the funder's page. A change to the filters rewrites the address without adding a history entry, and it moves neither focus nor scroll. Suggest a fund is a development example: it keeps the suggestion in page memory, asks for no contact details and sends nothing. Production needs an endpoint that validates the link, and a review queue (DL-036). A person's shortlist is kept in this browser only: an outlined bookmark on each funding card, and a button beside Share on the opportunity, add or remove a fund. The shortlist itself is beside Your Initiatives, not a filter here; the count line links to it (DL-153). Export, last in the bar's row, downloads the list as shown as CSV or as a PDF made on the device, and is not drawn while nothing is shown (DL-152).
+An opportunity opens over its list. The funder's page, shortlist and Share stay together at the bottom. The record can compare a different initiative without changing the list (DL-157). A change to the filters rewrites the address without adding a history entry, and it moves neither focus nor scroll. Suggest a fund is a development example: it keeps the suggestion in page memory, asks for no contact details and sends nothing. Production needs an endpoint that validates the link, and a review queue (DL-036). A person's shortlist is kept in this browser only: an outlined bookmark on each funding card, and a button beside Share on the opportunity, add or remove a fund. The shortlist itself is beside Your Initiatives, not a filter here; the count line links to it (DL-153). Export, last in the bar's row, downloads the list as shown as CSV or as a PDF made on the device, and is not drawn while nothing is shown (DL-152).
 
 Team slots is an organism for a fund's partner requirements. Parts are `rc-team-slots`, `rc-team-slot`, `rc-team-candidates`, `rc-team-candidate` and `rc-team-coverage`. Card summaries use `rc-team-line`. Private initiatives see counts only. Shared examples expose labelled native checkboxes and reasons. Coverage counts distinct requirements and distinct selected initiatives; one initiative can meet several asks and is requested once. Coverage never changes the solo rubric or approves eligibility. D29 keeps requirements and team fit as labelled development examples; production does not invent requirements or counts. Email reminders and introductions wait for Step 7.
 
@@ -267,8 +269,7 @@ as the Status line's own action.
 
 An opportunity and a public initiative open as a detail sheet over their list. The
 address changes with the sheet, so Back closes it and Forward reopens it. The list keeps
-its scroll, and focus returns to the card that opened the sheet. An address opened
-directly shows the record over its list (DL-035).
+its scroll, and focus returns to the card that opened the sheet. A direct link opens a page. On a phone a record can use the window up to a clear dismissal area, with one row for the source and the two icon buttons (DL-157).
 
 The live private flow reuses the same account panel in the sheet, Your initiative and
 Settings. Each instance has unique labels. Signing in alone never overwrites or uploads

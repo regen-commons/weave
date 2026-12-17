@@ -31,6 +31,7 @@ export function DetailSheet({
   state,
   presentation = "sheet",
   wide = false,
+  footer,
   children,
 }: {
   title: string;
@@ -38,6 +39,7 @@ export function DetailSheet({
   presentation?: Presentation;
   /** As a page, take the page's width, for a record whose parts sit beside each other (DL-151). */
   wide?: boolean;
+  footer?: ReactNode;
   children: ReactNode;
 }) {
   if (presentation === "page") {
@@ -47,6 +49,7 @@ export function DetailSheet({
           {title}
         </Heading>
         <SectionLevelContext value={2}>{children}</SectionLevelContext>
+        {footer}
       </>
     );
     return wide ? <ListLayout>{body}</ListLayout> : <NarrowLayout>{body}</NarrowLayout>;
@@ -54,6 +57,7 @@ export function DetailSheet({
   return (
     <Dialog
       presentation="detail"
+      footer={footer}
       title={title}
       open={state.open}
       leaves
