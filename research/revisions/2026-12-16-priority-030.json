@@ -1,0 +1,1130 @@
+{
+  "version": 1,
+  "id": "2026-12-16-priority-030",
+  "fundId": "recHkD4BDnZUV7FSg",
+  "programId": "act-foundation-2027-scale-up-grants",
+  "expectedFundSha256": "caccee33c325f80c0b607046910ead2e08eee7ae75579a278dead6f534350a3c",
+  "reviewedOn": "2026-12-16",
+  "reason": "Initial applications close December 20, 2026 at 11:59 p.m. WAT through ACT Connect. Shortlisted applicants are invited to submit a full proposal and budget.",
+  "afterProgram": {
+    "id": "act-foundation-2027-scale-up-grants",
+    "name": "2027 Grant Cycle",
+    "instrument": "grant",
+    "focus": [
+      "Scaling proven interventions",
+      "Health",
+      "Environment",
+      "Entrepreneurship",
+      "Leadership"
+    ],
+    "beneficiaries": [
+      "Women, rural youth, children, people with disabilities and other underserved groups"
+    ],
+    "geography": {
+      "workCountries": [],
+      "applicantCountries": [],
+      "scope": "Applicant must be legally registered in Africa and deliver the intervention in Africa. Nigerian applicants register with the Corporate Affairs Commission. No separate country list is published.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [
+        "Registered nonprofits, NGOs or community-based organizations",
+        "Eligible social enterprises"
+      ],
+      "fiscalSponsorship": "unknown",
+      "requirements": [
+        "At least 24 months of legal registration and operation.",
+        "A functioning board or trustees and management oversight, with at least three paid full- or part-time staff.",
+        "Directly implement a proven intervention with measurable results and a plan for scaling it in Africa.",
+        "Submit one English-language application per organization. Joint projects may apply together in one application."
+      ],
+      "exclusions": [
+        "Individuals",
+        "Nonprofits without a legal board or trustees",
+        "Organizations with substantiated grant mismanagement",
+        "Political parties and affiliates"
+      ]
+    },
+    "award": {
+      "currency": null,
+      "min": null,
+      "max": null,
+      "durationMonths": null,
+      "basis": "not_stated",
+      "note": "Scale-up grant for a six- to twelve-month intervention. The 2027 guidelines publish no award amount or currency. Matching funds are optional."
+    },
+    "application": {
+      "route": "open",
+      "opensOn": "2026-11-30",
+      "closesOn": "2026-12-20",
+      "deadlineInstant": "2026-12-20T22:59:00Z",
+      "url": "https://www.actrustfoundation.org/grant_application",
+      "note": "Initial applications close December 20, 2026 at 11:59 p.m. WAT through ACT Connect. Shortlisted applicants are invited to submit a full proposal and budget."
+    },
+    "costs": {
+      "supported": [],
+      "excluded": []
+    },
+    "evidence": [
+      {
+        "url": "https://www.actrustfoundation.org/grant_application",
+        "fields": [
+          "name",
+          "instrument",
+          "focus",
+          "geography",
+          "applicants",
+          "award",
+          "application"
+        ],
+        "note": "Round guidelines and FAQ establish dates, registration, operating history, staffing, governance, direct implementation, duration and no match.",
+        "checkedOn": "2026-12-03"
+      },
+      {
+        "url": "https://www.actrustfoundation.org/grants",
+        "fields": [
+          "name",
+          "instrument",
+          "focus",
+          "award",
+          "application"
+        ],
+        "note": "Official cycle explains the scale-up grant and shortlisting process.",
+        "checkedOn": "2026-12-03"
+      },
+      {
+        "url": "https://actconnect.actrustfoundation.org/secure/subscriber/programmes/6b0449db6a0818b94dc7b8d4?programmeName=2027%20GRANT%20APPLICATION",
+        "fields": [
+          "application"
+        ],
+        "note": "Official Apply Now link resolved to ACT Connect's 2027 application page. Application flow requires an applicant account.",
+        "checkedOn": "2026-12-03"
+      },
+      {
+        "url": "https://www.actrustfoundation.org/grant_application",
+        "checkedOn": "2026-12-16",
+        "fields": [
+          "application.closesOn",
+          "application.deadlineInstant",
+          "application.note"
+        ],
+        "note": "Initial applications close December 20, 2026 at 11:59 p.m. WAT through ACT Connect. Shortlisted applicants are invited to submit a full proposal and budget."
+      },
+      {
+        "url": "https://www.actrustfoundation.org/grants",
+        "checkedOn": "2026-12-16",
+        "fields": [
+          "application.closesOn",
+          "application.deadlineInstant",
+          "application.note"
+        ],
+        "note": "Initial applications close December 20, 2026 at 11:59 p.m. WAT through ACT Connect. Shortlisted applicants are invited to submit a full proposal and budget."
+      }
+    ],
+    "unknowns": [
+      "2027 award amount and currency are not published.",
+      "The guidelines do not address fiscal sponsorship or detailed allowable costs."
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.actrustfoundation.org/grant_application",
+      "checkedOn": "2026-12-16",
+      "title": "ACT Foundation funding notice"
+    },
+    {
+      "url": "https://www.actrustfoundation.org/grants",
+      "checkedOn": "2026-12-16",
+      "title": "ACT Foundation funding notice"
+    }
+  ],
+  "beforeProgram": {
+    "id": "act-foundation-2027-scale-up-grants",
+    "name": "2027 Grant Cycle",
+    "instrument": "grant",
+    "focus": [
+      "Scaling proven interventions",
+      "Health",
+      "Environment",
+      "Entrepreneurship",
+      "Leadership"
+    ],
+    "beneficiaries": [
+      "Women, rural youth, children, people with disabilities and other underserved groups"
+    ],
+    "geography": {
+      "workCountries": [],
+      "applicantCountries": [],
+      "scope": "Applicant must be legally registered in Africa and deliver the intervention in Africa. Nigerian applicants register with the Corporate Affairs Commission. No separate country list is published.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [
+        "Registered nonprofits, NGOs or community-based organizations",
+        "Eligible social enterprises"
+      ],
+      "fiscalSponsorship": "unknown",
+      "requirements": [
+        "At least 24 months of legal registration and operation.",
+        "A functioning board or trustees and management oversight, with at least three paid full- or part-time staff.",
+        "Directly implement a proven intervention with measurable results and a plan for scaling it in Africa.",
+        "Submit one English-language application per organization. Joint projects may apply together in one application."
+      ],
+      "exclusions": [
+        "Individuals",
+        "Nonprofits without a legal board or trustees",
+        "Organizations with substantiated grant mismanagement",
+        "Political parties and affiliates"
+      ]
+    },
+    "award": {
+      "currency": null,
+      "min": null,
+      "max": null,
+      "durationMonths": null,
+      "basis": "not_stated",
+      "note": "Scale-up grant for a six- to twelve-month intervention. The 2027 guidelines publish no award amount or currency. Matching funds are optional."
+    },
+    "application": {
+      "route": "open",
+      "opensOn": "2026-11-30",
+      "closesOn": "2026-12-18",
+      "deadlineInstant": "2026-12-18T22:59:00Z",
+      "url": "https://www.actrustfoundation.org/grant_application",
+      "note": "The call links to ACT Connect. Initial applications close December 18 at 11:59 p.m. WAT. Shortlisted applicants are invited to prepare a full proposal and budget."
+    },
+    "costs": {
+      "supported": [],
+      "excluded": []
+    },
+    "evidence": [
+      {
+        "url": "https://www.actrustfoundation.org/grant_application",
+        "fields": [
+          "name",
+          "instrument",
+          "focus",
+          "geography",
+          "applicants",
+          "award",
+          "application"
+        ],
+        "note": "Round guidelines and FAQ establish dates, registration, operating history, staffing, governance, direct implementation, duration and no match.",
+        "checkedOn": "2026-12-03"
+      },
+      {
+        "url": "https://www.actrustfoundation.org/grants",
+        "fields": [
+          "name",
+          "instrument",
+          "focus",
+          "award",
+          "application"
+        ],
+        "note": "Official cycle explains the scale-up grant and shortlisting process.",
+        "checkedOn": "2026-12-03"
+      },
+      {
+        "url": "https://actconnect.actrustfoundation.org/secure/subscriber/programmes/6b0449db6a0818b94dc7b8d4?programmeName=2027%20GRANT%20APPLICATION",
+        "fields": [
+          "application"
+        ],
+        "note": "Official Apply Now link resolved to ACT Connect's 2027 application page. Application flow requires an applicant account.",
+        "checkedOn": "2026-12-03"
+      }
+    ],
+    "unknowns": [
+      "2027 award amount and currency are not published.",
+      "The guidelines do not address fiscal sponsorship or detailed allowable costs."
+    ]
+  },
+  "priorFundRecord": {
+    "id": "recHkD4BDnZUV7FSg",
+    "name": "Aspire Coronation Trust (ACT) Foundation",
+    "displayName": "ACT Foundation",
+    "program": "2027 Grant Cycle",
+    "description": "An African philanthropy funding sustainable community interventions, with the 2026 cycle focused on health and entrepreneurship.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Health & wellbeing",
+      "Business & entrepreneurship",
+      "Governance & civic engagement",
+      "Climate & environment"
+    ],
+    "regions": [
+      "Africa"
+    ],
+    "approaches": [
+      "Collaboration",
+      "Inclusion",
+      "Systems change",
+      "Equity"
+    ],
+    "grantBands": [
+      "Small",
+      "Medium"
+    ],
+    "website": "https://actrustfoundation.org/",
+    "evidenceUrl": "https://actrustfoundation.org/grant_application",
+    "additionalSources": [
+      "https://www.actrustfoundation.org/grant_application",
+      "https://www.actrustfoundation.org/grants",
+      "https://actconnect.actrustfoundation.org/secure/subscriber/programmes/6b0449db6a0818b94dc7b8d4?programmeName=2027%20GRANT%20APPLICATION"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "open",
+    "accessDetail": "The call links to ACT Connect. Initial applications close December 18 at 11:59 p.m. WAT. Shortlisted applicants are invited to prepare a full proposal and budget.",
+    "amount": "Scale-up grant for a six- to twelve-month intervention. The 2027 guidelines publish no award amount or currency. Matching funds are optional.",
+    "timing": "The call links to ACT Connect. Initial applications close December 18 at 11:59 p.m. WAT. Shortlisted applicants are invited to prepare a full proposal and budget.",
+    "deadlineDate": "2026-12-18",
+    "deadlineInstant": "2026-12-18T22:59:00Z",
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [],
+    "fieldsFilled": 10,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "recHkD4BDnZUV7FSg",
+      "researchedOn": "2026-10-15",
+      "name": "Aspire Coronation Trust (ACT) Foundation",
+      "summary": "An African philanthropy funding sustainable community interventions, with the 2026 cycle focused on health and entrepreneurship.",
+      "themes": [
+        "Health",
+        "Entrepreneurship"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "focus": [
+        "Health",
+        "Entrepreneurship"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "act-foundation-2026-grants",
+          "name": "ACT Foundation 2026 grants",
+          "instrument": "grant",
+          "focus": [
+            "Health",
+            "Entrepreneurship"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "African country registration required; verify work-location terms in the full call.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Nonprofit",
+              "Social enterprise"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Registered in an African country for at least 24 months.",
+              "Prior funding, matching funds, and legal board required."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "not_stated",
+            "note": "No current per-award range or fixed duration verified."
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://actrustfoundation.org/grant_application",
+            "opensOn": "2026-01-19",
+            "closesOn": "2026-01-30",
+            "deadlineInstant": "2026-01-30T22:59:00Z",
+            "note": "Official page explicitly labels the 2026 application closed; deadline was 23:59 WAT."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.name",
+                "programs.0.applicants",
+                "programs.0.geography",
+                "programs.0.application"
+              ],
+              "url": "https://actrustfoundation.org/grant_application",
+              "note": "Program or grantmaking policy provides the stated terms; missing fields remain unknown.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "Fiscal sponsorship unless explicitly described",
+            "Unstated award terms and cost restrictions require confirmation"
+          ]
+        },
+        {
+          "id": "act-foundation-2027-scale-up-grants",
+          "name": "2027 Grant Cycle",
+          "instrument": "grant",
+          "focus": [
+            "Scaling proven interventions",
+            "Health",
+            "Environment",
+            "Entrepreneurship",
+            "Leadership"
+          ],
+          "beneficiaries": [
+            "Women, rural youth, children, people with disabilities and other underserved groups"
+          ],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Applicant must be legally registered in Africa and deliver the intervention in Africa. Nigerian applicants register with the Corporate Affairs Commission. No separate country list is published.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Registered nonprofits, NGOs or community-based organizations",
+              "Eligible social enterprises"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "At least 24 months of legal registration and operation.",
+              "A functioning board or trustees and management oversight, with at least three paid full- or part-time staff.",
+              "Directly implement a proven intervention with measurable results and a plan for scaling it in Africa.",
+              "Submit one English-language application per organization. Joint projects may apply together in one application."
+            ],
+            "exclusions": [
+              "Individuals",
+              "Nonprofits without a legal board or trustees",
+              "Organizations with substantiated grant mismanagement",
+              "Political parties and affiliates"
+            ]
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "not_stated",
+            "note": "Scale-up grant for a six- to twelve-month intervention. The 2027 guidelines publish no award amount or currency. Matching funds are optional."
+          },
+          "application": {
+            "route": "open",
+            "opensOn": "2026-11-30",
+            "closesOn": "2026-12-18",
+            "deadlineInstant": "2026-12-18T22:59:00Z",
+            "url": "https://www.actrustfoundation.org/grant_application",
+            "note": "The call links to ACT Connect. Initial applications close December 18 at 11:59 p.m. WAT. Shortlisted applicants are invited to prepare a full proposal and budget."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "url": "https://www.actrustfoundation.org/grant_application",
+              "fields": [
+                "name",
+                "instrument",
+                "focus",
+                "geography",
+                "applicants",
+                "award",
+                "application"
+              ],
+              "note": "Round guidelines and FAQ establish dates, registration, operating history, staffing, governance, direct implementation, duration and no match.",
+              "checkedOn": "2026-12-03"
+            },
+            {
+              "url": "https://www.actrustfoundation.org/grants",
+              "fields": [
+                "name",
+                "instrument",
+                "focus",
+                "award",
+                "application"
+              ],
+              "note": "Official cycle explains the scale-up grant and shortlisting process.",
+              "checkedOn": "2026-12-03"
+            },
+            {
+              "url": "https://actconnect.actrustfoundation.org/secure/subscriber/programmes/6b0449db6a0818b94dc7b8d4?programmeName=2027%20GRANT%20APPLICATION",
+              "fields": [
+                "application"
+              ],
+              "note": "Official Apply Now link resolved to ACT Connect's 2027 application page. Application flow requires an applicant account.",
+              "checkedOn": "2026-12-03"
+            }
+          ],
+          "unknowns": [
+            "2027 award amount and currency are not published.",
+            "The guidelines do not address fiscal sponsorship or detailed allowable costs."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://actrustfoundation.org/grant_application",
+          "title": "ACT Trust Foundation - Grant Application",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.actrustfoundation.org/grant_application",
+          "title": "ACT Foundation 2027 grant guidelines",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://www.actrustfoundation.org/grants",
+          "title": "ACT Foundation grant cycle and selection process",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://actconnect.actrustfoundation.org/secure/subscriber/programmes/6b0449db6a0818b94dc7b8d4?programmeName=2027%20GRANT%20APPLICATION",
+          "title": "ACT Connect 2027 grant application",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "researchNotes": "Programme-specific criteria retained. No current numeric grant size established.",
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://actrustfoundation.org/grant_application",
+          "note": "Official source describes the mission and activities summarised here.",
+          "checkedOn": "2026-10-15"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "act-foundation-2027-scale-up-grants"
+  },
+  "retainedSources": [
+    {
+      "url": "https://actrustfoundation.org/grant_application",
+      "title": "ACT Trust Foundation - Grant Application",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://www.actrustfoundation.org/grant_application",
+      "title": "ACT Foundation 2027 grant guidelines",
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "url": "https://www.actrustfoundation.org/grants",
+      "title": "ACT Foundation grant cycle and selection process",
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "url": "https://actconnect.actrustfoundation.org/secure/subscriber/programmes/6b0449db6a0818b94dc7b8d4?programmeName=2027%20GRANT%20APPLICATION",
+      "title": "ACT Connect 2027 grant application",
+      "checkedOn": "2026-12-03"
+    },
+    {
+      "url": "https://www.actrustfoundation.org/grant_application",
+      "checkedOn": "2026-12-16",
+      "title": "ACT Foundation funding notice"
+    },
+    {
+      "url": "https://www.actrustfoundation.org/grants",
+      "checkedOn": "2026-12-16",
+      "title": "ACT Foundation funding notice"
+    }
+  ],
+  "changedFields": [
+    "application",
+    "evidence"
+  ],
+  "changedPaths": [
+    "application.closesOn",
+    "application.deadlineInstant",
+    "application.note"
+  ],
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "programAdditions",
+        5,
+        "program"
+      ],
+      "before": {
+        "id": "act-foundation-2027-scale-up-grants",
+        "name": "2027 Grant Cycle",
+        "instrument": "grant",
+        "focus": [
+          "Scaling proven interventions",
+          "Health",
+          "Environment",
+          "Entrepreneurship",
+          "Leadership"
+        ],
+        "beneficiaries": [
+          "Women, rural youth, children, people with disabilities and other underserved groups"
+        ],
+        "geography": {
+          "workCountries": [],
+          "applicantCountries": [],
+          "scope": "Applicant must be legally registered in Africa and deliver the intervention in Africa. Nigerian applicants register with the Corporate Affairs Commission. No separate country list is published.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [
+            "Registered nonprofits, NGOs or community-based organizations",
+            "Eligible social enterprises"
+          ],
+          "fiscalSponsorship": "unknown",
+          "requirements": [
+            "At least 24 months of legal registration and operation.",
+            "A functioning board or trustees and management oversight, with at least three paid full- or part-time staff.",
+            "Directly implement a proven intervention with measurable results and a plan for scaling it in Africa.",
+            "Submit one English-language application per organization. Joint projects may apply together in one application."
+          ],
+          "exclusions": [
+            "Individuals",
+            "Nonprofits without a legal board or trustees",
+            "Organizations with substantiated grant mismanagement",
+            "Political parties and affiliates"
+          ]
+        },
+        "award": {
+          "currency": null,
+          "min": null,
+          "max": null,
+          "durationMonths": null,
+          "basis": "not_stated",
+          "note": "Scale-up grant for a six- to twelve-month intervention. The 2027 guidelines publish no award amount or currency. Matching funds are optional."
+        },
+        "application": {
+          "route": "open",
+          "opensOn": "2026-11-30",
+          "closesOn": "2026-12-18",
+          "deadlineInstant": "2026-12-18T22:59:00Z",
+          "url": "https://www.actrustfoundation.org/grant_application",
+          "note": "The call links to ACT Connect. Initial applications close December 18 at 11:59 p.m. WAT. Shortlisted applicants are invited to prepare a full proposal and budget."
+        },
+        "costs": {
+          "supported": [],
+          "excluded": []
+        },
+        "evidence": [
+          {
+            "url": "https://www.actrustfoundation.org/grant_application",
+            "fields": [
+              "name",
+              "instrument",
+              "focus",
+              "geography",
+              "applicants",
+              "award",
+              "application"
+            ],
+            "note": "Round guidelines and FAQ establish dates, registration, operating history, staffing, governance, direct implementation, duration and no match.",
+            "checkedOn": "2026-12-03"
+          },
+          {
+            "url": "https://www.actrustfoundation.org/grants",
+            "fields": [
+              "name",
+              "instrument",
+              "focus",
+              "award",
+              "application"
+            ],
+            "note": "Official cycle explains the scale-up grant and shortlisting process.",
+            "checkedOn": "2026-12-03"
+          },
+          {
+            "url": "https://actconnect.actrustfoundation.org/secure/subscriber/programmes/6b0449db6a0818b94dc7b8d4?programmeName=2027%20GRANT%20APPLICATION",
+            "fields": [
+              "application"
+            ],
+            "note": "Official Apply Now link resolved to ACT Connect's 2027 application page. Application flow requires an applicant account.",
+            "checkedOn": "2026-12-03"
+          }
+        ],
+        "unknowns": [
+          "2027 award amount and currency are not published.",
+          "The guidelines do not address fiscal sponsorship or detailed allowable costs."
+        ]
+      },
+      "after": {
+        "id": "act-foundation-2027-scale-up-grants",
+        "name": "2027 Grant Cycle",
+        "instrument": "grant",
+        "focus": [
+          "Scaling proven interventions",
+          "Health",
+          "Environment",
+          "Entrepreneurship",
+          "Leadership"
+        ],
+        "beneficiaries": [
+          "Women, rural youth, children, people with disabilities and other underserved groups"
+        ],
+        "geography": {
+          "workCountries": [],
+          "applicantCountries": [],
+          "scope": "Applicant must be legally registered in Africa and deliver the intervention in Africa. Nigerian applicants register with the Corporate Affairs Commission. No separate country list is published.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [
+            "Registered nonprofits, NGOs or community-based organizations",
+            "Eligible social enterprises"
+          ],
+          "fiscalSponsorship": "unknown",
+          "requirements": [
+            "At least 24 months of legal registration and operation.",
+            "A functioning board or trustees and management oversight, with at least three paid full- or part-time staff.",
+            "Directly implement a proven intervention with measurable results and a plan for scaling it in Africa.",
+            "Submit one English-language application per organization. Joint projects may apply together in one application."
+          ],
+          "exclusions": [
+            "Individuals",
+            "Nonprofits without a legal board or trustees",
+            "Organizations with substantiated grant mismanagement",
+            "Political parties and affiliates"
+          ]
+        },
+        "award": {
+          "currency": null,
+          "min": null,
+          "max": null,
+          "durationMonths": null,
+          "basis": "not_stated",
+          "note": "Scale-up grant for a six- to twelve-month intervention. The 2027 guidelines publish no award amount or currency. Matching funds are optional."
+        },
+        "application": {
+          "route": "open",
+          "opensOn": "2026-11-30",
+          "closesOn": "2026-12-20",
+          "deadlineInstant": "2026-12-20T22:59:00Z",
+          "url": "https://www.actrustfoundation.org/grant_application",
+          "note": "Initial applications close December 20, 2026 at 11:59 p.m. WAT through ACT Connect. Shortlisted applicants are invited to submit a full proposal and budget."
+        },
+        "costs": {
+          "supported": [],
+          "excluded": []
+        },
+        "evidence": [
+          {
+            "url": "https://www.actrustfoundation.org/grant_application",
+            "fields": [
+              "name",
+              "instrument",
+              "focus",
+              "geography",
+              "applicants",
+              "award",
+              "application"
+            ],
+            "note": "Round guidelines and FAQ establish dates, registration, operating history, staffing, governance, direct implementation, duration and no match.",
+            "checkedOn": "2026-12-03"
+          },
+          {
+            "url": "https://www.actrustfoundation.org/grants",
+            "fields": [
+              "name",
+              "instrument",
+              "focus",
+              "award",
+              "application"
+            ],
+            "note": "Official cycle explains the scale-up grant and shortlisting process.",
+            "checkedOn": "2026-12-03"
+          },
+          {
+            "url": "https://actconnect.actrustfoundation.org/secure/subscriber/programmes/6b0449db6a0818b94dc7b8d4?programmeName=2027%20GRANT%20APPLICATION",
+            "fields": [
+              "application"
+            ],
+            "note": "Official Apply Now link resolved to ACT Connect's 2027 application page. Application flow requires an applicant account.",
+            "checkedOn": "2026-12-03"
+          },
+          {
+            "url": "https://www.actrustfoundation.org/grant_application",
+            "checkedOn": "2026-12-16",
+            "fields": [
+              "application.closesOn",
+              "application.deadlineInstant",
+              "application.note"
+            ],
+            "note": "Initial applications close December 20, 2026 at 11:59 p.m. WAT through ACT Connect. Shortlisted applicants are invited to submit a full proposal and budget."
+          },
+          {
+            "url": "https://www.actrustfoundation.org/grants",
+            "checkedOn": "2026-12-16",
+            "fields": [
+              "application.closesOn",
+              "application.deadlineInstant",
+              "application.note"
+            ],
+            "note": "Initial applications close December 20, 2026 at 11:59 p.m. WAT through ACT Connect. Shortlisted applicants are invited to submit a full proposal and budget."
+          }
+        ],
+        "unknowns": [
+          "2027 award amount and currency are not published.",
+          "The guidelines do not address fiscal sponsorship or detailed allowable costs."
+        ]
+      }
+    },
+    {
+      "path": "research/expanded-0.json",
+      "keys": [
+        9,
+        "sources"
+      ],
+      "before": [
+        {
+          "url": "https://actrustfoundation.org/grant_application",
+          "title": "ACT Trust Foundation - Grant Application",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "after": [
+        {
+          "url": "https://actrustfoundation.org/grant_application",
+          "title": "ACT Trust Foundation - Grant Application",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.actrustfoundation.org/grant_application",
+          "title": "ACT Foundation 2027 grant guidelines",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://www.actrustfoundation.org/grants",
+          "title": "ACT Foundation grant cycle and selection process",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://actconnect.actrustfoundation.org/secure/subscriber/programmes/6b0449db6a0818b94dc7b8d4?programmeName=2027%20GRANT%20APPLICATION",
+          "title": "ACT Connect 2027 grant application",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://www.actrustfoundation.org/grant_application",
+          "checkedOn": "2026-12-16",
+          "title": "ACT Foundation funding notice"
+        },
+        {
+          "url": "https://www.actrustfoundation.org/grants",
+          "checkedOn": "2026-12-16",
+          "title": "ACT Foundation funding notice"
+        }
+      ]
+    }
+  ],
+  "beforeFileSha256": {
+    "research/expanded-0.json": "3ec4ee78516ca9de27f330df79160941fa95b032d40fa7790b922a261a33bc7b",
+    "research/supplemental-funders.json": "ff867744e92826f0e5a33b2c2cd0f56bec28a5103eb2dfb273e95d26ac03de6a"
+  },
+  "resultFundRecord": {
+    "id": "recHkD4BDnZUV7FSg",
+    "name": "Aspire Coronation Trust (ACT) Foundation",
+    "displayName": "ACT Foundation",
+    "program": "2027 Grant Cycle",
+    "description": "An African philanthropy funding sustainable community interventions, with the 2026 cycle focused on health and entrepreneurship.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Health & wellbeing",
+      "Business & entrepreneurship",
+      "Governance & civic engagement",
+      "Climate & environment"
+    ],
+    "regions": [
+      "Africa"
+    ],
+    "approaches": [
+      "Collaboration",
+      "Inclusion",
+      "Systems change",
+      "Equity"
+    ],
+    "grantBands": [
+      "Small",
+      "Medium"
+    ],
+    "website": "https://actrustfoundation.org/",
+    "evidenceUrl": "https://actrustfoundation.org/grant_application",
+    "additionalSources": [
+      "https://www.actrustfoundation.org/grant_application",
+      "https://www.actrustfoundation.org/grants",
+      "https://actconnect.actrustfoundation.org/secure/subscriber/programmes/6b0449db6a0818b94dc7b8d4?programmeName=2027%20GRANT%20APPLICATION",
+      "https://www.actrustfoundation.org/grant_application",
+      "https://www.actrustfoundation.org/grants"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "open",
+    "accessDetail": "Initial applications close December 20, 2026 at 11:59 p.m. WAT through ACT Connect. Shortlisted applicants are invited to submit a full proposal and budget.",
+    "amount": "Scale-up grant for a six- to twelve-month intervention. The 2027 guidelines publish no award amount or currency. Matching funds are optional.",
+    "timing": "Initial applications close December 20, 2026 at 11:59 p.m. WAT through ACT Connect. Shortlisted applicants are invited to submit a full proposal and budget.",
+    "deadlineDate": "2026-12-20",
+    "deadlineInstant": "2026-12-20T22:59:00Z",
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [],
+    "fieldsFilled": 10,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "recHkD4BDnZUV7FSg",
+      "researchedOn": "2026-10-15",
+      "name": "Aspire Coronation Trust (ACT) Foundation",
+      "summary": "An African philanthropy funding sustainable community interventions, with the 2026 cycle focused on health and entrepreneurship.",
+      "themes": [
+        "Health",
+        "Entrepreneurship"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "focus": [
+        "Health",
+        "Entrepreneurship"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "act-foundation-2026-grants",
+          "name": "ACT Foundation 2026 grants",
+          "instrument": "grant",
+          "focus": [
+            "Health",
+            "Entrepreneurship"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "African country registration required; verify work-location terms in the full call.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Nonprofit",
+              "Social enterprise"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Registered in an African country for at least 24 months.",
+              "Prior funding, matching funds, and legal board required."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "not_stated",
+            "note": "No current per-award range or fixed duration verified."
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://actrustfoundation.org/grant_application",
+            "opensOn": "2026-01-19",
+            "closesOn": "2026-01-30",
+            "deadlineInstant": "2026-01-30T22:59:00Z",
+            "note": "Official page explicitly labels the 2026 application closed; deadline was 23:59 WAT."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.name",
+                "programs.0.applicants",
+                "programs.0.geography",
+                "programs.0.application"
+              ],
+              "url": "https://actrustfoundation.org/grant_application",
+              "note": "Program or grantmaking policy provides the stated terms; missing fields remain unknown.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "Fiscal sponsorship unless explicitly described",
+            "Unstated award terms and cost restrictions require confirmation"
+          ]
+        },
+        {
+          "id": "act-foundation-2027-scale-up-grants",
+          "name": "2027 Grant Cycle",
+          "instrument": "grant",
+          "focus": [
+            "Scaling proven interventions",
+            "Health",
+            "Environment",
+            "Entrepreneurship",
+            "Leadership"
+          ],
+          "beneficiaries": [
+            "Women, rural youth, children, people with disabilities and other underserved groups"
+          ],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Applicant must be legally registered in Africa and deliver the intervention in Africa. Nigerian applicants register with the Corporate Affairs Commission. No separate country list is published.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Registered nonprofits, NGOs or community-based organizations",
+              "Eligible social enterprises"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "At least 24 months of legal registration and operation.",
+              "A functioning board or trustees and management oversight, with at least three paid full- or part-time staff.",
+              "Directly implement a proven intervention with measurable results and a plan for scaling it in Africa.",
+              "Submit one English-language application per organization. Joint projects may apply together in one application."
+            ],
+            "exclusions": [
+              "Individuals",
+              "Nonprofits without a legal board or trustees",
+              "Organizations with substantiated grant mismanagement",
+              "Political parties and affiliates"
+            ]
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "not_stated",
+            "note": "Scale-up grant for a six- to twelve-month intervention. The 2027 guidelines publish no award amount or currency. Matching funds are optional."
+          },
+          "application": {
+            "route": "open",
+            "opensOn": "2026-11-30",
+            "closesOn": "2026-12-20",
+            "deadlineInstant": "2026-12-20T22:59:00Z",
+            "url": "https://www.actrustfoundation.org/grant_application",
+            "note": "Initial applications close December 20, 2026 at 11:59 p.m. WAT through ACT Connect. Shortlisted applicants are invited to submit a full proposal and budget."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "url": "https://www.actrustfoundation.org/grant_application",
+              "fields": [
+                "name",
+                "instrument",
+                "focus",
+                "geography",
+                "applicants",
+                "award",
+                "application"
+              ],
+              "note": "Round guidelines and FAQ establish dates, registration, operating history, staffing, governance, direct implementation, duration and no match.",
+              "checkedOn": "2026-12-03"
+            },
+            {
+              "url": "https://www.actrustfoundation.org/grants",
+              "fields": [
+                "name",
+                "instrument",
+                "focus",
+                "award",
+                "application"
+              ],
+              "note": "Official cycle explains the scale-up grant and shortlisting process.",
+              "checkedOn": "2026-12-03"
+            },
+            {
+              "url": "https://actconnect.actrustfoundation.org/secure/subscriber/programmes/6b0449db6a0818b94dc7b8d4?programmeName=2027%20GRANT%20APPLICATION",
+              "fields": [
+                "application"
+              ],
+              "note": "Official Apply Now link resolved to ACT Connect's 2027 application page. Application flow requires an applicant account.",
+              "checkedOn": "2026-12-03"
+            },
+            {
+              "url": "https://www.actrustfoundation.org/grant_application",
+              "checkedOn": "2026-12-16",
+              "fields": [
+                "application.closesOn",
+                "application.deadlineInstant",
+                "application.note"
+              ],
+              "note": "Initial applications close December 20, 2026 at 11:59 p.m. WAT through ACT Connect. Shortlisted applicants are invited to submit a full proposal and budget."
+            },
+            {
+              "url": "https://www.actrustfoundation.org/grants",
+              "checkedOn": "2026-12-16",
+              "fields": [
+                "application.closesOn",
+                "application.deadlineInstant",
+                "application.note"
+              ],
+              "note": "Initial applications close December 20, 2026 at 11:59 p.m. WAT through ACT Connect. Shortlisted applicants are invited to submit a full proposal and budget."
+            }
+          ],
+          "unknowns": [
+            "2027 award amount and currency are not published.",
+            "The guidelines do not address fiscal sponsorship or detailed allowable costs."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://actrustfoundation.org/grant_application",
+          "title": "ACT Trust Foundation - Grant Application",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.actrustfoundation.org/grant_application",
+          "title": "ACT Foundation 2027 grant guidelines",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://www.actrustfoundation.org/grants",
+          "title": "ACT Foundation grant cycle and selection process",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://actconnect.actrustfoundation.org/secure/subscriber/programmes/6b0449db6a0818b94dc7b8d4?programmeName=2027%20GRANT%20APPLICATION",
+          "title": "ACT Connect 2027 grant application",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://www.actrustfoundation.org/grant_application",
+          "checkedOn": "2026-12-16",
+          "title": "ACT Foundation funding notice"
+        },
+        {
+          "url": "https://www.actrustfoundation.org/grants",
+          "checkedOn": "2026-12-16",
+          "title": "ACT Foundation funding notice"
+        }
+      ],
+      "researchNotes": "Programme-specific criteria retained. No current numeric grant size established.",
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://actrustfoundation.org/grant_application",
+          "note": "Official source describes the mission and activities summarised here.",
+          "checkedOn": "2026-10-15"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "act-foundation-2027-scale-up-grants"
+  }
+}

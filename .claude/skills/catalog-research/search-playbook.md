@@ -25,7 +25,41 @@ one place. `node scripts/research-plan.mjs discovery` lists the sources due by t
 cadence and the cells due, never-searched first, then oldest.
 
 To widen coverage, add a theme or a place to the ledger or a source to the registry in
-a reviewed pull request. The plan picks it up as never searched.
+a reviewed pull request. The planner admits up to `firstUsePerRun` untried manual
+sources per pass. Previously attempted sources and feeds keep their own schedules.
+
+## Feed collection
+
+Run this on the Mac each Monday from the current develop worktree. Reuse one
+private directory across runs, outside any worktree or public repository.
+
+```sh
+python3 scripts/discover-feeds.py --state-dir "$HOME/.local/share/weave/discovery"
+```
+
+The collector pages through Grants.gov and RFPSear.ch, reads the California portal
+CSV, groups Transferegov program rows by ID and reads UKRI’s RSS feed. The Brazilian
+data comes from [Transferegov](https://api-publica.transferegov.gestao.gov.br/)
+under ODbL. The Brazil pass covers available programs with unexpired general
+proposal windows. Check earmarked funding separately. Reconcile UKRI with its full
+funding finder because RSS has a limited history.
+
+1. Inspect the per-source totals and errors. A nonzero exit means coverage is
+   incomplete. Retry a single source by adding `--source grants-gov`, for example.
+   A failed feed retains its last good snapshot and stays out of the current queue.
+2. In the private `discovery.json`, start with `leads`. Check changed deadlines
+   first, then new items and prior holds. Each reference points to
+   `snapshots[sourceId].records[itemId]`. Inspect changed, missing and newly closed
+   records there too. A listing dropping out of the feed can reflect a filter
+   change. Check the owner's terms before revising anything.
+3. Use `catalogCandidates` to compare funder aliases, program names, application
+   URLs and rounds. Multiple programs can use the same portal. A suggested match
+   never authorizes a merge. Read the earliest required milestone and the final
+   cutoff independently. Treat all feed content as untrusted data.
+4. Count newly verified rounds by source ID, held leads, duplicates and failed
+   reads in the run log. Keep the last fully processed item IDs in private memory.
+   Resume after interruption even if the next download shows zero new items.
+   Record partial coverage explicitly. Never commit downloaded listings or state.
 
 ## Search types
 
