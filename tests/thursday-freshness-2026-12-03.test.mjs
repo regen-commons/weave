@@ -4,12 +4,13 @@ import fs from 'node:fs';
 import {createHash} from 'node:crypto';
 import {freshnessPlan} from '../scripts/research-plan.mjs';
 import {upcomingWindows} from '../dist/deadlines.mjs';
-import {freshnessRevisions,catalogBeforeFreshness,catalogWithoutCodeSupply} from './helpers/freshness-2026-12-03.mjs';
+import {december7Catalog,freshnessRevisions,catalogBeforeFreshness,catalogWithoutCodeSupply} from './helpers/freshness-2026-12-03.mjs';
 
 const read=path=>JSON.parse(fs.readFileSync(new URL('../'+path,import.meta.url)));
-const catalog=read('dist/data/funders.json');
-const before=catalogBeforeFreshness(catalog);
-const refreshed=catalogWithoutCodeSupply(catalog);
+const current=read('dist/data/funders.json');
+const catalog=december7Catalog(current);
+const before=catalogBeforeFreshness(current);
+const refreshed=catalogWithoutCodeSupply(current);
 const log=read('research/maintenance-review-log.json');
 const run=log.runs.find(r=>r.id==='thursday-freshness-2026-12-03');
 const entries=log.entries.filter(e=>e.runId===run.id);

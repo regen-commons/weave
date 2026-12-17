@@ -7,14 +7,26 @@ const december7Discovery=JSON.parse(fs.readFileSync(
   new URL('research/maintenance-history/discovery-2026-12-07/preservation.json',root)
 ));
 export const freshnessRevisions=loadRevisions(root).filter(r=>r.id.startsWith('2026-12-03-freshness-'));
+const laterRevisions=loadRevisions(root).filter(r=>r.reviewedOn>'2026-12-07').reverse();
 export const latestDiscoveryArchive=JSON.parse(fs.readFileSync(new URL('research/maintenance-history/discovery-2026-11-30/preservation.json',root)));
 const {fundId,addition}=latestDiscoveryArchive;
 export const targetedDiscoveryArchive=JSON.parse(fs.readFileSync(
   new URL('research/maintenance-history/discovery-2026-12-03/preservation.json',root)
 ));
 
-function catalogBeforeTargetedDiscovery(data) {
+// Undo new revisions before undoing the discoveries they may have changed.
+export function december7Catalog(data) {
   const restored=structuredClone(data);
+  for(const revision of laterRevisions) {
+    const index=restored.funds.findIndex(f=>f.id===revision.fundId);
+    assert.deepEqual(restored.funds[index],revision.resultFundRecord,'freshness may only change the archived fund record');
+    restored.funds[index]=structuredClone(revision.priorFundRecord);
+  }
+  return restored;
+}
+
+function catalogBeforeTargetedDiscovery(data) {
+  const restored=december7Catalog(data);
   assert.deepEqual(restored.funds.splice(-december7Discovery.newFundIds.length).map(f=>f.id),december7Discovery.newFundIds);
   Object.assign(restored,december7Discovery.priorTopLevel);
   const {fundId,addition,newFundIds,priorTopLevel}=targetedDiscoveryArchive;
@@ -28,6 +40,13 @@ function catalogBeforeTargetedDiscovery(data) {
 
 function inputBeforeTargetedDiscovery(path,value) {
   const restored=structuredClone(value);
+  for(const revision of laterRevisions) for(const edit of [...revision.edits].reverse()) {
+    if(edit.path!==path) continue;
+    let parent=restored;
+    for(const key of edit.keys.slice(0,-1)) parent=parent[key];
+    assert.deepEqual(parent[edit.keys.at(-1)],edit.after);
+    parent[edit.keys.at(-1)]=structuredClone(edit.before);
+  }
   if(path==='research/supplemental-funders.json') {
     assert.deepEqual(restored.funds.splice(-december7Discovery.fundAdditions.length),december7Discovery.fundAdditions);
   } else if(path==='research/history-intake.json') {

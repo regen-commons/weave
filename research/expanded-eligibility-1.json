@@ -117,19 +117,6 @@
       "checkedOn": "2026-10-15"
     },
     {
-      "fundId": "recUpaIA3NSYYQY8w",
-      "programId": "community-grants",
-      "field": "applicantType",
-      "operator": "exclude",
-      "values": [
-        "individual",
-        "public-body"
-      ],
-      "reason": "Community Grants explicitly excludes individuals and government bodies. CRA registration and collaboration conditions remain manual.",
-      "sourceUrl": "https://www.wpgfdn.org/granting/community-grants/",
-      "checkedOn": "2026-10-15"
-    },
-    {
       "fundId": "recARZwlX7o6zaou1",
       "programId": "disability-justice-fund-for-women-small-grants",
       "field": "workCountries",

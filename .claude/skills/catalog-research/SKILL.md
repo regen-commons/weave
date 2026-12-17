@@ -5,10 +5,10 @@ description: Run the Monday discovery or Thursday freshness review of the Fundin
 
 # Catalog research
 
-Two routines keep the funder catalog current. Monday discovery finds programs the
-catalog lacks. Thursday freshness rechecks what it holds. Both end in a draft pull
-request a person reviews. A routine never merges, deploys, submits an application or
-contacts a funder.
+The daily monitor checks time-sensitive changes. Monday discovery finds programs
+the catalog lacks. Thursday freshness rechecks what it holds. Weekly changes go
+through a draft pull request a person reviews. A routine never merges, deploys,
+submits an application or contacts a funder.
 
 | Read | For |
 |---|---|
@@ -28,6 +28,17 @@ contacts a funder.
 | `research/maintenance-review-log.json` | Every run, its sources, searches, attempts and verifications | Appends one run and its entries; never rewrites old ones |
 | `research/history-intake.json` | Leads and their dispositions | Adds new leads as `pending`, records dispositions |
 
+## Daily deadline monitor
+
+Read the latest develop catalog, outstanding catalog drafts and prior alerts.
+Run `node scripts/research-plan.mjs deadlines --json` there. This is a read-only
+pass. Check the owner and any amendments for each listed opening, cutoff and
+earlier required step, including registration, sponsorship and letters of intent.
+Check recent records too. Alert on an actionable change, a deadline at risk or a
+failed run. Link the owner and distinguish uncertainty from closure. Save the last
+successful check and alert keys in private routine memory. Do not repeat the same
+alert for the same record, event and date. Hand revisions to the weekly workflow.
+
 ## Before either routine
 
 1. Fetch, then read the default branch's latest commit, the repository-wide open pull
@@ -44,7 +55,8 @@ contacts a funder.
 
 ## Monday discovery
 
-1. Sweep the registry sources the plan lists as due, in order, as their `query` notes
+1. Run the [feed collection](search-playbook.md#feed-collection) first. Sweep the
+   remaining registry sources the plan lists as due, in order, as their `query` notes
    say. A candidate source is one no run has used: confirm its address, access terms
    and query on first use, then correct its entry.
 2. Search the coverage cells the plan lists, as the
@@ -71,7 +83,11 @@ contacts a funder.
 1. Recheck the plan's priority records first: programs closing within 21 days, cutoffs
    that have passed while the route still says open, expected openings, and sources
    that keep failing.
-2. Then review the plan's oldest-due records, at least 125 where source access allows.
+2. Work through the plan's weekly batch of 125 more due records where available.
+   The planner reserves 50 for follow-up from the last Thursday and 75 for records
+   outside that pass. Each group fills unused slots in the other. Save the planned
+   IDs and resume unfinished work before starting another batch. Use the run type
+   `thursday-freshness` and its run ID on each entry, including failed checks.
 3. Check the program or round's own terms, not just the funder's home page. For each
    record, log the attempt, the fields you actually read, the evidence URL, the
    outcome and the next review date, as the

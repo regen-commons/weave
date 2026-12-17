@@ -1,12 +1,19 @@
 # Routine prompts
 
-The two scheduled routines are saved in the Codex app on the maintainer's computer,
+The scheduled routines are saved in the scheduler on the maintainer's computer,
 not in this repository. Their saved prompts should be the short texts below, so the
 workflow has one home: this skill. When the workflow changes, change the skill. The
 saved prompts need a change only when a path or a boundary below changes.
 
 Editing a saved routine is the maintainer's decision. An agent proposes the text here
 and does not edit the saved copy on its own.
+
+## Daily deadlines
+
+Schedule daily at 7 a.m. America/Los_Angeles. Follow the catalog skill's daily
+deadline monitor in a fresh develop checkout. Use the read-only deadline plan.
+Report material differences with official links, record failures and leave the
+catalog unchanged.
 
 ## Monday discovery
 
@@ -25,7 +32,8 @@ Work in a new worktree inside the repository:
 git -C ~/Code/regen/weave worktree add .claude/worktrees/<name> -b codex/<name> origin/develop
 Never use /tmp or /private/tmp. Preserve unrelated work.
 
-Start from the plan: node scripts/research-plan.mjs discovery. Sweep the sources and
+Start from the plan: node scripts/research-plan.mjs discovery. Collect the five feeds
+as the search playbook describes. Sweep the other due sources and
 search the cells it lists. Record coverage in the review log, the source registry and
 the coverage ledger, whether or not anything is added. There is no quota of additions.
 
@@ -59,7 +67,7 @@ git -C ~/Code/regen/weave worktree add .claude/worktrees/<name> -b codex/<name> 
 Never use /tmp or /private/tmp. Preserve unrelated work.
 
 Start from the plan: node scripts/research-plan.mjs freshness. Recheck every priority
-record, then at least 125 of the oldest due, in the plan's order. Check each program
+record, then the weekly batch of 125 in the plan's order, or all if fewer are due. Check each program
 or round's own terms. A failed retrieval is not a closure. Never infer an annual date.
 Change existing terms only through scripts/revise-program.py, with the previous
 revision and official evidence kept.
@@ -79,6 +87,6 @@ as a no-change result.
 
 ## What the routines need to run
 
-Both routines need the repository as a writable project root and permission to create
+Both weekly routines need the repository as a writable project root and permission to create
 a branch and a draft pull request. Without those a run can research but cannot record
 or publish, and its work stays in the Codex outputs folder.
