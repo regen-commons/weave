@@ -2,9 +2,7 @@ import { useEffect, useState } from "react";
 import { uuid } from "@weave/api/account-contract";
 import { AccountFailure } from "../account/client.ts";
 import { useAccount } from "../account/context.tsx";
-import { loadedDraft } from "../account/document.ts";
 import { withConfirmedSession } from "../account/session-end.ts";
-import { requestTeamWorkspace } from "../partners/team-workspace.ts";
 import type { FundingSubject } from "./use-catalog.ts";
 
 type WorkspaceFunding =
@@ -25,22 +23,27 @@ export function useWorkspaceFunding(id: string | null): WorkspaceFunding {
   useEffect(() => {
     if (!uuid(id) || !owner) return;
     const abort = new AbortController();
-    void withConfirmedSession(
-      () => requestTeamWorkspace(id, abort.signal), confirm, owner,
-    ).then(({ saved }) => {
-      if (abort.signal.aborted) return;
-      const result = saved
-        ? { state: "ready" as const, card: loadedDraft(saved, owner) }
-        : { state: "unavailable" as const, message: "This workspace has no saved initiative to compare yet." };
-      setLoaded({ id, owner, result });
-    }).catch((error: unknown) => {
+    void Promise.all([
+      import("../account/document.ts"),
+      import("../partners/team-workspace.ts"),
+    ]).then(([{ loadedDraft }, { requestTeamWorkspace }]) =>
+      withConfirmedSession(
+        () => requestTeamWorkspace(id, abort.signal), confirm, owner,
+      ).then(({ saved }) => {
+        if (abort.signal.aborted) return;
+        const result = saved
+          ? { state: "ready" as const, card: loadedDraft(saved, owner) }
+          : { state: "unavailable" as const, message: "This workspace has no saved initiative to compare yet." };
+        setLoaded({ id, owner, result });
+      }),
+    ).catch((error: unknown) => {
       if (abort.signal.aborted) return;
       const code = error instanceof AccountFailure ? error.code : "";
       const message = code === "project_consent_required"
-        ? "Confirm Certified access in the workspace to see its funding fits."
+        ? "Confirm Certified access in the workspace to see its matches."
         : code === "sign_in_required"
-          ? "Sign in to see funding fits for this workspace."
-          : "Weave could not open this workspace to compare funding.";
+          ? "Sign in to compare this workspace."
+          : "Weave could not open this workspace for comparison.";
       setLoaded({ id, owner, result: { state: "unavailable", message } });
     });
     return () => {
@@ -50,7 +53,7 @@ export function useWorkspaceFunding(id: string | null): WorkspaceFunding {
   }, [id, owner, confirm]);
 
   if (id === null) return { state: "device" };
-  if (!uuid(id)) return { state: "unavailable", message: "Weave could not open this workspace to compare funding." };
-  if (state && !owner) return { state: "unavailable", message: "Sign in to see funding fits for this workspace." };
+  if (!uuid(id)) return { state: "unavailable", message: "Weave could not open this workspace for comparison." };
+  if (state && !owner) return { state: "unavailable", message: "Sign in to compare this workspace." };
   return loaded?.id === id && loaded.owner === owner ? loaded.result : { state: "loading" };
 }

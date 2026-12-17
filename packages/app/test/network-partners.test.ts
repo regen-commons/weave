@@ -110,7 +110,8 @@ test("the local matcher query excludes account metadata, files and unfinished te
 
 test("private Certified suggestions download workspace evidence once and rank both directions on device", async () => {
   const { requestPublicEvidence } = await import("../src/partners/matching-client.ts");
-  const { privatePartnerQueries, rankCertifiedSuggestions } = await import("../src/partners/certified-suggestions.ts");
+  const { privatePartnerQueries } = await import("../src/partners/certified-suggestions.ts");
+  const { rankCertifiedSuggestions } = await import("../src/partners/certified-suggestions-rank.ts");
   const { projectEvidenceFixture } = await import("../dev/matching-fixture.ts");
   const owner = crypto.randomUUID();
   const token = fixtureSession(owner);
@@ -191,7 +192,7 @@ test("a viewer and editor use the same private team document without sharing it"
   const { FIXTURE_TEAM_ID, FIXTURE_TEAM_EDITOR, projectEvidenceFixture } = await import("../dev/matching-fixture.ts");
   const { requestTeamWorkspace, teamPartnerQueries } = await import("../src/partners/team-workspace.ts");
   const { requestPublicEvidence } = await import("../src/partners/matching-client.ts");
-  const { rankCertifiedSuggestions } = await import("../src/partners/certified-suggestions.ts");
+  const { rankCertifiedSuggestions } = await import("../src/partners/certified-suggestions-rank.ts");
   const handler = projectEvidenceFixture(origin);
   const signal = new AbortController().signal;
   const requests: unknown[] = [];
@@ -329,7 +330,8 @@ test("team editing still saves, team state still reads, and nobody on a team can
 });
 
 test("private suggestions understand related public wording without asserting offers or making a query request", async (t) => {
-  const { privatePartnerQueries, rankCertifiedSuggestions } = await import("../src/partners/certified-suggestions.ts");
+  const { privatePartnerQueries } = await import("../src/partners/certified-suggestions.ts");
+  const { rankCertifiedSuggestions } = await import("../src/partners/certified-suggestions-rank.ts");
   const { extractCollection } = await import("../../api/src/project-index-source.ts");
   t.mock.method(globalThis, "fetch", () => { throw Error("private matching must not send a query"); });
   const did = "did:plc:pktwukejt6bnubpkhldnaeyc", uri = `at://${did}/org.hypercerts.collection/atlas`;
@@ -361,7 +363,8 @@ test("a team save review shows the card and its entries, never raw saved fields"
 });
 
 test("a draft's kept need finds another project's published offer in the snapshot, as a direct fit from that project (DL-155)", async () => {
-  const { privatePartnerQueries, projectSuggestions, rankCertifiedSuggestions } = await import("../src/partners/certified-suggestions.ts");
+  const { privatePartnerQueries, projectSuggestions } = await import("../src/partners/certified-suggestions.ts");
+  const { rankCertifiedSuggestions } = await import("../src/partners/certified-suggestions-rank.ts");
   const workspace = crypto.randomUUID();
   const benProject = "at://did:plc:benbbbbbbbbbbbbbbbbbbbbb/org.hypercerts.collection/3mlistingben1";
   const listing = (title: string, rkey: string) => ({
@@ -383,7 +386,8 @@ test("a draft's kept need finds another project's published offer in the snapsho
 });
 
 test("a project with two published offers that fit one need names that need once (DL-155)", async () => {
-  const { privatePartnerQueries, projectSuggestions, rankCertifiedSuggestions } = await import("../src/partners/certified-suggestions.ts");
+  const { privatePartnerQueries, projectSuggestions } = await import("../src/partners/certified-suggestions.ts");
+  const { rankCertifiedSuggestions } = await import("../src/partners/certified-suggestions-rank.ts");
   const workspace = crypto.randomUUID();
   const benProject = "at://did:plc:benbbbbbbbbbbbbbbbbbbbbb/org.hypercerts.collection/3mlistingben1";
   const listing = (title: string, rkey: string) => ({

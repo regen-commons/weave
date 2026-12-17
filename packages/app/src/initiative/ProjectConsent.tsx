@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { useAccount } from "../account/context.tsx";
 import { useDraft } from "../describe/use-draft.ts";
-import { startProjectConsent, type ProjectConsentAction } from "./projects-client.ts";
+import type { ProjectConsentAction } from "./projects-client.ts";
 import { ProjectAccessTrip, projectAccessAddress, takeProjectAccess } from "./consent-chain.ts";
 
 export function ConsentButton({ action }: { action: ProjectConsentAction }) {
@@ -24,6 +24,7 @@ function AccountConsentButton({ action }: { action: ProjectConsentAction }) {
       await controller.settled();
       signal.throwIfAborted();
       if (!["saved", "none"].includes(controller.getSnapshot().storage)) throw Error();
+      const { startProjectConsent } = await import("./projects-client.ts");
       const url = await startProjectConsent(action, window.sessionStorage, signal);
       signal.throwIfAborted();
       window.location.assign(url);
@@ -73,7 +74,10 @@ export function ProjectAccessAfterSignIn(): null {
     trip.update({ answered, signedIn, ready }, () => projectAccessAddress({
       settled: () => controller.settled(),
       storage: () => controller.getSnapshot().storage,
-      start: () => startProjectConsent("membership", window.sessionStorage, undefined, arrivedOn),
+      start: async () => {
+        const { startProjectConsent } = await import("./projects-client.ts");
+        return startProjectConsent("membership", window.sessionStorage, undefined, arrivedOn);
+      },
     }));
   }, [answered, signedIn, ready, controller]);
   return null;

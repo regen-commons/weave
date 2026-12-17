@@ -1,6 +1,16 @@
 import { COUNTRIES } from "../../../../dist/storage.mjs";
 import type { FundingForm } from "./contracts.ts";
-import { FundingFormProblem, type FundingFormField } from "./profile.ts";
+
+/** A detail for funding the matcher can take as typed: everything but the choices made by picking. */
+export type FundingFormField = Exclude<keyof FundingForm, "applicantType" | "fundingInstruments">;
+/** Why the details for funding cannot be kept, and the one field it is about (DL-127). */
+export class FundingFormProblem extends Error {
+  readonly field: FundingFormField;
+  constructor(field: FundingFormField, message: string) {
+    super(message);
+    this.field = field;
+  }
+}
 
 /**
  * An initiative's details for funding: where it works and is based, who is applying and how much

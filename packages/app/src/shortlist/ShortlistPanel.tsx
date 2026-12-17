@@ -1,5 +1,5 @@
 import { useId, useMemo, useRef, useState } from "react";
-import { catalogEntries, researchSnapshotDate } from "../funding/catalog.ts";
+import { catalogEntries, researchSnapshotDate } from "../funding/entry-fund.ts";
 import type { Entry } from "../funding/contracts.ts";
 import { fundingDocument, fundingExport, fundingCsv, fundingFileName } from "../funding/export.ts";
 import { useCatalogBundle } from "../funding/use-catalog.ts";

@@ -1,27 +1,26 @@
-import { useEffect, useRef, useState, type FormEvent } from "react";
+import { lazy, Suspense, useEffect, useRef, useState, type FormEvent } from "react";
 import { flushSync } from "react-dom";
-import { MAX_FILE_BYTES, newDraft, revise, type DeviceDraft, type FieldKey, type RecordForm } from "../describe/contracts.ts";
+import type { DeviceDraft, FieldKey, RecordForm } from "../describe/contracts.ts";
+import { newDraft } from "../describe/blank.ts";
+import { previewFields } from "../describe/details.ts";
 import { useDraft } from "../describe/use-draft.ts";
 import {
   FieldsProblem,
+  MAX_FILE_BYTES,
   SAID_LIMIT,
   boxNote,
-  changeSaid,
+  changeSaidInput,
   continueDescribe,
-  editFields,
+  editFieldsInput,
   fieldsForm,
-  fillFields,
-  fillSummary,
   readingNote,
+  reviseDraftInput,
   saidText,
-} from "../describe/fill.ts";
-import { closeKeywordReader, keywordExtract, warmKeywordReader } from "../describe/keyword-client.ts";
+} from "../describe/said.ts";
 import { cloudSession } from "../describe/speech-cloud.ts";
-import { startSpeech, type SpeechProblem } from "../describe/speech.ts";
-import { deviceEngines, ledgerRows, structureWords } from "../describe/structure.ts";
+import type { SpeechProblem } from "../describe/speech.ts";
 import { useSpeechSetup } from "../describe/use-speech.ts";
 import { isCloudSpeechLimit, speechMode, speechNotStarted, speechPaused, speechProblem, talksHere } from "../describe/speech-setup.ts";
-import { draftText, previewFields } from "../describe/view.ts";
 import { exampleConsent, exampleOutcome, exampleSpeech, type FixtureContext } from "../fixtures.ts";
 import { navigate, routeSearch } from "../router.tsx";
 import { fixtureHref, pathTo } from "../routes.ts";
@@ -36,13 +35,16 @@ import { RecordFields } from "../ui/RecordFields.tsx";
 import { RecordPreview } from "../ui/RecordPreview.tsx";
 import { IntakeStepper } from "../ui/Stepper.tsx";
 import { TalkItOut } from "../ui/TalkItOut.tsx";
-import { DescribeExamples } from "./DescribeExamples.tsx";
 import { useSocialFixture } from "../social/context.tsx";
 import { publicFacts } from "../social/words.ts";
-import { fullDate } from "../home.ts";
+import { fullDate } from "../dates.ts";
 import { afterInitiative, publicCard } from "../initiative/status.ts";
 import { Facts } from "../ui/Facts.tsx";
 import { useAccountDoor } from "../account/door.tsx";
+
+const LazyDescribeExamples = import.meta.env.DEV
+  ? lazy(() => import("./DescribeExamples.tsx").then((module) => ({ default: module.DescribeExamples })))
+  : () => null;
 
 const FIELDS_ID = "describe-fields";
 const PROBLEM_ID = "describe-problem";
@@ -123,13 +125,34 @@ export function Describe({
   }, [controller, view]);
   useEffect(() => {
     if (import.meta.env.DEV && view === "storage-error" && ready && !storageError)
-      controller.change((current) => changeSaid(current, saidText(current) || "A change that could not be saved."));
+      controller.change((current) => changeSaidInput(current, saidText(current) || "A change that could not be saved."));
   }, [controller, view, ready, storageError]);
+  const [noticeText, setNoticeText] = useState("");
+  useEffect(() => {
+    if (!storageError) {
+      setNoticeText("");
+      return;
+    }
+    let active = true;
+    void import("../describe/view.ts").then(({ draftText }) => {
+      if (active) setNoticeText(draftText(draft));
+    });
+    return () => {
+      active = false;
+    };
+  }, [storageError, draft]);
   // The keyword worker is kept while the step is open, and ends when the person leaves it.
-  useEffect(() => closeKeywordReader, []);
+  const keywordCloser = useRef<(() => void) | null>(null);
+  function warmReader() {
+    void import("../describe/keyword-client.ts").then(({ closeKeywordReader, warmKeywordReader }) => {
+      keywordCloser.current = closeKeywordReader;
+      warmKeywordReader();
+    });
+  }
+  useEffect(() => () => keywordCloser.current?.(), []);
   function changeForm(value: RecordForm) {
     setProblem(null);
-    controller.change((current) => editFields(current, value));
+    controller.change((current) => editFieldsInput(current, value));
   }
   /** Structures the words in the box, and any files, into the fields, on this device. */
   async function fill() {
@@ -149,6 +172,15 @@ export function Describe({
     setStatus(readingNote(!!saidText(source).trim(), source.attachments.length));
     const started = performance.now();
     try {
+      const [{ revise }, { fillFields, fillSummary }, { closeKeywordReader, keywordExtract }, { deviceEngines, ledgerRows, structureWords }] =
+        await Promise.all([
+          import("../describe/contracts.ts"),
+          import("../describe/fill.ts"),
+          import("../describe/keyword-client.ts"),
+          import("../describe/structure.ts"),
+        ]);
+      keywordCloser.current = closeKeywordReader;
+      abort.signal.throwIfAborted();
       // An example runs the keyword rules only, so it never depends on the browser it is shown in.
       // The browser is asked about its model while the keyword rules run, not before them.
       const engines = fixture ? [] : deviceEngines();
@@ -170,25 +202,32 @@ export function Describe({
     } catch (failure) {
       const cancelled = abort.signal.aborted || (failure instanceof DOMException && failure.name === "AbortError");
       // The ledger row is that draft's too, and is never written into another one.
-      if (controller.getSnapshot().draft.id === source.id) controller.change((current) =>
-        revise(current, {
-          runs: [
-            ...current.runs,
-            ...ledgerRows(
-              "initiative",
-              [
-                {
-                  engine: "keywords",
-                  model: "Keyword draft",
-                  status: cancelled ? "cancelled" : "failed",
-                  latencyMs: Math.max(0, Math.round(performance.now() - started)),
-                },
+      if (controller.getSnapshot().draft.id === source.id) {
+        const [{ revise }, { ledgerRows }] = await Promise.all([
+          import("../describe/contracts.ts"),
+          import("../describe/structure.ts"),
+        ]);
+        if (controller.getSnapshot().draft.id === source.id)
+          controller.change((current) =>
+            revise(current, {
+              runs: [
+                ...current.runs,
+                ...ledgerRows(
+                  "initiative",
+                  [
+                    {
+                      engine: "keywords",
+                      model: "Keyword draft",
+                      status: cancelled ? "cancelled" : "failed",
+                      latencyMs: Math.max(0, Math.round(performance.now() - started)),
+                    },
+                  ],
+                  0,
+                ),
               ],
-              0,
-            ),
-          ],
-        }),
-      );
+            }),
+          );
+      }
       if (task.current === abort)
         setStatus(
           cancelled
@@ -229,10 +268,10 @@ export function Describe({
       }
       const said = "We are Orchard learning circle. Families share what they learn about the orchard.";
       setListening(true);
-      controller.change((current) => changeSaid(current, [base, said].filter(Boolean).join(" ")));
+      controller.change((current) => changeSaidInput(current, [base, said].filter(Boolean).join(" ")));
       return;
     }
-    warmKeywordReader();
+    warmReader();
     mic.current?.dispose();
     mic.current = null;
     stopWanted.current = false;
@@ -247,9 +286,11 @@ export function Describe({
       unsettled.current = "";
       setHeard("");
       const text = [base, settled, words].filter(Boolean).join(" ");
-      if (words && text.length <= SAID_LIMIT) controller.change((current) => changeSaid(current, text));
+      if (words && text.length <= SAID_LIMIT) controller.change((current) => changeSaidInput(current, text));
     };
     try {
+      const { startSpeech } = await import("../describe/speech.ts");
+      abort.signal.throwIfAborted();
       mic.current = await startSpeech(
         mode,
         language,
@@ -269,7 +310,7 @@ export function Describe({
             setHeard(interim);
             if (final !== settled) {
               settled = final;
-              controller.change((current) => changeSaid(current, [base, final].filter(Boolean).join(" ")));
+              controller.change((current) => changeSaidInput(current, [base, final].filter(Boolean).join(" ")));
             }
           },
           error: (code, retryAt) => {
@@ -313,10 +354,12 @@ export function Describe({
     let added = false;
     try {
       const attachments = selected.map((file) => {
-        if (file.size > MAX_FILE_BYTES) throw new Error();
+        if (file.size > MAX_FILE_BYTES || file.name.length > 255) throw new Error();
         return { id: crypto.randomUUID(), name: file.name, type: file.type, bytes: file.size, blob: file };
       });
-      controller.change((current) => revise(current, { attachments: [...current.attachments, ...attachments] }, true));
+      controller.change((current) =>
+        reviseDraftInput(current, { attachments: [...current.attachments, ...attachments] }, true),
+      );
       setFileNote(attachments.length === 1 ? "File added. It stays on this device." : "Files added. They stay on this device.");
       added = true;
     } catch {
@@ -393,7 +436,9 @@ export function Describe({
       readOnBuild={!linked}
       links={[]}
       onRemoveFile={(id) =>
-        controller.change((current) => revise(current, { attachments: current.attachments.filter((file) => file.id !== id) }, true))
+        controller.change((current) =>
+          reviseDraftInput(current, { attachments: current.attachments.filter((file) => file.id !== id) }, true),
+        )
       }
       onRemoveLink={() => {}}
       afterLast={addFilesRef}
@@ -405,7 +450,7 @@ export function Describe({
       <Heading level={1} size="page">
         Tell Us About Your Initiative
       </Heading>
-      <DraftNotice error={storageError} text={draftText(draft)} onRetry={() => controller.retry()} />
+      <DraftNotice error={storageError} text={noticeText} onRetry={() => controller.retry()} />
       {/* Offered while signed out, so a project that already exists is not described twice. It keeps
           its place once words are typed, so the first word moves nothing. */}
       {import.meta.env.DEV && social && ready && !social.state.identity && (
@@ -428,7 +473,11 @@ export function Describe({
               You are offline. Your words stay on this device.
             </p>
           )}
-          {import.meta.env.DEV && fixture && view && <DescribeExamples key={view} view={view} />}
+          {import.meta.env.DEV && fixture && view && (
+            <Suspense fallback={null}>
+              <LazyDescribeExamples key={view} view={view} />
+            </Suspense>
+          )}
           {/* No heading of its own: the page's title already asks, and on a phone a second heading
               pushed the box to the fold (DL-127). */}
           {!linked && <div className="rc-stack">
@@ -448,12 +497,12 @@ export function Describe({
                 onStop={stop}
                 value={heard ? [said, heard].filter(Boolean).join(" ") : said}
                 onChange={(text) => {
-                  warmKeywordReader();
+                  warmReader();
                   // A change typed while listening already holds the unsettled words it was shown.
                   unsettled.current = "";
                   setHeard("");
                   try {
-                    controller.change((current) => changeSaid(current, text));
+                    controller.change((current) => changeSaidInput(current, text));
                   } catch (error) {
                     if (!(error instanceof FieldsProblem)) throw error;
                     setStatus(error.message);

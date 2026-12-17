@@ -3,7 +3,7 @@ import {
   type PublicInitiative, type PublicSupportListing,
 } from "@weave/api/public-initiative-contract";
 import { CAPITALS } from "../capitals.ts";
-import { fullDate } from "../home.ts";
+import { fullDate } from "../dates.ts";
 import type { CapitalKey, PublicAsk } from "../listing.ts";
 
 /** How long the page waits for one initiative before it says the needs and offers could not be checked. */

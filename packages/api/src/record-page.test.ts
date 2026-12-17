@@ -264,3 +264,21 @@ test("a page search engines should leave out says noindex and names no canonical
   const indexed = withPagePreview(page, home);
   assert.ok(!indexed.includes('name="robots"') && indexed.includes('rel="canonical"'));
 });
+
+test("record pages carry their page module preloads when configured", async () => {
+  const withHints = parseRecordPreviews({
+    ...PREVIEWS,
+    hints: {
+      funding: ["/assets/Opportunity-a1.js"],
+      initiatives: ["/assets/RecordDetail-b2.js"],
+    },
+  });
+  const h = handler({ previews: async () => withHints });
+  const fundHtml = await (await get("?kind=funding&id=local-people-powered", h)).text();
+  assert.ok(fundHtml.includes('<link rel="modulepreload" crossorigin href="/assets/Opportunity-a1.js">'));
+  assert.ok(!fundHtml.includes("RecordDetail-b2.js"));
+  const initHtml = await (await get(`?kind=initiative&id=${SLUG}`, h)).text();
+  assert.ok(initHtml.includes('<link rel="modulepreload" crossorigin href="/assets/RecordDetail-b2.js">'));
+  assert.ok(!initHtml.includes("Opportunity-a1.js"));
+  assert.throws(() => parseRecordPreviews({ ...PREVIEWS, hints: { funding: ["https://evil.example/a.js"], initiatives: [] } }), /invalid_record_previews/);
+});

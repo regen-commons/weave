@@ -1,4 +1,5 @@
-import { DERIVED_LABELS, EMPTY_INITIATIVE, type DerivedKey, type DeviceDraft, type Initiative } from "./contracts.ts";
+import { DERIVED_LABELS, EMPTY_INITIATIVE } from "./blank.ts";
+import type { DerivedKey, DeviceDraft, Initiative } from "./contracts.ts";
 
 export const DETAIL_KEYS = Object.keys(DERIVED_LABELS) as DerivedKey[];
 
@@ -25,5 +26,24 @@ export function keptDetails(draft: DeviceDraft): Pick<Initiative, DerivedKey> {
     themes: kept("themes"),
     beneficiaries: kept("beneficiaries"),
     languages: kept("languages"),
+  };
+}
+
+/**
+ * The card as it stands before Continue: the four fields as they read, and the details the
+ * person kept. Schema-free so read-only views do not pull Zod into their chunks.
+ */
+export function previewFields(draft: DeviceDraft): Initiative {
+  const base = draft.proposal ?? EMPTY_INITIATIVE;
+  return {
+    ...EMPTY_INITIATIVE,
+    name: base.name,
+    description: base.description,
+    locations: base.locations,
+    isGlobal: base.isGlobal,
+    ...draft.publicEdits,
+    links: [...draft.links],
+    ...keptDetails(draft),
+    confidence: base.confidence,
   };
 }

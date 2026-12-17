@@ -447,7 +447,7 @@
 
     <article class="lib-pattern" id="card">
       <h3>Card</h3>
-      <p class="lib-note">One bold title. Initiative, need, offer, opportunity and partner differ only in which parts they fill. Each opens with its reason or purpose. Summaries stop at three lines. A pencil card is an imported record nobody has confirmed yet. A public project's card keeps fixed rows and says who shared it and where on the line under its name.</p>
+      <p class="lib-note">One bold title. Initiative, need, offer, opportunity and partner differ only in which parts they fill. Each opens with its reason or purpose. Summaries stop at three lines. A pencil card is an imported record nobody has confirmed yet. A public project's card keeps fixed rows and says who shared it and where on the line under its name. A partner's card, whose name often runs long, keeps three title lines (<code>data-title-lines="3"</code>, shown on the Partners For You page).</p>
       <div class="lib-stage lib-columns" data-example>
         <article class="rc-card" data-stage="flowering">
           <header class="rc-card-header">
@@ -901,19 +901,34 @@
             <div class="rc-dialog-head" data-sheet-handle>
               <h4 class="rc-dialog-title" id="detail-example-title">Valley restoration call</h4>
               <form method="dialog">
-                <button class="rc-button" data-variant="secondary" type="submit">Close</button>
+                <button class="rc-icon-button" type="submit" aria-label="Close"><svg class="rc-icon" data-size="lg" aria-hidden="true"><use href="../brand/icons.svg#close"/></svg></button>
               </form>
             </div>
-            <p class="rc-card-meta">Headwaters Commons Fund</p>
-            <p>Example funding for groups restoring rivers and wetlands.</p>
-            <p>BRL 60,000</p>
-            <p>Source deadline 30 November 2026, exact time unverified.</p>
-            <div class="rc-action-bar">
-              <a class="rc-button" data-variant="primary" href="pages/describe.html">Describe Your Initiative</a>
-              <button class="rc-button" data-variant="secondary" type="button">Open The Funder's Page</button>
+            <div class="rc-dialog-scroll">
+              <p class="rc-card-meta">Headwaters Commons Fund</p>
+              <div class="rc-record-overview" data-kind="funding">
+                <div><p class="rc-meta">Maximum award</p><p class="rc-record-value">BRL 60,000</p><p class="rc-meta">Deadline 30 November 2026</p></div>
+                <svg aria-hidden="true" viewBox="0 0 300 140"><use href="../brand/records.svg#funding"/></svg>
+              </div>
+              <div class="rc-record-description">
+                <p class="rc-prose">Example funding for groups restoring rivers and wetlands.</p>
+                <details><summary><span>Read more</span><span>Show less</span></summary><p class="rc-prose">Trees and tools for volunteer planting days.</p></details>
+              </div>
+              <div class="rc-record-facts"><p>Community groups in Brazil</p></div>
+              <details class="rc-record-details"><summary>Before you apply</summary><p>Check the closing time with the funder.</p></details>
             </div>
+            <div class="rc-dialog-foot"><div class="rc-action-bar" data-layout="record"><a class="rc-button" data-variant="primary" href="pages/opportunity.html">Open Opportunity</a></div></div>
           </div>
         </dialog>
+        <div class="rc-record-overview" data-kind="initiative">
+          <div><p class="rc-record-value">Corvallis, Oregon</p><p class="rc-meta">River restoration</p></div>
+          <svg aria-hidden="true" viewBox="0 0 216 126"><use href="../brand/records.svg#initiative"/></svg>
+        </div>
+        <section class="rc-comparison" aria-label="One comparison">
+          <div class="rc-comparison-picker"><div>Compare with</div><strong>Alder Creek Stewards</strong></div>
+          <div class="rc-comparison-result"><span class="rc-meta">Good fit</span><details><summary>Why this fits</summary><p>The nursery published an offer of willow cuttings.</p></details></div>
+          <details class="rc-exchange"><summary><span>They offer<strong>200 cuttings</strong></span><svg class="rc-icon" aria-hidden="true"><use href="../brand/icons.svg#connection"/></svg><span>You need<strong>120 cuttings</strong></span></summary><p>Pickup in Corvallis.</p></details>
+        </section>
       </div>
     </article>
 

@@ -138,8 +138,12 @@ test("a kind of group goes into the page's address in one place, and only one th
 });
 
 test("the filter offers only the kinds the list names, keeps a chosen one on offer, and waits with the list (DL-081, DL-108)", () => {
-  assert.deepEqual(organizationTypeFacets(undefined, null), [], "a list from before the filter has none");
-  assert.deepEqual(organizationTypeFacets([], null), [], "a list whose publishers name no kind has none");
+  // The filter drawn while the list loads is the one that stays: a list that names no kind keeps it, with
+  // its "any" choice alone, so the bar's row and a phone's Filters button do not change when it arrives.
+  for (const offered of [undefined, []]) {
+    const [none] = organizationTypeFacets(offered, null);
+    assert.deepEqual([none?.label, none?.options.map(({ label }) => label)], ["Kind of group", ["Any kind"]], String(offered));
+  }
   const [facet] = organizationTypeFacets(["nonprofit", "community-group"], null);
   assert.deepEqual(facet, {
     key: "organizationType", label: "Kind of group", kind: "one", chosen: [],
@@ -164,7 +168,8 @@ test("a kind of work goes into the page's address beside the kind of group, as F
     assert.equal(publicProjectsPath("", { workScope: unreadable }), "/api/public-projects", String(unreadable));
   assert.equal(chosenWorkScope("?workScope=biodiversity-monitoring"), "biodiversity-monitoring");
   for (const search of ["", "?workScope=", "?workScope=Water", "?focus=water"]) assert.equal(chosenWorkScope(search), null, search);
-  assert.deepEqual(workScopeFacets(undefined, null), [], "a list from before the filter has none");
+  const [none] = workScopeFacets(undefined, null);
+  assert.deepEqual([none?.label, none?.options.map(({ label }) => label)], ["Focus", ["Any focus"]], "kept, as when waiting");
   const [facet] = workScopeFacets(["restoration", "biodiversity-monitoring", "disaster-relief", "other"], "water");
   assert.deepEqual(facet, {
     key: "workScope", label: "Focus", kind: "one", chosen: ["water"],

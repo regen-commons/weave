@@ -1,20 +1,23 @@
-import { LiveSocialProvider, SocialFixtureProvider, useSocialFixture } from "./social/context.tsx";
+import { LiveSocialProvider, useSocialFixture } from "./social/context.tsx";
 import { AccountDoorProvider } from "./account/door.tsx";
 import { AccountProvider } from "./account/context.tsx";
 import { ForThisAccount } from "./account/SetAside.tsx";
 import { useSetAside } from "./account/set-aside.ts";
-import { Suspense, useEffect, useLayoutEffect, useRef, useState } from "react";
-import { readFixtures, EXAMPLE_SUBJECT, type FixtureContext } from "./fixtures.ts";
+import { lazy, Suspense, useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
+import type { FixtureContext } from "./fixtures.ts";
+import type { CapitalKey } from "./listing.ts";
 import { DraftProvider } from "./describe/context.tsx";
 import { useDraft } from "./describe/use-draft.ts";
-import { hasDraft } from "./describe/view.ts";
-import { fundingBackHref, legacyFundingHref } from "./funding/catalog.ts";
-import { recoverConsentReturn } from "./initiative/consent-return.ts";
+import { fundingBackHref, legacyFundingHref } from "./funding/query.ts";
 import { ProjectAccessAfterSignIn } from "./initiative/ProjectConsent.tsx";
 import { headerStatus } from "./initiative/header-status.ts";
 import { forgetLandingHead } from "./landing-head.ts";
 import { lazyPage, type LazyPage } from "./lazy-page.ts";
 import { NotFound } from "./pages/NotFound.tsx";
+
+const LazySocialFixtureProvider = import.meta.env.DEV
+  ? lazy(() => import("./social/fixture-context.tsx").then((module) => ({ default: module.SocialFixtureProvider })))
+  : ({ children }: { fixture: FixtureContext; children: import("react").ReactNode }) => <>{children}</>;
 
 // Each page's code is its own file, fetched when a person first goes there (Q-02).
 const Home = lazyPage(() => import("./pages/Home.tsx").then((page) => page.Home));
@@ -71,6 +74,18 @@ const routeReady = (location: string): boolean => pagesAt(location).every((page)
 /** Fetches the code for the pages at an address. The app waits for it before its first draw. */
 export async function preloadPage(location: string): Promise<void> {
   await Promise.all(pagesAt(location).map((page) => page.preload()));
+  // Start the catalog worker as soon as a funding route's code arrives, before React mounts.
+  if (typeof Worker === "undefined") return;
+  const { pathname, search } = splitRoute(location);
+  const route = matchRoute(pathname);
+  if (route?.name === "funding") {
+    void import("./funding/client.ts").then(({ loadCatalog }) => loadCatalog().catch(() => {}));
+  } else if (route?.name === "opportunity" && route.id) {
+    const programId = new URLSearchParams(search).get("program");
+    void import("./funding/client.ts").then(({ loadOpportunityEntry }) =>
+      loadOpportunityEntry(route.id!, programId).catch(() => {}),
+    );
+  }
 }
 import {
   currentVisit,
@@ -93,14 +108,16 @@ import {
   type Route,
 } from "./routes.ts";
 import type { Presentation, SheetState } from "./ui/DetailSheet.tsx";
-import { Page } from "./ui/Page.tsx";
+import { Page, PageNameContext } from "./ui/Page.tsx";
 import { reportVisit, usageRoute } from "./usage.ts";
-import { FixtureControls } from "./ui/FixtureControls.tsx";
+const LazyFixtureControls = import.meta.env.DEV
+  ? lazy(() => import("./ui/FixtureControls.tsx").then((module) => ({ default: module.FixtureControls })))
+  : (_props: { fixture: FixtureContext }) => null;
 import { Heading } from "./ui/Heading.tsx";
 import { NarrowLayout } from "./ui/layouts.tsx";
 import { DraftSkeleton } from "./ui/CardSkeleton.tsx";
 
-function content(route: Route, search: string, fixture?: FixtureContext) {
+function content(route: Route, search: string, fixture?: FixtureContext, exampleSubject?: { needs: readonly CapitalKey[]; offers: readonly CapitalKey[] }) {
   switch (route.name) {
     case "home":
       return <Home fixture={fixture} />;
@@ -121,7 +138,7 @@ function content(route: Route, search: string, fixture?: FixtureContext) {
           title={route.title}
           kind={route.name}
           fixture={fixture}
-          subject={import.meta.env.DEV && fixture?.scenario !== "visitor" ? EXAMPLE_SUBJECT : undefined}
+          subject={import.meta.env.DEV && fixture?.scenario !== "visitor" ? exampleSubject : undefined}
         />
       );
       // Partners are found for the card on this device, so they follow the card's account.
@@ -253,7 +270,9 @@ export function App() {
     // after promotion; an earlier consent-required response otherwise stays cached.
     if (recovery.current?.href !== callback.href) recovery.current = {
       href: callback.href,
-      result: recoverConsentReturn(callback.searchParams.get("projectConsent"), () => window.sessionStorage),
+      result: import("./initiative/consent-return.ts").then(({ recoverConsentReturn }) =>
+        recoverConsentReturn(callback.searchParams.get("projectConsent"), () => window.sessionStorage),
+      ),
     };
     let active = true;
     void recovery.current.result.then((destination) => {
@@ -261,10 +280,25 @@ export function App() {
     });
     return () => { active = false; };
   }, [location]);
-  const fixture =
-    import.meta.env.DEV && new URLSearchParams(routeSearch()).has("fixture")
-      ? readFixtures(routeSearch())
-      : undefined;
+  const fixtureSearch = import.meta.env.DEV && new URLSearchParams(routeSearch()).has("fixture") ? routeSearch() : "";
+  const [devFixture, setDevFixture] = useState<{
+    search: string;
+    context: FixtureContext;
+    subject: { needs: readonly CapitalKey[]; offers: readonly CapitalKey[] };
+  } | null>(null);
+  useEffect(() => {
+    if (!import.meta.env.DEV || !fixtureSearch) {
+      setDevFixture(null);
+      return;
+    }
+    let active = true;
+    void import("./fixtures.ts").then(({ readFixtures, EXAMPLE_SUBJECT }) => {
+      if (active) setDevFixture({ search: fixtureSearch, context: readFixtures(fixtureSearch), subject: EXAMPLE_SUBJECT });
+    });
+    return () => { active = false; };
+  }, [fixtureSearch]);
+  const fixture = import.meta.env.DEV && devFixture?.search === fixtureSearch ? devFixture.context : undefined;
+  const exampleSubject = import.meta.env.DEV && devFixture?.search === fixtureSearch ? devFixture.subject : undefined;
   if (returning) return <Returning />;
   return (
     <DraftProvider fixture={fixture}>
@@ -272,11 +306,13 @@ export function App() {
         {/* After a sign-in, goes on to Certified's project permission from the page it came back to (DL-137). */}
         <ProjectAccessAfterSignIn />
         {import.meta.env.DEV && fixture ? (
-          <SocialFixtureProvider key={`${fixture.scenario} ${fixture.projects}`} fixture={fixture}>
-            <AccountDoorProvider>
-              <AppFrame key="frame" location={location} fixture={fixture} />
-            </AccountDoorProvider>
-          </SocialFixtureProvider>
+          <Suspense fallback={null}>
+            <LazySocialFixtureProvider key={`${fixture.scenario} ${fixture.projects}`} fixture={fixture}>
+              <AccountDoorProvider>
+                <AppFrame key="frame" location={location} fixture={fixture} exampleSubject={exampleSubject} />
+              </AccountDoorProvider>
+            </LazySocialFixtureProvider>
+          </Suspense>
         ) : (
           <LiveSocialProvider><AccountDoorProvider>
             <AppFrame key="frame" location={location} fixture={fixture} />
@@ -286,7 +322,11 @@ export function App() {
     </DraftProvider>
   );
 }
-function AppFrame({ location, fixture }: { location: string; fixture?: FixtureContext }) {
+function AppFrame({ location, fixture, exampleSubject }: {
+  location: string;
+  fixture?: FixtureContext;
+  exampleSubject?: { needs: readonly CapitalKey[]; offers: readonly CapitalKey[] };
+}) {
   const social = useSocialFixture();
   const device = useDraft();
   const setAside = useSetAside();
@@ -334,9 +374,14 @@ function AppFrame({ location, fixture }: { location: string; fixture?: FixtureCo
   useEffect(() => {
     if (wasReturn()) settleScroll();
   }, []);
+  // A page that names itself once it knows how (usePageName), such as a team workspace. The name
+  // belongs to the page it was given on, so another page never shows it.
+  const [named, setNamed] = useState<{ path: string; name: string } | null>(null);
+  const pageName = named?.path === pagePath ? named.name : undefined;
+  const namePage = useCallback((name: string | undefined) => setNamed(name ? { path: pagePath, name } : null), [pagePath]);
   useEffect(() => {
     // A record, open as a sheet or as a page, names the document itself.
-    if (!route?.sheet) document.title = documentTitle(pageRoute);
+    if (!route?.sheet) document.title = documentTitle(pageRoute, pageName);
     const before = last.current;
     if (before.location === location) return;
     // The landing page's canonical link and JSON-LD would now name the wrong page.
@@ -348,7 +393,7 @@ function AppFrame({ location, fixture }: { location: string; fixture?: FixtureCo
     if (before.pagePath === pagePath && wroteQuietly(location)) return;
     settleScroll();
     document.querySelector<HTMLElement>("main h1")?.focus({ preventScroll: true });
-  }, [location, route?.name]);
+  }, [location, route?.name, pageName]);
   const status = headerStatus({
     page: pageRoute?.name,
     setAside: !!setAside,
@@ -357,31 +402,38 @@ function AppFrame({ location, fixture }: { location: string; fixture?: FixtureCo
     storage: device.storage,
   });
   return (
-    <Page
-      pathname={pagePath}
-      form={pageRoute?.form ?? true}
-      status={status}
-      back={back}
-      current={pageRoute?.name}
-      sheet={
-        shown && !shown.dismissed
-          ? <Suspense fallback={null}>{recordBody(
-              shown.route,
-              shown.search,
-              { open: !!sheetRoute && shown.location === location, onClose: sheetClosed },
-              "sheet",
-              fixture,
-            )}</Suspense>
-          : null
-      }
-      runs={device.draft.runs}
-      after={
-        import.meta.env.DEV &&
-        fixture &&
-        !(__WEAVE_PROTOTYPE__ && window.parent !== window) && <FixtureControls fixture={fixture} />
-      }
-    >
-      {pageRoute ? <Suspense fallback={null}>{content(pageRoute, pageLocation.search, fixture)}</Suspense> : <NotFound />}
-    </Page>
+    <PageNameContext.Provider value={namePage}>
+      <Page
+        pathname={pagePath}
+        name={pageName}
+        form={pageRoute?.form ?? true}
+        status={status}
+        back={back}
+        current={pageRoute?.name}
+        sheet={
+          shown && !shown.dismissed
+            ? <Suspense fallback={null}>{recordBody(
+                shown.route,
+                shown.search,
+                { open: !!sheetRoute && shown.location === location, onClose: sheetClosed },
+                "sheet",
+                fixture,
+              )}</Suspense>
+            : null
+        }
+        runs={device.draft.runs}
+        after={
+          import.meta.env.DEV &&
+          fixture &&
+          !(__WEAVE_PROTOTYPE__ && window.parent !== window) && (
+            <Suspense fallback={null}>
+              <LazyFixtureControls fixture={fixture} />
+            </Suspense>
+          )
+        }
+      >
+        {pageRoute ? <Suspense fallback={null}>{content(pageRoute, pageLocation.search, fixture, exampleSubject)}</Suspense> : <NotFound />}
+      </Page>
+    </PageNameContext.Provider>
   );
 }

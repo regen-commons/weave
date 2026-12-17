@@ -4,8 +4,6 @@ import { AccountSection } from "../account/AccountSection.tsx";
 import { SignOutAction } from "../account/SignOutAction.tsx";
 import { useAccount } from "../account/context.tsx";
 import { useDraft } from "../describe/use-draft.ts";
-import { revise } from "../describe/contracts.ts";
-import { deviceExport } from "../data/export.ts";
 import { useFundShortlist, useInitiativeShortlist } from "../shortlist/use-shortlist.ts";
 import { blobDataUrl, downloadJson } from "../data/download.ts";
 import { applyTheme, THEME_CHOICES, type Theme } from "../theme.ts";
@@ -16,7 +14,7 @@ import { useTheme } from "../ui/ThemeSwitch.tsx";
 import { SignInButton } from "../account/SignInButton.tsx";
 import { COMMONS } from "../links.ts";
 import { useSocialFixture } from "../social/context.tsx";
-import { hasDraft } from "../describe/view.ts";
+import { hasDraft } from "../describe/blank.ts";
 import { cardName, cardRoute } from "../initiative/status.ts";
 import { useCardStatus } from "../initiative/use-card-status.ts";
 import { Link } from "../router.tsx";
@@ -192,7 +190,7 @@ export function Settings() {
               className="rc-button"
               data-variant="secondary"
               type="button"
-              onClick={() => controller.change((current) => revise(current, { assistant: "keywords" }))}
+              onClick={() => controller.change((current) => ({ ...current, assistant: "keywords", updatedAt: new Date().toISOString() }))}
             >
               Use Keywords Instead
             </button>
@@ -241,6 +239,7 @@ export function Settings() {
             onClick={() =>
               void perform(async () => {
                 await controller.settled();
+                const { deviceExport } = await import("../data/export.ts");
                 const data = await deviceExport(
                   controller.getSnapshot().draft,
                   await controller.backups(),

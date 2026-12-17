@@ -1,8 +1,7 @@
 import { effectiveAccess } from "../../../../dist/domain.mjs";
-import { programFund } from "../../../../dist/matching.mjs";
 import { PUBLIC_ORIGIN } from "../public-origin.ts";
-import { accessSign, opportunityHref } from "./catalog.ts";
-import { FundSchema, type Entry, type Evaluation } from "./contracts.ts";
+import { accessSign, entryFund, opportunityHref } from "./entry-fund.ts";
+import type { Entry, Evaluation } from "./contracts.ts";
 import { FIT_LABELS, fundingFit } from "./fit.ts";
 import { FUNDING_KINDS } from "./select.ts";
 import { fundingSourceUrl } from "./source.ts";
@@ -44,7 +43,7 @@ export interface FundingExport {
 
 /** The facts of one catalog entry, as its opportunity shows them. */
 export function exportedFund(entry: Entry, result: Evaluation | undefined, now = new Date()): ExportedFund {
-  const fund = FundSchema.parse(programFund(entry.fund, entry.program));
+  const fund = entryFund(entry.fund, entry.program);
   const program = entry.program;
   const level = result ? fundingFit(result.thematicFit.score) : null;
   // One way out to the funder, the same one the opportunity offers.

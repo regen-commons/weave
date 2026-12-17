@@ -1,5 +1,5 @@
 import { InformationContext } from "./information-context.ts";
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { createContext, lazy, Suspense, useContext, useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
 import { breadcrumbTrail, matchRoute, navLabel, type BackTarget, type RouteName } from "../routes.ts";
 import type { SaveStatus } from "../initiative/header-status.ts";
 import { AppHeader } from "./AppHeader.tsx";
@@ -11,9 +11,30 @@ import { DockContext, StepBarContext } from "./dock.ts";
 import { Breadcrumbs } from "./Breadcrumbs.tsx";
 import { Footer } from "./Footer.tsx";
 import { Feedback } from "../feedback/Feedback.tsx";
-import { InformationDialog, type Information } from "./InformationDialog.tsx";
+import type { Information } from "./InformationDialog.tsx";
 import { Mycelium } from "./Mycelium.tsx";
 import { SessionEndedNotice, useSessionEndedNotice } from "../account/SessionEndedNotice.tsx";
+
+const LazyInformationDialog = lazy(() =>
+  import("./InformationDialog.tsx").then((module) => ({ default: module.InformationDialog })),
+);
+
+/** Hears the page's own name, once the page knows it (`usePageName`). */
+export const PageNameContext = createContext<(name: string | undefined) => void>(() => {});
+/**
+ * Names the page on screen after the route's title, such as a team workspace's initiative once it
+ * opens. The breadcrumb's last step and the tab title follow it, so both echo the page's one heading.
+ * Until then, and after the page leaves, they read the route's title. It is set before the browser
+ * paints, so the trail never shows the old name beside the new heading.
+ */
+export function usePageName(name: string | undefined) {
+  const setName = useContext(PageNameContext);
+  useLayoutEffect(() => {
+    setName(name);
+    return () => setName(undefined);
+  }, [setName, name]);
+}
+
 export function Page({
   pathname,
   form,
@@ -24,6 +45,7 @@ export function Page({
   after,
   children,
   runs,
+  name,
 }: {
   pathname: string;
   /** A focused step: the tabs step aside until it is done. */
@@ -38,6 +60,8 @@ export function Page({
   /** Shown under the footer's links. */
   after?: ReactNode;
   runs: readonly import("../describe/contracts.ts").AiRun[];
+  /** The page's own name, where it has one (`usePageName`). */
+  name?: string;
   children: ReactNode;
 }) {
   const [information, setInformation] = useState<Information | null>(null);
@@ -76,7 +100,7 @@ export function Page({
             network grows once. */}
         <div className="rc-page-body">
           <Mycelium extent="page" home={route?.name === "home"} quiet={form} />
-          <Main key={pathname} pathname={pathname} notice={<SessionEndedNotice text={ended} />}>
+          <Main key={pathname} pathname={pathname} name={name} notice={<SessionEndedNotice text={ended} />}>
             {children}
           </Main>
         </div>
@@ -99,12 +123,16 @@ export function Page({
         {!form && <BottomNav pathname={pathname} />}
         {/* After the page's own content and navigation, so the keyboard reaches it last (DL-145). */}
         <Feedback pathname={pathname} form={form} />
-        <InformationDialog
-          runs={runs}
-          information={information}
-          onClose={() => setInformation(null)}
-          onPolicy={() => setInformation("policy")}
-        />
+        {information && (
+          <Suspense fallback={null}>
+            <LazyInformationDialog
+              runs={runs}
+              information={information}
+              onClose={() => setInformation(null)}
+              onPolicy={() => setInformation("policy")}
+            />
+          </Suspense>
+        )}
         {sheet}
       </div>
       </StepBarContext.Provider>
@@ -117,13 +145,15 @@ export function Page({
  * The page's content. A page reached with Back or Forward shows as the person left it, without
  * arriving again, and so does one that replaces the first view the server sent, which already arrived.
  */
-function Main({ pathname, notice, children }: { pathname: string; notice: ReactNode; children: ReactNode }) {
+function Main({ pathname, name, notice, children }: {
+  pathname: string; name?: string; notice: ReactNode; children: ReactNode;
+}) {
   const [returned] = useState(() => wasReturn() || replacesFirstView(pathname));
   const route = matchRoute(pathname);
   const trail = breadcrumbTrail(route);
   return (
     <main className="rc-main" id="main" tabIndex={-1} data-move={returned ? "return" : undefined}>
-      {route && trail.length > 0 && <Breadcrumbs trail={trail} current={navLabel(route.name)} />}
+      {route && trail.length > 0 && <Breadcrumbs trail={trail} current={name ?? navLabel(route.name)} />}
       {notice}
       {children}
     </main>

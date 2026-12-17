@@ -66,7 +66,7 @@ test("the door holds its room until the draft opens, everywhere it is offered, a
   assert.match(door, /return door\.ready \? \(\s*button\s*\) : \(\s*<span className="rc-skeleton" data-shape="room" aria-hidden="true">\s*\{button\}/u);
   assert.match(door, /<DescribeDoor variant="primary" size="sm" \/>/u, "the prompt's own door");
   // Every other page that offers the door uses the one that waits, and none builds its own.
-  for (const [file, variant] of [["pages/ListPage.tsx", "primary"], ["pages/Opportunity.tsx", "primary"], ["partners/PublicProjectRecord.tsx", "secondary"]] as const) {
+  for (const [file, variant] of [["pages/ListPage.tsx", "primary"], ["pages/Opportunity.tsx", "secondary"], ["partners/PublicProjectRecord.tsx", "secondary"]] as const) {
     const page = source(file);
     assert.match(page, new RegExp(`<DescribeDoor variant="${variant}" />`, "u"), file);
     assert.doesNotMatch(page, /useDescribeDoor|door\.href|door\.label/u, file);

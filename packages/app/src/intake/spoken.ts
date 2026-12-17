@@ -3,8 +3,9 @@
  * no full stops or commas, so the written rules in `chunksFrom` would make one card of a whole
  * recording. These rules read the ways people go from one item to the next aloud: saying the
  * need or offer again ("we also need"), "and also" and its like, "and a" or "and someone", and
- * counting ("first ... second ..."). They only add line breaks and drop sounds of thinking; every
- * other word stays as it was said. Each rule is a suggestion: the person checks every card.
+ * counting ("first ... second ...", "the first thing we need is ..."). They only add line breaks and
+ * drop sounds of thinking; every other word stays as it was said. Thanks said at the end goes on a
+ * line of its own. Each rule is a suggestion: the person checks every card.
  */
 
 /** Letters, marks and digits in any script, so a rule never matches inside a longer word. */
@@ -12,6 +13,25 @@ const LETTER = String.raw`[\p{L}\p{M}\p{Nd}_]`;
 const END = String.raw`(?!${LETTER}|['’-])`;
 const START = String.raw`(?<!${LETTER}|['’])`;
 const APOSTROPHE = String.raw`['’]`;
+
+/** Thanks said to whoever listens: "thank you", "thanks so much", "thank you for listening". */
+const THANKS = String.raw`(?:thanks|thank\s+you|many\s+thanks|cheers|gracias|obrigad[oa])(?:\s+(?:so|very)\s+much|\s+a\s+lot|\s+(?:all|everyone|again|guys))*(?:\s+for\s+(?:listening|your\s+time|having\s+me|reading|your\s+help))?`;
+/**
+ * A sentence that only greets or thanks: "Thank you.", "Okay, thanks so much!", "Hi there". It
+ * asks for nothing, offers nothing and says nothing about the initiative.
+ */
+const COURTESY_ONLY = new RegExp(
+  String.raw`^(?:(?:ok(?:ay)?|so|well|and|yeah|right)[\s,]+)*(?:${THANKS}|(?:hi|hello|hey|olá|oi|hola)(?:\s+(?:there|all|everyone|team|todos))?|that['’]s\s+(?:it|all)|bye|goodbye)[\s.!,]*$`,
+  "iu",
+);
+export const onlyCourtesy = (sentence: string): boolean => COURTESY_ONLY.test(sentence.trim());
+/** Thanks that end words said without a full stop before it: "… for families thank you". */
+const CLOSING_THANKS = new RegExp(String.raw`(?<=${LETTER}|[)'’"])[\s,]+(${THANKS}[\s.!]*)$`, "iu");
+/** The words without thanks said at their very end, or the words as they were when that is all they hold. */
+export function withoutClosingThanks(text: string): string {
+  const found = CLOSING_THANKS.exec(text);
+  return found ? text.slice(0, found.index) : text;
+}
 
 /** Sounds of thinking a recognizer writes as words. */
 const FILLER = /^(?:u+m+|u+h+|u+h+m+|e+r+m*|h+m+|a+h+)[,.]?$/iu;
@@ -48,6 +68,23 @@ const LEAD_PT = String.raw`(?:nós\s+)?(?:também\s+)?(?:precisamos(?:\s+de)?|of
 const JOINER = String.raw`(?:and\s+also|and\s+then|and\s+another\s+thing(?:\s+is)?|another\s+thing(?:\s+is)?|as\s+well\s+as|on\s+top\s+of\s+that|besides\s+that|apart\s+from\s+that|plus|also|e\s+também)`;
 /** "And" before a new thing: "and a", "and someone", "and help with". */
 const AND_NEW = String.raw`(?:and|e)\s+(?:a|an|some|someone|somebody|more|any|access\s+to|help|um|uma|alguém|mais)${END}`;
+/** What a counted thing is called: "the first thing", "the second one". */
+const COUNT_NOUN = String.raw`(?:thing|one|item|need|offer|priority)`;
+/**
+ * How a person opens a counted need or offer, with the verbs of its kind: "the first thing we need
+ * is", "the second thing we can offer is", "the first one is", "the other thing is". It ends at
+ * "is", so "the first aid kit" or "first aid kits" never counts.
+ */
+function countedOpener(verbs: string): string {
+  return String.raw`(?:the\s+)?(?:first|second|third|fourth|fifth|next|last|final|other)(?:\s+${COUNT_NOUN})?(?:\s+(?:that\s+)?(?:we|i)(?:\s+(?:really|also|most|would|could|can|will|do))*\s+${verbs})?\s+(?:is|are|would\s+be|will\s+be)${END}`;
+}
+/** A counted need opens so: "the first thing we need is". The step's own rules read it as asking. */
+export const COUNTED_NEED = countedOpener(String.raw`(?:need|needs|want|require|use|like|love|lack)`);
+/** A counted offer opens so: "the second thing we can offer is". */
+export const COUNTED_OFFER = countedOpener(String.raw`(?:offer|share|provide|give|lend|teach|host|bring|contribute)`);
+const COUNTED = String.raw`(?:${COUNTED_NEED}|${COUNTED_OFFER})`;
+const COUNTED_START = new RegExp(String.raw`^${COUNTED}`, "iu");
+
 /** Counting the items aloud. "Last" and "next" alone are left: "last year", "next season". */
 const ORDINAL = String.raw`(?:first(?:ly)?(?:\s+of\s+all)?|second(?:ly)?|third(?:ly)?|fourth(?:ly)?|fifth(?:ly)?|finally|lastly|last\s+of\s+all|number\s+(?:one|two|three|four|five)|primeiro|segundo|terceiro|por\s+último)${END}`;
 /** "We need three things", which announces the list and is not an item of it. */
@@ -59,11 +96,22 @@ const ANNOUNCEMENT = new RegExp(
 const OPENING = new RegExp(String.raw`^(?:(?:${JOINER}|and|so|but|then|e|também)${END}[\s,:]*)+`, "iu");
 /** Words that start a new thing, so a sound of thinking just before one is a pause between items. */
 const NEW_THING = /^(?:a|an|some|someone|somebody|more|any|another|help|access|um|uma|alguém)$/iu;
-/** Words after which "we need" goes on the same need: "because we need to plant". */
-const DEPENDENT = String.raw`(?:because|since|that|which|who|where|when|if|as|until|while|unless|whether|what|how|why|so\s+that|than|porque|que|quando)`;
+/**
+ * Words after which "we need" goes on the same need: "because we need to plant", and "thing" in
+ * "the first thing we need is".
+ */
+const DEPENDENT = String.raw`(?:because|since|that|which|who|where|when|if|as|until|while|unless|whether|what|how|why|so\s+that|than|porque|que|quando|thing|things|something|item|items|one|ones|stuff)`;
 const CLOSING = /(?:(?<![\s,])[\s,]+(?:and|so|but|e))+[\s,]*$|(?<![\s,])[\s,]+$/iu;
 const LEADING = new RegExp(String.raw`^(?:${LEAD}|${LEAD_PT})[\s,:]*`, "iu");
-const ORDINAL_START = new RegExp(String.raw`^${ORDINAL}[\s,:]*`, "iu");
+// "First seedlings" leaves "seedlings"; "first thing we need is" stays, and the title leaves it out.
+const ORDINAL_START = new RegExp(String.raw`^${ORDINAL}(?!\s+${COUNT_NOUN}${END})[\s,:]*`, "iu");
+/**
+ * A clause that runs on in a list of its own: "so that people can record what they do, verify it".
+ * An "and" after its comma ends that list ("…, and show funders"), so it is no new need.
+ */
+const CLAUSE_LIST = new RegExp(String.raw`${START}${DEPENDENT}${END}[^,]*,`, "iu");
+/** An "and" that starts a new thing or a new clause: "and a pump", "and also", "and we". */
+const AND_GOES_ON = new RegExp(String.raw`^(?:${AND_NEW}|and\s+(?:also|then|another|${SUBJECT})${END})`, "iu");
 /** "We have a truck", a short thing said to be had, which a "we can lend" straight after describes. */
 const HAVE_THING = new RegExp(String.raw`^${SUBJECT}(?:\s+have|${APOSTROPHE}ve\s+got)(?:\s+[\p{L}\p{M}'’-]+){1,4}$`, "iu");
 /**
@@ -94,9 +142,12 @@ function boundaries(counted: boolean): RegExp {
     // "And also": not the "also" inside "we also need" or "can also share".
     String.raw`(?<!${START}(?:we|i|can|could|would|will|do|are|${APOSTROPHE}d|${APOSTROPHE}re))${GAP}(?=${JOINER}${END})`,
     String.raw`${GAP}(?=${AND_NEW})`,
+    // A counted need or offer starts the next one: "… the second thing we need is volunteers".
+    String.raw`(?<!${START}the)${GAP}(?=(?:(?:and|so|then)\s+)?${COUNTED})`,
   ];
   // Counting splits only where at least two counted items were said, so "first aid kits" stays whole.
-  if (counted) rules.push(String.raw`${GAP}(?=(?:and\s+)?${ORDINAL})`);
+  // "The first thing we need is" is split before "the", never between "the" and "first".
+  if (counted) rules.push(String.raw`(?<!${START}the)${GAP}(?=(?:and\s+)?${ORDINAL})`);
   return new RegExp(rules.join("|"), "iu");
 }
 
@@ -120,13 +171,16 @@ export function spokenLines(said: string): string[] {
       return index > 0 && next && NEW_THING.test(next) ? "\n" : "";
     })
     .filter(Boolean)
-    .join(" ");
+    .join(" ")
+    // Thanks at the very end, said without a full stop, goes on a line of its own, where it makes no card.
+    .replace(CLOSING_THANKS, "\n$1");
   const counted = counts(words);
   const split = boundaries(counted);
   const lines: string[] = [];
   let carried = "";
   for (const sentence of words.split(/\r?\n+|;\s*|(?<=[.!?])\s+/u)) {
     let previous = "";
+    let before = "";
     for (const raw of sentence.split(split)) {
       let piece = raw.replace(OPENING, "");
       if (counted) piece = piece.replace(ORDINAL_START, "");
@@ -134,6 +188,14 @@ export function spokenLines(said: string): string[] {
       if (!piece) continue;
       const lead = piece.match(LEADING)?.[0] ?? "";
       const rest = piece.slice(lead.length).replace(/[.:]$/u, "").trim();
+      // "…so that people can record what they do, verify it, and show funders": the end of the
+      // clause's own list, not a new need. Its comma and "and" stay as said.
+      if (before && CLAUSE_LIST.test(before) && /^and\s/iu.test(raw.trim()) && !AND_GOES_ON.test(raw.trim()) && lines.length) {
+        lines[lines.length - 1] = `${lines[lines.length - 1]}, ${raw.replace(CLOSING, "").trim()}`;
+        before = `${before}, ${raw}`;
+        continue;
+      }
+      before = raw;
       // "We need" said alone, or "we need three things", goes on to the item said next.
       if (!rest || ANNOUNCEMENT.test(rest)) {
         carried = lead.trim() || carried;
@@ -146,7 +208,8 @@ export function spokenLines(said: string): string[] {
         previous = "";
         continue;
       }
-      lines.push(carried && !lead ? `${carried} ${piece}` : piece);
+      // A counted opener says what it is itself: "we need two things" is not put before "the first one is".
+      lines.push(carried && !lead && !COUNTED_START.test(piece) ? `${carried} ${piece}` : piece);
       previous = piece;
       carried = "";
     }
@@ -158,7 +221,7 @@ export function spokenLines(said: string): string[] {
 export const spokenList = (said: string): string => spokenLines(said).join("\n");
 
 const TITLE_LEAD = new RegExp(
-  String.raw`^(?:(?:and|so|also|but|plus)\s+)*(?:${ACTION_LEAD}|${LEAD}[\s,:]*|${LEAD_PT}[\s,:]*)`,
+  String.raw`^(?:(?:and|so|also|but|plus)\s+)*(?:${ACTION_LEAD}|${LEAD}[\s,:]*|${LEAD_PT}[\s,:]*|${COUNTED}[\s,:]*)`,
   "iu",
 );
 

@@ -1,5 +1,5 @@
 import { useAccount } from "../account/context.tsx";
-import { belongsToAnotherAccount } from "../account/document.ts";
+import { belongsToAnotherAccount } from "../account/ownership.ts";
 import type { DeviceDraft } from "../describe/contracts.ts";
 import { useDraft } from "../describe/use-draft.ts";
 import { useSocial } from "../social/context.tsx";

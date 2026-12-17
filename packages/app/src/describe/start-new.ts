@@ -1,7 +1,11 @@
-import { resumeLabel } from "../home.ts";
 import { pathTo, type RouteName } from "../routes.ts";
 import type { DeviceDraft } from "./contracts.ts";
-import type { DraftController } from "./controller.ts";
+import type { DraftStore } from "./controller.ts";
+
+/** The resume link is named for where it goes: the initiative's own page once nothing is left to add. */
+export function resumeLabel(route: RouteName): string {
+  return route === "your-initiative" ? "Open Your Initiative" : "Continue Your Initiative";
+}
 
 /**
  * Starts a new initiative in this tab, the way every "Start An Initiative" does: the drafts
@@ -11,7 +15,7 @@ import type { DraftController } from "./controller.ts";
  * for the first read of storage and pins the card to the tab, so a draft read late can never take
  * its place. `leave` calls it off when the person goes elsewhere first.
  */
-export async function beginNewInitiative(controller: DraftController, leave?: AbortSignal): Promise<DeviceDraft> {
+export async function beginNewInitiative(controller: DraftStore, leave?: AbortSignal): Promise<DeviceDraft> {
   await controller.initialize();
   leave?.throwIfAborted();
   return controller.startNewInitiative(leave);

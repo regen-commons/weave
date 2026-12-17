@@ -666,9 +666,14 @@ a.rc-save-status:active { color: var(--on-surface); }
 @container (width < 37.5rem) {
   .rc-card[data-rows="fixed"] > .rc-card-summary { min-block-size: 2lh; -webkit-line-clamp: 2; line-clamp: 2; }
 }
-/* Side by side, titles keep two lines so the rows under them line up. In one column they take what they need. */
+/* Three title lines (`data-title-lines="3"`): a card whose name is often long, such as a partner in
+   Partners For You, keeps a third line so the name is not cut off. Only that card's kind takes it;
+   every other listing card keeps two. */
+.rc-card[data-layout="listing"][data-title-lines="3"] .rc-card-title { -webkit-line-clamp: 3; line-clamp: 3; }
+/* Side by side, titles keep their lines so the rows under them line up. In one column they take what they need. */
 @container (min-width: 37.5rem) {
   .rc-card[data-layout="listing"] .rc-card-title { min-block-size: 2lh; }
+  .rc-card[data-layout="listing"][data-title-lines="3"] .rc-card-title { min-block-size: 3lh; }
 }
 /* The last line sits at the foot, so cards in a row end together. */
 .rc-card[data-layout="listing"] > :last-child { margin-block-start: auto; }

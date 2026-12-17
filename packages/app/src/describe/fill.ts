@@ -1,12 +1,10 @@
 import {
   ABOUT_LIMIT,
-  EMPTY_INITIATIVE,
   STORED_SAID_LIMIT,
   LENS_LABELS,
   LensSchema,
   LinkSchema,
   StageSchema,
-  confirmDraft,
   revise,
   type DerivedKey,
   type DeviceDraft,
@@ -15,52 +13,16 @@ import {
   type RecordForm,
 } from "./contracts.ts";
 import { DETAIL_KEYS, detailValues, keptValues } from "./details.ts";
-import { editsFromForm, formFrom, parseRecordForm } from "./forms.ts";
+import { editsFromForm } from "./forms.ts";
 import { STAGE_LABELS } from "../listing.ts";
-import { previewFields } from "./view.ts";
-
-/**
- * A problem with what the person typed, said in a sentence the page can show as it is. `field`
- * is the one of the four fields it is about, so the page can say it there (DL-127); a problem
- * with the box has none.
- */
-export class FieldsProblem extends Error {
-  readonly field: FieldKey | undefined;
-  constructor(message: string, field?: FieldKey) {
-    super(message);
-    this.field = field;
-  }
-}
+import { saysGlobal } from "./places.ts";
+import { onlyCourtesy, withoutClosingThanks } from "../intake/spoken.ts";
+import { boxNote, continueDescribe, earlierAbouts, FieldsProblem, fieldsForm, mainLink, nearLimit, otherLinks, readFields, readingNote, SAID_LIMIT, saidText, withMainLink } from "./said.ts";
+export { boxNote, continueDescribe, earlierAbouts, FieldsProblem, fieldsForm, mainLink, nearLimit, otherLinks, readFields, readingNote, SAID_LIMIT, saidText, withMainLink };
 
 const FIELDS: readonly FieldKey[] = ["name", "where", "about", "links"];
 const DETAILS = DETAIL_KEYS;
-const NAME_HELP = "Add a name for your initiative.";
-const PLACES_HELP = "Use up to eight places, each up to 120 characters.";
-const LINK_HELP = "Use a web address, such as example.org.";
-const ABOUT_HELP = `Keep About it to ${ABOUT_LIMIT} characters or fewer.`;
-
-/** What the four fields show, and so what Continue reads. */
-export function fieldsForm(draft: DeviceDraft): RecordForm {
-  return draft.form ?? formFrom(previewFields(draft));
-}
-
-/** As many characters as the box takes by typing or talking. */
-export const SAID_LIMIT = 20000;
 const BOX_FULL = "The box takes 20,000 characters, and this would be more. You can shorten what is here. Nothing has been removed.";
-
-/**
- * What the box holds: the words the person said or typed. A draft from the earlier guided
- * conversation shows everything it held there, in the order it was given: each sent answer as
- * the person last changed it, then the words still being typed, which that version stored beside
- * the answers on every keystroke, then a link typed and not yet added. Nothing it held is lost.
- */
-export function saidText(draft: DeviceDraft): string {
-  const link = draft.pendingLink.trim();
-  // Words being typed are returned exactly, spaces and line ends included.
-  if (!draft.turns.length && !link) return draft.composer;
-  const answers = draft.turns.map((turn) => draft.answerEdits[turn.id]?.trim() || turn.text);
-  return [...answers, draft.composer, link].filter((part) => part.trim()).join("\n\n");
-}
 
 /**
  * The person changed the box. Everything the earlier conversation held is already in the text
@@ -74,13 +36,6 @@ export function changeSaid(draft: DeviceDraft, text: string): DeviceDraft {
   return revise(draft, { composer: text, turns: [], answerEdits: {}, pendingLink: "" }, true);
 }
 
-/** What the page says under a box that holds more than it takes, so typing that adds nothing is explained. */
-export function boxNote(said: string): string {
-  return said.length > SAID_LIMIT
-    ? "This is more than the box takes, so you can shorten it but not add to it. Fill In The Fields still reads it."
-    : "";
-}
-
 /** Cuts words to a length at the end of a sentence where there is one, otherwise between words. */
 export function clip(text: string, limit: number): string {
   const whole = text.trim().replace(/\s+/gu, " ");
@@ -91,33 +46,43 @@ export function clip(text: string, limit: number): string {
   return cut.slice(0, limit).replace(/\s+\S*$/u, "");
 }
 
-/** The first complete link in the words, or nothing. Only a link the person gave is ever proposed. */
+/**
+ * Words that present what follows as the initiative's own site: "our website is", "website:",
+ * "find us at", "visit us on", "check us out at". A web address is read without https only after
+ * self-referential cues, never after bare "visit" or "go to" that may name someone else's site.
+ */
+const SITE_CUE =
+  /(?<![\p{L}\p{M}])(?:(?:our|the|my|its)\s+(?:website|web\s+site|site|homepage|home\s+page|web\s+address|web\s+page|webpage|url)\s+(?:is|:)|(?:website|web\s+site|site|homepage|home\s+page|web\s+address|web\s+page|webpage|url)\s*:|(?:you\s+can\s+)?(?:(?:find|visit|reach)\s+us|check\s+us\s+out)\s+(?:at|on))\s+/giu;
+/**
+ * A web address as people say it without https: names joined by dots, ending in a top-level name
+ * in small letters, and a path. It is followed by no letter, "@" or further name, so "info@x.org",
+ * "great.We" and "2.5" are none.
+ */
+const BARE_ADDRESS = /^(?:[\p{L}\d](?:[\p{L}\d-]*[\p{L}\d])?\.)+([a-z]{2,24})(?:\/[^\s<>"']*)?(?![\p{L}\d@-]|\.[\p{L}\d])/u;
+/** Endings that name a file or a library, not a site: "report.pdf", "node.js", "readme.md". */
+const FILE_ENDINGS = new Set(
+  "pdf doc docx xls xlsx ppt pptx txt csv md yaml yml xml css htm html js ts jsx tsx json py rb sh sql png jpg jpeg gif svg webp avif heic zip gz tar rar mp3 mp4 mov wav epub exe dmg apk ini toml cfg log bak".split(" "),
+);
+/** Title abbreviations that with a trailing word look like a two-part domain ("St.john", "Dr.jones"). */
+const TITLE_ABBR = /^(?:st|ste|mt|ft|dr|mr|mrs|ms|prof|rev|sr|jr|vs)\.[^./]+$/iu;
+
+/**
+ * The first complete link in the words, or nothing. A link with its scheme counts wherever it is;
+ * an address without one ("greengoods.app") counts only where the words present it as their site
+ * (`SITE_CUE`), and gets https:// in front. Only a link the person gave is ever proposed.
+ */
 export function linkIn(text: string): string {
   for (const match of text.matchAll(/https?:\/\/[^\s<>"']+/giu)) {
     const candidate = match[0].replace(/[.,;:!?)\]]+$/u, "");
     if (LinkSchema.safeParse(candidate).success) return candidate;
   }
+  for (const cue of text.matchAll(SITE_CUE)) {
+    const address = text.slice(cue.index + cue[0].length).match(BARE_ADDRESS);
+    if (!address || FILE_ENDINGS.has(address[1]!) || TITLE_ABBR.test(address[0])) continue;
+    const candidate = `https://${address[0].replace(/[.,;:!?)\]]+$/u, "")}`;
+    if (LinkSchema.safeParse(candidate).success) return candidate;
+  }
   return "";
-}
-
-/**
- * The links text as two parts: the first line is the one field's own slot, and every link after
- * it belongs to a card saved earlier. The slot may be empty. An empty slot stays empty, so
- * clearing the field never pulls another link into it for the next keystroke to change.
- */
-function linkSlots(form: RecordForm): { main: string; others: string[] } {
-  const [first = "", ...rest] = form.links.split("\n");
-  const [main = "", ...sameLine] = first.trim().split(/\s+/u).filter(Boolean);
-  return { main, others: [...sameLine, ...rest.flatMap((line) => line.trim().split(/\s+/u).filter(Boolean))] };
-}
-/** The one link the field shows: its own slot, which is the first link of a card loaded with several. */
-export const mainLink = (form: RecordForm): string => linkSlots(form).main;
-/** Links a card saved earlier holds beyond the field's own. They stay with the card and are not shown as fields. */
-export const otherLinks = (form: RecordForm): string[] => linkSlots(form).others;
-/** The links text after the one field changed: its slot, empty or not, then the others as they were. */
-export function withMainLink(form: RecordForm, link: string): string {
-  const others = otherLinks(form);
-  return others.length ? [link.trim(), ...others].join("\n") : link.trim();
 }
 
 /** Words that only point somewhere: "See ... for more", "Visit ... to learn more", "Saiba mais em ...". */
@@ -178,6 +143,69 @@ export function withoutLinkPointers(text: string, links: readonly string[]): str
   return (tailed.join(" ").trim() ? tailed : plain).join(" ");
 }
 
+/** A link as two sentences may give it: without its scheme, "www." and a closing slash, in small letters. */
+const bareLink = (link: string) =>
+  link.trim().toLocaleLowerCase().replace(/^https?:\/\//u, "").replace(/^www\./u, "").replace(/\/$/u, "");
+/** Words that only present a link, beside the pointing words: "Our website is …", "The web address is …". */
+const PRESENTS = new Set([...POINTER, "is", "it's", "it’s", "called", "address", "url", "you"]);
+/** "We don't have a specific area": said of a card whose Where is Global, it adds nothing. */
+const NO_AREA =
+  /(?:(?<![\p{L}\p{M}])no|n['’]t\s+have\s+(?:a|any|one))\s+(?:(?:specific|particular|single|fixed|set|one)\s+)?(?:area|place|location|region|base|country)(?![\p{L}\p{M}])/iu;
+/** The clauses of a sentence: at its commas, and before "and", "so" and "but". */
+const clauses = (sentence: string) =>
+  sentence
+    .split(/,\s*|\s+(?=(?:and|so|but)\s)/iu)
+    .map((part) => part.replace(/^(?:(?:and|so|but)\s+)+/iu, "").replace(/[.!?]+$/u, "").trim())
+    .filter(Boolean);
+
+/**
+ * About it without the words the other fields now hold, or that only thank the listener: a
+ * sentence that is only the card's name as written ("Green Goods."), a sentence whose every clause only gives
+ * the card's link ("Our website is greengoods.app") or says it works everywhere when Where says
+ * Global ("we work across the globe, so we don't have a specific area"), a sentence that only
+ * greets or thanks, and thanks said at the very end without a full stop. A sentence that says
+ * anything else stays whole, and About it is never emptied by this.
+ */
+export function withoutUsedWords(
+  text: string,
+  { name, links, isGlobal }: { name: string; links: readonly string[]; isGlobal: boolean },
+): string {
+  const held = new Set(links.map(bareLink));
+  // Only a name written as one, each word with its capital, is left out: a first sentence the name
+  // rules took whole ("Soy de la Red Semillas") may be the description, and stays.
+  const written = name.trim().split(/\s+/u);
+  const plainName = written.length <= 5 && written.every((word) => /^[\p{Lu}\p{Nd}]/u.test(word)) ? name.trim().toLocaleLowerCase() : "";
+  const givesLink = (clause: string) => {
+    const tokens = clause.split(/\s+/u).map((token) => token.replace(/[.,;:!?)\]]+$/u, ""));
+    return (
+      tokens.some((token) => held.has(bareLink(token))) &&
+      tokens.every((token) => held.has(bareLink(token)) || PRESENTS.has(token.toLocaleLowerCase()))
+    );
+  };
+  const kept = text.split(/(?<=[.!?])\s+/u).filter((sentence) => {
+    if (onlyCourtesy(sentence)) return false;
+    if (plainName && sentence.replace(/[.!?]+$/u, "").trim().toLocaleLowerCase() === plainName) return false;
+    const parts = clauses(sentence);
+    const used = parts.map((part) => (givesLink(part) || (isGlobal && saysGlobal(part)) ? "used" : isGlobal && NO_AREA.test(part) ? "adds" : ""));
+    return !(used.includes("used") && used.every(Boolean));
+  });
+  const cleaned = withoutClosingThanks(kept.join(" ")).trim();
+  return cleaned || text;
+}
+
+/** Words that only start the talking: "So, Green Goods", "Yeah so Green Goods", "Okay, this is". */
+const TALK_START = /^(?:(?:so|yeah|yes|okay|ok|well|right|alright|um|uh|hi|hello|hey)(?![\p{L}\p{M}'’-])[\s,]+)+/iu;
+/**
+ * A name without the words that only start the talking, when they are set off by a comma or more
+ * than one is said. "Well Spring" keeps its first word.
+ */
+function withoutTalkStart(name: string): string {
+  const start = name.match(TALK_START)?.[0] ?? "";
+  const rest = name.slice(start.length);
+  const words = start.split(/[\s,]+/u).filter(Boolean).length;
+  return start && rest && (start.includes(",") || words > 1) ? rest : name;
+}
+
 /** What a fill did, so the page can say it in one line. */
 export interface FillResult {
   readonly draft: DeviceDraft;
@@ -201,7 +229,7 @@ export function fillFields(
   const before = fieldsForm(draft);
   const proposed: RecordForm = {
     // "we are the seed library" names the Seed library: a name starts with a capital and no article.
-    name: suggestion.name.trim().replace(/^the\s+/u, "").replace(/^\p{Ll}/u, (letter) => letter.toLocaleUpperCase()),
+    name: withoutTalkStart(suggestion.name.trim()).replace(/^the\s+/u, "").replace(/^\p{Ll}/u, (letter) => letter.toLocaleUpperCase()),
     where: suggestion.isGlobal ? "Global" : suggestion.locations.join("; "),
     about: "",
     links: linkIn(said),
@@ -212,7 +240,9 @@ export function fillFields(
   // About it that only points at a link the card holds says nothing the link field does not.
   const keepsLink = !!proposed.links && (!mainLink(before) || filled.has("links"));
   const cardLinks = [keepsLink ? proposed.links : mainLink(before), ...otherLinks(before)].filter(Boolean);
-  proposed.about = clip(withoutLinkPointers(suggestion.description, cardLinks), ABOUT_LIMIT);
+  // About it leaves out what Name, Where and the link now hold, and thanks to the listener.
+  const used = { name: proposed.name, links: cardLinks, isGlobal: suggestion.isGlobal };
+  proposed.about = clip(withoutUsedWords(withoutLinkPointers(suggestion.description, cardLinks), used), ABOUT_LIMIT);
   const fields: FieldKey[] = [];
   for (const key of FIELDS) {
     const current = key === "links" ? mainLink(before) : before[key].trim();
@@ -306,82 +336,7 @@ export function toggleDetail(draft: DeviceDraft, chip: Pick<DetailChip, "key" | 
   });
 }
 
-/**
- * What About it already read on this card before now: as last continued, as built, and as saved
- * to the account. A card from before the shorter limit may hold more than it, and keeps it.
- */
-export function earlierAbouts(draft: DeviceDraft): string[] {
-  let saved = "";
-  try {
-    const document: unknown = JSON.parse(draft.account.saved?.contentKey ?? "null");
-    const description = (document as { initiative?: { description?: unknown } } | null)?.initiative?.description;
-    if (typeof description === "string") saved = description;
-  } catch {
-    /* A binding that cannot be read names no earlier words. */
-  }
-  return [draft.confirmed?.description ?? "", draft.proposal?.description ?? "", saved].filter(Boolean);
-}
-
-/**
- * Reads the four fields as typed, or throws a FieldsProblem that says what to fix. About it is
- * held to its limit, except for words a card already held before the limit was shortened.
- */
-export function readFields(form: RecordForm, earlier: readonly string[] = []) {
-  if (!form.name.trim()) throw new FieldsProblem(NAME_HELP, "name");
-  if (form.about.length > ABOUT_LIMIT && !earlier.includes(form.about)) throw new FieldsProblem(ABOUT_HELP, "about");
-  try {
-    parseRecordForm({ ...form, links: "" });
-  } catch {
-    throw new FieldsProblem(PLACES_HELP, "where");
-  }
-  try {
-    return parseRecordForm(form);
-  } catch {
-    throw new FieldsProblem(LINK_HELP, "links");
-  }
-}
-
-/**
- * Continue from the describe step. The card is the four fields as they read, with the details
- * the person tapped; the suggestions they left in pencil stay suggestions and are not on the
- * card. Nothing is left to check on another page. Throws a FieldsProblem when the fields cannot
- * make a card.
- */
-export function continueDescribe(draft: DeviceDraft): DeviceDraft {
-  const typed = readFields(fieldsForm(draft), earlierAbouts(draft));
-  const details = Object.fromEntries(
-    DETAILS.map((key) => {
-      const kept = keptValues(draft, key);
-      return [key, key === "stage" ? (kept[0] ?? null) : kept];
-    }),
-  );
-  return confirmDraft(
-    revise(draft, {
-      mode: "fields",
-      publicEdits: typed,
-      proposal: draft.proposal ?? { ...EMPTY_INITIATIVE, ...typed, confidence: 1 },
-      proposalVersion: draft.inputVersion,
-      derivedEdits: details,
-      kept: [...DETAILS],
-      removed: [],
-      reviewEdits: {},
-      confirmed: null,
-      lastBuild: draft.lastBuild ?? {
-        engine: "manual",
-        unreadFiles: draft.attachments.length,
-        sourceCharacters: typed.description.length,
-        files: [],
-        fallback: false,
-      },
-    }),
-  );
-}
-
 /** "320 of 400", once the words are within a fifth of the limit. Empty before that, so the count is not noise. */
-export function nearLimit(length: number, limit: number): string {
-  return length >= limit * 0.8 ? `${length} of ${limit}` : "";
-}
-
 /** The four fields as their labels name them, for a line that says which were filled. */
 const FIELD_LABELS: Record<FieldKey, string> = {
   name: "Name",
@@ -404,10 +359,4 @@ export function fillSummary({ fields, missing = [] }: Pick<FillResult, "fields">
     : "";
   if (fields.length) return `Filled ${listed(fields.map((key) => FIELD_LABELS[key]))}. ${ask || "Check and change anything."}`;
   return ask ? `Nothing new to fill in. ${ask}` : "Nothing new to fill in. You can type in the fields.";
-}
-
-/** Said in the status place while a fill reads the words, and any files, on the device. */
-export function readingNote(words: boolean, files: number): string {
-  const what = [words ? "your words" : "", files ? (files === 1 ? "your file" : "your files") : ""].filter(Boolean);
-  return `Reading ${listed(what.length ? what : ["your words"])} on this device.`;
 }

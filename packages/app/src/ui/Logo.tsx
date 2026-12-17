@@ -1,5 +1,4 @@
 import { useEffect, useRef } from "react";
-import { growLogoMark } from "@regen-commons/design-system/mycelium";
 import { afterPaint } from "./after-paint.ts";
 import { Link } from "../router.tsx";
 import { pathTo } from "../routes.ts";
@@ -28,11 +27,16 @@ function LogoMark() {
     if (!canvas) return;
     // Drawn after the next paint, so sizing the canvas reads the layout that paint made instead of
     // forcing one in the task that drew the page (ui/after-paint.ts).
+    let disposed = false;
     let mark: { dispose(): void } | undefined;
     const cancel = afterPaint(window, () => {
-      mark = growLogoMark(canvas, { hoverTarget: canvas.closest(".rc-logo") ?? canvas });
+      void import("@regen-commons/design-system/mycelium").then(({ growLogoMark }) => {
+        if (disposed) return;
+        mark = growLogoMark(canvas, { hoverTarget: canvas.closest(".rc-logo") ?? canvas });
+      });
     });
     return () => {
+      disposed = true;
       cancel();
       mark?.dispose();
     };

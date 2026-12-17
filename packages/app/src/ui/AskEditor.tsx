@@ -2,7 +2,7 @@ import { useEffect, useId, useRef, type FormEvent } from "react";
 import { suggestEntryKinds } from "../intake/keywords.ts";
 import { CAPITALS } from "../capitals.ts";
 import { ASK_DESCRIPTION_LIMIT, SCOPES, STATUS, TERMS, URGENCY, type AskForm, type AskKind } from "../intake/contracts.ts";
-import { nearLimit } from "../describe/fill.ts";
+import { nearLimit } from "../describe/said.ts";
 import type { AskFormField } from "../intake/state.ts";
 
 /** Ask card editor: native fields, every kind equal, raw values owned by the device draft. */

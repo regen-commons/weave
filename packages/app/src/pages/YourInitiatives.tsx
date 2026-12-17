@@ -1,8 +1,8 @@
-import { useEffect, useState } from "react";
-import { newDraft, type DeviceDraft } from "../describe/contracts.ts";
+import { lazy, Suspense, useEffect, useState } from "react";
+import type { DeviceDraft } from "../describe/contracts.ts";
+import { newDraft } from "../describe/blank.ts";
 import { useDraft } from "../describe/use-draft.ts";
 import { intakeFixture, type FixtureContext } from "../fixtures.ts";
-import { draftWithRecord, withProjectDetails } from "../initiative/import.ts";
 import { boundCardId, draftKinds, ENTRY_KINDS, linkedProject, projectKind, projectLinkLine, projectLinkState, standsForProject, type EntryKind } from "../initiative/list.ts";
 import { useListedDrafts, useOpenDraft } from "../initiative/use-drafts.ts";
 import { cardName, cardRoute, publicCard, publicKey } from "../initiative/status.ts";
@@ -11,7 +11,6 @@ import { useCardStatus } from "../initiative/use-card-status.ts";
 import { navigate, routeSearch } from "../router.tsx";
 import { fixtureHref, pathTo } from "../routes.ts";
 import { useSocial } from "../social/context.tsx";
-import { PendingInvite } from "../initiative/WorkspaceAccess.tsx";
 import { ConsentButton, useProjectAccessPending } from "../initiative/ProjectConsent.tsx";
 import { teamWorkspacePath } from "../routes.ts";
 import type { CertifiedRecord } from "../social/fixture.ts";
@@ -22,16 +21,14 @@ import { EmptyState } from "../ui/EmptyState.tsx";
 import { Heading } from "../ui/Heading.tsx";
 import { Section } from "../ui/Section.tsx";
 import { Doorway, ListLayout, StepLayout } from "../ui/layouts.tsx";
-import { ShortlistLine, ShortlistRail } from "../shortlist/ShortlistPanel.tsx";
+import { ShortlistLine, ShortlistRail } from "../shortlist/ShortlistRail.tsx";
 import { useAccount } from "../account/context.tsx";
 import { useSetAside } from "../account/set-aside.ts";
 import { choiceStorage, chosenProjectUri, deviceChoosers } from "../social/project-choice.ts";
 import { AboutCertified } from "../ui/AboutCertified.tsx";
-import { ProjectAction, ProjectStep } from "../social/Project.tsx";
 import { deviceTeamWorkspace, projectOpening } from "../social/project-open.ts";
 import { editorStorage, PROJECT_EDITORS, readEditorHandoff } from "../initiative/editor-handoff.ts";
 import { TaskDialog } from "../ui/TaskDialog.tsx";
-import { EXAMPLE_EDITOR_OWNER } from "../initiative/ProjectEditor.tsx";
 import { StatusLine } from "../ui/StatusLine.tsx";
 import { SignInButton } from "../account/SignInButton.tsx";
 import { CardGridSkeleton } from "../ui/CardSkeleton.tsx";
@@ -44,6 +41,16 @@ import { Tag } from "../ui/Tag.tsx";
 import { ThemeChoice } from "../ui/ThemeSwitch.tsx";
 import { SettingsSection } from "../ui/SettingsSection.tsx";
 import { InstallGuide } from "../install/InstallGuide.tsx";
+
+const LazyPendingInvite = lazy(() =>
+  import("../initiative/WorkspaceAccess.tsx").then((module) => ({ default: module.PendingInvite })),
+);
+const LazyProjectAction = lazy(() =>
+  import("../social/Project.tsx").then((module) => ({ default: module.ProjectAction })),
+);
+const LazyProjectStep = lazy(() =>
+  import("../social/Project.tsx").then((module) => ({ default: module.ProjectStep })),
+);
 
 /**
  * A phone's Settings on the You tab, in every state of the page, signed out included. The tab is a
@@ -137,7 +144,7 @@ export function YourInitiatives({ fixture }: { fixture?: FixtureContext }) {
   // A card's project is chosen once and kept on the device, so it is still linked in a new tab.
   const choices = choiceStorage();
   const onDevice = listed.some((item) => item.id === draft.id);
-  const handoff = onDevice && state.identity && readEditorHandoff(editorStorage(() => window.sessionStorage), state.identity.id ?? EXAMPLE_EDITOR_OWNER, draft.id);
+  const handoff = onDevice && state.identity && readEditorHandoff(editorStorage(() => window.sessionStorage), state.identity.id ?? (import.meta.env.DEV ? "10000000-0000-4000-8000-000000000099" : ""), draft.id);
   const project = onDevice && state.identity ? state.project : null;
   // The team workspace of the project this card is linked to is the same initiative. It is reached
   // from this card and is not listed a second time.
@@ -256,7 +263,7 @@ export function YourInitiatives({ fixture }: { fixture?: FixtureContext }) {
           <ShortlistLine />
           {consentNotice}
           <p className="rc-prose">Sign in with Certified to open your projects and what you saved in Weave.</p>
-          {live && <PendingInvite />}
+          {live && <Suspense fallback={null}><LazyPendingInvite /></Suspense>}
           <div className="rc-action-bar">
             <SignInButton />
             {startAction("secondary")}
@@ -278,7 +285,7 @@ export function YourInitiatives({ fixture }: { fixture?: FixtureContext }) {
           </Heading>
           <ShortlistLine until="wide" />
           {consentNotice}
-          {live && <PendingInvite />}
+          {live && <Suspense fallback={null}><LazyPendingInvite /></Suspense>}
           {listed.length > 0 && <CardGrid>{listed.map((item) => draftCard(item))}</CardGrid>}
           {checking ? (
             <div aria-busy="true">
@@ -343,6 +350,7 @@ export function YourInitiatives({ fixture }: { fixture?: FixtureContext }) {
     if (opening === "workspace" && import.meta.env.DEV) {
       // The team workspace already holds this initiative's needs and offers. Opening it links
       // nothing, so nothing is suggested from the project page, as with a live workspace.
+      const { withProjectDetails } = await import("../initiative/import.ts");
       const next = withProjectDetails(intakeFixture("kept", pathTo("your-initiative")), record);
       await controller.replace(next);
       await service.openWorkspace(record.uri, publicKey(next));
@@ -367,6 +375,7 @@ export function YourInitiatives({ fixture }: { fixture?: FixtureContext }) {
       go(pathTo(cardRoute(controller.getSnapshot().draft)));
       return;
     }
+    const { draftWithRecord } = await import("../initiative/import.ts");
     const next = draftWithRecord(newDraft(), record);
     await controller.replace(next);
     await service.clearCard();
@@ -389,7 +398,7 @@ export function YourInitiatives({ fixture }: { fixture?: FixtureContext }) {
         </Heading>
         <ShortlistLine until="wide" />
         {consentNotice}
-        {live && <PendingInvite />}
+        {live && <Suspense fallback={null}><LazyPendingInvite /></Suspense>}
         {/* Certified's permission screens come back here, so a publication waiting in this tab is offered first. */}
         {waitingPublication && (
           <StatusLine actions={
@@ -400,7 +409,7 @@ export function YourInitiatives({ fixture }: { fixture?: FixtureContext }) {
           </StatusLine>
         )}
         {handoff && (
-          <StatusLine actions={<ProjectAction variant="primary" />}>
+          <StatusLine actions={<Suspense fallback={null}><LazyProjectAction variant="primary" /></Suspense>}>
             {`Back from ${PROJECT_EDITORS[handoff.editor].name}? Link the project you published.`}
           </StatusLine>
         )}
@@ -524,22 +533,24 @@ export function YourInitiatives({ fixture }: { fixture?: FixtureContext }) {
         {removeDialog}
         <TaskDialog title="Your Project" open={!!choosing} onClose={() => setChoosing(null)}>
           {choosing && (
-            <ProjectStep
-              key={choosing.uri}
-              initial={choosing.uri}
-              onDone={() => setChoosing(null)}
-              onCancel={() => setChoosing(null)}
-              alternative={forDraft ? undefined :
-                <button className="rc-button" data-variant="quiet" type="button" disabled={busy}
-                  onClick={() => {
-                    const record = choosing;
-                    setChoosing(null);
-                    void run(() => startFrom(record));
-                  }}>
-                  Start A Separate Card
-                </button>
-              }
-            />
+            <Suspense fallback={null}>
+              <LazyProjectStep
+                key={choosing.uri}
+                initial={choosing.uri}
+                onDone={() => setChoosing(null)}
+                onCancel={() => setChoosing(null)}
+                alternative={forDraft ? undefined :
+                  <button className="rc-button" data-variant="quiet" type="button" disabled={busy}
+                    onClick={() => {
+                      const record = choosing;
+                      setChoosing(null);
+                      void run(() => startFrom(record));
+                    }}>
+                    Start A Separate Card
+                  </button>
+                }
+              />
+            </Suspense>
           )}
         </TaskDialog>
       </ListLayout>

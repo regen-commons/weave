@@ -1,10 +1,10 @@
 import { beginSearchUsage } from "../usage.ts";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { lazy, Suspense, useEffect, useMemo, useRef, useState } from "react";
 import { uuid } from "@weave/api/account-contract";
 import { useDraft } from "../describe/use-draft.ts";
 import type { FixtureContext } from "../fixtures.ts";
 import { fundingFixture, teamFixture } from "../fixtures.ts";
-import { catalogEntries, researchSnapshotDate } from "../funding/catalog.ts";
+import { catalogEntries, researchSnapshotDate } from "../funding/entry-fund.ts";
 import { lastChoiceWins } from "../funding/change.ts";
 import { applyFundingFacet, fundingFacets, fundingSorts, fundingVocabulary } from "../funding/facets.ts";
 import {
@@ -35,15 +35,20 @@ import { Heading } from "../ui/Heading.tsx";
 import { ListLayout } from "../ui/layouts.tsx";
 import { OpportunityCard } from "../ui/OpportunityCard.tsx";
 import { FilterBar } from "../ui/FilterBar.tsx";
-import { FundingProfile } from "../ui/FundingProfile.tsx";
 import { EmptyState } from "../ui/EmptyState.tsx";
 import { RadioMenu } from "../ui/RadioMenu.tsx";
 import { StatusLine } from "../ui/StatusLine.tsx";
-import { fullDate } from "../home.ts";
+import { fullDate } from "../dates.ts";
 import { replaceRouteQuietly, routePath, routeSearch } from "../router.tsx";
 import { DescribePrompt } from "../ui/DescribePrompt.tsx";
-import { SuggestFund } from "../funding/SuggestFund.tsx";
 import { ButtonLink } from "../ui/ButtonLink.tsx";
+
+const LazyFundingProfile = lazy(() =>
+  import("../ui/FundingProfile.tsx").then((module) => ({ default: module.FundingProfile })),
+);
+const LazySuggestFund = import.meta.env.DEV
+  ? lazy(() => import("../funding/SuggestFund.tsx").then((module) => ({ default: module.SuggestFund })))
+  : () => null;
 import { FUNDING_COMMONS } from "../links.ts";
 import { firstAddOfVisit } from "../shortlist/use-shortlist.ts";
 import { SHORTLIST_FULL, type ShortlistChange } from "../shortlist/ShortlistButton.tsx";
@@ -173,9 +178,21 @@ export function Funding({ fixture, search }: { fixture?: FixtureContext; search:
   useEffect(() => setLimit(BATCH), [filters]);
   const added = useAddedFocus(Math.min(limit, selected.length));
   // With an initiative compared, the list's own order is its fit, which the ranking gives.
-  const expectsFit = catalog.subjectKnown && catalog.personalized && !browsing;
+  // For a team workspace address, fit is expected while the workspace loads and never read from the device draft.
+  const expectsFit = !browsing && (
+    workspaceId !== null
+      ? workspace.state === "loading" || (workspace.state === "ready" && catalog.personalized)
+      : catalog.subjectKnown && catalog.personalized
+  );
   const awaitingFit = workspace.state === "loading" ||
     (expectsFit && !catalog.results && !catalog.error && fundingOrder(filters.sort, true) === "fit");
+  // The fit's own filter and order are in the bar from the moment fit is expected, not from when the
+  // ranking lands, so the bar's row does not grow under a person already reading it. The Fit filter
+  // waits in its settled look until ranking finishes, and goes only if ranking fails.
+  const fitShown = personalized || (expectsFit && !catalog.error);
+  const facets = fundingFacets(vocabulary, visibleFilters, fitShown).map(
+    (facet) => (facet.key === "group" && !personalized ? { ...facet, waiting: true } : facet),
+  );
   const searchText = visibleFilters.search.trim();
   type MeasuredSearch = { text: string; report: ReturnType<typeof beginSearchUsage> };
   const [measuredSearch, setMeasuredSearch] = useState<MeasuredSearch | null>(null);
@@ -320,9 +337,9 @@ export function Funding({ fixture, search }: { fixture?: FixtureContext; search:
             things={THINGS}
             search={visibleFilters.search}
             onSearch={(search) => setFilters((current) => ({ ...current, search }))}
-            facets={fundingFacets(vocabulary, visibleFilters, personalized)}
+            facets={facets}
             onFacet={(key, chosen) => setFilters((current) => applyFundingFacet(current, key, chosen))}
-            sort={{ value: visibleFilters.sort, options: fundingSorts(personalized), defaultValue: fundingOrder("", personalized) }}
+            sort={{ value: fundingOrder(filters.sort, fitShown), options: fundingSorts(fitShown), defaultValue: fundingOrder("", fitShown) }}
             onSort={(sort) => setFilters((current) => ({ ...current, sort }))}
             count={selected.length}
             total={entries.length}
@@ -398,7 +415,11 @@ export function Funding({ fixture, search }: { fixture?: FixtureContext; search:
               )}
             </StatusLine>
           )}
-          {canEditDetails && <FundingProfile open={editing} onClose={() => setEditing(false)} />}
+          {canEditDetails && editing && (
+            <Suspense fallback={null}>
+              <LazyFundingProfile open={editing} onClose={() => setEditing(false)} />
+            </Suspense>
+          )}
           {changeProblem && (
             <p className="rc-notice" data-tone="warning" role="alert">
               {changeProblem}
@@ -468,7 +489,11 @@ export function Funding({ fixture, search }: { fixture?: FixtureContext; search:
               Try fewer filters or another search.
             </EmptyState>
           )}
-          {import.meta.env.DEV && example && !loading && <SuggestFund />}
+          {import.meta.env.DEV && example && !loading && (
+            <Suspense fallback={null}>
+              <LazySuggestFund />
+            </Suspense>
+          )}
         </>
       )}
     </ListLayout>

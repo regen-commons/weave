@@ -5,8 +5,10 @@
 // It draws as the website does. The canvas holds one canvas pixel for each CSS pixel, so a phone's or
 // a sharp screen's own scaling softens and widens every line. New growth leaves trails: each frame
 // the picture so far is rubbed out a little and every live tuft is drawn over it again, which is the
-// website's loop. A moving mouse grows tufts where it goes, and so does a finger. Growth uses the
-// website's depth 1 on Home and depth 2 everywhere else.
+// website's loop. A moving mouse grows tufts where it goes. A finger does not, and on a phone, with no
+// fine pointer, the resting network is a still picture: drawing it again every frame cost a phone most of
+// its time while scrolling and starting (14 December 2026). Growth uses the website's depth 1 on Home and
+// depth 2 everywhere else.
 //
 // Four things are the app's own. A light resting network lies under the trails, so a phone with no
 // mouse is never blank; it is quieter under the column that holds the content and whole beside it
@@ -48,7 +50,7 @@ const LAST_FADE = 0.2;
 /** Frames with nothing alive before the fade quickens, and before the trails are cleared. */
 const QUIET_FRAMES = 150;
 const CLEAR_FRAMES = 210;
-/** A mouse or a finger must travel this far, in CSS pixels, before it grows a new tuft, as on the website. */
+/** A mouse must travel this far, in CSS pixels, before it grows a new tuft, as on the website. */
 const SPACING = 45;
 /** At most this many new tufts live at once; the oldest goes first. They live longer than the website's, so more are kept. */
 const LIVE_TUFTS = 40;
@@ -77,7 +79,7 @@ const OWN_GROWTH_SPREAD = 1800;
  * Growth that starts on its own ends this long after the app opens, in milliseconds, and nothing
  * starts it again in that visit: not another page, the page shown again, a resize or motion turned
  * back on. A strand it is still growing then goes at once, so nothing moves by itself for more than
- * five seconds (WCAG 2.2.2). A mouse or a finger still grows trails, as that motion follows the person.
+ * five seconds (WCAG 2.2.2). A mouse still grows trails, as that motion follows the person.
  */
 export const OWN_GROWTH_FOR = 5000;
 /** A mouse that has moved within this many milliseconds is growing tufts itself, so none grows on its own. */
@@ -190,17 +192,31 @@ export function growsFromPointer(pointerType, finePointer, reducedMotion) {
   return pointerType === "mouse" && finePointer && !reducedMotion;
 }
 
-/** Whether a mouse or a finger leaves trails behind the page: always, but for reduced motion. */
-export function growsTrails(reducedMotion) {
-  return !reducedMotion;
+/**
+ * Whether a pointer moving over the page leaves trails behind it: a mouse, with motion allowed. A finger
+ * or a pen does not: on a phone every move started a frame loop that drew the window-sized canvases
+ * again each frame, and touch-scrolling a list spent most of its time there (14 December 2026).
+ */
+export function growsTrails(reducedMotion, pointerType = "mouse") {
+  return !reducedMotion && pointerType === "mouse";
 }
 
 /**
- * Whether new tufts grow on their own: with motion allowed, on a phone and on a desk alike, for the
- * first five seconds after the app opens (OWN_GROWTH_FOR). Where a mouse has just moved it grows them instead (DL-128).
+ * Whether the resting network is drawn at rest at once, with no growing in: under reduced motion, and
+ * where the pointer is not a fine one that hovers, as on a phone, where its growing in drew the
+ * window-sized canvases every frame while the page was starting (14 December 2026).
  */
-export function growsOnItsOwn(reducedMotion) {
-  return !reducedMotion;
+export function restsAtOnce(reducedMotion, finePointer = true) {
+  return reducedMotion || !finePointer;
+}
+
+/**
+ * Whether new tufts grow on their own: with motion allowed, on a desk with a fine pointer, for the first
+ * five seconds after the app opens (OWN_GROWTH_FOR). Where a mouse has just moved it grows them instead
+ * (DL-128). A phone's resting network is a still picture (`restsAtOnce`), so nothing grows on it.
+ */
+export function growsOnItsOwn(reducedMotion, finePointer = true) {
+  return !reducedMotion && finePointer;
 }
 
 /** Whether a tuft may still grow on its own, so many milliseconds after the app opened. */
@@ -213,7 +229,7 @@ export function mouseAtRest(sinceMove) {
   return sinceMove >= MOUSE_REST;
 }
 
-/** Whether a mouse or a finger has travelled far enough since the last tuft to grow another. */
+/** Whether a mouse has travelled far enough since the last tuft to grow another. */
 export function movedEnough(from, to) {
   return !from || Math.hypot(to.x - from.x, to.y - from.y) >= SPACING;
 }
@@ -386,6 +402,8 @@ export function growMycelium(canvas, { seed = 7, within = canvas.parentElement ?
   const documentElement = canvas.ownerDocument.documentElement;
   const still = view.matchMedia("(prefers-reduced-motion: reduce)");
   const darkScheme = view.matchMedia("(prefers-color-scheme: dark)");
+  // A desk's pointer, which hovers and is fine. Without one, as on a phone, nothing moves (restsAtOnce).
+  const desk = view.matchMedia("(hover: hover) and (pointer: fine)");
   // Two pictures kept off screen: the resting network, drawn when it changes, and the trails,
   // rubbed out a little every frame. The canvas on the page shows one over the other.
   const rest = canvas.ownerDocument.createElement("canvas");
@@ -410,7 +428,7 @@ export function growMycelium(canvas, { seed = 7, within = canvas.parentElement ?
   let shown = !canvas.ownerDocument.hidden;
   let onScreen = true;
   let lastMove = null;
-  /** When a mouse or a finger last grew a tuft, in milliseconds, so one grown on its own waits for it to rest. */
+  /** When a mouse last grew a tuft, in milliseconds, so one grown on its own waits for it to rest. */
   let movedAt = -Infinity;
   let ownTimer = 0;
   let resizeTimer = 0;
@@ -532,7 +550,7 @@ export function growMycelium(canvas, { seed = 7, within = canvas.parentElement ?
     stop();
     resize();
     readColours();
-    sowRest(atOnce || still.matches);
+    sowRest(atOnce || restsAtOnce(still.matches, desk.matches));
     schedule();
     planOwnGrowth();
   }
@@ -553,9 +571,9 @@ export function growMycelium(canvas, { seed = 7, within = canvas.parentElement ?
     schedule();
   }
 
-  /** A mouse or a finger moving over the region grows a tuft every little way, under whatever it is over. */
-  function onMove(clientX, clientY) {
-    if (!growsTrails(still.matches) || !shown || !onScreen) return;
+  /** A mouse moving over the region grows a tuft every little way, under whatever it is over. */
+  function onMove(clientX, clientY, pointerType) {
+    if (!growsTrails(still.matches, pointerType) || !shown || !onScreen) return;
     const box = canvas.getBoundingClientRect();
     const at = { x: clientX - box.left, y: clientY - box.top };
     if (at.x < 0 || at.y < 0 || at.x > box.width || at.y > box.height) return;
@@ -567,12 +585,12 @@ export function growMycelium(canvas, { seed = 7, within = canvas.parentElement ?
 
   /**
    * A tuft grows on its own every few seconds, somewhere in the part of the canvas that is in the
-   * window, while the page is shown and no mouse or finger has just grown one, for the first five
+   * window, while the page is shown and no mouse has just grown one, for the first five
    * seconds after the app opens. It stops under reduced motion (DL-048, DL-128).
    */
   function planOwnGrowth() {
     const open = () => ownGrowthOpen(Date.now() - openedAt);
-    if (ownTimer || disposed || !shown || !onScreen || !growsOnItsOwn(still.matches) || !open()) return;
+    if (ownTimer || disposed || !shown || !onScreen || !growsOnItsOwn(still.matches, desk.matches) || !open()) return;
     ownTimer = view.setTimeout(() => {
       ownTimer = 0;
       const box = canvas.getBoundingClientRect();
@@ -612,7 +630,7 @@ export function growMycelium(canvas, { seed = 7, within = canvas.parentElement ?
     if (endTimer) view.clearTimeout(endTimer);
     endTimer = 0;
     const left = OWN_GROWTH_FOR - (Date.now() - openedAt);
-    if (!still.matches && left > 0) endTimer = view.setTimeout(endOwnGrowth, left);
+    if (growsOnItsOwn(still.matches, desk.matches) && left > 0) endTimer = view.setTimeout(endOwnGrowth, left);
   }
 
   /** A new theme draws the same network in the new colours, and lets go of trails in the old ones. */
@@ -635,12 +653,9 @@ export function growMycelium(canvas, { seed = 7, within = canvas.parentElement ?
   grow();
   endOwnGrowthLater();
 
-  // The website listens on the window for a mouse and for a finger, and so does this.
-  listen(view, "mousemove", (event) => onMove(event.clientX, event.clientY), { passive: true });
-  listen(view, "touchmove", (event) => {
-    const touch = event.touches[0];
-    if (touch) onMove(touch.clientX, touch.clientY);
-  }, { passive: true });
+  // The website listens on the window for a mouse and for a finger. This listens for a mouse alone: a
+  // pointer event says which it is, where a mouse event can be one a browser makes up after a tap.
+  listen(view, "pointermove", (event) => onMove(event.clientX, event.clientY, event.pointerType), { passive: true });
   listen(canvas.ownerDocument, "visibilitychange", () => {
     shown = !canvas.ownerDocument.hidden;
     if (shown) {
@@ -651,13 +666,14 @@ export function growMycelium(canvas, { seed = 7, within = canvas.parentElement ?
       stopOwnGrowth();
     }
   });
-  // Motion turned off or on: draw it at rest and start again from there.
-  // Turned on within the app's five seconds, growth on its own ends with them; after them, none starts.
-  listen(still, "change", () => {
-    stopOwnGrowth();
-    grow(true);
-    endOwnGrowthLater();
-  });
+  // Motion turned off or on, or a mouse plugged in or taken away: draw it at rest and start again from
+  // there. Turned on within the app's five seconds, growth on its own ends with them; after them, none starts.
+  for (const query of [still, desk])
+    listen(query, "change", () => {
+      stopOwnGrowth();
+      grow(true);
+      endOwnGrowthLater();
+    });
   listen(darkScheme, "change", recolour);
 
   const themeWatch = new view.MutationObserver(recolour);

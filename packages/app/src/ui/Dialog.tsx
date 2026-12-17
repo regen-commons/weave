@@ -1,3 +1,4 @@
+import { Icon } from "./Icon.tsx";
 import { connectSheet, type Sheet } from "@regen-commons/design-system/sheet";
 import { useEffect, useId, useRef, type ReactNode, type RefObject } from "react";
 
@@ -16,6 +17,7 @@ export function Dialog({
   leaves = false,
   onClose,
   children,
+  footer,
   blockClose = false,
   onCloseBlocked,
 }: {
@@ -28,6 +30,7 @@ export function Dialog({
   /** The dialog has closed, by hand or because `open` turned false. */
   onClose(): void;
   children: ReactNode;
+  footer?: ReactNode;
   blockClose?: boolean;
   onCloseBlocked?(): void;
 }) {
@@ -75,16 +78,22 @@ export function Dialog({
               sheet behaviour closes on a dialog form's submit before React's handler could refuse it. */}
           <form method="dialog">
             <button
-              className="rc-button"
-              data-variant="secondary"
+              className={presentation === "detail" ? "rc-icon-button" : "rc-button"}
+              aria-label={presentation === "detail" ? "Close" : undefined}
+              data-variant={presentation === "detail" ? undefined : "secondary"}
               type={blockClose ? "button" : "submit"}
               onClick={blockClose ? () => onCloseBlocked?.() : undefined}
             >
-              Close
+              {presentation === "detail" ? <Icon name="close" size="lg" /> : "Close"}
             </button>
           </form>
         </div>
-        {children}
+        {footer ? (
+          <>
+            <div className="rc-dialog-scroll">{children}</div>
+            <div className="rc-dialog-foot">{footer}</div>
+          </>
+        ) : children}
       </div>
     </dialog>
   );

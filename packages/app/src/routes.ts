@@ -135,9 +135,11 @@ export const ROUTES: readonly Route[] = [
     parent: "your-initiatives",
   },
   {
+    // Until the workspace opens it has no name of its own: the page then names its initiative, and the
+    // breadcrumb and the tab title follow (usePageName).
     name: "team-workspace",
     path: "/workspaces/:id",
-    title: "Your Initiative",
+    title: "Team Workspace",
     form: false,
     section: "your-initiatives",
     parent: "your-initiatives",
@@ -330,8 +332,9 @@ export function breadcrumbTrail(route: Route | undefined): Crumb[] {
   }
   return trail;
 }
-export function documentTitle(route: Route | undefined): string {
-  return !route ? "Page Not Found | Weave" : route.name === "home" ? "Weave" : `${route.title} | Weave`;
+/** The tab title, which echoes the page's one heading. `name` is the page's own, once it knows it. */
+export function documentTitle(route: Route | undefined, name?: string): string {
+  return !route ? "Page Not Found | Weave" : route.name === "home" ? "Weave" : `${name ?? route.title} | Weave`;
 }
 const ROUTE_BASE = "https://weave.example.org";
 /** The prototype build keeps the route in the URL fragment. Anything that is not a route opens Home. */

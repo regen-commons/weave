@@ -1,9 +1,8 @@
 import { effectiveAccess } from "../../../../dist/domain.mjs";
-import { FundSchema, type Entry, type Evaluation } from "../funding/contracts.ts";
-import { programFund } from "../../../../dist/matching.mjs";
-import { accessSign, fundingEyebrow, opportunityHref } from "../funding/catalog.ts";
+import type { Entry, Evaluation } from "../funding/contracts.ts";
+import { accessSign, entryFund, fundingEyebrow, opportunityHref } from "../funding/entry-fund.ts";
 import { closingDay, deadlineSign } from "../funding/deadline.ts";
-import { fullDate } from "../home.ts";
+import { fullDate } from "../dates.ts";
 import { Link, routeSearch } from "../router.tsx";
 import { FundShortlistButton, type ShortlistChange } from "../shortlist/ShortlistButton.tsx";
 import { Card } from "./Card.tsx";
@@ -37,7 +36,7 @@ export function OpportunityCard({
   onShortlist?(change: ShortlistChange): void;
 }) {
   const Title = level === 3 ? "h3" : "h2";
-  const fund = FundSchema.parse(programFund(entry.fund, entry.program));
+  const fund = entryFund(entry.fund, entry.program);
   const access = effectiveAccess(fund);
   const sign = accessSign(access);
   const name = entry.program?.name ?? fund.displayName;

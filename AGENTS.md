@@ -133,6 +133,16 @@ commands you ran and what they showed, including checks you could not run.
 | Sensitive | The intake flow, matching scores and reasons, the catalog importer, the membership handoff, pulse composition | Inspect failure and recovery, use fixtures, and show rendered proof where there is an interface |
 | Routine | Copy, styling within tokens, docs, tests, the pattern library | Focused proof, plus the five-minute review in `DESIGN.md` for UI |
 
+## Tracking work
+
+Track work in GitHub issues with three sections, as the
+[Work form](.github/ISSUE_TEMPLATE/work.yml) asks: **Overview** (what and why),
+**Done when** (a checklist of observable outcomes) and **Resources** (links). Give
+each issue one kind label (`bug`, `enhancement`, `documentation` or `ops`) and one
+area label (`area/app`, `area/api`, `area/platform`, `area/catalog` or
+`area/design-system`). Add `blocked` or `needs-decision` only while it applies, and
+remove it when it no longer does. Filing or editing an issue needs the user's request.
+
 ## Writing
 
 Use `humanize-writing` for prose people read, such as docs, pull requests and

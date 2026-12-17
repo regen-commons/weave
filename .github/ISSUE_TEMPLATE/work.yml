@@ -1,0 +1,31 @@
+name: Work
+description: Track a piece of work, whether a bug, a feature, docs or setup.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This repository is public. Leave out keys, passwords, database addresses, email addresses and private call content.
+        After you create the issue, add one kind label (`bug`, `enhancement`, `documentation` or `ops`) and one area label (`area/app`, `area/api`, `area/platform`, `area/catalog` or `area/design-system`). Add `blocked` or `needs-decision` only while it applies.
+  - type: textarea
+    id: overview
+    attributes:
+      label: Overview
+      description: What this is and why it matters, in a few sentences. Name the decision or requirement it comes from, such as D50 or R23.
+    validations:
+      required: true
+  - type: textarea
+    id: done-when
+    attributes:
+      label: Done when
+      description: A checklist of outcomes someone can check, each one observable. Tick an item when it is true, not when work on it starts.
+      value: |
+        - [ ]
+    validations:
+      required: true
+  - type: textarea
+    id: resources
+    attributes:
+      label: Resources
+      description: Links to the pull requests, specs, decisions, dashboards and issues this relies on.
+    validations:
+      required: true

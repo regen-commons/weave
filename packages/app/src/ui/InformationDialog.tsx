@@ -3,7 +3,7 @@ import type { AiRun } from "../describe/contracts.ts";
 import { assistantExport } from "../data/export.ts";
 import { downloadJson } from "../data/download.ts";
 import { DATA_POLICY, STORAGE_SUMMARY } from "../data/privacy.ts";
-import { fullDate } from "../home.ts";
+import { fullDate } from "../dates.ts";
 import { COMMONS } from "../links.ts";
 import { Link } from "../router.tsx";
 import { Dialog } from "./Dialog.tsx";

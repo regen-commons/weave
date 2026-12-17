@@ -1,4 +1,4 @@
-import { MATCH_GROUPS } from "../../../../dist/matching.mjs";
+import { MATCH_GROUPS } from "./entry-fund.ts";
 import type { Facet, FacetOption } from "../filters.ts";
 import type { Entry } from "./contracts.ts";
 import { FUNDING_KINDS, ROUTE_GROUPS, type FundingFilters } from "./select.ts";

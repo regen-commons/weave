@@ -9,8 +9,10 @@ import {
   type AskKind,
   type AskStep,
 } from "./contracts.ts";
-import { chunksFrom, suggestKinds } from "./keywords.ts";
-import { activeItems, fingerprint, PROJECT_PAGE_SOURCE } from "./state.ts";
+import { cardText, chunksFrom, suggestKinds } from "./keywords.ts";
+import { activeItems, fingerprint } from "./state.ts";
+import { projectSource } from "./reviewable.ts";
+export { projectSource };
 
 /** At most this many needs and this many offers come from a project page, so the person's own still fit. */
 export const PROJECT_PAGE_LIMIT = 3;
@@ -22,13 +24,6 @@ export interface ProjectStatement {
   readonly key: string;
   readonly text: string;
   readonly value: AskFields;
-}
-
-/** The source every suggestion from one project shares: the prefix and a short, stable key for its address. */
-export function projectSource(uri: string): string {
-  let hash = 0x811c9dc5;
-  for (const char of uri) hash = Math.imul(hash ^ (char.codePointAt(0) ?? 0), 0x01000193);
-  return `${PROJECT_PAGE_SOURCE}${(hash >>> 0).toString(16).padStart(8, "0")}`;
 }
 
 /** Whole words in any script, since `\b` knows only ASCII letters. */
@@ -88,8 +83,9 @@ function entry(text: string, kind: AskKind): AskFields | null {
   const long = title.length > 140;
   const value = AskSuggestionSchema.safeParse({
     ...EMPTY_ASK,
-    // A long statement keeps its opening words as the title, cut between words, and all of it below.
-    title: long ? title.slice(0, 140).replace(/\s+\S*$/u, "") : title,
+    // A long statement keeps its opening words as the title, cut between words by the one rule
+    // every card's title follows (`cardText`), and all of it below.
+    title: cardText(title).title,
     description: long ? words.slice(0, ASK_DESCRIPTION_LIMIT) : null,
     capitalForms: suggestKinds(words),
   });

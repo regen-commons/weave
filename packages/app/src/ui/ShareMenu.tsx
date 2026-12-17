@@ -14,7 +14,9 @@ import { Icon } from "./Icon.tsx";
  * Share's row so going to the funder stands apart from keeping and sending (DL-153). `note` is what
  * that action could not do, said on the same line.
  */
-export function ShareMenu({ share, before, note = "" }: { share: RecordShare; before?: ReactNode; note?: string }) {
+export function ShareMenu({ share, primary, before, note = "" }: {
+  share: RecordShare; primary?: ReactNode; before?: ReactNode; note?: string;
+}) {
   const id = useId();
   const trigger = useRef<HTMLButtonElement>(null);
   const panel = useRef<HTMLDivElement>(null);
@@ -47,11 +49,12 @@ export function ShareMenu({ share, before, note = "" }: { share: RecordShare; be
     }
   }
   return (
-    <div className="rc-action-bar">
+    <div className="rc-action-bar" data-layout="record" data-compact={primary ? "" : undefined}>
+      {primary}
       {before}
-      <button ref={trigger} className="rc-button" data-variant="secondary" type="button" popoverTarget={id}>
+      <button ref={trigger} className="rc-button" data-variant="secondary" type="button" aria-label="Share" popoverTarget={id}>
         <Icon name="share" size="sm" />
-        Share
+        <span>Share</span>
       </button>
       <div className="rc-menu" ref={panel} id={id} popover="auto" aria-labelledby={`${id}-head`}>
         <p className="rc-menu-head" id={`${id}-head`}>

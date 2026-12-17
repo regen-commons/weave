@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
+import { awardOverview } from "../src/funding/entry-fund.ts";
 import { z } from "../src/validation.ts";
 import {
   accessSign,
@@ -64,6 +65,17 @@ test("funding comparison amounts preserve the distinction between current, past 
   assert.equal(awardLabel({ ...award, basis: "historical" }), "Past award terms");
   assert.equal(awardLabel({ ...award, currency: null }), "See award details");
 });
+test("the headline distinguishes a current ceiling from a historical value or a total pool", () => {
+  const program = entries.find(entry => entry.program)!.program!;
+  const award = { min: null, max: 10000, basis: "current_offer", currency: "USD", note: "Subject to local approval" };
+  const show = (fields: Partial<typeof program.award>) =>
+    awardOverview({ amount: award.note }, { ...program, award: { ...award, ...fields } });
+  assert.deepEqual(show({}), { label: "Maximum award", value: "USD 10,000", note: award.note });
+  assert.equal(show({ basis: "historical" }).value, "Past terms only");
+  assert.equal(show({ basis: "not_stated" }).value, "Not stated");
+  assert.equal(show({ max: null, note: "USD 50,000 total pool" }).value, "See award terms");
+});
+
 test("a funding card names the kind of funding and adds only an award the source currently states", () => {
   const award = { currency: "USD", min: 1_000, max: 5_000, basis: "current_offer", note: "Full award terms." };
   assert.equal(fundingEyebrow({ instrument: "grant", award }), "Grant, USD 1,000 to 5,000");
@@ -120,10 +132,15 @@ test("the research snapshot date follows the latest dated source check, not the 
   for (const page of ["Funding", "Opportunity"]) {
     const source = readFileSync(new URL(`../src/pages/${page}.tsx`, import.meta.url), "utf8");
     assert.doesNotMatch(source, /researchCheckedOn/, `${page} shows the derived date`);
-    assert.match(source, /researchSnapshotDate\(/, page);
+    assert.match(source, page === "Funding" ? /researchSnapshotDate\(/ : /catalog\.researchDate/, page);
     assert.match(source, /check date unknown\./, `${page} says when the date is unknown`);
     assert.doesNotMatch(source, /(?:Research|Catalog) snapshot/, `${page} names the date as the latest check, not a whole-catalog snapshot`);
   }
+  assert.match(
+    readFileSync(new URL("../src/funding/catalog-requests.ts", import.meta.url), "utf8"),
+    /researchSnapshotDate\(/,
+    "Opportunity's worker lookup derives the latest check date with researchSnapshotDate",
+  );
 });
 test("a snapshot with no usable research date says so instead of inventing one", () => {
   const sample = structuredClone(bundle.catalog.funds.find((fund) => fund.enrichment.programs.length)!);

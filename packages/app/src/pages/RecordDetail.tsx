@@ -3,11 +3,11 @@ import { useEffect } from "react";
 import type { ListingRecord } from "../listing.ts";
 import type { FixtureContext } from "../fixtures.ts";
 import { STAGE_LABELS } from "../listing.ts";
-import { fullDate } from "../home.ts";
+import { fullDate } from "../dates.ts";
 import { currentRoute, navigate } from "../router.tsx";
 import { routeWith } from "../routes.ts";
-import { DetailSheet, recordSectionLevel, type Presentation, type SheetState } from "../ui/DetailSheet.tsx";
 import { sectionTag } from "../ui/section-level.ts";
+import { DetailSheet, recordSectionLevel, type Presentation, type SheetState } from "../ui/DetailSheet.tsx";
 import { PublicProjectRecord } from "../partners/PublicProjectRecord.tsx";
 import { projectUriOf } from "../partners/public-project.ts";
 import { LinkPreview } from "../ui/LinkPreview.tsx";
@@ -101,15 +101,7 @@ function ExampleRecord({
           <PublicAsks kind="needs" asks={shown.publicDetails?.needs ?? []} />
           <PublicAsks kind="offers" asks={shown.publicDetails?.offers ?? []} />
           <section className="rc-stack">
-            <Section className="rc-heading" data-size="section">
-              Get In Touch
-            </Section>
-            <p>Weave makes no introductions yet. Their links may say how to reach them.</p>
-            {shown.publicDetails?.links.length ? (
-              shown.publicDetails.links.map((link) => <LinkPreview key={link.url} {...link} />)
-            ) : (
-              <p className="rc-meta">No links listed.</p>
-            )}
+            {shown.publicDetails?.links.map(link => <LinkPreview key={link.url} {...link} />)}
             {import.meta.env.DEV && fixture && (
               <SocialAction intent={{ kind: "lead", id: shown.id, name: shown.title }} />
             )}

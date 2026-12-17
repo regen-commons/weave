@@ -11,19 +11,7 @@ export function TeamSlots({ asks, shared }: { asks: TeamAsk[] | null; shared: bo
   useEffect(() => {
     if (!shared) setSelected([]);
   }, [shared]);
-  if (!import.meta.env.DEV || asks === null)
-    return (
-      <section className="rc-stack">
-        <Heading className="rc-heading" data-size="section">
-          Stronger With A Team
-        </Heading>
-        <p>
-          Partner requirements have not been structured or checked for this call. Check the funder's published
-          terms.
-        </p>
-        <p className="rc-meta">No verified partner count is available for this call.</p>
-      </section>
-    );
+  if (!import.meta.env.DEV || asks === null) return null;
   const coverage = teamCoverage(asks, shared ? selected : []);
   return (
     <section className="rc-stack" aria-labelledby={`${id}-heading`}>

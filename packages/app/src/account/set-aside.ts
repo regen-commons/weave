@@ -1,7 +1,7 @@
 import { useDraft } from "../describe/use-draft.ts";
-import { hasDraft } from "../describe/view.ts";
+import { hasDraft } from "../describe/blank.ts";
 import { useAccount } from "./context.tsx";
-import { belongsToAnotherAccount } from "./document.ts";
+import { belongsToAnotherAccount } from "./ownership.ts";
 import { deviceChoosers } from "../social/project-choice.ts";
 
 /**

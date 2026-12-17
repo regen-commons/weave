@@ -33,34 +33,8 @@ export const InitiativeSchema = z.extend(SuggestionSchema, {
   name: z.string().check(z.trim(), z.minLength(1, "Add a name for your initiative."), z.maxLength(200)),
 });
 export type Initiative = z.infer<typeof SuggestionSchema>;
-export const DERIVED_LABELS: Record<DerivedKey, string> = {
-  stage: "Stage",
-  lenses: "Type of work",
-  themes: "Themes",
-  beneficiaries: "Who it serves",
-  languages: "Languages",
-};
-export const LENS_LABELS = {
-  art_culture: "Art and culture",
-  research: "Research",
-  technology: "Technology",
-  place_based: "Place-based",
-  learning: "Learning and education",
-  funders: "Funders",
-} as const;
-export const EMPTY_INITIATIVE: Initiative = {
-  name: "",
-  locations: [],
-  isGlobal: false,
-  description: "",
-  links: [],
-  stage: null,
-  lenses: [],
-  themes: [],
-  beneficiaries: [],
-  languages: [],
-  confidence: 0,
-};
+import { DERIVED_LABELS, EMPTY_INITIATIVE, LENS_LABELS } from "./blank.ts";
+export { DERIVED_LABELS, EMPTY_INITIATIVE, LENS_LABELS };
 export const PublicEditsSchema = z.partial(
   z.pick(SuggestionSchema, {
     name: true,
@@ -82,20 +56,18 @@ export const DerivedEditsSchema = z.partial(
 export const RunSchema = z.strictObject({
   id: z.uuid(),
   step: z.enum(["initiative", "needs", "offers"]),
-  engine: z.enum(["keywords", "browser", "fixture"]),
+  /** `cloud` is cloud fill (D35, 14 December 2026), the one engine that sends words off the device. */
+  engine: z.enum(["keywords", "browser", "fixture", "cloud"]),
   model: z.string().check(z.maxLength(80)),
   at: z.iso.datetime(),
   words: z.int().check(z.gte(0)),
-  cloudWords: z.literal(0),
+  /** How many of the words left the device. Zero for every engine but cloud fill. */
+  cloudWords: z.int().check(z.gte(0)),
   status: z.enum(["complete", "failed", "cancelled"]),
   latencyMs: z.int().check(z.gte(0)),
-});
+}).check(z.refine((run) => run.engine === "cloud" || run.cloudWords === 0, "Only cloud fill sends words off the device."));
 export type AiRun = z.infer<typeof RunSchema>;
-/**
- * How long About it can be when written now (DL-111). A card saved before that may hold up to
- * 800 characters, which the schemas still accept so it stays readable and saveable.
- */
-export const ABOUT_LIMIT = 400;
+export { ABOUT_LIMIT } from "./said.ts";
 /** The four public fields as the describe step shows them. */
 export const FieldKeySchema = z.enum(["name", "where", "about", "links"]);
 export type FieldKey = z.infer<typeof FieldKeySchema>;
@@ -163,7 +135,7 @@ export const DeviceDraftSchema = z.strictObject({
   assistantPromptDismissed: z.boolean(),
   lastBuild: z.nullable(
     z.strictObject({
-      engine: z.enum(["keywords", "browser", "manual"]),
+      engine: z.enum(["keywords", "browser", "cloud", "manual"]),
       unreadFiles: z.int().check(z.gte(0)),
       sourceCharacters: z.int().check(z.gte(0)),
       files: z._default(z.array(FileReadSchema), []),
@@ -200,42 +172,8 @@ export const QUESTIONS = [
 export function nextQuestion(draft: DeviceDraft): string {
   return QUESTIONS[Math.min(draft.turns.length, QUESTIONS.length - 1)]!;
 }
-export function newDraft(): DeviceDraft {
-  return {
-    version: 1,
-    id: crypto.randomUUID(),
-    revision: 0,
-    mark: crypto.randomUUID(),
-    inputVersion: 0,
-    updatedAt: new Date().toISOString(),
-    pendingLink: "",
-    answerEdits: {},
-    reviewEdits: {},
-    composer: "",
-    turns: [],
-    links: [],
-    attachments: [],
-    proposal: null,
-    proposalVersion: null,
-    publicEdits: {},
-    derivedEdits: {},
-    kept: [],
-    removed: [],
-    assistant: "keywords",
-    assistantPromptDismissed: false,
-    lastBuild: null,
-    confirmed: null,
-    form: null,
-    filled: [],
-    runs: [],
-    mode: "fields",
-    needs: emptyAskStep(),
-    offers: emptyAskStep(),
-    funding: emptyFundingDetails(),
-    partnerLeads: [],
-    account: { saved: null, pending: null },
-  };
-}
+import { newDraft } from "./blank.ts";
+export { newDraft };
 export function revise(draft: DeviceDraft, change: Partial<DeviceDraft>, input = false): DeviceDraft {
   const links = [...new Set(change.links ?? change.publicEdits?.links ?? draft.links)];
   const publicEdits = { ...(change.publicEdits ?? draft.publicEdits), links };

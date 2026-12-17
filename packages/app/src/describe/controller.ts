@@ -23,6 +23,7 @@ const UNSTORED =
  * repository, with no warning (DL-112). Tabs tell each other about writes, so a tab that is not in
  * the middle of an edit shows the newest version.
  */
+export type DraftStore = Pick<DraftController, keyof DraftController>;
 export class DraftController {
   private snapshot: DraftSnapshot = { draft: newDraft(), storage: "loading", error: null, ready: false, drafts: [] };
   private listeners = new Set<() => void>();
