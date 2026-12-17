@@ -1,6 +1,10 @@
+import { useState } from "react";
 import { useCatalog, type FundingSubject } from "../funding/use-catalog.ts";
 import { catalogEntries } from "../funding/catalog.ts";
 import { fundingFits, fundingFitsLine, workspaceFundingSearch } from "../funding/select.ts";
+import { SHORTLIST_FULL, SHORTLIST_NOT_KEPT, type ShortlistChange } from "../shortlist/ShortlistButton.tsx";
+import { ShortlistCount } from "../shortlist/ShortlistCount.tsx";
+import { firstAddOfVisit, useFundShortlist } from "../shortlist/use-shortlist.ts";
 import { CardGrid } from "./Card.tsx";
 import { CardGridSkeleton } from "./CardSkeleton.tsx";
 import { OpportunityCard } from "./OpportunityCard.tsx";
@@ -15,6 +19,9 @@ export function FirstFunding({ workspace }: { workspace?: { subject: FundingSubj
   const subject = workspace?.subject;
   const search = workspace ? workspaceFundingSearch(workspace.id) : undefined;
   const { bundle, results, loading, ranking, error, retry, personalized } = useCatalog(undefined, subject);
+  const shortlist = useFundShortlist();
+  const [shortlistFull, setShortlistFull] = useState(false);
+  const [told, setTold] = useState(false);
   const fits = bundle && results ? fundingFits(catalogEntries(bundle), results) : null;
   // A checked card is compared as soon as the catalog is here; until its ranking lands it is still
   // loading, never "not compared", even for the moment between the two.
@@ -22,6 +29,11 @@ export function FirstFunding({ workspace }: { workspace?: { subject: FundingSubj
   // Funding opens on the same ranking, so the link offers more of these fits where there are more
   // than the two shown; otherwise it is the whole catalog, and says so.
   const more = !!fits && fits.well + fits.possible > fits.first.length;
+  const shortlistProblem = shortlistFull ? SHORTLIST_FULL : !shortlist.kept && shortlist.items.length ? SHORTLIST_NOT_KEPT : "";
+  function shortlistChanged(change: ShortlistChange) {
+    setShortlistFull(change === "full");
+    if (change === "added" && firstAddOfVisit()) setTold(true);
+  }
   return (
     <>
       {waiting ? (
@@ -46,14 +58,25 @@ export function FirstFunding({ workspace }: { workspace?: { subject: FundingSubj
         </section>
       ) : fits && fits.first.length ? (
         <>
+          {shortlistProblem && <p className="rc-notice" data-tone="warning" role="alert">{shortlistProblem}</p>}
           <CardGrid>
             {fits.first.map(({ entry, result }) => (
               <li key={entry.id}>
-                <OpportunityCard entry={entry} search={search} result={result} level={3} />
+                <OpportunityCard entry={entry} search={search} result={result} level={3} onShortlist={shortlistChanged} />
               </li>
             ))}
           </CardGrid>
-          <p>{fundingFitsLine(fits)}</p>
+          <p>
+            {fundingFitsLine(fits)}
+            <span role="status">
+              {(told || shortlist.items.length > 0) && (
+                <>
+                  {" "}
+                  <ShortlistCount kind="funds" told={told} />
+                </>
+              )}
+            </span>
+          </p>
         </>
       ) : (
         <p>{fits ? fundingFitsLine(fits) : "This card is not compared with funding yet."}</p>

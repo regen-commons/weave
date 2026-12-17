@@ -11,8 +11,9 @@ import { Icon } from "./Icon.tsx";
 import { Tag } from "./Tag.tsx";
 
 /**
- * One funding opportunity in a list. The whole card opens it, so its one button is the shortlist
- * toggle in its corner, above the card's link (DL-152).
+ * One funding opportunity in a list or preview. The whole card opens it; on lists and match views
+ * that handle shortlist feedback (`onShortlist`), its one button is the shortlist toggle in its
+ * corner above the card's link (DL-152, DL-158). Preview strips such as Home omit it.
  */
 export function OpportunityCard({
   entry,
@@ -32,7 +33,7 @@ export function OpportunityCard({
   /** What is known about the partners this call asks for. Left out when nothing is. */
   teamLine?: string;
   level?: 2 | 3;
-  /** Hears each press of the card's shortlist toggle. */
+  /** Hears each press of the card's shortlist toggle; omit on preview strips to hide the toggle (DL-158). */
   onShortlist?(change: ShortlistChange): void;
 }) {
   const Title = level === 3 ? "h3" : "h2";
@@ -53,7 +54,7 @@ export function OpportunityCard({
       <Title className="rc-card-title">
         <Link href={opportunityHref(entry, search ?? routeSearch())}>{name}</Link>
       </Title>
-      <FundShortlistButton entry={entry} name={name} place="card" onChange={onShortlist} />
+      {onShortlist && <FundShortlistButton entry={entry} name={name} place="card" onChange={onShortlist} />}
       {/* The funder's line keeps its room on every card, so cards are one height (DL-108). It is
           empty where the name above is already the funder's, and a long name is cut with its whole
           self one hover away. */}

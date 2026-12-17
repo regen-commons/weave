@@ -147,3 +147,20 @@ export function createShortlistStore<T extends ShortlistEntry>(
 }
 
 export type ShortlistStore<T extends ShortlistEntry> = ReturnType<typeof createShortlistStore<T>>;
+
+/**
+ * Toggles a shortlist item, reports additions, and notifies an optional listener. Keeping the
+ * toggle ahead of `onChange?.(...)` guarantees that omitting `onChange` never short-circuits the
+ * store update.
+ */
+export function applyShortlistToggle<T>(
+  toggle: (item: T) => ShortlistChange,
+  item: T,
+  onChange?: (change: ShortlistChange) => void,
+  onAdded?: () => void,
+): ShortlistChange {
+  const change = toggle(item);
+  if (change === "added") onAdded?.();
+  onChange?.(change);
+  return change;
+}

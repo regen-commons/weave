@@ -34,11 +34,12 @@ const day = (iso: string) => fullDate(new Date(iso).toISOString().slice(0, 10));
  * link (22 November 2026). The card is kept in memory as it opens, so the project shows at once. A
  * project with no Weave address shows its name alone, since its record's raw data is no page to read
  * (DL-154), and has no shortlist bookmark, since the shortlist keeps Weave addresses only (DL-153).
+ * Preview strips such as Home omit `onShortlist`, keeping those cards single-target doorways (DL-158).
  */
 export function PublicProjectCard({ project, level, onShortlist }: {
   project: Project;
   level: 2 | 3;
-  /** Hears each press of the card's shortlist bookmark. */
+  /** Hears each press of the card's shortlist bookmark; omit on preview strips to hide the toggle (DL-158). */
   onShortlist?(change: ShortlistChange): void;
 }) {
   const Title = level === 3 ? "h3" : "h2";
@@ -49,7 +50,7 @@ export function PublicProjectCard({ project, level, onShortlist }: {
       <Title className="rc-card-title">
         {address ? <Link href={address} onClick={() => rememberProject(project)}>{project.name}</Link> : project.name}
       </Title>
-      <InitiativeShortlistButton project={project} place="card" onChange={onShortlist} />
+      {onShortlist && <InitiativeShortlistButton project={project} place="card" onChange={onShortlist} />}
       {/* Who shared it and where keep one line on every card, so cards are one height (DL-108). It is
           empty where the project names neither, and a line cut at its end is whole one hover away.
           The place is the publisher's own label, shown as it is. */}
