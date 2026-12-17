@@ -14,6 +14,7 @@ import { Feedback } from "../feedback/Feedback.tsx";
 import type { Information } from "./InformationDialog.tsx";
 import { Mycelium } from "./Mycelium.tsx";
 import { SessionEndedNotice, useSessionEndedNotice } from "../account/SessionEndedNotice.tsx";
+import { UpdateNotice } from "./UpdateNotice.tsx";
 
 const LazyInformationDialog = lazy(() =>
   import("./InformationDialog.tsx").then((module) => ({ default: module.InformationDialog })),
@@ -100,7 +101,17 @@ export function Page({
             network grows once. */}
         <div className="rc-page-body">
           <Mycelium extent="page" home={route?.name === "home"} quiet={form} />
-          <Main key={pathname} pathname={pathname} name={name} notice={<SessionEndedNotice text={ended} />}>
+          <Main
+            key={pathname}
+            pathname={pathname}
+            name={name}
+            notice={
+              <>
+                <UpdateNotice form={form} />
+                <SessionEndedNotice text={ended} />
+              </>
+            }
+          >
             {children}
           </Main>
         </div>

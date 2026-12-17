@@ -275,7 +275,7 @@
 /* A notice can open a page before its content, as one does when a session ended without Sign Out.
    Above a doorway or Home's hero, whose page has no room of its own under the app bar, it keeps
    the page's usual step from the bar, and the doorway keeps the rest of the window. */
-.rc-main:has(> .rc-doorway, > .rc-home-hero) > .rc-notice:first-child { margin-block-start: var(--space-5); }
+.rc-main:has(> .rc-doorway, .rc-home-hero) > .rc-notice:first-child { margin-block-start: var(--space-5); }
 .rc-main:has(> .rc-notice:first-child + .rc-doorway) { grid-template-rows: auto minmax(0, 1fr); }
 
 /* Home's hero fills the window under the app bar, and above the tab bar on a phone, with its words
