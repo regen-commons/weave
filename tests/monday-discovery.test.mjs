@@ -139,7 +139,7 @@ test('December 3 targeted discovery retains the ACT round and keeps verified pro
   const [prior,act]=programs('recHkD4BDnZUV7FSg');
   assert.equal(prior.id,'act-foundation-2026-grants');
   assert.equal(prior.application.route,'closed');
-  assert.equal(act.application.deadlineInstant,'2026-12-18T22:59:00Z');
+  assert.equal(act.application.deadlineInstant,'2026-12-20T22:59:00Z');
   assert.equal(act.award.max,null);
   assert.equal(act.award.currency,null);
   const [rele]=programs('local-rele-arts-foundation');

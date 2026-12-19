@@ -1,0 +1,719 @@
+{
+  "version": 1,
+  "id": "2026-12-16-priority-012",
+  "fundId": "recIpHljosjoulYl3",
+  "programId": "21st-practical-women-s-studies-fellowship2027",
+  "expectedFundSha256": "c501d1077a875a9e04501d80b7143e706f3423fbb7ceef0ff089a0fef788118f",
+  "reviewedOn": "2026-12-16",
+  "reason": "The foundation’s Korean notice lists October 26 to November 9, 2026 for fellowship applications. That period has ended.",
+  "afterProgram": {
+    "id": "21st-practical-women-s-studies-fellowship2027",
+    "name": "21st Practical Women’s Studies Fellowship 2027",
+    "instrument": "fellowship",
+    "focus": [
+      "women’s studies",
+      "graduate leadership"
+    ],
+    "beneficiaries": [],
+    "geography": {
+      "workCountries": [],
+      "applicantCountries": [],
+      "scope": "Korean graduate-study program; citizenship/base restrictions not established.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [
+        "individual scholarship applicants"
+      ],
+      "fiscalSponsorship": "unknown",
+      "requirements": [
+        "Separately apply to Korea Foundation for Women and the 2027 Sungkonghoe University Graduate School practical women’s-studies admission process."
+      ],
+      "exclusions": []
+    },
+    "award": {
+      "currency": null,
+      "min": null,
+      "max": null,
+      "durationMonths": null,
+      "basis": "not_stated",
+      "note": "No per-award amount or duration established."
+    },
+    "application": {
+      "route": "closed",
+      "url": "https://womenfund.or.kr/archives/32455",
+      "opensOn": "2026-10-26",
+      "closesOn": "2026-11-09",
+      "deadlineInstant": null,
+      "note": "The foundation’s Korean notice lists October 26 to November 9, 2026 for fellowship applications. That period has ended."
+    },
+    "costs": {
+      "supported": [],
+      "excluded": []
+    },
+    "evidence": [
+      {
+        "fields": [
+          "programs.0.focus",
+          "programs.0.geography",
+          "programs.0.applicants",
+          "programs.0.award",
+          "programs.0.application",
+          "programs.0.costs"
+        ],
+        "url": "https://womenfund.or.kr/archives/32455",
+        "note": "Reviewed 21 st Practical Women’s Studies Fellowship 2027: Foundation scholarship applications October 26–November 9, 2026; university admissions close November 6 separately. Separately apply to Korea Foundation for Women and the 2027 Sungkonghoe University Graduate School practical women’s-studies admission process.",
+        "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://womenfund.or.kr/archives/32455",
+        "checkedOn": "2026-12-16",
+        "fields": [
+          "application.route",
+          "application.note"
+        ],
+        "note": "The foundation’s Korean notice lists October 26 to November 9, 2026 for fellowship applications. That period has ended."
+      }
+    ],
+    "unknowns": [
+      "Scholarship amount, full personal eligibility and award duration are in attached recruitment materials not yet verified."
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://womenfund.or.kr/archives/32455",
+      "checkedOn": "2026-12-16",
+      "title": "Korea Foundation for Women (KFW) funding notice"
+    }
+  ],
+  "screening": {
+    "conditions": [],
+    "rules": []
+  },
+  "beforeProgram": {
+    "id": "21st-practical-women-s-studies-fellowship2027",
+    "name": "21st Practical Women’s Studies Fellowship 2027",
+    "instrument": "fellowship",
+    "focus": [
+      "women’s studies",
+      "graduate leadership"
+    ],
+    "beneficiaries": [],
+    "geography": {
+      "workCountries": [],
+      "applicantCountries": [],
+      "scope": "Korean graduate-study program; citizenship/base restrictions not established.",
+      "exclusions": []
+    },
+    "applicants": {
+      "types": [
+        "individual scholarship applicants"
+      ],
+      "fiscalSponsorship": "unknown",
+      "requirements": [
+        "Separately apply to Korea Foundation for Women and the 2027 Sungkonghoe University Graduate School practical women’s-studies admission process."
+      ],
+      "exclusions": []
+    },
+    "award": {
+      "currency": null,
+      "min": null,
+      "max": null,
+      "durationMonths": null,
+      "basis": "not_stated",
+      "note": "No per-award amount or duration established."
+    },
+    "application": {
+      "route": "future",
+      "url": "https://womenfund.or.kr/archives/32455",
+      "opensOn": "2026-10-26",
+      "closesOn": "2026-11-09",
+      "deadlineInstant": null,
+      "note": "Foundation scholarship applications October 26–November 9, 2026; university admissions close November 6 separately."
+    },
+    "costs": {
+      "supported": [],
+      "excluded": []
+    },
+    "evidence": [
+      {
+        "fields": [
+          "programs.0.focus",
+          "programs.0.geography",
+          "programs.0.applicants",
+          "programs.0.award",
+          "programs.0.application",
+          "programs.0.costs"
+        ],
+        "url": "https://womenfund.or.kr/archives/32455",
+        "note": "Reviewed 21 st Practical Women’s Studies Fellowship 2027: Foundation scholarship applications October 26–November 9, 2026; university admissions close November 6 separately. Separately apply to Korea Foundation for Women and the 2027 Sungkonghoe University Graduate School practical women’s-studies admission process.",
+        "checkedOn": "2026-10-15"
+      }
+    ],
+    "unknowns": [
+      "Scholarship amount, full personal eligibility and award duration are in attached recruitment materials not yet verified."
+    ]
+  },
+  "priorFundRecord": {
+    "id": "recIpHljosjoulYl3",
+    "name": "Korea Foundation for Women (KFW)",
+    "displayName": "Korea Foundation for Women (KFW)",
+    "program": "21st Practical Women’s Studies Fellowship 2027",
+    "description": "Supports women’s potential and freedom from discrimination through gender-equality initiatives, leadership, economic independence and other women-centered programs.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Gender & racial equity",
+      "Children & youth",
+      "Health & wellbeing"
+    ],
+    "regions": [
+      "Asia"
+    ],
+    "approaches": [
+      "Collaboration",
+      "Movements",
+      "Participatory",
+      "Equity"
+    ],
+    "grantBands": [
+      "Large"
+    ],
+    "website": "https://womenfund.or.kr",
+    "evidenceUrl": "https://womenfund.or.kr/",
+    "additionalSources": [
+      "https://womenfund.or.kr/archives/32455"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "future",
+    "accessDetail": "Foundation scholarship applications October 26–November 9, 2026; university admissions close November 6 separately.",
+    "amount": "No per-award amount or duration established.",
+    "timing": "Foundation scholarship applications October 26–November 9, 2026; university admissions close November 6 separately.",
+    "deadlineDate": "2026-11-09",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [],
+    "fieldsFilled": 10,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "recIpHljosjoulYl3",
+      "researchedOn": "2026-10-15",
+      "name": "Korea Foundation for Women (KFW)",
+      "summary": "Supports women’s potential and freedom from discrimination through gender-equality initiatives, leadership, economic independence and other women-centered programs.",
+      "themes": [],
+      "regions": [
+        "Asia"
+      ],
+      "focus": [
+        "gender equality",
+        "women’s leadership",
+        "economic independence"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "21st-practical-women-s-studies-fellowship2027",
+          "name": "21st Practical Women’s Studies Fellowship 2027",
+          "instrument": "fellowship",
+          "focus": [
+            "women’s studies",
+            "graduate leadership"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Korean graduate-study program; citizenship/base restrictions not established.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "individual scholarship applicants"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Separately apply to Korea Foundation for Women and the 2027 Sungkonghoe University Graduate School practical women’s-studies admission process."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "not_stated",
+            "note": "No per-award amount or duration established."
+          },
+          "application": {
+            "route": "future",
+            "url": "https://womenfund.or.kr/archives/32455",
+            "opensOn": "2026-10-26",
+            "closesOn": "2026-11-09",
+            "deadlineInstant": null,
+            "note": "Foundation scholarship applications October 26–November 9, 2026; university admissions close November 6 separately."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.focus",
+                "programs.0.geography",
+                "programs.0.applicants",
+                "programs.0.award",
+                "programs.0.application",
+                "programs.0.costs"
+              ],
+              "url": "https://womenfund.or.kr/archives/32455",
+              "note": "Reviewed 21 st Practical Women’s Studies Fellowship 2027: Foundation scholarship applications October 26–November 9, 2026; university admissions close November 6 separately. Separately apply to Korea Foundation for Women and the 2027 Sungkonghoe University Graduate School practical women’s-studies admission process.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "Scholarship amount, full personal eligibility and award duration are in attached recruitment materials not yet verified."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://womenfund.or.kr/",
+          "title": "한국여성재단",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://womenfund.or.kr/archives/32455",
+          "title": "21 st Practical Women’s Studies Fellowship 2027 — official program guidance",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus"
+          ],
+          "url": "https://womenfund.or.kr/",
+          "note": "Supports women’s potential and freedom from discrimination through gender-equality initiatives, leadership, economic independence and other women-centered programs.",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "Official Korean and English content reviewed. Fellowship and project calls have distinct terms; an event-registration date is not a funding deadline. Policy follow-up: Korean-language search reached the October 13, 2026 scholarship announcement beyond an empty Apply listing. Added the future October 26 opening, November 9 foundation deadline and distinct university admissions requirement; no project-grant amount inferred from a scholarship."
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "21st-practical-women-s-studies-fellowship2027",
+    "followUp": {
+      "checkedOn": "2026-10-15",
+      "sourceRecordId": "recIpHljosjoulYl3",
+      "previousStatus": "source_reviewed",
+      "outcome": "program_terms_added",
+      "sources": [
+        {
+          "url": "https://womenfund.or.kr/archives/32455",
+          "title": "21 st Practical Women’s Studies Fellowship 2027 — official program guidance",
+          "outcome": "policy"
+        }
+      ],
+      "notes": "Korean-language search reached the October 13, 2026 scholarship announcement beyond an empty Apply listing. Added the future October 26 opening, November 9 foundation deadline and distinct university admissions requirement; no project-grant amount inferred from a scholarship.",
+      "remainingGaps": [
+        "eligibility",
+        "award"
+      ]
+    }
+  },
+  "retainedSources": [
+    {
+      "url": "https://womenfund.or.kr/",
+      "title": "한국여성재단",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://womenfund.or.kr/archives/32455",
+      "title": "21 st Practical Women’s Studies Fellowship 2027 — official program guidance",
+      "checkedOn": "2026-10-15"
+    },
+    {
+      "url": "https://womenfund.or.kr/archives/32455",
+      "checkedOn": "2026-12-16",
+      "title": "Korea Foundation for Women (KFW) funding notice"
+    }
+  ],
+  "changedFields": [
+    "application",
+    "evidence"
+  ],
+  "changedPaths": [
+    "application.note",
+    "application.route"
+  ],
+  "edits": [
+    {
+      "path": "research/expanded-1.json",
+      "keys": [
+        100,
+        "programs",
+        0
+      ],
+      "before": {
+        "id": "21st-practical-women-s-studies-fellowship2027",
+        "name": "21st Practical Women’s Studies Fellowship 2027",
+        "instrument": "fellowship",
+        "focus": [
+          "women’s studies",
+          "graduate leadership"
+        ],
+        "beneficiaries": [],
+        "geography": {
+          "workCountries": [],
+          "applicantCountries": [],
+          "scope": "Korean graduate-study program; citizenship/base restrictions not established.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [
+            "individual scholarship applicants"
+          ],
+          "fiscalSponsorship": "unknown",
+          "requirements": [
+            "Separately apply to Korea Foundation for Women and the 2027 Sungkonghoe University Graduate School practical women’s-studies admission process."
+          ],
+          "exclusions": []
+        },
+        "award": {
+          "currency": null,
+          "min": null,
+          "max": null,
+          "durationMonths": null,
+          "basis": "not_stated",
+          "note": "No per-award amount or duration established."
+        },
+        "application": {
+          "route": "future",
+          "url": "https://womenfund.or.kr/archives/32455",
+          "opensOn": "2026-10-26",
+          "closesOn": "2026-11-09",
+          "deadlineInstant": null,
+          "note": "Foundation scholarship applications October 26–November 9, 2026; university admissions close November 6 separately."
+        },
+        "costs": {
+          "supported": [],
+          "excluded": []
+        },
+        "evidence": [
+          {
+            "fields": [
+              "programs.0.focus",
+              "programs.0.geography",
+              "programs.0.applicants",
+              "programs.0.award",
+              "programs.0.application",
+              "programs.0.costs"
+            ],
+            "url": "https://womenfund.or.kr/archives/32455",
+            "note": "Reviewed 21 st Practical Women’s Studies Fellowship 2027: Foundation scholarship applications October 26–November 9, 2026; university admissions close November 6 separately. Separately apply to Korea Foundation for Women and the 2027 Sungkonghoe University Graduate School practical women’s-studies admission process.",
+            "checkedOn": "2026-10-15"
+          }
+        ],
+        "unknowns": [
+          "Scholarship amount, full personal eligibility and award duration are in attached recruitment materials not yet verified."
+        ]
+      },
+      "after": {
+        "id": "21st-practical-women-s-studies-fellowship2027",
+        "name": "21st Practical Women’s Studies Fellowship 2027",
+        "instrument": "fellowship",
+        "focus": [
+          "women’s studies",
+          "graduate leadership"
+        ],
+        "beneficiaries": [],
+        "geography": {
+          "workCountries": [],
+          "applicantCountries": [],
+          "scope": "Korean graduate-study program; citizenship/base restrictions not established.",
+          "exclusions": []
+        },
+        "applicants": {
+          "types": [
+            "individual scholarship applicants"
+          ],
+          "fiscalSponsorship": "unknown",
+          "requirements": [
+            "Separately apply to Korea Foundation for Women and the 2027 Sungkonghoe University Graduate School practical women’s-studies admission process."
+          ],
+          "exclusions": []
+        },
+        "award": {
+          "currency": null,
+          "min": null,
+          "max": null,
+          "durationMonths": null,
+          "basis": "not_stated",
+          "note": "No per-award amount or duration established."
+        },
+        "application": {
+          "route": "closed",
+          "url": "https://womenfund.or.kr/archives/32455",
+          "opensOn": "2026-10-26",
+          "closesOn": "2026-11-09",
+          "deadlineInstant": null,
+          "note": "The foundation’s Korean notice lists October 26 to November 9, 2026 for fellowship applications. That period has ended."
+        },
+        "costs": {
+          "supported": [],
+          "excluded": []
+        },
+        "evidence": [
+          {
+            "fields": [
+              "programs.0.focus",
+              "programs.0.geography",
+              "programs.0.applicants",
+              "programs.0.award",
+              "programs.0.application",
+              "programs.0.costs"
+            ],
+            "url": "https://womenfund.or.kr/archives/32455",
+            "note": "Reviewed 21 st Practical Women’s Studies Fellowship 2027: Foundation scholarship applications October 26–November 9, 2026; university admissions close November 6 separately. Separately apply to Korea Foundation for Women and the 2027 Sungkonghoe University Graduate School practical women’s-studies admission process.",
+            "checkedOn": "2026-10-15"
+          },
+          {
+            "url": "https://womenfund.or.kr/archives/32455",
+            "checkedOn": "2026-12-16",
+            "fields": [
+              "application.route",
+              "application.note"
+            ],
+            "note": "The foundation’s Korean notice lists October 26 to November 9, 2026 for fellowship applications. That period has ended."
+          }
+        ],
+        "unknowns": [
+          "Scholarship amount, full personal eligibility and award duration are in attached recruitment materials not yet verified."
+        ]
+      }
+    },
+    {
+      "path": "research/expanded-1.json",
+      "keys": [
+        100,
+        "sources"
+      ],
+      "before": [
+        {
+          "url": "https://womenfund.or.kr/",
+          "title": "한국여성재단",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://womenfund.or.kr/archives/32455",
+          "title": "21 st Practical Women’s Studies Fellowship 2027 — official program guidance",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "after": [
+        {
+          "url": "https://womenfund.or.kr/",
+          "title": "한국여성재단",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://womenfund.or.kr/archives/32455",
+          "title": "21 st Practical Women’s Studies Fellowship 2027 — official program guidance",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://womenfund.or.kr/archives/32455",
+          "checkedOn": "2026-12-16",
+          "title": "Korea Foundation for Women (KFW) funding notice"
+        }
+      ]
+    }
+  ],
+  "beforeFileSha256": {
+    "research/expanded-1.json": "68972000b7907971af8a5b4111af6e08a7cef96b17f1838f6897acda5a3085d0"
+  },
+  "resultFundRecord": {
+    "id": "recIpHljosjoulYl3",
+    "name": "Korea Foundation for Women (KFW)",
+    "displayName": "Korea Foundation for Women (KFW)",
+    "program": "21st Practical Women’s Studies Fellowship 2027",
+    "description": "Supports women’s potential and freedom from discrimination through gender-equality initiatives, leadership, economic independence and other women-centered programs.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Gender & racial equity",
+      "Children & youth",
+      "Health & wellbeing"
+    ],
+    "regions": [
+      "Asia"
+    ],
+    "approaches": [
+      "Collaboration",
+      "Movements",
+      "Participatory",
+      "Equity"
+    ],
+    "grantBands": [
+      "Large"
+    ],
+    "website": "https://womenfund.or.kr",
+    "evidenceUrl": "https://womenfund.or.kr/",
+    "additionalSources": [
+      "https://womenfund.or.kr/archives/32455",
+      "https://womenfund.or.kr/archives/32455"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "closed",
+    "accessDetail": "The foundation’s Korean notice lists October 26 to November 9, 2026 for fellowship applications. That period has ended.",
+    "amount": "No per-award amount or duration established.",
+    "timing": "The foundation’s Korean notice lists October 26 to November 9, 2026 for fellowship applications. That period has ended.",
+    "deadlineDate": "2026-11-09",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [],
+    "fieldsFilled": 10,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "recIpHljosjoulYl3",
+      "researchedOn": "2026-10-15",
+      "name": "Korea Foundation for Women (KFW)",
+      "summary": "Supports women’s potential and freedom from discrimination through gender-equality initiatives, leadership, economic independence and other women-centered programs.",
+      "themes": [],
+      "regions": [
+        "Asia"
+      ],
+      "focus": [
+        "gender equality",
+        "women’s leadership",
+        "economic independence"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "21st-practical-women-s-studies-fellowship2027",
+          "name": "21st Practical Women’s Studies Fellowship 2027",
+          "instrument": "fellowship",
+          "focus": [
+            "women’s studies",
+            "graduate leadership"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Korean graduate-study program; citizenship/base restrictions not established.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "individual scholarship applicants"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Separately apply to Korea Foundation for Women and the 2027 Sungkonghoe University Graduate School practical women’s-studies admission process."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "not_stated",
+            "note": "No per-award amount or duration established."
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://womenfund.or.kr/archives/32455",
+            "opensOn": "2026-10-26",
+            "closesOn": "2026-11-09",
+            "deadlineInstant": null,
+            "note": "The foundation’s Korean notice lists October 26 to November 9, 2026 for fellowship applications. That period has ended."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.focus",
+                "programs.0.geography",
+                "programs.0.applicants",
+                "programs.0.award",
+                "programs.0.application",
+                "programs.0.costs"
+              ],
+              "url": "https://womenfund.or.kr/archives/32455",
+              "note": "Reviewed 21 st Practical Women’s Studies Fellowship 2027: Foundation scholarship applications October 26–November 9, 2026; university admissions close November 6 separately. Separately apply to Korea Foundation for Women and the 2027 Sungkonghoe University Graduate School practical women’s-studies admission process.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "url": "https://womenfund.or.kr/archives/32455",
+              "checkedOn": "2026-12-16",
+              "fields": [
+                "application.route",
+                "application.note"
+              ],
+              "note": "The foundation’s Korean notice lists October 26 to November 9, 2026 for fellowship applications. That period has ended."
+            }
+          ],
+          "unknowns": [
+            "Scholarship amount, full personal eligibility and award duration are in attached recruitment materials not yet verified."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://womenfund.or.kr/",
+          "title": "한국여성재단",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://womenfund.or.kr/archives/32455",
+          "title": "21 st Practical Women’s Studies Fellowship 2027 — official program guidance",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://womenfund.or.kr/archives/32455",
+          "checkedOn": "2026-12-16",
+          "title": "Korea Foundation for Women (KFW) funding notice"
+        }
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus"
+          ],
+          "url": "https://womenfund.or.kr/",
+          "note": "Supports women’s potential and freedom from discrimination through gender-equality initiatives, leadership, economic independence and other women-centered programs.",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "Official Korean and English content reviewed. Fellowship and project calls have distinct terms; an event-registration date is not a funding deadline. Policy follow-up: Korean-language search reached the October 13, 2026 scholarship announcement beyond an empty Apply listing. Added the future October 26 opening, November 9 foundation deadline and distinct university admissions requirement; no project-grant amount inferred from a scholarship."
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "21st-practical-women-s-studies-fellowship2027",
+    "followUp": {
+      "checkedOn": "2026-10-15",
+      "sourceRecordId": "recIpHljosjoulYl3",
+      "previousStatus": "source_reviewed",
+      "outcome": "program_terms_added",
+      "sources": [
+        {
+          "url": "https://womenfund.or.kr/archives/32455",
+          "title": "21 st Practical Women’s Studies Fellowship 2027 — official program guidance",
+          "outcome": "policy"
+        }
+      ],
+      "notes": "Korean-language search reached the October 13, 2026 scholarship announcement beyond an empty Apply listing. Added the future October 26 opening, November 9 foundation deadline and distinct university admissions requirement; no project-grant amount inferred from a scholarship.",
+      "remainingGaps": [
+        "eligibility",
+        "award"
+      ]
+    }
+  }
+}

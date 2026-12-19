@@ -18,6 +18,11 @@ const CONFIG = {
 };
 const STATE = mkdtempSync(join(tmpdir(), "hooks-test-"));
 test.after(() => rmSync(STATE, { recursive: true, force: true }));
+// Answers for GitHub when the command policy looks up a pull request's base branch:
+// 12 targets main, 34 targets develop, and any other number cannot be read.
+const GH = join(STATE, "gh");
+writeFileSync(GH, '#!/bin/sh\ncase " $* " in\n  *"pulls/34 "*|*" view 34 "*) echo develop ;;\n  *"pulls/12 "*|*" view 12 "*) echo main ;;\n  *) exit 1 ;;\nesac\n', { mode: 0o755 });
+process.env.HOOK_GH = GH;
 
 function run(command, event, cwd = ROOT) {
   const result = spawnSync("/bin/bash", ["-c", command], {
@@ -79,6 +84,7 @@ const allowed = [
   "cat <<'DOC'\nbun test\nDOC\nbun run test",
   "git commit -m \"$(cat <<'EOF'\nDon't stage everything\nEOF\n)\"",
   "gh pr create --draft --base main",
+  "gh pr merge 34 --merge",
   "vercel ls",
   "supabase start",
 ];
@@ -153,6 +159,9 @@ const policyCases = {
     "cat <<EOF > notes.md\nhello $(date)\nEOF",
     "if [ -f .env ]; then echo present; fi",
     "gh api repos/regen-commons/funding-commons/pulls/12",
+    "gh pr merge 34 --merge --delete-branch",
+    "gh pr merge --repo regen-commons/weave 34 --auto --merge",
+    "gh api -X PUT repos/regen-commons/weave/pulls/34/merge",
   ],
   block: [
     "git commit -m \"$(cat <<'EOF'\nDon't stage everything\nEOF\n)\" && bun test",
@@ -205,6 +214,10 @@ const policyCases = {
     "git worktree remove --force .claude/worktrees/other",
     "git branch --delete --force claude/other",
     "gh api -X PUT repos/regen-commons/funding-commons/pulls/12/merge",
+    "gh pr merge 12 --merge",
+    "gh pr merge 34 --merge --admin",
+    "gh pr merge 99 --merge",
+    "gh pr merge",
     "git commit --amend -m \"$(cat <<'EOF'\nfeat: the user's view\nEOF\n)\" && git push --force-with-lease",
   ],
 };

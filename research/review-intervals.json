@@ -22,5 +22,6 @@
   },
   "identityDays": 180,
   "failedRetrievalsBeforeFlag": 3,
-  "oldestDuePerRun": 125
+  "oldestDuePerRun": 125,
+  "followupsPerRun": 50
 }
