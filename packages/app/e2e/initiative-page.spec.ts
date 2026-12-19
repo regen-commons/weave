@@ -1,8 +1,9 @@
 // Proves a public initiative's page holds together for someone with an initiative of their own (DL-160, DL-161):
-// the Compare with menu sits in the side panel, a long name in it never pushes the actions out of reach, and a
-// photo the project uses twice shows once. Synthetic records only.
+// the menu that compares it sits in the side panel, a long name in it never pushes the actions out of reach, and a
+// photo the project uses twice shows once. Then that its needs and offers are cards of one size, that a card opens
+// its details, and that its sheet opens the page and Back returns to the sheet (DL-162). Synthetic records only.
 import { expect, test } from "@playwright/test";
-import { box, continueButton, field, RIVER_KEEPERS } from "./flow.ts";
+import { box, comparedWith, compareWith, continueButton, field, RIVER_KEEPERS } from "./flow.ts";
 
 test.use({ serviceWorkers: "block" });
 
@@ -49,9 +50,12 @@ test("the side panel keeps every action in reach beside a long initiative name, 
 
   await page.goto(address);
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(shared.name);
-  const menu = page.getByRole("combobox", { name: "Compare with" });
+  const menu = page.getByRole("button", { name: "Change Initiative" });
   await expect(menu).toBeVisible();
-  await expect(menu.locator("option", { hasText: LONG_NAME })).toHaveCount(1);
+  await expect(comparedWith(page.getByRole("main"))).toContainText(LONG_NAME);
+  await menu.click();
+  await expect(page.getByRole("radio", { name: LONG_NAME })).toBeChecked();
+  await page.keyboard.press("Escape");
   await expect(page.getByRole("heading", { name: "School seed packs" })).toBeVisible();
 
   const panel = page.locator(".rc-step-aside");
@@ -72,4 +76,71 @@ test("the side panel keeps every action in reach beside a long initiative name, 
     expect(await picture.evaluate((image) => Math.round(image.getBoundingClientRect().height - image.parentElement!.getBoundingClientRect().height)),
       "a picture is cropped to its frame").toBe(0);
   }
+
+  // A pick made in the sheet holds on the page it opens, and on the way back.
+  await page.goto("/initiatives");
+  await page.getByRole("link", { name: shared.name }).click();
+  const sheet = page.getByRole("dialog", { name: shared.name });
+  await expect(comparedWith(sheet)).toContainText(LONG_NAME);
+  await compareWith(sheet, "No initiative");
+  await sheet.getByRole("link", { name: "View Full Details" }).click();
+  await expect(panel.getByRole("button", { name: "Choose Initiative" })).toBeVisible();
+  await page.goBack();
+  await expect(sheet.getByRole("button", { name: "Choose Initiative" })).toBeVisible();
+});
+
+test("needs and offers are cards of one size that open their details, and the sheet opens the page", async ({ page }) => {
+  const LONG = "Native mangrove and reed seedlings for two hectares of riverbank, grown from local seed and ready to plant out before the March rains begin";
+  const listing = (key: string, title: string, description: string | null, capitalForms: string[]) => ({
+    uri: `at://${did}/com.regencommons.weave.supportListing/3m6bq4listin${key}`, cid: `b${"a".repeat(58)}`, title, description,
+    capitalForms, createdAt: at, updatedAt: null, expiresAt: null,
+  });
+  await page.route("**/api/public-projects**", (route) => route.fulfill({ json: {
+    index: { status: "bounded", checkedAt: at, total: 1 }, next: null,
+    projects: [{ ...shared, passages: ["Neighbours lend and swap local seed."] }],
+  } }));
+  await page.route("**/api/public-initiative**", (route) => route.fulfill({ json: {
+    project: {
+      ...shared, description: ["Neighbours lend and swap local seed."], focus: [], organizationTypes: [],
+      publisherLinks: [{ label: "seed-neighbours.example.org", url: "https://seed-neighbours.example.org/" }],
+    },
+    needs: [
+      listing("a", "A water pump", null, ["material"]),
+      listing("b", LONG, `${LONG}, with someone to show us how.`, ["living", "material", "intellectual", "experiential", "social", "financial", "cultural", "spiritual"]),
+    ],
+    offers: [listing("c", "Seed packs for schools", null, ["living"])], checkedAt: at,
+  } }));
+
+  await page.goto("/initiatives");
+  await page.getByRole("link", { name: shared.name }).click();
+  const sheet = page.getByRole("dialog", { name: shared.name });
+  await expect(sheet.getByRole("heading", { name: /^What They Need/u })).toBeVisible();
+  const cards = sheet.locator(".rc-ask-card");
+  await expect(cards).toHaveCount(3);
+  const sizes = await cards.evaluateAll((all) => all.map((card) => ({ height: Math.round(card.getBoundingClientRect().height), spills: card.scrollWidth > card.clientWidth })));
+  expect(new Set(sizes.map(({ height }) => height)).size, "every card is one height").toBe(1);
+  expect(sizes.some(({ spills }) => spills), "nothing runs out of a card").toBe(false);
+
+  const card = sheet.getByRole("button", { name: /^Native mangrove/u });
+  await card.focus();
+  await page.keyboard.press("Enter");
+  const details = page.getByRole("dialog", { name: "What They Need" });
+  await expect(details.getByText(`${LONG}, with someone to show us how.`)).toBeVisible();
+  await expect(details.locator(".rc-kind-list > li"), "every kind is explained, those the card counted too").toHaveCount(8);
+  await page.keyboard.press("Escape");
+  await expect(details).toHaveCount(0);
+  await expect(card).toBeFocused();
+
+  await sheet.getByRole("link", { name: "View Full Details" }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText(shared.name);
+  await expect(page.getByRole("heading", { level: 1 })).toBeFocused();
+  await expect(page.getByRole("dialog")).toHaveCount(0);
+  await expect(page).toHaveURL(new RegExp(`${address}$`, "u"));
+  await expect(page.locator(".rc-step-aside").getByRole("heading", { name: "How You Align" })).toBeVisible();
+  await page.goBack();
+  await expect(sheet).toBeVisible();
+  await page.goForward();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText(shared.name);
+  await page.reload();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText(shared.name);
 });

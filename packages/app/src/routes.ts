@@ -238,13 +238,15 @@ const routeAt = (route: string): Route | undefined => matchRoute(splitRoute(rout
 export interface Visit {
   readonly from: string;
   readonly hops: number;
+  /** The record was opened in full from its sheet, so it is a page, though it was reached from inside the app (DL-162). */
+  readonly full?: true;
 }
 /** Reads a history entry's state, which another script or an older build may have written. */
 export function readVisit(state: unknown): Visit | null {
   if (typeof state !== "object" || state === null) return null;
-  const { from, hops } = state as { from?: unknown; hops?: unknown };
+  const { from, hops, full } = state as { from?: unknown; hops?: unknown; full?: unknown };
   return typeof from === "string" && from.startsWith("/") && !from.startsWith("//") && Number.isInteger(hops) && (hops as number) > 0
-    ? { from, hops: hops as number }
+    ? { from, hops: hops as number, ...(full === true ? { full } : {}) }
     : null;
 }
 /** The visit a move from `here` to `to` writes. Replacing an entry leaves the page before it unchanged. */
@@ -263,7 +265,14 @@ export function nextVisit(here: string, visit: Visit | null, to: string, replace
  */
 export function sheetBackground(_route: Route, visit: Visit | null): { route: string; hops: number } | null {
   const from = visit ? routeAt(visit.from) : undefined;
-  return visit && from && !from.sheet ? { route: visit.from, hops: visit.hops } : null;
+  return visit && from && !from.sheet && !visit.full ? { route: visit.from, hops: visit.hops } : null;
+}
+/**
+ * The visit that shows the record on screen in full, as a page of its own at the same address (DL-162). Its back
+ * link still goes to the page its sheet was open over, one entry further back, and Back returns to the sheet.
+ */
+export function fullVisit(here: string, visit: Visit | null): Visit {
+  return visit ? { from: visit.from, hops: visit.hops + 1, full: true } : { from: here, hops: 1, full: true };
 }
 export interface BackTarget {
   readonly label: string;

@@ -792,6 +792,64 @@
     .rc-ask-list[data-layout="pair"] { scrollbar-width: none; }
   }
 }
+/* A public initiative's needs and offers (DL-162): one card size for all of them, with five lines of room for
+   the words, as many as a title holds. Longer words end in an ellipsis and are whole in the card's details, which
+   the whole card opens. Two to a row in a sheet and beside a side panel, three in a wide column, and below 30 rem
+   one row that swipes. */
+.rc-card-list:has(> .rc-ask-list[data-layout="record"]) { container-type: inline-size; }
+.rc-ask-list[data-layout="record"] { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; }
+.rc-ask-list[data-layout="record"] > li { display: grid; min-inline-size: 0; }
+.rc-ask-list[data-layout="record"] .rc-ask-card { grid-template-columns: minmax(0, 1fr); grid-template-rows: 1fr; align-items: start; }
+.rc-ask-list[data-layout="record"] .rc-card-title { font: var(--type-title-sm); }
+.rc-ask-list[data-layout="record"] .rc-ask-words { min-block-size: 5lh; -webkit-line-clamp: 5; line-clamp: 5; }
+.rc-ask-list[data-layout="record"] .rc-tag-list { flex-wrap: nowrap; padding-inline-end: var(--space-5); }
+.rc-ask-list[data-layout="record"] .rc-tag { white-space: nowrap; }
+/* A kind drawn by its tile alone, with its name read out, ends at the tile. */
+.rc-tag:has(> .rc-tile + .rc-visually-hidden) { padding-inline-end: 0; gap: 0; }
+.rc-ask-words { display: -webkit-box; overflow: hidden; -webkit-box-orient: vertical; overflow-wrap: anywhere; }
+/* In a sheet each list opens a little further from what is above it than its own cards sit apart. */
+.rc-dialog-scroll > .rc-card-list:has(> .rc-ask-list[data-layout="record"]) { margin-block-start: var(--space-3); }
+/* The line a matching card carries. Beside it, the others keep the same room, so every card is one height. */
+.rc-ask-fits { display: flex; align-items: center; gap: var(--space-1); min-block-size: var(--icon-size); font: var(--type-label-md); color: var(--text-initiatives); }
+/* A card that opens its details over the record says so where there is no pointer to hover. */
+:is(.rc-ask-list[data-layout="record"] .rc-ask-card, .rc-align-yours)::after {
+  content: "";
+  position: absolute;
+  inset-block-end: calc(var(--space-4) + var(--space-2));
+  inset-inline-end: var(--space-4);
+  inline-size: var(--space-2);
+  block-size: var(--space-2);
+  border-inline-end: var(--border-thick) solid var(--action);
+  border-block-end: var(--border-thick) solid var(--action);
+  transform: rotate(-45deg);
+}
+@container (min-width: 56.25rem) {
+  .rc-ask-list[data-layout="record"] { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@container (width < 30rem) {
+  .rc-ask-list[data-layout="record"] {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: min(100% - var(--space-8), var(--card-min-width));
+    gap: var(--space-3);
+    /* Room around the row, so a focused card's ring is whole at its edges too. */
+    margin: calc(var(--space-2) * -1);
+    padding: var(--space-2);
+    scroll-padding-inline: var(--space-2);
+    overflow-x: auto;
+    overscroll-behavior-x: none;
+    scroll-snap-type: inline mandatory;
+  }
+  .rc-ask-list[data-layout="record"] > li { scroll-snap-align: start; }
+  .rc-ask-list[data-layout="record"]:has(> li:only-child) { grid-auto-columns: 100%; }
+  @media (prefers-reduced-motion: no-preference) {
+    .rc-ask-list[data-layout="record"][data-bounce] > li > * { animation: rc-bounce-start calc(var(--duration-slow) * 1.5) var(--ease-out); }
+    .rc-ask-list[data-layout="record"][data-bounce="end"] > li > * { animation-name: rc-bounce-end; }
+  }
+  @media (pointer: coarse) {
+    .rc-ask-list[data-layout="record"] { scrollbar-width: none; }
+  }
+}
 .rc-ask-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: var(--space-2); }
 .rc-ask-count { font: var(--type-label-md); color: var(--text-secondary); white-space: nowrap; }
 .rc-share-card { display: grid; gap: var(--space-4); overflow-wrap: anywhere; }
@@ -885,29 +943,94 @@
 .rc-record-facts .rc-icon { color: var(--text-funding); }
 .rc-record-facts [data-tone="warning"] { flex-basis: 100%; color: var(--text-accent); font-weight: 600; }
 
-/* A long initiative name in the menu is shortened to the room there is, and never widens the record. */
-.rc-comparison { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-2); border-block-start: var(--border-thin) solid var(--line); padding-block-start: var(--space-4); }
-.rc-comparison-picker { display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); flex-wrap: wrap; }
-.rc-comparison-picker label { font: var(--type-title-sm); display: block; }
-.rc-comparison-picker .rc-input {
-  contain: none;
-  inline-size: auto;
-  max-inline-size: 100%;
-  min-inline-size: 0;
-  text-overflow: ellipsis;
-  min-block-size: var(--control-sm-height);
-  background-color: var(--surface-overlay);
-  color: var(--action);
-  font-weight: 600;
-  padding-block: var(--space-2);
-  border-width: var(--border-thin);
+/* How a record compares with one of the person's initiatives. The menu that picks it sits at the end of the
+   heading's row, and drops below it where the two do not fit. */
+.rc-comparison { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-3); border-block-start: var(--border-thin) solid var(--line); padding-block-start: var(--space-4); }
+.rc-comparison-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-2); }
+.rc-comparison-line { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-1) var(--space-3); }
+
+/* What two initiatives could exchange (DL-162): their side and the person's are two halves of one card, joined where
+   they meet. Side by side in a wide sheet, one above the other down a side panel, and a row that swipes on a phone. */
+.rc-comparison > .rc-stack:has(> .rc-align-list) { container-type: inline-size; }
+.rc-align-list { display: grid; grid-template-columns: minmax(0, 1fr); grid-auto-rows: 1fr; gap: var(--space-3); margin: 0; padding: 0; list-style: none; }
+.rc-align-list > li { display: grid; min-inline-size: 0; }
+.rc-align-card { grid-template-columns: minmax(0, 1fr); grid-template-rows: 1fr auto; gap: 0; padding: 0; border: var(--border-thick) solid var(--action); }
+.rc-align-card > * { padding: var(--space-4); }
+.rc-align-card .rc-card-title { font: var(--type-title-sm); padding-block-end: var(--space-5); }
+.rc-align-card .rc-ask-words { -webkit-line-clamp: 4; line-clamp: 4; }
+.rc-align-lead { display: block; margin-block-end: var(--space-1); font: var(--type-body-sm); color: var(--text-secondary); }
+.rc-align-yours { position: relative; padding-block-start: var(--space-5); padding-inline-end: var(--space-7); border-radius: 0 0 var(--radius-sm) var(--radius-sm); background: var(--selected); color: var(--on-selected); font: var(--type-title-sm); }
+.rc-align-yours .rc-ask-words { -webkit-line-clamp: 3; line-clamp: 3; }
+:is(.rc-align-yours, .rc-align-mine) .rc-align-lead { color: inherit; }
+.rc-align-join {
+  flex: none;
+  display: grid;
+  place-items: center;
+  inline-size: var(--space-6);
+  block-size: var(--space-6);
+  border-radius: var(--radius-full);
+  background: var(--action);
+  color: var(--on-action);
 }
+.rc-align-yours > .rc-align-join { position: absolute; inset-block-start: 0; inset-inline-start: var(--space-4); translate: 0 -50%; }
+/* The person's side on its own, in the details a card opens. */
+.rc-align-mine { display: flex; align-items: center; gap: var(--space-3); padding: var(--space-4); border: var(--border-thick) solid var(--action); border-radius: var(--radius-md); background: var(--selected); color: var(--on-selected); overflow-wrap: anywhere; }
+.rc-align-mine strong { font: var(--type-title-sm); }
+@container (min-width: 30rem) {
+  .rc-align-card { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: none; }
+  .rc-align-card .rc-card-title { padding-block-end: var(--space-4); padding-inline-end: var(--space-5); }
+  .rc-align-yours { padding-block-start: var(--space-4); padding-inline-start: var(--space-5); border-radius: 0 var(--radius-sm) var(--radius-sm) 0; }
+  .rc-align-yours > .rc-align-join { inset-block-start: 50%; inset-inline-start: 0; translate: -50% -50%; }
+}
+@media (width < 56.25rem) {
+  @container (width < 30rem) {
+    .rc-align-list {
+      grid-template-columns: none;
+      grid-auto-flow: column;
+      grid-auto-columns: min(100% - var(--space-8), var(--card-min-width));
+      margin: calc(var(--space-2) * -1);
+      padding: var(--space-2);
+      scroll-padding-inline: var(--space-2);
+      overflow-x: auto;
+      overscroll-behavior-x: none;
+      scroll-snap-type: inline mandatory;
+    }
+    .rc-align-list > li { scroll-snap-align: start; }
+    .rc-align-list:has(> li:only-child) { grid-auto-columns: 100%; }
+    @media (prefers-reduced-motion: no-preference) {
+      .rc-align-list[data-bounce] > li > * { animation: rc-bounce-start calc(var(--duration-slow) * 1.5) var(--ease-out); }
+      .rc-align-list[data-bounce="end"] > li > * { animation-name: rc-bounce-end; }
+    }
+    @media (pointer: coarse) {
+      .rc-align-list { scrollbar-width: none; }
+    }
+  }
+}
+/* A sheet keeps one line of this, the fit and the menu. Its cards say which needs and offers match, and open how
+   they align, so they come into view first. */
+.rc-comparison[data-brief] { grid-template-columns: minmax(0, 1fr) auto; align-items: center; border-block-start: 0; padding-block-start: 0; }
+.rc-comparison[data-brief] > .rc-comparison-head { display: contents; }
+.rc-comparison[data-brief] .rc-heading,
+.rc-comparison[data-brief] .rc-align-list { display: none; }
+.rc-comparison[data-brief] > .rc-stack { grid-area: 1 / 1; }
+/* On a phone the button shows its first word, and is still read out whole, so the line has room for a name. */
+@media (width <= 37.5rem) {
+  .rc-comparison[data-brief] > .rc-comparison-head > .rc-button > span > span { position: absolute; clip-path: inset(50%); }
+}
+/* Where the page has no room for a side panel, an exchange whose need or offer has a card of its own is left to that
+   card too. One that rests on the project's own words has no card, so it stays. */
+@media (width < 56.25rem) {
+  .rc-align-list > li[data-listed],
+  .rc-align-list:not(:has(> li:not([data-listed]))) { display: none; }
+}
+.rc-kind-list { display: grid; gap: var(--space-3); margin: 0; padding: 0; list-style: none; }
+.rc-kind-list > li { display: grid; gap: var(--space-1); justify-items: start; }
 
 .rc-comparison-result { display: grid; grid-template-columns: minmax(0, 1fr); }
 .rc-comparison-result > :first-child { align-self: start; justify-self: start; grid-area: 1 / 1; z-index: 1; }
 .rc-comparison-result > details { grid-area: 1 / 1; }
 .rc-comparison-result > .rc-meta { align-self: start; padding-block: var(--space-3); }
-.rc-comparison-result summary, .rc-record-details > summary, .rc-exchange > summary {
+.rc-comparison-result summary, .rc-record-details > summary {
   list-style: none;
   display: flex;
   align-items: center;
@@ -917,8 +1040,8 @@
   color: var(--action);
 }
 .rc-comparison-result summary { justify-content: end; font-weight: 400; color: var(--text-muted); }
-:is(.rc-comparison-result, .rc-record-details, .rc-exchange) summary::-webkit-details-marker { display: none; }
-:is(.rc-comparison-result, .rc-record-details, .rc-exchange) summary::after {
+:is(.rc-comparison-result, .rc-record-details) summary::-webkit-details-marker { display: none; }
+:is(.rc-comparison-result, .rc-record-details) summary::after {
   content: "";
   flex: none;
   inline-size: var(--space-2);
@@ -928,8 +1051,8 @@
   transform: rotate(45deg);
   margin: 0 var(--space-1) var(--space-1);
 }
-:is(.rc-comparison-result, .rc-record-details, .rc-exchange) details[open] > summary::after,
-:is(.rc-record-details, .rc-exchange)[open] > summary::after { transform: rotate(225deg); margin-block: var(--space-1) 0; }
+:is(.rc-comparison-result, .rc-record-details) details[open] > summary::after,
+.rc-record-details[open] > summary::after { transform: rotate(225deg); margin-block: var(--space-1) 0; }
 .rc-record-description[data-truncated]:has(details[open]) > p,
 .rc-record-description details[open] summary span:first-child,
 .rc-record-description details:not([open]) summary span:last-child { display: none; }
@@ -940,12 +1063,6 @@
 .rc-record-details .rc-meta { font: var(--type-body-sm); }
 .rc-record-details > summary > .rc-meta { margin-inline-start: auto; text-align: end; }
 .rc-record-details > summary:has(.rc-meta)::after { margin-inline-start: var(--space-1); }
-.rc-exchange { border-radius: var(--radius-md); background: var(--surface); padding-inline: var(--space-4); }
-.rc-exchange > summary { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto; gap: var(--space-4); padding-block: var(--space-3); }
-.rc-exchange > summary > span { display: grid; gap: var(--space-1); align-self: start; font: var(--type-body-sm); color: var(--text-muted); }
-.rc-exchange > summary strong { font: var(--type-title-sm); color: var(--on-surface); }
-.rc-exchange > summary > span:first-child strong { color: var(--text-initiatives); }
-.rc-exchange > .rc-stack { padding-block-end: var(--space-4); }
 @media (max-width: 37.5rem) {
   .rc-dialog[data-presentation="detail"] {
     --dialog-space: var(--space-4);
@@ -964,12 +1081,6 @@
   .rc-record-overview[data-kind="initiative"] { grid-template-columns: minmax(0, 1fr) 35%; }
   .rc-record-overview > div { padding: var(--space-3) 0 var(--space-3) var(--space-3); }
   .rc-record-value { font: var(--type-headline-md); }
-  .rc-comparison-picker > div { display: flex; gap: var(--space-2); }
-  .rc-comparison-picker label { font: var(--type-label-md); }
-  .rc-comparison-picker .rc-input { inline-size: 100%; }
-  .rc-exchange { padding-inline: var(--space-3); }
-  .rc-exchange > summary { gap: var(--space-2); }
-  .rc-exchange > summary strong { font: var(--type-label-md); }
   .rc-record-details > summary .rc-meta { display: none; }
   .rc-record-details > summary:has(.rc-meta)::after { margin-inline-start: auto; }
 }
@@ -989,11 +1100,8 @@
   .rc-record-overview > div { padding: var(--space-3); }
   .rc-comparison-result > details { grid-area: auto; }
   .rc-comparison-result summary { justify-content: start; }
-  .rc-comparison-picker > div { flex-wrap: wrap; }
-  .rc-exchange > summary { grid-template-columns: minmax(0, 1fr) auto; }
-  .rc-exchange > summary > span { grid-column: 1; }
-  .rc-exchange > summary > svg { display: none; }
-  .rc-exchange > summary::after { grid-column: 2; grid-row: 1 / 3; }
+  .rc-comparison[data-brief] { grid-template-columns: minmax(0, 1fr); }
+  .rc-comparison[data-brief] > .rc-stack { grid-area: auto; }
 }
 @media (max-height: 30rem) {
   .rc-dialog[data-presentation="detail"][open]:has(.rc-dialog-scroll) { display: block; overflow: auto; }

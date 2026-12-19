@@ -137,7 +137,7 @@
   min-inline-size: 0;
 }
 /* Sections of a page: 40 px apart on a phone, 56 on a wide screen and 80 on a large desktop. */
-.rc-comparison > .rc-stack, .rc-exchange > .rc-stack { gap: var(--space-2); }
+.rc-comparison > .rc-stack { gap: var(--space-3); }
 .rc-stack[data-gap="wide"] { gap: var(--space-7); }
 @container (min-width: 56.25rem) {
   .rc-stack[data-gap="wide"] { gap: var(--space-8); }
@@ -200,6 +200,9 @@
     grid-row: 1 / span 6;
     max-block-size: calc(100dvh - var(--app-header-height) - var(--step-bar-height) - 2 * var(--space-5));
     overflow-y: auto;
+    /* Room at its edges, so the ring of a focused control and a card's shadow are not cut off (DL-130, DL-162). */
+    padding: var(--space-2);
+    margin: calc(-1 * var(--space-2));
   }
   /* Beside one working column the record takes that column's row alone, so no empty rows follow. */
   .rc-step-layout:has(> .rc-step-main) > .rc-step-aside { grid-row: 1; }

@@ -1,3 +1,4 @@
+import { askWords } from "../intake/ask-words.ts";
 import { useEffect, useRef, useState } from "react";
 import { parseTeamDocument, type AccountDocument, type SavedInitiative, type TeamWorkspaceState } from "@weave/api/account-contract";
 import { AccountFailure } from "../account/client.ts";
@@ -106,11 +107,11 @@ export function TeamEntries({ workspaceId, workspace, online, onSaved, onEditing
         <section className="rc-stack" key={kind} aria-label={kind === "needs" ? "Team needs" : "Team offers"}>
           <h2 className="rc-heading" data-size="section">{kind === "needs" ? "What You Need" : "What You Can Offer"}</h2>
           <CardGrid>
-            {(saved?.document[kind] ?? []).map((entry) => (
+            {(saved?.document[kind] ?? []).map((entry) => ({ ...entry, words: askWords(String(entry.value.title), typeof entry.value.description === "string" ? entry.value.description : null) })).map((entry) => (
               <li key={entry.id}>
                 <Card>
-                  <h3 className="rc-card-title">{String(entry.value.title)}</h3>
-                  {typeof entry.value.description === "string" && <p>{entry.value.description}</p>}
+                  <h3 className="rc-card-title">{entry.words.text}</h3>
+                  {entry.words.more && <p>{entry.words.more}</p>}
                   {/* An open entry is the usual case, so only a closed one says so. */}
                   {entry.value.status !== "open" && <p className="rc-meta">{STATUS[entry.value.status as keyof typeof STATUS]}</p>}
                   {canEdit && !edit && <div className="rc-action-bar">

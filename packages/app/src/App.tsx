@@ -94,6 +94,7 @@ import {
   routePath,
   routeSearch,
   settleScroll,
+  useHistoryEntry,
   usePathname,
   wasReturn,
   wroteQuietly,
@@ -250,6 +251,8 @@ function Returning() {
 
 export function App() {
   const location = useDrawnLocation();
+  // A record's sheet and its page share an address, so the app also follows the history entry.
+  useHistoryEntry();
   const { pathname, search } = splitRoute(location);
   const returning = pathname === "/" && new URLSearchParams(search).has("projectConsent");
   // One view per page drawn, by the page's name only: a filter or search change is not a new page.
@@ -383,7 +386,8 @@ function AppFrame({ location, fixture, exampleSubject }: {
     // A record, open as a sheet or as a page, names the document itself.
     if (!route?.sheet) document.title = documentTitle(pageRoute, pageName);
     const before = last.current;
-    if (before.location === location) return;
+    // The same address again is a record that went from its sheet to its page, or back (DL-162).
+    if (before.location === location && before.sheet === !!sheetRoute) return;
     // The landing page's canonical link and JSON-LD would now name the wrong page.
     forgetLandingHead(document.head);
     last.current = { location, pagePath, sheet: !!sheetRoute };
@@ -393,7 +397,7 @@ function AppFrame({ location, fixture, exampleSubject }: {
     if (before.pagePath === pagePath && wroteQuietly(location)) return;
     settleScroll();
     document.querySelector<HTMLElement>("main h1")?.focus({ preventScroll: true });
-  }, [location, route?.name, pageName]);
+  }, [location, route?.name, pageName, !!sheetRoute]);
   const status = headerStatus({
     page: pageRoute?.name,
     setAside: !!setAside,

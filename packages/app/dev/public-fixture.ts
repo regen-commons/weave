@@ -36,6 +36,29 @@ const project = () => ({
   place: "Upper valley (fixture)",
 });
 
+/**
+ * What the garden has published (DL-162), one of each shape a listing takes: short, as long as a title can be,
+ * longer than one with all of it in the description, one with the rest of it there, and one with many kinds.
+ */
+const gardenListings = () => ([
+  ["need", "Watershed mapping training for our volunteers", null, ["intellectual", "experiential"]],
+  ["need", "Native mangrove and reed seedlings for two hectares of riverbank, grown from local seed and ready to plant out before the March rains begin",
+    "Native mangrove and reed seedlings for two hectares of riverbank, grown from local seed and ready to plant out before the March rains begin, with someone to show us how to plant them.", ["living"]],
+  ["need", "A shipping container or a dry room near the river where we can keep tools, pumps and seed trays safe between the Saturday work days we run",
+    "through the wet season.", ["material", "social", "financial", "cultural"]],
+  ["offer", "Seedlings for local schools", null, ["living"]],
+  ["offer", "A covered yard with tables, water and a kitchen that other groups in the valley can use for workshops, meetings and shared meals on weekdays", null, ["material", "social"]],
+] as const).map(([kind, title, description, capitalForms], index) => {
+  const uri = `${FIXTURE_PUBLIC_PROJECT_URI.split("/org.")[0]}/com.regencommons.weave.supportListing/3mgardenlist${"abcde"[index]}`;
+  // Listed a day apart, newest first, so they keep this order.
+  const at = `2026-11-${12 - index}T00:00:00.000Z`.replace(/-(\d)T/u, "-0$1T");
+  return { kind, uri, cid: `b${"g".repeat(58)}`, record: {
+    $type: "com.regencommons.weave.supportListing", projectUri: FIXTURE_PUBLIC_PROJECT_URI, kind, title,
+    ...(description ? { description } : {}), capitalForms: [...capitalForms], status: "open",
+    createdAt: at, updatedAt: at,
+  } };
+});
+
 export const publicProjectsFixture = createPublicProjects({
   // A fresh copy for every request, so the dev server never holds a list across fixture changes.
   reader: async () => ({
@@ -52,7 +75,10 @@ export const publicInitiativeFixture = createPublicInitiative({
     load: async (uri) => {
       const found = uri === FIXTURE_PUBLIC_PROJECT_URI ? { ...project(), ...facts } : created().find((item) => item.uri === uri);
       return found
-        ? { project: found, listings: fixturePublicListings(uri).map((listing) => ({ kind: listing.record.kind, uri: listing.uri, cid: listing.cid, record: listing.record })) }
+        ? { project: found, listings: [
+          ...fixturePublicListings(uri).map((listing) => ({ kind: listing.record.kind, uri: listing.uri, cid: listing.cid, record: listing.record })),
+          ...(uri === FIXTURE_PUBLIC_PROJECT_URI ? gardenListings() : []),
+        ] }
         : null;
     },
     close: async () => {},

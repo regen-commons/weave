@@ -34,7 +34,7 @@ export function InitiativeRecord({ fields, needs, offers, team = false, named = 
             </List>
             {entries.length ? (
               <AskCards kind={kind === "needs" ? "need" : "offer"} label={kind === "needs" ? "Needs" : "Offers"} Heading={Entry}
-                items={entries.map((entry, index) => ({ key: String(index), title: entry.title, terms: askTerms(entry, kind),
+                items={entries.map((entry, index) => ({ key: String(index), title: entry.title, description: entry.description, terms: askTerms(entry, kind),
                   capitals: entry.capitalForms }))} />
             ) : (
               <p className="rc-meta">None added.</p>
