@@ -2,7 +2,10 @@ import assert from "node:assert/strict";
 import { createServer, type AddressInfo, type Socket } from "node:net";
 import { test, type TestContext } from "node:test";
 import postgres from "postgres";
-import { connectRestrictedIndexDatabase, indexDatabase, indexDatabaseOptions, retryRefused } from "./project-index-db.ts";
+import { boundedRead, connectRestrictedIndexDatabase, indexDatabase, indexDatabaseOptions, JOB, retryRefused, VISITOR } from "./project-index-db.ts";
+import { createProjectIndexStore } from "./project-index-postgres.ts";
+import { createPublicInitiativeReader } from "./public-initiative-store.ts";
+import { createPublicProjectReader } from "./public-projects-store.ts";
 
 const host = "aws-0-us-east-1.pooler.supabase.com";
 const hosted = `postgres://fixture.project:local%40only@${host}:5432/postgres`;
@@ -40,41 +43,64 @@ test("one place reads the index login's settings", () => {
 test("a pooler mode the address cannot have fails before anything connects", async () => {
   for (const url of ["postgres://fixture@127.0.0.1:5432/postgres", "postgres://fixture@db.fixture.supabase.co:5432/postgres",
     "postgres://fixture@pooler.supabase.com.example.test:5432/postgres", hosted.replace(":5432/", ":6432/")])
-    await assert.rejects(connectRestrictedIndexDatabase(url, "weave_index_job", { poolMode: "supabase-transaction" }), /^Error: invalid_transaction_pooler$/);
+    await assert.rejects(connectRestrictedIndexDatabase(url, "weave_index_job", VISITOR, { poolMode: "supabase-transaction" }), /^Error: invalid_transaction_pooler$/);
   for (const poolMode of ["", "transaction", "session"])
-    await assert.rejects(connectRestrictedIndexDatabase(hosted, "weave_index_job", { poolMode }), /^Error: invalid_database_pool_mode$/);
-  await assert.rejects(connectRestrictedIndexDatabase(`${hosted}?sslmode=disable`, "weave_index_job", { poolMode: "supabase-transaction" }),
+    await assert.rejects(connectRestrictedIndexDatabase(hosted, "weave_index_job", VISITOR, { poolMode }), /^Error: invalid_database_pool_mode$/);
+  await assert.rejects(connectRestrictedIndexDatabase(`${hosted}?sslmode=disable`, "weave_index_job", VISITOR, { poolMode: "supabase-transaction" }),
     /^Error: invalid_index_database_url$/);
 });
 
 const refusal = () => Object.assign(new postgres.PostgresError("too many connections for role"), { code: "53300" });
 
-test("work refused a connection is run again for a moment, and nothing else is", async () => {
+test("work refused a connection is run again for the time given, and nothing else is", async () => {
   let runs = 0;
-  assert.equal(await retryRefused(async () => { if (++runs < 3) throw refusal(); return "read"; }), "read");
+  assert.equal(await retryRefused(async () => { if (++runs < 3) throw refusal(); return "read"; }, 5_000), "read");
   assert.equal(runs, 3);
   for (const error of [Object.assign(new postgres.PostgresError("canceled"), { code: "57014" }),
     Object.assign(Error("lost"), { code: "CONNECTION_CLOSED" }), Object.assign(Error("not from Postgres"), { code: "53300" })]) {
     runs = 0;
-    await assert.rejects(retryRefused(async () => { runs++; throw error; }), (thrown) => thrown === error);
+    await assert.rejects(retryRefused(async () => { runs++; throw error; }, 5_000), (thrown) => thrown === error);
     assert.equal(runs, 1);
   }
   runs = 0;
   const started = performance.now();
-  await assert.rejects(retryRefused(async () => { runs++; throw refusal(); }), { code: "53300" });
-  assert.ok(runs > 3 && performance.now() - started < 2_100, `${runs} runs`);
+  await assert.rejects(retryRefused(async () => { runs++; throw refusal(); }, 600), { code: "53300" });
+  // It uses the whole time, so a connection freed late in it still counts. Timers may fire a moment early.
+  assert.ok(runs > 3 && performance.now() - started > 590, `${runs} runs`);
 });
 
-/** A loopback server that accepts every login and then gives each query the same answer, or none. */
-async function database(t: TestContext, answer: (socket: Socket) => void) {
+/** A client whose every query and transaction is refused a connection the first time it is tried. */
+function refusedOnce() {
+  let tries = 0;
+  const answer = <T>(value: T) => { if (++tries % 2) throw refusal(); return value; };
+  // Like the driver's, a query runs only when it is awaited: a fragment inside another query never does.
+  const query = () => ({ then: (done: (rows: unknown[]) => void, failed: (error: unknown) => void) => {
+    Promise.resolve().then(() => answer([])).then(done, failed);
+  } });
+  const lease = Object.assign(async () => [], { unsafe: async () => [], release: () => undefined });
+  return Object.assign(query, { begin: async () => answer("kept"), reserve: async () => answer(lease) }) as unknown as postgres.Sql;
+}
+
+test("every public read and every step of the refresh is run again when it is refused a connection", async () => {
+  const store = createProjectIndexStore(refusedOnce());
+  assert.deepEqual(await store.state(), { generation: 0, projects: [] });
+  assert.equal(await store.hasEmbedding!("at://fixture", "hash", "model"), false);
+  assert.equal(await store.open({ generation: 1, permissions: [] } as unknown as Parameters<typeof store.open>[0], "hash"), "kept");
+  assert.equal(await store.commit({ read: { status: "missing" } } as unknown as Parameters<typeof store.commit>[0]), "kept");
+  assert.deepEqual(await createPublicProjectReader(refusedOnce()).load(), { cards: [], checkpoint: null });
+  assert.equal(await createPublicInitiativeReader(refusedOnce()).load("at://fixture"), null);
+});
+
+/** A loopback server that accepts every login and hands each thing sent after it to `answer`. */
+async function database(t: TestContext, answer: (socket: Socket, sent: Buffer) => void) {
   const sockets = new Set<Socket>();
   const seen = { logins: 0 };
   const server = createServer((socket) => {
     sockets.add(socket);
     socket.on("error", () => undefined);
     let loggedIn = false;
-    socket.on("data", () => {
-      if (loggedIn) return answer(socket);
+    socket.on("data", (sent: Buffer) => {
+      if (loggedIn) return answer(socket, sent);
       loggedIn = true;
       seen.logins++;
       socket.write(Buffer.from([82, 0, 0, 0, 8, 0, 0, 0, 0, 90, 0, 0, 0, 5, 73]));
@@ -93,19 +119,44 @@ const refuse = (socket: Socket) => {
   socket.end(Buffer.concat([head, full]));
 };
 
+test("a public read is tried again through the driver, and its first message carries every limit", { timeout: 10_000 }, async (t) => {
+  const done = Buffer.concat([Buffer.from([67, 0, 0, 0, 13]), Buffer.from("SELECT 0\0"), Buffer.from([90, 0, 0, 0, 5, 73])]);
+  const opened: string[] = [];
+  let refusals = 3;
+  const { seen, url } = await database(t, (socket, sent) => {
+    if (refusals-- > 0) return refuse(socket);
+    if (sent.includes("begin")) opened.push(sent.toString());
+    socket.write(done);
+  });
+  const sql = indexDatabase(url);
+  t.after(() => sql.end({ timeout: 1 }));
+  assert.equal(await boundedRead(sql, async () => "read"), "read");
+  assert.ok(seen.logins > 3, `${seen.logins} logins`);
+  // A function suspended after this message has sent everything that frees its connection.
+  assert.equal(opened.length, 1);
+  for (const part of ["begin read only", "set local statement_timeout", "set local idle_in_transaction_session_timeout", "set local transaction_timeout"])
+    assert.ok(opened[0]!.includes(part), part);
+});
+
 test("a login at its limit is tried again, then fails", { timeout: 10_000 }, async (t) => {
   const { seen, url } = await database(t, refuse);
   const started = performance.now();
-  await assert.rejects(connectRestrictedIndexDatabase(url, "weave_index_job"), /^Error: index_database_role_required$/);
+  await assert.rejects(connectRestrictedIndexDatabase(url, "weave_index_job", { connectMs: 8_000, refusedMs: 500 }), /^Error: index_database_role_required$/);
   assert.ok(seen.logins > 3, `${seen.logins} logins`);
-  assert.ok(performance.now() - started < 5_000);
+  assert.ok(performance.now() - started < 7_000);
 });
 
 test("a database that stops answering fails the connection instead of holding the request", { timeout: 10_000 }, async (t) => {
   const { url } = await database(t, () => undefined);
   const started = performance.now();
-  await assert.rejects(connectRestrictedIndexDatabase(url, "weave_index_job"), /^Error: index_database_role_required$/);
-  assert.ok(performance.now() - started < 7_000);
+  await assert.rejects(connectRestrictedIndexDatabase(url, "weave_index_job", { connectMs: 300, refusedMs: 200 }), /^Error: index_database_role_required$/);
+  assert.ok(performance.now() - started < 8_000);
+});
+
+test("a daily job waits far longer than a visitor, and less than its function has left", () => {
+  assert.ok(JOB.connectMs >= 4 * VISITOR.connectMs && JOB.refusedMs >= 4 * VISITOR.refusedMs);
+  // A job stops starting work at 240 of its 300 seconds. A step begun then may run twice, if its data is refused.
+  assert.ok(240_000 + 2 * JOB.refusedMs < 300_000);
 });
 
 test("both public endpoints take the pooler mode, and one their address cannot have answers 503 without connecting", async (t) => {

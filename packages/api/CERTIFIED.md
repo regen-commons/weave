@@ -997,62 +997,94 @@ It uses the same rule as `WEAVE_PROJECT_DATABASE_POOL_MODE` (`src/database-pool-
 and is a separate setting, so either can be turned on or rolled back alone. The weekly
 update's job has its own login and keeps its configured mode.
 
-In transaction mode a suspended function holds no database connection. What the index
-login runs is safe there:
+In transaction mode a function holds a database connection only while a transaction is
+open, so one suspended between requests holds none. Vercel can also suspend a function in
+the middle of a transaction, when a page has been answered before its read has ended.
+What the index login runs is safe there:
 
-- A public read is one read-only transaction that sets its own limits: 4 seconds for a
-  statement, and 4 seconds idle, so a function suspended midway gives its connection back.
+- Each public read, and the role check at connect, is one read-only transaction. The
+  message that opens it also sets its limits: 4 seconds for a statement, 4 seconds idle
+  and 5 seconds in all. No later message is needed to free the connection, so a function
+  suspended at any point of a read gives it back within about five seconds. The last
+  limit, `transaction_timeout`, needs Postgres 17, which the hosted project runs; on an
+  older server every public read fails.
 - The refresh uses single statements and short transactions guarded by the checkpoint's
-  revision. It uses no session setting, temporary table, session lock or `LISTEN`.
+  revision. It uses no session setting, temporary table, session lock or `LISTEN`. Its
+  transactions have no limits of their own, because its function runs until they end.
 - Statements are neither prepared nor pipelined.
-- The role check at connect reads the login's own role memberships, which are the same on
-  every connection of that login.
+- The role check reads the login's own role memberships, which are the same on every
+  connection of that login.
 - The `statement_timeout` and `lock_timeout` the connection asks for at startup take
   effect on a direct connection only. Supavisor drops them in both modes (read in its
   2.10.6 source), so the refresh runs under the login's own defaults, as it did before.
 
 The limit still applies to transactions that run at the same moment. Supavisor opens
 another connection when all of its own are busy, and at the limit it returns Postgres's
-`53300` to the request that needed it. That request is tried again for up to two seconds,
-then answers 503. Postgres refuses before any statement runs, so nothing is done twice.
-No other error is retried. Connecting is bounded at five seconds, so a pooler that stops
-answering gives a 503 rather than a request that hangs.
+`53300` to the request that needed it. Postgres refuses before any statement runs, so
+trying again does nothing twice, and no other error is tried again. How long a caller
+waits depends on who is waiting (`VISITOR` and `JOB` in `src/project-index-db.ts`):
+
+| Caller | To log in | For a connection, when all are in use |
+|---|---|---|
+| A public read | 5 seconds, then 503 | 2 seconds, then 503 |
+| The daily refresh | 20 seconds | 20 seconds for each step |
+| The weekly update's job | 20 seconds | Only while logging in |
 
 Initiative answers stay `no-store`, so a withdrawn listing is gone from the next answer
 (DL-149), and pictures stay out of shared caches (DL-161). There is no request limit on
 these endpoints: a count kept in one function does not bound the number of functions, and
 a count kept in the database would use the connections it is meant to protect.
 
-To turn it on, after the release that reads the setting is live in production:
+Suspended functions still hold a client slot each in the pooler, and the router function
+can hold two. The pooler accepts 200 clients on the Nano and Micro compute sizes and more
+on larger ones ([Supabase's limits](https://supabase.com/docs/guides/platform/compute-and-disk#postgres-replication-slots-wal-senders-and-connections)).
+Past that it refuses new clients with a different error, which is not tried again, and
+the request answers 503.
+
+To turn it on, at a quiet time and after the release that reads the setting is live in
+production:
 
 1. Confirm that the host in `WEAVE_INDEX_DATABASE_URL` is the project's shared pooler.
 2. Set `WEAVE_INDEX_DATABASE_POOL_MODE=supabase-transaction` for Production on the Weave
    Vercel project, and redeploy. A setting reaches new deployments only.
-3. Open the public list and several initiative pages. They should answer 200.
-4. Run the query below. Functions from the earlier deployment can hold their connections
-   until Vercel retires them, so pages can still answer 503 until those are gone. After
-   that the count follows reads running at once, not the number of functions, and stays
-   at 8 or below. Supavisor keeps a connection for about five minutes after its last use.
-5. Check that the Postgres log has no new `53300`, and that the next daily
-   `project_index_refresh` log line says `"status":"complete"`.
+3. Expect some 503s at first. The two modes have separate pools that share the login's
+   limit. Functions from the earlier deployment keep their connections until Vercel
+   retires them, and the pooler can keep each one about five minutes longer.
+4. Open the public list and several initiative pages. They should answer 200.
+5. Run the query below a few times. For the index login, the connections in all should
+   stay at 8 or below and follow the reads running at once, not the number of functions.
+   Several `idle` connections after a burst are normal for about five minutes. A
+   connection that is `idle in transaction`, or `active`, with a `longest` well over
+   five seconds is stuck; only the refresh, which runs once a day, may take longer.
+6. Check that the Postgres log has no new `53300` once the earlier functions are gone, and
+   that the next daily `project_index_refresh` log line says `"status":"complete"`.
 
 ```sql
-select a.application_name, a.state, count(*), max(now() - a.state_change) as longest
+select a.usename, a.application_name, a.state, count(*), max(now() - a.state_change) as longest
 from pg_stat_activity a
 join pg_roles login on login.rolname = a.usename
-join pg_auth_members m on m.member = login.oid
+join pg_auth_members m on m.member = login.oid and m.inherit_option
 join pg_roles job on job.oid = m.roleid and job.rolname = 'weave_index_job'
-group by 1, 2;
+group by 1, 2, 3
+order by 1, 2, 3;
 ```
 
+Postgres makes whoever creates a role a member of it. `inherit_option` leaves that login
+out unless it was also granted the job's rights; if another login still appears, read only
+the index login's rows.
+
 To roll back, remove the setting and redeploy. That restores session mode and its limit of
-about eight warm clients. Do not raise the role's limit or the shared pool size instead.
+about eight warm clients, and the modes overlap in the same way: the transaction pool keeps
+its connections for about five minutes after their last use, so some 503s can continue that
+long. Do not raise the role's limit or the shared pool size instead.
 
 `project-index-pool-postgres.test.ts` needs a loopback database named
-`weave_index_pool_test`, with pgvector and trusted loopback logins, in
-`WEAVE_INDEX_POOL_TEST_DATABASE_URL`. It runs the refresh, 24 warm functions, a login at
-its limit and an abandoned read through `src/test-data/pooler.ts`, a local stand-in for
-Supavisor. It is fixture proof: it does not prove hosted Supavisor's behavior or capacity.
+`weave_index_pool_test`, on Postgres 17 with pgvector and trusted loopback logins, in
+`WEAVE_INDEX_POOL_TEST_DATABASE_URL`. Through `src/test-data/pooler.ts`, a local stand-in
+for Supavisor, it runs the refresh beside reads and through a burst, 24 warm functions, a
+login at its limit, and functions suspended at each point of a read. Without the
+stand-in it checks that both daily jobs outwait a full login. It is fixture proof: it
+does not prove hosted Supavisor's behavior or capacity.
 
 ### Local personal project creation
 

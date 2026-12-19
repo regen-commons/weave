@@ -1,5 +1,5 @@
 import type postgres from "postgres";
-import { connectRestrictedIndexDatabase, publicRead, shownProject, type IndexDatabaseOptions } from "./project-index-db.ts";
+import { boundedRead, connectRestrictedIndexDatabase, shownProject, VISITOR, type IndexDatabaseOptions } from "./project-index-db.ts";
 import type { PublicProjectCard } from "./public-projects-contract.ts";
 
 /**
@@ -25,7 +25,7 @@ export type PublicProjectReader = {
  */
 export function createPublicProjectReader(sql: postgres.Sql): PublicProjectReader {
   return {
-    load: () => publicRead(sql, async (tx) => {
+    load: () => boundedRead(sql, async (tx) => {
       const [row] = await tx<PublicProjectSnapshot[]>`
         with cards as (
           select s.project_uri, s.fetched_at, s.publisher_name, s.place_name, s.organization_types, s.work_scope,
@@ -66,5 +66,5 @@ export function createPublicProjectReader(sql: postgres.Sql): PublicProjectReade
 
 /** The public list reads with the index job's restricted login, and only inside read-only transactions. */
 export async function connectPublicProjectReader(url: string, options: IndexDatabaseOptions = {}) {
-  return createPublicProjectReader(await connectRestrictedIndexDatabase(url, "weave_index_job", options));
+  return createPublicProjectReader(await connectRestrictedIndexDatabase(url, "weave_index_job", VISITOR, options));
 }

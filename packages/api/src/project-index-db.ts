@@ -13,41 +13,61 @@ export type IndexDatabaseOptions = { ca?: string; poolMode?: string };
 export const indexDatabaseOptions = (env: Record<string, string | undefined>): IndexDatabaseOptions =>
   ({ ca: env.WEAVE_DATABASE_CA_PEM, poolMode: env.WEAVE_INDEX_DATABASE_POOL_MODE });
 
-/** Logging in and checking the role take longer than this only when the database or its pooler has stopped answering. */
-const CONNECT_TIMEOUT_MS = 5_000;
-/** How long a refused connection is tried again, so a visitor gets an answer or a 503 soon. */
-const RETRY_FOR_MS = 2_000;
+/** How long a caller waits to log in, and for a connection while the login's are all in use. */
+export type Patience = { connectMs: number; refusedMs: number };
+/** Someone is waiting for a page, so these leave time to answer 503. */
+export const VISITOR: Patience = { connectMs: 5_000, refusedMs: 2_000 };
+/**
+ * A daily job that gives up loses its day. Visitors' reads free a connection within five seconds, and this still
+ * ends well inside the minute between a job's own budget and its function's limit.
+ */
+export const JOB: Patience = { connectMs: 20_000, refusedMs: 20_000 };
 
 /**
- * Runs work again for up to two seconds when Postgres has no connection left for the login (SQLSTATE 53300).
- * It refuses the connection before any statement runs, so nothing is done twice, and a slot is free as soon as
- * another transaction ends. A transaction pooler passes that refusal on when more transactions run at once
- * than the login's limit. Every other error, a lost connection included, is thrown at once.
+ * Runs work again for `forMs` when Postgres has no connection left for the login (SQLSTATE 53300). It refuses
+ * the connection before any statement runs, so nothing is done twice, and a slot is free as soon as another
+ * transaction ends. A transaction pooler passes that refusal on when more transactions run at once than the
+ * login's limit. Every other error, a lost connection included, is thrown at once.
  */
-export async function retryRefused<T>(run: () => PromiseLike<T>): Promise<T> {
-  const deadline = performance.now() + RETRY_FOR_MS;
-  for (let wait = 50; ; wait *= 2) {
+export async function retryRefused<T>(run: () => PromiseLike<T>, forMs: number): Promise<T> {
+  const deadline = performance.now() + forMs;
+  for (let pause = 50; ; pause = Math.min(pause * 2, 250)) {
     try {
       return await run();
     } catch (error) {
-      const pause = wait * (0.5 + Math.random() / 2);
-      if (!(error instanceof postgres.PostgresError) || error.code !== "53300" || performance.now() + pause > deadline)
-        throw error;
-      await new Promise((resolve) => setTimeout(resolve, pause));
+      const left = deadline - performance.now();
+      if (!(error instanceof postgres.PostgresError) || error.code !== "53300" || left <= 0) throw error;
+      // The last pause ends at the deadline, so the whole time is used.
+      await new Promise((resolve) => setTimeout(resolve, Math.min(pause * (0.5 + Math.random() / 2), left)));
     }
   }
 }
 
+const OPEN_READ = "begin read only; set local statement_timeout = '4s'; "
+  + "set local idle_in_transaction_session_timeout = '4s'; set local transaction_timeout = '5s'";
+
 /**
- * One read-only transaction for a visitor. Its limits are set inside it because Supabase's pooler drops the
- * ones a connection asks for. The second limit ends a transaction whose function was suspended midway, so it
- * cannot keep a database connection.
+ * One read-only transaction that cannot keep a database connection for more than five seconds, whatever becomes
+ * of the function that opened it. Vercel can suspend a function between any two messages it sends, and Supabase's
+ * pooler drops the limits a connection asks for. So the limits travel in the message that opens the transaction,
+ * and the last one, new in Postgres 17, also ends a statement still waiting for its parameters.
  */
-export function publicRead<T>(sql: postgres.Sql, read: (tx: postgres.TransactionSql) => Promise<T>): Promise<T> {
-  return retryRefused(() => sql.begin("read only", async (tx) => {
-    await tx`select set_config('statement_timeout', '4s', true), set_config('idle_in_transaction_session_timeout', '4s', true)`;
-    return read(tx);
-  }) as Promise<T>);
+export function boundedRead<T>(sql: postgres.Sql, read: (tx: postgres.ISql) => PromiseLike<T>, refusedMs = VISITOR.refusedMs): Promise<T> {
+  return retryRefused(async () => {
+    const connection = await sql.reserve();
+    try {
+      await connection.unsafe(OPEN_READ);
+      const result = await read(connection);
+      await connection.unsafe("commit");
+      return result;
+    } catch (error) {
+      // A connection that was refused or cut off has nothing to roll back.
+      await connection.unsafe("rollback").catch(() => undefined);
+      throw error;
+    } finally {
+      connection.release();
+    }
+  }, refusedMs);
 }
 
 /**
@@ -80,12 +100,12 @@ export function indexDatabase(url: string, options: IndexDatabaseOptions = {}) {
 }
 
 /** Connects as a job's login, after checking that it holds that job's role and nothing else. */
-export async function connectRestrictedIndexDatabase(url: string, role: JobRole, options: IndexDatabaseOptions = {}) {
+export async function connectRestrictedIndexDatabase(url: string, role: JobRole, patience: Patience, options: IndexDatabaseOptions = {}) {
   const sql = indexDatabase(url, options);
   let timer: ReturnType<typeof setTimeout> | undefined;
-  const late = new Promise<never>((_, reject) => { timer = setTimeout(() => reject(Error("timeout")), CONNECT_TIMEOUT_MS); });
+  const late = new Promise<never>((_, reject) => { timer = setTimeout(() => reject(Error("timeout")), patience.connectMs); });
   try {
-    const [check] = await Promise.race([late, retryRefused(() => sql<{ permitted: boolean }[]>`
+    const [check] = await Promise.race([late, boundedRead(sql, (tx) => tx<{ permitted: boolean }[]>`
       select not r.rolsuper and not r.rolbypassrls and not r.rolcreatedb and not r.rolcreaterole
         and not r.rolreplication and pg_has_role(r.oid, job.oid, 'USAGE')
         and not exists (
@@ -96,7 +116,7 @@ export async function connectRestrictedIndexDatabase(url: string, role: JobRole,
       from pg_catalog.pg_roles r
       join pg_catalog.pg_roles job on job.rolname = ${role}
       where r.rolname = current_user
-    `)]);
+    `, patience.refusedMs)]);
     if (!check?.permitted) throw Error("index_database_role_required");
   } catch {
     await sql.end({ timeout: 1 });

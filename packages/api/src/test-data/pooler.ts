@@ -1,12 +1,11 @@
 import { connect, createServer, type AddressInfo, type Socket } from "node:net";
 
 /**
- * A loopback stand-in for Supabase's shared pooler, for tests only. It copies what Supavisor 2.10.6 does where
- * Weave depends on it:
- * - session mode gives a client a database connection of its own until the client leaves;
- * - transaction mode answers a login by itself and lends a connection for one transaction at a time;
+ * A loopback stand-in for Supabase's shared pooler in transaction mode, for tests only. It copies what Supavisor
+ * 2.10.6 does where Weave depends on it:
+ * - it answers a login by itself and lends a database connection for one transaction at a time;
  * - a connection it opens carries the user and the database only, so a client's other startup parameters, such as
- *   `statement_timeout`, are dropped in both modes;
+ *   `statement_timeout`, are dropped;
  * - a connection Postgres refuses (SQLSTATE 53300) ends the client that needed it with that same error;
  * - a lent connection is kept for the next client afterwards.
  * It needs a database that trusts loopback logins, and it speaks no TLS.
@@ -60,7 +59,7 @@ function startupFor(packet: Buffer) {
 }
 
 /** One pool, so every client must use the same login and database. `size` is the pool's own ceiling. */
-export async function startPooler(database: { host: string; port: number }, mode: "session" | "transaction", size = 15): Promise<Pooler> {
+export async function startPooler(database: { host: string; port: number }, size = 15): Promise<Pooler> {
   const clients = new Set<Client>();
   const backends = new Set<Backend>();
   const idle: Backend[] = [];
@@ -100,13 +99,12 @@ export async function startPooler(database: { host: string; port: number }, mode
         user?.socket.write(message);
         if (type !== READY || !user) return;
         user.due--;
-        if (mode === "transaction" && message[5] === IDLE && user.due === 0 && !user.partial) release(backend);
+        if (message[5] === IDLE && user.due === 0 && !user.partial) release(backend);
       } else if (type === ERROR) {
         refused++;
         client.socket.end(message);
       } else if (type === READY) {
         ready = true;
-        if (mode === "session") client.socket.write(Buffer.concat([LOGGED_IN, READY_IDLE]));
         if (clients.has(client)) lend(backend, client);
         else release(backend);
       }
@@ -138,8 +136,7 @@ export async function startPooler(database: { host: string; port: number }, mode
       if (packet.length < 4 || packet.length < packet.readUInt32BE(0)) return;
       startup ??= startupFor(packet);
       packet = undefined;
-      if (mode === "session") checkout(client);
-      else socket.write(Buffer.concat([LOGGED_IN, READY_IDLE]));
+      socket.write(Buffer.concat([LOGGED_IN, READY_IDLE]));
     });
     socket.on("error", () => undefined);
     socket.on("close", () => {
