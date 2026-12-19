@@ -158,8 +158,10 @@
   gap: var(--space-5);
   min-inline-size: 0;
 }
+/* Its one column is the panel's own width, so a long menu or a row of actions wraps inside it and is never cut off. */
 .rc-step-aside {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-6);
   min-inline-size: 0;
 }

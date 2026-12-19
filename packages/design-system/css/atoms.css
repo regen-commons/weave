@@ -660,8 +660,9 @@ button.rc-chip {
   color: var(--text-muted);
   font: var(--type-body-sm);
 }
-/* A supplied picture fills the frame whatever its own size, cropped to it, so a small one is not left in the middle. */
-.rc-media:has(> img) { place-content: stretch; }
+/* A supplied picture fills the frame whatever its own size, cropped to its middle. The one cell is the frame's own
+   size, so a tall picture is cropped evenly and does not run past the foot of it. */
+.rc-media:has(> img) { grid-template: minmax(0, 1fr) / minmax(0, 1fr); place-content: stretch; }
 .rc-media > img { inline-size: 100%; block-size: 100%; object-fit: cover; }
 .rc-media[data-size="thumb"] { inline-size: var(--space-9); flex: none; aspect-ratio: 1; }
 .rc-media[data-size="wide"] { aspect-ratio: auto; block-size: var(--space-11); }

@@ -68,12 +68,15 @@ const reachesSomeone = (sentence: string) => contact.test(sentence.replace(dates
 const invisible = /\p{Cf}/gu;
 const unprintable = /[\p{Cc}\p{Surrogate}]/gu;
 const sentences = new Intl.Segmenter("en", { granularity: "sentence" });
+/** A letter, a digit or a picture character. Words without one, such as a lone dash, are a placeholder. */
+const saysSomething = /[\p{L}\p{N}\p{Extended_Pictographic}]/u;
 /** The most of one record field that is read at all, well past what a page shows. */
 const TEXT_READ_MAX = 50_000;
 
 /**
  * One paragraph's words on one line, without contact details, control characters or a lone surrogate. An invisible
- * character is taken out rather than spaced, so it cannot split an address to hide it.
+ * character is taken out rather than spaced, so it cannot split an address to hide it. Words that say nothing, such
+ * as a dash typed to fill a field, are left out.
  */
 function readable(value: string, max: number): string {
   let kept = "";
@@ -86,7 +89,7 @@ function readable(value: string, max: number): string {
     if (longer.length > max) break;
     kept = longer;
   }
-  return kept;
+  return saysSomething.test(kept) ? kept : "";
 }
 
 /** Plain text as paragraphs: a blank line ends one, and a line that starts with a bullet is an item of a list. */
@@ -324,21 +327,25 @@ export function projectDetail(records: ProjectRecords): ProjectDetail {
   const projectTitle = typeof collection.title === "string" ? collection.title.trim().toLocaleLowerCase() : "";
   const publisherName = line(profile?.displayName, CONTRIBUTOR_TEXT_MAX);
   const works: PublicInitiativeWork[] = [];
+  const banner = pictureBlob(collection.banner);
+  const pictures = new Set(banner ? [banner] : []);
   for (const { key, record } of records.activities.slice(0, WORKS_MAX)) {
     const activity = named(record, ACTIVITY);
     if (!activity) continue;
     const title = line(activity.title, 256);
     const summary = line(activity.shortDescription, ABOUT_TEXT_MAX);
-    // A long description that is only a placeholder, such as a dash, or that repeats the project's own, adds nothing.
-    const long = bounded(descriptionBlocks(activity.description).filter(({ text }) => /[\p{L}\p{N}]/u.test(text)),
-      WORK_ABOUT_BLOCKS_MAX, WORK_ABOUT_TOTAL_MAX);
+    // A long description that repeats the project's own adds nothing.
+    const long = bounded(descriptionBlocks(activity.description), WORK_ABOUT_BLOCKS_MAX, WORK_ABOUT_TOTAL_MAX);
     const workAbout = long.length && words(long) !== words(about) && !(long.length === 1 && summary && opening(long[0]!.text) === opening(summary))
       ? long : [];
     const startDate = date(activity.startDate), endDate = date(activity.endDate);
     const contributors = contributorsOf(activity, records, publisherName);
     const reference = rightsReference(activity);
     const rights = reference ? line(named(records.rights?.get(reference.uri) ?? null, RIGHTS)?.rightsName, RIGHTS_NAME_MAX) : undefined;
-    const image = pictureBlob(activity.image) ? workImageSlot(key) : null;
+    const blob = pictureBlob(activity.image);
+    const image = blob ? workImageSlot(key) : null;
+    const repeats = !!blob && pictures.has(blob);
+    if (blob) pictures.add(blob);
     const work: PublicInitiativeWork = {
       ...(title && title.toLocaleLowerCase() !== projectTitle ? { title } : {}),
       ...(summary && !said(summary, about) && !said(summary, workAbout) && (!short || opening(short) !== opening(summary)) ? { summary } : {}),
@@ -347,7 +354,7 @@ export function projectDetail(records: ProjectRecords): ProjectDetail {
       ...(endDate && (!startDate || endDate >= startDate) ? { endDate } : {}),
       ...(contributors.length ? { contributors } : {}),
       ...(rights ? { rights } : {}),
-      ...(image ? { image } : {}),
+      ...(image ? { image, ...(repeats ? { imageRepeats: true as const } : {}) } : {}),
     };
     if (Object.keys(work).length) works.push(work);
   }
@@ -373,7 +380,7 @@ export function projectDetail(records: ProjectRecords): ProjectDetail {
     ...(about.length ? { about } : {}),
     ...(languages.length ? { languages } : {}),
     ...(works.length ? { works } : {}),
-    ...(pictureBlob(collection.banner) ? { banner: true as const } : {}),
+    ...(banner ? { banner: true as const } : {}),
     ...(publisherAbout.length ? { publisherAbout } : {}),
     ...(founded ? { founded } : {}),
   };
