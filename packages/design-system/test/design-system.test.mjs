@@ -612,7 +612,7 @@ test("a menu of one choice opens on the choice in force, as a radio group does (
 test("a panel keeps a block's rhythm and paints nothing, at any width (DL-099)", () => {
   const molecules = stripComments(read("packages/design-system/css/molecules.css"));
   const rules = [...molecules.matchAll(/\.rc-panel[^{]*\{([^}]*)\}/g)].map((match) => match[1].trim());
-  assert.deepEqual(rules, ["display: grid; align-content: start; gap: var(--space-5); min-inline-size: 0;"]);
+  assert.deepEqual(rules, ["display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; gap: var(--space-5); min-inline-size: 0;"]);
 });
 
 test("what every page shares is in title case: the footer's links, the dialogs' titles and the way in (DL-105)", () => {
