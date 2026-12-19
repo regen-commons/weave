@@ -1006,6 +1006,15 @@
     }
   }
 }
+/* A sheet on a wide screen keeps one line of this, the fit and the menu, and leaves the exchanges to the page. Its
+   cards say which needs and offers match, so they come into view first. */
+@media (width > 37.5rem) {
+  .rc-comparison[data-brief] { grid-template-columns: minmax(0, 1fr) auto; align-items: center; border-block-start: 0; padding-block-start: 0; }
+  .rc-comparison[data-brief] > .rc-comparison-head { display: contents; }
+  .rc-comparison[data-brief] .rc-heading,
+  .rc-comparison[data-brief] .rc-align-list { display: none; }
+  .rc-comparison[data-brief] > .rc-stack { grid-area: 1 / 1; }
+}
 .rc-kind-list { display: grid; gap: var(--space-3); margin: 0; padding: 0; list-style: none; }
 .rc-kind-list > li { display: grid; gap: var(--space-1); justify-items: start; }
 

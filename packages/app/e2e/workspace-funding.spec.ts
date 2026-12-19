@@ -210,7 +210,7 @@ test("a refused workspace comparison leaves the existing draft intact", async ({
   expect(await deviceState(page)).toEqual(before);
 });
 
-test("a public card compares current listings without opening or saving a different initiative", async ({ page }) => {
+test("a public card compares current listings without opening or saving a different initiative", async ({ page }, info) => {
   const did = "did:plc:aaaaaaaaaaaaaaaaaaaaaaaa";
   const key = "3n2t7jfkyl72j";
   const uri = `at://${did}/org.hypercerts.collection/${key}`;
@@ -226,7 +226,7 @@ test("a public card compares current listings without opening or saving a differ
   });
   let withdrawn = false;
   await fixtureAccount(page, greenGoods);
-  await page.route("**/api/public-projects?**", route => route.fulfill({ json: {
+  await page.route("**/api/public-projects**", route => route.fulfill({ json: {
     index: { status: "bounded", checkedAt, total: 1 }, next: null,
     projects: [{ ...project, passages: ["We restore stream banks."] }],
   } }));
@@ -266,6 +266,22 @@ test("a public card compares current listings without opening or saving a differ
   await expect(pairs).toHaveCount(0);
   await expect(main.getByText("200 native seedlings")).toBeVisible();
   expect(await deviceState(page)).toEqual(before);
+
+  // Over the list, a wide screen's sheet says it in one line and on the cards. The exchanges are on the page (DL-162).
+  await page.goto("/initiatives");
+  await page.getByRole("link", { name: project.name }).click();
+  const sheet = page.getByRole("dialog", { name: project.name });
+  await expect(comparedWith(sheet)).toHaveText("Compared with River Keepers");
+  await expect(sheet.getByText("You need this")).toBeVisible();
+  const wide = info.project.name === "wide";
+  await expect(sheet.locator(".rc-align-card").filter({ visible: true })).toHaveCount(wide ? 0 : 2);
+  await expect(sheet.getByRole("heading", { name: "How You Align" })).toHaveCount(wide ? 0 : 1);
+  if (wide) expect((await sheet.locator(".rc-comparison").boundingBox())!.height, "one line").toBeLessThan(60);
+  await expectAccessible(page, "an initiative's sheet, compared");
+  await sheet.getByRole("link", { name: "View Full Details" }).click();
+  await expect(pairs.filter({ visible: true })).toHaveCount(2);
+  await expect(comparedWith(main)).toHaveText("Compared with River Keepers");
+
   withdrawn = true;
   await page.reload();
   await expect(comparedWith(main)).toHaveText("Compared with River Keepers");

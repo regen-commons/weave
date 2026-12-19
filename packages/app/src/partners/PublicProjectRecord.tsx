@@ -163,7 +163,8 @@ function useInitiativeDetail(uri: string | undefined): [Detail, () => void] {
  * A fresh public answer supplies both the cards on screen and the evidence compared with them. The description leads,
  * then every need and offer is a card in the open, as a sheet and as a page (DL-162). As a page on a wide screen, the
  * side panel holds the actions and how the initiative aligns with the person's own, beside the rest as it scrolls; on
- * a phone that comes between the description and the needs. A sheet's one main action opens the page.
+ * a phone that comes between the description and the needs. A sheet on a wide screen keeps one line of it, as its
+ * cards say which needs and offers match. A sheet's one main action opens the page.
  */
 function ProjectBody({ card, detail, retry, links, presentation, actions }: {
   card: PublicProjectCard; detail: Detail; retry: () => void; links: readonly PublicInitiativeLink[];
@@ -226,14 +227,14 @@ function ProjectBody({ card, detail, retry, links, presentation, actions }: {
     </div>
   );
   const align = found && (comparison.empty ? (
-    <section className="rc-comparison" aria-labelledby="align-start">
+    <section className="rc-comparison" data-brief={!page || undefined} aria-labelledby="align-start">
       <Align id="align-start" />
       <p className="rc-meta">Describe your initiative to see what you could exchange.</p>
       <div className="rc-action-bar"><DescribeDoor variant="secondary" /></div>
     </section>
   ) : (
     <RecordComparison comparison={comparison} title="How You Align" prompt="Choose one of your initiatives to see what you could exchange."
-      fit={aligned.length > 0 && <AlignFit items={aligned} />}>
+      brief={!page} fit={aligned.length > 0 && <AlignFit items={aligned} />}>
       {aligned.length > 0 ? <AlignList items={aligned} onOpen={openAligned} /> : (
         <p className="rc-meta">{fit
           ? "No clear fit with this initiative’s public work or listings."

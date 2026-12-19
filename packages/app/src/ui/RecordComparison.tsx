@@ -9,7 +9,7 @@ import { useSectionTag } from "./section-level.ts";
  * How a record compares with one of the person's initiatives. The menu that picks it is the app's own, as Change
  * Initiative on Funding is (DL-100, DL-162). The choice is for the open record only, as a sheet or as a page.
  */
-export function RecordComparison({ comparison, title, prompt, fit, children }: {
+export function RecordComparison({ comparison, title, prompt, fit, brief, children }: {
   comparison: Comparison;
   /** What the section says, such as How You Align. */
   title: string;
@@ -17,6 +17,8 @@ export function RecordComparison({ comparison, title, prompt, fit, children }: {
   prompt: string;
   /** How well the two fit, on the line that names the one compared with. */
   fit?: ReactNode;
+  /** In a sheet on a wide screen, one line alone: the cards below say what matches, and the page shows the rest (DL-162). */
+  brief?: boolean;
   children: ReactNode;
 }) {
   const id = useId();
@@ -24,7 +26,7 @@ export function RecordComparison({ comparison, title, prompt, fit, children }: {
   const { options, value, choice, choose, loading, problem } = comparison;
   if (!options.length && !problem) return loading ? <LinesSkeleton label="Opening your initiatives" lines={2} /> : null;
   return (
-    <section className="rc-comparison" aria-labelledby={id}>
+    <section className="rc-comparison" data-brief={brief || undefined} aria-labelledby={id}>
       <div className="rc-comparison-head">
         <Heading className="rc-heading" data-size="section" id={id}>{title}</Heading>
         {options.length > 0 && (
