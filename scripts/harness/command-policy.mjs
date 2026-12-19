@@ -7,6 +7,7 @@
 // Usage: node scripts/harness/command-policy.mjs claude|codex < hook-event.json
 // "block" stops the command in both harnesses. "ask" asks the person in Claude Code
 // and blocks in Codex, which has no confirmation step, so the person runs it there.
+import { spawnSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 import { basename, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
@@ -306,6 +307,49 @@ function nestedScript(executable, args) {
   return script && !script.dynamic ? script.value : undefined;
 }
 
+const MERGE_PATH = /\/pulls\/\d+\/merge$/;
+const MERGE_VALUE_OPTIONS = new Set(["-R", "--repo", "-b", "--body", "-F", "--body-file", "-t", "--subject", "-A", "--author-email", "--match-head-commit"]);
+const MERGE_POLICY = new URL("../../.agents/merge-policy.json", import.meta.url);
+
+/** The branch agents merge into without asking, from the merge policy; none when it cannot be read. */
+function integrationBranch() {
+  try { return JSON.parse(readFileSync(MERGE_POLICY, "utf8")).integrationBranch || null; }
+  catch { return null; }
+}
+
+/** The base branch of the pull request a `gh pr merge` or merge API call names, or null when GitHub does not say. */
+function mergeBase(values) {
+  let query;
+  if (values[1] === "api") {
+    query = ["api", values.find((value) => MERGE_PATH.test(value)).replace(/\/merge$/, ""), "--jq", ".base.ref"];
+  } else {
+    let selector;
+    let repository;
+    for (let index = 3; index < values.length; index++) {
+      const value = values[index];
+      if (value === "-R" || value === "--repo") repository = values[++index];
+      else if (value.startsWith("--repo=")) repository = value.slice("--repo=".length);
+      else if (MERGE_VALUE_OPTIONS.has(value)) index++;
+      else if (!value.startsWith("-") && selector === undefined) selector = value;
+    }
+    query = ["pr", "view", ...(selector ? [selector] : []), ...(repository ? ["--repo", repository] : []), "--json", "baseRefName", "--jq", ".baseRefName"];
+  }
+  // HOOK_GH lets the tests answer in place of GitHub.
+  const result = spawnSync(process.env.HOOK_GH || "gh", query, { encoding: "utf8", timeout: 8000 });
+  return result.status === 0 ? result.stdout.trim() || null : null;
+}
+
+/**
+ * A merge into the integration branch passes: AGENTS.md lets a pull request merge there
+ * once it is ready. Any other base asks, and so does an `--admin` merge, which skips the
+ * branch rules, and a pull request whose base cannot be read.
+ */
+function mergeDecision(values) {
+  const integration = integrationBranch();
+  if (integration && !values.includes("--admin") && mergeBase(values) === integration) return null;
+  return ask(`Merging anywhere but ${integration ? `\`${integration}\`` : "the integration branch"} needs the person's explicit approval for this pull request.`);
+}
+
 function commandDecision(executable, values, words) {
   if (executable === "bun" && values[1] === "test") {
     return block("Use `bun run test`, never `bun test`: the suites run under `node --test`.");
@@ -313,8 +357,8 @@ function commandDecision(executable, values, words) {
   const inputRead = words.some((word) => word.inputFile && !word.dynamic && isSecretPath(word.value));
   if (inputRead || filesRead(executable, values.slice(1)).some(isSecretPath)) return block(SECRET_READ);
   if (executable === "git") return gitDecision(values);
-  if (executable === "gh" && ((values[1] === "pr" && values[2] === "merge") || (values[1] === "api" && values.some((value) => /\/pulls\/\d+\/merge$/.test(value))))) {
-    return ask("Merging needs the person's explicit approval for this pull request.");
+  if (executable === "gh" && ((values[1] === "pr" && values[2] === "merge") || (values[1] === "api" && values.some((value) => MERGE_PATH.test(value))))) {
+    return mergeDecision(values);
   }
   if (executable === "vercel" && (values.includes("--prod") || values.includes("--target=production") || values.some((value, index) => value === "--target" && values[index + 1] === "production") ||
     ["promote", "rollback", "redeploy", "alias", "dns", "domains", "env", "remove", "rm"].includes(values[1]))) {
