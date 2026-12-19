@@ -159,6 +159,8 @@ test("both daily jobs are still trying when a visitor has given up", { timeout: 
   const jobs = [connectProjectIndex(url), connectPulseJob(url, undefined)]
     .map((job) => assert.rejects(job, /^Error: index_database_role_required$/).finally(() => { waiting--; }));
   await assert.rejects(connectPublicInitiativeReader(url), /^Error: index_database_role_required$/);
+  // A job with only a visitor's patience would stop within moments of the visitor.
+  await new Promise((resolve) => setTimeout(resolve, 750));
   assert.equal(waiting, 2);
   // Let in, they fail at once: this server has no role to show them.
   full = false;
