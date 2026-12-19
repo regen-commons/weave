@@ -2,6 +2,7 @@ import { useEffect, useId, useRef, type FormEvent } from "react";
 import { suggestEntryKinds } from "../intake/keywords.ts";
 import { CAPITALS } from "../capitals.ts";
 import { ASK_DESCRIPTION_LIMIT, SCOPES, STATUS, TERMS, URGENCY, type AskForm, type AskKind } from "../intake/contracts.ts";
+import { ASK_TITLE_LIMIT, formWords, hasSecondLine, wordsInForm } from "../intake/ask-words.ts";
 import { nearLimit } from "../describe/said.ts";
 import type { AskFormField } from "../intake/state.ts";
 
@@ -30,9 +31,12 @@ export function AskEditor({
 }) {
   const id = useId();
   const manualKinds = useRef(value.capitalForms.length > 0);
+  // A second line is asked for no more (DL-162). One written earlier stays, to read, change or clear.
+  const secondLine = useRef(hasSecondLine(value)).current;
+  const words = secondLine ? value.title : formWords(value);
   const form = useRef<HTMLFormElement>(null);
   useEffect(() => {
-    form.current?.querySelector<HTMLInputElement>("input")?.focus();
+    form.current?.querySelector<HTMLElement>("textarea, input")?.focus();
   }, []);
   // A save that failed on one field moves the focus there, where its error is read with it.
   useEffect(() => {
@@ -54,8 +58,14 @@ export function AskEditor({
   const set = <K extends keyof AskForm>(key: K, next: AskForm[K]) => {
     if (key === "capitalForms") manualKinds.current = true;
     const updated = { ...value, [key]: next };
-    if (!manualKinds.current && (key === "title" || key === "description"))
+    if (!manualKinds.current && key === "description")
       updated.capitalForms = suggestEntryKinds(updated.title, updated.description);
+    onChange(updated);
+  };
+  /** The one text, kept as typed in the two fields the stored form has. */
+  const setWords = (next: string) => {
+    const updated = { ...value, ...(secondLine ? { title: next } : wordsInForm(next)) };
+    if (!manualKinds.current) updated.capitalForms = suggestEntryKinds(next, secondLine ? updated.description : null);
     onChange(updated);
   };
   function text(
@@ -77,14 +87,14 @@ export function AskEditor({
     const attrs = {
       className: "rc-input",
       id: `${id}-${key}`,
-      value: value[key],
+      value: key === "title" ? words : value[key],
       maxLength: max,
       required: key === "title",
       disabled,
       "aria-describedby": described(key, hint ? `${id}-${key}-hint` : undefined),
       "aria-invalid": (error && errorField === key) || undefined,
       onChange: (event: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) =>
-        set(key, event.target.value),
+        key === "title" ? setWords(event.target.value) : set(key, event.target.value),
     };
     return (
       <div className="rc-field">
@@ -131,13 +141,19 @@ export function AskEditor({
         onSave();
       }}
     >
-      {text("title", kind === "needs" ? "What you need" : "What you can offer", 140)}
-      {/* A description written before the shorter limit keeps its length until it is changed (DL-111). */}
+      {/* Words written before the shorter limit keep their length until they are changed (DL-111). */}
       {text(
+        "title",
+        kind === "needs" ? "What you need" : "What you can offer",
+        secondLine ? ASK_TITLE_LIMIT : Math.max(ASK_DESCRIPTION_LIMIT, words.length),
+        `${secondLine ? "" : `Up to ${ASK_DESCRIPTION_LIMIT} characters. `}${nearLimit(words.length, secondLine ? ASK_TITLE_LIMIT : ASK_DESCRIPTION_LIMIT)}`.trim() || undefined,
+        true,
+      )}
+      {secondLine && text(
         "description",
         "In a line",
         Math.max(ASK_DESCRIPTION_LIMIT, value.description.length),
-        `Optional, up to ${ASK_DESCRIPTION_LIMIT} characters. ${nearLimit(value.description.length, ASK_DESCRIPTION_LIMIT)}`.trim(),
+        `Clear this if the words above say it all. ${nearLimit(value.description.length, ASK_DESCRIPTION_LIMIT)}`.trim(),
         true,
       )}
       <fieldset

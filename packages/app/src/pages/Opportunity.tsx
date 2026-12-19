@@ -173,7 +173,7 @@ export function Opportunity({
       </p>
       <FundingIntro lead={lead} description={fund.description} />
       {comparison.empty && <div className="rc-action-bar"><DescribeDoor variant="secondary" /></div>}
-      <RecordComparison comparison={comparison}>
+      <RecordComparison comparison={comparison} title="How It Fits" prompt="Choose one of your initiatives to see how this fits.">
         {catalog.ranking ? (
           <LinesSkeleton label="Comparing your card on this device" lines={2} />
         ) : result ? (

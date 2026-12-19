@@ -1,5 +1,6 @@
 // The describe flow's steps, shared by the flow tests, the axe scan and the screenshots.
-import { expect, type Page } from "@playwright/test";
+import AxeBuilder from "@axe-core/playwright";
+import { expect, type Locator, type Page } from "@playwright/test";
 
 /** What a person types on step 1 in every test: a name, a place and what the initiative does. */
 export const RIVER_KEEPERS = "We are River Keepers, based in Nairobi, Kenya. We restore the riverbank with young people every Saturday.";
@@ -10,6 +11,22 @@ export const field = (page: Page, name: string) => page.getByRole("textbox", { n
 export const continueButton = (page: Page) => page.getByRole("button", { name: "Continue", exact: true });
 /** The cards on a list: its own items, not the lists inside each card. */
 export const cards = (page: Page, list: "Your needs" | "Your offers") => page.locator(`ul[aria-label="${list}"] > li`);
+
+/** axe's WCAG 2.2 AA rules on the page as it is drawn now. A failure lists each rule, its impact and the elements. */
+export async function expectAccessible(page: Page, where: string) {
+  const { violations } = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"]).analyze();
+  const report = violations.map((v) => `${v.id} (${v.impact}): ${v.help}\n${v.nodes.slice(0, 5).map((n) => `    ${n.target.join(" ")}`).join("\n")}`);
+  expect(report, `axe found WCAG 2.2 AA problems on ${where}:\n${report.join("\n")}`).toEqual([]);
+}
+
+/** The line that says which initiative an open record is compared with. */
+export const comparedWith = (record: Locator) => record.getByText(/^Compared with /u);
+/** Picks another initiative for an open record in its own menu, and closes the menu. */
+export async function compareWith(record: Locator, initiative: string) {
+  await record.getByRole("button", { name: /^(Change|Choose) Initiative$/u }).click();
+  await record.getByRole("radio", { name: initiative }).check();
+  await record.page().keyboard.press("Escape");
+}
 
 /**
  * Types into a step's box and adds what it says, as a person does with the keyboard. The step is

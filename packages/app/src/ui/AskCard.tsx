@@ -2,6 +2,7 @@ import { CAPITALS } from "../capitals.ts";
 import { entryId, suggestedEntry, suggestionSource, type CapitalForm } from "../intake/ask-page.ts";
 import type { AskItem, AskKind } from "../intake/contracts.ts";
 import { askExtras } from "../intake/presentation.ts";
+import { askWords } from "../intake/ask-words.ts";
 import { Icon } from "./Icon.tsx";
 
 /**
@@ -51,6 +52,7 @@ export function AskCard({
   const suggested = suggestedEntry(item);
   const chosen = CAPITALS.filter((capital) => item.value.capitalForms.includes(capital.key));
   const extras = askExtras(item.value, kind);
+  const words = askWords(item.value.title, item.value.description);
   return (
     <article
       className="rc-card rc-ask-card"
@@ -59,11 +61,9 @@ export function AskCard({
       aria-labelledby={entryId(item.id, "title")}
     >
       <h3 className="rc-ask-title" id={entryId(item.id, "title")}>
-        {item.value.title}
+        {words.text}
       </h3>
-      {item.value.description && item.value.description !== item.value.title && (
-        <p>{item.value.description}</p>
-      )}
+      {words.more && <p>{words.more}</p>}
       {chosen.length ? (
         <ul className="rc-tag-list" aria-label="Kinds of support">
           {chosen.map((capital) => (

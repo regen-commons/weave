@@ -1,3 +1,4 @@
+import { openingWords } from "./ask-words.ts";
 import {
   ASK_DESCRIPTION_LIMIT,
   ASK_LIMIT,
@@ -91,8 +92,6 @@ export function suggestEntryKinds(title: string, description: string | null): (k
  * into its items and a pasted description is read from its sentences that ask for this step
  * (`typed-list.ts`); without one, the words are split at lines, sentences and some commas.
  */
-/** The longest title a card holds. */
-const TITLE_LIMIT = 140;
 /**
  * A card's title and description from the words it came from. The title is the words when they
  * fit, and the description is then empty. Otherwise the title is as many words as fit, cut
@@ -101,10 +100,7 @@ const TITLE_LIMIT = 140;
  */
 export function cardText(words: string): { title: string; description: string | null } {
   const whole = words.replace(/\s+/gu, " ").trim();
-  // The last space within the limit, or the one just after it when a word ends there.
-  const space = whole.slice(0, TITLE_LIMIT + 1).lastIndexOf(" ");
-  const cut = space > 0 ? whole.slice(0, space).replace(/[\s,;:]+$/u, "") : "";
-  const title = whole.length <= TITLE_LIMIT ? whole : cut || whole.slice(0, TITLE_LIMIT).trimEnd();
+  const title = openingWords(whole);
   // What follows the cut, without the comma or space the title left behind.
   const rest = whole.slice(title.length).replace(/^[\s,;:]+/u, "");
   return { title, description: rest ? rest.slice(0, ASK_DESCRIPTION_LIMIT) : null };

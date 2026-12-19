@@ -1,14 +1,15 @@
-import { useEffect, useRef, useState } from "react";
-import { bounceAtEdges } from "@regen-commons/design-system/carousel";
 import { CAPITALS } from "../capitals.ts";
+import { askWords } from "../intake/ask-words.ts";
 import type { SectionTag } from "./section-level.ts";
 import { Tag } from "./Tag.tsx";
+import { useSwipeRow } from "./use-swipe-row.ts";
 
 /** One read-only need or offer as a card shows it. */
 export interface AskCardItem {
   readonly key: string;
+  /** The words as they are stored: a title, and a description where they are longer or say more. */
   readonly title: string;
-  readonly description?: string | undefined;
+  readonly description?: string | null | undefined;
   /** One line of terms, such as where and on what terms, or when it was listed. */
   readonly terms?: string | undefined;
   readonly capitals: readonly string[];
@@ -27,26 +28,14 @@ export function AskCards({ kind, items, label, Heading }: {
   label: string;
   Heading: SectionTag;
 }) {
-  const list = useRef<HTMLUListElement>(null);
-  const [scrolls, setScrolls] = useState(false);
-  useEffect(() => {
-    const element = list.current;
-    if (!element) return;
-    const row = bounceAtEdges(element);
-    const measure = () => setScrolls(element.scrollWidth > element.clientWidth + 1);
-    measure();
-    const observer = typeof ResizeObserver === "function" ? new ResizeObserver(measure) : null;
-    observer?.observe(element);
-    return () => { row.dispose(); observer?.disconnect(); };
-  }, [items.length]);
+  const row = useSwipeRow(items.length);
   return (
-    <ul ref={list} className="rc-ask-list" data-layout="pair" aria-label={label} tabIndex={scrolls ? 0 : undefined}>
-      {items.map((item) => (
+    <ul {...row} className="rc-ask-list" data-layout="pair" aria-label={label}>
+      {items.map((item) => ({ ...item, words: askWords(item.title, item.description) })).map((item) => (
         <li key={item.key}>
           <article className="rc-card rc-ask-card" data-kind={kind}>
-            <Heading className="rc-ask-title">{item.title}</Heading>
-            {/* A description that only repeats the title says nothing more. */}
-            {item.description && item.description.trim() !== item.title.trim() && <p>{item.description}</p>}
+            <Heading className="rc-ask-title">{item.words.text}</Heading>
+            {item.words.more && <p>{item.words.more}</p>}
             {item.terms && <p className="rc-ask-terms">{item.terms}</p>}
             <div className="rc-ask-foot">
               {item.capitals.length ? (

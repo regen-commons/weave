@@ -51,6 +51,12 @@ function useProjectComparison(record: CertifiedRecord | undefined, partners: boo
   return record && read?.record === record ? read : undefined;
 }
 
+/**
+ * The pick made on the initiative last compared. Its sheet and its page are the same record, so View Full Details
+ * and Back keep the pick (DL-162). It lasts while the app is open, and another initiative starts afresh.
+ */
+let kept: { readonly projectUri: string; readonly picked: string } | null = null;
+
 /** A record owns only its selection. Re-resolve it against current permissions on every render. */
 export function useComparison({ browsing = false, workspaceId = null, projectUri }: {
   browsing?: boolean; workspaceId?: string | null; projectUri?: string;
@@ -81,7 +87,11 @@ export function useComparison({ browsing = false, workspaceId = null, projectUri
       listed.some(card => standsForProject(card, record.uri, null))) continue;
     options.push({ id: record.uri, uri: record.uri, name: record.name, project: record });
   }
-  const [picked, choose] = useState<string>();
+  const [picked, setPicked] = useState(() => projectUri && kept?.projectUri === projectUri ? kept.picked : undefined);
+  function choose(next: string) {
+    if (projectUri) kept = { projectUri, picked: next };
+    setPicked(next);
+  }
   const initial = browsing ? NO_INITIATIVE : workspaceId !== null ? workspaceChoiceId(workspaceId) : draft.id;
   const selected = picked ?? initial;
   // A workspace URL can arrive before the account list. The workspace adapter verifies access itself.

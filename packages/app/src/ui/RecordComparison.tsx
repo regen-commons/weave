@@ -2,38 +2,56 @@ import { useId, type ReactNode } from "react";
 import type { Comparison } from "../initiative/use-comparison.ts";
 import { NO_INITIATIVE } from "../funding/subject.ts";
 import { LinesSkeleton } from "./CardSkeleton.tsx";
+import { RadioMenu } from "./RadioMenu.tsx";
+import { useSectionTag } from "./section-level.ts";
 
-/** The selection is scoped to the open record, including when it was opened as a page. */
-export function RecordComparison({ comparison, children }: { comparison: Comparison; children: ReactNode }) {
+/**
+ * How a record compares with one of the person's initiatives. The menu that picks it is the app's own, as Change
+ * Initiative on Funding is (DL-100, DL-162). The choice is for the open record only, as a sheet or as a page.
+ */
+export function RecordComparison({ comparison, title, prompt, fit, children }: {
+  comparison: Comparison;
+  /** What the section says, such as How You Align. */
+  title: string;
+  /** What choosing an initiative would show, where none is chosen. */
+  prompt: string;
+  /** How well the two fit, on the line that names the one compared with. */
+  fit?: ReactNode;
+  children: ReactNode;
+}) {
   const id = useId();
-  const { options, value, choose, loading, problem } = comparison;
+  const Heading = useSectionTag();
+  const { options, value, choice, choose, loading, problem } = comparison;
   if (!options.length && !problem) return loading ? <LinesSkeleton label="Opening your initiatives" lines={2} /> : null;
   return (
-    <section className="rc-comparison" aria-label="Compare initiatives">
-      {options.length > 0 && (
-        <div className="rc-comparison-picker">
-          <div>
-            <label htmlFor={id}>Compare with</label>
-            <span className="rc-meta" id={`${id}-hint`}>This card only</span>
-          </div>
-          <select id={id} className="rc-input" aria-describedby={`${id}-hint`} value={value}
-            onChange={event => choose(event.target.value)}>
-            {!value && <option value="" disabled>Choose an initiative</option>}
-            {options.map(option => (
-              <option key={option.id} value={option.id}>
-                {option.name}{option.workspaceId ? " (team)" : option.project ? " (Certified)" : ""}
-              </option>
-            ))}
-            <option value={NO_INITIATIVE}>No initiative</option>
-          </select>
-        </div>
-      )}
-      {(problem || loading || comparison.choice) && (
-        <div aria-live="polite" className="rc-stack" key={value}>
-          {problem ? <p className="rc-meta">{problem}</p> :
-            loading ? <LinesSkeleton label="Opening initiative" lines={2} /> : children}
-        </div>
-      )}
+    <section className="rc-comparison" aria-labelledby={id}>
+      <div className="rc-comparison-head">
+        <Heading className="rc-heading" data-size="section" id={id}>{title}</Heading>
+        {options.length > 0 && (
+          <RadioMenu
+            label={choice ? "Change Initiative" : "Choose Initiative"}
+            legend="Compare with"
+            size="sm"
+            align="end"
+            options={[
+              ...options.map((option) => ({
+                value: option.id, label: `${option.name}${option.workspaceId ? " (team)" : option.project ? " (Certified)" : ""}`,
+              })),
+              { value: NO_INITIATIVE, label: "No initiative" },
+            ]}
+            value={value || undefined}
+            onChange={choose}
+          />
+        )}
+      </div>
+      <div aria-live="polite" className="rc-stack" key={value}>
+        {choice && !problem && (
+          <div className="rc-comparison-line">{fit}<p className="rc-meta">Compared with <strong>{choice.name}</strong></p></div>
+        )}
+        {problem ? <p className="rc-meta">{problem}</p> :
+          loading ? <LinesSkeleton label="Opening initiative" lines={2} /> :
+            choice ? children : <p className="rc-meta">{prompt}</p>}
+      </div>
     </section>
   );
 }

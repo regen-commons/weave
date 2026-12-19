@@ -46,8 +46,11 @@ person's browser does.
   press after Stop; and changing a checked card's name, which comes straight back to the
   card with one Continue.
 - **`initiative-page.spec.ts`**: a public initiative's page for someone with an initiative of
-  their own, with stand-in records: a long name in Compare with leaves every action in reach,
-  pictures are cropped to their frame, and a photo used twice shows once, at 360 and 1280.
+  their own, with stand-in records: a long name in the compare menu leaves every action in
+  reach, pictures are cropped to their frame, and a photo used twice shows once, at 360 and
+  1280. It also checks that needs and offers are cards of one height, that a card opens its
+  details and takes the focus back, and that View Full Details opens the page and Back
+  returns to the sheet.
 - **`axe.spec.ts`**: WCAG 2.2 AA (axe's `wcag2a` to `wcag22aa` rules) on every page a
   person can reach without an account, empty steps included, on a first visit and again
   with a checked card, in light and dark, at 360 and 1280. Each scan waits until the app

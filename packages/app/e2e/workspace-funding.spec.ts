@@ -1,6 +1,6 @@
 import { expect, test, type Page } from "@playwright/test";
 import { emptyFundingForm } from "../src/funding/contracts.ts";
-import { describeByTyping } from "./flow.ts";
+import { compareWith, comparedWith, describeByTyping, expectAccessible } from "./flow.ts";
 
 // Public project descriptions, with fixture accounts, membership and workspace documents.
 const greenGoods = {
@@ -168,11 +168,10 @@ for (const project of [greenGoods, techAndSun]) {
 
       await fundLinks.first().click();
       const details = page.getByRole("dialog");
-      const compare = details.getByRole("combobox", { name: "Compare with" });
-      await expect(compare.locator("option:checked")).toContainText(project.name);
+      await expect(comparedWith(details)).toContainText(project.name);
       await expect(details.locator(".rc-fit")).toHaveText(firstFit);
       await expect(details.locator("select[id^=condition-]")).toHaveCount(0);
-      await compare.selectOption("none");
+      await compareWith(details, "No initiative");
       await expect(details.locator(".rc-fit")).toHaveCount(0);
       await page.goBack();
       await expect(main.getByText(`Showing what fits ${project.name}.`)).toBeVisible();
@@ -192,7 +191,7 @@ for (const project of [greenGoods, techAndSun]) {
       const detailHref = await fundLinks.first().getAttribute("href");
       expect(detailHref).toContain(`workspace=${project.id}`);
       await page.goto(detailHref!);
-      await expect(main.getByRole("combobox", { name: "Compare with" }).locator("option:checked")).toContainText(project.name);
+      await expect(comparedWith(main)).toContainText(project.name);
       await expect(main.locator(".rc-fit")).toHaveText(firstFit);
       await expect(main.locator("select[id^=condition-]")).toHaveCount(0);
       expect(await deviceState(page)).toEqual(before);
@@ -240,19 +239,36 @@ test("a public card compares current listings without opening or saving a differ
   const before = await deviceState(page);
   await page.goto(path);
   const main = page.getByRole("main");
-  const picker = main.getByRole("combobox", { name: "Compare with" });
-  await expect(picker.locator("option:checked")).toHaveText("River Keepers");
-  await expect(main.locator(".rc-exchange")).toHaveCount(2);
+  await expect(comparedWith(main)).toHaveText("Compared with River Keepers");
+  // Each exchange shows both sides in the side panel, and its card in the list says it fits (DL-162).
+  const pairs = main.locator(".rc-step-aside .rc-align-card");
+  await expect(pairs).toHaveCount(2);
+  await expect(pairs.filter({ hasText: "They offer" })).toContainText("200 native seedlings");
+  await expect(pairs.filter({ hasText: "They offer" })).toContainText("You need");
+  const offers = main.getByRole("region", { name: /^What They Can Offer/u });
+  await expect(offers.getByText("You need this")).toBeVisible();
+  for (const colorScheme of ["light", "dark"] as const) {
+    await page.emulateMedia({ colorScheme });
+    await expectAccessible(page, `an initiative compared with yours, ${colorScheme}`);
+  }
+  await pairs.filter({ hasText: "They offer" }).getByRole("button").click();
+  const details = page.getByRole("dialog", { name: "What They Can Offer" });
+  await expect(details.getByRole("heading", { name: "How You Align" })).toBeVisible();
+  await expect(details.locator(".rc-align-mine")).toContainText("Native seedlings");
+  await expectAccessible(page, "an offer's details");
+  await page.keyboard.press("Escape");
+  await expect(details).toHaveCount(0);
+  await expect(pairs.filter({ hasText: "They offer" }).getByRole("button")).toBeFocused();
   await expect(main.locator(".rc-fit")).toHaveText("Strong fit");
   await expect(main.getByText("Get In Touch")).toHaveCount(0);
-  await picker.selectOption({ label: "Green Goods (team)" });
+  await compareWith(main, "Green Goods (team)");
   await expect(main.getByText(/no open needs or offers to compare/u)).toBeVisible();
-  await expect(main.locator(".rc-exchange")).toHaveCount(0);
+  await expect(pairs).toHaveCount(0);
   await expect(main.getByText("200 native seedlings")).toBeVisible();
   expect(await deviceState(page)).toEqual(before);
   withdrawn = true;
   await page.reload();
-  await expect(picker.locator("option:checked")).toHaveText("River Keepers");
+  await expect(comparedWith(main)).toHaveText("Compared with River Keepers");
   await expect(main.getByText("200 native seedlings")).toHaveCount(0);
   await expect(main.getByText("Nothing listed yet.")).toHaveCount(0);
   await expect(main.getByText("Describe Your Initiative")).toHaveCount(0);

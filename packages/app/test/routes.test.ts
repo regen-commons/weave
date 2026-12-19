@@ -7,6 +7,7 @@ import {
   INTAKE_STEPS,
   matchRoute,
   navLabel,
+  fullVisit,
   nextVisit,
   pathTo,
   readVisit,
@@ -102,6 +103,14 @@ test("a record comes up over the page it was opened from, and is a page of its o
   // Opened from another record's own page: that page is not a list to come up over.
   assert.equal(sheetBackground(fund, { from: "/initiatives/orchard", hops: 1 }), null);
   assert.equal(sheetBackground(matchRoute("/initiatives/orchard")!, null), null);
+  // View Full Details: the same address again, as a page, with its list still the way back (DL-162).
+  const full = fullVisit("/initiatives/orchard", { from: "/initiatives?q=seed", hops: 1 });
+  assert.deepEqual(full, { from: "/initiatives?q=seed", hops: 2, full: true });
+  assert.equal(sheetBackground(matchRoute("/initiatives/orchard")!, full), null, "a page, though it was reached from inside the app");
+  assert.deepEqual(readVisit({ ...full, key: "k-1" }), full, "kept when the page is reloaded");
+  assert.deepEqual(readVisit({ from: "/initiatives", hops: 1, full: "yes" }), { from: "/initiatives", hops: 1 });
+  // Another record opened from that page is not itself opened in full.
+  assert.equal(nextVisit("/initiatives/orchard", full, "/initiatives/meadow", false)?.full, undefined);
   // As a page, a record has its list one level up, in the back link and the breadcrumbs.
   assert.deepEqual(backTarget(fund, null), { label: "Funding", href: "/funding", hops: 0 });
   assert.deepEqual(breadcrumbTrail(matchRoute("/initiatives/orchard")), [{ label: "Initiatives", href: "/initiatives" }]);
