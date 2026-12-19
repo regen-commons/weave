@@ -65,7 +65,7 @@ Prototype implementation questions:
 | ID | Question | Recommendation | Owner | Needed by | Status |
 |---|---|---|---|---|---|
 | D29 | Where do a fund's structured partner asks come from, and how is a team scored beyond two partners? | Start with labelled fixture asks. Propose steward-entered or steward-checked requirements, each traced to an official funder source; assistant extraction may propose, never silently publish. Confirm the catalog format and extend spec 7.4 with distinct gap coverage, duplicate-candidate handling and explained team fit before real team slots. Do not infer eligibility from a picked team. | Catalog steward and technical specification owner, coordinated by the lead builder | Step 5 fixtures; before live team slots | Open |
-| D30 | Which images appear in the app: uploads, site previews or both, and who checks them? | Plan for both only after consent, rights, moderation and storage ownership are agreed. Until then use labelled synthetic placeholders and no third-party photos; the prototype's Unsplash images are not app assets. | Maker, with a council-named content steward and storage owner | Before real media in Steps 1 and 6 | Open |
+| D30 | Which images appear in the app: uploads, site previews or both, and who checks them? | Plan for both only after consent, rights, moderation and storage ownership are agreed. Until then use labelled synthetic placeholders and no third-party photos; the prototype's Unsplash images are not app assets. | Maker, with a council-named content steward and storage owner | Before real media in Steps 1 and 6 | Decided in part (user, 18 December 2026): a public initiative shows the banner and work pictures its publisher shared on Certified, since sharing there builds a public profile ([DL-161](../../packages/design-system/decision-log.md#dl-161-an-initiative-shows-its-work-in-full-and-the-pictures-it-shared)). Uploads, site previews and who checks pictures stay open |
 | D31 | Can a shared initiative return to private while introductions are open? | Allow the visibility change and stop new discovery and requests immediately. The prototype keeps open introductions, but use that only as a labelled fixture default; the council must confirm recipient access, already disclosed content and retraction wording before a live implementation. | Council for privacy policy; lead builder for enforcement | Before live visibility changes with introductions | Open |
 | D32 | Which local models, download sizes and storage behaviour should replace the current tiering plan? | Benchmark the [smaller-download proposals](prototype/review-decisions.md#a-smaller-download) against golden fixtures and the spec's 95 percent schema gate. Verify licences, device sizes, storage limits, persistence, cancellation, resumption and removal. Prefer available local browser capabilities, including a speech pack the browser installs and manages ([15 November 2026](#browser-speech-packs-15-november-2026)); keep keyword mode working. Correct `SpeechRecognition.available()` to pass the required `langs` option in the implementation change. No model dependency, hosting or CSP change is approved here. | Technical specification owner, with the lead builder and device-test participants | Start of Step 3; real-user local-AI evidence by 20 November 2026 | Test |
 | D33 | Are typed locations public fields while bioregion, watershed and country remain derived proposals in pencil? | Keep the person's typed locations in the four public fields; show derived places separately for confirmation. Reconcile R4's optional pin or search and automatic attachment language with the pencil rule before implementing place assignment. | Maker and technical specification owner | Before derived place assignment | Open |
@@ -461,7 +461,8 @@ Publishing still needs the card saved as the project's workspace; the dialog say
 so before that save. Group projects publish from their team workspace, as before.
 A public initiative's page reads `GET /api/public-initiative`, which serves only
 confirmed, open, unexpired listings for the exact project AT URI and is never
-cached (DL-149). Banners and other images stay out until D30 is decided. Hosted
+cached (DL-149). Since 18 December 2026 it also serves the project's banner and
+its work's pictures (DL-161). Hosted
 Certified write consent, read-back and the `weave-public-support-listings.sql`
 candidate remain unapplied and unproven outside local fixtures.
 
@@ -593,7 +594,8 @@ found the same 14 under the first rule and after each narrowing: 13 by name and
   which on 19 November was always a street address, a plus code or
   coordinates. The project is still shown. These come from records other
   than the project's own, so each refresh rewrites them and a withdrawal
-  deletes them with the passages. Pictures still wait on D30, and an
+  deletes them with the passages. The list shows no pictures; an initiative's
+  own page shows the ones it shared (DL-161). An
   organization's links are never shown as the project's.
 - Amended 21 November 2026 ([DL-121](../../packages/design-system/decision-log.md#dl-121-initiatives-sorts-newest-first-oldest-first-or-by-name)):
   the list can also be sorted oldest first or by name. Newest first stays

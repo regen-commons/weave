@@ -3,13 +3,22 @@
 // repository and confirmed by reading them back. Until WEAVE_PUBLIC_PROJECTS_ENABLED=true and
 // WEAVE_INDEX_DATABASE_URL are set it answers `{ status: "off" }`, as the public list answers an `off` page.
 // Nothing is cached, in the browser or the CDN, so a withdrawal or an expiry is gone from the next answer.
+//
+// GET /api/public-initiative?uri=<project AT URI>&image=<slot> answers one of that project's pictures (DL-161):
+// its banner, or the picture of one of its own activities. Weave reads the blob the project's own record names
+// from its publisher's repository and passes the bytes on, so a page loads pictures from Weave alone and a
+// visitor's browser never calls the publisher's server. A browser may keep a picture for an hour.
 import { record } from "./account-contract.ts";
-import { createCertifiedProjectProvider, organizationLinks, type CertifiedProjectProvider } from "./certified-project-provider.ts";
+import { createCertifiedProjectProvider } from "./certified-project-provider.ts";
+import {
+  NO_PROJECT_DETAIL, readProjectDetail, readProjectPicture, type ProjectDetail, type ProjectDetailReader, type ProjectPictureReader,
+} from "./project-detail.ts";
 import { parseProjectUri } from "./project-uri.ts";
 import {
-  parsePublicInitiative, parsePublicInitiativeQuery, parsePublicSupportListing, PUBLIC_INITIATIVE_LISTINGS_MAX,
-  PUBLISHER_LINKS_MAX, isPublicInitiativeLink, type PublicInitiative, type PublicInitiativeLink,
-  type PublicInitiativeOff, type PublicSupportListing,
+  isPublicInitiativeLink, parseAboutBlocks, parseFounded, parseLanguages, parsePublicInitiative, parsePublicInitiativeImageQuery,
+  parsePublicInitiativeQuery, parsePublicInitiativeWorks, parsePublicSupportListing, parsePublisherAbout,
+  PUBLIC_INITIATIVE_LISTINGS_MAX, PUBLISHER_LINKS_MAX,
+  type PublicInitiative, type PublicInitiativeLink, type PublicInitiativeOff, type PublicSupportListing,
 } from "./public-initiative-contract.ts";
 import { connectPublicInitiativeReader, type PublicInitiativeReader, type StoredInitiative } from "./public-initiative-store.ts";
 import {
@@ -22,9 +31,23 @@ import { parseSupportListing } from "./support-publication.ts";
  * A read still running after this long fails, so visitors get a quick 503 instead of a hanging page.
  */
 const LOAD_TIMEOUT_MS = 5_000;
-/** Publisher links are read live and are optional: a slower read leaves them out rather than delaying the page. */
-const LINKS_TIMEOUT_MS = 1_500;
-const ORGANIZATION = "app.certified.actor.organization";
+/**
+ * The project's detail and the publisher's links are read live and are optional: a slower read leaves them out
+ * rather than delaying the page. The activity, read last, waits less, so a slow one costs only its dates.
+ */
+const DETAIL_TIMEOUT_MS = 2_000;
+const ACTIVITY_WAIT_MS = 1_200;
+const REFERENCE_WAIT_MS = 1_700;
+/** A picture is read whole before it is passed on. One that takes longer than this is not shown. */
+const PICTURE_TIMEOUT_MS = 8_000;
+/**
+ * A picture's own headers. A browser may keep it for an hour, so one taken down can still show there for that
+ * long; no shared cache keeps it. It is served as the picture its bytes are, to be drawn by Weave's pages only.
+ */
+const PICTURE_HEADERS = {
+  "Cache-Control": "private, max-age=3600", "X-Content-Type-Options": "nosniff", "Content-Disposition": "inline",
+  "Content-Security-Policy": "default-src 'none'; sandbox", "Cross-Origin-Resource-Policy": "same-origin",
+};
 /** Every answer, error or not: no browser or CDN copy can outlive a withdrawal. */
 const HEADERS = { "Cache-Control": "no-store", "X-Content-Type-Options": "nosniff" };
 const UNAVAILABLE = { error: "public_initiative_unavailable" };
@@ -33,47 +56,43 @@ function respond(status: number, body: unknown) {
   return Response.json(body, { status, headers: { ...HEADERS, ...(status === 405 ? { Allow: "GET" } : {}) } });
 }
 
-/** Reads the publisher's links for a project's repository DID. May reject or ignore the signal; the handler bounds it. */
-export type PublisherLinkReader = (did: string, signal: AbortSignal) => Promise<unknown>;
-
-/**
- * The web addresses on the organization record of the project's own repository, read through the Certified
- * read boundary: only plc.directory and the allowed PDS hosts are asked. An organization that is not public
- * shows none. A link's label is the record's own when it gives a valid one, otherwise the address's host.
- * Banners, avatars and every other image stay out: open decision D30 bars third-party images.
- */
-export function readPublisherLinks(provider: Pick<CertifiedProjectProvider, "readRepoRecord">): PublisherLinkReader {
-  return async (did, signal) => {
-    const read = await provider.readRepoRecord(did, ORGANIZATION, "self", signal);
-    if (!read.ok) return [];
-    const value = read.value.value;
-    if (value.$type !== ORGANIZATION || (value.visibility !== undefined && value.visibility !== "public") || value.unlisted === true)
-      return [];
-    return organizationLinks(value).map(({ url, label }): PublicInitiativeLink => ({ label: label ?? new URL(url).hostname, url }));
-  };
-}
-
 function within<T>(work: Promise<T>, ms: number): Promise<T> {
   let timer: ReturnType<typeof setTimeout> | undefined;
   const late = new Promise<never>((_, reject) => { timer = setTimeout(() => reject(Error("timeout")), ms); });
   return Promise.race([work, late]).finally(() => clearTimeout(timer));
 }
 
-/** The links a page may show, or none when they cannot be read in time. Never an error. */
-async function publisherLinks(read: PublisherLinkReader | null, did: string, request: Request, ms: number) {
-  if (!read) return [];
+/**
+ * The detail a page may add from the project's live records, or none when they cannot be read in time. Each part is
+ * checked on its own, so one the page may not show is left out without the rest. Never an error.
+ */
+async function liveDetail(read: ProjectDetailReader | null, uri: string, request: Request, ms: number): Promise<ProjectDetail> {
+  if (!read) return NO_PROJECT_DETAIL;
   const stop = new AbortController();
   try {
-    const links = await within(read(did, AbortSignal.any([request.signal, stop.signal, AbortSignal.timeout(ms)])), ms);
-    if (!Array.isArray(links)) return [];
-    const shown: PublicInitiativeLink[] = [];
-    for (const link of links) {
-      if (isPublicInitiativeLink(link) && !shown.some(({ url }) => url === link.url)) shown.push({ label: link.label, url: link.url });
-      if (shown.length === PUBLISHER_LINKS_MAX) break;
+    const value = record(await within(read(uri, AbortSignal.any([request.signal, stop.signal, AbortSignal.timeout(ms)])), ms));
+    const links: PublicInitiativeLink[] = [];
+    for (const link of Array.isArray(value.links) ? value.links : []) {
+      if (isPublicInitiativeLink(link) && !links.some(({ url }) => url === link.url)) links.push({ label: link.label, url: link.url });
+      if (links.length === PUBLISHER_LINKS_MAX) break;
     }
-    return shown;
+    const part = <T>(field: unknown, parse: (input: unknown) => T): T | undefined => {
+      if (field === undefined) return undefined;
+      try { return parse(field); } catch { return undefined; }
+    };
+    const about = part(value.about, parseAboutBlocks);
+    const languages = part(value.languages, parseLanguages);
+    const works = part(value.works, parsePublicInitiativeWorks);
+    const banner = value.banner === true ? true as const : undefined;
+    const publisherAbout = part(value.publisherAbout, parsePublisherAbout);
+    const founded = part(value.founded, parseFounded);
+    return {
+      links, ...(about ? { about } : {}), ...(languages ? { languages } : {}), ...(works ? { works } : {}),
+      ...(banner ? { banner } : {}),
+      ...(publisherAbout ? { publisherAbout } : {}), ...(founded ? { founded } : {}),
+    };
   } catch {
-    return [];
+    return NO_PROJECT_DETAIL;
   } finally {
     stop.abort();
   }
@@ -141,39 +160,65 @@ function currentListings(value: unknown, uri: string, at: number) {
 export function createPublicInitiative(options: {
   /** null while the public list is not switched on. A connection failure rejects. */
   reader(): Promise<PublicInitiativeReader | null>;
-  /** null when Weave has no Certified read boundary configured, and the page shows no publisher links. */
-  links(): PublisherLinkReader | null;
+  /**
+   * null when Weave has no Certified read boundary configured: the page then shows what the index holds, with no
+   * publisher links and no detail read live.
+   */
+  detail(): ProjectDetailReader | null;
+  /** null when Weave has no Certified read boundary configured: no project then has a picture. */
+  picture?(): ProjectPictureReader | null;
   now?: () => number;
   loadTimeoutMs?: number;
-  linksTimeoutMs?: number;
+  detailTimeoutMs?: number;
 }) {
   const now = options.now ?? Date.now;
   const loadTimeoutMs = options.loadTimeoutMs ?? LOAD_TIMEOUT_MS;
-  const linksTimeoutMs = options.linksTimeoutMs ?? LINKS_TIMEOUT_MS;
+  const detailTimeoutMs = options.detailTimeoutMs ?? DETAIL_TIMEOUT_MS;
   return async (request: Request): Promise<Response> => {
     if (request.method !== "GET") return respond(405, { error: "method_not_allowed" });
-    let uri: string;
-    try { uri = parsePublicInitiativeQuery(new URL(request.url)); }
-    catch { return respond(400, { error: "invalid_uri" }); }
+    const url = new URL(request.url);
+    const slot = url.searchParams.has("image");
+    let uri: string, image: string | null = null;
+    try {
+      if (slot) ({ uri, slot: image } = parsePublicInitiativeImageQuery(url));
+      else uri = parsePublicInitiativeQuery(url);
+    } catch { return respond(400, { error: "invalid_uri" }); }
     let stored: StoredInitiative | null;
     try {
       const reader = await options.reader();
-      if (!reader) return respond(200, { status: "off" } satisfies PublicInitiativeOff);
+      // With the public list off there is no project to show, so there is no picture either.
+      if (!reader) return image ? respond(404, { error: "not_found" }) : respond(200, { status: "off" } satisfies PublicInitiativeOff);
       stored = await within(reader.load(uri), loadTimeoutMs);
     } catch {
       return respond(503, UNAVAILABLE);
     }
     if (!stored) return respond(404, { error: "not_found" });
+    if (image) {
+      // Only a project the public list shows has pictures, and each is read from its own record every time.
+      const read = options.picture?.() ?? null;
+      if (!read) return respond(404, { error: "not_found" });
+      const stop = new AbortController();
+      try {
+        const picture = await within(read(uri, image, AbortSignal.any([request.signal, stop.signal, AbortSignal.timeout(PICTURE_TIMEOUT_MS)])), PICTURE_TIMEOUT_MS);
+        if (!picture) return respond(404, { error: "not_found" });
+        return new Response(picture.bytes, { status: 200, headers: { ...PICTURE_HEADERS, "Content-Type": picture.type } });
+      } catch {
+        return respond(503, UNAVAILABLE);
+      } finally {
+        stop.abort();
+      }
+    }
     let project: ReturnType<typeof projectOf>;
     try { project = projectOf(stored.project, uri); } catch { return respond(503, UNAVAILABLE); }
-    let links: PublicInitiativeLink[] = [];
-    try { links = await publisherLinks(options.links(), parseProjectUri(uri).did, request, linksTimeoutMs); } catch { /* None. */ }
+    let detail = NO_PROJECT_DETAIL;
+    try { detail = await liveDetail(options.detail(), uri, request, detailTimeoutMs); } catch { /* None. */ }
+    const { links, ...more } = detail;
     // Expiry is judged when the answer is made, after the slowest read.
     const at = now();
     let answer: PublicInitiative;
     try {
       const parsed = parsePublicInitiative({
-        project: { ...project, publisherLinks: links }, ...currentListings(stored.listings, uri, at),
+        project: { ...project, publisherLinks: links, ...more }, ...currentListings(stored.listings, uri, at),
         checkedAt: new Date(at).toISOString(),
       });
       if ("status" in parsed) throw Error("invalid_public_initiative");
@@ -197,22 +242,41 @@ function currentReader(): Promise<PublicInitiativeReader | null> {
   });
 }
 
-let links: PublisherLinkReader | null | undefined;
-function currentLinks(): PublisherLinkReader | null {
-  if (links !== undefined) return links;
+/** The Certified read boundary for public records, or null where it is not configured. */
+function publicProvider(timeoutMs: number) {
   const groupServiceOrigin = process.env.WEAVE_CERTIFIED_GROUP_ORIGIN;
   const groupPdsOrigin = process.env.WEAVE_CERTIFIED_GROUP_PDS_ORIGIN;
-  try {
-    links = groupServiceOrigin && groupPdsOrigin ? readPublisherLinks(createCertifiedProjectProvider({
-      groupServiceOrigin, groupPdsOrigin, timeoutMs: LINKS_TIMEOUT_MS,
-      pdsOrigins: process.env.WEAVE_CERTIFIED_PROJECT_PDS_ORIGINS?.split(",").map((origin) => origin.trim()).filter(Boolean),
-      // A public record is read with no one's authority, so no service token is ever minted here.
-      serviceAuth: async () => null,
-    })) : null;
-  } catch {
-    links = null;
-  }
-  return links;
+  if (!groupServiceOrigin || !groupPdsOrigin) return null;
+  return createCertifiedProjectProvider({
+    groupServiceOrigin, groupPdsOrigin, timeoutMs,
+    pdsOrigins: process.env.WEAVE_CERTIFIED_PROJECT_PDS_ORIGINS?.split(",").map((origin) => origin.trim()).filter(Boolean),
+    // A public record is read with no one's authority, so no service token is ever minted here.
+    serviceAuth: async () => null,
+  });
 }
 
-export const GET = createPublicInitiative({ reader: currentReader, links: currentLinks });
+let detail: ProjectDetailReader | null | undefined;
+function currentDetail(): ProjectDetailReader | null {
+  if (detail !== undefined) return detail;
+  try {
+    const provider = publicProvider(DETAIL_TIMEOUT_MS);
+    detail = provider ? readProjectDetail(provider, { activityWaitMs: ACTIVITY_WAIT_MS, referenceWaitMs: REFERENCE_WAIT_MS }) : null;
+  } catch {
+    detail = null;
+  }
+  return detail;
+}
+
+let picture: ProjectPictureReader | null | undefined;
+function currentPicture(): ProjectPictureReader | null {
+  if (picture !== undefined) return picture;
+  try {
+    const provider = publicProvider(PICTURE_TIMEOUT_MS);
+    picture = provider ? readProjectPicture(provider) : null;
+  } catch {
+    picture = null;
+  }
+  return picture;
+}
+
+export const GET = createPublicInitiative({ reader: currentReader, detail: currentDetail, picture: currentPicture });

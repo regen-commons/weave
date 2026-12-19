@@ -1362,3 +1362,37 @@ Compare with changes only this record. Start with the current initiative or the 
 **Status:** the user's decision, 16 December 2026 ("I don't even think we should show on the homepage. I think it should only show up in the list", then "Number 2 go ahead and implement" to wire shortlist feedback on Your Initiative's matched funds). Refines DL-152 and DL-153.
 
 The corner bookmark toggle (`rc-card-toggle`) appears on a listing card only when the host view provides shortlist feedback (`onShortlist`), so a person always sees where a bookmarked record went and any storage or capacity warning. Home's preview strips (Funding Closing Soon and Recently Shared) omit `onShortlist`, keeping their cards clean single-target doorways while reclaiming the top-right title width through `.rc-card:has(> .rc-card-toggle)`. Opening any card from Home still offers Add To Shortlist on its detail sheet or page. Funding, Initiatives, Partners and Funding That Fits on Your Initiative and team workspaces keep the card toggle wired to shortlist feedback.
+
+## DL-159: An initiative's page holds the project's full text
+
+**Status:** the user's decision, 18 December 2026 ("Yes, bring them in"). It brings the data of Direction A, chosen on 26 November 2026, into the layout of DL-157, and leaves that direction's own layout behind.
+
+The index keeps at most five sentences from each description field and drops headings and lists. `/api/public-initiative` now also reads the project's records live from its publisher's own repository when the page opens: its whole text with headings and lists, its activity's name, words and dates, and what the publisher says about itself and when it was founded. The read takes two seconds at most, and the activity 1.2 seconds. Each part is checked on its own, and a part that is late, missing or unsound is left out, so the page then shows what the index holds.
+
+The page opens with the same few lines as before, so nothing moves when the full text arrives. Read more shows all of it in place of those lines. About this project holds the work and the publisher's words. The organization's links still come first, since the page leads with the first one, and the profile's website follows them.
+
+Text is plain: no markup, and no sentence with an email address or a phone number. Web addresses stay as words, never links. The words carry `lang` when the record names one language. Images (D30), map positions, contributors and public emails stay out.
+
+## DL-160: An initiative reads in full as a page, and stays short as a sheet
+
+**Status:** the user's decision, 18 December 2026 ("Go with C"), from a design board that set production beside three directions. Refines DL-157 and DL-159, and brings back the wide page of DL-151 in the December design.
+
+Over a list, an initiative's sheet stays short. It opens with a few lines and Read more, as DL-159 set out. Under them a facts line says when the work began and when the group was founded, where the record gives either. The work, who shares it and the record each have a row of their own, in place of one About this project row. The row's label shows the same fact on a wide sheet, so it reads with the rows closed.
+
+Opened from a link, the initiative is a page that reads in full, with no Read more. On a wide screen the place, the facts and the whole text sit on the left, with The Work and Who Shares It under the text, and the actions and the needs and offers stay beside them as the page scrolls. On a phone the order is place, facts, actions, needs and offers, the text, the work, who shares it and the record. The work and the publisher's words sit under the text, not in the side panel as the board drew them, so the panel stays short enough to see whole.
+
+Words the project or its publisher wrote read as prose. What Weave adds, such as dates and where the words come from, reads as small print. A part the record does not give is left out, with its heading or row.
+
+## DL-161: An initiative shows its work in full and the pictures it shared
+
+**Status:** the user's decision, 18 December 2026 ("We should do 1-4 by sharing on certify you are building a public profile so it's fine. And we can show images"). Settles D30 for pictures a publisher shared on Certified; uploads and site previews stay open there. Extends DL-159 and DL-160.
+
+A sample of ten public projects on 18 December 2026 showed what records hold: six had a banner, most had one or two pieces of work, six of nine pieces of work had a picture, contributors were named by account with no role, and five pointed to one shared rights record.
+
+The page shows up to three of the project's own pieces of work, in its order. Each has its name, its picture, its summary and long description, when it ran, who contributed and the rights it names. On a page the long description reads in full. In a sheet each piece of work has a row, named The work when there is one and by its own name when there are several, and the long description waits under Read more.
+
+Contributors are shown by the name on their public Certified profile, or as the record wrote them, which may be a handle, and never as a DID or a link. The line reads "Contributors, as the project lists them", because a project can name anyone and nobody confirms it. Where the publisher alone is named, the line is left out, since the page already says who shares the project. Rights show the rights record's name only.
+
+The banner leads the whole text on a page, so nothing above it moves when it arrives. A sheet, which stays short, has none. A picture is decorative beside the project's own words, since records carry no description of it. Weave serves every picture from its own address: it reads the blob the project's own record names, checks that its bytes are a JPEG, PNG or WebP picture of at most 4 MiB, and passes it on. A visitor's browser never calls the publisher's server, an address cannot name any other blob, and a picture named by a web address is not fetched. A browser may keep a picture for an hour, so one taken down can still show there for that long.
+
+Exact locations, pronouns and personal profile details stay out. Avatars, logos and contributors' pictures are not shown yet.
