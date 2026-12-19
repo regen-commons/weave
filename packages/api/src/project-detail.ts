@@ -56,18 +56,33 @@ const object = (value: unknown): Record<string, unknown> | null =>
   value && typeof value === "object" && !Array.isArray(value) ? value as Record<string, unknown> : null;
 
 // Contact details are left out whole sentence by whole sentence, as the index leaves out passages: an email
-// address, a mailto link, or nine digits or more in a run such as a phone number. Web addresses stay, as text.
-const contact = /[\p{L}\p{N}._+-]+@[\p{L}\p{N}.-]+\.\p{L}{2,}|\bmailto:|(?:\+?\d[\s().-]*){9,}/iu;
-const hidden = /[\p{Cc}\p{Cf}\p{Surrogate}]/gu;
+// address, a mailto link, or eight digits or more in a run such as a phone number. Web addresses stay, as text.
+// Anyone can publish a record, so every pattern here must take time in step with its input: each repeat is either
+// bounded or cannot match the same characters two ways.
+const contact = /[\p{L}\p{N}._+-]{1,64}@[\p{L}\p{N}.-]{1,253}\.\p{L}{2,}|\bmailto:|(?:\+?\d[\s().-]*){8,}/iu;
+// Dates and ranges of years are digits too. They are set aside before the test, unless more digits or a plus sign
+// stand beside them, as in a phone number that only looks like one.
+const DAY = String.raw`(?:(?:19|20)\d{2}-\d{2}-\d{2}|(?:0?[1-9]|[12]\d|3[01])[./-](?:0?[1-9]|[12]\d|3[01])[./-](?:19|20)\d{2}|(?:19|20)\d{2})`;
+const dates = new RegExp(String.raw`(?<![\d+][\s().-]{0,3})${DAY}(?:\s?[-–/]\s?${DAY}){0,5}(?![\s().-]{0,3}\d)`, "gu");
+const reachesSomeone = (sentence: string) => contact.test(sentence.replace(dates, "date"));
+const invisible = /\p{Cf}/gu;
+const unprintable = /[\p{Cc}\p{Surrogate}]/gu;
 const sentences = new Intl.Segmenter("en", { granularity: "sentence" });
+/** The most of one record field that is read at all, well past what a page shows. */
+const TEXT_READ_MAX = 50_000;
 
-/** One paragraph's words on one line, without contact details, control characters or a lone surrogate. */
+/**
+ * One paragraph's words on one line, without contact details, control characters or a lone surrogate. An invisible
+ * character is taken out rather than spaced, so it cannot split an address to hide it.
+ */
 function readable(value: string, max: number): string {
   let kept = "";
-  for (const { segment } of sentences.segment(value.replace(hidden, " "))) {
+  for (const { segment } of sentences.segment(value.replace(invisible, "").replace(unprintable, " "))) {
     const sentence = segment.replace(/\s+/gu, " ").trim();
-    if (!sentence || contact.test(sentence)) continue;
+    if (!sentence) continue;
     const longer = kept ? `${kept} ${sentence}` : sentence;
+    if (sentence.length > max) break;
+    if (reachesSomeone(sentence)) continue;
     if (longer.length > max) break;
     kept = longer;
   }
@@ -77,7 +92,7 @@ function readable(value: string, max: number): string {
 /** Plain text as paragraphs: a blank line ends one, and a line that starts with a bullet is an item of a list. */
 function plainBlocks(value: string): AboutBlock[] {
   const blocks: AboutBlock[] = [];
-  for (const paragraph of value.slice(0, 50_000).split(/\n\s*\n/u)) {
+  for (const paragraph of value.slice(0, TEXT_READ_MAX).split(/\n\s*\n/u)) {
     let words: string[] = [];
     const flush = () => {
       const text = readable(words.join(" "), ABOUT_TEXT_MAX);
@@ -85,7 +100,7 @@ function plainBlocks(value: string): AboutBlock[] {
       words = [];
     };
     for (const line of paragraph.split("\n")) {
-      const item = /^\s*(?:[-*•‣◦]|\d{1,3}[.)])\s+(.+)$/u.exec(line);
+      const item = /^\s*(?:[-*•‣◦]|\d{1,3}[.)])\s+(\S.*)$/su.exec(line);
       if (!item) { words.push(line); continue; }
       flush();
       const text = readable(item[1]!, ABOUT_TEXT_MAX);
@@ -107,11 +122,18 @@ const plaintext = (block: Record<string, unknown> | null): string =>
 function leafletBlocks(document: Record<string, unknown>): AboutBlock[] {
   if (!Array.isArray(document.blocks)) return [];
   const blocks: AboutBlock[] = [];
+  // All the blocks together share one allowance, so many long ones cost no more than one long description.
+  let left = TEXT_READ_MAX;
+  const take = (block: Record<string, unknown> | null) => {
+    const text = plaintext(block).slice(0, left);
+    left -= text.length;
+    return text;
+  };
   const items = (children: unknown, depth: number) => {
     if (!Array.isArray(children) || depth > 2) return;
     for (const child of children.slice(0, 100)) {
       const entry = object(child);
-      const text = readable(plaintext(object(entry?.content)), ABOUT_TEXT_MAX);
+      const text = readable(take(object(entry?.content)), ABOUT_TEXT_MAX);
       if (text) blocks.push({ kind: "item", text });
       items(entry?.children, depth + 1);
     }
@@ -119,12 +141,12 @@ function leafletBlocks(document: Record<string, unknown>): AboutBlock[] {
   for (const input of document.blocks.slice(0, 200)) {
     const block = object(object(input)?.block);
     if (!block) continue;
-    if (block.$type === "pub.leaflet.blocks.membersOnlyDelimiter") break;
+    if (left <= 0 || block.$type === "pub.leaflet.blocks.membersOnlyDelimiter") break;
     if (block.$type === "pub.leaflet.blocks.header") {
-      const text = readable(plaintext(block), ABOUT_TEXT_MAX);
+      const text = readable(take(block), ABOUT_TEXT_MAX);
       if (text) blocks.push({ kind: "heading", text });
     } else if (block.$type === "pub.leaflet.blocks.text") {
-      blocks.push(...plainBlocks(plaintext(block)));
+      blocks.push(...plainBlocks(take(block)));
     } else if (block.$type === "pub.leaflet.blocks.unorderedList") {
       items(block.children, 0);
     }
@@ -254,9 +276,12 @@ const contributorIdentity = (entry: unknown): string | null => {
 const contributorEntries = (activity: Record<string, unknown>): unknown[] =>
   Array.isArray(activity.contributors) ? activity.contributors.slice(0, 50) : [];
 
+/** An identity that is an address for software, such as a DID in any case or a link, and no name to show. */
+const machineAddress = /^(?:did:|[a-z][a-z0-9+.-]{0,30}:\/\/)/iu;
+
 /**
- * Who an activity says did the work, by the name on their public Certified profile or as the record wrote it. An
- * account whose profile was not read, or has no name, is left out, since its DID is no name to show. Where the
+ * Who an activity says did the work, by the name on their public Certified profile or as the record wrote it, which
+ * may be a handle. An account whose profile was not read, or has no name, is left out, since its DID is no name. Where the
  * publisher alone is named, with no role, the list is left out: the page already says who shares the project.
  */
 function contributorsOf(activity: Record<string, unknown>, records: ProjectRecords, publisherName: string | undefined) {
@@ -267,7 +292,7 @@ function contributorsOf(activity: Record<string, unknown>, records: ProjectRecor
     if (!identity) continue;
     const name = identity === records.publisher ? publisherName
       : PROJECT_DID.test(identity) ? line(named(records.profiles?.get(identity) ?? null, PROFILE)?.displayName, CONTRIBUTOR_TEXT_MAX)
-        : identity.startsWith("did:") ? undefined : line(identity, CONTRIBUTOR_TEXT_MAX);
+        : machineAddress.test(identity) ? undefined : line(identity, CONTRIBUTOR_TEXT_MAX);
     if (!name || people.some((person) => person.name.toLocaleLowerCase() === name.toLocaleLowerCase())) continue;
     const role = line(object(object(entry)?.contributionDetails)?.role, CONTRIBUTOR_TEXT_MAX);
     if (identity !== records.publisher || role) beyondPublisher = true;
@@ -364,7 +389,7 @@ function waiter(at: number, now: () => number) {
   let timer: ReturnType<typeof setTimeout> | undefined;
   const late = new Promise<null>((resolve) => { timer = setTimeout(() => resolve(null), Math.max(remaining, 0)); });
   return {
-    open: remaining > 0,
+    open: () => at > now(),
     wait: <T>(work: Promise<T>): Promise<T | null> => Promise.race([work.catch(() => null), late]),
     done: () => clearTimeout(timer),
   };
@@ -375,9 +400,9 @@ const RIGHTS_READS_MAX = 2;
 const PROFILE_READS_MAX = 6;
 
 /**
- * Reads a project's records through the Certified read boundary, in three steps. First the collection, the
- * organization and the profile together, from the publisher's own repository. Then the collection's own
- * activities, which wait at most `activityWaitMs` from the start. Last what those activities point to, which
+ * Reads a project's records through the Certified read boundary, in three steps. First the collection and the
+ * organization together, from the publisher's own repository, which everything else depends on. Then its profile
+ * and the collection's own activities, which wait at most `activityWaitMs` from the start. Last what those activities point to, which
  * waits at most `referenceWaitMs` from the start: the rights record each names, at the version it names, and the
  * profile of each contributor it names by account. A slow or missing record costs only its own part, and a
  * repository on a server the boundary does not read is left unread.
@@ -394,19 +419,23 @@ export function readProjectDetail(provider: Pick<CertifiedProjectProvider, "open
     const rkey = uri.slice(uri.lastIndexOf("/") + 1);
     const repo = await provider.openRepo(did, signal);
     if (!repo.ok) return NO_PROJECT_DETAIL;
-    const [collection, organization, profile] = await Promise.all([
-      repo.value.read(PROJECT_COLLECTION, rkey), repo.value.read(ORGANIZATION, "self"), repo.value.read(PROFILE, "self"),
+    const second = waiter(started + activityWaitMs, now);
+    const profile = second.wait(repo.value.read(PROFILE, "self"));
+    const [collection, organization] = await Promise.all([
+      repo.value.read(PROJECT_COLLECTION, rkey), repo.value.read(ORGANIZATION, "self"),
     ]);
+    // An organization that could not be read is not known to be public, so nothing live is shown.
+    if (!organization.ok && organization.code !== "not_found") { second.done(); return NO_PROJECT_DETAIL; }
     const records: ProjectRecords & { rights: Map<string, Record<string, unknown>>; profiles: Map<string, Record<string, unknown>> } = {
-      publisher: did, collection: valueOf(collection), organization: valueOf(organization), profile: valueOf(profile),
+      publisher: did, collection: valueOf(collection), organization: valueOf(organization), profile: null,
       activities: [], rights: new Map(), profiles: new Map(),
     };
     const keys = ownActivityKeys(records.collection, did);
-    const second = waiter(started + activityWaitMs, now);
-    if (keys.length && second.open) {
+    if (keys.length && second.open()) {
       const read = await Promise.all(keys.map((key) => second.wait(repo.value.read(ACTIVITY, key))));
       records.activities = keys.map((key, index) => ({ key, record: valueOf(read[index] ?? null) }));
     }
+    records.profile = valueOf(await profile);
     second.done();
 
     const activities = records.activities.map(({ record }) => named(record, ACTIVITY))
@@ -416,7 +445,7 @@ export function readProjectDetail(provider: Pick<CertifiedProjectProvider, "open
     const accounts = [...new Set(activities.flatMap(contributorEntries).flatMap((entry) => contributorIdentity(entry) ?? [])
       .filter((identity) => identity !== did && PROJECT_DID.test(identity)))].slice(0, PROFILE_READS_MAX);
     const third = waiter(started + referenceWaitMs, now);
-    if ((references.length || accounts.length) && third.open) {
+    if ((references.length || accounts.length) && third.open()) {
       const from = async (owner: string): Promise<Repo | null> => {
         if (owner === did) return repo.value;
         const other = await provider.openRepo(owner, signal);

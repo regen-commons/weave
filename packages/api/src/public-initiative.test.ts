@@ -255,6 +255,11 @@ test("the live detail carries sound links and parts, drops a part a page may not
   assert.ok(aborted);
 });
 
+test("an optional part the app cannot read is left out, and never costs the page its needs and offers", () => {
+  const bad = { about: [{ kind: "image", text: "x" }], languages: ["not a tag"], works: "x", banner: "yes", publisherAbout: [42], founded: "soon" };
+  assert.deepEqual(parsePublicInitiative({ ...shown, project: { ...shown.project, ...bad } }), shown);
+});
+
 test("a picture is served only for a shown project, as the picture it is, for Weave's own pages", async () => {
   const bytes = new Uint8Array([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a, 7]);
   const seen: string[] = [];

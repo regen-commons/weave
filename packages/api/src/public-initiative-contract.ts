@@ -281,6 +281,12 @@ export function parseLanguages(value: unknown): string[] {
   return tags.length ? tags : fail();
 }
 
+/** A part read live, under its name, or nothing where it is absent or not one to show: it never costs the page the rest. */
+function optional<K extends string, T>(name: K, value: unknown, parse: (input: unknown) => T): { [P in K]?: T } {
+  if (value === undefined) return {};
+  try { return { [name]: parse(value) } as { [P in K]?: T }; } catch { return {}; }
+}
+
 function project(value: unknown): PublicInitiativeProject {
   const o = object(value);
   const uri = typeof o.uri === "string" && projectSlug(o.uri) !== null ? o.uri : fail();
@@ -298,12 +304,12 @@ function project(value: unknown): PublicInitiativeProject {
     ...(o.place === undefined ? {} : { place: label(o.place) }),
     publisherLinks: unique(list(o.publisherLinks, PUBLISHER_LINKS_MAX,
       (link) => isPublicInitiativeLink(link) ? { label: link.label, url: link.url } : fail()), ({ url }) => url),
-    ...(o.about === undefined ? {} : { about: parseAboutBlocks(o.about) }),
-    ...(o.languages === undefined ? {} : { languages: parseLanguages(o.languages) }),
-    ...(o.works === undefined ? {} : { works: parsePublicInitiativeWorks(o.works) }),
-    ...(o.banner === undefined ? {} : { banner: o.banner === true ? true as const : fail() }),
-    ...(o.publisherAbout === undefined ? {} : { publisherAbout: parsePublisherAbout(o.publisherAbout) }),
-    ...(o.founded === undefined ? {} : { founded: parseFounded(o.founded) }),
+    ...optional("about", o.about, (about) => parseAboutBlocks(about)),
+    ...optional("languages", o.languages, parseLanguages),
+    ...optional("works", o.works, parsePublicInitiativeWorks),
+    ...(o.banner === true ? { banner: true as const } : {}),
+    ...optional("publisherAbout", o.publisherAbout, parsePublisherAbout),
+    ...optional("founded", o.founded, parseFounded),
     sharedAt: isoDate(o.sharedAt), checkedAt: isoDate(o.checkedAt), sourceUrl: source.href,
   };
 }

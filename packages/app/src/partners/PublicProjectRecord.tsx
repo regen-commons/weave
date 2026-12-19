@@ -285,6 +285,8 @@ function ProjectBody({ card, detail, retry, links, presentation, actions }: {
       }
       more={
         <>
+          {/* The banner arrives after the list's facts, so it leads the text: nothing above it moves. */}
+          {project?.banner && <Media wide src={picture("banner")} />}
           <div className="rc-prose" lang={lang}>
             {full.length > 0 ? <OwnWords parts={full} /> : passages.map((text, index) => <p key={index}>{text}</p>)}
           </div>
@@ -301,7 +303,6 @@ function ProjectBody({ card, detail, retry, links, presentation, actions }: {
       }
     >
       {who}
-      {project?.banner && <Media wide src={picture("banner")} />}
       {lead}
       {facts}
     </StepLayout>
@@ -316,7 +317,7 @@ function ProjectBody({ card, detail, retry, links, presentation, actions }: {
       {moreLinks}
       {works.map((work, index) => {
         // One piece of work is The work; several are told apart by their own names.
-        const label = works.length > 1 && work.title ? work.title : works.length > 1 ? `More work ${index + 1}` : "The work";
+        const label = works.length === 1 ? "The work" : work.title ?? (index ? "More work" : "The work");
         const when = workSpan(work);
         return (
           <details className="rc-record-details" key={index}>
@@ -344,18 +345,22 @@ function ProjectBody({ card, detail, retry, links, presentation, actions }: {
 function Work({ work, lang, src, titled, open }: {
   work: PublicInitiativeWork; lang: string | undefined; src: string | undefined; titled: boolean; open?: boolean;
 }) {
-  const Title = useSectionTag(1);
+  // On a page the work sits under The Work's own heading; in a sheet its row is no heading, so it starts a level up.
+  const above = open ? 1 : 0;
+  const Title = useSectionTag(above);
+  const named = titled && !!work.title;
+  const depth = named ? above + 1 : above;
   const { passages, full } = workWords(work);
   const dates = workDates(work);
   return (
     <div className="rc-stack">
-      {titled && work.title && <Title className="rc-card-title" lang={lang}>{work.title}</Title>}
+      {named && <Title className="rc-card-title" lang={lang}>{work.title}</Title>}
       {src && <Media wide src={src} />}
       {open ? (passages.length > 0 || full.length > 0) && (
         <div className="rc-prose" lang={lang}>
-          {full.length > 0 ? <OwnWords parts={full} depth={2} /> : passages.map((text, index) => <p key={index}>{text}</p>)}
+          {full.length > 0 ? <OwnWords parts={full} depth={depth} /> : passages.map((text, index) => <p key={index}>{text}</p>)}
         </div>
-      ) : <RecordDescription passages={passages} full={full.length > 0 && <OwnWords parts={full} depth={2} />} lang={lang} />}
+      ) : <RecordDescription passages={passages} full={full.length > 0 && <OwnWords parts={full} depth={depth} />} lang={lang} />}
       {dates && <p className="rc-meta">{dates}</p>}
       {workCredits(work).map((line) => <p key={line} className="rc-meta">{line}</p>)}
     </div>

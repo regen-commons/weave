@@ -41,12 +41,12 @@ export function RecordDescription({ passages, full, lang }: {
       </details>
     </div>
   );
-  if (intro === first && !rest.length) return <p className="rc-prose">{first}</p>;
+  if (intro === first && !rest.length) return <p className="rc-prose" lang={lang}>{first}</p>;
   return (
-    <div className="rc-record-description" data-truncated={intro !== first || undefined}>
+    <div className="rc-record-description" data-truncated={intro !== first || undefined} lang={lang}>
       <p className="rc-prose">{intro}</p>
       <details>
-        <summary><span>Read more</span><span>Show less</span></summary>
+        <summary lang={lang && "en"}><span>Read more</span><span>Show less</span></summary>
         {intro !== first && <p className="rc-prose">{first}</p>}
         {rest.map((text, index) => <p key={index} className="rc-prose">{text}</p>)}
       </details>

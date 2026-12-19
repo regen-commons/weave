@@ -946,9 +946,10 @@ Every listing is checked again in the handler. Every answer is `Cache-Control:
 no-store`. While the public list is off the answer is `{ "status": "off" }`.
 
 Publisher links are read live from the organization record through the Certified
-read boundary within 1.5 seconds, and need `WEAVE_CERTIFIED_GROUP_ORIGIN` and
+read boundary, and need `WEAVE_CERTIFIED_GROUP_ORIGIN` and
 `WEAVE_CERTIFIED_GROUP_PDS_ORIGIN`; without them, or on any failure, the list is
-empty.
+empty. If the organization record cannot be read, nothing live is shown, because the
+publisher may have gone unlisted.
 
 The same read gives the page its detail (DL-159, DL-161), within two seconds: the
 project's whole text, up to three of its own activities with their long

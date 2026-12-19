@@ -70,6 +70,8 @@ test("the facts line says when the work runs in a few words", () => {
 test("a piece of work opens with its summary and keeps its long description for reading on", () => {
   assert.deepEqual(workWords({ summary: "We swap seeds." }), { passages: ["We swap seeds."], full: [] });
   assert.deepEqual(workWords({}), { passages: [], full: [] });
+  assert.deepEqual(workWords({ about: [{ kind: "paragraph", text: "We plant trees." }] }), { passages: ["We plant trees."], full: [] },
+    "Read more is not offered where it would show the same words");
   const about = [{ kind: "heading" as const, text: "How it runs" }, { kind: "item" as const, text: "Bring seed" }, { kind: "item" as const, text: "Take seed" }];
   assert.deepEqual(workWords({ summary: "We swap seeds.", about }), {
     passages: ["We swap seeds."],
@@ -81,6 +83,6 @@ test("a piece of work opens with its summary and keeps its long description for 
 test("contributors and rights read as small print, and nothing is said where the record gives neither", () => {
   assert.deepEqual(workCredits({}), []);
   assert.deepEqual(workCredits({ contributors: [{ name: "Ana Souza", role: "Coordination" }, { name: "River group" }, { name: "Field volunteers" }], rights: "Public Display of Contributions" }),
-    ["Contributors: Ana Souza (Coordination), River group and Field volunteers.", "Rights: Public Display of Contributions."]);
-  assert.deepEqual(workCredits({ contributors: [{ name: "Ana Souza" }] }), ["Contributors: Ana Souza."]);
+    ["Contributors, as the project lists them: Ana Souza (Coordination), River group and Field volunteers.", "Rights: Public Display of Contributions."]);
+  assert.deepEqual(workCredits({ contributors: [{ name: "Ana Souza" }] }), ["Contributors, as the project lists them: Ana Souza."]);
 });

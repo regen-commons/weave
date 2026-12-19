@@ -97,15 +97,20 @@ export function workWords(work: Pick<PublicInitiativeWork, "summary" | "about">)
   if (!parts.length) return { passages: work.summary ? [work.summary] : [], full: [] };
   const first = parts.find((part) => part.kind !== "heading");
   const opening = work.summary ?? (first?.kind === "list" ? first.items[0] : first?.text) ?? "";
+  // One paragraph and no summary is all opening, so there is nothing more to read.
+  if (!work.summary && parts.length === 1 && first?.kind === "paragraph") return { passages: [opening], full: [] };
   return { passages: opening ? [opening] : [], full: work.summary ? [{ kind: "paragraph", text: work.summary }, ...parts] : parts };
 }
 
 const names = new Intl.ListFormat("en-GB", { style: "long", type: "conjunction" });
-/** Who did a piece of work and the rights it names, each as a sentence of small print. */
+/**
+ * Who did a piece of work and the rights it names, each as a sentence of small print. The project names its
+ * contributors and nobody confirms them, so the line says whose list it is.
+ */
 export function workCredits(work: Pick<PublicInitiativeWork, "contributors" | "rights">): string[] {
   const people = work.contributors?.map(({ name, role }) => role ? `${name} (${role})` : name) ?? [];
   return [
-    ...(people.length ? [`Contributors: ${names.format(people)}.`] : []),
+    ...(people.length ? [`Contributors, as the project lists them: ${names.format(people)}.`] : []),
     ...(work.rights ? [`Rights: ${work.rights}.`] : []),
   ];
 }

@@ -150,6 +150,8 @@ test("contributors are named by their public profile or as the record wrote them
   "an account with no profile read, a repeat, a reference and another kind of DID are left out");
   assert.equal(named([by(did)]), undefined, "the publisher alone is already named on the page");
   assert.deepEqual(named([by(did, { contributionDetails: { role: "Coordination" } })]), [{ name: "Seed neighbours", role: "Coordination" }]);
+  assert.equal(named([by("DID:plc:friendaccountaaaaaaaaaaa"), by(`at://${friend}/app.certified.actor.profile/self`), by("https://example.org/ana")]), undefined,
+    "an address for software is no name");
   assert.equal(named([by("Reach me at ana@example.org")]), undefined, "a contact detail is never a name");
   assert.equal(named(Array.from({ length: 12 }, (_, index) => by(`Volunteer ${index}`)))?.length, 8);
   assert.equal(named("everyone" as unknown as unknown[]), undefined);
@@ -255,7 +257,7 @@ test("the activities read are the collection's own, in its order, never another 
 
 type Stored = Record<string, Record<string, unknown>>;
 /** A read boundary over synthetic repositories, which records what was asked of it. */
-function boundary(repos: Record<string, Stored | null>, options: { slow?: Record<string, number>; blobs?: Record<string, Uint8Array<ArrayBuffer>> } = {}) {
+function boundary(repos: Record<string, Stored | null>, options: { slow?: Record<string, number>; failing?: string; blobs?: Record<string, Uint8Array<ArrayBuffer>> } = {}) {
   const reads: string[] = [];
   const provider: Pick<CertifiedProjectProvider, "openRepo"> = {
     openRepo: async (repo) => {
@@ -267,6 +269,7 @@ function boundary(repos: Record<string, Stored | null>, options: { slow?: Record
           reads.push(`${nsid} ${key}`);
           const wait = options.slow?.[nsid];
           if (wait) await new Promise((resolve) => setTimeout(resolve, wait));
+          if (nsid === options.failing) return { ok: false as const, code: "unavailable" as const };
           const value = stored[`${nsid} ${key}`] ?? stored[nsid];
           return value ? { ok: true as const, value: { cid, value } } : { ok: false as const, code: "not_found" as const };
         },
@@ -291,14 +294,62 @@ test("the reader asks the project's own repository first, and a late activity co
   const signal = new AbortController().signal;
   const quick = boundary({ [did]: stored });
   const full = await readProjectDetail(quick.provider, { activityWaitMs: 500 })(uri, signal);
-  assert.deepEqual(quick.reads, [`open ${did}`, `org.hypercerts.collection ${rkey}`, "app.certified.actor.organization self",
-    "app.certified.actor.profile self", `org.hypercerts.claim.activity ${activityKey}`]);
+  assert.deepEqual(quick.reads, [`open ${did}`, "app.certified.actor.profile self", `org.hypercerts.collection ${rkey}`,
+    "app.certified.actor.organization self", `org.hypercerts.claim.activity ${activityKey}`]);
   assert.deepEqual(full, { links: [], about: [{ kind: "paragraph", text: "Seeds for everyone." }],
     works: [{ summary: "We lend seeds.", startDate: "2025-03-01T00:00:00.000Z" }], founded: "2019-04-01T00:00:00.000Z" });
   const slow = boundary({ [did]: stored }, { slow: { "org.hypercerts.claim.activity": 200 } });
   const late = await readProjectDetail(slow.provider, { activityWaitMs: 20 })(uri, signal);
   assert.deepEqual(late, { links: [], about: [{ kind: "paragraph", text: "Seeds for everyone." }], founded: "2019-04-01T00:00:00.000Z" });
   assert.deepEqual(await readProjectDetail(boundary({ [did]: null }).provider)(uri, signal), NO_PROJECT_DETAIL);
+  // A late profile costs only what the profile says.
+  const named = { ...stored, "app.certified.actor.profile": profile({ website: "https://seeds.example.org/" }) };
+  const slowProfile = boundary({ [did]: named }, { slow: { "app.certified.actor.profile": 200 } });
+  assert.deepEqual(await readProjectDetail(slowProfile.provider, { activityWaitMs: 40 })(uri, signal), full);
+});
+
+test("an organization that could not be read is not known to be public, so neither its text nor its pictures show", async () => {
+  const stored: Stored = {
+    "org.hypercerts.collection": collection({ shortDescription: "Seeds for everyone.", banner: picture("b") }),
+    "app.certified.actor.organization": organization({ visibility: "unlisted" }),
+  };
+  const signal = new AbortController().signal;
+  const { provider, reads } = boundary({ [did]: stored }, { failing: "app.certified.actor.organization" });
+  assert.deepEqual(await readProjectDetail(provider)(uri, signal), NO_PROJECT_DETAIL);
+  assert.equal(await readProjectPicture(provider)(uri, "banner", signal), null);
+  assert.ok(!reads.some((entry) => entry.startsWith("blob")));
+});
+
+test("no text a record can hold takes the reader long", () => {
+  const block = { $type: "pub.leaflet.blocks.text" };
+  const inline = (value: string) => ({ $type: "org.hypercerts.defs#descriptionString", value });
+  for (const [label, description] of [
+    ["one long word", inline("a".repeat(50_000))],
+    ["many long words", leaflet(...Array.from({ length: 25 }, () => ({ ...block, plaintext: "a".repeat(20_000) })))],
+    ["a bullet of spaces", inline(`- ${" ".repeat(24_000)}${"b".repeat(24_000)}\u2028`)],
+    ["a run of separators", inline("1" + "(".repeat(49_000))],
+    // Just short enough to be read, so the patterns themselves do the work.
+    ["sentences at the limit", inline(Array.from({ length: 16 }, () => `A${"a".repeat(2_980)}.`).join(" "))],
+    ["separators at the limit", inline(Array.from({ length: 16 }, () => `A 1${"(".repeat(2_980)}.`).join(" "))],
+    ["many short dates", inline("2019 - ".repeat(7_000))],
+    ["an address that never ends", inline(`a@${"b.".repeat(24_000)}`)],
+    ["blank lines", inline("\n ".repeat(25_000))],
+  ] as const) {
+    const started = performance.now();
+    projectDetail(records({ collection: collection({ description }), activities: one(activity({ description })) }));
+    const took = performance.now() - started;
+    // Each took seconds when a pattern could go back over its input; the limit leaves room for a slow machine.
+    assert.ok(took < 1_000, `${label} took ${Math.round(took)} ms`);
+  }
+});
+
+test("a contact detail is left out however it is written, and a date is not mistaken for one", () => {
+  const shows = (value: string) =>
+    projectDetail(records({ collection: collection({ description: { $type: "org.hypercerts.defs#descriptionString", value } }) })).about?.[0]?.text;
+  for (const hidden of ["Write to jane\u200b@example.org today.", "Write to jane@exam\u2060ple.org.", "Call 6123 4567.", "Call +44 20 7946 0958.",
+    "Call +49 2019-2020 55 now.", "Call 030 2019-2020.", `Write to ${"j".repeat(80)}@example.org.`]) assert.equal(shows(hidden), undefined, hidden);
+  for (const kept of ["Planted from 01.03.2025 - 30.06.2026 by us.", "We ran 2019 - 2020 - 2021 sessions.", "Open 2025-03-01/2026-06-30.", "Since 2019 we have planted 12,000 trees."])
+    assert.equal(shows(kept), kept);
 });
 
 test("the reader follows an activity's rights and contributors, and leaves out what is late, changed or out of reach", async () => {
