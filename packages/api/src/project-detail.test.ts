@@ -195,6 +195,13 @@ test("a project's pictures are its banner and its own activities', and none once
   assert.equal(projectPictureBlob(withPictures, "work/3m6bq4another"), null, "an activity the project does not hold");
   assert.equal(projectPictureBlob(withPictures, "avatar"), null);
   assert.equal(projectDetail(records({})).banner, undefined);
+  assert.equal(detail.works?.[0]?.imageRepeats, undefined);
+  // Real projects often use one photo for both. It is marked, so a page shows it once and a sheet still can.
+  const repeated = projectDetail({ ...withPictures, activities: [
+    { key: "a1", record: activity({ image: picture("b") }) }, { key: "a2", record: activity({ image: picture("w") }) }, { key: "a3", record: activity({ image: picture("w") }) },
+  ] });
+  assert.deepEqual(repeated.works?.map(({ image, imageRepeats }) => [image, imageRepeats]), [["work/a1", true], ["work/a2", undefined], ["work/a3", true]]);
+  assert.deepEqual(parsePublicInitiativeWorks(repeated.works), repeated.works);
   const hidden = { ...withPictures, collection: collection({ banner: picture("b"), visibility: "unlisted" }) };
   assert.equal(projectPictureBlob(hidden, "banner"), null);
   assert.equal(projectPictureBlob({ ...withPictures, organization: organization({ visibility: "unlisted" }) }, "banner"), null);
@@ -341,6 +348,13 @@ test("no text a record can hold takes the reader long", () => {
     // Each took seconds when a pattern could go back over its input; the limit leaves room for a slow machine.
     assert.ok(took < 1_000, `${label} took ${Math.round(took)} ms`);
   }
+});
+
+test("a placeholder with no words, such as a dash, is never shown", () => {
+  const inline = (value: string) => ({ $type: "org.hypercerts.defs#descriptionString", value });
+  assert.equal(projectDetail(records({ collection: collection({ shortDescription: "-", description: inline("…") }) })).about, undefined);
+  assert.deepEqual(projectDetail(records({ collection: collection({ shortDescription: "Seeds for everyone.", description: leaflet(text("-"), header("—"), text("🌱")) }) })).about,
+    [{ kind: "paragraph", text: "Seeds for everyone." }, { kind: "paragraph", text: "🌱" }]);
 });
 
 test("a contact detail is left out however it is written, and a date is not mistaken for one", () => {

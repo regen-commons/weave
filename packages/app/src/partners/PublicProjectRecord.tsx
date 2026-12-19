@@ -293,7 +293,7 @@ function ProjectBody({ card, detail, retry, links, presentation, actions }: {
           {works.length > 0 && (
             <Part title="The Work">
               {works.map((work, index) => (
-                <Work key={index} work={work} lang={lang} src={work.image && picture(work.image)} titled open />
+                <Work key={index} work={work} lang={lang} src={work.image && !work.imageRepeats ? picture(work.image) : undefined} titled open />
               ))}
             </Part>
           )}

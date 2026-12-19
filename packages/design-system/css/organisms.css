@@ -885,7 +885,8 @@
 .rc-record-facts .rc-icon { color: var(--text-funding); }
 .rc-record-facts [data-tone="warning"] { flex-basis: 100%; color: var(--text-accent); font-weight: 600; }
 
-.rc-comparison { display: grid; gap: var(--space-2); border-block-start: var(--border-thin) solid var(--line); padding-block-start: var(--space-4); }
+/* A long initiative name in the menu is shortened to the room there is, and never widens the record. */
+.rc-comparison { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-2); border-block-start: var(--border-thin) solid var(--line); padding-block-start: var(--space-4); }
 .rc-comparison-picker { display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); flex-wrap: wrap; }
 .rc-comparison-picker label { font: var(--type-title-sm); display: block; }
 .rc-comparison-picker .rc-input {
@@ -893,6 +894,7 @@
   inline-size: auto;
   max-inline-size: 100%;
   min-inline-size: 0;
+  text-overflow: ellipsis;
   min-block-size: var(--control-sm-height);
   background-color: var(--surface-overlay);
   color: var(--action);
