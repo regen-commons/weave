@@ -1,3 +1,4 @@
+import { askWords, formWords, hasSecondLine, openedForm, splitWords } from "./ask-words.ts";
 import { z } from "../validation.ts";
 import { LinkSchema, type Attachment, type Turn } from "../describe/source-contracts.ts";
 import { askFormText, askText } from "./presentation.ts";
@@ -177,9 +178,9 @@ export function decide(step: AskStep, id: string, decision: AskItem["decision"])
   });
 }
 export function formFromAsk(value: AskFields = EMPTY_ASK): AskForm {
+  // One text in one field, however it was stored, with a second line only where the person wrote one.
   return {
-    title: value.title,
-    description: value.description ?? "",
+    ...openedForm(value.title, value.description),
     capitalForms: [...value.capitalForms],
     amountMin: value.amount?.min?.toString() ?? "",
     amountMax: value.amount?.max?.toString() ?? "",
@@ -205,7 +206,7 @@ export class AskFieldError extends Error {
   }
 }
 /** What the editor says when nothing more precise is known. */
-export const ASK_FORM_PROBLEM = "Add a title. Check amounts, currency and terms. Your unfinished values are still here.";
+export const ASK_FORM_PROBLEM = "Write a few words. Check amounts, currency and terms. Your unfinished values are still here.";
 /**
  * Says which field a failed save is about and what to do, so the editor can mark that field and
  * move the focus to it (WCAG 3.3.1, 3.3.3). The schema's own sentences are used where they exist.
@@ -215,8 +216,8 @@ export function askFormProblem(error: unknown): { field: AskFormField | null; me
   if (error instanceof z.core.$ZodError) {
     const issue = error.issues[0];
     const [first, second] = issue?.path ?? [];
-    if (first === "title") return { field: "title", message: "Add a title." };
-    if (first === "description") return { field: "description", message: `Keep the description to ${ASK_DESCRIPTION_LIMIT} characters or fewer.` };
+    if (first === "title") return { field: "title", message: "Write a few words." };
+    if (first === "description") return { field: "description", message: `Keep the second line to ${ASK_DESCRIPTION_LIMIT} characters or fewer.` };
     if (first === "amount" && second === "currency") return { field: "currency", message: "Use a three-letter currency code, such as USD." };
     if (first === "amount" && (second === "min" || second === "max"))
       return { field: second === "min" ? "amountMin" : "amountMax", message: "Use a number of zero or more." };
@@ -242,8 +243,7 @@ export function parseAskForm(form: AskForm, kind: AskKind, allowUnclassified = t
   const financial = form.capitalForms.includes("financial");
   const hasAmount = financial && !!(form.amountMin.trim() || form.amountMax.trim() || form.currency.trim());
   return (allowUnclassified ? AskSuggestionSchema : AskSchema).parse({
-    title: form.title.trim(),
-    description: form.description.trim() || null,
+    ...(hasSecondLine(form) ? { title: form.title.trim(), description: form.description.trim() } : splitWords(formWords(form))),
     capitalForms: form.capitalForms,
     amount: hasAmount
       ? {
@@ -268,9 +268,12 @@ export function keepEditor(step: AskStep, kind: AskKind): AskStep {
   if (!step.editor.id && activeItems(step).length >= ASK_LIMIT) throw new Error(ASK_LIMIT_HELP);
   const old = step.items.find((item) => item.id === step.editor!.id);
   if (step.editor.id && !old) throw new Error("This card changed. Cancel the editor and open it again.");
-  // A description written before the shorter limit stays as it is; a new or changed one fits it.
-  if ((value.description?.length ?? 0) > ASK_DESCRIPTION_LIMIT && value.description !== old?.value.description)
-    throw new AskFieldError("description", `Keep the description to ${ASK_DESCRIPTION_LIMIT} characters or fewer.`);
+  // Words written before the shorter limit stay as they are; new or changed ones fit it.
+  const words = askWords(value.title, value.description), was = old && askWords(old.value.title, old.value.description);
+  if (words.text.length > ASK_DESCRIPTION_LIMIT && words.text !== was?.text)
+    throw new AskFieldError("title", `Keep it to ${ASK_DESCRIPTION_LIMIT} characters or fewer.`);
+  if ((words.more?.length ?? 0) > ASK_DESCRIPTION_LIMIT && words.more !== was?.more)
+    throw new AskFieldError("description", `Keep the second line to ${ASK_DESCRIPTION_LIMIT} characters or fewer.`);
   const item: AskItem = {
     id: old?.id ?? crypto.randomUUID(),
     sourceKey: old?.sourceKey ?? null,

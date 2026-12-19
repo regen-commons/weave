@@ -1,3 +1,4 @@
+import { askWords } from "../intake/ask-words.ts";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { CAPITALS } from "../capitals.ts";
 import { useDraft } from "../describe/use-draft.ts";
@@ -285,13 +286,11 @@ function Review({ onClose }: { onClose(): void }) {
             <div className="rc-stack">
               <Facts items={publicFacts(publicCard(draft))} />
               <ul className="rc-ask-summary">
-                {chosen.map((entry) => (
+                {chosen.map((entry) => ({ ...entry, words: askWords(entry.title, entry.value.description) })).map((entry) => (
                   <li key={entry.id}>
-                    <strong>{entry.title}</strong>
+                    <strong>{entry.words.text}</strong>
                     <p className="rc-meta">{entryNote(entry)}</p>
-                    {entry.value.description && entry.value.description !== entry.title && (
-                      <p>{entry.value.description}</p>
-                    )}
+                    {entry.words.more && <p>{entry.words.more}</p>}
                     {entry.value.purpose && entry.kind === "needs" && <p>{entry.value.purpose}</p>}
                     {entry.value.audience && entry.kind === "offers" && <p>For {entry.value.audience}</p>}
                     <p className="rc-meta">{askTerms(entry.value, entry.kind)}</p>

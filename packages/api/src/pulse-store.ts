@@ -1,7 +1,7 @@
 import postgres from "postgres";
 import { AccountError } from "./account-provider.ts";
 import type { ProjectActor } from "./project-commands.ts";
-import { connectRestrictedIndexDatabase } from "./project-index-db.ts";
+import { connectRestrictedIndexDatabase, JOB } from "./project-index-db.ts";
 import type { PulseLink } from "./pulse-contract.ts";
 import type { PulsePayload } from "./pulse-email.ts";
 import type { PulseJobStore } from "./pulse-run.ts";
@@ -54,7 +54,7 @@ export function createPulseSubscriptionStore(sql: postgres.Sql): PulseSubscripti
 
 /** The daily run's restricted login, which must hold weave_pulse_job and nothing else. */
 export async function connectPulseJob(url: string, ca: string | undefined): Promise<PulseJobStore> {
-  const sql = await connectRestrictedIndexDatabase(url, "weave_pulse_job", { ca });
+  const sql = await connectRestrictedIndexDatabase(url, "weave_pulse_job", JOB, { ca });
   const value = async (run: () => PromiseLike<readonly { result: unknown }[]>) => {
     const [row] = await run();
     return row?.result;

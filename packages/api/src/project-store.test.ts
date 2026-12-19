@@ -41,9 +41,9 @@ test("transaction mode rejects other endpoints, unsupported ports and unknown mo
     "postgres://fixture@db.fixture.supabase.co:5432/postgres",
     "postgres://fixture@pooler.supabase.com.example.test:5432/postgres",
     database.replace(":5432/", ":6432/"),
-  ]) assert.throws(() => projectDatabase(url, undefined, "supabase-transaction"), /invalid_project_transaction_pooler/);
+  ]) assert.throws(() => projectDatabase(url, undefined, "supabase-transaction"), /invalid_transaction_pooler/);
   for (const mode of ["", "transaction", "session"])
-    assert.throws(() => projectDatabase(database, undefined, mode), /invalid_project_database_pool_mode/);
+    assert.throws(() => projectDatabase(database, undefined, mode), /invalid_database_pool_mode/);
   assert.throws(() => projectDatabase(`${database}?sslmode=disable`, undefined, "supabase-transaction"),
     /invalid_project_database/);
 });

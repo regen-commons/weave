@@ -5,6 +5,7 @@
 import { useSyncExternalStore, type AnchorHTMLAttributes, type MouseEvent } from "react";
 
 import {
+  fullVisit,
   fixtureHref, matchRoute, nextVisit, pageMove, readVisit, routeFromFragment, splitRoute, type PageMove, type Visit,
 } from "./routes.ts";
 
@@ -145,6 +146,11 @@ export function usePathname(): string {
   return useSyncExternalStore(subscribe, currentRoute, () => "/");
 }
 
+/** The history entry on screen. A record's sheet and its page share an address, so the address alone cannot tell them apart. */
+export function useHistoryEntry(): string {
+  return useSyncExternalStore(subscribe, () => entry, () => "");
+}
+
 /** How the page on screen was reached, read from its history entry. */
 export const currentVisit = (): Visit | null => readVisit(window.history.state);
 
@@ -185,6 +191,18 @@ export function navigate(to: string, replace = false, still = false, before?: ()
     pendingTarget = null;
     update();
   } else draw(update, here, to);
+}
+
+/** Shows the record open as a sheet in full, as a page of its own at the same address (DL-162). */
+export function openInFull(): void {
+  const here = currentRoute();
+  remember(positions, entry, window.scrollY);
+  const key = newKey();
+  window.history.pushState({ ...fullVisit(here, currentVisit()), key }, "", address(here));
+  entry = key;
+  returning = false;
+  shown = here;
+  notify();
 }
 
 /** Steps back through history, as the back link and a closing sheet do. The step is the app's own, so a phone draws it as a pop. */

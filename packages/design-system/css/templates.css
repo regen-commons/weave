@@ -113,8 +113,14 @@
 .rc-page[data-section="funding"] { --section-accent: var(--accent-funding); --section-accent-text: var(--text-funding); }
 .rc-page[data-section="your-initiatives"] { --section-accent: var(--accent-yours); --section-accent-text: var(--text-yours); }
 
+/* Every layout that stacks one column names that column. Left to `auto`, a grid measures its
+   content to size the column and again to lay it out, and these layouts sit inside one another, so
+   the work multiplies at each level: on a phone one layout of Your Initiative took Chromium
+   seconds and gigabytes, and could crash the tab. Your Initiative's layout is timed in
+   packages/app/e2e/layout-cost.spec.ts. */
 .rc-main {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   align-content: start;
   gap: var(--space-5);
   container-type: inline-size;
@@ -133,11 +139,12 @@
 
 .rc-stack {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-5);
   min-inline-size: 0;
 }
 /* Sections of a page: 40 px apart on a phone, 56 on a wide screen and 80 on a large desktop. */
-.rc-comparison > .rc-stack, .rc-exchange > .rc-stack { gap: var(--space-2); }
+.rc-comparison > .rc-stack { gap: var(--space-3); }
 .rc-stack[data-gap="wide"] { gap: var(--space-7); }
 @container (min-width: 56.25rem) {
   .rc-stack[data-gap="wide"] { gap: var(--space-8); }
@@ -151,10 +158,12 @@
 /* Conversation step and finish: one column, then a sticky record beside it. */
 .rc-step-layout {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-6);
 }
 .rc-step-main {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-5);
   min-inline-size: 0;
 }
@@ -200,6 +209,9 @@
     grid-row: 1 / span 6;
     max-block-size: calc(100dvh - var(--app-header-height) - var(--step-bar-height) - 2 * var(--space-5));
     overflow-y: auto;
+    /* Room at its edges, so the ring of a focused control and a card's shadow are not cut off (DL-130, DL-162). */
+    padding: var(--space-2);
+    margin: calc(-1 * var(--space-2));
   }
   /* Beside one working column the record takes that column's row alone, so no empty rows follow. */
   .rc-step-layout:has(> .rc-step-main) > .rc-step-aside { grid-row: 1; }
@@ -222,6 +234,7 @@
 /* List pages use the available page width; prose retains its own measure. */
 .rc-list-layout {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-5);
   min-inline-size: 0;
 }
@@ -229,6 +242,7 @@
 /* Focused pages: sign-in and confirming steps. */
 .rc-narrow {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-5);
   max-inline-size: var(--form-width);
 }

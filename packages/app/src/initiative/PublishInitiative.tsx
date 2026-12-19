@@ -307,7 +307,7 @@ export function PublishInitiative({ open, onClose, onPublished }: { open: boolea
                   <section className="rc-card-list" key={kind} aria-labelledby={`publish-${kind}`}>
                     <h3 className="rc-heading" data-size="section" id={`publish-${kind}`}>{kind === "need" ? "What They Need" : "What They Can Offer"}</h3>
                     <AskCards kind={kind} label={kind === "need" ? "What they need" : "What they can offer"} Heading="h4"
-                      items={items.map((item) => ({ key: item.entryId, title: item.title, description: item.description ?? undefined, capitals: item.capitalForms }))} />
+                      items={items.map((item) => ({ key: item.entryId, title: item.title, description: item.description, capitals: item.capitalForms }))} />
                   </section>
                 ) : null;
               })}

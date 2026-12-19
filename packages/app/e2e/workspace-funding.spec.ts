@@ -1,6 +1,6 @@
 import { expect, test, type Page } from "@playwright/test";
 import { emptyFundingForm } from "../src/funding/contracts.ts";
-import { describeByTyping } from "./flow.ts";
+import { compareWith, comparedWith, describeByTyping, expectAccessible } from "./flow.ts";
 
 // Public project descriptions, with fixture accounts, membership and workspace documents.
 const greenGoods = {
@@ -168,11 +168,10 @@ for (const project of [greenGoods, techAndSun]) {
 
       await fundLinks.first().click();
       const details = page.getByRole("dialog");
-      const compare = details.getByRole("combobox", { name: "Compare with" });
-      await expect(compare.locator("option:checked")).toContainText(project.name);
+      await expect(comparedWith(details)).toContainText(project.name);
       await expect(details.locator(".rc-fit")).toHaveText(firstFit);
       await expect(details.locator("select[id^=condition-]")).toHaveCount(0);
-      await compare.selectOption("none");
+      await compareWith(details, "No initiative");
       await expect(details.locator(".rc-fit")).toHaveCount(0);
       await page.goBack();
       await expect(main.getByText(`Showing what fits ${project.name}.`)).toBeVisible();
@@ -192,7 +191,7 @@ for (const project of [greenGoods, techAndSun]) {
       const detailHref = await fundLinks.first().getAttribute("href");
       expect(detailHref).toContain(`workspace=${project.id}`);
       await page.goto(detailHref!);
-      await expect(main.getByRole("combobox", { name: "Compare with" }).locator("option:checked")).toContainText(project.name);
+      await expect(comparedWith(main)).toContainText(project.name);
       await expect(main.locator(".rc-fit")).toHaveText(firstFit);
       await expect(main.locator("select[id^=condition-]")).toHaveCount(0);
       expect(await deviceState(page)).toEqual(before);
@@ -211,7 +210,7 @@ test("a refused workspace comparison leaves the existing draft intact", async ({
   expect(await deviceState(page)).toEqual(before);
 });
 
-test("a public card compares current listings without opening or saving a different initiative", async ({ page }) => {
+test("a public card compares current listings without opening or saving a different initiative", async ({ page }, info) => {
   const did = "did:plc:aaaaaaaaaaaaaaaaaaaaaaaa";
   const key = "3n2t7jfkyl72j";
   const uri = `at://${did}/org.hypercerts.collection/${key}`;
@@ -227,12 +226,12 @@ test("a public card compares current listings without opening or saving a differ
   });
   let withdrawn = false;
   await fixtureAccount(page, greenGoods);
-  await page.route("**/api/public-projects?**", route => route.fulfill({ json: {
+  await page.route("**/api/public-projects**", route => route.fulfill({ json: {
     index: { status: "bounded", checkedAt, total: 1 }, next: null,
     projects: [{ ...project, passages: ["We restore stream banks."] }],
   } }));
   await page.route("**/api/public-initiative?**", route => route.fulfill({ json: {
-    project: { ...project, description: ["We restore stream banks."], publisherLinks: [], organizationTypes: [], focus: [] },
+    project: { ...project, description: [withdrawn ? "We run a nursery of native tree seedlings." : "We restore stream banks."], publisherLinks: [], organizationTypes: [], focus: [] },
     checkedAt, needs: withdrawn ? [] : [listing("a", "Composting workshop", "experiential")],
     offers: withdrawn ? [] : [listing("b", "200 native seedlings", "living")],
   } }));
@@ -240,20 +239,61 @@ test("a public card compares current listings without opening or saving a differ
   const before = await deviceState(page);
   await page.goto(path);
   const main = page.getByRole("main");
-  const picker = main.getByRole("combobox", { name: "Compare with" });
-  await expect(picker.locator("option:checked")).toHaveText("River Keepers");
-  await expect(main.locator(".rc-exchange")).toHaveCount(2);
-  await expect(main.locator(".rc-fit")).toHaveText("Strong fit");
-  await expect(main.getByText("Get In Touch")).toHaveCount(0);
-  await picker.selectOption({ label: "Green Goods (team)" });
+  await expect(comparedWith(main)).toHaveText("Compared with River Keepers");
+  // Beside the page each exchange shows both sides. A phone, with no side panel, leaves them to the cards, which
+  // say what fits and open how, at every width (DL-162).
+  const wide = info.project.name === "wide";
+  const pairs = main.locator(".rc-step-aside .rc-align-card").filter({ visible: true });
+  await expect(pairs).toHaveCount(wide ? 2 : 0);
+  if (wide) {
+    await expect(pairs.filter({ hasText: "They offer" })).toContainText("200 native seedlings");
+    await expect(pairs.filter({ hasText: "They offer" })).toContainText("You need");
+  }
+  const offers = main.getByRole("region", { name: /^What They Can Offer/u });
+  await expect(offers.getByText("You need this")).toBeVisible();
+  for (const colorScheme of ["light", "dark"] as const) {
+    await page.emulateMedia({ colorScheme });
+    await expectAccessible(page, `an initiative compared with yours, ${colorScheme}`);
+  }
+  const openers = [offers.getByRole("button", { name: "200 native seedlings" }), ...(wide ? [pairs.filter({ hasText: "They offer" }).getByRole("button")] : [])];
+  const details = page.getByRole("dialog", { name: "What They Can Offer" });
+  for (const opener of openers) {
+    await opener.click();
+    await expect(details.getByRole("heading", { name: "How You Align" })).toBeVisible();
+    await expect(details.locator(".rc-align-mine")).toContainText("Native seedlings");
+    await expectAccessible(page, "an offer's details");
+    await page.keyboard.press("Escape");
+    await expect(details).toHaveCount(0);
+    await expect(opener).toBeFocused();
+  }
+  await compareWith(main, "Green Goods (team)");
   await expect(main.getByText(/no open needs or offers to compare/u)).toBeVisible();
-  await expect(main.locator(".rc-exchange")).toHaveCount(0);
+  await expect(pairs).toHaveCount(0);
   await expect(main.getByText("200 native seedlings")).toBeVisible();
   expect(await deviceState(page)).toEqual(before);
+
+  // Over the list, the sheet says it in one line and on the cards (DL-162).
+  await page.goto("/initiatives");
+  await page.getByRole("link", { name: project.name }).click();
+  const sheet = page.getByRole("dialog", { name: project.name });
+  await expect(comparedWith(sheet)).toHaveText("Compared with River Keepers");
+  await expect(sheet.getByText("You need this")).toBeVisible();
+  await expect(sheet.locator(".rc-align-card").filter({ visible: true })).toHaveCount(0);
+  await expect(sheet.getByRole("heading", { name: "How You Align" })).toHaveCount(0);
+  expect((await sheet.locator(".rc-comparison").boundingBox())!.height, "one line, or two short ones on a phone").toBeLessThan(wide ? 60 : 80);
+  await expectAccessible(page, "an initiative's sheet, compared");
+  await sheet.getByRole("link", { name: "View Full Details" }).click();
+  await expect(pairs).toHaveCount(wide ? 2 : 0);
+  await expect(comparedWith(main)).toHaveText("Compared with River Keepers");
+
   withdrawn = true;
   await page.reload();
-  await expect(picker.locator("option:checked")).toHaveText("River Keepers");
+  await expect(comparedWith(main)).toHaveText("Compared with River Keepers");
   await expect(main.getByText("200 native seedlings")).toHaveCount(0);
+  // A fit on the project's own words has no card to open, so a phone shows it as well, and claims no offer.
+  await expect(pairs).toHaveCount(1);
+  await expect(pairs).toContainText("We run a nursery of native tree seedlings");
+  await expect(pairs).not.toContainText("They offer");
   await expect(main.getByText("Nothing listed yet.")).toHaveCount(0);
   await expect(main.getByText("Describe Your Initiative")).toHaveCount(0);
 });

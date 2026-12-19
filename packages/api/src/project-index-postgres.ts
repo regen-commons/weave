@@ -1,5 +1,5 @@
 import postgres from "postgres";
-import { connectRestrictedIndexDatabase, shownProject } from "./project-index-db.ts";
+import { connectRestrictedIndexDatabase, JOB, retryRefused, shownProject, type IndexDatabaseOptions } from "./project-index-db.ts";
 import { partnerLexicalText } from "./partner-matcher.ts";
 import { expandPartnerText } from "./partner-concepts.ts";
 import { NO_PROJECT_FACTS, PROJECT_EXTRACTION_VERSION } from "./project-index-source.ts";
@@ -13,33 +13,41 @@ type CheckpointRow = {
   hash: string;
 };
 
-export async function connectProjectIndex(url: string, options: { ca?: string } = {}): Promise<{
-  store: ProjectIndexStore & Required<Pick<ProjectIndexStore, "state">>; close(): Promise<void>;
-}> {
-  const sql = await connectRestrictedIndexDatabase(url, "weave_index_job", options);
+type IndexStore = ProjectIndexStore & Required<Pick<ProjectIndexStore, "state">>;
 
-  const store: ProjectIndexStore & Required<Pick<ProjectIndexStore, "state">> = {
+export async function connectProjectIndex(url: string, options: IndexDatabaseOptions = {}): Promise<{
+  store: IndexStore; close(): Promise<void>;
+}> {
+  const sql = await connectRestrictedIndexDatabase(url, "weave_index_job", JOB, options);
+  return { store: createProjectIndexStore(sql), close: () => sql.end({ timeout: 3 }) };
+}
+
+/** The job's store. Each step waits its turn for a connection, so a burst of visitors does not end a run. */
+export function createProjectIndexStore(sql: postgres.Sql): IndexStore {
+  const step = <T>(run: () => PromiseLike<T>) => retryRefused(run, JOB.refusedMs);
+
+  const store: IndexStore = {
     async state() {
-      const [checkpoint] = await sql<{ generation: number }[]>`
+      const [checkpoint] = await step(() => sql<{ generation: number }[]>`
         select manifest_generation as generation from private.weave_project_index_checkpoint where singleton
-      `;
-      const projects = await sql<{ uri: string; checkedAt: string; shown: boolean }[]>`
+      `);
+      const projects = await step(() => sql<{ uri: string; checkedAt: string; shown: boolean }[]>`
         select s.project_uri as uri, s.checked_at::text as "checkedAt", (${shownProject(sql)}) as shown
         from private.weave_project_index_source s
-      `;
+      `);
       return { generation: checkpoint?.generation ?? 0, projects: [...projects] };
     },
     async hasEmbedding(uri, contentHash, modelVersion) {
-      const [result] = await sql<{ current: boolean }[]>`
+      const [result] = await step(() => sql<{ current: boolean }[]>`
         select exists (select 1 from private.weave_project_index_source
           where project_uri = ${uri} and content_hash = ${contentHash}
             and extraction_version = ${PROJECT_EXTRACTION_VERSION} and embedding_model = ${modelVersion}
         ) as "current"
-      `;
+      `);
       return result?.current ?? false;
     },
     open(manifest, hash) {
-      return sql.begin(async (tx): Promise<ProjectCheckpoint> => {
+      return step(() => sql.begin(async (tx): Promise<ProjectCheckpoint> => {
         await tx`insert into private.weave_project_index_checkpoint default values on conflict do nothing`;
         const [current] = await tx<CheckpointRow[]>`
           select revision::text, next_offset as offset,
@@ -82,7 +90,7 @@ export async function connectProjectIndex(url: string, options: { ca?: string } 
         `;
         if (!next) throw Error("checkpoint_missing");
         return next;
-      });
+      }));
     },
     async commit(input) {
       try {
@@ -98,7 +106,7 @@ export async function connectProjectIndex(url: string, options: { ca?: string } 
   };
   function commitOnce({ checkpoint, permission, read, embedding, nextOffset, completedAt, retryAfter, checkedAt }:
     Parameters<ProjectIndexStore["commit"]>[0]) {
-      return sql.begin(async (tx) => {
+      return step(() => sql.begin(async (tx) => {
         const [next] = await tx<CheckpointRow[]>`
           update private.weave_project_index_checkpoint
           set revision = revision + 1, next_offset = ${nextOffset},
@@ -214,7 +222,7 @@ export async function connectProjectIndex(url: string, options: { ca?: string } 
           await tx`insert into private.weave_project_index_evidence ${tx(rows, "id", "project_uri", "lexical_text", "evidence", "embedding", "embedding_model")}`;
         }
         return committed;
-      });
+      }));
   }
-  return { store, close: () => sql.end({ timeout: 3 }) };
+  return store;
 }

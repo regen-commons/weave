@@ -5,5 +5,5 @@ import { createProjectIndexRefreshHandler } from "./project-index-refresh-http.t
 
 export const GET = observeApi("project-index-refresh", createProjectIndexRefreshHandler({
   env: process.env,
-  connect: (url, ca) => connectProjectIndex(url, { ca }),
+  connect: connectProjectIndex,
 }));

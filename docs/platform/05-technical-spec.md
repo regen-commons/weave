@@ -1413,7 +1413,9 @@ hosted latency gates below. There is no claim of whole-network coverage.
   the same refresh with
   `node packages/api/scripts/project-index.ts --refresh-all-public`.
   `WEAVE_INDEX_DATABASE_URL` belongs to a restricted job login; hosted connections
-  verify the server against `WEAVE_DATABASE_CA_PEM`. `GET /api/public-projects`
+  verify the server against `WEAVE_DATABASE_CA_PEM`, and
+  `WEAVE_INDEX_DATABASE_POOL_MODE` selects Supabase's transaction pooler
+  ([CERTIFIED.md](../../packages/api/CERTIFIED.md#serverless-index-database-connections)). `GET /api/public-projects`
   reads the shown cards with the same login inside read-only transactions, once
   `WEAVE_PUBLIC_PROJECTS_ENABLED=true`; each function instance reads the whole
   list at most once a minute and answers searches from that copy. Before then

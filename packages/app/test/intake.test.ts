@@ -822,7 +822,7 @@ test("a failed save in the need and offer editor names the field it is about and
     }
     assert.fail("the form should not have parsed");
   };
-  assert.deepEqual(problem({ ...base, title: " " }), { field: "title", message: "Add a title." });
+  assert.deepEqual(problem({ ...base, title: " " }), { field: "title", message: "Write a few words." });
   assert.deepEqual(problem({ ...money, amountMin: "1,000", currency: "USD" }), {
     field: "amountMin",
     message: "Use numbers with a dot for decimals, without grouping separators.",

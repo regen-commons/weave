@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import {loadRevisions} from '../../scripts/revision-history.mjs';
+import {loadRevisions,undoEdit} from '../../scripts/revision-history.mjs';
 
 const root=new URL('../../',import.meta.url);
 const december7Discovery=JSON.parse(fs.readFileSync(
@@ -13,6 +13,12 @@ const {fundId,addition}=latestDiscoveryArchive;
 export const targetedDiscoveryArchive=JSON.parse(fs.readFileSync(
   new URL('research/maintenance-history/discovery-2026-12-03/preservation.json',root)
 ));
+
+// An older archive holds the whole value it left, so the input must match it. A newer one is checked by hash.
+function undo(document,edit,message) {
+  if('after' in edit) assert.deepEqual(edit.keys.reduce((value,key)=>value[key],document),edit.after,message);
+  undoEdit(document,edit);
+}
 
 // Undo new revisions before undoing the discoveries they may have changed.
 export function december7Catalog(data) {
@@ -41,11 +47,7 @@ function catalogBeforeTargetedDiscovery(data) {
 function inputBeforeTargetedDiscovery(path,value) {
   const restored=structuredClone(value);
   for(const revision of laterRevisions) for(const edit of [...revision.edits].reverse()) {
-    if(edit.path!==path) continue;
-    let parent=restored;
-    for(const key of edit.keys.slice(0,-1)) parent=parent[key];
-    assert.deepEqual(parent[edit.keys.at(-1)],edit.after);
-    parent[edit.keys.at(-1)]=structuredClone(edit.before);
+    if(edit.path===path) undo(restored,edit);
   }
   if(path==='research/supplemental-funders.json') {
     assert.deepEqual(restored.funds.splice(-december7Discovery.fundAdditions.length),december7Discovery.fundAdditions);
@@ -104,11 +106,7 @@ export function inputWithoutCodeSupply(path,value) {
 export function inputBeforeFreshness(path,value) {
   const restored=inputWithoutCodeSupply(path,value);
   for(const revision of [...freshnessRevisions].reverse()) for(const edit of [...revision.edits].reverse()) {
-    if(edit.path!==path) continue;
-    let parent=restored;
-    for(const key of edit.keys.slice(0,-1)) parent=parent[key];
-    assert.deepEqual(parent[edit.keys.at(-1)],edit.after,'freshness input must match its archived result');
-    parent[edit.keys.at(-1)]=structuredClone(edit.before);
+    if(edit.path===path) undo(restored,edit,'freshness input must match its archived result');
   }
   return restored;
 }

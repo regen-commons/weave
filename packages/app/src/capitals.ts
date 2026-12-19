@@ -73,3 +73,22 @@ export const CAPITALS: readonly Capital[] = [
     description: "Care, ritual, meaning and connection to place.",
   },
 ];
+
+/**
+ * A card's kinds of support on one line (DL-162), counted in letters of a tag's text, as no browser is asked to
+ * measure: the smallest card holds about 31, a tile takes the room of 4.5 and a name two more than its letters.
+ * Kinds are named while they fit beside every tile, then shown by tile, and past seven the rest are counted. A
+ * kind shown without its name is still read out, and the card's details name every one.
+ */
+const LINE = 31, TILE = 4.5, NAME_EDGES = 2, MOST_TILES = 7;
+export function kindsOnOneLine(capitals: readonly Capital[]): { shown: { capital: Capital; named: boolean }[]; rest: Capital[] } {
+  const fits = capitals.length <= MOST_TILES ? capitals.length : MOST_TILES - 1;
+  let room = LINE - TILE * fits;
+  const shown = capitals.slice(0, fits).map((capital) => {
+    const needs = capital.title.length + NAME_EDGES, named = room >= needs;
+    // Once one name does not fit, later ones stay tiles too, so the names never skip a kind.
+    room = named ? room - needs : 0;
+    return { capital, named };
+  });
+  return { shown, rest: capitals.slice(fits) };
+}

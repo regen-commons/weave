@@ -755,8 +755,8 @@ a.rc-save-status:active { color: var(--on-surface); }
 /* Panel: a block of words and controls that has no card of its own, such as a form or a side
    panel. It keeps the block's rhythm and paints nothing, at any width: the words sit on the page
    itself, where the mycelium behind them rests at its quieter strength (DL-071, DL-099). */
-.rc-panel { display: grid; align-content: start; gap: var(--space-5); min-inline-size: 0; }
-.rc-section { display: grid; gap: var(--space-4); min-inline-size: 0; }
+.rc-panel { display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; gap: var(--space-5); min-inline-size: 0; }
+.rc-section { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-4); min-inline-size: 0; }
 .rc-section-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--space-2) var(--space-4); }
 /* On a phone the title takes a row and its action the next, at the start edge, so no section's
    action sits beside its title only because the two happen to fit (DL-086). */
