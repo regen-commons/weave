@@ -2,7 +2,7 @@ import type { Entry } from "../funding/contracts.ts";
 import { Icon } from "../ui/Icon.tsx";
 import { reportVisit } from "../usage.ts";
 import { fundItemOf, initiativeItemOf } from "./items.ts";
-import type { ShortlistChange } from "./store.ts";
+import { applyShortlistToggle, type ShortlistChange } from "./store.ts";
 import { useFundShortlist, useInitiativeShortlist } from "./use-shortlist.ts";
 
 export type { ShortlistChange };
@@ -51,11 +51,7 @@ export function ShortlistToggle({
   );
 }
 
-/** Reports an addition by the page's name only, and passes the change on. */
-function added(change: ShortlistChange): ShortlistChange {
-  if (change === "added") reportVisit("shortlist-added");
-  return change;
-}
+const reportShortlistAdded = () => reportVisit("shortlist-added");
 
 /** The toggle for one catalog entry. */
 export function FundShortlistButton({ entry, name, place, onChange }: {
@@ -66,7 +62,14 @@ export function FundShortlistButton({ entry, name, place, onChange }: {
 }) {
   const shortlist = useFundShortlist();
   const on = shortlist.items.some((item) => item.id === entry.id);
-  return <ShortlistToggle on={on} name={name} place={place} onPress={() => onChange?.(added(shortlist.toggle(fundItemOf(entry))))} />;
+  return (
+    <ShortlistToggle
+      on={on}
+      name={name}
+      place={place}
+      onPress={() => void applyShortlistToggle(shortlist.toggle, fundItemOf(entry), onChange, reportShortlistAdded)}
+    />
+  );
 }
 
 /** The toggle for one public project. A project with no Weave address has none. */
@@ -79,7 +82,14 @@ export function InitiativeShortlistButton({ project, place, onChange }: {
   const item = initiativeItemOf(project);
   if (!item) return null;
   const on = shortlist.items.some((each) => each.id === item.id);
-  return <ShortlistToggle on={on} name={project.name} place={place} onPress={() => onChange?.(added(shortlist.toggle(item)))} />;
+  return (
+    <ShortlistToggle
+      on={on}
+      name={project.name}
+      place={place}
+      onPress={() => void applyShortlistToggle(shortlist.toggle, item, onChange, reportShortlistAdded)}
+    />
+  );
 }
 
 /** What a refused addition says, wherever the toggle is. */

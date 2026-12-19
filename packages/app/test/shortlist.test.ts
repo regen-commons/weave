@@ -1,13 +1,16 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import type { Entry } from "../src/funding/contracts.ts";
 import { FUND_SHORTLIST, INITIATIVE_SHORTLIST, fundItemOf, initiativeItemOf, type FundItem } from "../src/shortlist/items.ts";
 import {
+  applyShortlistToggle,
   createShortlistStore,
   readShortlist,
   SHORTLIST_LIMIT,
   toggledShortlist,
   writeShortlist,
+  type ShortlistChange,
   type ShortlistStorage,
 } from "../src/shortlist/store.ts";
 
@@ -124,4 +127,36 @@ test("another tab's change is read on reload", () => {
   place.setItem(FUND_SHORTLIST.key, writeShortlist([fund("b")]));
   store.reload();
   assert.deepEqual(store.current().items.map((item) => item.id), ["b"]);
+});
+
+test("applyShortlistToggle always toggles the store even when no onChange callback is passed", () => {
+  const place = memory();
+  const store = createShortlistStore(() => place, FUND_SHORTLIST);
+  let reported = 0;
+
+  assert.equal(applyShortlistToggle(store.toggle, fund("a"), undefined, () => { reported++; }), "added");
+  assert.deepEqual(store.current().items.map((item) => item.id), ["a"]);
+  assert.equal(reported, 1);
+
+  const heard: ShortlistChange[] = [];
+  assert.equal(applyShortlistToggle(store.toggle, fund("a"), (change) => heard.push(change), () => { reported++; }), "removed");
+  assert.deepEqual(store.current().items, []);
+  assert.deepEqual(heard, ["removed"]);
+  assert.equal(reported, 1, "removing never reports a shortlist addition");
+});
+
+test("card shortlist toggles render only on feedback-wired lists and match sections, never on Home previews (DL-158)", () => {
+  const read = (path: string) => readFileSync(new URL(path, import.meta.url), "utf8");
+  assert.match(read("../src/ui/OpportunityCard.tsx"), /\{onShortlist && <FundShortlistButton /u);
+  assert.match(read("../src/partners/PublicProjects.tsx"), /\{onShortlist && <InitiativeShortlistButton /u);
+
+  const home = read("../src/pages/Home.tsx");
+  assert.match(home, /<OpportunityCard entry=\{entry\} level=\{3\} \/>/u);
+  assert.match(home, /<PublicProjectCard project=\{project\} level=\{3\} \/>/u);
+  assert.doesNotMatch(home, /onShortlist=/u);
+
+  const firstFunding = read("../src/ui/FirstFunding.tsx");
+  assert.match(firstFunding, /onShortlist=\{shortlistChanged\}/u);
+  assert.match(firstFunding, /<ShortlistCount kind="funds" told=\{told\} \/>/u);
+  assert.match(firstFunding, /SHORTLIST_FULL/u);
 });
