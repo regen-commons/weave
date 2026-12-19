@@ -3,9 +3,10 @@ import { createServer, type AddressInfo, type Socket } from "node:net";
 import { test, type TestContext } from "node:test";
 import postgres from "postgres";
 import { boundedRead, connectRestrictedIndexDatabase, indexDatabase, indexDatabaseOptions, JOB, retryRefused, VISITOR } from "./project-index-db.ts";
-import { createProjectIndexStore } from "./project-index-postgres.ts";
-import { createPublicInitiativeReader } from "./public-initiative-store.ts";
+import { connectProjectIndex, createProjectIndexStore } from "./project-index-postgres.ts";
+import { connectPublicInitiativeReader, createPublicInitiativeReader } from "./public-initiative-store.ts";
 import { createPublicProjectReader } from "./public-projects-store.ts";
+import { connectPulseJob } from "./pulse-store.ts";
 
 const host = "aws-0-us-east-1.pooler.supabase.com";
 const hosted = `postgres://fixture.project:local%40only@${host}:5432/postgres`;
@@ -19,7 +20,7 @@ test("the index login moves to the transaction pooler only when asked, with its 
     assert.deepEqual([pooled.options.host, pooled.options.port], [[host], [6543]]);
     assert.deepEqual([pooled.options.user, pooled.options.pass, pooled.options.database], ["fixture.project", "local@only", "postgres"]);
     assert.deepEqual(pooled.options.ssl, { rejectUnauthorized: true, ca: "fixture-ca", servername: host });
-    assert.deepEqual([pooled.options.max, pooled.options.max_pipeline, pooled.options.prepare], [1, 1, false]);
+    assert.deepEqual([pooled.options.max, pooled.options.max_pipeline, pooled.options.prepare, pooled.options.backoff], [1, 1, false, 0.25]);
     assert.deepEqual([trusted.options.port, trusted.options.ssl], [[6543], "verify-full"]);
     assert.deepEqual([unset.options.host, unset.options.port, unset.options.pass], [[host], [5432], "local@only"]);
     assert.deepEqual([local.options.port, local.options.ssl], [[55445], false]);
@@ -119,8 +120,11 @@ const refuse = (socket: Socket) => {
   socket.end(Buffer.concat([head, full]));
 };
 
+/** An answer with no rows, to anything. */
+const done = Buffer.concat([Buffer.from([67, 0, 0, 0, 13]), Buffer.from("SELECT 0\0"), Buffer.from([90, 0, 0, 0, 5, 73])]);
+const limits = ["begin read only", "set local statement_timeout", "set local idle_in_transaction_session_timeout", "set local transaction_timeout"];
+
 test("a public read is tried again through the driver, and its first message carries every limit", { timeout: 10_000 }, async (t) => {
-  const done = Buffer.concat([Buffer.from([67, 0, 0, 0, 13]), Buffer.from("SELECT 0\0"), Buffer.from([90, 0, 0, 0, 5, 73])]);
   const opened: string[] = [];
   let refusals = 3;
   const { seen, url } = await database(t, (socket, sent) => {
@@ -134,8 +138,31 @@ test("a public read is tried again through the driver, and its first message car
   assert.ok(seen.logins > 3, `${seen.logins} logins`);
   // A function suspended after this message has sent everything that frees its connection.
   assert.equal(opened.length, 1);
-  for (const part of ["begin read only", "set local statement_timeout", "set local idle_in_transaction_session_timeout", "set local transaction_timeout"])
-    assert.ok(opened[0]!.includes(part), part);
+  for (const part of limits) assert.ok(opened[0]!.includes(part), part);
+  // The client has one connection, so a read that kept it, failed or not, would leave the next one waiting.
+  await assert.rejects(boundedRead(sql, async () => { throw Error("fixture"); }), /^Error: fixture$/);
+  assert.equal(await boundedRead(sql, async () => "next"), "next");
+});
+
+test("the role check at connect opens with the same limits", { timeout: 10_000 }, async (t) => {
+  const sent: string[] = [];
+  const { url } = await database(t, (socket, message) => { sent.push(message.toString()); socket.write(done); });
+  await assert.rejects(connectRestrictedIndexDatabase(url, "weave_index_job", { connectMs: 1_000, refusedMs: 200 }), /^Error: index_database_role_required$/);
+  const check = sent.findIndex((message) => message.includes("rolsuper"));
+  assert.ok(check > 0 && limits.every((part) => sent[check - 1]!.includes(part)), "the message before the check sets the limits");
+});
+
+test("both daily jobs are still trying when a visitor has given up", { timeout: 15_000 }, async (t) => {
+  let full = true;
+  const { url } = await database(t, (socket) => full ? refuse(socket) : socket.write(done));
+  let waiting = 2;
+  const jobs = [connectProjectIndex(url), connectPulseJob(url, undefined)]
+    .map((job) => assert.rejects(job, /^Error: index_database_role_required$/).finally(() => { waiting--; }));
+  await assert.rejects(connectPublicInitiativeReader(url), /^Error: index_database_role_required$/);
+  assert.equal(waiting, 2);
+  // Let in, they fail at once: this server has no role to show them.
+  full = false;
+  await Promise.all(jobs);
 });
 
 test("a login at its limit is tried again, then fails", { timeout: 10_000 }, async (t) => {

@@ -1005,9 +1005,13 @@ What the index login runs is safe there:
 - Each public read, and the role check at connect, is one read-only transaction. The
   message that opens it also sets its limits: 4 seconds for a statement, 4 seconds idle
   and 5 seconds in all. No later message is needed to free the connection, so a function
-  suspended at any point of a read gives it back within about five seconds. The last
-  limit, `transaction_timeout`, needs Postgres 17, which the hosted project runs; on an
-  older server every public read fails.
+  suspended during a read gives it back within about five seconds. The exception is an
+  answer too big for the buffers on the way: while Postgres is blocked sending it, no
+  limit acts, and Supavisor's own limit on sending, 30 seconds in its 2.10.6 source, ends
+  it. A 3 MB answer still fitted locally.
+- The last limit, `transaction_timeout`, needs Postgres 17, which the hosted project
+  runs. On an older server nothing that connects this way works: the public reads, the
+  refresh, the weekly update's job and the operator script.
 - The refresh uses single statements and short transactions guarded by the checkpoint's
   revision. It uses no session setting, temporary table, session lock or `LISTEN`. Its
   transactions have no limits of their own, because its function runs until they end.

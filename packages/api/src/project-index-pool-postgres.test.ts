@@ -116,14 +116,14 @@ async function everyConnection(done: (tx: postgres.TransactionSql) => PromiseLik
 }
 
 // First, because the pooler keeps the connections it has opened, and these sessions need all of them.
-integration("without the pooler, both daily jobs outwait a login that is full for seven seconds", async () => {
+integration("without the pooler, both daily jobs outwait a login that is full for twelve seconds", async () => {
   const full = [...Array.from({ length: LIMIT }, () => postgres(direct, { max: 1 })), postgres(directPulse, { max: 1 })];
   const free = () => Promise.all(full.map((sql) => sql.end({ timeout: 0 })));
   try {
     await Promise.all(full.map((sql) => sql`select 1`));
     const visitor = assert.rejects(connectPublicInitiativeReader(direct), /^Error: index_database_role_required$/);
     const jobs = Promise.all([connectProjectIndex(direct), connectPulseJob(directPulse, undefined)]);
-    await new Promise((resolve) => setTimeout(resolve, 7_000));
+    await new Promise((resolve) => setTimeout(resolve, 12_000));
     await Promise.all([visitor, free()]);
     for (const job of await jobs) await job.close();
   } finally { await free(); }
@@ -248,6 +248,9 @@ integration("functions suspended at any point of a read free every connection wi
     try {
       // One after another, so each finds a connection of its own to keep.
       while (functions.length < LIMIT) functions.push(await suspendedFunction(at));
+      // What the last one sent may still be on its way to Postgres.
+      const sent = performance.now();
+      while (await inUse() < LIMIT && performance.now() - sent < 2_000) await new Promise((resolve) => setTimeout(resolve, 20));
       assert.equal(await inUse(), LIMIT, point);
       await new Promise((resolve) => setTimeout(resolve, 6_000));
       assert.equal(await inUse(), 0, point);

@@ -47,10 +47,12 @@ const OPEN_READ = "begin read only; set local statement_timeout = '4s'; "
   + "set local idle_in_transaction_session_timeout = '4s'; set local transaction_timeout = '5s'";
 
 /**
- * One read-only transaction that cannot keep a database connection for more than five seconds, whatever becomes
- * of the function that opened it. Vercel can suspend a function between any two messages it sends, and Supabase's
+ * One read-only transaction that keeps a database connection for five seconds at most, even when the function that
+ * opened it is suspended. Vercel can suspend a function between any two messages it sends, and Supabase's
  * pooler drops the limits a connection asks for. So the limits travel in the message that opens the transaction,
- * and the last one, new in Postgres 17, also ends a statement still waiting for its parameters.
+ * and the last one, new in Postgres 17, also ends a statement still waiting for its parameters. No limit of
+ * Postgres's acts while it is blocked sending an answer too big for the buffers on the way; there the pooler's own
+ * limit on sending ends it.
  */
 export function boundedRead<T>(sql: postgres.Sql, read: (tx: postgres.ISql) => PromiseLike<T>, refusedMs = VISITOR.refusedMs): Promise<T> {
   return retryRefused(async () => {
@@ -93,6 +95,9 @@ export function indexDatabase(url: string, options: IndexDatabaseOptions = {}) {
       ? { rejectUnauthorized: true, ca: options.ca, servername: endpoint.hostname }
       : "verify-full",
     connect_timeout: 5,
+    // A session pooler refuses a full login while connecting, where the driver tries again by itself. Its own pauses
+    // grow to ten seconds and more, which would use up a job's wait between two tries.
+    backoff: 0.25,
     idle_timeout: 5,
     connection: { statement_timeout: 5000, lock_timeout: 2500 },
     onnotice: () => undefined,
