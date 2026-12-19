@@ -14,8 +14,9 @@ import { publicAsk } from "./public-initiative.ts";
 
 /**
  * How two initiatives align (DL-162): their side and the person's as two halves of one card, joined where they meet,
- * so each exchange reads at a glance. Down the side panel of a page, side by side in a wide sheet, and a row that
- * swipes on a phone. A card opens why it fits and what is not known yet.
+ * so each exchange reads at a glance, down the side panel of a page. A card opens why it fits and what is not known
+ * yet. Where there is no side panel, an exchange whose need or offer has a card (`data-listed`) is left to that card,
+ * which opens the same details. One that rests on the project's own words has none, so it still shows.
  */
 export function AlignList({ items, onOpen }: { items: readonly Alignment[]; onOpen(key: string): void }) {
   const CardHeading = useSectionTag(1);
@@ -23,7 +24,7 @@ export function AlignList({ items, onOpen }: { items: readonly Alignment[]; onOp
   return (
     <ul {...row} className="rc-align-list" aria-label="What you could exchange">
       {items.map((item) => (
-        <li key={item.key}>
+        <li key={item.key} data-listed={!!item.listing || undefined}>
           <article className="rc-card rc-align-card">
             <CardHeading className="rc-card-title">
               <button type="button" aria-haspopup="dialog" onClick={() => onOpen(item.key)}>

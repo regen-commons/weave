@@ -17,7 +17,7 @@ export function RecordComparison({ comparison, title, prompt, fit, brief, childr
   prompt: string;
   /** How well the two fit, on the line that names the one compared with. */
   fit?: ReactNode;
-  /** In a sheet on a wide screen, one line alone: the cards below say what matches, and the page shows the rest (DL-162). */
+  /** In a sheet, one line alone: the cards below say what matches and open how it aligns (DL-162). */
   brief?: boolean;
   children: ReactNode;
 }) {
@@ -31,7 +31,7 @@ export function RecordComparison({ comparison, title, prompt, fit, brief, childr
         <Heading className="rc-heading" data-size="section" id={id}>{title}</Heading>
         {options.length > 0 && (
           <RadioMenu
-            label={choice ? "Change Initiative" : "Choose Initiative"}
+            label={<span>{choice ? "Change" : "Choose"}<span> Initiative</span></span>}
             legend="Compare with"
             size="sm"
             align="end"

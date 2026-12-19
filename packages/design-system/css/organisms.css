@@ -1006,14 +1006,22 @@
     }
   }
 }
-/* A sheet on a wide screen keeps one line of this, the fit and the menu, and leaves the exchanges to the page. Its
-   cards say which needs and offers match, so they come into view first. */
-@media (width > 37.5rem) {
-  .rc-comparison[data-brief] { grid-template-columns: minmax(0, 1fr) auto; align-items: center; border-block-start: 0; padding-block-start: 0; }
-  .rc-comparison[data-brief] > .rc-comparison-head { display: contents; }
-  .rc-comparison[data-brief] .rc-heading,
-  .rc-comparison[data-brief] .rc-align-list { display: none; }
-  .rc-comparison[data-brief] > .rc-stack { grid-area: 1 / 1; }
+/* A sheet keeps one line of this, the fit and the menu. Its cards say which needs and offers match, and open how
+   they align, so they come into view first. */
+.rc-comparison[data-brief] { grid-template-columns: minmax(0, 1fr) auto; align-items: center; border-block-start: 0; padding-block-start: 0; }
+.rc-comparison[data-brief] > .rc-comparison-head { display: contents; }
+.rc-comparison[data-brief] .rc-heading,
+.rc-comparison[data-brief] .rc-align-list { display: none; }
+.rc-comparison[data-brief] > .rc-stack { grid-area: 1 / 1; }
+/* On a phone the button shows its first word, and is still read out whole, so the line has room for a name. */
+@media (width <= 37.5rem) {
+  .rc-comparison[data-brief] > .rc-comparison-head > .rc-button > span > span { position: absolute; clip-path: inset(50%); }
+}
+/* Where the page has no room for a side panel, an exchange whose need or offer has a card of its own is left to that
+   card too. One that rests on the project's own words has no card, so it stays. */
+@media (width < 56.25rem) {
+  .rc-align-list > li[data-listed],
+  .rc-align-list:not(:has(> li:not([data-listed]))) { display: none; }
 }
 .rc-kind-list { display: grid; gap: var(--space-3); margin: 0; padding: 0; list-style: none; }
 .rc-kind-list > li { display: grid; gap: var(--space-1); justify-items: start; }
@@ -1092,6 +1100,8 @@
   .rc-record-overview > div { padding: var(--space-3); }
   .rc-comparison-result > details { grid-area: auto; }
   .rc-comparison-result summary { justify-content: start; }
+  .rc-comparison[data-brief] { grid-template-columns: minmax(0, 1fr); }
+  .rc-comparison[data-brief] > .rc-stack { grid-area: auto; }
 }
 @media (max-height: 30rem) {
   .rc-dialog[data-presentation="detail"][open]:has(.rc-dialog-scroll) { display: block; overflow: auto; }

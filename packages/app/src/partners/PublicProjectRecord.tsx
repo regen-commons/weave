@@ -162,9 +162,9 @@ function useInitiativeDetail(uri: string | undefined): [Detail, () => void] {
 /**
  * A fresh public answer supplies both the cards on screen and the evidence compared with them. The description leads,
  * then every need and offer is a card in the open, as a sheet and as a page (DL-162). As a page on a wide screen, the
- * side panel holds the actions and how the initiative aligns with the person's own, beside the rest as it scrolls; on
- * a phone that comes between the description and the needs. A sheet on a wide screen keeps one line of it, as its
- * cards say which needs and offers match. A sheet's one main action opens the page.
+ * side panel holds the actions and how the initiative aligns with the person's own, beside the rest as it scrolls. A
+ * sheet keeps one line of it, and a phone's page little more: the cards say which needs and offers match, and open
+ * how. A sheet's one main action opens the page.
  */
 function ProjectBody({ card, detail, retry, links, presentation, actions }: {
   card: PublicProjectCard; detail: Detail; retry: () => void; links: readonly PublicInitiativeLink[];

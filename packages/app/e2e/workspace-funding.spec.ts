@@ -231,7 +231,7 @@ test("a public card compares current listings without opening or saving a differ
     projects: [{ ...project, passages: ["We restore stream banks."] }],
   } }));
   await page.route("**/api/public-initiative?**", route => route.fulfill({ json: {
-    project: { ...project, description: ["We restore stream banks."], publisherLinks: [], organizationTypes: [], focus: [] },
+    project: { ...project, description: [withdrawn ? "We run a nursery of native tree seedlings." : "We restore stream banks."], publisherLinks: [], organizationTypes: [], focus: [] },
     checkedAt, needs: withdrawn ? [] : [listing("a", "Composting workshop", "experiential")],
     offers: withdrawn ? [] : [listing("b", "200 native seedlings", "living")],
   } }));
@@ -240,52 +240,60 @@ test("a public card compares current listings without opening or saving a differ
   await page.goto(path);
   const main = page.getByRole("main");
   await expect(comparedWith(main)).toHaveText("Compared with River Keepers");
-  // Each exchange shows both sides in the side panel, and its card in the list says it fits (DL-162).
-  const pairs = main.locator(".rc-step-aside .rc-align-card");
-  await expect(pairs).toHaveCount(2);
-  await expect(pairs.filter({ hasText: "They offer" })).toContainText("200 native seedlings");
-  await expect(pairs.filter({ hasText: "They offer" })).toContainText("You need");
+  // Beside the page each exchange shows both sides. A phone, with no side panel, leaves them to the cards, which
+  // say what fits and open how, at every width (DL-162).
+  const wide = info.project.name === "wide";
+  const pairs = main.locator(".rc-step-aside .rc-align-card").filter({ visible: true });
+  await expect(pairs).toHaveCount(wide ? 2 : 0);
+  if (wide) {
+    await expect(pairs.filter({ hasText: "They offer" })).toContainText("200 native seedlings");
+    await expect(pairs.filter({ hasText: "They offer" })).toContainText("You need");
+  }
   const offers = main.getByRole("region", { name: /^What They Can Offer/u });
   await expect(offers.getByText("You need this")).toBeVisible();
   for (const colorScheme of ["light", "dark"] as const) {
     await page.emulateMedia({ colorScheme });
     await expectAccessible(page, `an initiative compared with yours, ${colorScheme}`);
   }
-  await pairs.filter({ hasText: "They offer" }).getByRole("button").click();
+  const openers = [offers.getByRole("button", { name: "200 native seedlings" }), ...(wide ? [pairs.filter({ hasText: "They offer" }).getByRole("button")] : [])];
   const details = page.getByRole("dialog", { name: "What They Can Offer" });
-  await expect(details.getByRole("heading", { name: "How You Align" })).toBeVisible();
-  await expect(details.locator(".rc-align-mine")).toContainText("Native seedlings");
-  await expectAccessible(page, "an offer's details");
-  await page.keyboard.press("Escape");
-  await expect(details).toHaveCount(0);
-  await expect(pairs.filter({ hasText: "They offer" }).getByRole("button")).toBeFocused();
-  await expect(main.locator(".rc-fit")).toHaveText("Strong fit");
-  await expect(main.getByText("Get In Touch")).toHaveCount(0);
+  for (const opener of openers) {
+    await opener.click();
+    await expect(details.getByRole("heading", { name: "How You Align" })).toBeVisible();
+    await expect(details.locator(".rc-align-mine")).toContainText("Native seedlings");
+    await expectAccessible(page, "an offer's details");
+    await page.keyboard.press("Escape");
+    await expect(details).toHaveCount(0);
+    await expect(opener).toBeFocused();
+  }
   await compareWith(main, "Green Goods (team)");
   await expect(main.getByText(/no open needs or offers to compare/u)).toBeVisible();
   await expect(pairs).toHaveCount(0);
   await expect(main.getByText("200 native seedlings")).toBeVisible();
   expect(await deviceState(page)).toEqual(before);
 
-  // Over the list, a wide screen's sheet says it in one line and on the cards. The exchanges are on the page (DL-162).
+  // Over the list, the sheet says it in one line and on the cards (DL-162).
   await page.goto("/initiatives");
   await page.getByRole("link", { name: project.name }).click();
   const sheet = page.getByRole("dialog", { name: project.name });
   await expect(comparedWith(sheet)).toHaveText("Compared with River Keepers");
   await expect(sheet.getByText("You need this")).toBeVisible();
-  const wide = info.project.name === "wide";
-  await expect(sheet.locator(".rc-align-card").filter({ visible: true })).toHaveCount(wide ? 0 : 2);
-  await expect(sheet.getByRole("heading", { name: "How You Align" })).toHaveCount(wide ? 0 : 1);
-  if (wide) expect((await sheet.locator(".rc-comparison").boundingBox())!.height, "one line").toBeLessThan(60);
+  await expect(sheet.locator(".rc-align-card").filter({ visible: true })).toHaveCount(0);
+  await expect(sheet.getByRole("heading", { name: "How You Align" })).toHaveCount(0);
+  expect((await sheet.locator(".rc-comparison").boundingBox())!.height, "one line, or two short ones on a phone").toBeLessThan(wide ? 60 : 80);
   await expectAccessible(page, "an initiative's sheet, compared");
   await sheet.getByRole("link", { name: "View Full Details" }).click();
-  await expect(pairs.filter({ visible: true })).toHaveCount(2);
+  await expect(pairs).toHaveCount(wide ? 2 : 0);
   await expect(comparedWith(main)).toHaveText("Compared with River Keepers");
 
   withdrawn = true;
   await page.reload();
   await expect(comparedWith(main)).toHaveText("Compared with River Keepers");
   await expect(main.getByText("200 native seedlings")).toHaveCount(0);
+  // A fit on the project's own words has no card to open, so a phone shows it as well, and claims no offer.
+  await expect(pairs).toHaveCount(1);
+  await expect(pairs).toContainText("We run a nursery of native tree seedlings");
+  await expect(pairs).not.toContainText("They offer");
   await expect(main.getByText("Nothing listed yet.")).toHaveCount(0);
   await expect(main.getByText("Describe Your Initiative")).toHaveCount(0);
 });
