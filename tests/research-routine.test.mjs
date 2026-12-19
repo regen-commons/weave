@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import {deadlinePlan, discoveryPlan, freshnessPlan} from '../scripts/research-plan.mjs';
 import {nameProblems} from '../scripts/research-validation.mjs';
+import {loadRevisions} from '../scripts/revision-history.mjs';
 
 const read = path => JSON.parse(fs.readFileSync(new URL('../'+path, import.meta.url)));
 const text = path => fs.readFileSync(new URL('../'+path, import.meta.url), 'utf8');
@@ -28,7 +29,8 @@ test('December 16 priority revisions keep superseded terms and retire obsolete c
     assert.equal(e.fieldVerifiedOn,null);
     assert.deepEqual(e.fields,[]);
   }
-  const revisions=run.appliedRevisions.map(id=>read('research/revisions/'+id+'.json'));
+  const archived=new Map(loadRevisions(new URL('../', import.meta.url)).map(r=>[r.id,r]));
+  const revisions=run.appliedRevisions.map(id=>archived.get(id));
   const retired=revisions.filter(r=>r.afterProgram.application.route==='closed');
   assert.equal(retired.length,18);
   for(const r of retired) {
