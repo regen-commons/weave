@@ -53,6 +53,9 @@ person's browser does.
   with a checked card, in light and dark, at 360 and 1280. Each scan waits until the app
   has taken over the prerendered page and nothing is still loading. A failure names each
   rule, its impact and the elements.
+- **`layout-cost.spec.ts`**: one full layout of Your Initiative with a checked card takes
+  under 500 ms at 360 and 1280. It took Chromium over three seconds on a phone, and could
+  crash the tab, while the nested layout grids left their one column to `auto`.
 - **`screenshots.spec.ts`**: the flow's five key steps at 360 and 1280, against the
   pictures in `screenshots/`, with the background growth hidden.
 - **`../lighthouserc.json` and `../lighthouserc.desktop.json`**: Lighthouse 13.6 on mobile
