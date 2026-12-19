@@ -838,6 +838,8 @@
 .rc-dialog[data-presentation="detail"] .rc-dialog-grip { flex: none; }
 .rc-action-bar[data-layout="record"] { inline-size: 100%; justify-content: end; gap: var(--space-2); }
 .rc-action-bar[data-layout="record"] > a { margin-inline-end: auto; min-inline-size: 0; }
+/* Beside a page's text the panel is too narrow for one row, so the actions wrap and all start at the same edge. */
+.rc-step-aside > .rc-action-bar[data-layout="record"] { justify-content: start; }
 .rc-action-bar[data-layout="record"] > a > span[data-label] {
   overflow: hidden;
   display: -webkit-box;
