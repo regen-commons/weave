@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "mergeMethod": "merge",
+  "autoMerge": true,
+  "deleteBranchOnMerge": true,
+  "integrationBranch": "develop",
+  "adminBypass": "pull_request",
+  "requiredChecks": ["build-and-test", "design-check", "guidance-check", "weave-check"],
+  "release": {
+    "about": "A merge into main waits for the owner. Nothing on GitHub can enforce that while agents act through his account, since GitHub refuses approval of one's own pull request, so the command policy hook and the shared guards hold it. A merge into main does not publish the live site (AGENTS.md, Essential rules).",
+    "approvalAt": ["main"],
+    "requiredChecks": ["build-and-test", "design-check", "guidance-check", "weave-check"]
+  },
+  "rulesets": {
+    "integration": "Protect main and develop",
+    "release": "Require CI on main"
+  },
+  "tiers": {
+    "critical": {
+      "about": "AGENTS.md, Change criticality: auth and sessions, row-level security, consent, the cloud AI proxy, sharing, and the workflows, hooks and merge policy that guard them. An agent does not merge these; the owner does, after a second review.",
+      "paths": [".github/workflows/**", "scripts/harness/**", ".agents/merge-policy.json", "supabase/**", "packages/api/**"],
+      "requireCodeOwnerReview": false,
+      "autoMerge": false
+    },
+    "sensitive": {
+      "about": "AGENTS.md, Change criticality: the intake flow, matching, the catalog importer, the membership handoff and pulse composition. Merges into develop once the checks are green and the review is answered.",
+      "paths": [],
+      "requireCodeOwnerReview": false,
+      "autoMerge": true
+    },
+    "routine": {
+      "about": "Everything else. Merges into develop once the checks are green and the review is answered.",
+      "paths": ["**"],
+      "requireCodeOwnerReview": false,
+      "autoMerge": true
+    }
+  }
+}

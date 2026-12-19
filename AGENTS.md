@@ -48,8 +48,19 @@ Add a row here when a package or scoped guide arrives, not before.
 ## Scope
 
 An answer, audit or review request does not authorize edits. Implementation
-permission does not include deploying, merging, publishing, changing branches under
-another session, or messaging people.
+permission does not include deploying, publishing, changing branches under another
+session, or messaging people. Merging follows the next section.
+
+## Merging
+
+`develop` is the integration branch. A pull request into it merges without asking
+once its checks are green, the reviewers' reviews are in and every review thread is
+answered: fix it, or reply with evidence, then resolve it. Codex reviews each pull
+request on GitHub when it opens and after each push, so wait for that review before
+merging. A change on a critical path in
+[.agents/merge-policy.json](.agents/merge-policy.json) waits for the person, and so
+does every merge into `main`, which needs the person's request each time. The catalog
+routines never merge.
 
 For coding work, use `pragmatic-programming`, and add `domain-driven-design` when a
 change touches domain meaning, identity or lifecycle. Use `modern-web-guidance` for
@@ -90,7 +101,7 @@ has not loaded it.
 | Multi-step work, architecture options, progress against criteria | [plan](.claude/skills/plan/SKILL.md) |
 | A bug report, failing check or unexpected behavior | [debug](.claude/skills/debug/SKILL.md) |
 | Reviewing a diff, branch or pull request | [review](.claude/skills/review/SKILL.md) |
-| Commit, push or draft pull request | [ship](.claude/skills/ship/SKILL.md) |
+| Commit, push, pull request and merge into `develop` | [ship](.claude/skills/ship/SKILL.md) |
 | Monday discovery, Thursday freshness, any catalog change | [catalog-research](.claude/skills/catalog-research/SKILL.md), with the [catalog guide](research/AGENTS.md) for files and checks |
 | A screen, component, CSS, token or copy change | [design](.claude/skills/design/SKILL.md) |
 | Product requirements and decisions | [PRD](docs/platform/04-prd.md), [technical spec](docs/platform/05-technical-spec.md), [open decisions](docs/platform/open-decisions.md) |
@@ -157,7 +168,7 @@ say what is uncertain or unverified.
 harness-specific files. Hooks in `.claude/settings.json` and `.codex/hooks.json` run
 the same scripts in `scripts/harness/`: they block `bun test`, reading `.env` files
 and editing secrets or generated files; ask before broad staging, force pushes,
-discarding work, merges and deploys; and, when you stop, ask for the checks that
+discarding work, merges anywhere but `develop` and deploys; and, when you stop, ask for the checks that
 match the files your session edited. They guard ordinary commands, not every way a
 shell can run one. Do not weaken or work around them; change them in a reviewed pull
 request with their tests.

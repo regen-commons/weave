@@ -21507,6 +21507,778 @@
       ],
       "nextReviewOn": "2026-12-10",
       "note": "Call says closed with December 4 cutoff; directory December 8 conflicts. Existing cutoff unchanged; whole-record date not advanced."
+    },
+    {
+      "runId": "priority-review-2026-12-16",
+      "recordKey": "rec5HkWMAyGk3tsQw::xoese-cycle-5",
+      "fundId": "rec5HkWMAyGk3tsQw",
+      "programId": "xoese-cycle-5",
+      "attemptedOn": "2026-12-16",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "failed",
+      "review": "failed",
+      "result": "failed",
+      "fields": [],
+      "sourceUrls": [
+        "https://xoese.org/appel-a-notes-conceptuelles-du-fonds-xoese/",
+        "https://xoese.org/subventions/"
+      ],
+      "nextReviewOn": "2026-12-23",
+      "note": "Original XOESE notice and grants directory were inaccessible. Keep the historical call closed. Retry the owner directory for a new round."
+    },
+    {
+      "runId": "priority-review-2026-12-16",
+      "recordKey": "rec8s51eDugwS5OMe::tejiendo-caminos-para-la-vida2024-network-alliance-option",
+      "fundId": "rec8s51eDugwS5OMe",
+      "programId": "tejiendo-caminos-para-la-vida2024-network-alliance-option",
+      "attemptedOn": "2026-12-16",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "failed",
+      "review": "failed",
+      "result": "failed",
+      "fields": [],
+      "sourceUrls": [
+        "https://fondocentroamericano.org/wp-content/uploads/2024/07/CONVOCATORIA-GENERAL-2024_FCAM.pdf",
+        "https://fondocentroamericano.org/wp-content/uploads/2024/07/CONVOCATORIA-GENERAL-2024_FCAM-1.pdf"
+      ],
+      "nextReviewOn": "2026-12-23",
+      "note": "Both versions of the FCAM notice failed. Keep the historical round and look for the next dated call."
+    },
+    {
+      "runId": "priority-review-2026-12-16",
+      "recordKey": "rec6kmJhaMxKVs8FI::operational-core-support-historical",
+      "fundId": "rec6kmJhaMxKVs8FI",
+      "programId": "operational-core-support-historical",
+      "attemptedOn": "2026-12-16",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "failed",
+      "review": "failed",
+      "result": "failed",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.rfsu.se/globalassets/pdf/rapporter/booklet_all_studies_240215.pdf",
+        "https://womenfundgeorgia.org/"
+      ],
+      "nextReviewOn": "2026-12-23",
+      "note": "The historical report and owner site could not be read. Current access remains unverified."
+    },
+    {
+      "runId": "priority-review-2026-12-16",
+      "recordKey": "rec7HniiPMgAE26b4::grassroots-grantmaking-model-2022",
+      "fundId": "rec7HniiPMgAE26b4",
+      "programId": "grassroots-grantmaking-model-2022",
+      "attemptedOn": "2026-12-16",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "failed",
+      "review": "failed",
+      "result": "failed",
+      "fields": [],
+      "sourceUrls": [
+        "https://assets.performance.gov/cx/equity-action-plans/2022/EO%2013985_IAF_Equity%20Action%20Plan_2022.pdf",
+        "https://www.iaf.gov/apply-for-grant/"
+      ],
+      "nextReviewOn": "2026-12-23",
+      "note": "Prior plan and application page unavailable. No change to the unconfirmed route."
+    },
+    {
+      "runId": "priority-review-2026-12-16",
+      "recordKey": "rec8CwtJukTyEZM3N::abcmouse-english-free-learning-access",
+      "fundId": "rec8CwtJukTyEZM3N",
+      "programId": "abcmouse-english-free-learning-access",
+      "attemptedOn": "2026-12-16",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-16",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "instrument"
+      ],
+      "sourceUrls": [
+        "https://support.aoflfoundation.org/hc/en-us/articles/4411703953559-Is-ABCmouse-English-free"
+      ],
+      "nextReviewOn": "2026-12-23",
+      "note": "The owner confirms free access without a time limit. This is a non-cash resource. No grant route established."
+    },
+    {
+      "runId": "priority-review-2026-12-16",
+      "recordKey": "local-la-city-cultural-affairs::la-co-up-2027-28",
+      "fundId": "local-la-city-cultural-affairs",
+      "programId": "la-co-up-2027-28",
+      "attemptedOn": "2026-12-16",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-16",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note",
+        "application.route",
+        "award.basis"
+      ],
+      "sourceUrls": [
+        "https://culture.lacity.gov/grants/near-co-op"
+      ],
+      "nextReviewOn": "2027-03-16",
+      "note": "The City of Los Angeles marks both NEAR and CO-UP closed. The October 30, 2026 deadline was 11:59 p.m. with no stated time zone."
+    },
+    {
+      "runId": "priority-review-2026-12-16",
+      "recordKey": "local-la-city-cultural-affairs::la-near-2027-28",
+      "fundId": "local-la-city-cultural-affairs",
+      "programId": "la-near-2027-28",
+      "attemptedOn": "2026-12-16",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-16",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note",
+        "application.route",
+        "award.basis"
+      ],
+      "sourceUrls": [
+        "https://culture.lacity.gov/grants/near-co-op"
+      ],
+      "nextReviewOn": "2027-03-16",
+      "note": "The City of Los Angeles marks both NEAR and CO-UP closed. The October 30, 2026 deadline was 11:59 p.m. with no stated time zone."
+    },
+    {
+      "runId": "priority-review-2026-12-16",
+      "recordKey": "rec9ZobZCM5SshLLF::liberia-feminist-agroecology-and-community-forests-2026",
+      "fundId": "rec9ZobZCM5SshLLF",
+      "programId": "liberia-feminist-agroecology-and-community-forests-2026",
+      "attemptedOn": "2026-12-16",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-16",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note",
+        "application.route",
+        "award.basis"
+      ],
+      "sourceUrls": [
+        "https://siemenpuu.org/en/our-work/calls-for-project-funding/"
+      ],
+      "nextReviewOn": "2027-03-16",
+      "note": "The Siemenpuu call index confirms the October 30, 2026 deadline for Liberian concept papers. That round has closed."
+    },
+    {
+      "runId": "priority-review-2026-12-16",
+      "recordKey": "recUpaIA3NSYYQY8w::community-grants",
+      "fundId": "recUpaIA3NSYYQY8w",
+      "programId": "community-grants",
+      "attemptedOn": "2026-12-16",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-16",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note",
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://www.wpgfdn.org/granting/community-grants/"
+      ],
+      "nextReviewOn": "2027-03-16",
+      "note": "The fall 2026 application window ended October 30 at noon. The foundation lists a separate spring 2027 window from February 19 to March 19. Check the new terms separately."
+    },
+    {
+      "runId": "priority-review-2026-12-16",
+      "recordKey": "local-california-natural-resources::cnra-youth-access-round4",
+      "fundId": "local-california-natural-resources",
+      "programId": "cnra-youth-access-round4",
+      "attemptedOn": "2026-12-16",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-16",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note",
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://data.ca.gov/%40california-state-library/california-grants-portal"
+      ],
+      "nextReviewOn": "2027-03-16",
+      "note": "California’s official grants data lists round 4 as closed. The November 4 concept deadline has passed. Later invitations do not reopen intake."
+    },
+    {
+      "runId": "priority-review-2026-12-16",
+      "recordKey": "recxPzJLA9G0btOLd::reforming-local-government-funding-in-scotland2026",
+      "fundId": "recxPzJLA9G0btOLd",
+      "programId": "reforming-local-government-funding-in-scotland2026",
+      "attemptedOn": "2026-12-16",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "retrieved",
+      "review": "reviewed-no-terms",
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.jrf.org.uk/funding"
+      ],
+      "nextReviewOn": "2026-12-17",
+      "note": "The official funding page now describes mostly invitation funding. No current Scotland notice or amendment was visible. Retain the original cutoff pending a round-specific source."
+    },
+    {
+      "runId": "priority-review-2026-12-16",
+      "recordKey": "recIpHljosjoulYl3::21st-practical-women-s-studies-fellowship2027",
+      "fundId": "recIpHljosjoulYl3",
+      "programId": "21st-practical-women-s-studies-fellowship2027",
+      "attemptedOn": "2026-12-16",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-16",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note",
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://womenfund.or.kr/archives/32455"
+      ],
+      "nextReviewOn": "2027-03-16",
+      "note": "The foundation’s Korean notice lists October 26 to November 9, 2026 for fellowship applications. That period has ended."
+    },
+    {
+      "runId": "priority-review-2026-12-16",
+      "recordKey": "local-linux-australia::linux-australia-community-2026",
+      "fundId": "local-linux-australia",
+      "programId": "linux-australia-community-2026",
+      "attemptedOn": "2026-12-16",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-16",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note",
+        "application.route",
+        "award.basis"
+      ],
+      "sourceUrls": [
+        "https://linux.org.au/grants-program/"
+      ],
+      "nextReviewOn": "2027-03-16",
+      "note": "Linux Australia marks its grants program closed. The 2026 community round has ended."
+    },
+    {
+      "runId": "priority-review-2026-12-16",
+      "recordKey": "local-linux-australia::linux-australia-project-2026",
+      "fundId": "local-linux-australia",
+      "programId": "linux-australia-project-2026",
+      "attemptedOn": "2026-12-16",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-16",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note",
+        "application.route",
+        "award.basis"
+      ],
+      "sourceUrls": [
+        "https://linux.org.au/grants-program/"
+      ],
+      "nextReviewOn": "2027-03-16",
+      "note": "Linux Australia marks its grants program closed. The 2026 project round has ended."
+    },
+    {
+      "runId": "priority-review-2026-12-16",
+      "recordKey": "recgDAwfqtJyo2MEx::rapid-response-organizing-grants",
+      "fundId": "recgDAwfqtJyo2MEx",
+      "programId": "rapid-response-organizing-grants",
+      "attemptedOn": "2026-12-16",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-16",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.opensOn"
+      ],
+      "sourceUrls": [
+        "https://www.emergentfund.net/apply"
+      ],
+      "nextReviewOn": "2026-12-23",
+      "note": "Rapid response grants are paused through December 2026. The owner announces January 1, 2027 for reopening."
+    },
+    {
+      "runId": "priority-review-2026-12-16",
+      "recordKey": "local-cdfw::cdfw-mojave-tortoise-2026",
+      "fundId": "local-cdfw",
+      "programId": "cdfw-mojave-tortoise-2026",
+      "attemptedOn": "2026-12-16",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-16",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note",
+        "application.route",
+        "award.basis"
+      ],
+      "sourceUrls": [
+        "https://wildlife.ca.gov/Grants/Restoration-Grants"
+      ],
+      "nextReviewOn": "2027-03-16",
+      "note": "The agency index confirms the December 3, 2026 deadline has passed. The cutoff time zone remains unconfirmed."
+    },
+    {
+      "runId": "priority-review-2026-12-16",
+      "recordKey": "local-funbio::funbio-articulacao-institucional-11-2026",
+      "fundId": "local-funbio",
+      "programId": "funbio-articulacao-institucional-11-2026",
+      "attemptedOn": "2026-12-16",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-16",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note",
+        "application.route",
+        "award.basis"
+      ],
+      "sourceUrls": [
+        "https://chamadas.funbio.org.br/articulacao-institucional"
+      ],
+      "nextReviewOn": "2027-03-16",
+      "note": "The program page no longer accepts submissions. Its amended December 4, 2026 deadline at 23:45 Brasília time has passed."
+    },
+    {
+      "runId": "priority-review-2026-12-16",
+      "recordKey": "local-marin-cultural-association::arts-across-marin-2026",
+      "fundId": "local-marin-cultural-association",
+      "programId": "arts-across-marin-2026",
+      "attemptedOn": "2026-12-16",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-16",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note",
+        "application.route",
+        "award.basis"
+      ],
+      "sourceUrls": [
+        "https://www.marincultural.org/arts-across-marin-grants"
+      ],
+      "nextReviewOn": "2027-03-16",
+      "note": "The association lists December 4, 2026 at 5 p.m. Pacific as the closing time for this round."
+    },
+    {
+      "runId": "priority-review-2026-12-16",
+      "recordKey": "local-people-powered::people-powered-cda-2027",
+      "fundId": "local-people-powered",
+      "programId": "people-powered-cda-2027",
+      "attemptedOn": "2026-12-16",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-16",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note",
+        "application.route",
+        "award.basis"
+      ],
+      "sourceUrls": [
+        "https://www.peoplepowered.org/climate-democracy-accelerator"
+      ],
+      "nextReviewOn": "2027-03-16",
+      "note": "The March cohort application window ended on December 4, 2026 at 23:59 UTC."
+    },
+    {
+      "runId": "priority-review-2026-12-16",
+      "recordKey": "local-d-prize::d-prize-2026",
+      "fundId": "local-d-prize",
+      "programId": "d-prize-2026",
+      "attemptedOn": "2026-12-16",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-16",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note",
+        "application.route",
+        "award.basis"
+      ],
+      "sourceUrls": [
+        "https://d-prize.org/extension"
+      ],
+      "nextReviewOn": "2027-03-16",
+      "note": "The extended application window for registered applicants ended December 6, 2026. The meaning of midnight remains uncertain."
+    },
+    {
+      "runId": "priority-review-2026-12-16",
+      "recordKey": "local-clojurists-together::clojurists-together-annual-2027",
+      "fundId": "local-clojurists-together",
+      "programId": "clojurists-together-annual-2027",
+      "attemptedOn": "2026-12-16",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-16",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note",
+        "application.route",
+        "award.basis"
+      ],
+      "sourceUrls": [
+        "https://www.clojuriststogether.org/news/call-for-applications-2027-annual-funding/"
+      ],
+      "nextReviewOn": "2027-03-16",
+      "note": "The annual call closed December 7, 2026. The announcement says midnight Pacific without specifying the start or end of the day."
+    },
+    {
+      "runId": "priority-review-2026-12-16",
+      "recordKey": "rec7BaQRplxUJvmmS::seed-grants-2026-cycle",
+      "fundId": "rec7BaQRplxUJvmmS",
+      "programId": "seed-grants-2026-cycle",
+      "attemptedOn": "2026-12-16",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-16",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note",
+        "application.route",
+        "award.basis"
+      ],
+      "sourceUrls": [
+        "https://www.transfund.org/apply-for-a-grant"
+      ],
+      "nextReviewOn": "2027-03-16",
+      "note": "The funder now marks applications closed for the shared SEED and THRIVE round. The published December 7 cutoff has passed."
+    },
+    {
+      "runId": "priority-review-2026-12-16",
+      "recordKey": "rec7BaQRplxUJvmmS::thrive-grants-2026-cycle",
+      "fundId": "rec7BaQRplxUJvmmS",
+      "programId": "thrive-grants-2026-cycle",
+      "attemptedOn": "2026-12-16",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-16",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note",
+        "application.route",
+        "award.basis"
+      ],
+      "sourceUrls": [
+        "https://www.transfund.org/apply-for-a-grant"
+      ],
+      "nextReviewOn": "2027-03-16",
+      "note": "The funder now marks applications closed for the shared SEED and THRIVE round. The published December 7 cutoff has passed."
+    },
+    {
+      "runId": "priority-review-2026-12-16",
+      "recordKey": "recSZN9ckNi2cuE1y::beni-confiscati-alle-mafie-2026-initiative",
+      "fundId": "recSZN9ckNi2cuE1y",
+      "programId": "beni-confiscati-alle-mafie-2026-initiative",
+      "attemptedOn": "2026-12-16",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-16",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note",
+        "application.route",
+        "award.basis"
+      ],
+      "sourceUrls": [
+        "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/"
+      ],
+      "nextReviewOn": "2027-03-16",
+      "note": "The published December 10, 2026 deadline has passed. The funder allowed changes based on available resources. No later date appeared in the notice."
+    },
+    {
+      "runId": "priority-review-2026-12-16",
+      "recordKey": "local-cdfw::cdfw-golden-mussel-delta-2026",
+      "fundId": "local-cdfw",
+      "programId": "cdfw-golden-mussel-delta-2026",
+      "attemptedOn": "2026-12-16",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-16",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note",
+        "application.route",
+        "award.basis"
+      ],
+      "sourceUrls": [
+        "https://www.grants.ca.gov/grants/delta-based-decontamination-control-sites-to-prevent-the-spread-of-golden-mussel/",
+        "https://wildlife.ca.gov/Grants/Restoration-Grants"
+      ],
+      "nextReviewOn": "2027-03-16",
+      "note": "The state portal lists this round as closed. The agency also gives December 15 as the cutoff. The prior time zone conflict remains unresolved."
+    },
+    {
+      "runId": "priority-review-2026-12-16",
+      "recordKey": "local-neh::neh-public-humanities-dec2026",
+      "fundId": "local-neh",
+      "programId": "neh-public-humanities-dec2026",
+      "attemptedOn": "2026-12-16",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-16",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.closesOn"
+      ],
+      "sourceUrls": [
+        "https://www.neh.gov/grants/public/public-humanities-projects"
+      ],
+      "nextReviewOn": "2026-12-17",
+      "note": "The program page confirms December 16, 2026. Retain the time from the amended notice."
+    },
+    {
+      "runId": "priority-review-2026-12-16",
+      "recordKey": "local-mozilla::mozilla-independent-fellow-2027",
+      "fundId": "local-mozilla",
+      "programId": "mozilla-independent-fellow-2027",
+      "attemptedOn": "2026-12-16",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-16",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.closesOn"
+      ],
+      "sourceUrls": [
+        "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/"
+      ],
+      "nextReviewOn": "2026-12-17",
+      "note": "The letter of intent is due December 17, 2026 at 11:59 p.m. Pacific."
+    },
+    {
+      "runId": "priority-review-2026-12-16",
+      "recordKey": "local-california-state-water-board::california-nps-2027",
+      "fundId": "local-california-state-water-board",
+      "programId": "california-nps-2027",
+      "attemptedOn": "2026-12-16",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-16",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.closesOn"
+      ],
+      "sourceUrls": [
+        "https://www.waterboards.ca.gov/water_issues/programs/nps/319grants.html"
+      ],
+      "nextReviewOn": "2026-12-17",
+      "note": "The state board lists proposals due December 18, 2026 at 5 p.m."
+    },
+    {
+      "runId": "priority-review-2026-12-16",
+      "recordKey": "rec9fBEyvIAOuPbVi::climate-smart-communities-initiative2027",
+      "fundId": "rec9fBEyvIAOuPbVi",
+      "programId": "climate-smart-communities-initiative2027",
+      "attemptedOn": "2026-12-16",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-16",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.closesOn"
+      ],
+      "sourceUrls": [
+        "https://climatesmartcommunity.org/Funding/"
+      ],
+      "nextReviewOn": "2026-12-17",
+      "note": "The extension applies to the letter of intent and practitioner registration on December 18, 2026."
+    },
+    {
+      "runId": "priority-review-2026-12-16",
+      "recordKey": "recHkD4BDnZUV7FSg::act-foundation-2027-scale-up-grants",
+      "fundId": "recHkD4BDnZUV7FSg",
+      "programId": "act-foundation-2027-scale-up-grants",
+      "attemptedOn": "2026-12-16",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-16",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.closesOn",
+        "application.deadlineInstant",
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://www.actrustfoundation.org/grant_application",
+        "https://www.actrustfoundation.org/grants"
+      ],
+      "nextReviewOn": "2026-12-17",
+      "note": "Initial applications close December 20, 2026 at 11:59 p.m. WAT through ACT Connect. Shortlisted applicants are invited to submit a full proposal and budget."
+    },
+    {
+      "runId": "priority-review-2026-12-16",
+      "recordKey": "local-cfh::cfh-project-grants",
+      "fundId": "local-cfh",
+      "programId": "cfh-project-grants",
+      "attemptedOn": "2026-12-16",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-16",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.closesOn"
+      ],
+      "sourceUrls": [
+        "https://cfhfoundation.grantsmanagement08.com/?page_id=6"
+      ],
+      "nextReviewOn": "2026-12-23",
+      "note": "The concept window runs from October 15 through December 22 subject to the business day rule. No exact time verified."
+    },
+    {
+      "runId": "priority-review-2026-12-16",
+      "recordKey": "local-prezenti::prezenti-anchor-2026",
+      "fundId": "local-prezenti",
+      "programId": "prezenti-anchor-2026",
+      "attemptedOn": "2026-12-16",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-16",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.closesOn"
+      ],
+      "sourceUrls": [
+        "https://www.prezenti.xyz/"
+      ],
+      "nextReviewOn": "2026-12-23",
+      "note": "The owner gives December 29, 2026 for the round. Confirm the Anchor form separately."
+    },
+    {
+      "runId": "priority-review-2026-12-16",
+      "recordKey": "local-prezenti::prezenti-frontier-2026",
+      "fundId": "local-prezenti",
+      "programId": "prezenti-frontier-2026",
+      "attemptedOn": "2026-12-16",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-16",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.closesOn"
+      ],
+      "sourceUrls": [
+        "https://www.prezenti.xyz/"
+      ],
+      "nextReviewOn": "2026-12-23",
+      "note": "The owner gives December 29, 2026 for the round. Confirm the Frontier form separately."
+    },
+    {
+      "runId": "priority-review-2026-12-16",
+      "recordKey": "local-walmart::walmart-spark-good-cycle3-2026",
+      "fundId": "local-walmart",
+      "programId": "walmart-spark-good-cycle3-2026",
+      "attemptedOn": "2026-12-16",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-16",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.closesOn"
+      ],
+      "sourceUrls": [
+        "https://www.walmart.org/content/walmart-org/en_us/sparkgood/Join-Spark-Good/program/local-grants.html"
+      ],
+      "nextReviewOn": "2026-12-23",
+      "note": "The FY27 third cycle runs from August 1 to December 31. No exact cutoff time published."
+    },
+    {
+      "runId": "priority-review-2026-12-16",
+      "recordKey": "local-nlnet::nlnet-codesupply-call2-2027",
+      "fundId": "local-nlnet",
+      "programId": "nlnet-codesupply-call2-2027",
+      "attemptedOn": "2026-12-16",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-16",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.closesOn"
+      ],
+      "sourceUrls": [
+        "https://nlnet.nl/codesupply/"
+      ],
+      "nextReviewOn": "2026-12-23",
+      "note": "The second CodeSupply call closes January 3, 2027 at noon CET."
+    },
+    {
+      "runId": "priority-review-2026-12-16",
+      "recordKey": "local-nlnet::nlnet-restack-call2-2027",
+      "fundId": "local-nlnet",
+      "programId": "nlnet-restack-call2-2027",
+      "attemptedOn": "2026-12-16",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-16",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.closesOn"
+      ],
+      "sourceUrls": [
+        "https://nlnet.nl/restack/"
+      ],
+      "nextReviewOn": "2026-12-23",
+      "note": "The second Restack call closes January 3, 2027 at noon CET."
+    },
+    {
+      "runId": "priority-review-2026-12-16",
+      "recordKey": "local-seeding-future::seeding-future-2027",
+      "fundId": "local-seeding-future",
+      "programId": "seeding-future-2027",
+      "attemptedOn": "2026-12-16",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-16",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.opensOn",
+        "application.closesOn"
+      ],
+      "sourceUrls": [
+        "https://www.welthungerhilfe.org/news/press-releases/global-food-system-challenge-2027-announced"
+      ],
+      "nextReviewOn": "2026-12-23",
+      "note": "The organizer confirms January 1 through February 15, 2027. Verify the application form at opening."
     }
   ],
   "runs": [
@@ -34306,6 +35078,616 @@
         "guidanceLimit": "Modern Web Guidance local tooling unavailable: dev-surface runner could not resolve its host module inside the configured runtime. Repository standards used; no package refresh.",
         "fullCi": "bun install --frozen-lockfile, bun run ci and @weave/app typecheck passed on the prepared worktree. Remote checks must still pass on the published head."
       }
+    },
+    {
+      "localDate": "2026-12-16",
+      "researchDate": "2026-12-16",
+      "timeZone": "America/Los_Angeles",
+      "baselineCommit": "3682cac1d87a76a724de679e779e64650fc4deac",
+      "defaultBranchCommit": "def82c94a274beda86ca4620c58f4d845c0515ed",
+      "id": "priority-review-2026-12-16",
+      "runType": "priority-review",
+      "plan": {
+        "records": 779,
+        "priority": 37,
+        "otherOverdue": 453,
+        "orderedRecordKeys": [
+          "rec5HkWMAyGk3tsQw::xoese-cycle-5",
+          "rec8s51eDugwS5OMe::tejiendo-caminos-para-la-vida2024-network-alliance-option",
+          "rec6kmJhaMxKVs8FI::operational-core-support-historical",
+          "rec7HniiPMgAE26b4::grassroots-grantmaking-model-2022",
+          "rec8CwtJukTyEZM3N::abcmouse-english-free-learning-access",
+          "local-la-city-cultural-affairs::la-co-up-2027-28",
+          "local-la-city-cultural-affairs::la-near-2027-28",
+          "rec9ZobZCM5SshLLF::liberia-feminist-agroecology-and-community-forests-2026",
+          "recUpaIA3NSYYQY8w::community-grants",
+          "local-california-natural-resources::cnra-youth-access-round4",
+          "recxPzJLA9G0btOLd::reforming-local-government-funding-in-scotland2026",
+          "recIpHljosjoulYl3::21st-practical-women-s-studies-fellowship2027",
+          "local-linux-australia::linux-australia-community-2026",
+          "local-linux-australia::linux-australia-project-2026",
+          "recgDAwfqtJyo2MEx::rapid-response-organizing-grants",
+          "local-cdfw::cdfw-mojave-tortoise-2026",
+          "local-funbio::funbio-articulacao-institucional-11-2026",
+          "local-marin-cultural-association::arts-across-marin-2026",
+          "local-people-powered::people-powered-cda-2027",
+          "local-d-prize::d-prize-2026",
+          "local-clojurists-together::clojurists-together-annual-2027",
+          "rec7BaQRplxUJvmmS::seed-grants-2026-cycle",
+          "rec7BaQRplxUJvmmS::thrive-grants-2026-cycle",
+          "recSZN9ckNi2cuE1y::beni-confiscati-alle-mafie-2026-initiative",
+          "local-cdfw::cdfw-golden-mussel-delta-2026",
+          "local-neh::neh-public-humanities-dec2026",
+          "local-mozilla::mozilla-independent-fellow-2027",
+          "local-california-state-water-board::california-nps-2027",
+          "rec9fBEyvIAOuPbVi::climate-smart-communities-initiative2027",
+          "recHkD4BDnZUV7FSg::act-foundation-2027-scale-up-grants",
+          "local-cfh::cfh-project-grants",
+          "local-prezenti::prezenti-anchor-2026",
+          "local-prezenti::prezenti-frontier-2026",
+          "local-walmart::walmart-spark-good-cycle3-2026",
+          "local-nlnet::nlnet-codesupply-call2-2027",
+          "local-nlnet::nlnet-restack-call2-2027",
+          "local-seeding-future::seeding-future-2027"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://xoese.org/appel-a-notes-conceptuelles-du-fonds-xoese/",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "failed",
+          "review": "failed",
+          "fields": [],
+          "verifiedOn": null,
+          "finding": "Original XOESE notice and grants directory were inaccessible. Keep the historical call closed. Retry the owner directory for a new round."
+        },
+        {
+          "url": "https://xoese.org/subventions/",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "failed",
+          "review": "failed",
+          "fields": [],
+          "verifiedOn": null,
+          "finding": "Original XOESE notice and grants directory were inaccessible. Keep the historical call closed. Retry the owner directory for a new round."
+        },
+        {
+          "url": "https://fondocentroamericano.org/wp-content/uploads/2024/07/CONVOCATORIA-GENERAL-2024_FCAM.pdf",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "failed",
+          "review": "failed",
+          "fields": [],
+          "verifiedOn": null,
+          "finding": "Both versions of the FCAM notice failed. Keep the historical round and look for the next dated call."
+        },
+        {
+          "url": "https://fondocentroamericano.org/wp-content/uploads/2024/07/CONVOCATORIA-GENERAL-2024_FCAM-1.pdf",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "failed",
+          "review": "failed",
+          "fields": [],
+          "verifiedOn": null,
+          "finding": "Both versions of the FCAM notice failed. Keep the historical round and look for the next dated call."
+        },
+        {
+          "url": "https://www.rfsu.se/globalassets/pdf/rapporter/booklet_all_studies_240215.pdf",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "failed",
+          "review": "failed",
+          "fields": [],
+          "verifiedOn": null,
+          "finding": "The historical report and owner site could not be read. Current access remains unverified."
+        },
+        {
+          "url": "https://womenfundgeorgia.org/",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "failed",
+          "review": "failed",
+          "fields": [],
+          "verifiedOn": null,
+          "finding": "The historical report and owner site could not be read. Current access remains unverified."
+        },
+        {
+          "url": "https://assets.performance.gov/cx/equity-action-plans/2022/EO%2013985_IAF_Equity%20Action%20Plan_2022.pdf",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "failed",
+          "review": "failed",
+          "fields": [],
+          "verifiedOn": null,
+          "finding": "Prior plan and application page unavailable. No change to the unconfirmed route."
+        },
+        {
+          "url": "https://www.iaf.gov/apply-for-grant/",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "failed",
+          "review": "failed",
+          "fields": [],
+          "verifiedOn": null,
+          "finding": "Prior plan and application page unavailable. No change to the unconfirmed route."
+        },
+        {
+          "url": "https://support.aoflfoundation.org/hc/en-us/articles/4411703953559-Is-ABCmouse-English-free",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "fields": [
+            "instrument"
+          ],
+          "verifiedOn": null,
+          "finding": "The owner confirms free access without a time limit. This is a non-cash resource. No grant route established."
+        },
+        {
+          "url": "https://culture.lacity.gov/grants/near-co-op",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "fields": [
+            "application.note",
+            "application.route",
+            "award.basis"
+          ],
+          "verifiedOn": null,
+          "finding": "The City of Los Angeles marks both NEAR and CO-UP closed. The October 30, 2026 deadline was 11:59 p.m. with no stated time zone."
+        },
+        {
+          "url": "https://siemenpuu.org/en/our-work/calls-for-project-funding/",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "fields": [
+            "application.note",
+            "application.route",
+            "award.basis"
+          ],
+          "verifiedOn": null,
+          "finding": "The Siemenpuu call index confirms the October 30, 2026 deadline for Liberian concept papers. That round has closed."
+        },
+        {
+          "url": "https://www.wpgfdn.org/granting/community-grants/",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "fields": [
+            "application.note",
+            "application.route"
+          ],
+          "verifiedOn": null,
+          "finding": "The fall 2026 application window ended October 30 at noon. The foundation lists a separate spring 2027 window from February 19 to March 19. Check the new terms separately."
+        },
+        {
+          "url": "https://data.ca.gov/%40california-state-library/california-grants-portal",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "fields": [
+            "application.note",
+            "application.route"
+          ],
+          "verifiedOn": null,
+          "finding": "California’s official grants data lists round 4 as closed. The November 4 concept deadline has passed. Later invitations do not reopen intake."
+        },
+        {
+          "url": "https://www.jrf.org.uk/funding",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "fields": [],
+          "verifiedOn": null,
+          "finding": "The official funding page now describes mostly invitation funding. No current Scotland notice or amendment was visible. Retain the original cutoff pending a round-specific source."
+        },
+        {
+          "url": "https://womenfund.or.kr/archives/32455",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "fields": [
+            "application.note",
+            "application.route"
+          ],
+          "verifiedOn": null,
+          "finding": "The foundation’s Korean notice lists October 26 to November 9, 2026 for fellowship applications. That period has ended."
+        },
+        {
+          "url": "https://linux.org.au/grants-program/",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "fields": [
+            "application.note",
+            "application.route",
+            "award.basis"
+          ],
+          "verifiedOn": null,
+          "finding": "Linux Australia marks its grants program closed. The 2026 community round has ended."
+        },
+        {
+          "url": "https://www.emergentfund.net/apply",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "fields": [
+            "application.opensOn"
+          ],
+          "verifiedOn": null,
+          "finding": "Rapid response grants are paused through December 2026. The owner announces January 1, 2027 for reopening."
+        },
+        {
+          "url": "https://wildlife.ca.gov/Grants/Restoration-Grants",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "fields": [
+            "application.note",
+            "application.route",
+            "award.basis"
+          ],
+          "verifiedOn": null,
+          "finding": "The agency index confirms the December 3, 2026 deadline has passed. The cutoff time zone remains unconfirmed."
+        },
+        {
+          "url": "https://chamadas.funbio.org.br/articulacao-institucional",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "fields": [
+            "application.note",
+            "application.route",
+            "award.basis"
+          ],
+          "verifiedOn": null,
+          "finding": "The program page no longer accepts submissions. Its amended December 4, 2026 deadline at 23:45 Brasília time has passed."
+        },
+        {
+          "url": "https://www.marincultural.org/arts-across-marin-grants",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "fields": [
+            "application.note",
+            "application.route",
+            "award.basis"
+          ],
+          "verifiedOn": null,
+          "finding": "The association lists December 4, 2026 at 5 p.m. Pacific as the closing time for this round."
+        },
+        {
+          "url": "https://www.peoplepowered.org/climate-democracy-accelerator",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "fields": [
+            "application.note",
+            "application.route",
+            "award.basis"
+          ],
+          "verifiedOn": null,
+          "finding": "The March cohort application window ended on December 4, 2026 at 23:59 UTC."
+        },
+        {
+          "url": "https://d-prize.org/extension",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "fields": [
+            "application.note",
+            "application.route",
+            "award.basis"
+          ],
+          "verifiedOn": null,
+          "finding": "The extended application window for registered applicants ended December 6, 2026. The meaning of midnight remains uncertain."
+        },
+        {
+          "url": "https://www.clojuriststogether.org/news/call-for-applications-2027-annual-funding/",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "fields": [
+            "application.note",
+            "application.route",
+            "award.basis"
+          ],
+          "verifiedOn": null,
+          "finding": "The annual call closed December 7, 2026. The announcement says midnight Pacific without specifying the start or end of the day."
+        },
+        {
+          "url": "https://www.transfund.org/apply-for-a-grant",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "fields": [
+            "application.note",
+            "application.route",
+            "award.basis"
+          ],
+          "verifiedOn": null,
+          "finding": "The funder now marks applications closed for the shared SEED and THRIVE round. The published December 7 cutoff has passed."
+        },
+        {
+          "url": "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "fields": [
+            "application.note",
+            "application.route",
+            "award.basis"
+          ],
+          "verifiedOn": null,
+          "finding": "The published December 10, 2026 deadline has passed. The funder allowed changes based on available resources. No later date appeared in the notice."
+        },
+        {
+          "url": "https://www.grants.ca.gov/grants/delta-based-decontamination-control-sites-to-prevent-the-spread-of-golden-mussel/",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "fields": [
+            "application.note",
+            "application.route",
+            "award.basis"
+          ],
+          "verifiedOn": null,
+          "finding": "The state portal lists this round as closed. The agency also gives December 15 as the cutoff. The prior time zone conflict remains unresolved."
+        },
+        {
+          "url": "https://www.neh.gov/grants/public/public-humanities-projects",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "fields": [
+            "application.closesOn"
+          ],
+          "verifiedOn": null,
+          "finding": "The program page confirms December 16, 2026. Retain the time from the amended notice."
+        },
+        {
+          "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "fields": [
+            "application.closesOn"
+          ],
+          "verifiedOn": null,
+          "finding": "The letter of intent is due December 17, 2026 at 11:59 p.m. Pacific."
+        },
+        {
+          "url": "https://www.waterboards.ca.gov/water_issues/programs/nps/319grants.html",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "fields": [
+            "application.closesOn"
+          ],
+          "verifiedOn": null,
+          "finding": "The state board lists proposals due December 18, 2026 at 5 p.m."
+        },
+        {
+          "url": "https://climatesmartcommunity.org/Funding/",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "fields": [
+            "application.closesOn"
+          ],
+          "verifiedOn": null,
+          "finding": "The extension applies to the letter of intent and practitioner registration on December 18, 2026."
+        },
+        {
+          "url": "https://www.actrustfoundation.org/grant_application",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "fields": [
+            "application.closesOn",
+            "application.deadlineInstant",
+            "application.note"
+          ],
+          "verifiedOn": null,
+          "finding": "Initial applications close December 20, 2026 at 11:59 p.m. WAT through ACT Connect. Shortlisted applicants are invited to submit a full proposal and budget."
+        },
+        {
+          "url": "https://www.actrustfoundation.org/grants",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "fields": [
+            "application.closesOn",
+            "application.deadlineInstant",
+            "application.note"
+          ],
+          "verifiedOn": null,
+          "finding": "Initial applications close December 20, 2026 at 11:59 p.m. WAT through ACT Connect. Shortlisted applicants are invited to submit a full proposal and budget."
+        },
+        {
+          "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "fields": [
+            "application.closesOn"
+          ],
+          "verifiedOn": null,
+          "finding": "The concept window runs from October 15 through December 22 subject to the business day rule. No exact time verified."
+        },
+        {
+          "url": "https://www.prezenti.xyz/",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "fields": [
+            "application.closesOn"
+          ],
+          "verifiedOn": null,
+          "finding": "The owner gives December 29, 2026 for the round. Confirm the Anchor form separately."
+        },
+        {
+          "url": "https://www.walmart.org/content/walmart-org/en_us/sparkgood/Join-Spark-Good/program/local-grants.html",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "fields": [
+            "application.closesOn"
+          ],
+          "verifiedOn": null,
+          "finding": "The FY27 third cycle runs from August 1 to December 31. No exact cutoff time published."
+        },
+        {
+          "url": "https://nlnet.nl/codesupply/",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "fields": [
+            "application.closesOn"
+          ],
+          "verifiedOn": null,
+          "finding": "The second CodeSupply call closes January 3, 2027 at noon CET."
+        },
+        {
+          "url": "https://nlnet.nl/restack/",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "fields": [
+            "application.closesOn"
+          ],
+          "verifiedOn": null,
+          "finding": "The second Restack call closes January 3, 2027 at noon CET."
+        },
+        {
+          "url": "https://www.welthungerhilfe.org/news/press-releases/global-food-system-challenge-2027-announced",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "fields": [
+            "application.opensOn",
+            "application.closesOn"
+          ],
+          "verifiedOn": null,
+          "finding": "The organizer confirms January 1 through February 15, 2027. Verify the application form at opening."
+        }
+      ],
+      "searches": [],
+      "appliedRevisions": [
+        "2026-12-16-priority-006",
+        "2026-12-16-priority-007",
+        "2026-12-16-priority-008",
+        "2026-12-16-priority-009",
+        "2026-12-16-priority-010",
+        "2026-12-16-priority-012",
+        "2026-12-16-priority-013",
+        "2026-12-16-priority-014",
+        "2026-12-16-priority-016",
+        "2026-12-16-priority-017",
+        "2026-12-16-priority-018",
+        "2026-12-16-priority-019",
+        "2026-12-16-priority-020",
+        "2026-12-16-priority-021",
+        "2026-12-16-priority-022",
+        "2026-12-16-priority-023",
+        "2026-12-16-priority-024",
+        "2026-12-16-priority-025",
+        "2026-12-16-priority-030"
+      ],
+      "deferredLeads": [
+        {
+          "recordKey": "rec5HkWMAyGk3tsQw::xoese-cycle-5",
+          "reason": "Original XOESE notice and grants directory were inaccessible. Keep the historical call closed. Retry the owner directory for a new round."
+        },
+        {
+          "recordKey": "rec8s51eDugwS5OMe::tejiendo-caminos-para-la-vida2024-network-alliance-option",
+          "reason": "Both versions of the FCAM notice failed. Keep the historical round and look for the next dated call."
+        },
+        {
+          "recordKey": "rec6kmJhaMxKVs8FI::operational-core-support-historical",
+          "reason": "The historical report and owner site could not be read. Current access remains unverified."
+        },
+        {
+          "recordKey": "rec7HniiPMgAE26b4::grassroots-grantmaking-model-2022",
+          "reason": "Prior plan and application page unavailable. No change to the unconfirmed route."
+        },
+        {
+          "recordKey": "recxPzJLA9G0btOLd::reforming-local-government-funding-in-scotland2026",
+          "reason": "The official funding page now describes mostly invitation funding. No current Scotland notice or amendment was visible. Retain the original cutoff pending a round-specific source."
+        }
+      ],
+      "result": "Checked 37 priorities. Retired 17 open periods and one expired future period. Updated the ACT cutoff to December 20. No whole-record verification dates advanced.",
+      "coverageLimitations": [
+        "A bounded priority pass only. The weekly backlog was not counted as reviewed.",
+        "The Los Angeles city page loaded in the ChatGPT in-app browser after failed HTTP reads. It marked both rounds closed. The Scotland funding page no longer lists this call. Check for an official amendment.",
+        "The CFH and Walmart calendars give recurring windows. No new round was inferred. Check Winnipeg’s spring 2027 terms separately."
+      ]
+    },
+    {
+      "localDate": "2026-12-16",
+      "researchDate": "2026-12-16",
+      "timeZone": "America/Los_Angeles",
+      "baselineCommit": "3682cac1d87a76a724de679e779e64650fc4deac",
+      "defaultBranchCommit": "def82c94a274beda86ca4620c58f4d845c0515ed",
+      "id": "discovery-feeds-2026-12-16",
+      "runType": "feed-discovery",
+      "sources": [
+        {
+          "sourceId": "grants-gov",
+          "url": "https://api.grants.gov/v1/api/search2",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "fields": [],
+          "verifiedOn": null,
+          "finding": "789 posted and 544 forecasted notices.",
+          "records": 1333
+        },
+        {
+          "sourceId": "ca-grants-portal",
+          "url": "https://data.ca.gov/api/3/action/package_show?id=california-grants-portal",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "fields": [],
+          "verifiedOn": null,
+          "finding": "155 active, 4 forecasted and 1,887 closed rows.",
+          "records": 2046
+        },
+        {
+          "sourceId": "ukri-opportunities",
+          "url": "https://www.ukri.org/opportunity/feed/",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "fields": [],
+          "verifiedOn": null,
+          "finding": "20 RSS items. Reconcile against the full finder.",
+          "records": 20
+        },
+        {
+          "sourceId": "karma-gap",
+          "url": "https://api.rfpsear.ch/v1/opportunities",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "fields": [],
+          "verifiedOn": null,
+          "finding": "109 labeled open and 111 closed. Includes non-grant listings.",
+          "records": 220
+        },
+        {
+          "sourceId": "br-transferegov",
+          "url": "https://api-publica.transferegov.gestao.gov.br/downloads/dadosgov/siconv_programa.zip",
+          "attemptedOn": "2026-12-16",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "fields": [],
+          "verifiedOn": null,
+          "finding": "22 distinct available program IDs with unexpired general proposal dates. Brazilian government Transferegov data, ODbL.",
+          "records": 22
+        }
+      ],
+      "searches": [],
+      "appliedAdditions": [],
+      "result": "All five feeds returned the same 3,641 records on a repeat run. 1,643 leads after excluding listings marked closed. Six potential program matches. No terms imported.",
+      "coverageLimitations": [
+        "Machine collection only. No theme or place searches counted. Verify every round at its owner. The UKRI feed is a recent sample. Brazil covers only general proposal windows.",
+        "California redirected to its storage host. Some RFPSear.ch records had no deadline. Both reads succeeded on retry."
+      ]
     }
   ]
 }

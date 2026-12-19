@@ -9,6 +9,8 @@ import {
 export const PUBLIC_INITIATIVE_PATH = "/api/public-initiative";
 /** Where the app asks for one public initiative by its project's address. */
 export const publicInitiativeUrl = (uri: string) => `${PUBLIC_INITIATIVE_PATH}?${new URLSearchParams({ uri })}`;
+/** Where a page loads one of a public initiative's pictures from: Weave's own address, never the publisher's server. */
+export const publicInitiativeImageUrl = (uri: string, image: string) => `${PUBLIC_INITIATIVE_PATH}?${new URLSearchParams({ uri, image })}`;
 
 /** The record collection Weave publishes needs and offers to, as the draft Lexicon names it. */
 export const SUPPORT_LISTING_COLLECTION = "com.regencommons.weave.supportListing";
@@ -21,8 +23,65 @@ export const PUBLISHER_LINKS_MAX = 6;
 /** The longest link label: an organization's own label is at most 80 characters, and a hostname at most 253. */
 const LINK_LABEL_MAX = 253;
 
+/** The most blocks of a project's own words a page shows, and the most characters in one block and in all of them. */
+export const ABOUT_BLOCKS_MAX = 80;
+export const ABOUT_TEXT_MAX = 3_000;
+export const ABOUT_TOTAL_MAX = 30_000;
+/** The most paragraphs of the publisher's words about itself, and the most characters in all of them. */
+export const PUBLISHER_ABOUT_MAX = 6;
+export const PUBLISHER_ABOUT_TOTAL_MAX = 3_000;
+/** The most languages a Certified record names for its words. */
+export const LANGUAGES_MAX = 3;
+const WORK_TITLE_MAX = 256;
+/** The most pieces of work a page shows, and the most blocks and characters of one's long description. */
+export const WORKS_MAX = 3;
+export const WORK_ABOUT_BLOCKS_MAX = 40;
+export const WORK_ABOUT_TOTAL_MAX = 10_000;
+/** The most contributors a page names for one piece of work, and the longest name, role and rights name. */
+export const CONTRIBUTORS_MAX = 8;
+export const CONTRIBUTOR_TEXT_MAX = 100;
+export const RIGHTS_NAME_MAX = 100;
+/**
+ * The largest picture Weave passes on from a project's repository. A function's answer cannot be larger, and
+ * nothing resizes a picture on the way.
+ */
+export const IMAGE_MAX_BYTES = 4 * 1024 * 1024;
+/** A record key a picture's address may name: an activity of the project's own. */
+const WORK_KEY = /^[A-Za-z0-9._~-]{1,64}$/u;
+/**
+ * Which of a project's pictures an address asks for (DL-161): its banner, or the picture of one of its own
+ * activities, by record key. The address never names a blob; the server finds it in the project's own record.
+ */
+export const isImageSlot = (value: unknown): value is string =>
+  typeof value === "string" && (value === "banner" || (value.startsWith("work/") && WORK_KEY.test(value.slice(5))));
+export const workImageSlot = (key: string): string | null => WORK_KEY.test(key) ? `work/${key}` : null;
+
 /** A web address on the publisher's Certified organization record, with the words to show for it. */
 export type PublicInitiativeLink = { label: string; url: string };
+/**
+ * One block of a project's own words, in the order its record lays them out: a heading it wrote, a paragraph, or
+ * an item of a list. Plain text only: no markup, and no sentence with an email address or a phone number.
+ */
+export type AboutBlock = { kind: "heading" | "paragraph" | "item"; text: string };
+/** Someone a piece of work names as a contributor: the name on their public Certified profile, or as the record wrote it. */
+export type PublicInitiativeContributor = { name: string; role?: string };
+/** One piece of work, as one of the project's own activity records describes it, where it adds to the project's own words. */
+export type PublicInitiativeWork = {
+  /** The activity's name, where it is not the project's. */
+  title?: string;
+  /** The activity's short description, where the project's words do not already say it. */
+  summary?: string;
+  /** The activity's long description, as blocks of plain text. */
+  about?: AboutBlock[];
+  startDate?: string;
+  endDate?: string;
+  /** Who did the work, beyond the publisher alone. */
+  contributors?: PublicInitiativeContributor[];
+  /** The name of the rights record the activity points to. */
+  rights?: string;
+  /** The slot of the activity's picture, for `publicInitiativeImageUrl`. */
+  image?: string;
+};
 export type PublicInitiativeProject = {
   uri: string;
   name: string;
@@ -38,9 +97,24 @@ export type PublicInitiativeProject = {
   place?: string;
   /**
    * Read live from the publisher's organization record. Empty when it has none, or when it could not be read
-   * in time. The answer carries no banner, avatar or other image (open decision D30).
+   * in time.
    */
   publisherLinks: PublicInitiativeLink[];
+  /**
+   * All of the project's own words, read live from its record with its headings and lists (DL-159). Absent when
+   * the record could not be read in time; the page then shows `description`.
+   */
+  about?: AboutBlock[];
+  /** The languages the project's record says its words are in, as language tags such as `pt-BR`. */
+  languages?: string[];
+  /** The project's own pieces of work, in its order, at most `WORKS_MAX`. */
+  works?: PublicInitiativeWork[];
+  /** Whether the project's record holds a banner picture a page may show (DL-161). */
+  banner?: true;
+  /** What the publisher says about itself on its Certified organization or profile, as paragraphs. */
+  publisherAbout?: string[];
+  /** When the publisher's organization says it was founded. */
+  founded?: string;
   /** When the project was shared on Certified. */
   sharedAt: string;
   /** When Weave last read the project. */
@@ -88,6 +162,15 @@ export function parsePublicInitiativeQuery(url: URL): string {
   return uri;
 }
 
+/** The project and the picture slot an image address names. Throws on anything else. */
+export function parsePublicInitiativeImageQuery(url: URL): { uri: string; slot: string } {
+  const keys = [...url.searchParams.keys()].sort();
+  const uri = url.searchParams.get("uri"), slot = url.searchParams.get("image");
+  if (keys.length !== 2 || keys[0] !== "image" || keys[1] !== "uri" || uri === null || projectSlug(uri) === null || !isImageSlot(slot))
+    throw Error("invalid_uri");
+  return { uri, slot };
+}
+
 const fail = (): never => { throw Error("invalid_public_initiative"); };
 const object = (value: unknown): Record<string, unknown> =>
   value && typeof value === "object" && !Array.isArray(value) ? value as Record<string, unknown> : fail();
@@ -133,6 +216,77 @@ export function isPublicInitiativeLink(value: unknown): value is PublicInitiativ
   } catch { return false; }
 }
 
+/** A language tag a page may put in `lang`, in its canonical form, or null. */
+export function languageTag(value: unknown): string | null {
+  if (typeof value !== "string" || value.length > 35 || !/^[A-Za-z]{2,3}(?:-[A-Za-z0-9]{1,8})*$/u.test(value)) return null;
+  try { return Intl.getCanonicalLocales(value)[0] ?? null; } catch { return null; }
+}
+
+const ABOUT_KINDS: readonly AboutBlock["kind"][] = ["heading", "paragraph", "item"];
+/** A project's own words as blocks. Throws on anything a page may not show. */
+export function parseAboutBlocks(value: unknown, maxBlocks = ABOUT_BLOCKS_MAX, maxTotal = ABOUT_TOTAL_MAX): AboutBlock[] {
+  const blocks = list(value, maxBlocks, (entry) => {
+    const o = object(entry);
+    const kind = ABOUT_KINDS.find((known) => known === o.kind) ?? fail();
+    return { kind, text: text(o.text, ABOUT_TEXT_MAX) };
+  });
+  return blocks.reduce((total, { text: words }) => total + words.length, 0) <= maxTotal && blocks.length ? blocks : fail();
+}
+
+/** One activity's part of a page. Throws on anything a page may not show. */
+export function parsePublicInitiativeWork(value: unknown): PublicInitiativeWork {
+  const o = object(value);
+  const work: PublicInitiativeWork = {
+    ...(o.title === undefined ? {} : { title: text(o.title, WORK_TITLE_MAX) }),
+    ...(o.summary === undefined ? {} : { summary: text(o.summary, ABOUT_TEXT_MAX) }),
+    ...(o.about === undefined ? {} : { about: parseAboutBlocks(o.about, WORK_ABOUT_BLOCKS_MAX, WORK_ABOUT_TOTAL_MAX) }),
+    ...(o.startDate === undefined ? {} : { startDate: isoDate(o.startDate) }),
+    ...(o.endDate === undefined ? {} : { endDate: isoDate(o.endDate) }),
+    ...(o.contributors === undefined ? {} : { contributors: parseContributors(o.contributors) }),
+    ...(o.rights === undefined ? {} : { rights: text(o.rights, RIGHTS_NAME_MAX) }),
+    ...(o.image === undefined ? {} : { image: isImageSlot(o.image) && o.image !== "banner" ? o.image : fail() }),
+  };
+  if (work.startDate && work.endDate && Date.parse(work.endDate) < Date.parse(work.startDate)) return fail();
+  return Object.keys(work).length ? work : fail();
+}
+
+function parseContributors(value: unknown): PublicInitiativeContributor[] {
+  const people = unique(list(value, CONTRIBUTORS_MAX, (entry) => {
+    const o = object(entry);
+    return { name: text(o.name, CONTRIBUTOR_TEXT_MAX), ...(o.role === undefined ? {} : { role: text(o.role, CONTRIBUTOR_TEXT_MAX) }) };
+  }), ({ name }) => name.toLocaleLowerCase());
+  return people.length ? people : fail();
+}
+
+/** A project's pieces of work, each checked on its own: one a page may not show is left out, not the rest. */
+export function parsePublicInitiativeWorks(value: unknown): PublicInitiativeWork[] {
+  const works = list(value, WORKS_MAX, (entry) => {
+    try { return parsePublicInitiativeWork(entry); } catch { return null; }
+  }).filter((work): work is PublicInitiativeWork => work !== null);
+  return works.length ? works : fail();
+}
+
+/** When a publisher's organization was founded, as a page shows it. Throws on anything else. */
+export const parseFounded = (value: unknown): string => isoDate(value);
+
+/** The publisher's words about itself. Throws on anything a page may not show. */
+export function parsePublisherAbout(value: unknown): string[] {
+  const paragraphs = list(value, PUBLISHER_ABOUT_MAX, (paragraph) => text(paragraph, PUBLISHER_ABOUT_TOTAL_MAX));
+  return paragraphs.length && paragraphs.join("").length <= PUBLISHER_ABOUT_TOTAL_MAX ? paragraphs : fail();
+}
+
+/** Language tags, each once, in canonical form. Throws on anything else. */
+export function parseLanguages(value: unknown): string[] {
+  const tags = unique(list(value, LANGUAGES_MAX, (tag) => languageTag(tag) === tag ? tag as string : fail()));
+  return tags.length ? tags : fail();
+}
+
+/** A part read live, under its name, or nothing where it is absent or not one to show: it never costs the page the rest. */
+function optional<K extends string, T>(name: K, value: unknown, parse: (input: unknown) => T): { [P in K]?: T } {
+  if (value === undefined) return {};
+  try { return { [name]: parse(value) } as { [P in K]?: T }; } catch { return {}; }
+}
+
 function project(value: unknown): PublicInitiativeProject {
   const o = object(value);
   const uri = typeof o.uri === "string" && projectSlug(o.uri) !== null ? o.uri : fail();
@@ -150,6 +304,12 @@ function project(value: unknown): PublicInitiativeProject {
     ...(o.place === undefined ? {} : { place: label(o.place) }),
     publisherLinks: unique(list(o.publisherLinks, PUBLISHER_LINKS_MAX,
       (link) => isPublicInitiativeLink(link) ? { label: link.label, url: link.url } : fail()), ({ url }) => url),
+    ...optional("about", o.about, (about) => parseAboutBlocks(about)),
+    ...optional("languages", o.languages, parseLanguages),
+    ...optional("works", o.works, parsePublicInitiativeWorks),
+    ...(o.banner === true ? { banner: true as const } : {}),
+    ...optional("publisherAbout", o.publisherAbout, parsePublisherAbout),
+    ...optional("founded", o.founded, parseFounded),
     sharedAt: isoDate(o.sharedAt), checkedAt: isoDate(o.checkedAt), sourceUrl: source.href,
   };
 }

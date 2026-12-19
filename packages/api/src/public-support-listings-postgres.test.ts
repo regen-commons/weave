@@ -259,7 +259,7 @@ integration("the store reads one shown project and its listings as the restricte
   await sql`update private.weave_project_index_source set permission_until = now() - interval '1 second' where project_uri = ${projectB}`;
   assert.equal(await reader.load(projectB), null);
 
-  const handle = createPublicInitiative({ reader: async () => reader, links: () => null });
+  const handle = createPublicInitiative({ reader: async () => reader, detail: () => null });
   const response = await handle(new Request(`https://weave.example/api/public-initiative?uri=${encodeURIComponent(projectA)}`));
   assert.equal(response.status, 200);
   assert.equal(response.headers.get("cache-control"), "no-store");

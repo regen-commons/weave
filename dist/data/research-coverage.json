@@ -13,9 +13,9 @@
     "focus": 692,
     "eligibility": 605,
     "numericAward": 190,
-    "currentNumericAward": 75,
+    "currentNumericAward": 66,
     "datedDeadline": 199,
-    "upcomingDatedDeadline": 18,
+    "upcomingDatedDeadline": 13,
     "applicationRoute": 560
   },
   "sourceWarningCount": 5,
@@ -1212,7 +1212,7 @@
       "name": "Aspire Coronation Trust (ACT) Foundation",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 4,
+      "sourceCount": 6,
       "programCount": 2,
       "fields": {
         "focus": true,
@@ -1227,7 +1227,9 @@
         "https://actrustfoundation.org/grant_application",
         "https://www.actrustfoundation.org/grant_application",
         "https://www.actrustfoundation.org/grants",
-        "https://actconnect.actrustfoundation.org/secure/subscriber/programmes/6b0449db6a0818b94dc7b8d4?programmeName=2027%20GRANT%20APPLICATION"
+        "https://actconnect.actrustfoundation.org/secure/subscriber/programmes/6b0449db6a0818b94dc7b8d4?programmeName=2027%20GRANT%20APPLICATION",
+        "https://www.actrustfoundation.org/grant_application",
+        "https://www.actrustfoundation.org/grants"
       ],
       "retrievals": []
     },
@@ -7084,19 +7086,20 @@
       "name": "Fondazione Con Il Sud",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": true,
-        "currentNumericAward": true,
+        "currentNumericAward": false,
         "datedDeadline": true,
-        "upcomingDatedDeadline": true,
+        "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
         "https://www.fondazioneconilsud.it/bilancio-di-missione/",
+        "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
         "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/"
       ],
       "retrievals": [],
@@ -10882,18 +10885,19 @@
       "name": "International Trans Fund (ITF)",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-16",
-      "sourceCount": 3,
+      "sourceCount": 4,
       "programCount": 2,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": true,
-        "currentNumericAward": true,
+        "currentNumericAward": false,
         "datedDeadline": true,
-        "upcomingDatedDeadline": true,
+        "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
+        "https://www.transfund.org/apply-for-a-grant",
         "https://www.transfund.org/apply-for-a-grant",
         "https://www.transfund.org/apply-for-a-grant",
         "https://www.transfund.org/apply-for-a-grant"
@@ -10921,32 +10925,7 @@
         "https://www.isocfoundation.org/grant-programme/research-grant-programme/",
         "https://www.isocfoundation.org/grant-programme/community-centered-connectivity/"
       ],
-      "retrievals": [
-        {
-          "url": "https://www.isocfoundation.org/grant-programme/community-centered-connectivity/",
-          "finalUrl": "https://www.isocfoundation.org/grant-programme/community-centered-connectivity/",
-          "checkedOn": "2026-12-07",
-          "status": 200,
-          "outcome": "retrieved",
-          "sha256": "f327dbe5b123143a99ba6b97576be0cbd68787cba9262f5348ac4d2906bf9456"
-        },
-        {
-          "url": "https://www.isocfoundation.org/faq/information-for-prospective-grantees/",
-          "finalUrl": "https://www.isocfoundation.org/faq/information-for-prospective-grantees/",
-          "checkedOn": "2026-12-07",
-          "status": 200,
-          "outcome": "retrieved",
-          "sha256": "9581ba1380e3d777bf8d57c4d9a8dd729da03b3afb23696bfbdffcce6ed66ffa"
-        },
-        {
-          "url": "https://www.isocfoundation.org/faq/information-for-current-grantees/",
-          "finalUrl": "https://www.isocfoundation.org/faq/information-for-current-grantees/",
-          "checkedOn": "2026-12-07",
-          "status": 200,
-          "outcome": "retrieved",
-          "sha256": "f5bce89458c11da20c1ace9c878df9aec5caa7f951595af7797225ae2bba1904"
-        }
-      ]
+      "retrievals": []
     },
     {
       "sourceRecordId": "recQwDLcdM4kJUZDp",
@@ -11658,7 +11637,7 @@
       "name": "Korea Foundation for Women (KFW)",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -11671,6 +11650,7 @@
       },
       "sources": [
         "https://womenfund.or.kr/",
+        "https://womenfund.or.kr/archives/32455",
         "https://womenfund.or.kr/archives/32455"
       ],
       "retrievals": [],
@@ -17165,13 +17145,13 @@
       "name": "Siemenpuu Foundation",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 3,
+      "sourceCount": 4,
       "programCount": 1,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": true,
-        "currentNumericAward": true,
+        "currentNumericAward": false,
         "datedDeadline": true,
         "upcomingDatedDeadline": false,
         "applicationRoute": true
@@ -17179,7 +17159,8 @@
       "sources": [
         "https://siemenpuu.org/",
         "https://siemenpuu.org/wp-content/uploads/2026/10/Siemenpuu-Call-for-Project-Concept-Papers-in-Liberia.pdf",
-        "https://siemenpuu.org/wp-content/uploads/2026/08/Siemenpuu-Project-Funding-Criteria-and-Human-Rights-Principles.pdf"
+        "https://siemenpuu.org/wp-content/uploads/2026/08/Siemenpuu-Project-Funding-Criteria-and-Human-Rights-Principles.pdf",
+        "https://siemenpuu.org/en/our-work/calls-for-project-funding/"
       ],
       "retrievals": [],
       "followUp": {
@@ -18659,7 +18640,7 @@
         "numericAward": false,
         "currentNumericAward": false,
         "datedDeadline": true,
-        "upcomingDatedDeadline": true,
+        "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
@@ -20537,7 +20518,7 @@
       "name": "Winnipeg Foundation",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -20550,6 +20531,7 @@
       },
       "sources": [
         "https://www.wpgfdn.org/",
+        "https://www.wpgfdn.org/granting/community-grants/",
         "https://www.wpgfdn.org/granting/community-grants/"
       ],
       "retrievals": []
@@ -21355,13 +21337,13 @@
       "name": "D-Prize",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 5,
+      "sourceCount": 6,
       "programCount": 1,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": true,
-        "currentNumericAward": true,
+        "currentNumericAward": false,
         "datedDeadline": true,
         "upcomingDatedDeadline": false,
         "applicationRoute": true
@@ -21371,6 +21353,7 @@
         "https://d-prize.org/faqs",
         "https://d-prize.org/extension",
         "https://d-prize.org/",
+        "https://d-prize.org/extension",
         "https://d-prize.org/extension"
       ],
       "retrievals": []
@@ -23028,13 +23011,13 @@
       "name": "Los Angeles Department of Cultural Affairs",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 4,
+      "sourceCount": 5,
       "programCount": 4,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": true,
-        "currentNumericAward": true,
+        "currentNumericAward": false,
         "datedDeadline": true,
         "upcomingDatedDeadline": false,
         "applicationRoute": true
@@ -23043,7 +23026,8 @@
         "https://culture.lacity.gov/grants/near-co-op",
         "https://culture.lacity.gov/grants/cultural-grant-program-org",
         "https://culture.lacity.gov/grants",
-        "https://dcaredesign.org/artsactivate/"
+        "https://dcaredesign.org/artsactivate/",
+        "https://culture.lacity.gov/grants/near-co-op"
       ],
       "retrievals": []
     },
@@ -23052,7 +23036,7 @@
       "name": "California Natural Resources Agency",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -23065,7 +23049,8 @@
       },
       "sources": [
         "https://water.ca.gov/CNRAHome/grants/youth",
-        "https://raptr.resources.ca.gov/GrantDefinitions/PublicIndex"
+        "https://raptr.resources.ca.gov/GrantDefinitions/PublicIndex",
+        "https://data.ca.gov/%40california-state-library/california-grants-portal"
       ],
       "retrievals": []
     },
@@ -23536,7 +23521,7 @@
       "name": "Linux Australia",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 2,
       "fields": {
         "focus": true,
@@ -23549,7 +23534,8 @@
       },
       "sources": [
         "https://linux.org.au/grants-program/",
-        "https://linux.org.au/wp-content/uploads/2021/02/linux_australia_grants_guidelines.pdf"
+        "https://linux.org.au/wp-content/uploads/2021/02/linux_australia_grants_guidelines.pdf",
+        "https://linux.org.au/grants-program/"
       ],
       "retrievals": []
     },
@@ -23558,18 +23544,19 @@
       "name": "People Powered",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": true,
-        "currentNumericAward": true,
+        "currentNumericAward": false,
         "datedDeadline": true,
         "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
+        "https://www.peoplepowered.org/climate-democracy-accelerator",
         "https://www.peoplepowered.org/climate-democracy-accelerator",
         "https://www.peoplepowered.org/climate-democracy-accelerator"
       ],
@@ -23580,7 +23567,7 @@
       "name": "California Department of Fish and Wildlife",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 6,
+      "sourceCount": 8,
       "programCount": 2,
       "fields": {
         "focus": true,
@@ -23588,7 +23575,7 @@
         "numericAward": false,
         "currentNumericAward": false,
         "datedDeadline": true,
-        "upcomingDatedDeadline": true,
+        "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
@@ -23597,7 +23584,9 @@
         "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=247793&inline=",
         "https://www.grants.ca.gov/grants/delta-based-decontamination-control-sites-to-prevent-the-spread-of-golden-mussel/",
         "https://nrm.dfg.ca.gov/FileHandler.ashx?DocumentID=247941&inline=",
-        "https://wildlife.ca.gov/Conservation/Invasives/Species/Golden-Mussel"
+        "https://wildlife.ca.gov/Conservation/Invasives/Species/Golden-Mussel",
+        "https://wildlife.ca.gov/Grants/Restoration-Grants",
+        "https://www.grants.ca.gov/grants/delta-based-decontamination-control-sites-to-prevent-the-spread-of-golden-mussel/"
       ],
       "retrievals": []
     },
@@ -23606,13 +23595,13 @@
       "name": "Fundo Brasileiro para a Biodiversidade (FUNBIO)",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 3,
+      "sourceCount": 4,
       "programCount": 2,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": true,
-        "currentNumericAward": true,
+        "currentNumericAward": false,
         "datedDeadline": true,
         "upcomingDatedDeadline": false,
         "applicationRoute": true
@@ -23620,7 +23609,8 @@
       "sources": [
         "https://chamadas.funbio.org.br/floresta-viva-sao-francisco",
         "https://chamadas.funbio.org.br/articulacao-institucional",
-        "https://chamadas.funbio.org.br/floresta-viva-sao-francisco"
+        "https://chamadas.funbio.org.br/floresta-viva-sao-francisco",
+        "https://chamadas.funbio.org.br/articulacao-institucional"
       ],
       "retrievals": []
     },
@@ -23629,13 +23619,13 @@
       "name": "Marin Cultural Association",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-03",
-      "sourceCount": 4,
+      "sourceCount": 5,
       "programCount": 1,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": true,
-        "currentNumericAward": true,
+        "currentNumericAward": false,
         "datedDeadline": true,
         "upcomingDatedDeadline": false,
         "applicationRoute": true
@@ -23644,7 +23634,8 @@
         "https://www.marincultural.org/arts-across-marin-grants",
         "https://www.marincultural.org/_files/ugd/edbc60_f2af44cb1157499c8be51b4b2b2c1144.pdf",
         "https://form.jotform.com/Cultural_Marin/mca-arts-across-marin-grant",
-        "https://www.marincultural.org/"
+        "https://www.marincultural.org/",
+        "https://www.marincultural.org/arts-across-marin-grants"
       ],
       "retrievals": []
     },
@@ -23675,15 +23666,15 @@
       "name": "Clojurists Together",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-07",
-      "sourceCount": 5,
+      "sourceCount": 6,
       "programCount": 1,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": true,
-        "currentNumericAward": true,
+        "currentNumericAward": false,
         "datedDeadline": true,
-        "upcomingDatedDeadline": true,
+        "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
@@ -23691,7 +23682,8 @@
         "https://www.clojuriststogether.org/open-source/",
         "https://forms.gle/6kbiJTms2c2J97J3A",
         "https://www.clojuriststogether.org/faq/",
-        "https://www.clojuriststogether.org/"
+        "https://www.clojuriststogether.org/",
+        "https://www.clojuriststogether.org/news/call-for-applications-2027-annual-funding/"
       ],
       "retrievals": []
     },
@@ -23747,7 +23739,7 @@
     }
   ],
   "notes": "All original and supplemental records have a research disposition. Source overviews, program terms and failed/unresolved checks are distinct. Unknown terms remain unknown. Retrieval entries describe collection, not a claim that terms were verified. Original30 pilot reviews were retained from October14; expanded research was checked October15.",
-  "compiledAt": "2026-12-07T17:23:45.011205+00:00",
+  "compiledAt": "2026-12-17T00:32:12.671630+00:00",
   "fieldDefinitions": {
     "currentNumericAward": "A numeric amount in published program terms, even if that intake is closed; not a promise of current availability.",
     "datedDeadline": "At least one source closing date, including historical or closed calls.",

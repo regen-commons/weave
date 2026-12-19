@@ -22,17 +22,31 @@ export function RecordOverview({ kind, label, value, children }: {
   );
 }
 
-/** Keep the opening passage visible and the complete source within reach. */
-export function RecordDescription({ passages }: { passages: readonly string[] }) {
+/**
+ * Keep the opening passage visible and the complete source within reach. `full` is the whole text laid out with
+ * its own headings and lists (DL-159): Read more shows it in place of the opening, which it already holds.
+ */
+export function RecordDescription({ passages, full, lang }: {
+  passages: readonly string[]; full?: ReactNode; lang?: string | undefined;
+}) {
   const [first, ...rest] = passages.filter(text => text.trim());
   if (!first) return null;
   const intro = recordIntro(first);
-  if (intro === first && !rest.length) return <p className="rc-prose">{first}</p>;
-  return (
-    <div className="rc-record-description" data-truncated={intro !== first || undefined}>
+  if (full) return (
+    <div className="rc-record-description" data-truncated lang={lang}>
       <p className="rc-prose">{intro}</p>
       <details>
-        <summary><span>Read more</span><span>Show less</span></summary>
+        <summary lang="en"><span>Read more</span><span>Show less</span></summary>
+        <div className="rc-prose">{full}</div>
+      </details>
+    </div>
+  );
+  if (intro === first && !rest.length) return <p className="rc-prose" lang={lang}>{first}</p>;
+  return (
+    <div className="rc-record-description" data-truncated={intro !== first || undefined} lang={lang}>
+      <p className="rc-prose">{intro}</p>
+      <details>
+        <summary lang={lang && "en"}><span>Read more</span><span>Show less</span></summary>
         {intro !== first && <p className="rc-prose">{first}</p>}
         {rest.map((text, index) => <p key={index} className="rc-prose">{text}</p>)}
       </details>

@@ -12728,12 +12728,12 @@
           "note": "No per-award amount or duration established."
         },
         "application": {
-          "route": "future",
+          "route": "closed",
           "url": "https://womenfund.or.kr/archives/32455",
           "opensOn": "2026-10-26",
           "closesOn": "2026-11-09",
           "deadlineInstant": null,
-          "note": "Foundation scholarship applications October 26–November 9, 2026; university admissions close November 6 separately."
+          "note": "The foundation’s Korean notice lists October 26 to November 9, 2026 for fellowship applications. That period has ended."
         },
         "costs": {
           "supported": [],
@@ -12752,6 +12752,15 @@
             "url": "https://womenfund.or.kr/archives/32455",
             "note": "Reviewed 21 st Practical Women’s Studies Fellowship 2027: Foundation scholarship applications October 26–November 9, 2026; university admissions close November 6 separately. Separately apply to Korea Foundation for Women and the 2027 Sungkonghoe University Graduate School practical women’s-studies admission process.",
             "checkedOn": "2026-10-15"
+          },
+          {
+            "url": "https://womenfund.or.kr/archives/32455",
+            "checkedOn": "2026-12-16",
+            "fields": [
+              "application.route",
+              "application.note"
+            ],
+            "note": "The foundation’s Korean notice lists October 26 to November 9, 2026 for fellowship applications. That period has ended."
           }
         ],
         "unknowns": [
@@ -12769,6 +12778,11 @@
         "url": "https://womenfund.or.kr/archives/32455",
         "title": "21 st Practical Women’s Studies Fellowship 2027 — official program guidance",
         "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://womenfund.or.kr/archives/32455",
+        "checkedOn": "2026-12-16",
+        "title": "Korea Foundation for Women (KFW) funding notice"
       }
     ],
     "evidence": [
@@ -22593,12 +22607,12 @@
           "note": "Requests capped at$100,000; the reviewed page does not separately identify currency, so numeric matching bounds remain unknown."
         },
         "application": {
-          "route": "open",
+          "route": "closed",
           "url": "https://www.wpgfdn.org/granting/community-grants/",
           "opensOn": "2026-10-02",
           "closesOn": "2026-10-30",
           "deadlineInstant": null,
-          "note": "Fall2026window October2–30, deadline noon on the final day. Timezone not separately stated; confirm locally."
+          "note": "The fall 2026 application window ended October 30 at noon. The foundation lists a separate spring 2027 window from February 19 to March 19. Check the new terms separately."
         },
         "costs": {
           "supported": [
@@ -22641,6 +22655,15 @@
             "url": "https://www.wpgfdn.org/granting/community-grants/",
             "checkedOn": "2026-10-16",
             "note": "Community Grants must primarily benefit Winnipeg residents, including projects taking place elsewhere. Canadian benefit alone is insufficient."
+          },
+          {
+            "url": "https://www.wpgfdn.org/granting/community-grants/",
+            "checkedOn": "2026-12-16",
+            "fields": [
+              "application.route",
+              "application.note"
+            ],
+            "note": "The fall 2026 application window ended October 30 at noon. The foundation lists a separate spring 2027 window from February 19 to March 19. Check the new terms separately."
           }
         ],
         "unknowns": [
@@ -22659,6 +22682,11 @@
         "url": "https://www.wpgfdn.org/granting/community-grants/",
         "title": "Community grants - Winnipeg Foundation Community grants - Winnipeg Foundation",
         "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://www.wpgfdn.org/granting/community-grants/",
+        "checkedOn": "2026-12-16",
+        "title": "Winnipeg Foundation funding notice"
       }
     ],
     "evidence": [
