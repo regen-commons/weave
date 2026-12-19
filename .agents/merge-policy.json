@@ -4,6 +4,7 @@
   "autoMerge": true,
   "deleteBranchOnMerge": true,
   "integrationBranch": "develop",
+  "adminBypass": "pull_request",
   "requiredChecks": ["build-and-test", "design-check", "guidance-check", "weave-check"],
   "release": {
     "about": "A merge into main waits for the owner. Nothing on GitHub can enforce that while agents act through his account, since GitHub refuses approval of one's own pull request, so the command policy hook and the shared guards hold it. A merge into main does not publish the live site (AGENTS.md, Essential rules).",
