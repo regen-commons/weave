@@ -40,7 +40,9 @@ which prints what a run should cover next.
   follow to the funder. Never invent eligibility, currency, dates or rolling intake.
 - Preserve every existing record, all 593 original identities, and every program and
   source revision. A change to existing terms keeps the previous revision and its
-  evidence; the importer appends and does not yet store revisions on its own.
+  evidence; the importer appends and does not yet store revisions on its own. The
+  [revision command](../docs/program-revisions.md#history-and-ci) stores the prior
+  record once and only the changes after it. Never edit or shrink a committed archive.
 - An opportunity is never an eligibility decision, and a failed retrieval is not a
   closure.
 - The importer judges deadlines as of `--as-of` (default: now). The region-tags test
