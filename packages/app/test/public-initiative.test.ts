@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { foundedYear, ownWords, wordsLanguage, workDates, workSpan } from "../src/partners/public-initiative.ts";
+import { foundedYear, ownWords, wordsLanguage, workCredits, workDates, workSpan, workWords } from "../src/partners/public-initiative.ts";
 
 const listed = ["Neighbours grow food together."];
 
@@ -65,4 +65,22 @@ test("the facts line says when the work runs in a few words", () => {
   assert.equal(workSpan({ title: "Saturday sessions" }, now), null);
   assert.equal(workSpan(undefined, now), null);
   assert.equal(foundedYear("2019-04-01T00:00:00.000Z"), 2019);
+});
+
+test("a piece of work opens with its summary and keeps its long description for reading on", () => {
+  assert.deepEqual(workWords({ summary: "We swap seeds." }), { passages: ["We swap seeds."], full: [] });
+  assert.deepEqual(workWords({}), { passages: [], full: [] });
+  const about = [{ kind: "heading" as const, text: "How it runs" }, { kind: "item" as const, text: "Bring seed" }, { kind: "item" as const, text: "Take seed" }];
+  assert.deepEqual(workWords({ summary: "We swap seeds.", about }), {
+    passages: ["We swap seeds."],
+    full: [{ kind: "paragraph", text: "We swap seeds." }, { kind: "heading", text: "How it runs" }, { kind: "list", items: ["Bring seed", "Take seed"] }],
+  });
+  assert.deepEqual(workWords({ about }).passages, ["Bring seed"], "with no summary, its first words open it, never a heading");
+});
+
+test("contributors and rights read as small print, and nothing is said where the record gives neither", () => {
+  assert.deepEqual(workCredits({}), []);
+  assert.deepEqual(workCredits({ contributors: [{ name: "Ana Souza", role: "Coordination" }, { name: "River group" }, { name: "Field volunteers" }], rights: "Public Display of Contributions" }),
+    ["Contributors: Ana Souza (Coordination), River group and Field volunteers.", "Rights: Public Display of Contributions."]);
+  assert.deepEqual(workCredits({ contributors: [{ name: "Ana Souza" }] }), ["Contributors: Ana Souza."]);
 });

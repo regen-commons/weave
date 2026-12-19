@@ -948,7 +948,21 @@ no-store`. While the public list is off the answer is `{ "status": "off" }`.
 Publisher links are read live from the organization record through the Certified
 read boundary within 1.5 seconds, and need `WEAVE_CERTIFIED_GROUP_ORIGIN` and
 `WEAVE_CERTIFIED_GROUP_PDS_ORIGIN`; without them, or on any failure, the list is
-empty. No banner, avatar or other image is read (D30).
+empty.
+
+The same read gives the page its detail (DL-159, DL-161), within two seconds: the
+project's whole text, up to three of its own activities with their long
+description, dates, contributors and rights, and the publisher's own words. Rights
+and contributor profiles sit in other repositories and are read only from a server
+in `WEAVE_CERTIFIED_PROJECT_PDS_ORIGINS`; one elsewhere is left out.
+
+`GET /api/public-initiative?uri=<project AT URI>&image=<slot>` serves one picture:
+`banner`, or `work/<activity record key>`. Weave reads the blob the project's own
+record names for that slot with `com.atproto.sync.getBlob`, up to 4 MiB, and
+passes it on only if its bytes are a JPEG, PNG or WebP picture. An address never
+names a blob, a picture named by a web address is not fetched, and a project the
+public list does not show has none. A browser may keep a picture for an hour; no
+shared cache keeps it. Avatars, logos and profile pictures are not read.
 
 Apply `supabase/candidates/weave-public-support-listings.sql` after the project
 index and support publication candidates, and after the website's

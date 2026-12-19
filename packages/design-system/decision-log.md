@@ -1382,3 +1382,17 @@ Over a list, an initiative's sheet stays short. It opens with a few lines and Re
 Opened from a link, the initiative is a page that reads in full, with no Read more. On a wide screen the place, the facts and the whole text sit on the left, with The Work and Who Shares It under the text, and the actions and the needs and offers stay beside them as the page scrolls. On a phone the order is place, facts, actions, needs and offers, the text, the work, who shares it and the record. The work and the publisher's words sit under the text, not in the side panel as the board drew them, so the panel stays short enough to see whole.
 
 Words the project or its publisher wrote read as prose. What Weave adds, such as dates and where the words come from, reads as small print. A part the record does not give is left out, with its heading or row.
+
+## DL-161: An initiative shows its work in full and the pictures it shared
+
+**Status:** the user's decision, 18 December 2026 ("We should do 1-4 by sharing on certify you are building a public profile so it's fine. And we can show images"). Settles D30 for pictures a publisher shared on Certified; uploads and site previews stay open there. Extends DL-159 and DL-160.
+
+A sample of ten public projects on 18 December 2026 showed what records hold: six had a banner, most had one or two pieces of work, six of nine pieces of work had a picture, contributors were named by account with no role, and five pointed to one shared rights record.
+
+The page shows up to three of the project's own pieces of work, in its order. Each has its name, its picture, its summary and long description, when it ran, who contributed and the rights it names. On a page the long description reads in full. In a sheet each piece of work has a row, named The work when there is one and by its own name when there are several, and the long description waits under Read more.
+
+Contributors are shown by the name on their public Certified profile, or as the record wrote them, never as an account identifier. Where the publisher alone is named, the line is left out, since the page already says who shares the project. Rights show the rights record's name only.
+
+The banner sits under the byline on a page, not in a sheet, which stays short. A picture is decorative beside the project's own words, since records carry no description of it. Weave serves every picture from its own address: it reads the blob the project's own record names, checks that its bytes are a JPEG, PNG or WebP picture of at most 4 MiB, and passes it on. A visitor's browser never calls the publisher's server, an address cannot name any other blob, and a picture named by a web address is not fetched. A browser may keep a picture for an hour, so one taken down can still show there for that long.
+
+Exact locations, pronouns and personal profile details stay out. Avatars, logos and contributors' pictures are not shown yet.

@@ -24,6 +24,8 @@ const shortHandle = new RegExp(`^${label}$`, "u");
 const handle = new RegExp(`^(?:${label}\\.)+[a-z][a-z0-9-]{0,62}$`, "u");
 const tid = /^[2-7a-j][2-7a-z]{12}$/u;
 const cid = /^bafyrei[a-z2-7]{52}$/u;
+/** A blob's content identifier: raw bytes, as a base32 CID. */
+const blobId = /^bafkrei[a-z2-7]{52}$/u;
 
 export type CertifiedProjectRpc = typeof register | typeof memberships | typeof members | typeof add | typeof create;
 export type CertifiedServiceAuthRequest = {
@@ -493,6 +495,46 @@ export function createCertifiedProjectProvider(options: CertifiedProjectProvider
   }
 
   /**
+   * One blob from a repository's own server, whole, or a failure where it is missing or larger than `maxBytes`.
+   * The answer is bytes only: the server's own content type is not trusted, and no redirect is followed.
+   */
+  async function readBlob(pds: string, repo: string, blobCid: string, maxBytes: number, signal: AbortSignal)
+    : Promise<CertifiedProjectResult<Uint8Array<ArrayBuffer>>> {
+    const url = new URL("/xrpc/com.atproto.sync.getBlob", pds);
+    url.search = new URLSearchParams({ did: repo, cid: blobCid }).toString();
+    try {
+      return await within(signal, async () => {
+        const response = await request(url, { signal, cache: "no-store", redirect: "error" });
+        const declared = Number(response.headers.get("content-length") ?? 0);
+        if (!response.ok || !response.body || declared > maxBytes) {
+          void response.body?.cancel().catch(() => undefined);
+          return fail(response.status === 400 || response.status === 404 ? "not_found" : response.ok ? "invalid_response" : "unavailable");
+        }
+        const reader = response.body.getReader();
+        const cancel = () => { void reader.cancel().catch(() => undefined); };
+        signal.addEventListener("abort", cancel, { once: true });
+        try {
+          const chunks: Uint8Array[] = [];
+          let size = 0;
+          for (;;) {
+            const chunk = await reader.read();
+            if (chunk.done) break;
+            size += chunk.value.byteLength;
+            if (size > maxBytes) { cancel(); return fail("invalid_response"); }
+            chunks.push(chunk.value);
+          }
+          const bytes = new Uint8Array(size);
+          let offset = 0;
+          for (const chunk of chunks) { bytes.set(chunk, offset); offset += chunk.byteLength; }
+          return ok(bytes);
+        } finally {
+          signal.removeEventListener("abort", cancel);
+        }
+      });
+    } catch { return fail("unavailable"); }
+  }
+
+  /**
    * The project's place from the location record it pins in its own repository. A missing, changed,
    * foreign or malformed record, or one that holds only coordinates, stays unread: nothing is guessed.
    * A read that fails for a passing reason, such as a timeout or an outage, leaves the place out.
@@ -800,6 +842,7 @@ export function createCertifiedProjectProvider(options: CertifiedProjectProvider
     /**
      * One repository's public records, its identity resolved once for all of them: `read` asks its PDS for
      * one record at a time, each within its own deadline. A public page reads a project's records this way.
+     * `blob` reads one blob of that repository, such as a picture its record names, up to `maxBytes`.
      */
     async openRepo(repoDid: string, cancellation?: AbortSignal) {
       if (!isDid(repoDid)) return fail("invalid_input");
@@ -809,6 +852,8 @@ export function createCertifiedProjectProvider(options: CertifiedProjectProvider
       return ok({
         read: (nsid: string, rkey: string) => validRecordName(nsid, rkey)
           ? readRecord(pds, repoDid, nsid, rkey, deadline(cancellation)) : Promise.resolve(fail("invalid_input")),
+        blob: (blobCid: string, maxBytes: number) => blobId.test(blobCid) && Number.isInteger(maxBytes) && maxBytes > 0
+          ? readBlob(pds, repoDid, blobCid, maxBytes, deadline(cancellation)) : Promise.resolve(fail("invalid_input")),
       });
     },
     async listProjects(actorDid: string, target: CertifiedProjectTarget, cursor?: string, cancellation?: AbortSignal): Promise<CertifiedProjectResult<CertifiedProjectPage>> {

@@ -51,7 +51,7 @@ export function publicAsk(listing: PublicSupportListing): PublicAsk {
   };
 }
 
-/** Up to two letters from a name, for the mark that stands in for a record's picture until D30 (DL-151). */
+/** Up to two letters from a name, for the mark that stands in for a record's picture where it has none (DL-151). */
 export function initialsOf(name: string): string {
   const words = name.replace(/\([^)]*\)/gu, " ").split(/[\s\-_/]+/u).filter((word) => /\p{L}|\p{N}/u.test(word));
   const letters = (words.length > 1 ? [words[0]!, words[1]!] : words.slice(0, 1)).map((word) => [...word.replace(/^[^\p{L}\p{N}]+/u, "")][0] ?? "");
@@ -86,6 +86,28 @@ export function ownWords(project: Pick<PublicInitiativeProject, "description" | 
   const opening = passages[0] ?? about.find(({ kind }) => kind !== "heading")?.text ?? about[0]!.text;
   return about.length === 1 && about[0]!.text === opening
     ? { passages: [opening], full: [] } : { passages: [opening], full: aboutParts(about) };
+}
+
+/**
+ * One piece of work's words as its row and its part of the page show them: the summary opens, and the long
+ * description follows it where the record has one. `full` is empty when the summary is all there is.
+ */
+export function workWords(work: Pick<PublicInitiativeWork, "summary" | "about">): { passages: readonly string[]; full: AboutPart[] } {
+  const parts = aboutParts(work.about ?? []);
+  if (!parts.length) return { passages: work.summary ? [work.summary] : [], full: [] };
+  const first = parts.find((part) => part.kind !== "heading");
+  const opening = work.summary ?? (first?.kind === "list" ? first.items[0] : first?.text) ?? "";
+  return { passages: opening ? [opening] : [], full: work.summary ? [{ kind: "paragraph", text: work.summary }, ...parts] : parts };
+}
+
+const names = new Intl.ListFormat("en-GB", { style: "long", type: "conjunction" });
+/** Who did a piece of work and the rights it names, each as a sentence of small print. */
+export function workCredits(work: Pick<PublicInitiativeWork, "contributors" | "rights">): string[] {
+  const people = work.contributors?.map(({ name, role }) => role ? `${name} (${role})` : name) ?? [];
+  return [
+    ...(people.length ? [`Contributors: ${names.format(people)}.`] : []),
+    ...(work.rights ? [`Rights: ${work.rights}.`] : []),
+  ];
 }
 
 /** The `lang` the initiative's own words carry: one named language, or none where it names none or several. */

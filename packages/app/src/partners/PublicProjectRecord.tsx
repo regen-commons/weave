@@ -1,5 +1,7 @@
 import { useEffect, useMemo, useState, type ReactNode } from "react";
-import type { PublicInitiative, PublicInitiativeLink, PublicSupportListing } from "@weave/api/public-initiative-contract";
+import {
+  publicInitiativeImageUrl, type PublicInitiative, type PublicInitiativeLink, type PublicInitiativeWork, type PublicSupportListing,
+} from "@weave/api/public-initiative-contract";
 import { CAPITALS } from "../capitals.ts";
 import { useComparison } from "../initiative/use-comparison.ts";
 import { RecordDescription, RecordOverview } from "../ui/RecordOverview.tsx";
@@ -15,6 +17,7 @@ import { Fit } from "../ui/Fit.tsx";
 import { Heading } from "../ui/Heading.tsx";
 import { StepLayout } from "../ui/layouts.tsx";
 import { Icon } from "../ui/Icon.tsx";
+import { Media } from "../ui/Media.tsx";
 import { Link } from "../router.tsx";
 import { ShareMenu } from "../ui/ShareMenu.tsx";
 import { InitiativeShortlistButton, SHORTLIST_FULL } from "../shortlist/ShortlistButton.tsx";
@@ -28,7 +31,8 @@ import { recordFirstView } from "../record-first-view.ts";
 import { Tag } from "../ui/Tag.tsx";
 import { useSectionTag } from "../ui/section-level.ts";
 import {
-  foundedYear, ownWords, publicAsk, requestPublicInitiative, wordsLanguage, workDates, workSpan, type AboutPart, type InitiativeLookup,
+  foundedYear, ownWords, publicAsk, requestPublicInitiative, wordsLanguage, workCredits, workDates, workSpan, workWords,
+  type AboutPart, type InitiativeLookup,
 } from "./public-initiative.ts";
 
 type Loaded =
@@ -170,9 +174,9 @@ function ProjectBody({ card, detail, retry, links, presentation, actions }: {
   const project = found?.project;
   const { passages, full } = ownWords(project, projectPassages(card));
   const lang = wordsLanguage(project?.languages);
-  const work = project?.work;
-  const dates = workDates(work);
-  const span = workSpan(work);
+  const works = project?.works ?? [];
+  // The facts line says when the work began: the first piece of work that gives a date.
+  const span = works.map((work) => workSpan(work)).find(Boolean) ?? null;
   const founded = project?.founded ? foundedYear(project.founded) : null;
   const byline = [project?.publisher ?? card.publisher, ...(project?.organizationTypes.map(keyLabel) ?? [])].filter(Boolean);
   const place = project?.place ?? card.place;
@@ -193,9 +197,9 @@ function ProjectBody({ card, detail, retry, links, presentation, actions }: {
   const pairs = new Set(fit?.fits.flatMap(({ match }) =>
     match.evidence.type === "listing" ? [match.evidence.uri] : []));
   const page = presentation === "page";
+  const who = byline.length > 0 && <p className="rc-card-meta">{byline.join(", ")}</p>;
   const lead = (
     <>
-      {byline.length > 0 && <p className="rc-card-meta">{byline.join(", ")}</p>}
       {(place || focus.length > 0) && (
         <RecordOverview kind="initiative" value={place || focus[0]!}>
           {moreFocus.length > 0 && (
@@ -245,17 +249,7 @@ function ProjectBody({ card, detail, retry, links, presentation, actions }: {
       {links.slice(1).map(link => <Link key={link.url} href={link.url}>{link.label}</Link>)}
     </div>
   );
-  // The work and the publisher in their own words read as prose; what Weave adds about them reads as small print.
-  const workWords = (work?.title || work?.summary || dates) && (
-    <>
-      {(work?.title || work?.summary) && (
-        <p className="rc-prose" lang={lang}>
-          {work.title && <strong>{work.title}</strong>}{work.title && work.summary && <br />}{work.summary}
-        </p>
-      )}
-      {dates && <p className="rc-meta">{dates}</p>}
-    </>
-  );
+  const picture = (slot: string) => publicInitiativeImageUrl(card.uri, slot);
   const whoWords = (project?.publisherAbout || founded) && (
     <>
       {project?.publisherAbout?.map((paragraph, index) => <p key={index} className="rc-prose">{paragraph}</p>)}
@@ -294,29 +288,43 @@ function ProjectBody({ card, detail, retry, links, presentation, actions }: {
           <div className="rc-prose" lang={lang}>
             {full.length > 0 ? <OwnWords parts={full} /> : passages.map((text, index) => <p key={index}>{text}</p>)}
           </div>
-          {workWords && <Part title="The Work">{workWords}</Part>}
+          {works.length > 0 && (
+            <Part title="The Work">
+              {works.map((work, index) => (
+                <Work key={index} work={work} lang={lang} src={work.image && picture(work.image)} titled open />
+              ))}
+            </Part>
+          )}
           {whoWords ? <Part title="Who Shares It">{whoWords}{moreLinks}</Part> : moreLinks}
           {record}
         </>
       }
     >
+      {who}
+      {project?.banner && <Media wide src={picture("banner")} />}
       {lead}
       {facts}
     </StepLayout>
   );
   return (
     <>
+      {who}
       {lead}
       <RecordDescription passages={passages} full={full.length > 0 && <OwnWords parts={full} />} lang={lang} />
       {facts}
       {listings}
       {moreLinks}
-      {workWords && (
-        <details className="rc-record-details">
-          <summary>The work{span && <span className="rc-meta">{span}</span>}</summary>
-          <div className="rc-stack">{workWords}</div>
-        </details>
-      )}
+      {works.map((work, index) => {
+        // One piece of work is The work; several are told apart by their own names.
+        const label = works.length > 1 && work.title ? work.title : works.length > 1 ? `More work ${index + 1}` : "The work";
+        const when = workSpan(work);
+        return (
+          <details className="rc-record-details" key={index}>
+            <summary><span lang={label === work.title ? lang : undefined}>{label}</span>{when && <span className="rc-meta">{when}</span>}</summary>
+            <Work work={work} lang={lang} src={work.image && picture(work.image)} titled={label !== work.title} />
+          </details>
+        );
+      })}
       {whoWords && (
         <details className="rc-record-details">
           <summary>Who shares it{founded && <span className="rc-meta">Founded in {founded}</span>}</summary>
@@ -325,6 +333,32 @@ function ProjectBody({ card, detail, retry, links, presentation, actions }: {
       )}
       {record}
     </>
+  );
+}
+
+/**
+ * One piece of work in the project's own words: its picture, name, summary and long description, then what
+ * Weave adds as small print: when it ran, who contributed and the rights it names. On a page (`open`) the long
+ * description reads in full; in a sheet's row it waits under Read more.
+ */
+function Work({ work, lang, src, titled, open }: {
+  work: PublicInitiativeWork; lang: string | undefined; src: string | undefined; titled: boolean; open?: boolean;
+}) {
+  const Title = useSectionTag(1);
+  const { passages, full } = workWords(work);
+  const dates = workDates(work);
+  return (
+    <div className="rc-stack">
+      {titled && work.title && <Title className="rc-card-title" lang={lang}>{work.title}</Title>}
+      {src && <Media wide src={src} />}
+      {open ? (passages.length > 0 || full.length > 0) && (
+        <div className="rc-prose" lang={lang}>
+          {full.length > 0 ? <OwnWords parts={full} depth={2} /> : passages.map((text, index) => <p key={index}>{text}</p>)}
+        </div>
+      ) : <RecordDescription passages={passages} full={full.length > 0 && <OwnWords parts={full} depth={2} />} lang={lang} />}
+      {dates && <p className="rc-meta">{dates}</p>}
+      {workCredits(work).map((line) => <p key={line} className="rc-meta">{line}</p>)}
+    </div>
   );
 }
 
@@ -339,8 +373,8 @@ function Part({ title, children }: { title: string; children: ReactNode }) {
 }
 
 /** The initiative's whole text as its record lays it out, under Read more or open on its page (DL-159, DL-160). Plain text: nothing in it is markup. */
-function OwnWords({ parts }: { parts: readonly AboutPart[] }) {
-  const Heading = useSectionTag();
+function OwnWords({ parts, depth = 0 }: { parts: readonly AboutPart[]; depth?: number }) {
+  const Heading = useSectionTag(depth);
   return parts.map((part, index) =>
     part.kind === "heading" ? <Heading key={index}>{part.text}</Heading>
       : part.kind === "list" ? <ul key={index}>{part.items.map((item, at) => <li key={at}>{item}</li>)}</ul>

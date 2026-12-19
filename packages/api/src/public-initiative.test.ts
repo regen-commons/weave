@@ -1,9 +1,10 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import type { ProjectDetailReader } from "./project-detail.ts";
+import type { ProjectDetailReader, ProjectPictureReader } from "./project-detail.ts";
 import { createPublicInitiative } from "./public-initiative.ts";
 import {
-  isPublicInitiativeOff, parsePublicInitiative, parsePublicInitiativeQuery, PUBLIC_INITIATIVE_PATH, publicInitiativeUrl,
+  isPublicInitiativeOff, parsePublicInitiative, parsePublicInitiativeImageQuery, parsePublicInitiativeQuery, PUBLIC_INITIATIVE_PATH,
+  publicInitiativeImageUrl, publicInitiativeUrl,
   SUPPORT_LISTING_COLLECTION, type PublicInitiative,
 } from "./public-initiative-contract.ts";
 import type { PublicInitiativeReader, StoredInitiative } from "./public-initiative-store.ts";
@@ -208,7 +209,8 @@ test("the live detail carries sound links and parts, drops a part a page may not
       ],
       about: [{ kind: "heading", text: "What we do" }, { kind: "paragraph", text: "We keep a seed library." }],
       languages: ["pt-BR"],
-      work: { startDate: "2025-03-01T00:00:00.000Z" },
+      works: [{ startDate: "2025-03-01T00:00:00.000Z" }, { image: "banner" }, { rights: "Public Display" }],
+      banner: true,
       // A part the page may not show is left out on its own.
       publisherAbout: ["fine", 42],
       founded: "not a date",
@@ -222,7 +224,9 @@ test("the live detail carries sound links and parts, drops a part a page may not
   ]);
   assert.deepEqual(body.project.about, [{ kind: "heading", text: "What we do" }, { kind: "paragraph", text: "We keep a seed library." }]);
   assert.deepEqual(body.project.languages, ["pt-BR"]);
-  assert.deepEqual(body.project.work, { startDate: "2025-03-01T00:00:00.000Z" });
+  assert.deepEqual(body.project.works, [{ startDate: "2025-03-01T00:00:00.000Z" }, { rights: "Public Display" }],
+    "a piece of work a page may not show is left out on its own");
+  assert.equal(body.project.banner, true);
   assert.equal(body.project.publisherAbout, undefined);
   assert.equal(body.project.founded, undefined);
   assert.deepEqual(seen, [uri], "the detail is read for exactly the project asked for");
@@ -249,6 +253,44 @@ test("the live detail carries sound links and parts, drops a part a page may not
   });
   await handler({ project: storedProject, listings: [] }, { detail: () => listening, detailTimeoutMs: 20 }).handle(asked());
   assert.ok(aborted);
+});
+
+test("a picture is served only for a shown project, as the picture it is, for Weave's own pages", async () => {
+  const bytes = new Uint8Array([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a, 7]);
+  const seen: string[] = [];
+  const picture: ProjectPictureReader = async (asked, slot) => {
+    seen.push(`${asked} ${slot}`);
+    return slot === "banner" ? { bytes, type: "image/png" } : null;
+  };
+  const image = (slot: string, target = uri) => request(new URL(publicInitiativeImageUrl(target, slot), "https://weave.example").search);
+  const { handle, loads } = handler({ project: storedProject, listings: [] }, { picture: () => picture });
+  const served = await handle(image("banner"));
+  assert.equal(served.status, 200);
+  assert.equal(served.headers.get("content-type"), "image/png");
+  assert.equal(served.headers.get("x-content-type-options"), "nosniff");
+  assert.equal(served.headers.get("cache-control"), "private, max-age=3600");
+  assert.equal(served.headers.get("content-security-policy"), "default-src 'none'; sandbox");
+  assert.equal(served.headers.get("cross-origin-resource-policy"), "same-origin");
+  assert.deepEqual(new Uint8Array(await served.arrayBuffer()), bytes);
+  assert.deepEqual(loads, [uri], "the public list is asked first");
+  assert.equal((await answer(await handle(image("work/3m6bq4seedact")))).status, 404, "a slot with no picture");
+  assert.deepEqual(seen, [`${uri} banner`, `${uri} work/3m6bq4seedact`]);
+  // An address that names anything but a slot of this project is refused before anything is read.
+  for (const search of [`?uri=${encodeURIComponent(uri)}&image=avatar`, `?uri=${encodeURIComponent(uri)}&image=work/..%2Fx`,
+    `?uri=${encodeURIComponent(uri)}&image=${"bafkrei" + "p".repeat(52)}`, `?uri=${encodeURIComponent(uri)}&image=banner&image=banner`,
+    `?uri=${encodeURIComponent(uri)}&image=banner&cid=x`, "?image=banner"])
+    assert.equal((await answer(await handle(request(search)))).status, 400, search);
+  assert.equal(seen.length, 2);
+  // A project the list does not show has no pictures, and neither has any while the list is off or unread.
+  const hidden = handler(null, { picture: () => picture });
+  assert.equal((await answer(await hidden.handle(image("banner")))).status, 404);
+  const off = createPublicInitiative({ reader: async () => null, detail: () => null, picture: () => picture });
+  assert.equal((await answer(await off(image("banner")))).status, 404);
+  assert.equal((await answer(await handler({ project: storedProject, listings: [] }).handle(image("banner")))).status, 404, "no read boundary");
+  const failing = handler({ project: storedProject, listings: [] }, { picture: () => async () => { throw Error("unavailable"); } });
+  assert.equal((await answer(await failing.handle(image("banner")))).status, 503);
+  assert.equal(seen.length, 2, "nothing was read for any of them");
+  assert.deepEqual(parsePublicInitiativeImageQuery(new URL(publicInitiativeImageUrl(uri, "banner"), "https://weave.example")), { uri, slot: "banner" });
 });
 
 test("the contract reads only a sound answer, and the app builds the one address it asks at", () => {

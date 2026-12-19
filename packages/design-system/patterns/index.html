@@ -347,13 +347,14 @@
 
     <article class="lib-pattern" id="media">
       <h3>Media</h3>
-      <p class="lib-note">A placeholder until uploads are settled: an icon only, named for assistive technology where it stands for a picture, with no remote image request. The default leads an initiative card, thumb sits beside a link, and wide heads a detail sheet.</p>
+      <p class="lib-note">A supplied picture fills the frame, cropped to it; the only ones so far are a public initiative’s own, which Weave serves itself (DL-161). Elsewhere a placeholder: an icon only, named for assistive technology where it stands for a picture, with no remote image request. The default leads an initiative card, thumb sits beside a link, and wide heads a detail sheet.</p>
       <div class="lib-stage" data-example>
         <div class="lib-row">
           <div style="inline-size: var(--card-min-width)"><div class="rc-media" role="img" aria-label="No image yet"><svg class="rc-icon" data-size="lg" aria-hidden="true"><use href="../brand/icons.svg#sprout"/></svg></div></div>
           <div class="rc-media" data-size="thumb"><svg class="rc-icon" data-size="sm" aria-hidden="true"><use href="../brand/icons.svg#globe"/></svg></div>
         </div>
         <div class="rc-media" data-size="wide" role="img" aria-label="No image yet"><svg class="rc-icon" data-size="lg" aria-hidden="true"><use href="../brand/icons.svg#sprout"/></svg></div>
+        <div class="rc-media" data-size="wide"><img src="../brand/weave-threads.svg" alt="" loading="lazy" decoding="async"></div>
       </div>
     </article>
 

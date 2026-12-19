@@ -1,8 +1,13 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import type { CertifiedProjectProvider } from "./certified-project-provider.ts";
-import { NO_PROJECT_DETAIL, ownActivityKey, projectDetail, readProjectDetail, type ProjectRecords } from "./project-detail.ts";
-import { parseAboutBlocks, parseLanguages, parsePublicInitiativeWork, parsePublisherAbout } from "./public-initiative-contract.ts";
+import {
+  NO_PROJECT_DETAIL, ownActivityKeys, pictureBlob, pictureType, projectDetail, projectPictureBlob, readProjectDetail, readProjectPicture,
+  type ProjectRecords,
+} from "./project-detail.ts";
+import {
+  IMAGE_MAX_BYTES, parseAboutBlocks, parseLanguages, parsePublicInitiativeWork, parsePublicInitiativeWorks, parsePublisherAbout,
+} from "./public-initiative-contract.ts";
 
 // Synthetic records only.
 const did = "did:plc:fixtureinitiativeaaaaaaa";
@@ -21,8 +26,17 @@ const profile = (value: Record<string, unknown> = {}) => ({ $type: "app.certifie
 const activity = (value: Record<string, unknown> = {}) => ({
   $type: "org.hypercerts.claim.activity", title: "Seed library", shortDescription: "We lend seeds.", createdAt: "2026-11-01T00:00:00.000Z", ...value,
 });
+const activityKey = "3m6bq4seedact";
 const records = (value: Partial<ProjectRecords>): ProjectRecords =>
-  ({ collection: collection(), organization: null, profile: null, activity: null, ...value });
+  ({ publisher: did, collection: collection(), organization: null, profile: null, activities: [], ...value });
+/** The project's first activity as its record, and what a page shows of it. */
+const one = (value: Record<string, unknown> | null) => [{ key: activityKey, record: value }];
+const firstWork = (value: Partial<ProjectRecords>) => projectDetail(records(value)).works?.[0];
+const blobId = (letter: string) => "bafkrei" + letter.repeat(52);
+const picture = (letter = "p", more: Record<string, unknown> = {}) => ({
+  $type: "org.hypercerts.defs#smallImage",
+  image: { $type: "blob", mimeType: "image/webp", ref: { $link: blobId(letter) }, size: 120_000, ...more },
+});
 const leaflet = (...blocks: Record<string, unknown>[]) =>
   ({ $type: "pub.leaflet.pages.linearDocument", blocks: blocks.map((block) => ({ block })) });
 const text = (plaintext: string) => ({ $type: "pub.leaflet.blocks.text", plaintext });
@@ -75,18 +89,113 @@ test("plain text becomes paragraphs and list items, and a short description that
 });
 
 test("the activity adds its own name, words and dates only where they add to the project's", () => {
-  const same = projectDetail(records({ collection: collection({ shortDescription: "We lend seeds." }), activity: activity() }));
-  assert.equal(same.work, undefined, "a name and words the project already says add nothing");
-  const work = projectDetail(records({ activity: activity({
+  const same = projectDetail(records({ collection: collection({ shortDescription: "We lend seeds." }), activities: one(activity()) }));
+  assert.equal(same.works, undefined, "a name and words the project already says add nothing");
+  const work = firstWork({ activities: one(activity({
     title: "Saturday seed swaps", shortDescription: "Neighbours swap seeds every Saturday.",
     startDate: "2025-03-01T00:00:00+02:00", endDate: "2024-01-01T00:00:00Z",
-  }) })).work;
+  })) });
   assert.deepEqual(work, { title: "Saturday seed swaps", summary: "Neighbours swap seeds every Saturday.", startDate: "2025-02-28T22:00:00.000Z" },
     "an end before the start is left out");
   assert.deepEqual(parsePublicInitiativeWork(work), work);
-  assert.deepEqual(projectDetail(records({ activity: activity({ startDate: "2025-03-01T00:00:00Z", endDate: "2026-03-01T00:00:00Z" }) })).work,
+  assert.deepEqual(firstWork({ activities: one(activity({ startDate: "2025-03-01T00:00:00Z", endDate: "2026-03-01T00:00:00Z" })) }),
     { summary: "We lend seeds.", startDate: "2025-03-01T00:00:00.000Z", endDate: "2026-03-01T00:00:00.000Z" });
-  assert.equal(projectDetail(records({ activity: { ...activity({ startDate: "soon" }), $type: "app.example.other" } })).work, undefined);
+  assert.equal(projectDetail(records({ activities: one({ ...activity({ startDate: "soon" }), $type: "app.example.other" }) })).works, undefined);
+});
+
+test("a project shows each of its own pieces of work, in its order, up to three", () => {
+  const second = "3m6bq4seedtwo";
+  const detail = projectDetail(records({ activities: [
+    { key: activityKey, record: activity({ title: "Saturday seed swaps" }) },
+    { key: "3m6bq4seedlate", record: null },
+    { key: second, record: activity({ title: "School seed packs", shortDescription: "Packs for classrooms." }) },
+    { key: "3m6bq4seedfour", record: activity({ title: "A fourth" }) },
+  ] }));
+  assert.deepEqual(detail.works, [
+    { title: "Saturday seed swaps", summary: "We lend seeds." },
+    { title: "School seed packs", summary: "Packs for classrooms." },
+  ], "one that was not read is left out, and the fourth is never shown");
+  assert.deepEqual(parsePublicInitiativeWorks(detail.works), detail.works);
+});
+
+test("the work's long description is kept where it says more than the summary or the project", () => {
+  const long = leaflet(header("How a swap works"), text("Bring seed, take seed."), list({ content: text("Label every packet") }));
+  const work = firstWork({ activities: one(activity({ title: "Saturday seed swaps", description: long })) });
+  assert.deepEqual(work?.about, [
+    { kind: "heading", text: "How a swap works" }, { kind: "paragraph", text: "Bring seed, take seed." }, { kind: "item", text: "Label every packet" },
+  ]);
+  assert.deepEqual(parsePublicInitiativeWork(work), work);
+  // A placeholder, the summary again, or the project's own description add nothing.
+  const inline = (value: string) => ({ $type: "org.hypercerts.defs#descriptionString", value });
+  assert.equal(firstWork({ activities: one(activity({ description: inline("-") })) })?.about, undefined);
+  assert.equal(firstWork({ activities: one(activity({ description: inline("We lend seeds.") })) })?.about, undefined);
+  assert.equal(firstWork({
+    collection: collection({ description: inline("Seeds for the whole valley.") }),
+    activities: one(activity({ description: inline("Seeds for the whole valley.") })),
+  })?.about, undefined);
+  // A summary the long description opens with is said once, by the long description.
+  assert.deepEqual(firstWork({ activities: one(activity({ description: inline("We lend seeds. Every Saturday at ten.") })) }),
+    { about: [{ kind: "paragraph", text: "We lend seeds. Every Saturday at ten." }] });
+});
+
+test("contributors are named by their public profile or as the record wrote them, never by an account's DID", () => {
+  const friend = "did:plc:friendaccountaaaaaaaaaaa", stranger = "did:plc:strangeraccountaaaaaaaaa";
+  const by = (identity: unknown, more: Record<string, unknown> = {}) => ({ contributorIdentity: { identity }, ...more });
+  const profiles = new Map([[friend, profile({ displayName: "Ana Souza" })]]);
+  const named = (contributors: unknown[], more: Partial<ProjectRecords> = {}) =>
+    firstWork({ profiles, profile: profile({ displayName: "Seed neighbours" }), activities: one(activity({ contributors })), ...more })?.contributors;
+  assert.deepEqual(named([by(did), by(friend), by(stranger), by("river.example.org"), by("Field volunteers"),
+    by(friend), by({ uri: "at://x" }), by("did:key:zUnknown")]),
+  [{ name: "Seed neighbours" }, { name: "Ana Souza" }, { name: "river.example.org" }, { name: "Field volunteers" }],
+  "an account with no profile read, a repeat, a reference and another kind of DID are left out");
+  assert.equal(named([by(did)]), undefined, "the publisher alone is already named on the page");
+  assert.deepEqual(named([by(did, { contributionDetails: { role: "Coordination" } })]), [{ name: "Seed neighbours", role: "Coordination" }]);
+  assert.equal(named([by("Reach me at ana@example.org")]), undefined, "a contact detail is never a name");
+  assert.equal(named(Array.from({ length: 12 }, (_, index) => by(`Volunteer ${index}`)))?.length, 8);
+  assert.equal(named("everyone" as unknown as unknown[]), undefined);
+});
+
+test("rights are named only from the record the activity points to, at the version it names", () => {
+  const rightsUri = "at://did:plc:rightsaccountaaaaaaaaaaa/org.hypercerts.claim.rights/3m6bq4rights1";
+  const rights = { $type: "org.hypercerts.claim.rights", rightsName: "Public Display of Contributions", rightsType: "PUB-DISP" };
+  const pointing = one(activity({ rights: { uri: rightsUri, cid } }));
+  assert.equal(firstWork({ activities: pointing, rights: new Map([[rightsUri, rights]]) })?.rights, "Public Display of Contributions");
+  assert.equal(firstWork({ activities: pointing })?.rights, undefined, "a record that was not read names nothing");
+  assert.equal(firstWork({ activities: pointing, rights: new Map([[rightsUri, { ...rights, $type: "app.example.other" }]]) })?.rights, undefined);
+  assert.equal(firstWork({ activities: one(activity({ rights: { uri: "https://example.org/licence", cid } })), rights: new Map([[rightsUri, rights]]) })?.rights, undefined);
+});
+
+test("a picture is one only as an image blob of a kind and size a page can show", () => {
+  assert.equal(pictureBlob(picture()), blobId("p"));
+  for (const [label, value] of [
+    ["a web address", { $type: "org.hypercerts.defs#uri", uri: "https://example.org/banner.jpg" }],
+    ["a vector image", picture("p", { mimeType: "image/svg+xml" })],
+    ["one too large to pass on", picture("p", { size: IMAGE_MAX_BYTES + 1 })],
+    ["one with no size", picture("p", { size: undefined })],
+    ["a record's own identifier", picture("p", { ref: { $link: cid } })],
+    ["no blob", { image: "x" }], ["nothing", undefined],
+  ] as const) assert.equal(pictureBlob(value), null, label);
+  const jpeg = new Uint8Array([0xff, 0xd8, 0xff, 0xe0]), png = new Uint8Array([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]);
+  const webp = new Uint8Array([0x52, 0x49, 0x46, 0x46, 1, 2, 3, 4, 0x57, 0x45, 0x42, 0x50]);
+  assert.deepEqual([pictureType(jpeg), pictureType(png), pictureType(webp)], ["image/jpeg", "image/png", "image/webp"]);
+  assert.equal(pictureType(new TextEncoder().encode("<svg xmlns='http://www.w3.org/2000/svg'/>")), null);
+  assert.equal(pictureType(new Uint8Array()), null);
+});
+
+test("a project's pictures are its banner and its own activities', and none once it is not public", () => {
+  const withPictures = records({ collection: collection({ banner: picture("b") }), activities: one(activity({ image: picture("w") })) });
+  const detail = projectDetail(withPictures);
+  assert.equal(detail.banner, true);
+  assert.equal(detail.works?.[0]?.image, `work/${activityKey}`);
+  assert.deepEqual(parsePublicInitiativeWorks(detail.works), detail.works);
+  assert.equal(projectPictureBlob(withPictures, "banner"), blobId("b"));
+  assert.equal(projectPictureBlob(withPictures, `work/${activityKey}`), blobId("w"));
+  assert.equal(projectPictureBlob(withPictures, "work/3m6bq4another"), null, "an activity the project does not hold");
+  assert.equal(projectPictureBlob(withPictures, "avatar"), null);
+  assert.equal(projectDetail(records({})).banner, undefined);
+  const hidden = { ...withPictures, collection: collection({ banner: picture("b"), visibility: "unlisted" }) };
+  assert.equal(projectPictureBlob(hidden, "banner"), null);
+  assert.equal(projectPictureBlob({ ...withPictures, organization: organization({ visibility: "unlisted" }) }, "banner"), null);
 });
 
 test("the publisher's own words, founding and links come from its organization, or its profile where that has none", () => {
@@ -136,39 +245,116 @@ test("languages are canonical tags, and a collection or publisher a page may not
   ]) assert.deepEqual(projectDetail(hidden), NO_PROJECT_DETAIL);
 });
 
-test("the activity read is the collection's first own one, never another account's", () => {
-  assert.equal(ownActivityKey(collection(), did), "3m6bq4seedact");
-  assert.equal(ownActivityKey(collection({ items: [{ itemIdentifier: { uri: "at://did:plc:someoneelseaaaaaaaaaaaaa/org.hypercerts.claim.activity/3m6bq4seedact" } }] }), did), null);
-  assert.equal(ownActivityKey(collection({ items: "x" }), did), null);
+test("the activities read are the collection's own, in its order, never another account's", () => {
+  const item = (key: string, account = did) => ({ itemIdentifier: { uri: `at://${account}/org.hypercerts.claim.activity/${key}` } });
+  assert.deepEqual(ownActivityKeys(collection(), did), [activityKey]);
+  assert.deepEqual(ownActivityKeys(collection({ items: [item("a1"), item("x1", "did:plc:someoneelseaaaaaaaaaaaaa"), item("a1"), item("a2"), item("a3"), item("a4")] }), did),
+    ["a1", "a2", "a3"], "each once, and three at most");
+  assert.deepEqual(ownActivityKeys(collection({ items: "x" }), did), []);
 });
 
-test("the reader asks only the project's own repository, and a late activity costs only the work", async () => {
+type Stored = Record<string, Record<string, unknown>>;
+/** A read boundary over synthetic repositories, which records what was asked of it. */
+function boundary(repos: Record<string, Stored | null>, options: { slow?: Record<string, number>; blobs?: Record<string, Uint8Array<ArrayBuffer>> } = {}) {
   const reads: string[] = [];
-  const stored: Record<string, Record<string, unknown>> = {
+  const provider: Pick<CertifiedProjectProvider, "openRepo"> = {
+    openRepo: async (repo) => {
+      reads.push(`open ${repo}`);
+      const stored = repos[repo];
+      if (!stored) return { ok: false, code: repo in repos ? "unavailable" : "unsupported" };
+      return { ok: true, value: {
+        read: async (nsid: string, key: string) => {
+          reads.push(`${nsid} ${key}`);
+          const wait = options.slow?.[nsid];
+          if (wait) await new Promise((resolve) => setTimeout(resolve, wait));
+          const value = stored[`${nsid} ${key}`] ?? stored[nsid];
+          return value ? { ok: true as const, value: { cid, value } } : { ok: false as const, code: "not_found" as const };
+        },
+        blob: async (id: string, max: number) => {
+          reads.push(`blob ${id} ${max}`);
+          const bytes = options.blobs?.[id];
+          return bytes ? { ok: true as const, value: bytes } : { ok: false as const, code: "not_found" as const };
+        },
+      } };
+    },
+  };
+  return { provider, reads };
+}
+
+test("the reader asks the project's own repository first, and a late activity costs only the work", async () => {
+  const stored: Stored = {
     "org.hypercerts.collection": collection({ shortDescription: "Seeds for everyone." }),
     "app.certified.actor.organization": organization({ foundedDate: "2019-04-01T00:00:00.000Z" }),
     "app.certified.actor.profile": profile(),
     "org.hypercerts.claim.activity": activity({ startDate: "2025-03-01T00:00:00.000Z" }),
   };
-  const provider = (activityMs: number, opened = true): Pick<CertifiedProjectProvider, "openRepo"> => ({
-    openRepo: async (repo) => {
-      reads.push(`open ${repo}`);
-      if (!opened) return { ok: false, code: "unavailable" };
-      return { ok: true, value: { read: async (nsid: string, key: string) => {
-        reads.push(`${nsid} ${key}`);
-        if (nsid === "org.hypercerts.claim.activity") await new Promise((resolve) => setTimeout(resolve, activityMs));
-        const value = stored[nsid];
-        return value ? { ok: true as const, value: { cid, value } } : { ok: false as const, code: "not_found" as const };
-      } } };
-    },
-  });
   const signal = new AbortController().signal;
-  const full = await readProjectDetail(provider(0), { activityWaitMs: 500 })(uri, signal);
-  assert.deepEqual(reads, [`open ${did}`, `org.hypercerts.collection ${rkey}`, "app.certified.actor.organization self",
-    "app.certified.actor.profile self", "org.hypercerts.claim.activity 3m6bq4seedact"]);
+  const quick = boundary({ [did]: stored });
+  const full = await readProjectDetail(quick.provider, { activityWaitMs: 500 })(uri, signal);
+  assert.deepEqual(quick.reads, [`open ${did}`, `org.hypercerts.collection ${rkey}`, "app.certified.actor.organization self",
+    "app.certified.actor.profile self", `org.hypercerts.claim.activity ${activityKey}`]);
   assert.deepEqual(full, { links: [], about: [{ kind: "paragraph", text: "Seeds for everyone." }],
-    work: { summary: "We lend seeds.", startDate: "2025-03-01T00:00:00.000Z" }, founded: "2019-04-01T00:00:00.000Z" });
-  const late = await readProjectDetail(provider(200), { activityWaitMs: 20 })(uri, signal);
+    works: [{ summary: "We lend seeds.", startDate: "2025-03-01T00:00:00.000Z" }], founded: "2019-04-01T00:00:00.000Z" });
+  const slow = boundary({ [did]: stored }, { slow: { "org.hypercerts.claim.activity": 200 } });
+  const late = await readProjectDetail(slow.provider, { activityWaitMs: 20 })(uri, signal);
   assert.deepEqual(late, { links: [], about: [{ kind: "paragraph", text: "Seeds for everyone." }], founded: "2019-04-01T00:00:00.000Z" });
-  assert.deepEqual(await readProjectDetail(provider(0, false))(uri, signal), NO_PROJECT_DETAIL);
+  assert.deepEqual(await readProjectDetail(boundary({ [did]: null }).provider)(uri, signal), NO_PROJECT_DETAIL);
+});
+
+test("the reader follows an activity's rights and contributors, and leaves out what is late, changed or out of reach", async () => {
+  const friend = "did:plc:friendaccountaaaaaaaaaaa", elsewhere = "did:plc:elsewhereaccountaaaaaaaa", rightsDid = "did:plc:rightsaccountaaaaaaaaaaa";
+  const rightsUri = `at://${rightsDid}/org.hypercerts.claim.rights/3m6bq4rights1`;
+  const stored: Stored = {
+    "org.hypercerts.collection": collection(),
+    "app.certified.actor.profile": profile({ displayName: "Seed neighbours" }),
+    "org.hypercerts.claim.activity": activity({
+      title: "Saturday seed swaps", rights: { uri: rightsUri, cid },
+      contributors: [did, friend, elsewhere].map((identity) => ({ contributorIdentity: { identity } })),
+    }),
+  };
+  const others = {
+    [friend]: { "app.certified.actor.profile": profile({ displayName: "Ana Souza" }) },
+    [rightsDid]: { "org.hypercerts.claim.rights": { $type: "org.hypercerts.claim.rights", rightsName: "Public Display of Contributions" } },
+  };
+  const signal = new AbortController().signal;
+  const all = boundary({ [did]: stored, ...others });
+  const detail = await readProjectDetail(all.provider, { activityWaitMs: 500, referenceWaitMs: 800 })(uri, signal) as { works: unknown[] };
+  assert.deepEqual(detail.works, [{
+    title: "Saturday seed swaps", summary: "We lend seeds.",
+    contributors: [{ name: "Seed neighbours" }, { name: "Ana Souza" }], rights: "Public Display of Contributions",
+  }], "an account on a server the boundary does not read is left out");
+  assert.ok(all.reads.includes(`open ${elsewhere}`) && !all.reads.includes(`open ${did}`, 1), "the publisher's repository is opened once");
+  // A rights record at another version than the activity names is not the one it points to.
+  const changed = boundary({ [did]: { ...stored, "org.hypercerts.claim.activity": { ...stored["org.hypercerts.claim.activity"], rights: { uri: rightsUri, cid: "bafyrei" + "m".repeat(52) } } }, ...others });
+  const moved = await readProjectDetail(changed.provider, { activityWaitMs: 500, referenceWaitMs: 800 })(uri, signal) as { works: { rights?: string }[] };
+  assert.equal(moved.works[0]?.rights, undefined);
+  // What an activity points to waits less than the page does: late, it costs only itself.
+  const slow = boundary({ [did]: stored, ...others }, { slow: { "org.hypercerts.claim.rights": 200, "app.certified.actor.profile": 0 } });
+  const late = await readProjectDetail(slow.provider, { activityWaitMs: 500, referenceWaitMs: 60 })(uri, signal) as { works: Record<string, unknown>[] };
+  assert.equal(late.works[0]?.rights, undefined);
+  assert.equal(late.works[0]?.title, "Saturday seed swaps");
+});
+
+test("a picture is read only as the project's own record names it, and only as a real picture", async () => {
+  const webp = new Uint8Array([0x52, 0x49, 0x46, 0x46, 1, 2, 3, 4, 0x57, 0x45, 0x42, 0x50, 9]);
+  const stored: Stored = {
+    "org.hypercerts.collection": collection({ banner: picture("b") }),
+    "org.hypercerts.claim.activity": activity({ image: picture("w") }),
+  };
+  const signal = new AbortController().signal;
+  const blobs = { [blobId("b")]: webp, [blobId("w")]: new Uint8Array([0x3c, 0x68, 0x74, 0x6d, 0x6c, 0x3e]) };
+  const shown = boundary({ [did]: stored }, { blobs });
+  const read = readProjectPicture(shown.provider);
+  assert.deepEqual(await read(uri, "banner", signal), { bytes: webp, type: "image/webp" });
+  assert.deepEqual(shown.reads, [`open ${did}`, `org.hypercerts.collection ${rkey}`, "app.certified.actor.organization self",
+    `blob ${blobId("b")} ${IMAGE_MAX_BYTES}`], "only the blob the record names is asked for, within the size limit");
+  assert.equal(await read(uri, `work/${activityKey}`, signal), null, "bytes that are not a picture are never passed on");
+  shown.reads.length = 0;
+  assert.equal(await read(uri, "work/3m6bq4another", signal), null);
+  assert.ok(!shown.reads.some((entry) => entry.startsWith("org.hypercerts.claim.activity") || entry.startsWith("blob")),
+    "an activity the collection does not list is never read");
+  const hidden = boundary({ [did]: { ...stored, "app.certified.actor.organization": organization({ visibility: "unlisted" }) } }, { blobs });
+  assert.equal(await readProjectPicture(hidden.provider)(uri, "banner", signal), null);
+  assert.ok(!hidden.reads.some((entry) => entry.startsWith("blob")));
+  assert.equal(await readProjectPicture(boundary({ [did]: null }).provider)(uri, "banner", signal), null);
 });

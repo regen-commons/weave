@@ -501,6 +501,34 @@ test("opens a repository once for several record reads, refusing bad names and a
   assert.deepEqual(await elsewhere.provider.openRepo(actorDid), { ok: false, code: "unsupported" });
 });
 
+test("reads one blob of an open repository whole, within a size limit, following no redirect", async () => {
+  const blob = "bafkrei" + "p".repeat(52);
+  const asked: string[] = [];
+  let answer: () => Response = () => new Response(new Uint8Array([1, 2, 3]), { headers: { "content-type": "text/html" } });
+  const { provider, auth } = fixture((url, init) => {
+    if (url.origin === "https://plc.directory") return Response.json(identity(actorDid));
+    asked.push(`${url.pathname}?${url.searchParams}`);
+    assert.equal(init?.redirect, "error");
+    return answer();
+  });
+  const repo = await provider.openRepo(actorDid);
+  assert.ok(repo.ok);
+  assert.deepEqual(await repo.value.blob(blob, 10), { ok: true, value: new Uint8Array([1, 2, 3]) });
+  assert.deepEqual(asked, [`/xrpc/com.atproto.sync.getBlob?${new URLSearchParams({ did: actorDid, cid: blob })}`]);
+  assert.deepEqual(await repo.value.blob(blob, 2), { ok: false, code: "invalid_response" }, "a body past the limit is refused");
+  answer = () => new Response(new Uint8Array([1]), { headers: { "content-length": "99" } });
+  assert.deepEqual(await repo.value.blob(blob, 10), { ok: false, code: "invalid_response" }, "a declared size past the limit is not read");
+  answer = () => Response.json({ error: "BlobNotFound" }, { status: 400 });
+  assert.deepEqual(await repo.value.blob(blob, 10), { ok: false, code: "not_found" });
+  answer = () => new Response(null, { status: 503 });
+  assert.deepEqual(await repo.value.blob(blob, 10), { ok: false, code: "unavailable" });
+  const before = asked.length;
+  assert.deepEqual(await repo.value.blob(cid, 10), { ok: false, code: "invalid_input" }, "a record's identifier is not a blob's");
+  assert.deepEqual(await repo.value.blob(blob, 0), { ok: false, code: "invalid_input" });
+  assert.equal(asked.length, before, "a bad request asks nothing");
+  assert.deepEqual(auth, []);
+});
+
 const locationNsid = "app.certified.location";
 const locationRkey = "3jzfcijpj2z2b";
 const locationUri = `at://${groupDid}/${locationNsid}/${locationRkey}`;
