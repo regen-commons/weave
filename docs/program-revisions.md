@@ -1,6 +1,6 @@
 # Revising existing program terms
 
-Use `scripts/revise-program.py` for an existing program's freshness update. It stages changes in a local `codex/` branch and retains each previous full funder record, program and source revision. A human reviews the resulting draft PR before merging. New funders and additional programs still use the existing supplemental import path.
+Use `scripts/revise-program.py` for an existing program's freshness update. It stages changes in a local `codex/` branch. It keeps the funder's previous record in full and stores only what the revision changed, so every earlier program and source version can be rebuilt. A human reviews the resulting draft PR before merging. New funders and additional programs still use the existing supplemental import path.
 
 ## Prepare and review
 
@@ -42,7 +42,20 @@ Old screening rows are preserved in the archive's `edits`. A partial field revie
 
 ## History and CI
 
-`research/revisions/index.json` is an ordered, append-only index of SHA-256-addressed archive files. Each archive contains the exact before and result funder snapshots, before/after program values, source versions, field-level change paths, original input-file hashes and scoped input edits. The original monolithic inputs remain authoritative for the current catalog; the journal records their revisions rather than replaying a second competing source of current terms.
+`research/revisions/index.json` is an ordered, append-only index of SHA-256-addressed archive files. Each archive (`version` 2) holds:
+
+- `priorFundRecord`: the funder's full record before the revision.
+- `resultChanges` and `resultFundSha256`: what the revision changed in that record, and the hash of the record it produced.
+- `edits`: for each input file, only the fields and list rows that changed, with the hash of the edited value before and after. A retired screening check is stored as one removed row.
+- The proposal's reason, review date, new sources and screening, the changed field paths, and each input file's hash before the revision.
+
+A change is a field's `before` and `after`, or the rows `removed` and `added` at one place (`at`) in a list. `load_history` in `scripts/revision_import.py` and `loadRevisions` in `scripts/revision-history.mjs` rebuild the full before and after records and refuse an archive whose changes do not reproduce its hashes. Use them to read archives, and `undo_edit` or `undoEdit` to set an input back, instead of reading a file's fields directly. The command rebuilds every value from the stored changes before it writes an archive, and stops if one differs.
+
+The 62 archives up to December 16, 2026 are `version` 1. They repeat full records and, for a screening change, the whole list around it. They are committed evidence, so they stay as they are, and both versions load.
+
+The live site's branch, `codex/funding-commons-demo`, validates the journal with its own copy of these scripts. A release that brings it a `version` 2 archive must bring `scripts/revision_import.py`, `scripts/revision-history.mjs` and `scripts/revise-program.py` too, or its build fails.
+
+The original monolithic inputs remain authoritative for the current catalog; the journal records their revisions rather than replaying a second competing source of current terms.
 
 Normal imports and snapshot validation check that the latest recorded program matches canonical input and that prior source versions remain retained. Builds and revision preflight share the same screening validator. Unchanged research retains its selected display program across rebuilds, avoiding unrelated record changes as the clock advances; runtime availability labels still expire with dates.
 
@@ -54,7 +67,7 @@ python3 scripts/revise-program.py --check-base BASE_COMMIT_SHA
 
 It rejects changes to or removal of committed journal entries or archives and verifies each new full-record transition against the actual base or preceding revision and the final catalog. When a release also contains a new discovery archive, the comparison can replay its appended program and sources after the final revision. Every existing field must still match. Keep a freshness PR focused on the terms it revises.
 
-Historical audit tests use the archived before snapshots and inputs through `tests/helpers/audit-revisions.mjs`; their existing hashes and audit assertions remain intact. Current behavior tests continue to use the current catalog. New regression coverage must check the proposed current route, dates, conditions and failure boundaries.
+Historical audit tests use the rebuilt before records and inputs through `tests/helpers/audit-revisions.mjs`; their existing hashes and audit assertions remain intact. Current behavior tests continue to use the current catalog. New regression coverage must check the proposed current route, dates, conditions and failure boundaries.
 
 ## Initial verification
 

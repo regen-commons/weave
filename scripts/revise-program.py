@@ -10,7 +10,7 @@ import shutil
 import subprocess
 import tempfile
 from pathlib import Path
-from revision_import import INDEX, digest, encoded, load_history, prepare, read
+from revision_import import INDEX, compact, digest, encoded, load_history, prepare, read
 
 
 def validate(root, write_screening=False):
@@ -43,7 +43,7 @@ def check_base(root, base):
         ['git', 'ls-tree', '-r', '--name-only', base, 'research/revisions', 'research/maintenance-history'],
         cwd=root, text=True).splitlines())
     old = json.loads(subprocess.check_output(['git', 'show', f'{base}:{INDEX}'], cwd=root)) if INDEX in paths else {'version': 1, 'revisions': []}
-    current, _ = load_history(root)
+    current, history = load_history(root)
     if current['revisions'][:len(old['revisions'])] != old['revisions']:
         raise ValueError('Revision index must be append-only relative to base')
     for entry in old['revisions']:
@@ -55,8 +55,7 @@ def check_base(root, base):
         baseline = json.loads(subprocess.check_output(['git','show',base+':dist/data/funders.json'],cwd=root))
         expected = {f['id']: f for f in baseline['funds']}
         changed = set()
-        for entry in additions:
-            revision = read(root, entry['path'])
+        for revision in history[len(old['revisions']):]:
             if expected.get(revision['fundId']) != revision['priorFundRecord']:
                 raise ValueError('New revision does not retain the exact base/preceding full record')
             result = revision['resultFundRecord']
@@ -101,7 +100,7 @@ def stage(root, proposal, apply=False):
                 raise ValueError('Revision unexpectedly changes another full record: ' + old['id'])
         archive['resultFundRecord'] = next(f for f in after if f['id'] == proposal['fundId'])
         archive_path = f"research/revisions/{proposal['id']}.json"
-        writes[archive_path] = encoded(archive)
+        writes[archive_path] = encoded(compact(archive))
         index = json.loads(writes[INDEX])
         index['revisions'][-1]['sha256'] = hashlib.sha256(writes[archive_path]).hexdigest()
         writes[INDEX] = encoded(index)
