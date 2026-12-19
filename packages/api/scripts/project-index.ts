@@ -8,8 +8,9 @@ import { refreshProjectIndex } from "../src/project-index.ts";
 async function indexConnection() {
   const url = process.env.WEAVE_INDEX_DATABASE_URL;
   if (!url) throw Error("index_database_url_required");
+  const { indexDatabaseOptions } = await import("../src/project-index-db.ts");
   const { connectProjectIndex } = await import("../src/project-index-postgres.ts");
-  return connectProjectIndex(url, { ca: process.env.WEAVE_DATABASE_CA_PEM });
+  return connectProjectIndex(url, indexDatabaseOptions(process.env));
 }
 
 async function manifestFile(path: string) {
@@ -104,6 +105,7 @@ const codes = new Set([
   "index_arguments_required", "invalid_manifest_path", "invalid_manifest_size", "invalid_permission_manifest",
   "duplicate_permission", "invalid_project_uri", "invalid_source_date", "invalid_batch_size",
   "index_database_url_required", "invalid_index_database_url", "index_database_role_required",
+  "invalid_database_pool_mode", "invalid_transaction_pooler",
   "obsolete_or_conflicting_manifest", "invalid_source_query", "invalid_page_budget",
 ]);
 main().catch((error: unknown) => {

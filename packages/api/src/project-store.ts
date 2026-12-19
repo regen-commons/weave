@@ -1,5 +1,6 @@
 import postgres from "postgres";
 import { record, uuid } from "./account-contract.ts";
+import { applyPoolMode } from "./database-pool-mode.ts";
 import { AccountError, type AccountProvider } from "./account-provider.ts";
 import { sessionCookies } from "./account-http.ts";
 import type { WorkspaceContentStore } from "./workspace-content.ts";
@@ -18,13 +19,7 @@ export function projectDatabase(value: string, ca?: string, poolMode?: string) {
   const url = new URL(value);
   if (!["postgres:", "postgresql:"].includes(url.protocol) || !url.username || !url.hostname ||
       url.searchParams.has("ssl") || url.searchParams.has("sslmode")) throw Error("invalid_project_database");
-  if (poolMode !== undefined) {
-    if (poolMode !== "supabase-transaction") throw Error("invalid_project_database_pool_mode");
-    if (!url.hostname.endsWith(".pooler.supabase.com") || !["", "5432", "6543"].includes(url.port))
-      throw Error("invalid_project_transaction_pooler");
-    // Reuse the write-only credential in place; only the shared pooler's mode changes.
-    url.port = "6543";
-  }
+  applyPoolMode(url, poolMode);
   return postgres(url.href, {
     // Each warm function has its own client. Server-side transaction pooling is
     // still required to share the database's role budget across those functions.

@@ -1,5 +1,6 @@
 import { createHash, timingSafeEqual } from "node:crypto";
 import { refreshAllPublicProjects, type AllPublicStore } from "./project-index-all-public.ts";
+import { indexDatabaseOptions, type IndexDatabaseOptions } from "./project-index-db.ts";
 import { createAccountHostResolver, type AccountHostResolver } from "./project-index-hosts.ts";
 import { createHypercertsSource } from "./project-index-source.ts";
 
@@ -10,7 +11,8 @@ import { createHypercertsSource } from "./project-index-source.ts";
  */
 const RUN_BUDGET_MS = 240_000;
 const TRAVERSAL_BUDGET_MS = 120_000;
-const knownErrors = new Set(["index_database_role_required", "invalid_index_database_url", "obsolete_or_conflicting_manifest"]);
+const knownErrors = new Set(["index_database_role_required", "invalid_index_database_url",
+  "invalid_database_pool_mode", "invalid_transaction_pooler", "obsolete_or_conflicting_manifest"]);
 
 const digest = (value: string) => createHash("sha256").update(value).digest();
 /** Compares fixed-length digests, so the check takes the same time for any header. */
@@ -29,7 +31,7 @@ function respond(status: number, body: unknown) {
  */
 export function createProjectIndexRefreshHandler(options: {
   env: Record<string, string | undefined>;
-  connect(url: string, ca: string | undefined): Promise<{ store: AllPublicStore; close(): Promise<void> }>;
+  connect(url: string, options: IndexDatabaseOptions): Promise<{ store: AllPublicStore; close(): Promise<void> }>;
   source?: Parameters<typeof refreshAllPublicProjects>[0]["source"];
   hosts?: AccountHostResolver;
   now?: () => number;
@@ -51,7 +53,7 @@ export function createProjectIndexRefreshHandler(options: {
     const started = now();
     let connection: Awaited<ReturnType<typeof options.connect>> | undefined;
     try {
-      connection = await options.connect(url, env.WEAVE_DATABASE_CA_PEM);
+      connection = await options.connect(url, indexDatabaseOptions(env));
       const report = await refreshAllPublicProjects({
         source: options.source ?? createHypercertsSource({ now, wait: options.wait }), store: connection.store,
         hosts: options.hosts ?? createAccountHostResolver({ wait: options.wait }),

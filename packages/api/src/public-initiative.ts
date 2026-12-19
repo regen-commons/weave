@@ -13,6 +13,7 @@ import { createCertifiedProjectProvider } from "./certified-project-provider.ts"
 import {
   NO_PROJECT_DETAIL, readProjectDetail, readProjectPicture, type ProjectDetail, type ProjectDetailReader, type ProjectPictureReader,
 } from "./project-detail.ts";
+import { indexDatabaseOptions } from "./project-index-db.ts";
 import { parseProjectUri } from "./project-uri.ts";
 import {
   isPublicInitiativeLink, parseAboutBlocks, parseFounded, parseLanguages, parsePublicInitiative, parsePublicInitiativeImageQuery,
@@ -234,7 +235,7 @@ let reader: Promise<PublicInitiativeReader> | undefined;
 function currentReader(): Promise<PublicInitiativeReader | null> {
   const url = process.env.WEAVE_INDEX_DATABASE_URL;
   if (process.env.WEAVE_PUBLIC_PROJECTS_ENABLED !== "true" || !url) return Promise.resolve(null);
-  const current = reader ??= connectPublicInitiativeReader(url, { ca: process.env.WEAVE_DATABASE_CA_PEM });
+  const current = reader ??= connectPublicInitiativeReader(url, indexDatabaseOptions(process.env));
   // A failed connection is retried by a later request instead of being kept.
   return current.catch((error: unknown) => {
     if (reader === current) reader = undefined;
