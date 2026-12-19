@@ -45,6 +45,9 @@ person's browser does.
   filling the fields on step 1 and making a card for each need said in one go, with no
   press after Stop; and changing a checked card's name, which comes straight back to the
   card with one Continue.
+- **`initiative-page.spec.ts`**: a public initiative's page for someone with an initiative of
+  their own, with stand-in records: a long name in Compare with leaves every action in reach,
+  pictures are cropped to their frame, and a photo used twice shows once, at 360 and 1280.
 - **`axe.spec.ts`**: WCAG 2.2 AA (axe's `wcag2a` to `wcag22aa` rules) on every page a
   person can reach without an account, empty steps included, on a first visit and again
   with a checked card, in light and dark, at 360 and 1280. Each scan waits until the app

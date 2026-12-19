@@ -96,6 +96,8 @@ export const publicInitiativeFixture = createPublicInitiative({
       {
         title: "Seed library (fixture)", summary: "A cupboard of local varieties that neighbours borrow in spring and return after harvest.",
         startDate: "2025-09-01T00:00:00.000Z", endDate: "2026-06-30T00:00:00.000Z",
+        // The banner again, as real projects often have it: its page shows it once, and its row in a sheet shows it.
+        image: "work/3mfixturework2", imageRepeats: true,
       },
     ],
     publisherAbout: ["Garden neighbours is a fictional residents' association that looks after shared green space on one street."],
@@ -103,7 +105,7 @@ export const publicInitiativeFixture = createPublicInitiative({
   },
   // The garden's pictures (DL-161): drawn here, not photographs, so the fixture holds nobody's image.
   picture: () => async (uri, slot) => !uri.startsWith(`at://${repo}/`) ? null
-    : slot === "banner" ? { bytes: drawnPicture([46, 92, 62], [196, 214, 150]), type: "image/png" }
+    : slot === "banner" || slot === "work/3mfixturework2" ? { bytes: drawnPicture([46, 92, 62], [196, 214, 150]), type: "image/png" }
       : slot === "work/3mfixturework1" ? { bytes: drawnPicture([160, 108, 62], [236, 214, 170]), type: "image/png" } : null,
 });
 

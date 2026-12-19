@@ -81,6 +81,8 @@ export type PublicInitiativeWork = {
   rights?: string;
   /** The slot of the activity's picture, for `publicInitiativeImageUrl`. */
   image?: string;
+  /** Set where that picture is also the banner's or an earlier piece of work's, so a page that shows both shows it once. */
+  imageRepeats?: true;
 };
 export type PublicInitiativeProject = {
   uri: string;
@@ -245,6 +247,7 @@ export function parsePublicInitiativeWork(value: unknown): PublicInitiativeWork 
     ...(o.contributors === undefined ? {} : { contributors: parseContributors(o.contributors) }),
     ...(o.rights === undefined ? {} : { rights: text(o.rights, RIGHTS_NAME_MAX) }),
     ...(o.image === undefined ? {} : { image: isImageSlot(o.image) && o.image !== "banner" ? o.image : fail() }),
+    ...(o.image !== undefined && o.imageRepeats === true ? { imageRepeats: true as const } : {}),
   };
   if (work.startDate && work.endDate && Date.parse(work.endDate) < Date.parse(work.startDate)) return fail();
   return Object.keys(work).length ? work : fail();
