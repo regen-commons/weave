@@ -21,8 +21,33 @@ export const PUBLISHER_LINKS_MAX = 6;
 /** The longest link label: an organization's own label is at most 80 characters, and a hostname at most 253. */
 const LINK_LABEL_MAX = 253;
 
+/** The most blocks of a project's own words a page shows, and the most characters in one block and in all of them. */
+export const ABOUT_BLOCKS_MAX = 80;
+export const ABOUT_TEXT_MAX = 3_000;
+export const ABOUT_TOTAL_MAX = 30_000;
+/** The most paragraphs of the publisher's words about itself, and the most characters in all of them. */
+export const PUBLISHER_ABOUT_MAX = 6;
+export const PUBLISHER_ABOUT_TOTAL_MAX = 3_000;
+/** The most languages a Certified record names for its words. */
+export const LANGUAGES_MAX = 3;
+const WORK_TITLE_MAX = 256;
+
 /** A web address on the publisher's Certified organization record, with the words to show for it. */
 export type PublicInitiativeLink = { label: string; url: string };
+/**
+ * One block of a project's own words, in the order its record lays them out: a heading it wrote, a paragraph, or
+ * an item of a list. Plain text only: no markup, and no sentence with an email address or a phone number.
+ */
+export type AboutBlock = { kind: "heading" | "paragraph" | "item"; text: string };
+/** The work the project's own activity record describes, where it adds to the project's own words. */
+export type PublicInitiativeWork = {
+  /** The activity's name, where it is not the project's. */
+  title?: string;
+  /** The activity's short description, where the project's words do not already say it. */
+  summary?: string;
+  startDate?: string;
+  endDate?: string;
+};
 export type PublicInitiativeProject = {
   uri: string;
   name: string;
@@ -41,6 +66,18 @@ export type PublicInitiativeProject = {
    * in time. The answer carries no banner, avatar or other image (open decision D30).
    */
   publisherLinks: PublicInitiativeLink[];
+  /**
+   * All of the project's own words, read live from its record with its headings and lists (DL-159). Absent when
+   * the record could not be read in time; the page then shows `description`.
+   */
+  about?: AboutBlock[];
+  /** The languages the project's record says its words are in, as language tags such as `pt-BR`. */
+  languages?: string[];
+  work?: PublicInitiativeWork;
+  /** What the publisher says about itself on its Certified organization or profile, as paragraphs. */
+  publisherAbout?: string[];
+  /** When the publisher's organization says it was founded. */
+  founded?: string;
   /** When the project was shared on Certified. */
   sharedAt: string;
   /** When Weave last read the project. */
@@ -133,6 +170,51 @@ export function isPublicInitiativeLink(value: unknown): value is PublicInitiativ
   } catch { return false; }
 }
 
+/** A language tag a page may put in `lang`, in its canonical form, or null. */
+export function languageTag(value: unknown): string | null {
+  if (typeof value !== "string" || value.length > 35 || !/^[A-Za-z]{2,3}(?:-[A-Za-z0-9]{1,8})*$/u.test(value)) return null;
+  try { return Intl.getCanonicalLocales(value)[0] ?? null; } catch { return null; }
+}
+
+const ABOUT_KINDS: readonly AboutBlock["kind"][] = ["heading", "paragraph", "item"];
+/** A project's own words as blocks. Throws on anything a page may not show. */
+export function parseAboutBlocks(value: unknown): AboutBlock[] {
+  const blocks = list(value, ABOUT_BLOCKS_MAX, (entry) => {
+    const o = object(entry);
+    const kind = ABOUT_KINDS.find((known) => known === o.kind) ?? fail();
+    return { kind, text: text(o.text, ABOUT_TEXT_MAX) };
+  });
+  return blocks.reduce((total, { text: words }) => total + words.length, 0) <= ABOUT_TOTAL_MAX && blocks.length ? blocks : fail();
+}
+
+/** The activity's part of a page. Throws on anything a page may not show. */
+export function parsePublicInitiativeWork(value: unknown): PublicInitiativeWork {
+  const o = object(value);
+  const work: PublicInitiativeWork = {
+    ...(o.title === undefined ? {} : { title: text(o.title, WORK_TITLE_MAX) }),
+    ...(o.summary === undefined ? {} : { summary: text(o.summary, ABOUT_TEXT_MAX) }),
+    ...(o.startDate === undefined ? {} : { startDate: isoDate(o.startDate) }),
+    ...(o.endDate === undefined ? {} : { endDate: isoDate(o.endDate) }),
+  };
+  if (work.startDate && work.endDate && Date.parse(work.endDate) < Date.parse(work.startDate)) return fail();
+  return Object.keys(work).length ? work : fail();
+}
+
+/** When a publisher's organization was founded, as a page shows it. Throws on anything else. */
+export const parseFounded = (value: unknown): string => isoDate(value);
+
+/** The publisher's words about itself. Throws on anything a page may not show. */
+export function parsePublisherAbout(value: unknown): string[] {
+  const paragraphs = list(value, PUBLISHER_ABOUT_MAX, (paragraph) => text(paragraph, PUBLISHER_ABOUT_TOTAL_MAX));
+  return paragraphs.length && paragraphs.join("").length <= PUBLISHER_ABOUT_TOTAL_MAX ? paragraphs : fail();
+}
+
+/** Language tags, each once, in canonical form. Throws on anything else. */
+export function parseLanguages(value: unknown): string[] {
+  const tags = unique(list(value, LANGUAGES_MAX, (tag) => languageTag(tag) === tag ? tag as string : fail()));
+  return tags.length ? tags : fail();
+}
+
 function project(value: unknown): PublicInitiativeProject {
   const o = object(value);
   const uri = typeof o.uri === "string" && projectSlug(o.uri) !== null ? o.uri : fail();
@@ -150,6 +232,11 @@ function project(value: unknown): PublicInitiativeProject {
     ...(o.place === undefined ? {} : { place: label(o.place) }),
     publisherLinks: unique(list(o.publisherLinks, PUBLISHER_LINKS_MAX,
       (link) => isPublicInitiativeLink(link) ? { label: link.label, url: link.url } : fail()), ({ url }) => url),
+    ...(o.about === undefined ? {} : { about: parseAboutBlocks(o.about) }),
+    ...(o.languages === undefined ? {} : { languages: parseLanguages(o.languages) }),
+    ...(o.work === undefined ? {} : { work: parsePublicInitiativeWork(o.work) }),
+    ...(o.publisherAbout === undefined ? {} : { publisherAbout: parsePublisherAbout(o.publisherAbout) }),
+    ...(o.founded === undefined ? {} : { founded: parseFounded(o.founded) }),
     sharedAt: isoDate(o.sharedAt), checkedAt: isoDate(o.checkedAt), sourceUrl: source.href,
   };
 }

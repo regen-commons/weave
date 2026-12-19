@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import type { CertifiedProjectProvider } from "./certified-project-provider.ts";
-import { createPublicInitiative, readPublisherLinks, type PublisherLinkReader } from "./public-initiative.ts";
+import type { ProjectDetailReader } from "./project-detail.ts";
+import { createPublicInitiative } from "./public-initiative.ts";
 import {
   isPublicInitiativeOff, parsePublicInitiative, parsePublicInitiativeQuery, PUBLIC_INITIATIVE_PATH, publicInitiativeUrl,
   SUPPORT_LISTING_COLLECTION, type PublicInitiative,
@@ -75,7 +75,7 @@ function handler(stored: StoredInitiative | null | (() => Promise<StoredInitiati
     load: async (asked) => { loads.push(asked); return typeof stored === "function" ? stored() : stored; },
     close: async () => undefined,
   };
-  const handle = createPublicInitiative({ reader: async () => reader, links: () => null, now: () => NOW, ...options });
+  const handle = createPublicInitiative({ reader: async () => reader, detail: () => null, now: () => NOW, ...options });
   return { handle, loads };
 }
 async function answer(response: Response) {
@@ -172,7 +172,7 @@ test("an address the list does not show is not found, and the address must be on
 
 test("a store that fails, hangs or holds a broken project answers a stable 503, and an unswitched list answers off", async () => {
   const unavailable = { status: 503, body: { error: "public_initiative_unavailable" } };
-  const failing = createPublicInitiative({ reader: async () => { throw Error("password authentication failed for user x"); }, links: () => null });
+  const failing = createPublicInitiative({ reader: async () => { throw Error("password authentication failed for user x"); }, detail: () => null });
   assert.deepEqual(await answer(await failing(asked())), unavailable);
   assert.deepEqual(await answer(await handler(async () => { throw Error("statement timeout"); }).handle(asked())), unavailable);
   const hanging = handler(() => new Promise<never>(() => undefined), { loadTimeoutMs: 20 });
@@ -186,86 +186,69 @@ test("a store that fails, hangs or holds a broken project answers a stable 503, 
     { project: storedProject, listings: { need } },
     { project: null, listings: [] },
   ]) assert.deepEqual(await answer(await handler(stored).handle(asked())), unavailable);
-  const off = createPublicInitiative({ reader: async () => null, links: () => { throw Error("not called"); } });
+  const off = createPublicInitiative({ reader: async () => null, detail: () => { throw Error("not called"); } });
   assert.deepEqual(await answer(await off(asked())), { status: 200, body: { status: "off" } });
   assert.ok(isPublicInitiativeOff(parsePublicInitiative({ status: "off" })));
 });
 
-test("publisher links carry a label, drop what a page may not show, and give none when they cannot be read in time", async () => {
+test("the live detail carries sound links and parts, drops a part a page may not show, and gives none when it is late", async () => {
   const seen: string[] = [];
-  const links: PublisherLinkReader = async (repository) => {
-    seen.push(repository);
-    return [
-      { label: "Website", url: "https://seeds.example.org/" },
-      { label: "Website again", url: "https://seeds.example.org/" },
-      { label: "Bad", url: "javascript:alert(1)" },
-      { label: "Secret", url: "https://someone:secret@seeds.example.org/" },
-      { label: "Line\nbreak", url: "https://line.example.org/" },
-      { label: "", url: "https://blank.example.org/" },
-      { url: "https://unlabelled.example.org/" },
-      ...["a", "b", "c", "d", "e", "f"].map((n) => ({ label: n, url: `https://${n}.example.org/` })),
-    ];
+  const detail: ProjectDetailReader = async (asked) => {
+    seen.push(asked);
+    return {
+      links: [
+        { label: "Website", url: "https://seeds.example.org/" },
+        { label: "Website again", url: "https://seeds.example.org/" },
+        { label: "Bad", url: "javascript:alert(1)" },
+        { label: "Secret", url: "https://someone:secret@seeds.example.org/" },
+        { label: "Line\nbreak", url: "https://line.example.org/" },
+        { label: "", url: "https://blank.example.org/" },
+        { url: "https://unlabelled.example.org/" },
+        ...["a", "b", "c", "d", "e", "f"].map((n) => ({ label: n, url: `https://${n}.example.org/` })),
+      ],
+      about: [{ kind: "heading", text: "What we do" }, { kind: "paragraph", text: "We keep a seed library." }],
+      languages: ["pt-BR"],
+      work: { startDate: "2025-03-01T00:00:00.000Z" },
+      // A part the page may not show is left out on its own.
+      publisherAbout: ["fine", 42],
+      founded: "not a date",
+    };
   };
-  const { handle } = handler({ project: storedProject, listings: [] }, { links: () => links });
+  const { handle } = handler({ project: storedProject, listings: [] }, { detail: () => detail });
   const body = (await answer(await handle(asked()))).body as PublicInitiative;
   assert.deepEqual(body.project.publisherLinks, [
     { label: "Website", url: "https://seeds.example.org/" },
     ...["a", "b", "c", "d", "e"].map((n) => ({ label: n, url: `https://${n}.example.org/` })),
   ]);
-  assert.deepEqual(seen, [did], "links are read from the project's own repository");
+  assert.deepEqual(body.project.about, [{ kind: "heading", text: "What we do" }, { kind: "paragraph", text: "We keep a seed library." }]);
+  assert.deepEqual(body.project.languages, ["pt-BR"]);
+  assert.deepEqual(body.project.work, { startDate: "2025-03-01T00:00:00.000Z" });
+  assert.equal(body.project.publisherAbout, undefined);
+  assert.equal(body.project.founded, undefined);
+  assert.deepEqual(seen, [uri], "the detail is read for exactly the project asked for");
   for (const [label, reader] of [
     ["a read that never ends", () => new Promise<never>(() => undefined)],
     ["a read that fails", async () => { throw Error("unavailable"); }],
-    ["a malformed read", async () => ({ links: [] })],
+    ["a malformed read", async () => ["links"]],
+    ["unknown languages", async () => ({ links: [], languages: ["not a tag!"] })],
   ] as const) {
-    const slow = handler({ project: storedProject, listings: [need] }, { links: () => reader, linksTimeoutMs: 20 });
+    const slow = handler({ project: storedProject, listings: [need] }, { detail: () => reader, detailTimeoutMs: 20 });
     const started = Date.now();
     const { status, body: page } = await answer(await slow.handle(asked()));
     assert.equal(status, 200, label);
-    assert.deepEqual((page as PublicInitiative).project.publisherLinks, [], label);
+    const project = (page as PublicInitiative).project;
+    assert.deepEqual(project.publisherLinks, [], label);
+    assert.equal(project.about, undefined, label);
+    assert.equal(project.languages, undefined, label);
     assert.ok(Date.now() - started < 1000, label);
   }
   // The deadline also reaches a reader that honours its signal.
   let aborted = false;
-  const listening: PublisherLinkReader = (_, signal) => new Promise((_, reject) => {
+  const listening: ProjectDetailReader = (_, signal) => new Promise((_, reject) => {
     signal.addEventListener("abort", () => { aborted = true; reject(signal.reason); });
   });
-  await handler({ project: storedProject, listings: [] }, { links: () => listening, linksTimeoutMs: 20 }).handle(asked());
+  await handler({ project: storedProject, listings: [] }, { detail: () => listening, detailTimeoutMs: 20 }).handle(asked());
   assert.ok(aborted);
-});
-
-test("the publisher's organization record gives each link its own label or its host, and an unlisted one gives none", async () => {
-  const organization = (value: Record<string, unknown>) => ({ $type: "app.certified.actor.organization", createdAt: "2026-09-02T10:00:00.000Z", ...value });
-  const reads: string[] = [];
-  const provider = (result: Awaited<ReturnType<CertifiedProjectProvider["readRepoRecord"]>>): Pick<CertifiedProjectProvider, "readRepoRecord"> => ({
-    readRepoRecord: async (repo, nsid, rkey) => { reads.push(`${repo} ${nsid} ${rkey}`); return result; },
-  });
-  const record = (value: Record<string, unknown>) => provider({ ok: true, value: { cid: cid(0), value } });
-  const signal = new AbortController().signal;
-  const urls = [
-    { url: "https://seeds.example.org/", label: "  Website  " },
-    { url: "https://seeds.example.org/", label: "Again" },
-    { url: "https://social.example.org/@seeds" },
-    { url: "https://long.example.org/", label: "x".repeat(81) },
-    { url: "https://exactly.example.org/", label: "y".repeat(80) },
-    { url: "https://override.example.org/", label: "‮evil" },
-    { url: "https://lines.example.org/", label: "two\nlines" },
-    { url: "ftp://files.example.org/", label: "Files" },
-  ];
-  assert.deepEqual(await readPublisherLinks(record(organization({ urls })))(did, signal), [
-    { label: "Website", url: "https://seeds.example.org/" },
-    { label: "social.example.org", url: "https://social.example.org/@seeds" },
-    { label: "long.example.org", url: "https://long.example.org/" },
-    { label: "y".repeat(80), url: "https://exactly.example.org/" },
-    { label: "override.example.org", url: "https://override.example.org/" },
-    { label: "lines.example.org", url: "https://lines.example.org/" },
-  ]);
-  assert.deepEqual(reads, [`${did} app.certified.actor.organization self`]);
-  for (const hidden of [{ visibility: "unlisted" }, { unlisted: true }])
-    assert.deepEqual(await readPublisherLinks(record(organization({ urls, ...hidden })))(did, signal), []);
-  assert.deepEqual(await readPublisherLinks(record({ $type: "app.example.other", urls }))(did, signal), []);
-  for (const code of ["not_found", "unavailable", "unsupported"] as const)
-    assert.deepEqual(await readPublisherLinks(provider({ ok: false, code }))(did, signal), []);
 });
 
 test("the contract reads only a sound answer, and the app builds the one address it asks at", () => {

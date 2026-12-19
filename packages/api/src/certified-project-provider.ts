@@ -121,6 +121,12 @@ function isDid(value: unknown): value is string {
     || (value.startsWith("did:web:") && value.length <= 261 && handle.test(value.slice(8))));
 }
 
+/** A record's collection and key as a getRecord request may name them: a valid NSID and a plain record key. */
+function validRecordName(nsid: string, rkey: string): boolean {
+  return nsid.length <= 317 && /^(?:[a-z][a-z0-9-]{0,62}\.){2,}[A-Za-z][A-Za-z0-9]{0,62}$/u.test(nsid)
+    && /^[A-Za-z0-9._:~-]{1,512}$/u.test(rkey) && rkey !== "." && rkey !== "..";
+}
+
 function isRole(value: unknown): value is CertifiedGroupRole {
   return value === "member" || value === "admin" || value === "owner";
 }
@@ -785,12 +791,25 @@ export function createCertifiedProjectProvider(options: CertifiedProjectProvider
       return result.ok ? ok(result.value.project) : result;
     },
     async readRepoRecord(repoDid: string, nsid: string, rkey: string, cancellation?: AbortSignal) {
-      if (!isDid(repoDid) || nsid.length > 317 || !/^(?:[a-z][a-z0-9-]{0,62}\.){2,}[A-Za-z][A-Za-z0-9]{0,62}$/u.test(nsid)
-        || !/^[A-Za-z0-9._:~-]{1,512}$/u.test(rkey) || rkey === "." || rkey === "..") return fail("invalid_input");
+      if (!isDid(repoDid) || !validRecordName(nsid, rkey)) return fail("invalid_input");
       const signal = deadline(cancellation);
       const identity = await readIdentity(repoDid, signal);
       if (!identity.ok) return identity.code === "not_found" ? fail("unavailable") : identity;
       return readRecord(identity.value.pds, repoDid, nsid, rkey, signal);
+    },
+    /**
+     * One repository's public records, its identity resolved once for all of them: `read` asks its PDS for
+     * one record at a time, each within its own deadline. A public page reads a project's records this way.
+     */
+    async openRepo(repoDid: string, cancellation?: AbortSignal) {
+      if (!isDid(repoDid)) return fail("invalid_input");
+      const identity = await readIdentity(repoDid, deadline(cancellation));
+      if (!identity.ok) return identity.code === "not_found" ? fail("unavailable") : identity;
+      const pds = identity.value.pds;
+      return ok({
+        read: (nsid: string, rkey: string) => validRecordName(nsid, rkey)
+          ? readRecord(pds, repoDid, nsid, rkey, deadline(cancellation)) : Promise.resolve(fail("invalid_input")),
+      });
     },
     async listProjects(actorDid: string, target: CertifiedProjectTarget, cursor?: string, cancellation?: AbortSignal): Promise<CertifiedProjectResult<CertifiedProjectPage>> {
       if (!isDid(actorDid) || (target.kind !== "personal" && target.kind !== "group")

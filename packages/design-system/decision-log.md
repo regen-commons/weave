@@ -1362,3 +1362,23 @@ Compare with changes only this record. Start with the current initiative or the 
 **Status:** the user's decision, 16 December 2026 ("I don't even think we should show on the homepage. I think it should only show up in the list", then "Number 2 go ahead and implement" to wire shortlist feedback on Your Initiative's matched funds). Refines DL-152 and DL-153.
 
 The corner bookmark toggle (`rc-card-toggle`) appears on a listing card only when the host view provides shortlist feedback (`onShortlist`), so a person always sees where a bookmarked record went and any storage or capacity warning. Home's preview strips (Funding Closing Soon and Recently Shared) omit `onShortlist`, keeping their cards clean single-target doorways while reclaiming the top-right title width through `.rc-card:has(> .rc-card-toggle)`. Opening any card from Home still offers Add To Shortlist on its detail sheet or page. Funding, Initiatives, Partners and Funding That Fits on Your Initiative and team workspaces keep the card toggle wired to shortlist feedback.
+
+## DL-159: An initiative's page holds the project's full text
+
+**Status:** the user's decision, 18 December 2026 ("Yes, bring them in"). It brings the data of Direction A, chosen on 26 November 2026, into the layout of DL-157, and leaves that direction's own layout behind.
+
+The index keeps at most five sentences from each description field and drops headings and lists. `/api/public-initiative` now also reads the project's records live from its publisher's own repository when the page opens: its whole text with headings and lists, its activity's name, words and dates, and what the publisher says about itself and when it was founded. The read takes two seconds at most, and the activity 1.2 seconds. Each part is checked on its own, and a part that is late, missing or unsound is left out, so the page then shows what the index holds.
+
+The page opens with the same few lines as before, so nothing moves when the full text arrives. Read more shows all of it in place of those lines. About this project holds the work and the publisher's words. The organization's links still come first, since the page leads with the first one, and the profile's website follows them.
+
+Text is plain: no markup, and no sentence with an email address or a phone number. Web addresses stay as words, never links. The words carry `lang` when the record names one language. Images (D30), map positions, contributors and public emails stay out.
+
+## DL-160: An initiative reads in full as a page, and stays short as a sheet
+
+**Status:** the user's decision, 18 December 2026 ("Go with C"), from a design board that set production beside three directions. Refines DL-157 and DL-159, and brings back the wide page of DL-151 in the December design.
+
+Over a list, an initiative's sheet stays short. It opens with a few lines and Read more, as DL-159 set out. Under them a facts line says when the work began and when the group was founded, where the record gives either. The work, who shares it and the record each have a row of their own, in place of one About this project row. The row's label shows the same fact on a wide sheet, so it reads with the rows closed.
+
+Opened from a link, the initiative is a page that reads in full, with no Read more. On a wide screen the place, the facts and the whole text sit on the left, with The Work and Who Shares It under the text, and the actions and the needs and offers stay beside them as the page scrolls. On a phone the order is place, facts, actions, needs and offers, the text, the work, who shares it and the record. The work and the publisher's words sit under the text, not in the side panel as the board drew them, so the panel stays short enough to see whole.
+
+Words the project or its publisher wrote read as prose. What Weave adds, such as dates and where the words come from, reads as small print. A part the record does not give is left out, with its heading or row.

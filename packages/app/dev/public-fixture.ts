@@ -56,10 +56,29 @@ export const publicInitiativeFixture = createPublicInitiative({
     },
     close: async () => {},
   }),
-  // The publisher's links as its organization record would give them: one labelled, one with only an address.
-  // Only the garden's repository has an organization record; an account's own repository has none.
-  links: () => async (did) => did !== repo ? [] : [
-    { label: "Garden commons website (fixture)", url: "https://garden.example.org/" },
-    { label: "garden.example.org", url: "https://garden.example.org/volunteer" },
-  ],
+  // The garden's full detail as its records would give it (DL-159): its words with a heading and a list, the
+  // activity's name and dates, the publisher's words and founding, and its links, one labelled and one with only
+  // an address. Only the garden's repository has these records; a project made from a draft has none, so its page
+  // shows what the list holds.
+  detail: () => async (uri) => !uri.startsWith(`at://${repo}/`) ? { links: [] } : {
+    links: [
+      { label: "Garden commons website (fixture)", url: "https://garden.example.org/" },
+      { label: "garden.example.org", url: "https://garden.example.org/volunteer" },
+    ],
+    about: [
+      { kind: "paragraph", text: "A fictional community garden run by neighbours on a former car park." },
+      { kind: "heading", text: "What we do" },
+      { kind: "paragraph", text: "Thirty households tend raised beds, a seed library and a small orchard. Harvests go to the families who grow them and to the school kitchen next door." },
+      { kind: "item", text: "Saturday sessions where anyone can learn to sow, prune and compost" },
+      { kind: "item", text: "A seed library that lends and swaps local varieties" },
+      { kind: "heading", text: "How it started" },
+      { kind: "paragraph", text: "In 2019 a handful of neighbours asked the council for the empty lot. The first beds were built from pallets." },
+      { kind: "heading", text: "What comes next" },
+      { kind: "paragraph", text: "We need watershed mapping training for our volunteers, so we can see where rain runs off the site and plant a swale to keep it. We offer seedlings to local schools." },
+    ],
+    languages: ["en"],
+    work: { title: "Saturday growing sessions (fixture)", summary: "Open sessions where neighbours learn to sow, prune and compost.", startDate: "2025-03-01T00:00:00.000Z" },
+    publisherAbout: ["Garden neighbours is a fictional residents' association that looks after shared green space on one street."],
+    founded: "2019-04-01T00:00:00.000Z",
+  },
 });

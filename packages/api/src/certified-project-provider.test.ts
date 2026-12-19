@@ -477,6 +477,30 @@ test("reads an exact repository record through canonical trusted PDS resolution 
   assert.deepEqual(await provider.readRepoRecord(actorDid, nsid, ".."), { ok: false, code: "invalid_input" });
 });
 
+test("opens a repository once for several record reads, refusing bad names and an untrusted PDS", async () => {
+  const asked: string[] = [];
+  const { provider, auth } = fixture(url => {
+    asked.push(url.origin === "https://plc.directory" ? "identity" : `${url.searchParams.get("collection")} ${url.searchParams.get("rkey")}`);
+    if (url.origin === "https://plc.directory") return Response.json(identity(actorDid));
+    const collection = url.searchParams.get("collection")!;
+    if (collection === "app.certified.actor.profile") return Response.json({ error: "RecordNotFound" }, { status: 400 });
+    return Response.json({ uri: `at://${actorDid}/${collection}/${url.searchParams.get("rkey")}`, cid, value: { $type: collection } });
+  });
+  const repo = await provider.openRepo(actorDid);
+  assert.ok(repo.ok);
+  assert.deepEqual(await repo.value.read("app.certified.actor.organization", "self"),
+    { ok: true, value: { cid, value: { $type: "app.certified.actor.organization" } } });
+  assert.equal((await repo.value.read("app.certified.actor.profile", "self")).ok, false);
+  assert.deepEqual(await repo.value.read("../collection", "self"), { ok: false, code: "invalid_input" });
+  assert.deepEqual(asked, ["identity", "app.certified.actor.organization self", "app.certified.actor.profile self"],
+    "the identity is read once, and a bad name asks nothing");
+  assert.deepEqual(auth, []);
+  assert.deepEqual(await provider.openRepo("not-a-did"), { ok: false, code: "invalid_input" });
+  const elsewhere = fixture(() => Response.json({ ...identity(actorDid),
+    service: [{ id: "#atproto_pds", type: "AtprotoPersonalDataServer", serviceEndpoint: "https://untrusted.example" }] }));
+  assert.deepEqual(await elsewhere.provider.openRepo(actorDid), { ok: false, code: "unsupported" });
+});
+
 const locationNsid = "app.certified.location";
 const locationRkey = "3jzfcijpj2z2b";
 const locationUri = `at://${groupDid}/${locationNsid}/${locationRkey}`;
