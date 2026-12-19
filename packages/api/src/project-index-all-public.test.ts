@@ -4,6 +4,7 @@ import {
   ALL_PUBLIC_REDISPLAY_MS, refreshAllPublicProjects, testEntryReason, withdrawAllPublicProjects, type AllPublicStore,
 } from "./project-index-all-public.ts";
 import { createAccountHostResolver, isCertifiedTestHost, type AccountHost } from "./project-index-hosts.ts";
+import { connectProjectIndex } from "./project-index-postgres.ts";
 import { createProjectIndexRefreshHandler } from "./project-index-refresh-http.ts";
 import { createHypercertsSource, NO_PROJECT_FACTS, type ProjectFacts } from "./project-index-source.ts";
 import { traverseProjectNetwork } from "./project-index-traversal.ts";
@@ -570,13 +571,14 @@ test("the cron handler needs its secret, its switch and its database, and logs c
   const env: Record<string, string | undefined> = {
     CRON_SECRET: "fixture-cron-secret-0123456789", WEAVE_INDEX_REFRESH: "all-public",
     WEAVE_INDEX_DATABASE_URL: "postgres://fixture@127.0.0.1:1/never", WEAVE_DATABASE_CA_PEM: "fixture-ca",
+    WEAVE_INDEX_DATABASE_POOL_MODE: "supabase-transaction",
   };
-  const cas: (string | undefined)[] = [];
+  const connections: unknown[] = [];
   const handler = createProjectIndexRefreshHandler({
     env, now: () => start, wait: noWait, log: (line) => lines.push(line),
     source: createHypercertsSource({ now: () => start, wait: noWait, fetch: projectListing({ views }) }),
     hosts: accountHosts(),
-    connect: async (_url, ca) => { cas.push(ca); return { store: memory.store, close: async () => { closed++; } }; },
+    connect: async (_url, options) => { connections.push(options); return { store: memory.store, close: async () => { closed++; } }; },
   });
   const call = (authorization?: string, method = "GET") => handler(new Request("https://weave.example/api/project-index-refresh",
     { method, headers: authorization ? { authorization } : {} }));
@@ -591,7 +593,8 @@ test("the cron handler needs its secret, its switch and its database, and logs c
   const ok = await call(`Bearer ${env.CRON_SECRET}`);
   assert.equal(ok.status, 200);
   const report = await ok.json() as { status: string; listed: number; testNamed: number };
-  assert.deepEqual([report.status, report.listed, report.testNamed, closed, cas], ["complete", 4, 1, 1, ["fixture-ca"]]);
+  assert.deepEqual([report.status, report.listed, report.testNamed, closed], ["complete", 4, 1, 1]);
+  assert.deepEqual(connections, [{ ca: "fixture-ca", poolMode: "supabase-transaction" }]);
   assert.equal(lines.length, 1);
   assert.equal(JSON.parse(lines[0]!).testNamed, 1);
   assert.doesNotMatch(lines.join("\n") + JSON.stringify(report), /at:\/\/|wetlands|Watershed|QA Wizard|fixture-cron-secret|fixture@/u);
@@ -604,6 +607,11 @@ test("the cron handler needs its secret, its switch and its database, and logs c
   const failure = await broken(new Request("https://weave.example/", { headers: { authorization: `Bearer ${env.CRON_SECRET}` } }));
   assert.deepEqual([failure.status, await failure.json()], [503, { error: "project_index_refresh_failed" }]);
   assert.doesNotMatch(lines.at(-1) ?? "", /password|fixture@/u);
+  // The real connection refuses a pooler mode its address cannot have, and the run's one line says so.
+  const mismatched = createProjectIndexRefreshHandler({ env, now: () => start, log: (line) => lines.push(line), connect: connectProjectIndex });
+  const refusal = await mismatched(new Request("https://weave.example/", { headers: { authorization: `Bearer ${env.CRON_SECRET}` } }));
+  assert.deepEqual([refusal.status, await refusal.json()], [503, { error: "invalid_transaction_pooler" }]);
+  assert.equal(JSON.parse(lines.at(-1)!).code, "invalid_transaction_pooler");
   delete env.WEAVE_INDEX_DATABASE_URL;
   assert.deepEqual(await body(await call(`Bearer ${env.CRON_SECRET}`)), [503, "no-store", { error: "project_index_refresh_unavailable" }]);
 });

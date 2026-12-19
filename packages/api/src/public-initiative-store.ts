@@ -1,5 +1,5 @@
 import type postgres from "postgres";
-import { connectRestrictedIndexDatabase, shownProject } from "./project-index-db.ts";
+import { connectRestrictedIndexDatabase, publicRead, shownProject, type IndexDatabaseOptions } from "./project-index-db.ts";
 import { PUBLIC_INITIATIVE_PASSAGES_MAX } from "./public-initiative-contract.ts";
 
 /**
@@ -22,8 +22,7 @@ export type PublicInitiativeReader = {
  */
 export function createPublicInitiativeReader(sql: postgres.Sql): PublicInitiativeReader {
   return {
-    load: (uri) => sql.begin("read only", async (tx) => {
-      await tx`set local statement_timeout = '4s'`;
+    load: (uri) => publicRead(sql, async (tx) => {
       const [row] = await tx<{ project: unknown; listings: unknown }[]>`
         with card as (
           select s.project_uri, s.fetched_at, s.publisher_name, s.place_name, s.organization_types, s.work_scope,
@@ -58,6 +57,6 @@ export function createPublicInitiativeReader(sql: postgres.Sql): PublicInitiativ
 }
 
 /** Reads with the index job's restricted login, as the public list does, and only inside read-only transactions. */
-export async function connectPublicInitiativeReader(url: string, options: { ca?: string } = {}) {
+export async function connectPublicInitiativeReader(url: string, options: IndexDatabaseOptions = {}) {
   return createPublicInitiativeReader(await connectRestrictedIndexDatabase(url, "weave_index_job", options));
 }

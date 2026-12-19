@@ -977,6 +977,83 @@ suite needs a loopback database named `weave_public_listings_test` in
 withdrawn, conflicting, expired, wrong-project, unrelated-project, matching-only and
 private entries, the role grants, and the handler end to end as the index login.
 
+### Serverless index database connections
+
+The public list, the public initiative pages and their pictures, the daily index
+refresh and `scripts/project-index.ts` all log in with `WEAVE_INDEX_DATABASE_URL`, so
+they share that login's connection limit, which is 8. In session mode, Supabase's pooler
+gives each client a database connection until the client leaves. Vercel suspends a
+function between requests, and the driver's `idle_timeout` is a timer inside that
+function, so it does not fire. The router function can hold two such clients, one for
+the list and one for pages. On 19 December 2026 suspended functions held all eight
+connections, Postgres refused new ones with SQLSTATE `53300`, and the list and the pages
+answered 503 for about eight minutes.
+
+| Configuration | Purpose |
+|---|---|
+| `WEAVE_INDEX_DATABASE_POOL_MODE` | Optional `supabase-transaction` selects port 6543 on the Supabase shared-pooler host already in `WEAVE_INDEX_DATABASE_URL`, for every use of the index login. The credential and the certificate check do not change. Any other value, host or port fails closed: the public endpoints answer 503 and the refresh logs `invalid_database_pool_mode` or `invalid_transaction_pooler`. Leave it absent for local databases. |
+
+It uses the same rule as `WEAVE_PROJECT_DATABASE_POOL_MODE` (`src/database-pool-mode.ts`)
+and is a separate setting, so either can be turned on or rolled back alone. The weekly
+update's job has its own login and keeps its configured mode.
+
+In transaction mode a suspended function holds no database connection. What the index
+login runs is safe there:
+
+- A public read is one read-only transaction that sets its own limits: 4 seconds for a
+  statement, and 4 seconds idle, so a function suspended midway gives its connection back.
+- The refresh uses single statements and short transactions guarded by the checkpoint's
+  revision. It uses no session setting, temporary table, session lock or `LISTEN`.
+- Statements are neither prepared nor pipelined.
+- The role check at connect reads the login's own role memberships, which are the same on
+  every connection of that login.
+- The `statement_timeout` and `lock_timeout` the connection asks for at startup take
+  effect on a direct connection only. Supavisor drops them in both modes (read in its
+  2.10.6 source), so the refresh runs under the login's own defaults, as it did before.
+
+The limit still applies to transactions that run at the same moment. Supavisor opens
+another connection when all of its own are busy, and at the limit it returns Postgres's
+`53300` to the request that needed it. That request is tried again for up to two seconds,
+then answers 503. Postgres refuses before any statement runs, so nothing is done twice.
+No other error is retried. Connecting is bounded at five seconds, so a pooler that stops
+answering gives a 503 rather than a request that hangs.
+
+Initiative answers stay `no-store`, so a withdrawn listing is gone from the next answer
+(DL-149), and pictures stay out of shared caches (DL-161). There is no request limit on
+these endpoints: a count kept in one function does not bound the number of functions, and
+a count kept in the database would use the connections it is meant to protect.
+
+To turn it on, after the release that reads the setting is live in production:
+
+1. Confirm that the host in `WEAVE_INDEX_DATABASE_URL` is the project's shared pooler.
+2. Set `WEAVE_INDEX_DATABASE_POOL_MODE=supabase-transaction` for Production on the Weave
+   Vercel project, and redeploy. A setting reaches new deployments only.
+3. Open the public list and several initiative pages. They should answer 200.
+4. Run the query below. Functions from the earlier deployment can hold their connections
+   until Vercel retires them, so pages can still answer 503 until those are gone. After
+   that the count follows reads running at once, not the number of functions, and stays
+   at 8 or below. Supavisor keeps a connection for about five minutes after its last use.
+5. Check that the Postgres log has no new `53300`, and that the next daily
+   `project_index_refresh` log line says `"status":"complete"`.
+
+```sql
+select a.application_name, a.state, count(*), max(now() - a.state_change) as longest
+from pg_stat_activity a
+join pg_roles login on login.rolname = a.usename
+join pg_auth_members m on m.member = login.oid
+join pg_roles job on job.oid = m.roleid and job.rolname = 'weave_index_job'
+group by 1, 2;
+```
+
+To roll back, remove the setting and redeploy. That restores session mode and its limit of
+about eight warm clients. Do not raise the role's limit or the shared pool size instead.
+
+`project-index-pool-postgres.test.ts` needs a loopback database named
+`weave_index_pool_test`, with pgvector and trusted loopback logins, in
+`WEAVE_INDEX_POOL_TEST_DATABASE_URL`. It runs the refresh, 24 warm functions, a login at
+its limit and an abandoned read through `src/test-data/pooler.ts`, a local stand-in for
+Supavisor. It is fixture proof: it does not prove hosted Supavisor's behavior or capacity.
+
 ### Local personal project creation
 
 On 25 November 2026 the user chose to put the whole draft on Certified.
