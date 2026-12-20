@@ -9,7 +9,7 @@ import {
   type AskStep,
 } from "./contracts.ts";
 import { cardTitle } from "./spoken.ts";
-import { listPieces } from "./typed-list.ts";
+import { LIST_MARK, listPieces } from "./typed-list.ts";
 import { fingerprint, keptOnRebuild } from "./state.ts";
 /** `\w` in any script: a letter, mark, digit or underscore. JavaScript's `\w` and `\b` know only ASCII ones. */
 const WORD = String.raw`[\p{L}\p{M}\p{Nd}_]`;
@@ -115,11 +115,14 @@ export function chunksFrom(text: string, sourceId: string, kind?: AskKind): AskC
   )
     .map((text) =>
       text
-        .replace(/^\s*(?:[-*•]|\d+[.)])\s+/u, "")
+        .replace(LIST_MARK, "")
+        // A number its item was split from: "Financial support. 3."
+        .replace(/(?<=[.!?])\s+\(?\d{1,2}[.)]$/u, "")
         .replace(/^(?:and|also)\s+/iu, "")
         .trim(),
     )
-    .filter(Boolean)
+    // A list's number with no words after it is nothing to make a card of.
+    .filter((text) => text && !/^\(?\d{1,2}[.)]$/u.test(text))
     .map((text, index) => ({ key: `${sourceId}:${index}`, text }));
 }
 export function candidateChunks(chunks: AskChunk[], step: AskStep): AskChunk[] {

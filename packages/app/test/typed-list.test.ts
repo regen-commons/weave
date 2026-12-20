@@ -145,3 +145,35 @@ test("a thing said to be had stays one offer with what it can be lent for", () =
     "Our oven for bake days",
   ]);
 });
+
+test("a numbered list makes a card for each item, never for a number (19 December 2026)", () => {
+  const three = ["Financial support", "Training for farmers", "Nursery equipment"];
+  for (const list of [
+    "1. Financial support\n2. Training for farmers\n3. Nursery equipment",
+    "1) financial support\n2) training for farmers\n3) nursery equipment",
+    "1.Financial support\n2.Training for farmers\n3.Nursery equipment",
+    "1. Financial support 2. Training for farmers 3. Nursery equipment",
+    "1) Financial support, 2) training for farmers and 3) nursery equipment",
+    "We need (1) financial support, (2) training for farmers and (3) nursery equipment",
+    "We need:\n1. Financial support\n2. Training for farmers\n3. Nursery equipment",
+    "What would help us most:\n- Financial support\n- Training for farmers\n- Nursery equipment",
+  ]) assert.deepEqual(needs(list), three, list);
+  // The list that was published with a need reading "3.": its stops are kept, its numbers are not.
+  assert.deepEqual(needs("1. Financial support. 2. Training for farmers. 3. Nursery equipment."), three.map((item) => `${item}.`));
+  assert.deepEqual(needs("Financial support. 3. Nursery equipment."), ["Financial support.", "Nursery equipment."]);
+  assert.deepEqual(needs("3."), [], "a number alone is nothing to make a card of");
+  assert.deepEqual(needs("1. Funding for phase 2. 2. Training"), ["Funding for phase 2.", "Training"]);
+});
+
+test("a number inside a sentence is not a list", () => {
+  assert.deepEqual(needs("We need 2.5 tonnes of soil and 3 people."), ["2.5 tonnes of soil and 3 people."]);
+  assert.deepEqual(needs("We need funding for phase 1. Then for phase 2. Training comes later."), ["Funding for phase 1.", "Then for phase 2.", "Training comes later."]);
+  assert.deepEqual(needs("We need a room for 30. Tools would help."), ["A room for 30.", "Tools would help."]);
+});
+
+test("two lists in one box each go to their own step", () => {
+  for (const both of ["We need:\n1. Seeds\n2. A pump\nWe can offer:\n1. Trees\n2. Workshops", "We need 1. seeds 2. a pump. We can offer 1. trees 2. workshops"]) {
+    assert.deepEqual(needs(both).map((item) => item.replace(/\.$/u, "")), ["Seeds", "A pump"], both);
+    assert.deepEqual(offers(both), ["Trees", "Workshops"], both);
+  }
+});
