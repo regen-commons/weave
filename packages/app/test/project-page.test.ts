@@ -412,3 +412,9 @@ test("the review and the notice say what happens to the place and to the publish
     "The name and description come from Certified, and so does its place when your card has no Where. Other details stay as they are on your card.",
   );
 });
+
+test("a project's numbered list in one line is read item by item", () => {
+  const { needs, offers } = projectPageAsks("We need: 1. Financial support. 2. Help with farming. 3. Nursery equipment and materials.", "page");
+  assert.deepEqual(needs.map(({ value }) => value.title), ["Financial support", "Help with farming", "Nursery equipment and materials"]);
+  assert.deepEqual(offers, []);
+});

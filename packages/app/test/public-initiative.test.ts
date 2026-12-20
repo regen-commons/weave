@@ -43,6 +43,8 @@ test("the work's dates read as plain sentences", () => {
   assert.equal(workDates({ startDate: "2027-01-01T00:00:00.000Z" }, now), "The work starts in January 2027.");
   assert.equal(workDates({ startDate: start, endDate: "2026-06-30T00:00:00.000Z" }, now), "The work ran from March 2025 to June 2026.");
   assert.equal(workDates({ startDate: start, endDate: "2027-06-30T00:00:00.000Z" }, now), "The work runs from March 2025 to June 2027.");
+  assert.equal(workDates({ startDate: "2026-06-01T00:00:00.000Z", endDate: "2026-06-30T00:00:00.000Z" }, now), "The work ran in June 2026.", "one month is named once");
+  assert.equal(workDates({ startDate: "2027-06-01T00:00:00.000Z", endDate: "2027-06-30T00:00:00.000Z" }, now), "The work runs in June 2027.");
   assert.equal(workDates({ endDate: "2027-06-30T00:00:00.000Z" }, now), "The work runs until June 2027.");
   assert.equal(workDates({ endDate: "2026-06-30T00:00:00.000Z" }, now), "The work ended in June 2026.");
   assert.equal(workDates({ title: "No dates" }, now), null);
@@ -60,6 +62,8 @@ test("the facts line says when the work runs in a few words", () => {
   assert.equal(workSpan({ startDate: "2025-03-01T00:00:00.000Z" }, now), "Since March 2025");
   assert.equal(workSpan({ startDate: "2027-02-01T00:00:00.000Z" }, now), "Starts in February 2027");
   assert.equal(workSpan({ startDate: "2025-03-01T00:00:00.000Z", endDate: "2026-06-01T00:00:00.000Z" }, now), "March 2025 to June 2026");
+  assert.equal(workSpan({ startDate: "2026-12-01T00:00:00.000Z", endDate: "2026-12-20T00:00:00.000Z" }, now), "December 2026");
+  assert.equal(workSpan({ startDate: "2025-12-01T00:00:00.000Z", endDate: "2026-12-20T00:00:00.000Z" }, now), "December 2025 to December 2026");
   assert.equal(workSpan({ endDate: "2026-06-01T00:00:00.000Z" }, now), "Ended in June 2026");
   assert.equal(workSpan({ endDate: "2027-06-01T00:00:00.000Z" }, now), "Until June 2027");
   assert.equal(workSpan({ title: "Saturday sessions" }, now), null);

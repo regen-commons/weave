@@ -12,8 +12,12 @@
 import type { AskKind } from "./contracts.ts";
 import { COUNTED_NEED, COUNTED_OFFER, onlyCourtesy } from "./spoken.ts";
 
-/** Lines, semicolons and sentence ends, as the step always split a box. */
-const SENTENCES = /(?:\r?\n)+|;\s*|(?<=[.!?])\s+(?=[A-ZÀ-Þ])/iu;
+/** The number of an item in the person's own list: "1.", "2)", "(3)". */
+const NUMBER = String.raw`\(?\d{1,2}[.)]`;
+/** What opens an item of the person's own list: a dash, a bullet or a number. Not the start of "2.5 tonnes". */
+export const LIST_MARK = new RegExp(String.raw`^\s*(?:[-*•]\s+|${NUMBER}(?:\s+|(?=\p{L})))`, "u");
+/** Lines, semicolons and sentence ends, as the step always split a box. The stop after a line's own number ends no sentence. */
+const SENTENCES = new RegExp(String.raw`(?:\r?\n)+|;\s*|(?<=[.!?])(?<!(?:^|[\r\n])\s*${NUMBER})\s+(?=[A-ZÀ-Þ])`, "iu");
 /** The comma before a new thing that always started a new card: "land, a tractor", "seedlings, and someone". */
 const NEW_THING_WORDS = String.raw`(?:someone|somebody|an?\b|help\b|land\b|tools?\b|funding\b|money\b|equipment\b|fencing\b|volunteers?\b|uma?\b|alguém\b)`;
 const NEW_THING_COMMA = new RegExp(String.raw`,\s+(?=(?:and\s+)?${NEW_THING_WORDS})`, "iu");
@@ -249,6 +253,60 @@ function itemsOf(sentence: string, lead: RegExp, kind: AskKind): string[] {
   return first ? [`${opening}${opening && !/\s$/u.test(opening) ? " " : ""}${first}`, ...rest] : [sentence];
 }
 
+/** A number that could open an item: after a space or a mark, and before words. Not "$20.", "phase2." or "2.5". */
+const NUMBERED = new RegExp(String.raw`(?<![\p{L}\p{N}.,$€£-])${NUMBER.replace(String.raw`\d{1,2}`, String.raw`(\d{1,2})`)}(?=\s+\S|\p{L})`, "gu");
+/** How far back to look for what comes before a number. */
+const BEFORE = 160;
+/** Whether these words are only what opens a sentence that asks or offers: "We need", "We can offer:". */
+const onlyLead = (sentence: string, lead: RegExp) => {
+  const opening = sentence.match(lead)?.[0];
+  return opening !== undefined && !/[^\s:.,]/u.test(sentence.slice(opening.length));
+};
+
+/**
+ * A numbered list put one item to a line, as most people write it. "We need 1. seeds 2. a pump and 3. help"
+ * is a list when its numbers count up from 1, and the 1 opens the text, a line or a sentence, or follows the
+ * words that ask. "Funding for phase 2. Training comes later" counts nothing, so it stays as it is.
+ */
+export function onePerLine(text: string): string {
+  const marks = [...text.matchAll(NUMBERED)].map((match) => {
+    const before = text.slice(Math.max(0, match.index - BEFORE), match.index);
+    const said = before.trimEnd();
+    const line = !said || /[\r\n]/u.test(before.slice(said.length));
+    return { at: match.index, number: Number(match[1]), line, stop: line || /[:.!?;,]$/u.test(said), said };
+  });
+  const opens = ({ stop, said }: (typeof marks)[number]) => {
+    const sentence = said.split(SENTENCES).at(-1)!.trim();
+    return stop || onlyLead(sentence, NEED_LEAD) || onlyLead(sentence, OFFER_LEAD);
+  };
+  const cuts: (typeof marks)[number][] = [];
+  for (let first = 0; first < marks.length; first++) {
+    if (marks[first]!.number !== 1 || !opens(marks[first]!)) continue;
+    const run = [marks[first]!];
+    let last = first;
+    for (let number = 2; ; number++) {
+      // The next number, up to where another list starts. One after a stop is surer than one inside a sentence.
+      const restart = marks.findIndex((mark, index) => index > last && mark.number === 1);
+      const ahead = marks.slice(last + 1, restart < 0 ? undefined : restart).filter((mark) => mark.number === number);
+      const next = ahead.find(({ stop }) => stop) ?? ahead[0];
+      if (!next) break;
+      run.push(next);
+      last = marks.indexOf(next);
+    }
+    if (run.length > 1) cuts.push(...run);
+    first = last;
+  }
+  let lines = "", from = 0;
+  for (const { at, line } of cuts) {
+    if (line) continue;
+    // "Seeds, 2. a pump and 3. help": the comma or "and" before a number belongs to neither item.
+    const item = trimEnd(text.slice(from, at), " \t,;").replace(/\s(?:and|e|y)$/iu, "");
+    lines += `${trimEnd(item, " \t,;")}\n`;
+    from = at;
+  }
+  return lines + text.slice(from);
+}
+
 /**
  * The pieces of a needs or offers box, one per need or offer. Where the box says what this step
  * asks for in sentences of its own ("We need …"), only those sentences are read as lists, and the
@@ -258,11 +316,21 @@ function itemsOf(sentence: string, lead: RegExp, kind: AskKind): string[] {
 export function listPieces(text: string, kind: AskKind): string[] {
   const lead = LEADS[kind];
   const other = LEADS[OTHER[kind]];
-  const sentences = text.split(SENTENCES).filter((sentence) => sentence.trim());
+  const sentences = onePerLine(text).split(SENTENCES).filter((sentence) => sentence.trim());
   const focused = sentences.some((sentence) => lead.test(sentence.trim()));
   const pieces: string[] = [];
-  for (const raw of sentences) {
+  // Under a heading that names the other step, "We can offer:", the items of its list are left to that step.
+  let elsewhere = false;
+  for (const [index, raw] of sentences.entries()) {
     const trimmed = raw.trim();
+    const bulleted = LIST_MARK.test(trimmed);
+    // "We need:" over its items, or "What would help us most:" over a marked list, is a heading and makes no card.
+    if (onlyLead(trimmed, lead) || onlyLead(trimmed, other) || (trimmed.endsWith(":") && LIST_MARK.test(sentences[index + 1] ?? ""))) {
+      elsewhere = SAYS[OTHER[kind]].test(trimmed) && !SAYS[kind].test(trimmed);
+      continue;
+    }
+    if (!bulleted) elsewhere = false;
+    else if (elsewhere) continue;
     // "Thank you.", "Thanks so much!": thanks or a greeting alone makes no card, whatever else the box says.
     if (onlyCourtesy(trimmed)) continue;
     // "Hello, we need a pump": the greeting is left out when what follows asks.
@@ -279,7 +347,6 @@ export function listPieces(text: string, kind: AskKind): string[] {
     }
     // Only what asks for this step, or a short bare list in a box that asks for nothing, is read as a list.
     // A bullet is already one item of the person's own list, so it is not split again.
-    const bulleted = /^\s*(?:[-*•]|\d+[.)])\s/u.test(sentence);
     const bare = !focused && !bulleted && !asksOther && !SUBJECT.test(sentence) && !COURTESY.test(sentence) && !GREETING.test(sentence) && !DESCRIBES.test(sentence) && !NAMED.test(sentence) && !POINTS.test(sentence) && words(sentence) <= LIST_WORDS;
     if ((asks && !bulleted) || bare) pieces.push(...itemsOf(sentence, lead, kind));
     else pieces.push(...sentence.split(NEW_THING_COMMA));
