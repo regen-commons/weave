@@ -124,6 +124,8 @@ const month = (iso: string) => new Intl.DateTimeFormat("en-GB", { month: "long",
 export function workDates(work: PublicInitiativeWork | undefined, now = Date.now()): string | null {
   const { startDate, endDate } = work ?? {};
   const over = endDate !== undefined && Date.parse(endDate) <= now;
+  // Work that starts and ends in one month names it once.
+  if (startDate && endDate && month(startDate) === month(endDate)) return `The work ${over ? "ran" : "runs"} in ${month(startDate)}.`;
   if (startDate && endDate) return `The work ${over ? "ran" : "runs"} from ${month(startDate)} to ${month(endDate)}.`;
   if (startDate) return `The work ${Date.parse(startDate) > now ? "starts" : "started"} in ${month(startDate)}.`;
   if (endDate) return over ? `The work ended in ${month(endDate)}.` : `The work runs until ${month(endDate)}.`;
@@ -133,7 +135,7 @@ export function workDates(work: PublicInitiativeWork | undefined, now = Date.now
 /** When the work runs, in a few words, for the facts line and the row's label: "Since March 2025". */
 export function workSpan(work: PublicInitiativeWork | undefined, now = Date.now()): string | null {
   const { startDate, endDate } = work ?? {};
-  if (startDate && endDate) return `${month(startDate)} to ${month(endDate)}`;
+  if (startDate && endDate) return month(startDate) === month(endDate) ? month(startDate) : `${month(startDate)} to ${month(endDate)}`;
   if (startDate) return `${Date.parse(startDate) > now ? "Starts in" : "Since"} ${month(startDate)}`;
   if (endDate) return `${Date.parse(endDate) <= now ? "Ended in" : "Until"} ${month(endDate)}`;
   return null;

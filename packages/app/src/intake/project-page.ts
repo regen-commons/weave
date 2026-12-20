@@ -9,6 +9,7 @@ import {
   type AskKind,
   type AskStep,
 } from "./contracts.ts";
+import { LIST_MARK, onePerLine } from "./typed-list.ts";
 import { cardText, chunksFrom, suggestKinds } from "./keywords.ts";
 import { activeItems, fingerprint } from "./state.ts";
 import { projectSource } from "./reviewable.ts";
@@ -64,7 +65,6 @@ const LEAD: Record<AskKind, RegExp> = {
   offers:
     /^(?:(?:we|i)(?: also| can| now)? (?:offer|provide|share)|(?:nós )?(?:oferecemos|compartilhamos|disponibilizamos)|ofrecemos|compartimos|brindamos)\s+/iu,
 };
-const BULLET = /^\s*(?:[-*•]|\d+[.)])\s+/u;
 
 const kindOf = (text: string): AskKind | null => (NEED.test(text) ? "needs" : OFFER.test(text) ? "offers" : null);
 
@@ -106,10 +106,10 @@ export function projectPageAsks(description: string, source: string): Record<Ask
     const value = kind && entry(text, kind);
     if (kind && value) found[kind].push({ key, text, value });
   };
-  for (const line of whole(description).split(/\r?\n/u)) {
+  for (const line of onePerLine(whole(description)).split(/\r?\n/u)) {
     const text = line.trim();
     if (!text) continue;
-    if (BULLET.test(text)) add(text.replace(BULLET, ""), kindOf(text) ?? heading);
+    if (LIST_MARK.test(text)) add(text.replace(LIST_MARK, ""), kindOf(text) ?? heading);
     else if (text.endsWith(":")) heading = kindOf(text);
     else {
       heading = null;
