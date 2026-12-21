@@ -1,0 +1,379 @@
+{
+  "version": 2,
+  "id": "2026-12-17-freshness-127",
+  "fundId": "reclxU78tRp1kn2rw",
+  "programId": "liveability-sustainability-innovations",
+  "reviewedOn": "2026-12-17",
+  "reason": "The old link redirects to the homepage. The grant calls page confirms the active intake.",
+  "changedFields": [
+    "application",
+    "evidence"
+  ],
+  "changedPaths": [
+    "application.note",
+    "application.url"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        "https://www.temasekfoundation.org.sg/grant-calls"
+      ]
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Current page says conducting call and links Intent to Apply; no dated closure displayed.",
+      "after": "Use the Intent to Apply form linked from the Liveability & Sustainability Innovations call. No closing date was verified."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Current page says conducting call and links Intent to Apply; no dated closure displayed.",
+      "after": "Use the Intent to Apply form linked from the Liveability & Sustainability Innovations call. No closing date was verified."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "url"
+      ],
+      "before": "https://www.temasekfoundation.org.sg/grant-calls/liveability-sustainability-innovations",
+      "after": "https://www.temasekfoundation.org.sg/grant-calls"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Current page says conducting call and links Intent to Apply; no dated closure displayed.",
+      "after": "Use the Intent to Apply form linked from the Liveability & Sustainability Innovations call. No closing date was verified."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.temasekfoundation.org.sg/grant-calls",
+          "fields": [
+            "application.note",
+            "application.url"
+          ],
+          "checkedOn": "2026-12-17",
+          "note": "The old link redirects to the homepage. The grant calls page confirms the active intake."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.temasekfoundation.org.sg/grant-calls",
+          "title": "Temasek Foundation, Grant Calls",
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "35aa2a4732517fd4a28b5338f10e5dbde436db7e25e315ef5d9a5e2cb3251611",
+  "sources": [
+    {
+      "url": "https://www.temasekfoundation.org.sg/grant-calls",
+      "title": "Temasek Foundation, Grant Calls",
+      "checkedOn": "2026-12-17"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/expanded-1.json",
+      "keys": [
+        160,
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "url"
+          ],
+          "before": "https://www.temasekfoundation.org.sg/grant-calls/liveability-sustainability-innovations",
+          "after": "https://www.temasekfoundation.org.sg/grant-calls"
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Current page says conducting call and links Intent to Apply; no dated closure displayed.",
+          "after": "Use the Intent to Apply form linked from the Liveability & Sustainability Innovations call. No closing date was verified."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.temasekfoundation.org.sg/grant-calls",
+              "fields": [
+                "application.note",
+                "application.url"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "The old link redirects to the homepage. The grant calls page confirms the active intake."
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "839ae4d6a2015f3ceedb18dad28451dd609b02c5eda69a1ab7fa3b25e571e849",
+      "afterSha256": "4f624242dd7012ea9618a5f0beaf1b1c55bb38100acc5377966a3336d9c73fd4"
+    },
+    {
+      "path": "research/expanded-1.json",
+      "keys": [
+        160,
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.temasekfoundation.org.sg/grant-calls",
+              "title": "Temasek Foundation, Grant Calls",
+              "checkedOn": "2026-12-17"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "c5a468d321d89bfa00a6d6625ab7920374375fa77ea5f68ce596dc5716d9cb08",
+      "afterSha256": "5c8cb8b3b5f2532512c29aa704c5399d357f0cb449a0c11899732b4830994220"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/expanded-1.json": "65c0423a53696c328aca3c89a7c8e77a3cbe2c9ab7e2511ee5ca875c2be39663"
+  },
+  "expectedFundSha256": "4da189c41f3553050ed2ec44469ca4287e2e7839f5bf89dfdb0a4076b5ddeb71",
+  "priorFundRecord": {
+    "id": "reclxU78tRp1kn2rw",
+    "name": "Temasek Foundation",
+    "displayName": "Temasek Foundation",
+    "program": "Liveability & Sustainability Innovations",
+    "description": "Pilots community solutions and builds capabilities in Singapore and beyond through partnerships addressing health, social needs and innovation.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Health & wellbeing",
+      "Education & childhood development",
+      "Climate & environment",
+      "Science & technology",
+      "Children & youth",
+      "Governance & civic engagement"
+    ],
+    "regions": [
+      "Asia"
+    ],
+    "approaches": [
+      "Collaboration",
+      "Alliances",
+      "Ecosystems",
+      "Networks-of-networks"
+    ],
+    "grantBands": [
+      "Large",
+      "Very large"
+    ],
+    "website": "https://www.temasekfoundation.org.sg",
+    "evidenceUrl": "https://www.temasekfoundation.org.sg/",
+    "additionalSources": [
+      "https://www.temasekfoundation.org.sg/grant-calls/liveability-sustainability-innovations"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "open",
+    "accessDetail": "Current page says conducting call and links Intent to Apply; no dated closure displayed.",
+    "amount": "Project-specific funding based on work; up to 3 years. No per-award currency or limits stated.",
+    "timing": "Current page says conducting call and links Intent to Apply; no dated closure displayed.",
+    "deadlineDate": null,
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [],
+    "fieldsFilled": 10,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "reclxU78tRp1kn2rw",
+      "researchedOn": "2026-10-15",
+      "name": "Temasek Foundation",
+      "summary": "Pilots community solutions and builds capabilities in Singapore and beyond through partnerships addressing health, social needs and innovation.",
+      "themes": [],
+      "regions": [
+        "Asia"
+      ],
+      "focus": [
+        "community wellbeing",
+        "health innovation",
+        "capability building"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "liveability-sustainability-innovations",
+          "name": "Liveability & Sustainability Innovations",
+          "instrument": "grant",
+          "focus": [
+            "community wellbeing",
+            "health innovation",
+            "capability building"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "May originate abroad but must benefit/apply/adapt to Singapore; Singapore-based lead PI preferred, not mandatory.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "innovator organizations",
+              "research teams",
+              "companies"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Later-stage applied/translational R&D or commercialization solving Singapore liveability/sustainability needs.",
+              "Technology preferablyTRL 6+/proof-of-value; no early research.",
+              "Relevant ethics/regulatory approvals and milestone reporting."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": 36,
+            "basis": "not_stated",
+            "note": "Project-specific funding based on work; up to 3 years. No per-award currency or limits stated."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://www.temasekfoundation.org.sg/grant-calls/liveability-sustainability-innovations",
+            "opensOn": null,
+            "closesOn": null,
+            "deadlineInstant": null,
+            "note": "Current page says conducting call and links Intent to Apply; no dated closure displayed."
+          },
+          "costs": {
+            "supported": [
+              "New manpower",
+              "External professional services",
+              "New technical equipment/software",
+              "Approved project costs"
+            ],
+            "excluded": [
+              "Founders’ salaries",
+              "Existing manpower/equipment",
+              "Buildings",
+              "In-kind contributions"
+            ]
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.focus",
+                "programs.0.geography",
+                "programs.0.applicants",
+                "programs.0.award",
+                "programs.0.application",
+                "programs.0.costs"
+              ],
+              "url": "https://www.temasekfoundation.org.sg/grant-calls/liveability-sustainability-innovations",
+              "note": "Reviewed Liveability & Sustainability Innovations: Current page says conducting call and links Intent to Apply; no dated closure displayed. Later-stage applied/translational R&D or commercialization solving Singapore liveability/sustainability needs.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "fields": [
+                "programs.0.geography"
+              ],
+              "url": "https://www.temasekfoundation.org.sg/grant-calls/liveability-sustainability-innovations",
+              "checkedOn": "2026-10-16",
+              "note": "Solutions may originate abroad but must benefit, apply or adapt to Singapore. Applicant location in Singapore is a preference, not a mandatory exclusion."
+            }
+          ],
+          "unknowns": [
+            "Budget amount/currency, sponsor policy and exact closing date not published."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.temasekfoundation.org.sg/",
+          "title": "Temasek Foundation",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.temasekfoundation.org.sg/grant-calls/liveability-sustainability-innovations",
+          "title": "Liveability & Sustainability Innovations — official program guidance",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus"
+          ],
+          "url": "https://www.temasekfoundation.org.sg/",
+          "note": "Pilots community solutions and builds capabilities in Singapore and beyond through partnerships addressing health, social needs and innovation.",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "Programs funded through Temasek endowments differ from open innovation calls, scholarships and directly delivered services. Policy follow-up: Read full liveability application guidelines beyond the general grant-call navigation and compared OSCAR. Added applied-stage/Singapore benefit, cost exclusions and up-to 3 years; OSCAR’s 6 month community rules were not merged into this research stream."
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "liveability-sustainability-innovations",
+    "followUp": {
+      "checkedOn": "2026-10-15",
+      "sourceRecordId": "reclxU78tRp1kn2rw",
+      "previousStatus": "source_reviewed",
+      "outcome": "program_terms_added",
+      "sources": [
+        {
+          "url": "https://www.temasekfoundation.org.sg/grant-calls/liveability-sustainability-innovations",
+          "title": "Liveability & Sustainability Innovations — official program guidance",
+          "outcome": "policy"
+        }
+      ],
+      "notes": "Read full liveability application guidelines beyond the general grant-call navigation and compared OSCAR. Added applied-stage/Singapore benefit, cost exclusions and up-to 3 years; OSCAR’s 6 month community rules were not merged into this research stream.",
+      "remainingGaps": [
+        "eligibility",
+        "award",
+        "deadline"
+      ]
+    }
+  }
+}

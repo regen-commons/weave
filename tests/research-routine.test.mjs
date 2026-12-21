@@ -44,6 +44,52 @@ test('December 16 priority revisions keep superseded terms and retire obsolete c
   assert.equal(act.sources.length,2);
 });
 
+test('December 17 recovery keeps all attempts and the subsequent deadline corrections separate', () => {
+  const log=read('research/maintenance-review-log.json');
+  const run=log.runs.find(r=>r.id==='thursday-freshness-2026-12-17');
+  const followup=log.runs.find(r=>r.id==='deadline-reconciliation-2026-12-20');
+  const entries=log.entries.filter(e=>e.runId===run.id);
+  assert.deepEqual(entries.map(e=>e.recordKey),[...run.plan.orderedRecordKeys,...run.plan.dailyHandoffKeys]);
+  assert.equal(run.plan.orderedRecordKeys.length,133);
+  assert.equal(new Set(entries.map(e=>e.recordKey)).size,143);
+  for(const entry of entries) {
+    assert.equal(entry.verifiedOn,null);
+    assert.equal(entry.fieldVerifiedOn,entry.fields.length ? run.localDate : null);
+    if(entry.result!=='partial') assert.deepEqual(entry.fields,[]);
+  }
+  const journal=new Map(loadRevisions(new URL('../', import.meta.url)).map(r=>[r.id,r]));
+  const changes=run.appliedRevisions.map(id=>journal.get(id));
+  assert.equal(new Set(changes.map(r=>r.programId)).size,22);
+  for(const r of changes) {
+    assert.equal(r.reviewedOn,run.localDate);
+    assert.ok(entries.some(e=>e.fundId===r.fundId && e.programId===r.programId && e.result==='partial'));
+  }
+  const walmart=changes.find(r=>r.fundId==='local-walmart');
+  assert.equal(walmart.beforeProgram.application.closesOn,'2026-12-31');
+  assert.equal(walmart.afterProgram.application.closesOn,'2026-11-30');
+  assert.equal(walmart.afterProgram.application.route,'closed');
+  const corrections=followup.appliedRevisions.map(id=>journal.get(id));
+  assert.equal(corrections.length,6);
+  for(const r of corrections) {
+    assert.equal(r.reviewedOn,followup.localDate);
+    const earlier=changes.find(c=>c.programId===r.programId);
+    if(earlier) assert.deepEqual(r.beforeProgram,earlier.afterProgram);
+    assert.equal(r.afterProgram.application.deadlineInstant,r.beforeProgram.application.deadlineInstant);
+    // ACT closed at 22:59 UTC, before the December 20 evening check in California.
+    if(r.beforeProgram.application.closesOn===followup.localDate) {
+      assert.equal(r.beforeProgram.application.deadlineInstant,'2026-12-20T22:59:00Z');
+    }
+    if(r.beforeProgram.application.closesOn<=followup.localDate) {
+      assert.equal(r.afterProgram.application.route,'closed');
+      assert.notEqual(r.afterProgram.award.basis,'current_offer');
+      assert.deepEqual(r.screening,{conditions:[],rules:[]});
+    } else {
+      assert.equal(r.afterProgram.application.route,'open');
+      assert.equal(r.afterProgram.application.closesOn,'2027-01-08');
+    }
+  }
+});
+
 test('every registry source says what it covers, how to reach it and how far to trust it', () => {
   const themes = new Set(coverage.themes.map(theme => theme.id));
   const ids = new Set();

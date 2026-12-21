@@ -144,16 +144,6 @@
       "kind": "prerequisite"
     },
     {
-      "fundId": "recGtJ8c8bS1jBMEQ",
-      "programId": "core-grantmaking-2027-cycle-closed-2028-exploration",
-      "id": "liberation-core-reparations-work",
-      "category": "mission",
-      "requirement": "Organization advances the reparations movement.",
-      "sourceUrl": "https://www.liberationventures.org/get-involved/",
-      "checkedOn": "2026-10-16",
-      "kind": "prerequisite"
-    },
-    {
       "fundId": "recgDAwfqtJyo2MEx",
       "programId": "rapid-response-organizing-grants",
       "id": "emergent-legal-status",
@@ -464,26 +454,6 @@
       "kind": "prerequisite"
     },
     {
-      "fundId": "local-cfh",
-      "programId": "cfh-project-grants",
-      "id": "cfh-project-grants-requirement-1",
-      "category": "applicant_model",
-      "requirement": "Local capacity and practical outcomes; use stricter one-proposal-per-calendar-year rule pending clarification",
-      "sourceUrl": "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-cfh",
-      "programId": "cfh-project-grants",
-      "id": "cfh-project-grants-requirement-2",
-      "category": "geography",
-      "requirement": "Work in Africa, Asia, Caribbean, Latin America and Middle East; high-income applicants may partner locally.",
-      "sourceUrl": "https://cfhfoundation.grantsmanagement08.com/",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
-    },
-    {
       "fundId": "local-acta",
       "programId": "acta-living-cultures-org",
       "id": "acta-living-cultures-org-requirement-1",
@@ -550,26 +520,6 @@
       "category": "geography",
       "requirement": "Applicant based and project implemented in ODA-eligible countries; country-specific eligibility must be checked.",
       "sourceUrl": "https://iki-small-grants.de/wp-content/uploads/2026/10/Funding-Information-2027-Call-8.pdf",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-mozilla",
-      "programId": "mozilla-independent-fellow-2027",
-      "id": "mozilla-independent-fellow-2027-requirement-1",
-      "category": "applicant_model",
-      "requirement": "Relevant technical or creative practice; US-funding eligibility",
-      "sourceUrl": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-mozilla",
-      "programId": "mozilla-independent-fellow-2027",
-      "id": "mozilla-independent-fellow-2027-requirement-2",
-      "category": "geography",
-      "requirement": "Global applicants subject to Mozilla funding and sanctions conditions.",
-      "sourceUrl": "https://www.mozillafoundation.org/documents/501/Mozilla_Foundation_Grant_Eligibility_Guidelines_tNhKrgM.pdf",
       "checkedOn": "2026-10-29",
       "kind": "prerequisite"
     },
@@ -1134,32 +1084,12 @@
       "checkedOn": "2026-10-29"
     },
     {
-      "id": "prezenti-anchor-2026-requirement-1",
-      "fundId": "local-prezenti",
-      "programId": "prezenti-anchor-2026",
-      "category": "manual",
-      "kind": "prerequisite",
-      "requirement": "Demonstrate real usage and a path to Celo transaction or protocol revenue growth",
-      "sourceUrl": "https://www.prezenti.xyz/",
-      "checkedOn": "2026-10-29"
-    },
-    {
       "id": "prezenti-boost-requirement-1",
       "fundId": "local-prezenti",
       "programId": "prezenti-boost",
       "category": "manual",
       "kind": "prerequisite",
       "requirement": "Invitation; demonstrated traction in another ecosystem",
-      "sourceUrl": "https://www.prezenti.xyz/",
-      "checkedOn": "2026-10-29"
-    },
-    {
-      "id": "prezenti-frontier-2026-requirement-1",
-      "fundId": "local-prezenti",
-      "programId": "prezenti-frontier-2026",
-      "category": "manual",
-      "kind": "prerequisite",
-      "requirement": "Celo mainnet deployment used by builders or agents; ERC-8004 and Self Protocol Agent ID compliance",
       "sourceUrl": "https://www.prezenti.xyz/",
       "checkedOn": "2026-10-29"
     },
@@ -1794,36 +1724,6 @@
       "checkedOn": "2026-10-29"
     },
     {
-      "id": "walmart-spark-good-cycle3-2026-requirement-1",
-      "fundId": "local-walmart",
-      "programId": "walmart-spark-good-cycle3-2026",
-      "category": "manual",
-      "kind": "prerequisite",
-      "requirement": "Eligible nonprofit, school, public or faith-based entity serving the same area as the facility",
-      "sourceUrl": "https://www.walmart.org/sg/Join-Spark-Good/program/local-grants",
-      "checkedOn": "2026-10-29"
-    },
-    {
-      "id": "walmart-spark-good-cycle3-2026-requirement-2",
-      "fundId": "local-walmart",
-      "programId": "walmart-spark-good-cycle3-2026",
-      "category": "manual",
-      "kind": "prerequisite",
-      "requirement": "Spark Good account and Deed verification; maximum 25 pending/approved applications",
-      "sourceUrl": "https://www.walmart.org/sg/Join-Spark-Good/program/local-grants",
-      "checkedOn": "2026-10-29"
-    },
-    {
-      "id": "walmart-spark-good-cycle3-2026-requirement-3",
-      "fundId": "local-walmart",
-      "programId": "walmart-spark-good-cycle3-2026",
-      "category": "manual",
-      "kind": "prerequisite",
-      "requirement": "No repeat award from the same facility in one fiscal year",
-      "sourceUrl": "https://www.walmart.org/sg/Join-Spark-Good/program/local-grants",
-      "checkedOn": "2026-10-29"
-    },
-    {
       "id": "la-neighborhood-purposes-requirement-1",
       "fundId": "local-la-neighborhood-councils",
       "programId": "la-neighborhood-purposes",
@@ -1931,36 +1831,6 @@
       "kind": "prerequisite",
       "requirement": "1:1 cash/in-kind match; generally one application per year",
       "sourceUrl": "https://www.arts.gov/grants/grants-for-arts-projects",
-      "checkedOn": "2026-10-29"
-    },
-    {
-      "id": "neh-public-humanities-dec2026-requirement-1",
-      "fundId": "local-neh",
-      "programId": "neh-public-humanities-dec2026",
-      "category": "manual",
-      "kind": "prerequisite",
-      "requirement": "Eligible US nonprofit, accredited public/nonprofit higher education institution, state/local agency or federally recognized tribe",
-      "sourceUrl": "https://www.neh.gov/grants/public/public-humanities-projects",
-      "checkedOn": "2026-10-29"
-    },
-    {
-      "id": "neh-public-humanities-dec2026-requirement-2",
-      "fundId": "local-neh",
-      "programId": "neh-public-humanities-dec2026",
-      "category": "manual",
-      "kind": "prerequisite",
-      "requirement": "Current SAM.gov and Grants.gov registrations",
-      "sourceUrl": "https://www.neh.gov/grants/public/public-humanities-projects",
-      "checkedOn": "2026-10-29"
-    },
-    {
-      "id": "neh-public-humanities-dec2026-requirement-3",
-      "fundId": "local-neh",
-      "programId": "neh-public-humanities-dec2026",
-      "category": "manual",
-      "kind": "prerequisite",
-      "requirement": "Named humanities scholars with commitment letters; lecture/forum proposals must address NOFO interest areas",
-      "sourceUrl": "https://www.neh.gov/grants/public/public-humanities-projects",
       "checkedOn": "2026-10-29"
     },
     {
@@ -2294,26 +2164,6 @@
       "kind": "prerequisite"
     },
     {
-      "fundId": "recHkD4BDnZUV7FSg",
-      "programId": "act-foundation-2027-scale-up-grants",
-      "id": "act-foundation-2027-scale-up-grants-eligibility-2",
-      "category": "applicant_model",
-      "requirement": "Applicant is legally registered in Africa and will directly implement the intervention in Africa.",
-      "sourceUrl": "https://www.actrustfoundation.org/grant_application",
-      "checkedOn": "2026-12-03",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "recHkD4BDnZUV7FSg",
-      "programId": "act-foundation-2027-scale-up-grants",
-      "id": "act-foundation-2027-scale-up-grants-eligibility-3",
-      "category": "applicant_model",
-      "requirement": "At least 24 months of registration and operation, a functioning board or trustees, and at least three paid staff.",
-      "sourceUrl": "https://www.actrustfoundation.org/grant_application",
-      "checkedOn": "2026-12-03",
-      "kind": "prerequisite"
-    },
-    {
       "fundId": "local-rele-arts-foundation",
       "programId": "rele-r2-space-residency",
       "id": "rele-r2-space-residency-eligibility-4",
@@ -2321,56 +2171,6 @@
       "requirement": "Applicants are professional arts practitioners from Africa or its diaspora and need a working knowledge of English for the Lagos residency.",
       "sourceUrl": "https://www.releartsfoundation.org/r2-residency-program",
       "checkedOn": "2026-12-03",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-california-state-water-board",
-      "programId": "california-nps-2027",
-      "id": "california-nps-2027-requirement-1",
-      "category": "other",
-      "requirement": "Consult the Regional Water Board grant coordinator on the proposal, scope and budget before applying.",
-      "sourceUrl": "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf",
-      "checkedOn": "2026-12-07",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-california-state-water-board",
-      "programId": "california-nps-2027",
-      "id": "california-nps-2027-requirement-2",
-      "category": "other",
-      "requirement": "Address a program preference and the applicable watershed-plan requirements. Implementation normally follows a nine-element watershed plan; permitted alternatives require approval.",
-      "sourceUrl": "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf",
-      "checkedOn": "2026-12-07",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-california-state-water-board",
-      "programId": "california-nps-2027",
-      "id": "california-nps-2027-requirement-3",
-      "category": "other",
-      "requirement": "Generally secure a 25% match of total project cost by agreement execution. Eligible septic work requires 75%; post-fire proposals and approved disadvantaged-community waivers have exceptions.",
-      "sourceUrl": "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf",
-      "checkedOn": "2026-12-07",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-california-state-water-board",
-      "programId": "california-nps-2027",
-      "id": "california-nps-2027-requirement-4",
-      "category": "other",
-      "requirement": "Tribes must provide a limited sovereign-immunity waiver. Projects must meet the applicable environmental, site-access and grant-agreement requirements.",
-      "sourceUrl": "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf",
-      "checkedOn": "2026-12-07",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-california-state-water-board",
-      "programId": "california-nps-2027",
-      "id": "california-nps-2027-requirement-5",
-      "category": "other",
-      "requirement": "Start between March and June 2028. Complete planning by February 2030 or implementation by August 2031.",
-      "sourceUrl": "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf",
-      "checkedOn": "2026-12-07",
       "kind": "prerequisite"
     },
     {
@@ -2421,6 +2221,86 @@
       "requirement": "Apply through the entity or its authorized legal representative. Winning this TCC excludes receiving the municipality’s separate Edital 005 prize.",
       "sourceUrl": "https://nyc3.digitaloceanspaces.com/apporte2-prod/editals/3266aece-d1f2-4dd9-a870-7cf1af951341/pdf/edital-006-tcc-90b500c8-1795550521825.pdf",
       "checkedOn": "2026-12-07",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "impaqto-capital-revenue-based-investment-dec17-1",
+      "fundId": "recdhJcjEZKkLavhw",
+      "programId": "impaqto-capital-revenue-based-investment",
+      "category": "geography",
+      "requirement": "The company is based in or has significant operations in Ecuador, Peru, Bolivia or Colombia.",
+      "sourceUrl": "https://www.impaqtocapital.com/investment",
+      "checkedOn": "2026-12-17",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "impaqto-capital-revenue-based-investment-dec17-2",
+      "fundId": "recdhJcjEZKkLavhw",
+      "programId": "impaqto-capital-revenue-based-investment",
+      "category": "manual",
+      "requirement": "The business earned at least USD 500,000 in the most recently completed fiscal year.",
+      "sourceUrl": "https://www.impaqtocapital.com/investment",
+      "checkedOn": "2026-12-17",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "impaqto-capital-revenue-based-investment-dec17-3",
+      "fundId": "recdhJcjEZKkLavhw",
+      "programId": "impaqto-capital-revenue-based-investment",
+      "category": "manual",
+      "requirement": "The business itself has measurable social or environmental impact, a scalable regional model and an inclusive team.",
+      "sourceUrl": "https://www.impaqtocapital.com/investment",
+      "checkedOn": "2026-12-17",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "idea-portal-funding-dec17-1",
+      "fundId": "recFVyoKyWdGPK8LG",
+      "programId": "idea-portal-funding",
+      "category": "geography",
+      "requirement": "Most project delivery and spending must take place in Council of Europe member states or Kosovo.",
+      "sourceUrl": "https://allianzfoundation.org/idea-portal/",
+      "checkedOn": "2026-12-17",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "cfh-project-grants-dec17-1",
+      "fundId": "local-cfh",
+      "programId": "cfh-project-grants",
+      "category": "applicant_model",
+      "requirement": "If using a fiscal sponsor, the sponsor should lead. Check the FAQ’s 12-month wait between concepts before reapplying.",
+      "sourceUrl": "https://cfhfoundation.grantsmanagement08.com/?page_id=7",
+      "checkedOn": "2026-12-17",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "cfh-project-grants-dec17-2",
+      "fundId": "local-cfh",
+      "programId": "cfh-project-grants",
+      "category": "geography",
+      "requirement": "Work in an eligible country in Africa, Asia, the Caribbean, Latin America, Oceania or the Middle East. Check regional exclusions and local partnerships.",
+      "sourceUrl": "https://cfhfoundation.grantsmanagement08.com/",
+      "checkedOn": "2026-12-17",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "prezenti-anchor-2026-dec17-1",
+      "fundId": "local-prezenti",
+      "programId": "prezenti-anchor-2026",
+      "category": "manual",
+      "requirement": "Provide evidence of daily transactions over two weeks. The form asks for at least 5,000 per day. Confirm the exact boundary and award tier.",
+      "sourceUrl": "https://anchor.prezenti.xyz/",
+      "checkedOn": "2026-12-17",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "prezenti-frontier-2026-dec17-1",
+      "fundId": "local-prezenti",
+      "programId": "prezenti-frontier-2026",
+      "category": "manual",
+      "requirement": "Verify a working deployment and real transactions on Celo mainnet. Check Self Agent ID separately. ERC-8004 registration applies to agent projects and exempts AI infrastructure.",
+      "sourceUrl": "https://frontier.prezenti.xyz/",
+      "checkedOn": "2026-12-17",
       "kind": "prerequisite"
     }
   ]

@@ -1,0 +1,320 @@
+{
+  "version": 2,
+  "id": "2026-12-17-freshness-029",
+  "fundId": "recslK6agNM5nqNt8",
+  "programId": "dff-litigation-track",
+  "reviewedOn": "2026-12-17",
+  "reason": "The fund now expects its next call in February 2027.",
+  "changedFields": [
+    "application",
+    "evidence"
+  ],
+  "changedPaths": [
+    "application.note"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 0,
+      "removed": [],
+      "added": [
+        "https://digitalfreedomfund.org/grants/"
+      ]
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Last call closed in February 2026. Funder expects late 2026 or early 2027, but no opening date is confirmed.",
+      "after": "The previous call closed in February 2026. The next call is expected in February 2027. No exact opening or closing date is confirmed."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Last call closed in February 2026. Funder expects late 2026 or early 2027, but no opening date is confirmed.",
+      "after": "The previous call closed in February 2026. The next call is expected in February 2027. No exact opening or closing date is confirmed."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Last call closed in February 2026. Funder expects late 2026 or early 2027, but no opening date is confirmed.",
+      "after": "The previous call closed in February 2026. The next call is expected in February 2027. No exact opening or closing date is confirmed."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://digitalfreedomfund.org/grants/",
+          "fields": [
+            "application.note"
+          ],
+          "checkedOn": "2026-12-17",
+          "note": "The fund now expects its next call in February 2027."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://digitalfreedomfund.org/grants/",
+          "title": "Digital Freedom Fund grant applications",
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "66741c2096334f710f2d66cd5dba6a9cf3b4713ec0d27d8bbb9741a337aaf84c",
+  "sources": [
+    {
+      "url": "https://digitalfreedomfund.org/grants/",
+      "title": "Digital Freedom Fund grant applications",
+      "checkedOn": "2026-12-17"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/pilot-americas-europe.json",
+      "keys": [
+        7,
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Last call closed in February 2026. Funder expects late 2026 or early 2027, but no opening date is confirmed.",
+          "after": "The previous call closed in February 2026. The next call is expected in February 2027. No exact opening or closing date is confirmed."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 1,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://digitalfreedomfund.org/grants/",
+              "fields": [
+                "application.note"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "The fund now expects its next call in February 2027."
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "b111cd1d6cf0e1f81e3503ea46439456ea14e962ee5cef75c9a4e2074cbcf3d1",
+      "afterSha256": "fac812e2251fde85be55d49ad849622659491224e0e96a21c916867672cbeccc"
+    },
+    {
+      "path": "research/pilot-americas-europe.json",
+      "keys": [
+        7,
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 1,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://digitalfreedomfund.org/grants/",
+              "title": "Digital Freedom Fund grant applications",
+              "checkedOn": "2026-12-17"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "40a69c36e068d01e8c4d4b579649f05c859aeb76e34e46ba334483ccd3c6481c",
+      "afterSha256": "0e53d703183b4300cde0846bef8c7d55014f0c32cd9fc9a400c9c00a2d23df74"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/pilot-americas-europe.json": "2ad67c7208ecb79bbc2f319eec7ad171dd46ac8d0630bce96c02dcc78ef02f8b"
+  },
+  "expectedFundSha256": "ab1cdcb4fcb7c3b297adea0e38f9efd0dd57b2164fa5b76a01db02248303bc33",
+  "priorFundRecord": {
+    "id": "recslK6agNM5nqNt8",
+    "name": "Digital Freedom Fund (DFF)",
+    "displayName": "Digital Freedom Fund (DFF)",
+    "program": "Litigation Track Support",
+    "description": "Supports strategic legal action advancing digital rights in Council of Europe jurisdictions. Applicants may be based elsewhere. The last call is closed, and reported historical grant averages are not fixed award limits.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Science & technology",
+      "Governance & civic engagement",
+      "Gender & racial equity",
+      "Human rights"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "approaches": [
+      "Justice",
+      "Rights",
+      "Collaboration",
+      "Movements",
+      "Decolonization",
+      "Intersectionality",
+      "Weaving",
+      "Participatory",
+      "Communities of practice",
+      "Networks-of-networks"
+    ],
+    "grantBands": [
+      "Micro",
+      "Small",
+      "Medium",
+      "Large"
+    ],
+    "website": "https://digitalfreedomfund.org",
+    "evidenceUrl": "https://digitalfreedomfund.org/grants/",
+    "additionalSources": [],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "closed",
+    "accessDetail": "Last call closed in February 2026. Funder expects late 2026 or early 2027, but no opening date is confirmed.",
+    "amount": "Reported average litigation grant about EUR45,000; some exceed EUR100,000. These are past examples, not an offered range or ceiling.",
+    "timing": "Last call closed in February 2026. Funder expects late 2026 or early 2027, but no opening date is confirmed.",
+    "deadlineDate": null,
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-14",
+    "qualityFlags": [],
+    "fieldsFilled": 10,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "recslK6agNM5nqNt8",
+      "researchedOn": "2026-10-14",
+      "name": "Digital Freedom Fund (DFF)",
+      "summary": "Supports strategic legal action advancing digital rights in Council of Europe jurisdictions. Applicants may be based elsewhere. The last call is closed, and reported historical grant averages are not fixed award limits.",
+      "themes": [
+        "Science & technology",
+        "Human rights",
+        "Governance & civic engagement"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "programs": [
+        {
+          "id": "dff-litigation-track",
+          "name": "Litigation Track Support",
+          "instrument": "grant",
+          "focus": [
+            "digital rights",
+            "strategic litigation",
+            "human rights",
+            "technology accountability"
+          ],
+          "beneficiaries": [
+            "communities affected by digital rights violations"
+          ],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Litigation must occur in a Council of Europe member state; applicants outside that area may be considered. Planned geographic expansion is not current eligibility.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "public-interest organizations",
+              "digital rights advocates",
+              "pro bono lawyers",
+              "litigators",
+              "individuals"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Litigation must seek broader legislative, policy or social change",
+              "Accept DFF Code of Conduct"
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "EUR",
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "historical",
+            "note": "Reported average litigation grant about EUR45,000; some exceed EUR100,000. These are past examples, not an offered range or ceiling."
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://digitalfreedomfund.org/grants/",
+            "opensOn": null,
+            "closesOn": null,
+            "deadlineInstant": null,
+            "note": "Last call closed in February 2026. Funder expects late 2026 or early 2027, but no opening date is confirmed."
+          },
+          "costs": {
+            "supported": [
+              "strategic case litigation",
+              "post-litigation advocacy or enforcement"
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "focus",
+                "beneficiaries",
+                "geography",
+                "applicants",
+                "award",
+                "application",
+                "costs.supported"
+              ],
+              "url": "https://digitalfreedomfund.org/grants/",
+              "note": "Grant page specifies Council of Europe litigation, broad applicant forms, strategic impact, past award averages and the closed February call.",
+              "checkedOn": "2026-10-14"
+            }
+          ],
+          "unknowns": [
+            "Next confirmed call dates",
+            "Case-specific budget and duration",
+            "Fiscal sponsorship terms",
+            "Detailed budget exclusions; linked budget PDF returned 404"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://digitalfreedomfund.org/grants/",
+          "title": "DFF grant program and criteria",
+          "checkedOn": "2026-10-14"
+        }
+      ],
+      "researchNotes": "Pilot covers this program only; other funder programs may differ.",
+      "reviewStatus": "program_reviewed",
+      "focus": [],
+      "evidence": []
+    },
+    "sourceWarnings": [],
+    "isPilot": true,
+    "displayProgramId": "dff-litigation-track"
+  }
+}

@@ -1,0 +1,359 @@
+{
+  "version": 2,
+  "id": "2026-12-17-freshness-078",
+  "fundId": "recD5mfbCpYYLj6Cb",
+  "programId": "endowments-loi-grant-process",
+  "reviewedOn": "2026-12-17",
+  "reason": "The Endowments explain how applicants without a staff contact can start.",
+  "changedFields": [
+    "application",
+    "evidence"
+  ],
+  "changedPaths": [
+    "application.note"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        "https://www.heinz.org/grants/"
+      ]
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Current application access and dates require confirmation.",
+      "after": "If you have not spoken with staff, submit a letter of inquiry. The Endowments aim to reply within 45 days and invite approved applicants to complete a full application. No cutoff was verified."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Current application access and dates require confirmation.",
+      "after": "If you have not spoken with staff, submit a letter of inquiry. The Endowments aim to reply within 45 days and invite approved applicants to complete a full application. No cutoff was verified."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Current application access and dates require confirmation.",
+      "after": "If you have not spoken with staff, submit a letter of inquiry. The Endowments aim to reply within 45 days and invite approved applicants to complete a full application. No cutoff was verified."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.heinz.org/grants/",
+          "fields": [
+            "application.note"
+          ],
+          "checkedOn": "2026-12-17",
+          "note": "The Endowments explain how applicants without a staff contact can start."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 3,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.heinz.org/grants/",
+          "title": "The Heinz Endowments, How to Apply for a Grant",
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "492b5a23bcab5222f6202c02e57df4aa935e384ed135775d7706c21701886cb6",
+  "sources": [
+    {
+      "url": "https://www.heinz.org/grants/",
+      "title": "The Heinz Endowments, How to Apply for a Grant",
+      "checkedOn": "2026-12-17"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/expanded-1.json",
+      "keys": [
+        82,
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Current application access and dates require confirmation.",
+          "after": "If you have not spoken with staff, submit a letter of inquiry. The Endowments aim to reply within 45 days and invite approved applicants to complete a full application. No cutoff was verified."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 1,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.heinz.org/grants/",
+              "fields": [
+                "application.note"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "The Endowments explain how applicants without a staff contact can start."
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "60d0002daeca7cfec9664794c8872be1127ec74ba0e080ff3afa6f6ca5149471",
+      "afterSha256": "dc9ae0421a782f426d2558d10a0a0169dbf98e9f0acf316cb855b9590b83e44b"
+    },
+    {
+      "path": "research/expanded-1.json",
+      "keys": [
+        82,
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 3,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.heinz.org/grants/",
+              "title": "The Heinz Endowments, How to Apply for a Grant",
+              "checkedOn": "2026-12-17"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "e259adb79f9b1424017a26a7f25e7f1f6a2b191959980d5887aeca1b69fe0f57",
+      "afterSha256": "d6d27552eb08cefcfff166aaebd8b996bdccefe0f8f92624b63d3934f768c6b3"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/expanded-1.json": "e1b1a8ba9b67d9a6987d12d3ab64ebb4572b44fdcc45be95a6fe672bb587bc5f"
+  },
+  "expectedFundSha256": "f8c99dce3d1fd58879a12253972306fdd5255100beef72a4e08008e0029189c4",
+  "priorFundRecord": {
+    "id": "recD5mfbCpYYLj6Cb",
+    "name": "Heinz Endowments",
+    "displayName": "Heinz Endowments",
+    "program": "Endowments LOI grant process",
+    "description": "Funds nonprofit leaders building a thriving southwestern Pennsylvania through environment, youth opportunity, arts and democratic participation.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Arts & culture",
+      "Education & childhood development",
+      "Climate & environment",
+      "Gender & racial equity",
+      "Economics & finance"
+    ],
+    "regions": [
+      "North America"
+    ],
+    "approaches": [
+      "Place-based",
+      "Collaboratives",
+      "Coalitions",
+      "Equity",
+      "Justice",
+      "Systems change",
+      "Inclusion",
+      "Relationships",
+      "Trust"
+    ],
+    "grantBands": [
+      "Large"
+    ],
+    "website": "https://www.heinz.org",
+    "evidenceUrl": "https://www.heinz.org/",
+    "additionalSources": [
+      "https://www.heinz.org/grants/",
+      "https://www.heinz.org/grants/community-partners-fund"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "inquiry",
+    "accessDetail": "Current application access and dates require confirmation.",
+    "amount": "2025 US$95 million total and Community Partners portfolio totals are not award bounds.",
+    "timing": "Current application access and dates require confirmation.",
+    "deadlineDate": null,
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [],
+    "fieldsFilled": 10,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "recD5mfbCpYYLj6Cb",
+      "researchedOn": "2026-10-15",
+      "name": "Heinz Endowments",
+      "summary": "Funds nonprofit leaders building a thriving southwestern Pennsylvania through environment, youth opportunity, arts and democratic participation.",
+      "themes": [],
+      "regions": [
+        "North America"
+      ],
+      "focus": [
+        "environment",
+        "youth opportunity",
+        "arts",
+        "democracy"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "endowments-loi-grant-process",
+          "name": "Endowments LOI grant process",
+          "instrument": "grant",
+          "focus": [
+            "environment",
+            "youth opportunity",
+            "arts",
+            "democracy"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Focus on southwestern Pennsylvania; confirm strategy-specific geography.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "501(c)(3)/509(a) public charities",
+              "federally tax-exempt organizations",
+              "government entities"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Align with an Endowments strategy.",
+              "New contacts submit an LOI; full proposal only after invitation."
+            ],
+            "exclusions": [
+              "Individuals",
+              "For-profit organizations"
+            ]
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "not_stated",
+            "note": "2025 US$95 million total and Community Partners portfolio totals are not award bounds."
+          },
+          "application": {
+            "route": "inquiry",
+            "url": "https://www.heinz.org/grants/",
+            "opensOn": null,
+            "closesOn": null,
+            "deadlineInstant": null,
+            "note": "Current application access and dates require confirmation."
+          },
+          "costs": {
+            "supported": [
+              "Strategy-aligned organizational and project support"
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.focus",
+                "programs.0.geography",
+                "programs.0.applicants",
+                "programs.0.award",
+                "programs.0.application",
+                "programs.0.costs"
+              ],
+              "url": "https://www.heinz.org/grants/",
+              "note": "Reviewed Endowments LOI grant process: Current application access and dates require confirmation. Align with an Endowments strategy.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "Per-award range, duration and fiscal sponsor policy unknown."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.heinz.org/",
+          "title": "Heinz Endowments - Home",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.heinz.org/grants/",
+          "title": "Endowments LOI grant process — official program guidance",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.heinz.org/grants/community-partners-fund",
+          "title": "Community Partners Fund closure",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus"
+          ],
+          "url": "https://www.heinz.org/",
+          "note": "Funds nonprofit leaders building a thriving southwestern Pennsylvania through environment, youth opportunity, arts and democratic participation.",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "A portal transition notice lists an accessibility freeze September 15–October 15 without sufficient context here to assume restored service. Current application process requires confirmation. Policy follow-up: Read the actual four-step eligibility/LOI process and dedicated Community Partners Fund update. Added legal exclusions and inquiry access; the latter fund is no longer accepting applications despite its earlier rapid-response launch."
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "endowments-loi-grant-process",
+    "followUp": {
+      "checkedOn": "2026-10-15",
+      "sourceRecordId": "recD5mfbCpYYLj6Cb",
+      "previousStatus": "source_reviewed",
+      "outcome": "program_terms_added",
+      "sources": [
+        {
+          "url": "https://www.heinz.org/grants/",
+          "title": "Endowments LOI grant process — official program guidance",
+          "outcome": "policy"
+        },
+        {
+          "url": "https://www.heinz.org/grants/community-partners-fund",
+          "title": "Community Partners Fund closure",
+          "outcome": "policy"
+        }
+      ],
+      "notes": "Read the actual four-step eligibility/LOI process and dedicated Community Partners Fund update. Added legal exclusions and inquiry access; the latter fund is no longer accepting applications despite its earlier rapid-response launch.",
+      "remainingGaps": [
+        "eligibility",
+        "award",
+        "deadline"
+      ]
+    }
+  }
+}

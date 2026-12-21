@@ -1,0 +1,516 @@
+{
+  "version": 2,
+  "id": "2026-12-17-freshness-096",
+  "fundId": "recGtJ8c8bS1jBMEQ",
+  "programId": "core-grantmaking-2027-cycle-closed-2028-exploration",
+  "reviewedOn": "2026-12-17",
+  "reason": "The exploration form explicitly closes the 2027 Core cycle on July 10, 2026. Later expressions of interest concern 2028.",
+  "changedFields": [
+    "application",
+    "evidence"
+  ],
+  "changedPaths": [
+    "application.closesOn",
+    "application.note",
+    "application.route"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 3,
+      "removed": [],
+      "added": [
+        "https://liberationventures.tfaforms.net/3"
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "route"
+      ],
+      "before": "inquiry",
+      "after": "closed"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "closesOn"
+      ],
+      "before": null,
+      "after": "2026-07-10"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "The current exploration form says 2027 submissions closed on 10 July 2026. New submissions are considered for 2028; this enquiry is not a full grant application.",
+      "after": "The 2027 Core cycle closed July 10, 2026. The form considers later submissions for 2028. No cutoff hour or time zone was verified."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 3,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://liberationventures.tfaforms.net/3",
+          "fields": [
+            "application.route",
+            "application.closesOn",
+            "application.note"
+          ],
+          "checkedOn": "2026-12-17",
+          "note": "The form distinguishes the closed 2027 Core cycle from 2028 exploration and the separate Rapid Response route."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 4,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://liberationventures.tfaforms.net/3",
+          "title": "Liberation Ventures, Grantmaking Exploration Form",
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "613e9067b2f4c8ec381a9ac578d728fb2b8ee4d8d81dd84217ef87f7c21c77de",
+  "sources": [
+    {
+      "url": "https://liberationventures.tfaforms.net/3",
+      "title": "Liberation Ventures, Grantmaking Exploration Form",
+      "checkedOn": "2026-12-17"
+    }
+  ],
+  "screening": {
+    "conditions": [],
+    "rules": []
+  },
+  "edits": [
+    {
+      "path": "research/expanded-2.json",
+      "keys": [
+        105,
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "route"
+          ],
+          "before": "inquiry",
+          "after": "closed"
+        },
+        {
+          "keys": [
+            "application",
+            "closesOn"
+          ],
+          "before": null,
+          "after": "2026-07-10"
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "The current exploration form says 2027 submissions closed on 10 July 2026. New submissions are considered for 2028; this enquiry is not a full grant application.",
+          "after": "The 2027 Core cycle closed July 10, 2026. The form considers later submissions for 2028. No cutoff hour or time zone was verified."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 3,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://liberationventures.tfaforms.net/3",
+              "fields": [
+                "application.route",
+                "application.closesOn",
+                "application.note"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "The form distinguishes the closed 2027 Core cycle from 2028 exploration and the separate Rapid Response route."
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "1ec328996608ab13575ea7e5162889bf2a7aca208f424201dca1f2a1b9a248d5",
+      "afterSha256": "19fa66f3cd01c25fadc8398907d050f0debbef7a3fd2e1be64f6f8e6893885a0"
+    },
+    {
+      "path": "research/expanded-2.json",
+      "keys": [
+        105,
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 4,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://liberationventures.tfaforms.net/3",
+              "title": "Liberation Ventures, Grantmaking Exploration Form",
+              "checkedOn": "2026-12-17"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "09aa53120a359329986da1dfe7dab8ac0dacd18996ce9dbb4362847de1cc6c87",
+      "afterSha256": "96c0e062887db03c889de4d18a06e87f201c0643ae63010a3642ae430283b749"
+    },
+    {
+      "path": "research/program-conditions.json",
+      "keys": [
+        "conditions"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 14,
+          "removed": [
+            {
+              "fundId": "recGtJ8c8bS1jBMEQ",
+              "programId": "core-grantmaking-2027-cycle-closed-2028-exploration",
+              "id": "liberation-core-reparations-work",
+              "category": "mission",
+              "requirement": "Organization advances the reparations movement.",
+              "sourceUrl": "https://www.liberationventures.org/get-involved/",
+              "checkedOn": "2026-10-16",
+              "kind": "prerequisite"
+            }
+          ],
+          "added": []
+        }
+      ],
+      "beforeSha256": "46568efd10b1d9e8626badbe146403082d0836186ef07b3a4b06be1da2d32f46",
+      "afterSha256": "2d5a31028c31089f6a337a4ee271ae5cbe6d3d4f01aa2756c0776d6dd1db0bf2"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/expanded-2.json": "87ce892e598e2443c37df90862b82be488ccda6ee55a50ac4772d3a62a628fa5",
+    "research/program-conditions.json": "e68c3e714bff8cd075ade55ffceba68ece3ef68f8a8119a867abdcd4d57cd8f1"
+  },
+  "expectedFundSha256": "f60adcd0542462e4fd1398ed94344c33a71cb00b1605ddc14486ca5afa4bc880",
+  "priorFundRecord": {
+    "id": "recGtJ8c8bS1jBMEQ",
+    "name": "Liberation Ventures",
+    "displayName": "Liberation Ventures",
+    "program": "Rapid Response Grantmaking: ongoing exploration",
+    "description": "Liberation Ventures supports organizations accelerating a reparations movement accountable to Black communities, including nonfinancial capacity support.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Gender & racial equity",
+      "Governance & civic engagement",
+      "Economics & finance"
+    ],
+    "regions": [
+      "North America"
+    ],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://www.liberationventures.org/",
+    "evidenceUrl": "https://www.liberationventures.org/",
+    "additionalSources": [
+      "https://docs.google.com/document/d/1TjxFSwUS5HWDxrlhInQ8_faRV1EfE6Qes98yWNXnKpM/edit?tab=t.0",
+      "https://liberationventures.tfaforms.net/3",
+      "https://www.liberationventures.org/get-involved/"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "rolling",
+    "accessDetail": "The current form accepts rapid-response exploration year-round and estimates four to six weeks from submission to disbursement; a further proposal/call may be requested.",
+    "amount": "The January 2025 guide describes project-specific rapid grants typically below USD 25,000; this is not a guaranteed current ceiling.",
+    "timing": "The current form accepts rapid-response exploration year-round and estimates four to six weeks from submission to disbursement; a further proposal/call may be requested.",
+    "deadlineDate": null,
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-16",
+    "qualityFlags": [
+      "Application information blank",
+      "Geographic detail field contains reach/membership notes"
+    ],
+    "fieldsFilled": 6,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "recGtJ8c8bS1jBMEQ",
+      "researchedOn": "2026-10-16",
+      "name": "Liberation Ventures",
+      "summary": "Liberation Ventures supports organizations accelerating a reparations movement accountable to Black communities, including nonfinancial capacity support.",
+      "themes": [],
+      "regions": [],
+      "focus": [
+        "Reparations",
+        "Racial repair",
+        "Black communities",
+        "Movement building"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "core-grantmaking-2027-cycle-closed-2028-exploration",
+          "name": "Core Grantmaking: 2027 cycle",
+          "instrument": "grant",
+          "focus": [
+            "US reparations movement",
+            "racial repair",
+            "systems and cultural change"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Reparations movement work in the United States.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "nonprofit"
+            ],
+            "fiscalSponsorship": "accepted",
+            "requirements": [
+              "The currently linked January 2025 process guide supports 501(c)(3) organizations and fiscally sponsored projects advancing US reparations."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "USD",
+            "min": 25000,
+            "max": 200000,
+            "durationMonths": null,
+            "basis": "historical",
+            "note": "The January 2025 process guide gives a typical core range of USD 25,000–200,000. These guide-era amounts are not confirmed 2028 award limits."
+          },
+          "application": {
+            "route": "inquiry",
+            "url": "https://liberationventures.tfaforms.net/3",
+            "opensOn": null,
+            "closesOn": null,
+            "deadlineInstant": null,
+            "note": "The current exploration form says 2027 submissions closed on 10 July 2026. New submissions are considered for 2028; this enquiry is not a full grant application."
+          },
+          "costs": {
+            "supported": [
+              "general operating support",
+              "capacity building"
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.focus",
+                "programs.0.beneficiaries",
+                "programs.0.geography",
+                "programs.0.applicants",
+                "programs.0.award",
+                "programs.0.application",
+                "programs.0.costs"
+              ],
+              "url": "https://docs.google.com/document/d/1TjxFSwUS5HWDxrlhInQ8_faRV1EfE6Qes98yWNXnKpM/edit?tab=t.0",
+              "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "fields": [
+                "programs.0.application"
+              ],
+              "url": "https://liberationventures.tfaforms.net/3",
+              "note": "Current form supplies updated 2027/2028 intake timing.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "fields": [
+                "programs.0.applicants"
+              ],
+              "url": "https://www.liberationventures.org/get-involved/",
+              "note": "Organization advances the reparations movement.",
+              "checkedOn": "2026-10-16"
+            }
+          ],
+          "unknowns": [
+            "Confirm current 2028 budget, award terms and proposal invitation timing.",
+            "The older guide’s 2026-cycle dates are superseded by the current exploration form."
+          ]
+        },
+        {
+          "id": "rapid-response-grantmaking-ongoing-exploration",
+          "name": "Rapid Response Grantmaking: ongoing exploration",
+          "instrument": "grant",
+          "focus": [
+            "US reparations movement",
+            "urgent movement needs"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "US reparations movement organizations.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "nonprofit"
+            ],
+            "fiscalSponsorship": "accepted",
+            "requirements": [
+              "501(c)(3) or fiscally sponsored reparations work, with an acute need arising from recent significant change."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "not_stated",
+            "note": "The January 2025 guide describes project-specific rapid grants typically below USD 25,000; this is not a guaranteed current ceiling."
+          },
+          "application": {
+            "route": "rolling",
+            "url": "https://liberationventures.tfaforms.net/3",
+            "opensOn": null,
+            "closesOn": null,
+            "deadlineInstant": null,
+            "note": "The current form accepts rapid-response exploration year-round and estimates four to six weeks from submission to disbursement; a further proposal/call may be requested."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.1.focus",
+                "programs.1.beneficiaries",
+                "programs.1.geography",
+                "programs.1.applicants",
+                "programs.1.award",
+                "programs.1.application",
+                "programs.1.costs"
+              ],
+              "url": "https://docs.google.com/document/d/1TjxFSwUS5HWDxrlhInQ8_faRV1EfE6Qes98yWNXnKpM/edit?tab=t.0",
+              "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "fields": [
+                "programs.1.application"
+              ],
+              "url": "https://liberationventures.tfaforms.net/3",
+              "note": "Current exploration form establishes year-round rapid-response access and updated expected timeline.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "fields": [
+                "programs.1.applicants"
+              ],
+              "url": "https://www.liberationventures.org/get-involved/",
+              "note": "Organization advances the reparations movement.",
+              "checkedOn": "2026-10-16"
+            }
+          ],
+          "unknowns": [
+            "Current award size and case-specific turnaround require confirmation."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.liberationventures.org/",
+          "title": "Liberation Ventures — official source",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://docs.google.com/document/d/1TjxFSwUS5HWDxrlhInQ8_faRV1EfE6Qes98yWNXnKpM/edit?tab=t.0",
+          "title": "Core Grantmaking — 2027 cycle closed, 2028 exploration — official policy",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://liberationventures.tfaforms.net/3",
+          "title": "Core Grantmaking — 2027 cycle closed, 2028 exploration — official policy",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.liberationventures.org/get-involved/",
+          "title": "Official programme eligibility and selection criteria",
+          "checkedOn": "2026-10-16"
+        }
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus"
+          ],
+          "url": "https://www.liberationventures.org/",
+          "note": "Liberation Ventures supports organizations accelerating a reparations movement accountable to Black communities, including nonfinancial capacity support.",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "Followed the official funding exploration form and downloaded its linked public process guide as text. The live form updates 2027/2028 and rapid-response timing; January 2025 range/legal guidance is explicitly dated and no old cycle deadline is promoted."
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "rapid-response-grantmaking-ongoing-exploration",
+    "followUp": {
+      "checkedOn": "2026-10-15",
+      "sourceRecordId": "recGtJ8c8bS1jBMEQ",
+      "previousStatus": "source_reviewed",
+      "outcome": "program_terms_added",
+      "sources": [
+        {
+          "url": "https://liberationventures.tfaforms.net/3",
+          "title": "Liberation Ventures — current grantmaking exploration form",
+          "outcome": "policy"
+        },
+        {
+          "url": "https://docs.google.com/document/d/1TjxFSwUS5HWDxrlhInQ8_faRV1EfE6Qes98yWNXnKpM/edit?tab=t.0",
+          "title": "Liberation Ventures — January 2025 public process guide",
+          "outcome": "policy"
+        },
+        {
+          "url": "https://docs.google.com/document/d/1TjxFSwUS5HWDxrlhInQ8_faRV1EfE6Qes98yWNXnKpM/edit?tab=t.0",
+          "title": "Core Grantmaking — 2027 cycle closed, 2028 exploration",
+          "outcome": "policy"
+        },
+        {
+          "url": "https://docs.google.com/document/d/1TjxFSwUS5HWDxrlhInQ8_faRV1EfE6Qes98yWNXnKpM/edit?tab=t.0",
+          "title": "Rapid Response Grantmaking — ongoing exploration",
+          "outcome": "policy"
+        }
+      ],
+      "notes": "Followed the official funding exploration form and downloaded its linked public process guide as text. The live form updates 2027/2028 and rapid-response timing; January 2025 range/legal guidance is explicitly dated and no old cycle deadline is promoted.",
+      "remainingGaps": [
+        "award",
+        "deadline"
+      ]
+    }
+  }
+}
