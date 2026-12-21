@@ -885,6 +885,16 @@
         "url": "https://www.actrustfoundation.org/grants",
         "checkedOn": "2026-12-16",
         "title": "ACT Foundation funding notice"
+      },
+      {
+        "url": "https://www.actrustfoundation.org/grant_application",
+        "title": "ACT Foundation 2027 application",
+        "checkedOn": "2026-12-20"
+      },
+      {
+        "url": "https://www.actrustfoundation.org/grants",
+        "title": "ACT Foundation 2027 grant cycle",
+        "checkedOn": "2026-12-20"
       }
     ],
     "researchNotes": "Programme-specific criteria retained. No current numeric grant size established.",
@@ -7194,7 +7204,7 @@
           "opensOn": null,
           "closesOn": null,
           "deadlineInstant": null,
-          "note": "Deadline shown as 15 October without verified year/timezone in reviewed text. No machine deadline inferred; submissions outside the relevant window not accepted."
+          "note": "The next call is expected in spring 2027. The October 15 reference has no confirmed year or time zone. Check the next call before submitting."
         },
         "costs": {
           "supported": [],
@@ -7211,6 +7221,14 @@
             "url": "https://www.stiftung-evz.de/en/what-we-support/young-civil-societies-for-democracy/",
             "note": "Program or grantmaking policy provides the stated terms; missing fields remain unknown.",
             "checkedOn": "2026-10-15"
+          },
+          {
+            "url": "https://www.stiftung-evz.de/en/what-we-support/young-civil-societies-for-democracy/",
+            "fields": [
+              "application.note"
+            ],
+            "checkedOn": "2026-12-17",
+            "note": "EVZ now expects the next call in spring 2027."
           }
         ],
         "unknowns": [
@@ -7229,6 +7247,11 @@
         "url": "https://www.stiftung-evz.de/en/what-we-support/young-civil-societies-for-democracy/",
         "title": "Support program “Young Civil Societies for Democracy”",
         "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://www.stiftung-evz.de/en/what-we-support/young-civil-societies-for-democracy/",
+        "title": "EVZ, Young Civil Societies for Democracy",
+        "checkedOn": "2026-12-17"
       }
     ],
     "researchNotes": "Explicit conflict between programme body and repeated site header country lists. Full call-year eligibility and current status need confirmation.",
@@ -9933,7 +9956,7 @@
         "geography": {
           "workCountries": [],
           "applicantCountries": [],
-          "scope": "Companies located in, or with significant operations in, Ecuador, Peru, Bolivia, Colombia or Chile; location and operations are alternatives.",
+          "scope": "Companies must be located in or have significant operations in Ecuador, Peru, Bolivia or Colombia.",
           "exclusions": []
         },
         "applicants": {
@@ -9943,18 +9966,19 @@
           ],
           "fiscalSponsorship": "unknown",
           "requirements": [
-            "Minimum annual revenue USD 200,000; measurable social/environmental impact among vulnerable groups.",
-            "Scalable sustainable regional model; diverse inclusive team."
+            "For-profit company with annual revenue of at least USD 500,000 in the most recently completed fiscal year.",
+            "Demonstrate direct, measurable social or environmental impact through the business. Corporate social responsibility initiatives alone do not qualify.",
+            "Show a scalable, sustainable regional business model and an inclusive team."
           ],
           "exclusions": []
         },
         "award": {
           "currency": "USD",
-          "min": 50000,
-          "max": 200000,
+          "min": 250000,
+          "max": 2000000,
           "durationMonths": null,
           "basis": "current_offer",
-          "note": "Mezzanine debt, principally revenue-based financing; collateral-free, non-dilutive capital repaid as percentage of revenue. Grace period/duration not quantified."
+          "note": "IMPAQTO invests through mezzanine debt. Revenue-based repayments depend on sales. The fund also describes fixed-rate and hybrid loans."
         },
         "application": {
           "route": "unconfirmed",
@@ -9962,7 +9986,7 @@
           "opensOn": null,
           "closesOn": null,
           "deadlineInstant": null,
-          "note": "Official investment criteria link an application form; undated page does not prove current rolling acceptance."
+          "note": "The investment page invites qualifying companies to describe their business and financing needs in a form. Current intake and dates remain unconfirmed."
         },
         "costs": {
           "supported": [],
@@ -9981,11 +10005,25 @@
             "url": "https://www.impaqtocapital.com/investment",
             "note": "Program or grantmaking policy provides the stated terms; missing fields remain unknown.",
             "checkedOn": "2026-10-15"
+          },
+          {
+            "url": "https://www.impaqtocapital.com/investment",
+            "fields": [
+              "application.note",
+              "geography.scope",
+              "applicants.requirements",
+              "award.min",
+              "award.max",
+              "award.note",
+              "unknowns"
+            ],
+            "checkedOn": "2026-12-17",
+            "note": "The four-country list allows significant operations as an alternative to location. The minimum prior-year revenue is separate from the ticket size. The fund describes revenue-based, fixed-rate and hybrid financing."
           }
         ],
         "unknowns": [
-          "Current intake status and application procedure",
-          "Programme-specific eligible costs and indirect-cost treatment"
+          "Confirm intake and the terms of the individual financing agreement. No application deadline was verified.",
+          "Repayment schedule, grace period and eligible costs vary or remain unspecified."
         ]
       }
     ],
@@ -9999,6 +10037,11 @@
         "url": "https://www.impaqtocapital.com/investment",
         "title": "IMPAQTO Capital —Looking for Investment?",
         "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://www.impaqtocapital.com/investment",
+        "title": "IMPAQTO Capital, investment criteria and financing",
+        "checkedOn": "2026-12-17"
       }
     ],
     "researchNotes": "Followed IMPAQTO Capital subsidiary beyond parent-site overview. Exact US-dollar tickets and minimum revenue retained; borrowing terms distinguished from grants.",

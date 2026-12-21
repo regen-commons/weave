@@ -1,0 +1,586 @@
+{
+  "version": 2,
+  "id": "2026-12-17-freshness-080",
+  "fundId": "recdhJcjEZKkLavhw",
+  "programId": "impaqto-capital-revenue-based-investment",
+  "reviewedOn": "2026-12-17",
+  "reason": "IMPAQTO now lists four countries, USD 500,000 in minimum annual revenue and USD 250,000 to USD 2 million in financing.",
+  "changedFields": [
+    "geography",
+    "applicants",
+    "award",
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "applicants.requirements",
+    "application.note",
+    "award.max",
+    "award.min",
+    "award.note",
+    "geography.scope",
+    "unknowns"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        "https://www.impaqtocapital.com/investment"
+      ]
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Official investment criteria link an application form; undated page does not prove current rolling acceptance.",
+      "after": "The investment page invites qualifying companies to describe their business and financing needs in a form. Current intake and dates remain unconfirmed."
+    },
+    {
+      "keys": [
+        "amount"
+      ],
+      "before": "Mezzanine debt, principally revenue-based financing; collateral-free, non-dilutive capital repaid as percentage of revenue. Grace period/duration not quantified.",
+      "after": "IMPAQTO invests through mezzanine debt. Revenue-based repayments depend on sales. The fund also describes fixed-rate and hybrid loans."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Official investment criteria link an application form; undated page does not prove current rolling acceptance.",
+      "after": "The investment page invites qualifying companies to describe their business and financing needs in a form. Current intake and dates remain unconfirmed."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "geography",
+        "scope"
+      ],
+      "before": "Companies located in, or with significant operations in, Ecuador, Peru, Bolivia, Colombia or Chile; location and operations are alternatives.",
+      "after": "Companies must be located in or have significant operations in Ecuador, Peru, Bolivia or Colombia."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "applicants",
+        "requirements"
+      ],
+      "at": 0,
+      "removed": [
+        "Minimum annual revenue USD 200,000; measurable social/environmental impact among vulnerable groups.",
+        "Scalable sustainable regional model; diverse inclusive team."
+      ],
+      "added": [
+        "For-profit company with annual revenue of at least USD 500,000 in the most recently completed fiscal year.",
+        "Demonstrate direct, measurable social or environmental impact through the business. Corporate social responsibility initiatives alone do not qualify.",
+        "Show a scalable, sustainable regional business model and an inclusive team."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "award",
+        "min"
+      ],
+      "before": 50000,
+      "after": 250000
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "award",
+        "max"
+      ],
+      "before": 200000,
+      "after": 2000000
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "award",
+        "note"
+      ],
+      "before": "Mezzanine debt, principally revenue-based financing; collateral-free, non-dilutive capital repaid as percentage of revenue. Grace period/duration not quantified.",
+      "after": "IMPAQTO invests through mezzanine debt. Revenue-based repayments depend on sales. The fund also describes fixed-rate and hybrid loans."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Official investment criteria link an application form; undated page does not prove current rolling acceptance.",
+      "after": "The investment page invites qualifying companies to describe their business and financing needs in a form. Current intake and dates remain unconfirmed."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.impaqtocapital.com/investment",
+          "fields": [
+            "application.note",
+            "geography.scope",
+            "applicants.requirements",
+            "award.min",
+            "award.max",
+            "award.note",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-17",
+          "note": "The four-country list allows significant operations as an alternative to location. The minimum prior-year revenue is separate from the ticket size. The fund describes revenue-based, fixed-rate and hybrid financing."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "unknowns"
+      ],
+      "at": 0,
+      "removed": [
+        "Current intake status and application procedure",
+        "Programme-specific eligible costs and indirect-cost treatment"
+      ],
+      "added": [
+        "Confirm intake and the terms of the individual financing agreement. No application deadline was verified.",
+        "Repayment schedule, grace period and eligible costs vary or remain unspecified."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.impaqtocapital.com/investment",
+          "title": "IMPAQTO Capital, investment criteria and financing",
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "ebccb091db8d4201e14098b13bf62b32246ae60d956058ec465a55a0c4b4cb7d",
+  "sources": [
+    {
+      "url": "https://www.impaqtocapital.com/investment",
+      "title": "IMPAQTO Capital, investment criteria and financing",
+      "checkedOn": "2026-12-17"
+    }
+  ],
+  "screening": {
+    "conditions": [
+      {
+        "id": "impaqto-capital-revenue-based-investment-dec17-1",
+        "fundId": "recdhJcjEZKkLavhw",
+        "programId": "impaqto-capital-revenue-based-investment",
+        "category": "geography",
+        "requirement": "The company is based in or has significant operations in Ecuador, Peru, Bolivia or Colombia.",
+        "sourceUrl": "https://www.impaqtocapital.com/investment",
+        "checkedOn": "2026-12-17",
+        "kind": "prerequisite"
+      },
+      {
+        "id": "impaqto-capital-revenue-based-investment-dec17-2",
+        "fundId": "recdhJcjEZKkLavhw",
+        "programId": "impaqto-capital-revenue-based-investment",
+        "category": "manual",
+        "requirement": "The business earned at least USD 500,000 in the most recently completed fiscal year.",
+        "sourceUrl": "https://www.impaqtocapital.com/investment",
+        "checkedOn": "2026-12-17",
+        "kind": "prerequisite"
+      },
+      {
+        "id": "impaqto-capital-revenue-based-investment-dec17-3",
+        "fundId": "recdhJcjEZKkLavhw",
+        "programId": "impaqto-capital-revenue-based-investment",
+        "category": "manual",
+        "requirement": "The business itself has measurable social or environmental impact, a scalable regional model and an inclusive team.",
+        "sourceUrl": "https://www.impaqtocapital.com/investment",
+        "checkedOn": "2026-12-17",
+        "kind": "prerequisite"
+      }
+    ],
+    "rules": []
+  },
+  "edits": [
+    {
+      "path": "research/expanded-0.json",
+      "keys": [
+        88,
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "geography",
+            "scope"
+          ],
+          "before": "Companies located in, or with significant operations in, Ecuador, Peru, Bolivia, Colombia or Chile; location and operations are alternatives.",
+          "after": "Companies must be located in or have significant operations in Ecuador, Peru, Bolivia or Colombia."
+        },
+        {
+          "keys": [
+            "applicants",
+            "requirements"
+          ],
+          "at": 0,
+          "removed": [
+            "Minimum annual revenue USD 200,000; measurable social/environmental impact among vulnerable groups.",
+            "Scalable sustainable regional model; diverse inclusive team."
+          ],
+          "added": [
+            "For-profit company with annual revenue of at least USD 500,000 in the most recently completed fiscal year.",
+            "Demonstrate direct, measurable social or environmental impact through the business. Corporate social responsibility initiatives alone do not qualify.",
+            "Show a scalable, sustainable regional business model and an inclusive team."
+          ]
+        },
+        {
+          "keys": [
+            "award",
+            "min"
+          ],
+          "before": 50000,
+          "after": 250000
+        },
+        {
+          "keys": [
+            "award",
+            "max"
+          ],
+          "before": 200000,
+          "after": 2000000
+        },
+        {
+          "keys": [
+            "award",
+            "note"
+          ],
+          "before": "Mezzanine debt, principally revenue-based financing; collateral-free, non-dilutive capital repaid as percentage of revenue. Grace period/duration not quantified.",
+          "after": "IMPAQTO invests through mezzanine debt. Revenue-based repayments depend on sales. The fund also describes fixed-rate and hybrid loans."
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Official investment criteria link an application form; undated page does not prove current rolling acceptance.",
+          "after": "The investment page invites qualifying companies to describe their business and financing needs in a form. Current intake and dates remain unconfirmed."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 1,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.impaqtocapital.com/investment",
+              "fields": [
+                "application.note",
+                "geography.scope",
+                "applicants.requirements",
+                "award.min",
+                "award.max",
+                "award.note",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "The four-country list allows significant operations as an alternative to location. The minimum prior-year revenue is separate from the ticket size. The fund describes revenue-based, fixed-rate and hybrid financing."
+            }
+          ]
+        },
+        {
+          "keys": [
+            "unknowns"
+          ],
+          "at": 0,
+          "removed": [
+            "Current intake status and application procedure",
+            "Programme-specific eligible costs and indirect-cost treatment"
+          ],
+          "added": [
+            "Confirm intake and the terms of the individual financing agreement. No application deadline was verified.",
+            "Repayment schedule, grace period and eligible costs vary or remain unspecified."
+          ]
+        }
+      ],
+      "beforeSha256": "cca9ecfe104a99a6b218564df34339a3adc29418c4b7a77515fc417aa48d0092",
+      "afterSha256": "8b3a8d2763a260b411e69b72c2b48256fece59e3c2bcd8beb5183812ca9552ec"
+    },
+    {
+      "path": "research/expanded-0.json",
+      "keys": [
+        88,
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.impaqtocapital.com/investment",
+              "title": "IMPAQTO Capital, investment criteria and financing",
+              "checkedOn": "2026-12-17"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "2f9b73af86c253797c3c30618e7ece9156693d904302b4ae0913f3827e3bd868",
+      "afterSha256": "aea56b167a059a0c48fdd5b33ba02eae1ad97a06baf3546a45d848f260004398"
+    },
+    {
+      "path": "research/program-conditions.json",
+      "keys": [
+        "conditions"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 241,
+          "removed": [],
+          "added": [
+            {
+              "id": "impaqto-capital-revenue-based-investment-dec17-1",
+              "fundId": "recdhJcjEZKkLavhw",
+              "programId": "impaqto-capital-revenue-based-investment",
+              "category": "geography",
+              "requirement": "The company is based in or has significant operations in Ecuador, Peru, Bolivia or Colombia.",
+              "sourceUrl": "https://www.impaqtocapital.com/investment",
+              "checkedOn": "2026-12-17",
+              "kind": "prerequisite"
+            },
+            {
+              "id": "impaqto-capital-revenue-based-investment-dec17-2",
+              "fundId": "recdhJcjEZKkLavhw",
+              "programId": "impaqto-capital-revenue-based-investment",
+              "category": "manual",
+              "requirement": "The business earned at least USD 500,000 in the most recently completed fiscal year.",
+              "sourceUrl": "https://www.impaqtocapital.com/investment",
+              "checkedOn": "2026-12-17",
+              "kind": "prerequisite"
+            },
+            {
+              "id": "impaqto-capital-revenue-based-investment-dec17-3",
+              "fundId": "recdhJcjEZKkLavhw",
+              "programId": "impaqto-capital-revenue-based-investment",
+              "category": "manual",
+              "requirement": "The business itself has measurable social or environmental impact, a scalable regional model and an inclusive team.",
+              "sourceUrl": "https://www.impaqtocapital.com/investment",
+              "checkedOn": "2026-12-17",
+              "kind": "prerequisite"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "0d60ceb3bd506625467e515a90134c707a9a20c7adb04ab563920f40591a50b0",
+      "afterSha256": "87badc421e367b24c5b5106f8777558680435a0209d8fbb19cfe391be72a0d9a"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/expanded-0.json": "a408b73c41696694e9ccf1985bf646144fe812345fad7c795881754438c4b16c",
+    "research/program-conditions.json": "c3c797a5acbb32465731ec66fe0bc7c955c8642798ed0d3881707db2eb0c9bba"
+  },
+  "expectedFundSha256": "7f0c170dbcd012ac81ee057439a3a2f263433b6bf0802b788d80757a180df966",
+  "priorFundRecord": {
+    "id": "recdhJcjEZKkLavhw",
+    "name": "IMPAQTO",
+    "displayName": "IMPAQTO",
+    "program": "IMPAQTO Capital revenue-based investment",
+    "description": "An Ecuadorian certified B corporation supporting Latin American entrepreneurs through coworking, training, innovation programmes and impact investment.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Business, entrepreneurship, economics & finance",
+      "Finance",
+      "Climate & environment"
+    ],
+    "regions": [
+      "Latin America & Caribbean"
+    ],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://impaqto.net/",
+    "evidenceUrl": "https://impaqto.net/",
+    "additionalSources": [
+      "https://www.impaqtocapital.com/investment"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "unconfirmed",
+    "accessDetail": "Official investment criteria link an application form; undated page does not prove current rolling acceptance.",
+    "amount": "Mezzanine debt, principally revenue-based financing; collateral-free, non-dilutive capital repaid as percentage of revenue. Grace period/duration not quantified.",
+    "timing": "Official investment criteria link an application form; undated page does not prove current rolling acceptance.",
+    "deadlineDate": null,
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [
+      "Geographic detail field contains reach/membership notes"
+    ],
+    "fieldsFilled": 7,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "recdhJcjEZKkLavhw",
+      "researchedOn": "2026-10-15",
+      "name": "IMPAQTO",
+      "summary": "An Ecuadorian certified B corporation supporting Latin American entrepreneurs through coworking, training, innovation programmes and impact investment.",
+      "themes": [
+        "Entrepreneurship",
+        "Impact investment",
+        "Sustainability"
+      ],
+      "regions": [
+        "Latin America & Caribbean"
+      ],
+      "focus": [
+        "Entrepreneurship",
+        "Impact investment",
+        "Sustainability"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "impaqto-capital-revenue-based-investment",
+          "name": "IMPAQTO Capital revenue-based investment",
+          "instrument": "investment",
+          "focus": [
+            "Entrepreneurship",
+            "Impact investment",
+            "Sustainability"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Companies located in, or with significant operations in, Ecuador, Peru, Bolivia, Colombia or Chile; location and operations are alternatives.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Business",
+              "Startup"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Minimum annual revenue USD 200,000; measurable social/environmental impact among vulnerable groups.",
+              "Scalable sustainable regional model; diverse inclusive team."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "USD",
+            "min": 50000,
+            "max": 200000,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "Mezzanine debt, principally revenue-based financing; collateral-free, non-dilutive capital repaid as percentage of revenue. Grace period/duration not quantified."
+          },
+          "application": {
+            "route": "unconfirmed",
+            "url": "https://www.impaqtocapital.com/investment",
+            "opensOn": null,
+            "closesOn": null,
+            "deadlineInstant": null,
+            "note": "Official investment criteria link an application form; undated page does not prove current rolling acceptance."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.name",
+                "programs.0.instrument",
+                "programs.0.geography",
+                "programs.0.applicants",
+                "programs.0.award",
+                "programs.0.application"
+              ],
+              "url": "https://www.impaqtocapital.com/investment",
+              "note": "Program or grantmaking policy provides the stated terms; missing fields remain unknown.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "Current intake status and application procedure",
+            "Programme-specific eligible costs and indirect-cost treatment"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://impaqto.net/",
+          "title": "IMPAQTO - La primera Empresa B del Ecuador WhatsApp",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.impaqtocapital.com/investment",
+          "title": "IMPAQTO Capital —Looking for Investment?",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "Followed IMPAQTO Capital subsidiary beyond parent-site overview. Exact US-dollar tickets and minimum revenue retained; borrowing terms distinguished from grants.",
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://impaqto.net/",
+          "note": "Official source describes the mission and activities summarised here.",
+          "checkedOn": "2026-10-15"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "impaqto-capital-revenue-based-investment",
+    "followUp": {
+      "checkedOn": "2026-10-15",
+      "sourceRecordId": "recdhJcjEZKkLavhw",
+      "previousStatus": "source_reviewed",
+      "outcome": "program_terms_added",
+      "sources": [
+        {
+          "url": "https://www.impaqtocapital.com/investment",
+          "title": "Looking for Investment?",
+          "outcome": "policy"
+        }
+      ],
+      "notes": "Recovered official capital arm and detailed investment page with operating-location alternatives, minimum revenue, inclusion/impact tests and USD 50k–200 k revenue-based debt. No dated live intake or term length.",
+      "remainingGaps": [
+        "deadline"
+      ]
+    }
+  }
+}

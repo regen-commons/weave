@@ -1,0 +1,636 @@
+{
+  "version": 2,
+  "id": "2026-12-20-reconcile-csci",
+  "fundId": "rec9fBEyvIAOuPbVi",
+  "programId": "climate-smart-communities-initiative2027",
+  "reviewedOn": "2026-12-20",
+  "reason": "The dated extension set December 18, 2026 for the letter of intent and practitioner registry application. That date has passed. No cutoff hour was confirmed. Full proposals in March 2027 are by invitation. Registry acceptance is required for funding.",
+  "changedFields": [
+    "award",
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.note",
+    "application.route",
+    "award.basis",
+    "unknowns"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 5,
+      "removed": [],
+      "added": [
+        "https://climatesmartcommunity.org/Funding/",
+        "https://crf.smapply.us/prog/csci_2027_application/",
+        "https://climatesmartcommunity.org/Registry/",
+        "https://climatesmartcommunity.org/home/climate-adaptation-practitioners/"
+      ]
+    },
+    {
+      "keys": [
+        "access"
+      ],
+      "before": "open",
+      "after": "closed"
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Submit the letter of intent and apply to the practitioner registry by December 18, 2026. No cutoff hour is confirmed for 2026. Previously submitted letters need no resubmission. Registry acceptance is required before funding. Invited full applications are due in March 2027.",
+      "after": "The dated extension set December 18, 2026 for the letter of intent and practitioner registry application. That date has passed. No cutoff hour was confirmed. Full proposals in March 2027 are by invitation. Registry acceptance is required for funding."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Submit the letter of intent and apply to the practitioner registry by December 18, 2026. No cutoff hour is confirmed for 2026. Previously submitted letters need no resubmission. Registry acceptance is required before funding. Invited full applications are due in March 2027.",
+      "after": "The dated extension set December 18, 2026 for the letter of intent and practitioner registry application. That date has passed. No cutoff hour was confirmed. Full proposals in March 2027 are by invitation. Registry acceptance is required for funding."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "award",
+        "basis"
+      ],
+      "before": "current_offer",
+      "after": "historical"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "route"
+      ],
+      "before": "open",
+      "after": "closed"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Submit the letter of intent and apply to the practitioner registry by December 18, 2026. No cutoff hour is confirmed for 2026. Previously submitted letters need no resubmission. Registry acceptance is required before funding. Invited full applications are due in March 2027.",
+      "after": "The dated extension set December 18, 2026 for the letter of intent and practitioner registry application. That date has passed. No cutoff hour was confirmed. Full proposals in March 2027 are by invitation. Registry acceptance is required for funding."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 5,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://climatesmartcommunity.org/Funding/",
+          "checkedOn": "2026-12-20",
+          "fields": [
+            "application.note",
+            "application.closesOn",
+            "application.route",
+            "award.basis"
+          ],
+          "note": "The dated extension covers both first steps. January 2027 notifications precede invited proposals in March."
+        },
+        {
+          "url": "https://crf.smapply.us/prog/csci_2027_application/",
+          "checkedOn": "2026-12-20",
+          "fields": [
+            "unknowns"
+          ],
+          "note": "The portal displays December 18, 2027 at 8 p.m. EST, inconsistent with the owner’s dated extension and the sequence of steps."
+        },
+        {
+          "url": "https://climatesmartcommunity.org/Registry/",
+          "checkedOn": "2026-12-20",
+          "fields": [
+            "unknowns"
+          ],
+          "note": "The registry asks for three years providing adaptation services and two or three examples."
+        },
+        {
+          "url": "https://climatesmartcommunity.org/home/climate-adaptation-practitioners/",
+          "checkedOn": "2026-12-20",
+          "fields": [
+            "unknowns"
+          ],
+          "note": "The overview allows two years with specialized training. The registry does not describe that exception."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "unknowns"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        "The registry requires three years of adaptation services and two or three project examples. The practitioner overview also describes two years with specialized training. Confirm whether that alternative applies."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 6,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://climatesmartcommunity.org/Funding/",
+          "title": "Climate Smart Communities Initiative 2027 funding notice",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://crf.smapply.us/prog/csci_2027_application/",
+          "title": "Climate Resilience Fund application portal",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://climatesmartcommunity.org/Registry/",
+          "title": "Adaptation practitioner registry",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://climatesmartcommunity.org/home/climate-adaptation-practitioners/",
+          "title": "Practitioner overview",
+          "checkedOn": "2026-12-20"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "59a3788d3d1d21f33336cb0b20945a4dea04d304538ecaf60d2f8fa16f951c31",
+  "sources": [
+    {
+      "url": "https://climatesmartcommunity.org/Funding/",
+      "title": "Climate Smart Communities Initiative 2027 funding notice",
+      "checkedOn": "2026-12-20"
+    },
+    {
+      "url": "https://crf.smapply.us/prog/csci_2027_application/",
+      "title": "Climate Resilience Fund application portal",
+      "checkedOn": "2026-12-20"
+    },
+    {
+      "url": "https://climatesmartcommunity.org/Registry/",
+      "title": "Adaptation practitioner registry",
+      "checkedOn": "2026-12-20"
+    },
+    {
+      "url": "https://climatesmartcommunity.org/home/climate-adaptation-practitioners/",
+      "title": "Practitioner overview",
+      "checkedOn": "2026-12-20"
+    }
+  ],
+  "screening": {
+    "rules": [],
+    "conditions": []
+  },
+  "edits": [
+    {
+      "path": "research/expanded-1.json",
+      "keys": [
+        31,
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "award",
+            "basis"
+          ],
+          "before": "current_offer",
+          "after": "historical"
+        },
+        {
+          "keys": [
+            "application",
+            "route"
+          ],
+          "before": "open",
+          "after": "closed"
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Submit the letter of intent and apply to the practitioner registry by December 18, 2026. No cutoff hour is confirmed for 2026. Previously submitted letters need no resubmission. Registry acceptance is required before funding. Invited full applications are due in March 2027.",
+          "after": "The dated extension set December 18, 2026 for the letter of intent and practitioner registry application. That date has passed. No cutoff hour was confirmed. Full proposals in March 2027 are by invitation. Registry acceptance is required for funding."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 5,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://climatesmartcommunity.org/Funding/",
+              "checkedOn": "2026-12-20",
+              "fields": [
+                "application.note",
+                "application.closesOn",
+                "application.route",
+                "award.basis"
+              ],
+              "note": "The dated extension covers both first steps. January 2027 notifications precede invited proposals in March."
+            },
+            {
+              "url": "https://crf.smapply.us/prog/csci_2027_application/",
+              "checkedOn": "2026-12-20",
+              "fields": [
+                "unknowns"
+              ],
+              "note": "The portal displays December 18, 2027 at 8 p.m. EST, inconsistent with the owner’s dated extension and the sequence of steps."
+            },
+            {
+              "url": "https://climatesmartcommunity.org/Registry/",
+              "checkedOn": "2026-12-20",
+              "fields": [
+                "unknowns"
+              ],
+              "note": "The registry asks for three years providing adaptation services and two or three examples."
+            },
+            {
+              "url": "https://climatesmartcommunity.org/home/climate-adaptation-practitioners/",
+              "checkedOn": "2026-12-20",
+              "fields": [
+                "unknowns"
+              ],
+              "note": "The overview allows two years with specialized training. The registry does not describe that exception."
+            }
+          ]
+        },
+        {
+          "keys": [
+            "unknowns"
+          ],
+          "at": 2,
+          "removed": [],
+          "added": [
+            "The registry requires three years of adaptation services and two or three project examples. The practitioner overview also describes two years with specialized training. Confirm whether that alternative applies."
+          ]
+        }
+      ],
+      "beforeSha256": "2121a2f0038e89cba0a17a96c0d18b3f5a10641463860cf9004e01b63951c505",
+      "afterSha256": "4234d309f0b7dbcd7db9b9276c3af3b33d6a4883e6149e70fbd720c68576d5e5"
+    },
+    {
+      "path": "research/expanded-1.json",
+      "keys": [
+        31,
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 6,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://climatesmartcommunity.org/Funding/",
+              "title": "Climate Smart Communities Initiative 2027 funding notice",
+              "checkedOn": "2026-12-20"
+            },
+            {
+              "url": "https://crf.smapply.us/prog/csci_2027_application/",
+              "title": "Climate Resilience Fund application portal",
+              "checkedOn": "2026-12-20"
+            },
+            {
+              "url": "https://climatesmartcommunity.org/Registry/",
+              "title": "Adaptation practitioner registry",
+              "checkedOn": "2026-12-20"
+            },
+            {
+              "url": "https://climatesmartcommunity.org/home/climate-adaptation-practitioners/",
+              "title": "Practitioner overview",
+              "checkedOn": "2026-12-20"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "c10fddc777eb4d24e97c1599a15bfedeaed997b77e0949d9d0390df4e14b9d86",
+      "afterSha256": "541d1b54953f6c32e9daa43ea7c10ac5bc79a0f2d6fc03c6fb39d0b6d69ed499"
+    },
+    {
+      "path": "research/eligibility-rules.json",
+      "keys": [
+        "rules"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 14,
+          "removed": [
+            {
+              "fundId": "rec9fBEyvIAOuPbVi",
+              "programId": "climate-smart-communities-initiative2027",
+              "field": "workCountries",
+              "operator": "only",
+              "values": [
+                "US",
+                "PR",
+                "VI",
+                "GU",
+                "MP",
+                "AS"
+              ],
+              "reason": "Projects and partners must be based in the United States or the territories named in the call.",
+              "sourceUrl": "https://climatesmartcommunity.org/Funding/",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "fundId": "rec9fBEyvIAOuPbVi",
+              "programId": "climate-smart-communities-initiative2027",
+              "field": "applicantType",
+              "operator": "exclude",
+              "values": [
+                "public-body"
+              ],
+              "reason": "A government partner cannot receive a direct award. The adaptation practitioner administers the grant.",
+              "sourceUrl": "https://climatesmartcommunity.org/Funding/",
+              "checkedOn": "2026-12-17"
+            }
+          ],
+          "added": []
+        }
+      ],
+      "beforeSha256": "0bc2f1a4389dd65cd227f944af406f771385e5d2f914b98ccc5e38200a0b3ff1",
+      "afterSha256": "5129e7a100838c976423b7cfe468f2e4b968a207ba13be318f4667ab5acc793f"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/eligibility-rules.json": "f2268ddc3266518e37370eea871ea3a4cfeb9a90d167fc5069581ee1f626aac1",
+    "research/expanded-1.json": "7085abe527ea96ada2e5a56440a8d0a269fa0d693710bc6a39be8bde13a72c55"
+  },
+  "expectedFundSha256": "7149919da58d8788973f30f676692c3a0ef7224fcc4e3b5ccdeda304531ac7bc",
+  "priorFundRecord": {
+    "id": "rec9fBEyvIAOuPbVi",
+    "name": "Climate Resilience Fund",
+    "displayName": "Climate Resilience Fund",
+    "program": "Climate Smart Communities Initiative 2027",
+    "description": "Supports inclusive climate adaptation in the United States through grants, practitioner development, technical assistance and knowledge sharing.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Climate & environment",
+      "Governance & civic engagement",
+      "Economics & finance"
+    ],
+    "regions": [
+      "North America"
+    ],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://www.climateresiliencefund.org/",
+    "evidenceUrl": "https://www.climateresiliencefund.org/",
+    "additionalSources": [
+      "https://climatesmartcommunity.org/Funding/",
+      "https://climatesmartcommunity.org/Funding/",
+      "https://climatesmartcommunity.org/Funding/",
+      "https://crf.smapply.us/prog/csci_2027_application/",
+      "https://docs.google.com/document/d/1gz-C7N-Af02ffkqkMTa4dZrEavdvu2Gt6CjMMnHez4E"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "open",
+    "accessDetail": "Submit the letter of intent and apply to the practitioner registry by December 18, 2026. No cutoff hour is confirmed for 2026. Previously submitted letters need no resubmission. Registry acceptance is required before funding. Invited full applications are due in March 2027.",
+    "amount": "Typical 2027 range, not a guaranteed minimum or universal ceiling.",
+    "timing": "Submit the letter of intent and apply to the practitioner registry by December 18, 2026. No cutoff hour is confirmed for 2026. Previously submitted letters need no resubmission. Registry acceptance is required before funding. Invited full applications are due in March 2027.",
+    "deadlineDate": "2026-12-18",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [
+      "Application information blank",
+      "Geographic detail field contains reach/membership notes",
+      "AI-labeled weaving notes in source"
+    ],
+    "fieldsFilled": 6,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "rec9fBEyvIAOuPbVi",
+      "researchedOn": "2026-10-15",
+      "name": "Climate Resilience Fund",
+      "summary": "Supports inclusive climate adaptation in the United States through grants, practitioner development, technical assistance and knowledge sharing.",
+      "themes": [],
+      "regions": [
+        "North America"
+      ],
+      "focus": [
+        "climate adaptation",
+        "community resilience",
+        "wildfire resilience"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "climate-smart-communities-initiative2027",
+          "name": "Climate Smart Communities Initiative 2027",
+          "instrument": "grant",
+          "focus": [
+            "climate adaptation",
+            "community resilience",
+            "wildfire resilience"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [
+              "US",
+              "PR",
+              "VI",
+              "GU",
+              "MP",
+              "AS"
+            ],
+            "applicantCountries": [],
+            "scope": "US50states, DC and explicitly listed US territories; Tribal nations within those geographies.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "adaptation practitioner organizations",
+              "sole adaptation practitioners"
+            ],
+            "fiscalSponsorship": "accepted",
+            "requirements": [
+              "Team includes a US community organization, local/regional/Tribal government and adaptation practitioner.",
+              "Practitioner applies to Registry by LOI deadline and must be accepted before funding; practitioner receives and administers award.",
+              "Community under 300,000 residents, or regional project up to 500,000.",
+              "Fiscal sponsorship applies to the adaptation practitioner organization receiving the grant directly."
+            ],
+            "exclusions": [
+              "Direct grants to government agencies"
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": 75000,
+            "max": 115000,
+            "durationMonths": 12,
+            "basis": "current_offer",
+            "note": "Typical 2027 range, not a guaranteed minimum or universal ceiling."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://climatesmartcommunity.org/Funding/",
+            "opensOn": "2026-10-06",
+            "closesOn": "2026-12-18",
+            "deadlineInstant": null,
+            "note": "Submit the letter of intent and apply to the practitioner registry by December 18, 2026. No cutoff hour is confirmed for 2026. Previously submitted letters need no resubmission. Registry acceptance is required before funding. Invited full applications are due in March 2027."
+          },
+          "costs": {
+            "supported": [
+              "Adaptation planning",
+              "Vulnerability assessment",
+              "Community engagement",
+              "Resilience implementation"
+            ],
+            "excluded": [
+              "Competitive regranting",
+              "Public policy lobbying",
+              "Mitigation-only work including renewable energy or carbon sequestration"
+            ]
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.focus",
+                "programs.0.geography",
+                "programs.0.applicants",
+                "programs.0.award",
+                "programs.0.application",
+                "programs.0.costs"
+              ],
+              "url": "https://climatesmartcommunity.org/Funding/",
+              "note": "Reviewed Climate Smart Communities Initiative 2027: LOIs open October 6–November 20, 2026. Invited full applications due February 2027;12 month awards begin July 2027. Team includes a US community organization, local/regional/Tribal government and adaptation practitioner.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "url": "https://climatesmartcommunity.org/Funding/",
+              "checkedOn": "2026-12-03",
+              "fields": [
+                "application",
+                "unknowns"
+              ],
+              "note": "Dated 2027 call extends LOIs and practitioner registry applications to December 18, 2026. Submitted LOIs remain editable; full applications now March 2027, awards start August 2027. Exact cutoff time not published."
+            },
+            {
+              "url": "https://climatesmartcommunity.org/Funding/",
+              "fields": [
+                "application.note",
+                "application.closesOn",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "The notice dates both steps in 2026, specifies the US jurisdictions and rules out direct awards to government agencies."
+            },
+            {
+              "url": "https://crf.smapply.us/prog/csci_2027_application/",
+              "fields": [
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "The displayed 2027 deadline conflicts with the published sequence of application steps."
+            },
+            {
+              "url": "https://docs.google.com/document/d/1gz-C7N-Af02ffkqkMTa4dZrEavdvu2Gt6CjMMnHez4E",
+              "fields": [
+                "applicants.fiscalSponsorship",
+                "applicants.requirements",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "The linked FAQ explains fiscal sponsorship for the lead practitioner and indirect costs. Read via its plain text export."
+            }
+          ],
+          "unknowns": [
+            "The portal lists December 18, 2027 at 8 p.m. EST, after its own January and March 2027 milestones. Follow the dated 2026 extension. The cutoff time for 2026 and the exact March deadline remain unconfirmed.",
+            "Confirm how the 10% indirect cost cap on direct expenses applies to the practitioner’s organization."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.climateresiliencefund.org/",
+          "title": "Climate Resilience Fund – Building Resilience, Together",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://climatesmartcommunity.org/Funding/",
+          "title": "Climate Smart Communities Initiative 2027 — official program guidance",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://climatesmartcommunity.org/Funding/",
+          "title": "Climate Smart Communities Initiative 2027: freshness review",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://climatesmartcommunity.org/Funding/",
+          "title": "CSCI 2027 grant opportunity and deadline extension",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://crf.smapply.us/prog/csci_2027_application/",
+          "title": "Climate Resilience Fund application portal",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://docs.google.com/document/d/1gz-C7N-Af02ffkqkMTa4dZrEavdvu2Gt6CjMMnHez4E",
+          "title": "CSCI applicant FAQs",
+          "checkedOn": "2026-12-17"
+        }
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus"
+          ],
+          "url": "https://www.climateresiliencefund.org/",
+          "note": "Supports inclusive climate adaptation in the United States through grants, practitioner development, technical assistance and knowledge sharing.",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "Reviewed the official overview and program guidance below. Missing terms remain unknown; check the cited source before applying. Policy follow-up: Focused search recovered the actual 2027 CSCI program domain and full grant details, superseding an obsolete 2022 RFA. Added a currently open LOI, typical range,12 months, required three-partner structure, practitioner recipient and explicit location/cost restrictions."
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "climate-smart-communities-initiative2027",
+    "followUp": {
+      "checkedOn": "2026-10-15",
+      "sourceRecordId": "rec9fBEyvIAOuPbVi",
+      "previousStatus": "source_reviewed",
+      "outcome": "program_terms_added",
+      "sources": [
+        {
+          "url": "https://climatesmartcommunity.org/Funding/",
+          "title": "Climate Smart Communities Initiative 2027 — official program guidance",
+          "outcome": "policy"
+        }
+      ],
+      "notes": "Focused search recovered the actual 2027 CSCI program domain and full grant details, superseding an obsolete 2022 RFA. Added a currently open LOI, typical range,12 months, required three-partner structure, practitioner recipient and explicit location/cost restrictions.",
+      "remainingGaps": [
+        "eligibility"
+      ]
+    }
+  }
+}

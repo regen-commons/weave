@@ -1,0 +1,430 @@
+{
+  "version": 2,
+  "id": "2026-12-17-freshness-073",
+  "fundId": "recBs8uBOhFW7LtS4",
+  "programId": "climate-movement-project-support-model",
+  "reviewedOn": "2026-12-17",
+  "reason": "UMI Fund says it cannot consider unsolicited proposals or respond to funding inquiries.",
+  "changedFields": [
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.note",
+    "application.route",
+    "application.url",
+    "unknowns"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        "https://umifund.org/"
+      ]
+    },
+    {
+      "keys": [
+        "access"
+      ],
+      "before": "unconfirmed",
+      "after": "relationship"
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Current application access and dates require confirmation.",
+      "after": "The fund does not consider unsolicited proposals or individual funding inquiries. No public application window is confirmed."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Current application access and dates require confirmation.",
+      "after": "The fund does not consider unsolicited proposals or individual funding inquiries. No public application window is confirmed."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "route"
+      ],
+      "before": "unconfirmed",
+      "after": "relationship"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "url"
+      ],
+      "before": "https://umifund.org/what-we-do/",
+      "after": "https://umifund.org/"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Current application access and dates require confirmation.",
+      "after": "The fund does not consider unsolicited proposals or individual funding inquiries. No public application window is confirmed."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://umifund.org/",
+          "fields": [
+            "application.note",
+            "application.route",
+            "application.url",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-17",
+          "note": "UMI Fund says it cannot consider unsolicited proposals or respond to funding inquiries."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "unknowns"
+      ],
+      "at": 0,
+      "removed": [
+        "Public applicant access, legal/sponsor rules, award range and intake dates unknown."
+      ],
+      "added": [
+        "Partner selection, legal and sponsorship rules, award range and future dates."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://umifund.org/",
+          "title": "Urban Movement Innovation Fund, funding policy",
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "216385435921c048a2e4af8b0617dca125da253cae946d75d8ad1892e2e9dcfe",
+  "sources": [
+    {
+      "url": "https://umifund.org/",
+      "title": "Urban Movement Innovation Fund, funding policy",
+      "checkedOn": "2026-12-17"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/expanded-1.json",
+      "keys": [
+        170,
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "route"
+          ],
+          "before": "unconfirmed",
+          "after": "relationship"
+        },
+        {
+          "keys": [
+            "application",
+            "url"
+          ],
+          "before": "https://umifund.org/what-we-do/",
+          "after": "https://umifund.org/"
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Current application access and dates require confirmation.",
+          "after": "The fund does not consider unsolicited proposals or individual funding inquiries. No public application window is confirmed."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 1,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://umifund.org/",
+              "fields": [
+                "application.note",
+                "application.route",
+                "application.url",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "UMI Fund says it cannot consider unsolicited proposals or respond to funding inquiries."
+            }
+          ]
+        },
+        {
+          "keys": [
+            "unknowns"
+          ],
+          "at": 0,
+          "removed": [
+            "Public applicant access, legal/sponsor rules, award range and intake dates unknown."
+          ],
+          "added": [
+            "Partner selection, legal and sponsorship rules, award range and future dates."
+          ]
+        }
+      ],
+      "beforeSha256": "50504613b9df1302122dfeb96df6626d5d5da02ce88ccead014563352d20cbe3",
+      "afterSha256": "11bf1172c328d662b865b67c948ec2cddc4e8bdb72671103b7da2f925ecebec8"
+    },
+    {
+      "path": "research/expanded-1.json",
+      "keys": [
+        170,
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://umifund.org/",
+              "title": "Urban Movement Innovation Fund, funding policy",
+              "checkedOn": "2026-12-17"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "f90e3dfddb40b0e52b138a372288df67d7a3fd283b092c2e5b2e97222b1a055d",
+      "afterSha256": "0e09bfd103227bf34678a56015d23670daacbcb16b41542e4fc9881abf547534"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/expanded-1.json": "3a202102dde0a20e622ace0a43725a83007a691f591dc1d87304f7e96d1a523d"
+  },
+  "expectedFundSha256": "d9367548a8a3810acf285c1082e1986732894ed7bc01196841833903fe521327",
+  "priorFundRecord": {
+    "id": "recBs8uBOhFW7LtS4",
+    "name": "UMI",
+    "displayName": "UMI",
+    "program": "Climate movement project-support model",
+    "description": "Connects climate-policy organizations, grassroots movements and philanthropy to strengthen public power for a socially just, zero-carbon future.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Climate & environment",
+      "Children & youth",
+      "Infrastructure & transportation",
+      "Gender & racial equity"
+    ],
+    "regions": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "North America",
+      "Latin America & Caribbean",
+      "Middle East",
+      "Oceania"
+    ],
+    "approaches": [
+      "Movements",
+      "Grassroots organizing",
+      "Intersectionality",
+      "Solidarity",
+      "Power",
+      "Bridging"
+    ],
+    "grantBands": [
+      "Small"
+    ],
+    "website": "https://umifund.org",
+    "evidenceUrl": "https://umifund.org/",
+    "additionalSources": [
+      "https://umifund.org/what-we-do/"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "unconfirmed",
+    "accessDetail": "Current application access and dates require confirmation.",
+    "amount": "Collective five-year impact horizon is not an individual grant duration.",
+    "timing": "Current application access and dates require confirmation.",
+    "deadlineDate": null,
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [],
+    "fieldsFilled": 12,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "recBs8uBOhFW7LtS4",
+      "researchedOn": "2026-10-15",
+      "name": "UMI",
+      "summary": "Connects climate-policy organizations, grassroots movements and philanthropy to strengthen public power for a socially just, zero-carbon future.",
+      "themes": [],
+      "regions": [
+        "Africa",
+        "Asia",
+        "Europe",
+        "North America",
+        "Latin America & Caribbean",
+        "Middle East",
+        "Oceania"
+      ],
+      "focus": [
+        "climate action",
+        "movement infrastructure",
+        "public engagement"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "climate-movement-project-support-model",
+          "name": "Climate movement project-support model",
+          "instrument": "grant",
+          "focus": [
+            "climate action",
+            "movement infrastructure",
+            "public engagement"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Critical locations globally; no exhaustive country conditions published.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "People-powered climate action connecting movements, community organizing and technical/policy actors."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "not_stated",
+            "note": "Collective five-year impact horizon is not an individual grant duration."
+          },
+          "application": {
+            "route": "unconfirmed",
+            "url": "https://umifund.org/what-we-do/",
+            "opensOn": null,
+            "closesOn": null,
+            "deadlineInstant": null,
+            "note": "Current application access and dates require confirmation."
+          },
+          "costs": {
+            "supported": [
+              "Climate-focused projects",
+              "Civil-society capacity",
+              "Cross-movement collaboration"
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.focus",
+                "programs.0.geography",
+                "programs.0.applicants",
+                "programs.0.award",
+                "programs.0.application",
+                "programs.0.costs"
+              ],
+              "url": "https://umifund.org/what-we-do/",
+              "note": "Reviewed Climate movement project-support model: Current application access and dates require confirmation. People-powered climate action connecting movements, community organizing and technical/policy actors.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "Public applicant access, legal/sponsor rules, award range and intake dates unknown."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://umifund.org/",
+          "title": "Home - UMI Fund",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://umifund.org/what-we-do/",
+          "title": "Climate movement project-support model — official program guidance",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus"
+          ],
+          "url": "https://umifund.org/",
+          "note": "Connects climate-policy organizations, grassroots movements and philanthropy to strengthen public power for a socially just, zero-carbon future.",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "Acts as convenor, philanthropy adviser and grantmaker; these roles do not establish an unrestricted public intake. Policy follow-up: Focused search recovered What We Do beyond the thin homepage. Added actual project/capacity support model, while keeping the stated five-year collective impact horizon separate from award duration and leaving legal/access terms unresolved."
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "climate-movement-project-support-model",
+    "followUp": {
+      "checkedOn": "2026-10-15",
+      "sourceRecordId": "recBs8uBOhFW7LtS4",
+      "previousStatus": "source_reviewed",
+      "outcome": "program_terms_added",
+      "sources": [
+        {
+          "url": "https://umifund.org/what-we-do/",
+          "title": "Climate movement project-support model — official program guidance",
+          "outcome": "policy"
+        }
+      ],
+      "notes": "Focused search recovered What We Do beyond the thin homepage. Added actual project/capacity support model, while keeping the stated five-year collective impact horizon separate from award duration and leaving legal/access terms unresolved.",
+      "remainingGaps": [
+        "eligibility",
+        "award",
+        "deadline"
+      ]
+    }
+  }
+}

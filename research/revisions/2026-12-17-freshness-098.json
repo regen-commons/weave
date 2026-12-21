@@ -1,0 +1,319 @@
+{
+  "version": 2,
+  "id": "2026-12-17-freshness-098",
+  "fundId": "rech45m3XeRZIEcmi",
+  "programId": "young-civil-societies-for-democracy",
+  "reviewedOn": "2026-12-17",
+  "reason": "EVZ now expects the next call in spring 2027.",
+  "changedFields": [
+    "application",
+    "evidence"
+  ],
+  "changedPaths": [
+    "application.note"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        "https://www.stiftung-evz.de/en/what-we-support/young-civil-societies-for-democracy/"
+      ]
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Deadline shown as 15 October without verified year/timezone in reviewed text. No machine deadline inferred; submissions outside the relevant window not accepted.",
+      "after": "The next call is expected in spring 2027. The October 15 reference has no confirmed year or time zone. Check the next call before submitting."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Deadline shown as 15 October without verified year/timezone in reviewed text. No machine deadline inferred; submissions outside the relevant window not accepted.",
+      "after": "The next call is expected in spring 2027. The October 15 reference has no confirmed year or time zone. Check the next call before submitting."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Deadline shown as 15 October without verified year/timezone in reviewed text. No machine deadline inferred; submissions outside the relevant window not accepted.",
+      "after": "The next call is expected in spring 2027. The October 15 reference has no confirmed year or time zone. Check the next call before submitting."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.stiftung-evz.de/en/what-we-support/young-civil-societies-for-democracy/",
+          "fields": [
+            "application.note"
+          ],
+          "checkedOn": "2026-12-17",
+          "note": "EVZ now expects the next call in spring 2027."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.stiftung-evz.de/en/what-we-support/young-civil-societies-for-democracy/",
+          "title": "EVZ, Young Civil Societies for Democracy",
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "19db564c461cb65ca996e5b01e79f4217c04da526ae354c73b9cf1e73a2ea0b2",
+  "sources": [
+    {
+      "url": "https://www.stiftung-evz.de/en/what-we-support/young-civil-societies-for-democracy/",
+      "title": "EVZ, Young Civil Societies for Democracy",
+      "checkedOn": "2026-12-17"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/expanded-0.json",
+      "keys": [
+        64,
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Deadline shown as 15 October without verified year/timezone in reviewed text. No machine deadline inferred; submissions outside the relevant window not accepted.",
+          "after": "The next call is expected in spring 2027. The October 15 reference has no confirmed year or time zone. Check the next call before submitting."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 1,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.stiftung-evz.de/en/what-we-support/young-civil-societies-for-democracy/",
+              "fields": [
+                "application.note"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "EVZ now expects the next call in spring 2027."
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "06e6f1ff627a25bbf8702637229bc26eac7f59aa7cb291dffcda37838af48e1d",
+      "afterSha256": "e93dcd5c27cc6dc7b030ff628e2b902ef8d9a808dcc29cc89dc9b4252385ecda"
+    },
+    {
+      "path": "research/expanded-0.json",
+      "keys": [
+        64,
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.stiftung-evz.de/en/what-we-support/young-civil-societies-for-democracy/",
+              "title": "EVZ, Young Civil Societies for Democracy",
+              "checkedOn": "2026-12-17"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "4c24e97deb2d1b956a08d7f99e9645250cee7095606e42008995c1b689d435d1",
+      "afterSha256": "b696681f815368ec59b4f8e9795471d11755929b471bd1519556fadac2b3ea00"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/expanded-0.json": "117c202084e630f3c4b2110d7525e1d8bf980c5f1c9a36d00e2218901b6311fb"
+  },
+  "expectedFundSha256": "5e476bb7b71df941eca7d182a71720eb61630dcffa81c76dedc3bcd651567c67",
+  "priorFundRecord": {
+    "id": "rech45m3XeRZIEcmi",
+    "name": "Foundation EVZ (Remembrance, Responsibility & Future)",
+    "displayName": "Foundation EVZ (Remembrance, Responsibility & Future)",
+    "program": "Young Civil Societies for Democracy",
+    "description": "Supports remembrance of Nazi persecution, human rights, democracy and civil society through distinct funding programmes.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Gender & racial equity",
+      "Health & wellbeing",
+      "Peace & safety",
+      "Governance & civic engagement",
+      "Children & youth",
+      "Education & childhood development",
+      "Human rights"
+    ],
+    "regions": [
+      "Europe",
+      "Middle East"
+    ],
+    "approaches": [
+      "Trust",
+      "Collaboration"
+    ],
+    "grantBands": [
+      "Small",
+      "Medium"
+    ],
+    "website": "https://www.stiftung-evz.de/en",
+    "evidenceUrl": "https://www.stiftung-evz.de/en",
+    "additionalSources": [
+      "https://www.stiftung-evz.de/en/what-we-support/young-civil-societies-for-democracy/"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "unconfirmed",
+    "accessDetail": "Deadline shown as 15 October without verified year/timezone in reviewed text. No machine deadline inferred; submissions outside the relevant window not accepted.",
+    "amount": "No current per-award range or fixed duration verified.",
+    "timing": "Deadline shown as 15 October without verified year/timezone in reviewed text. No machine deadline inferred; submissions outside the relevant window not accepted.",
+    "deadlineDate": null,
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [],
+    "fieldsFilled": 12,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "rech45m3XeRZIEcmi",
+      "researchedOn": "2026-10-15",
+      "name": "Foundation EVZ (Remembrance, Responsibility & Future)",
+      "summary": "Supports remembrance of Nazi persecution, human rights, democracy and civil society through distinct funding programmes.",
+      "themes": [
+        "Historical memory",
+        "Human rights",
+        "Democracy"
+      ],
+      "regions": [
+        "Europe",
+        "Middle East"
+      ],
+      "focus": [
+        "Historical memory",
+        "Human rights",
+        "Democracy"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "young-civil-societies-for-democracy",
+          "name": "Young Civil Societies for Democracy",
+          "instrument": "grant",
+          "focus": [
+            "Historical memory",
+            "Human rights",
+            "Democracy"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Programme body names organisations in Germany, Poland, Czech Republic and Ukraine and Belarusian exile communities; header additionally mentions Georgia. Confirm current guideline.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Youth education organisation"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [],
+            "exclusions": []
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "not_stated",
+            "note": "No current per-award range or fixed duration verified."
+          },
+          "application": {
+            "route": "unconfirmed",
+            "url": "https://www.stiftung-evz.de/en/what-we-support/young-civil-societies-for-democracy/",
+            "opensOn": null,
+            "closesOn": null,
+            "deadlineInstant": null,
+            "note": "Deadline shown as 15 October without verified year/timezone in reviewed text. No machine deadline inferred; submissions outside the relevant window not accepted."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.name",
+                "programs.0.applicants",
+                "programs.0.geography",
+                "programs.0.application"
+              ],
+              "url": "https://www.stiftung-evz.de/en/what-we-support/young-civil-societies-for-democracy/",
+              "note": "Program or grantmaking policy provides the stated terms; missing fields remain unknown.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "Fiscal sponsorship unless explicitly described",
+            "Unstated award terms and cost restrictions require confirmation"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.stiftung-evz.de/en",
+          "title": "Foundation Remembrance, Responsibility and Future (EVZ Foundation)",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.stiftung-evz.de/en/what-we-support/young-civil-societies-for-democracy/",
+          "title": "Support program “Young Civil Societies for Democracy”",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "Explicit conflict between programme body and repeated site header country lists. Full call-year eligibility and current status need confirmation.",
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://www.stiftung-evz.de/en",
+          "note": "Official source describes the mission and activities summarised here.",
+          "checkedOn": "2026-10-15"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "young-civil-societies-for-democracy"
+  }
+}

@@ -844,35 +844,6 @@
       "checkedOn": "2026-10-15"
     },
     {
-      "fundId": "rec9fBEyvIAOuPbVi",
-      "programId": "climate-smart-communities-initiative2027",
-      "field": "workCountries",
-      "operator": "only",
-      "values": [
-        "US",
-        "PR",
-        "VI",
-        "GU",
-        "MP",
-        "AS"
-      ],
-      "reason": "The2027 CSCI call exhaustively limits projects and partners to US states, DC and the named US territories.",
-      "sourceUrl": "https://climatesmartcommunity.org/Funding/",
-      "checkedOn": "2026-10-15"
-    },
-    {
-      "fundId": "rec9fBEyvIAOuPbVi",
-      "programId": "climate-smart-communities-initiative2027",
-      "field": "applicantType",
-      "operator": "exclude",
-      "values": [
-        "public-body"
-      ],
-      "reason": "CSCI explicitly cannot make awards directly to government agencies; the adaptation practitioner receives the award.",
-      "sourceUrl": "https://climatesmartcommunity.org/Funding/",
-      "checkedOn": "2026-10-15"
-    },
-    {
       "fundId": "recIHYWXmBakUeMjs",
       "programId": "survivor-leadership-fund-nepal2026",
       "field": "applicantBaseCountry",

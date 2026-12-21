@@ -1,0 +1,367 @@
+{
+  "version": 2,
+  "id": "2026-12-17-freshness-109",
+  "fundId": "reciJ2vBOeJMProix",
+  "programId": "children-and-youth-grantmaking",
+  "reviewedOn": "2026-12-17",
+  "reason": "The December inquiry deadline passed. The July 2027 decision calendar gives the next general inquiry cutoff.",
+  "changedFields": [
+    "application",
+    "evidence"
+  ],
+  "changedPaths": [
+    "application.closesOn",
+    "application.note"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        "https://grable.org/apply-for-a-grant/"
+      ]
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Inquiry form first; full proposals only after invitation. Next published inquiry deadline December10,2026 for March2027 decisions.",
+      "after": "For July 2027 decisions, submit an inquiry by April 10, 2027. Invited proposals are due May 10. For March decisions, the December 10 inquiry deadline has passed and invited proposals are due January 15, 2027. Summer program requests have separate rolling review from January to April. No cutoff time or zone is stated."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Inquiry form first; full proposals only after invitation. Next published inquiry deadline December10,2026 for March2027 decisions.",
+      "after": "For July 2027 decisions, submit an inquiry by April 10, 2027. Invited proposals are due May 10. For March decisions, the December 10 inquiry deadline has passed and invited proposals are due January 15, 2027. Summer program requests have separate rolling review from January to April. No cutoff time or zone is stated."
+    },
+    {
+      "keys": [
+        "deadlineDate"
+      ],
+      "before": "2026-12-10",
+      "after": "2027-04-10"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "closesOn"
+      ],
+      "before": "2026-12-10",
+      "after": "2027-04-10"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Inquiry form first; full proposals only after invitation. Next published inquiry deadline December10,2026 for March2027 decisions.",
+      "after": "For July 2027 decisions, submit an inquiry by April 10, 2027. Invited proposals are due May 10. For March decisions, the December 10 inquiry deadline has passed and invited proposals are due January 15, 2027. Summer program requests have separate rolling review from January to April. No cutoff time or zone is stated."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 3,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://grable.org/apply-for-a-grant/",
+          "fields": [
+            "application.note",
+            "application.closesOn"
+          ],
+          "checkedOn": "2026-12-17",
+          "note": "The December inquiry deadline passed. The July 2027 decision calendar gives the next general inquiry cutoff."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://grable.org/apply-for-a-grant/",
+          "title": "Grable Foundation grant calendar",
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "598fda10716b6201453098e914c48cd80d5e59653ffc2cc5e891be802e7521f9",
+  "sources": [
+    {
+      "url": "https://grable.org/apply-for-a-grant/",
+      "title": "Grable Foundation grant calendar",
+      "checkedOn": "2026-12-17"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/expanded-1.json",
+      "keys": [
+        163,
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "closesOn"
+          ],
+          "before": "2026-12-10",
+          "after": "2027-04-10"
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Inquiry form first; full proposals only after invitation. Next published inquiry deadline December10,2026 for March2027 decisions.",
+          "after": "For July 2027 decisions, submit an inquiry by April 10, 2027. Invited proposals are due May 10. For March decisions, the December 10 inquiry deadline has passed and invited proposals are due January 15, 2027. Summer program requests have separate rolling review from January to April. No cutoff time or zone is stated."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 3,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://grable.org/apply-for-a-grant/",
+              "fields": [
+                "application.note",
+                "application.closesOn"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "The December inquiry deadline passed. The July 2027 decision calendar gives the next general inquiry cutoff."
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "49c6babae319bc26757ca23ff2c72d3feddf92558efd621a5bab0dcd8c59df54",
+      "afterSha256": "70cde6204fbae0936cdb46b539eaf0ffda3d46d8b08a95cb9b49892a3f4d1609"
+    },
+    {
+      "path": "research/expanded-1.json",
+      "keys": [
+        163,
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://grable.org/apply-for-a-grant/",
+              "title": "Grable Foundation grant calendar",
+              "checkedOn": "2026-12-17"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "0d463af4ff1b08626ab5e1cbb9b99fe4146c866edd4aabd5b1702b9cec1cf276",
+      "afterSha256": "1ccda4f0a9ea47e533cac40ea66475c179dec496e80d7c9fa8ce3cf60880dce9"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/expanded-1.json": "201602f777d3fcbc2abc1578716605cff7352c56c9a103e1dabf65ad681bc1ec"
+  },
+  "expectedFundSha256": "91fb4b96b13f59a89621c2e0688952610cb0b91a7a06a511cd9fd458564b2abf",
+  "priorFundRecord": {
+    "id": "reciJ2vBOeJMProix",
+    "name": "The Grable Foundation",
+    "displayName": "The Grable Foundation",
+    "program": "Children and youth grantmaking",
+    "description": "Supports organizations improving children’s and young people’s lives in the Pittsburgh region through learning, education and community experiences.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Children & youth",
+      "Education & childhood development",
+      "Arts & culture",
+      "Health & wellbeing"
+    ],
+    "regions": [
+      "North America"
+    ],
+    "approaches": [
+      "Collaboration",
+      "Ecosystems",
+      "Equity",
+      "Peer learning"
+    ],
+    "grantBands": [
+      "Small",
+      "Medium",
+      "Large",
+      "Very large"
+    ],
+    "website": "https://grable.org",
+    "evidenceUrl": "https://grable.org/",
+    "additionalSources": [
+      "https://grable.org/apply-for-a-grant/"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "inquiry",
+    "accessDetail": "Inquiry form first; full proposals only after invitation. Next published inquiry deadline December10,2026 for March2027 decisions.",
+    "amount": "No per-award amount or duration established.",
+    "timing": "Inquiry form first; full proposals only after invitation. Next published inquiry deadline December10,2026 for March2027 decisions.",
+    "deadlineDate": "2026-12-10",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-25",
+    "qualityFlags": [],
+    "fieldsFilled": 10,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "reciJ2vBOeJMProix",
+      "researchedOn": "2026-10-25",
+      "name": "The Grable Foundation",
+      "summary": "Supports organizations improving children’s and young people’s lives in the Pittsburgh region through learning, education and community experiences.",
+      "themes": [],
+      "regions": [
+        "North America"
+      ],
+      "focus": [
+        "children and youth",
+        "education",
+        "learning environments",
+        "Pittsburgh"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "children-and-youth-grantmaking",
+          "name": "Children and youth grantmaking",
+          "instrument": "grant",
+          "focus": [
+            "children and youth",
+            "education",
+            "learning environments",
+            "Pittsburgh"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Greater Pittsburgh is the program focus. Requests from organizations or schools outside southwestern Pennsylvania require an invitation; this exception remains available.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Improves children’s lives in greater Pittsburgh.",
+              "Organizations outside southwestern Pennsylvania require invitation."
+            ],
+            "exclusions": [
+              "Individual applicants."
+            ]
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "not_stated",
+            "note": "No per-award amount or duration established."
+          },
+          "application": {
+            "route": "inquiry",
+            "url": "https://grable.org/apply-for-a-grant/",
+            "opensOn": null,
+            "closesOn": "2026-12-10",
+            "deadlineInstant": null,
+            "note": "Inquiry form first; full proposals only after invitation. Next published inquiry deadline December10,2026 for March2027 decisions."
+          },
+          "costs": {
+            "supported": [
+              "Justified direct administrative project expenses"
+            ],
+            "excluded": [
+              "Percentage-based indirect or overhead assessments"
+            ]
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.application",
+                "programs.0.applicants",
+                "programs.0.geography",
+                "programs.0.costs"
+              ],
+              "url": "https://grable.org/apply-for-a-grant/",
+              "note": "Official guidance establishes the access and conditions recorded; missing values remain unverified.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "fields": [
+                "programs.0.focus"
+              ],
+              "url": "https://grable.org/",
+              "note": "The reviewed official funder or program overview supports the listed focus.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "fields": [
+                "geography",
+                "applicants.requirements"
+              ],
+              "url": "https://grable.org/apply-for-a-grant/",
+              "note": "Greater Pittsburgh is the program focus. Requests from organizations or schools outside southwestern Pennsylvania require an invitation; this exception remains available.",
+              "checkedOn": "2026-10-25"
+            }
+          ],
+          "unknowns": [
+            "Award size, legal/fiscal-sponsor policy and invitation exceptions require confirmation."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://grable.org/",
+          "title": "Grable - Dedicated to changing the lives of children and youth. Menu",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://grable.org/apply-for-a-grant/",
+          "title": "Children and youth grantmaking — official program guidance",
+          "checkedOn": "2026-10-25"
+        }
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus"
+          ],
+          "url": "https://grable.org/",
+          "note": "Supports organizations improving children’s and young people’s lives in the Pittsburgh region through learning, education and community experiences.",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "Reviewed the official overview and program guidance below. Missing terms remain unknown; check the cited source before applying. Geographic screening follow-up on 2026-10-25: Greater Pittsburgh is the program focus. Requests from organizations or schools outside southwestern Pennsylvania require an invitation; this exception remains available."
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "children-and-youth-grantmaking"
+  }
+}

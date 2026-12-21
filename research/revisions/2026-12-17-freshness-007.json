@@ -1,0 +1,561 @@
+{
+  "version": 2,
+  "id": "2026-12-17-freshness-007",
+  "fundId": "local-neh",
+  "programId": "neh-public-humanities-dec2026",
+  "reviewedOn": "2026-12-17",
+  "reason": "NEH and Grants.gov mark the December 16 competition closed. The amended notice resolves the project start and sponsor questions.",
+  "changedFields": [
+    "applicants",
+    "award",
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "applicants.requirements",
+    "application.note",
+    "application.route",
+    "award.basis",
+    "unknowns"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        "https://www.neh.gov/grants/public/public-humanities-projects",
+        "https://simpler.grants.gov/opportunity/502a1727-5555-4ce5-b929-2f3d78a884a9",
+        "https://www.neh.gov/sites/default/files/2026-10/Public%20Humanities%20Projects%202026%20NOFO.pdf"
+      ]
+    },
+    {
+      "keys": [
+        "access"
+      ],
+      "before": "open",
+      "after": "closed"
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Deadline December 16, 11:59 pm Eastern. Follow the amended NOFO; the opportunity number still contains December 9. NOFO project start begins November 2027 while overview says October.",
+      "after": "Applications closed December 16, 2026 at 11:59 p.m. Eastern. The amended notice controls despite the December 9 number. Projects start between November 1, 2027 and March 1, 2028."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Deadline December 16, 11:59 pm Eastern. Follow the amended NOFO; the opportunity number still contains December 9. NOFO project start begins November 2027 while overview says October.",
+      "after": "Applications closed December 16, 2026 at 11:59 p.m. Eastern. The amended notice controls despite the December 9 number. Projects start between November 1, 2027 and March 1, 2028."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "applicants",
+        "requirements"
+      ],
+      "at": 3,
+      "removed": [],
+      "added": [
+        "The applicant must contribute substantively. A fiscal sponsor cannot apply on behalf of an ineligible organization."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "award",
+        "basis"
+      ],
+      "before": "current_offer",
+      "after": "historical"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "route"
+      ],
+      "before": "open",
+      "after": "closed"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Deadline December 16, 11:59 pm Eastern. Follow the amended NOFO; the opportunity number still contains December 9. NOFO project start begins November 2027 while overview says October.",
+      "after": "Applications closed December 16, 2026 at 11:59 p.m. Eastern. The amended notice controls despite the December 9 number. Projects start between November 1, 2027 and March 1, 2028."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.neh.gov/grants/public/public-humanities-projects",
+          "fields": [
+            "application.route",
+            "application.note",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-17",
+          "note": "NEH marks the cycle past its deadline and gives November 1, 2027 as the earliest start."
+        },
+        {
+          "url": "https://simpler.grants.gov/opportunity/502a1727-5555-4ce5-b929-2f3d78a884a9",
+          "fields": [
+            "application.route",
+            "award.basis"
+          ],
+          "checkedOn": "2026-12-17",
+          "note": "The listing marks the opportunity closed December 16, 2026."
+        },
+        {
+          "url": "https://www.neh.gov/sites/default/files/2026-10/Public%20Humanities%20Projects%202026%20NOFO.pdf",
+          "fields": [
+            "application.closesOn",
+            "application.deadlineInstant",
+            "application.note",
+            "applicants.requirements",
+            "unknowns",
+            "award.basis"
+          ],
+          "checkedOn": "2026-12-17",
+          "note": "The amended notice gives the Eastern cutoff, the project start range and limits on fiscal agents and sponsors."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "unknowns"
+      ],
+      "at": 0,
+      "removed": [
+        "Project-start discrepancy, fiscal sponsorship and category-specific limitations",
+        "Fiscal sponsorship not established"
+      ],
+      "added": [
+        "Check category-specific restrictions in the amended notice. A fiscal sponsor cannot apply on behalf of an ineligible organization. A fiscal agent alone does not qualify."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.neh.gov/grants/public/public-humanities-projects",
+          "title": "NEH Public Humanities Projects",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://simpler.grants.gov/opportunity/502a1727-5555-4ce5-b929-2f3d78a884a9",
+          "title": "Grants.gov, Public Humanities Projects",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.neh.gov/sites/default/files/2026-10/Public%20Humanities%20Projects%202026%20NOFO.pdf",
+          "title": "Amended Public Humanities Projects notice",
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "e061add41f2e50ca60dca3246c21c12f12cfaa99be8d25baec5cb185dfe77064",
+  "sources": [
+    {
+      "url": "https://www.neh.gov/grants/public/public-humanities-projects",
+      "title": "NEH Public Humanities Projects",
+      "checkedOn": "2026-12-17"
+    },
+    {
+      "url": "https://simpler.grants.gov/opportunity/502a1727-5555-4ce5-b929-2f3d78a884a9",
+      "title": "Grants.gov, Public Humanities Projects",
+      "checkedOn": "2026-12-17"
+    },
+    {
+      "url": "https://www.neh.gov/sites/default/files/2026-10/Public%20Humanities%20Projects%202026%20NOFO.pdf",
+      "title": "Amended Public Humanities Projects notice",
+      "checkedOn": "2026-12-17"
+    }
+  ],
+  "screening": {
+    "conditions": [],
+    "rules": []
+  },
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        87,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "applicants",
+            "requirements"
+          ],
+          "at": 3,
+          "removed": [],
+          "added": [
+            "The applicant must contribute substantively. A fiscal sponsor cannot apply on behalf of an ineligible organization."
+          ]
+        },
+        {
+          "keys": [
+            "award",
+            "basis"
+          ],
+          "before": "current_offer",
+          "after": "historical"
+        },
+        {
+          "keys": [
+            "application",
+            "route"
+          ],
+          "before": "open",
+          "after": "closed"
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Deadline December 16, 11:59 pm Eastern. Follow the amended NOFO; the opportunity number still contains December 9. NOFO project start begins November 2027 while overview says October.",
+          "after": "Applications closed December 16, 2026 at 11:59 p.m. Eastern. The amended notice controls despite the December 9 number. Projects start between November 1, 2027 and March 1, 2028."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.neh.gov/grants/public/public-humanities-projects",
+              "fields": [
+                "application.route",
+                "application.note",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "NEH marks the cycle past its deadline and gives November 1, 2027 as the earliest start."
+            },
+            {
+              "url": "https://simpler.grants.gov/opportunity/502a1727-5555-4ce5-b929-2f3d78a884a9",
+              "fields": [
+                "application.route",
+                "award.basis"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "The listing marks the opportunity closed December 16, 2026."
+            },
+            {
+              "url": "https://www.neh.gov/sites/default/files/2026-10/Public%20Humanities%20Projects%202026%20NOFO.pdf",
+              "fields": [
+                "application.closesOn",
+                "application.deadlineInstant",
+                "application.note",
+                "applicants.requirements",
+                "unknowns",
+                "award.basis"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "The amended notice gives the Eastern cutoff, the project start range and limits on fiscal agents and sponsors."
+            }
+          ]
+        },
+        {
+          "keys": [
+            "unknowns"
+          ],
+          "at": 0,
+          "removed": [
+            "Project-start discrepancy, fiscal sponsorship and category-specific limitations",
+            "Fiscal sponsorship not established"
+          ],
+          "added": [
+            "Check category-specific restrictions in the amended notice. A fiscal sponsor cannot apply on behalf of an ineligible organization. A fiscal agent alone does not qualify."
+          ]
+        }
+      ],
+      "beforeSha256": "9cd74fa175dfb354dc4b962de2db60d529c0d0d7c021b797e2d1e9eb2f51d234",
+      "afterSha256": "19219bd1569192cb2ccd891d88b01b5f65c45c7c3eb2d69ae90ec501cd0a9472"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        87,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.neh.gov/grants/public/public-humanities-projects",
+              "title": "NEH Public Humanities Projects",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://simpler.grants.gov/opportunity/502a1727-5555-4ce5-b929-2f3d78a884a9",
+              "title": "Grants.gov, Public Humanities Projects",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://www.neh.gov/sites/default/files/2026-10/Public%20Humanities%20Projects%202026%20NOFO.pdf",
+              "title": "Amended Public Humanities Projects notice",
+              "checkedOn": "2026-12-17"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "901bfd6fc3529d96b3047c3592193f82ac2a06e5cdbc98f09c27a10f5cd4dce3",
+      "afterSha256": "b1827561416e0b9b18148d2f3e62c3b404c3adb15d397ea3b639d153e237d6ee"
+    },
+    {
+      "path": "research/program-conditions.json",
+      "keys": [
+        "conditions"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 195,
+          "removed": [
+            {
+              "id": "neh-public-humanities-dec2026-requirement-1",
+              "fundId": "local-neh",
+              "programId": "neh-public-humanities-dec2026",
+              "category": "manual",
+              "kind": "prerequisite",
+              "requirement": "Eligible US nonprofit, accredited public/nonprofit higher education institution, state/local agency or federally recognized tribe",
+              "sourceUrl": "https://www.neh.gov/grants/public/public-humanities-projects",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "id": "neh-public-humanities-dec2026-requirement-2",
+              "fundId": "local-neh",
+              "programId": "neh-public-humanities-dec2026",
+              "category": "manual",
+              "kind": "prerequisite",
+              "requirement": "Current SAM.gov and Grants.gov registrations",
+              "sourceUrl": "https://www.neh.gov/grants/public/public-humanities-projects",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "id": "neh-public-humanities-dec2026-requirement-3",
+              "fundId": "local-neh",
+              "programId": "neh-public-humanities-dec2026",
+              "category": "manual",
+              "kind": "prerequisite",
+              "requirement": "Named humanities scholars with commitment letters; lecture/forum proposals must address NOFO interest areas",
+              "sourceUrl": "https://www.neh.gov/grants/public/public-humanities-projects",
+              "checkedOn": "2026-10-29"
+            }
+          ],
+          "added": []
+        }
+      ],
+      "beforeSha256": "53a85eb18af825ac457fb338e1108256f67b88e0dbdc22284fb205c6618cfc38",
+      "afterSha256": "0d60ceb3bd506625467e515a90134c707a9a20c7adb04ab563920f40591a50b0"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/program-conditions.json": "2b3339c10462e06582b47a9a4f43b324dd447857389d401072c2eb0baca99fc0",
+    "research/supplemental-funders.json": "b33c24459c400c0e950cc1b0defe46e874095b34efde96d1699163aa9884002f"
+  },
+  "expectedFundSha256": "bb62d87db3eb8af4f6a677fe9ce799ed4c4ca684bfa2f554fc88d49696133b30",
+  "priorFundRecord": {
+    "id": "local-neh",
+    "name": "National Endowment for the Humanities",
+    "displayName": "National Endowment for the Humanities",
+    "program": "Public Humanities Projects: December 2026",
+    "description": "Funding and support for Public humanities. See each program for availability, conditions and unresolved terms.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Public humanities"
+    ],
+    "regions": [
+      "North America"
+    ],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://www.neh.gov/grants/public/public-humanities-projects",
+    "evidenceUrl": "https://www.neh.gov/grants/public/public-humanities-projects",
+    "additionalSources": [
+      "https://www.neh.gov/sites/default/files/2026-10/Public%20Humanities%20Projects%202026%20NOFO.pdf"
+    ],
+    "sourceUrl": "https://www.neh.gov/grants/public/public-humanities-projects",
+    "access": "open",
+    "accessDetail": "Deadline December 16, 11:59 pm Eastern. Follow the amended NOFO; the opportunity number still contains December 9. NOFO project start begins November 2027 while overview says October.",
+    "amount": "Planning up to USD 75,000; implementation up to USD 500,000; exceptional Chairman's awards up to USD 2 million. No required match.",
+    "timing": "Deadline December 16, 11:59 pm Eastern. Follow the amended NOFO; the opportunity number still contains December 9. NOFO project start begins November 2027 while overview says October.",
+    "deadlineDate": "2026-12-16",
+    "deadlineInstant": "2026-12-17T04:59:00Z",
+    "verifiedOn": "2026-10-29",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "history-verification-2026-10-29",
+      "candidateId": "history-lead-081",
+      "upstreamRecordId": null,
+      "aliases": "National Endowment for the Humanities"
+    },
+    "enrichment": {
+      "sourceRecordId": "local-neh",
+      "researchedOn": "2026-10-29",
+      "name": "National Endowment for the Humanities",
+      "summary": "Funding and support for Public humanities. See each program for availability, conditions and unresolved terms.",
+      "themes": [
+        "Public humanities"
+      ],
+      "regions": [
+        "North America"
+      ],
+      "programs": [
+        {
+          "id": "neh-public-humanities-dec2026",
+          "name": "Public Humanities Projects: December 2026",
+          "instrument": "grant",
+          "focus": [
+            "Public humanities"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [
+              "US"
+            ],
+            "applicantCountries": [],
+            "scope": "Work scope: US. Applicant domicile rules not fully established.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Eligible US nonprofit, accredited public/nonprofit higher education institution, state/local agency or federally recognized tribe",
+              "Current SAM.gov and Grants.gov registrations",
+              "Named humanities scholars with commitment letters; lecture/forum proposals must address NOFO interest areas"
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "USD",
+            "min": null,
+            "max": 500000,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "Planning up to USD 75,000; implementation up to USD 500,000; exceptional Chairman's awards up to USD 2 million. No required match."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://www.neh.gov/grants/public/public-humanities-projects",
+            "opensOn": "2026-10-15",
+            "closesOn": "2026-12-16",
+            "deadlineInstant": "2026-12-17T04:59:00Z",
+            "note": "Deadline December 16, 11:59 pm Eastern. Follow the amended NOFO; the opportunity number still contains December 9. NOFO project start begins November 2027 while overview says October."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "focus",
+                "application",
+                "applicants",
+                "geography",
+                "award"
+              ],
+              "url": "https://www.neh.gov/grants/public/public-humanities-projects",
+              "note": "Official program evidence for the stated terms; limits and source conflicts remain in application notes and unknowns.",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "fields": [
+                "application"
+              ],
+              "url": "https://www.neh.gov/sites/default/files/2026-10/Public%20Humanities%20Projects%202026%20NOFO.pdf",
+              "note": "Supplementary official context; see application notes for the source comparison.",
+              "checkedOn": "2026-10-29"
+            }
+          ],
+          "unknowns": [
+            "Project-start discrepancy, fiscal sponsorship and category-specific limitations",
+            "Fiscal sponsorship not established"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.neh.gov/grants/public/public-humanities-projects",
+          "title": "Public Humanities Projects — December 2026",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://www.neh.gov/sites/default/files/2026-10/Public%20Humanities%20Projects%202026%20NOFO.pdf",
+          "title": "Public Humanities Projects — December 2026 — supplementary official evidence",
+          "checkedOn": "2026-10-29"
+        }
+      ],
+      "researchNotes": "Public official-source review of historical leads. This records the named programs only; closed rounds and unresolved terms remain explicit.",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Public humanities"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://www.neh.gov/grants/public/public-humanities-projects",
+          "note": "Official program scope; detailed terms are attached to each program.",
+          "checkedOn": "2026-10-29"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "neh-public-humanities-dec2026"
+  }
+}

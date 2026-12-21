@@ -71,10 +71,14 @@ function inputBeforeTargetedDiscovery(path,value) {
 export function catalogWithoutCodeSupply(data) {
   const restored=catalogBeforeTargetedDiscovery(data);
   const fund=restored.funds.find(f=>f.id===fundId);
+  undoCodeSupply(fund);
+  return restored;
+}
+
+export function undoCodeSupply(fund) {
   assert.deepEqual(fund.enrichment.programs.pop(),addition.program,'CodeSupply addition');
   assert.deepEqual(fund.enrichment.sources.splice(-addition.sources.length),addition.sources,'CodeSupply source additions');
   fund.additionalSources=fund.enrichment.sources.slice(1).map(s=>s.url);
-  return restored;
 }
 
 // Tests with an October or November clock need the terms and screening that

@@ -1,0 +1,568 @@
+{
+  "version": 2,
+  "id": "2026-12-17-freshness-141",
+  "fundId": "local-walmart",
+  "programId": "walmart-spark-good-cycle3-2026",
+  "reviewedOn": "2026-12-17",
+  "reason": "The FY27 guidelines distinguish the last day to submit from the end of cycle 3.",
+  "changedFields": [
+    "award",
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.closesOn",
+    "application.note",
+    "application.route",
+    "application.url",
+    "award.basis",
+    "unknowns"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        "https://www.walmart.org/sparkgood/Join-Spark-Good/program/local-grants",
+        "https://www.walmart.org/content/walmart-org/en_us/sparkgood/Join-Spark-Good/program/local-grants.html"
+      ]
+    },
+    {
+      "keys": [
+        "access"
+      ],
+      "before": "open",
+      "after": "closed"
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "FY27 cycle 3 corresponds to the calendar-2026 grant year. Electronic payment setup and nondiscrimination/reputation rules apply.",
+      "after": "November 30, 2026 was the last submission day for FY27. Cycle 3 ends December 31. Walmart gives no cutoff hour or time zone. Only an authorized user of a Deed-verified Spark Good account could apply."
+    },
+    {
+      "keys": [
+        "amount"
+      ],
+      "before": "USD 250–5000",
+      "after": "Historical USD 250–5000"
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "FY27 cycle 3 corresponds to the calendar-2026 grant year. Electronic payment setup and nondiscrimination/reputation rules apply.",
+      "after": "November 30, 2026 was the last submission day for FY27. Cycle 3 ends December 31. Walmart gives no cutoff hour or time zone. Only an authorized user of a Deed-verified Spark Good account could apply."
+    },
+    {
+      "keys": [
+        "deadlineDate"
+      ],
+      "before": "2026-12-31",
+      "after": "2026-11-30"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "award",
+        "basis"
+      ],
+      "before": "current_offer",
+      "after": "historical"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "route"
+      ],
+      "before": "open",
+      "after": "closed"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "url"
+      ],
+      "before": "https://www.walmart.org/sg/Join-Spark-Good/program/local-grants",
+      "after": "https://www.walmart.org/sparkgood/Join-Spark-Good/program/local-grants"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "closesOn"
+      ],
+      "before": "2026-12-31",
+      "after": "2026-11-30"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "FY27 cycle 3 corresponds to the calendar-2026 grant year. Electronic payment setup and nondiscrimination/reputation rules apply.",
+      "after": "November 30, 2026 was the last submission day for FY27. Cycle 3 ends December 31. Walmart gives no cutoff hour or time zone. Only an authorized user of a Deed-verified Spark Good account could apply."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 3,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.walmart.org/sparkgood/Join-Spark-Good/program/local-grants",
+          "fields": [
+            "application.url",
+            "application.route",
+            "application.closesOn",
+            "application.note",
+            "award.basis",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-17",
+          "note": "November 30 is the explicit last submission day. The cycle continues through December 31."
+        },
+        {
+          "url": "https://www.walmart.org/content/walmart-org/en_us/sparkgood/Join-Spark-Good/program/local-grants.html",
+          "fields": [
+            "application.note",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-17",
+          "note": "The second rendering gives the same dates and account requirements."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "unknowns"
+      ],
+      "at": 0,
+      "removed": [
+        "Cutoff timezone, local facility decisions and organization-specific verification",
+        "Fiscal sponsorship not established"
+      ],
+      "added": [
+        "Walmart lists December 31 as the cycle end but separately sets November 30 as the submission cutoff. No later submission window or exact cutoff time was verified.",
+        "Facility decisions and fiscal sponsorship remain unconfirmed."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 3,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.walmart.org/sparkgood/Join-Spark-Good/program/local-grants",
+          "title": "Walmart Spark Good Local Grants, FY27 guidelines",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.walmart.org/content/walmart-org/en_us/sparkgood/Join-Spark-Good/program/local-grants.html",
+          "title": "Walmart, Local Grants program guidelines",
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "3f1c18ce9b65d0ce4b1a278fcef738a71d4c0cd9b3838822712202ae36eb6a31",
+  "sources": [
+    {
+      "url": "https://www.walmart.org/sparkgood/Join-Spark-Good/program/local-grants",
+      "title": "Walmart Spark Good Local Grants, FY27 guidelines",
+      "checkedOn": "2026-12-17"
+    },
+    {
+      "url": "https://www.walmart.org/content/walmart-org/en_us/sparkgood/Join-Spark-Good/program/local-grants.html",
+      "title": "Walmart, Local Grants program guidelines",
+      "checkedOn": "2026-12-17"
+    }
+  ],
+  "screening": {
+    "conditions": [],
+    "rules": []
+  },
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        81,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "award",
+            "basis"
+          ],
+          "before": "current_offer",
+          "after": "historical"
+        },
+        {
+          "keys": [
+            "application",
+            "route"
+          ],
+          "before": "open",
+          "after": "closed"
+        },
+        {
+          "keys": [
+            "application",
+            "url"
+          ],
+          "before": "https://www.walmart.org/sg/Join-Spark-Good/program/local-grants",
+          "after": "https://www.walmart.org/sparkgood/Join-Spark-Good/program/local-grants"
+        },
+        {
+          "keys": [
+            "application",
+            "closesOn"
+          ],
+          "before": "2026-12-31",
+          "after": "2026-11-30"
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "FY27 cycle 3 corresponds to the calendar-2026 grant year. Electronic payment setup and nondiscrimination/reputation rules apply.",
+          "after": "November 30, 2026 was the last submission day for FY27. Cycle 3 ends December 31. Walmart gives no cutoff hour or time zone. Only an authorized user of a Deed-verified Spark Good account could apply."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 3,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.walmart.org/sparkgood/Join-Spark-Good/program/local-grants",
+              "fields": [
+                "application.url",
+                "application.route",
+                "application.closesOn",
+                "application.note",
+                "award.basis",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "November 30 is the explicit last submission day. The cycle continues through December 31."
+            },
+            {
+              "url": "https://www.walmart.org/content/walmart-org/en_us/sparkgood/Join-Spark-Good/program/local-grants.html",
+              "fields": [
+                "application.note",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "The second rendering gives the same dates and account requirements."
+            }
+          ]
+        },
+        {
+          "keys": [
+            "unknowns"
+          ],
+          "at": 0,
+          "removed": [
+            "Cutoff timezone, local facility decisions and organization-specific verification",
+            "Fiscal sponsorship not established"
+          ],
+          "added": [
+            "Walmart lists December 31 as the cycle end but separately sets November 30 as the submission cutoff. No later submission window or exact cutoff time was verified.",
+            "Facility decisions and fiscal sponsorship remain unconfirmed."
+          ]
+        }
+      ],
+      "beforeSha256": "da1423068172d22258efedebe00fd6cbe5bae87cda3cfe1c43abf2418e175477",
+      "afterSha256": "ce533c3b63964b0d09908f4b4badc0ed2c1b7622cc03dd9c40ce29d17eb67cbb"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        81,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 3,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.walmart.org/sparkgood/Join-Spark-Good/program/local-grants",
+              "title": "Walmart Spark Good Local Grants, FY27 guidelines",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://www.walmart.org/content/walmart-org/en_us/sparkgood/Join-Spark-Good/program/local-grants.html",
+              "title": "Walmart, Local Grants program guidelines",
+              "checkedOn": "2026-12-17"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "a838ff5105e3d4119b75e09fe32c57bdef169d7f4a91b57503bbee623127fa20",
+      "afterSha256": "7416eb82fe43ca498c4eba4da48eee15c15388a77fc85c99572cb7e7a79d850a"
+    },
+    {
+      "path": "research/program-conditions.json",
+      "keys": [
+        "conditions"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 176,
+          "removed": [
+            {
+              "id": "walmart-spark-good-cycle3-2026-requirement-1",
+              "fundId": "local-walmart",
+              "programId": "walmart-spark-good-cycle3-2026",
+              "category": "manual",
+              "kind": "prerequisite",
+              "requirement": "Eligible nonprofit, school, public or faith-based entity serving the same area as the facility",
+              "sourceUrl": "https://www.walmart.org/sg/Join-Spark-Good/program/local-grants",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "id": "walmart-spark-good-cycle3-2026-requirement-2",
+              "fundId": "local-walmart",
+              "programId": "walmart-spark-good-cycle3-2026",
+              "category": "manual",
+              "kind": "prerequisite",
+              "requirement": "Spark Good account and Deed verification; maximum 25 pending/approved applications",
+              "sourceUrl": "https://www.walmart.org/sg/Join-Spark-Good/program/local-grants",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "id": "walmart-spark-good-cycle3-2026-requirement-3",
+              "fundId": "local-walmart",
+              "programId": "walmart-spark-good-cycle3-2026",
+              "category": "manual",
+              "kind": "prerequisite",
+              "requirement": "No repeat award from the same facility in one fiscal year",
+              "sourceUrl": "https://www.walmart.org/sg/Join-Spark-Good/program/local-grants",
+              "checkedOn": "2026-10-29"
+            }
+          ],
+          "added": []
+        }
+      ],
+      "beforeSha256": "89d75843bebcc9e963388f02c14ab48a9cb222f101f3a46c94fed73aa3702f35",
+      "afterSha256": "ac9f2babbe19a3a3a885d2a6cbe0839cbefc412f3c6b380035b2bbc1026e4347"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/program-conditions.json": "fcc58c77ae07b0f6b8bad40f57a4755743a64bcbc64693928c4771cdb8c10f45",
+    "research/supplemental-funders.json": "99185113b3e7f4988b429cffc08b36925c22aff32033ddbb2afb1465b70e1833"
+  },
+  "expectedFundSha256": "e74441dbd1e1e672e2ddeb914a20286455045f67e2213da526834ebb40960b39",
+  "priorFundRecord": {
+    "id": "local-walmart",
+    "name": "Walmart",
+    "displayName": "Walmart",
+    "program": "Spark Good Local Grants: cycle 3, 2026",
+    "description": "Funding and support for Local community benefit. See each program for availability, conditions and unresolved terms.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Local community benefit"
+    ],
+    "regions": [
+      "North America"
+    ],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://www.walmart.org/sg/Join-Spark-Good/program/local-grants",
+    "evidenceUrl": "https://www.walmart.org/sg/Join-Spark-Good/program/local-grants",
+    "additionalSources": [
+      "https://www.walmart.org/what-we-do/strengthening-community/spark-good/spark-good-facility-giving",
+      "https://www.walmart.org/content/walmart-org/en_us/how-we-give/grant-eligibility.html"
+    ],
+    "sourceUrl": "https://www.walmart.org/sg/Join-Spark-Good/program/local-grants",
+    "access": "open",
+    "accessDetail": "FY27 cycle 3 corresponds to the calendar-2026 grant year. Electronic payment setup and nondiscrimination/reputation rules apply.",
+    "amount": "USD 250–5000",
+    "timing": "FY27 cycle 3 corresponds to the calendar-2026 grant year. Electronic payment setup and nondiscrimination/reputation rules apply.",
+    "deadlineDate": "2026-12-31",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-29",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "history-verification-2026-10-29",
+      "candidateId": "history-lead-075",
+      "upstreamRecordId": null,
+      "aliases": "Walmart"
+    },
+    "enrichment": {
+      "sourceRecordId": "local-walmart",
+      "researchedOn": "2026-10-29",
+      "name": "Walmart",
+      "summary": "Funding and support for Local community benefit. See each program for availability, conditions and unresolved terms.",
+      "themes": [
+        "Local community benefit"
+      ],
+      "regions": [
+        "North America"
+      ],
+      "programs": [
+        {
+          "id": "walmart-spark-good-cycle3-2026",
+          "name": "Spark Good Local Grants: cycle 3, 2026",
+          "instrument": "grant",
+          "focus": [
+            "Local community benefit"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [
+              "US"
+            ],
+            "applicantCountries": [],
+            "scope": "Work scope: US. Applicant domicile rules not fully established.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Eligible nonprofit, school, public or faith-based entity serving the same area as the facility",
+              "Spark Good account and Deed verification; maximum 25 pending/approved applications",
+              "No repeat award from the same facility in one fiscal year"
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "USD",
+            "min": 250,
+            "max": 5000,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": ""
+          },
+          "application": {
+            "route": "open",
+            "url": "https://www.walmart.org/sg/Join-Spark-Good/program/local-grants",
+            "opensOn": "2026-08-01",
+            "closesOn": "2026-12-31",
+            "deadlineInstant": null,
+            "note": "FY27 cycle 3 corresponds to the calendar-2026 grant year. Electronic payment setup and nondiscrimination/reputation rules apply."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "focus",
+                "application",
+                "applicants",
+                "geography",
+                "award"
+              ],
+              "url": "https://www.walmart.org/sg/Join-Spark-Good/program/local-grants",
+              "note": "Official program evidence for the stated terms; limits and source conflicts remain in application notes and unknowns.",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "fields": [
+                "application"
+              ],
+              "url": "https://www.walmart.org/what-we-do/strengthening-community/spark-good/spark-good-facility-giving",
+              "note": "Supplementary official context; see application notes for the source comparison.",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "fields": [
+                "application"
+              ],
+              "url": "https://www.walmart.org/content/walmart-org/en_us/how-we-give/grant-eligibility.html",
+              "note": "Supplementary official context; see application notes for the source comparison.",
+              "checkedOn": "2026-10-29"
+            }
+          ],
+          "unknowns": [
+            "Cutoff timezone, local facility decisions and organization-specific verification",
+            "Fiscal sponsorship not established"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.walmart.org/sg/Join-Spark-Good/program/local-grants",
+          "title": "Spark Good Local Grants — cycle 3, 2026",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://www.walmart.org/what-we-do/strengthening-community/spark-good/spark-good-facility-giving",
+          "title": "Spark Good Local Grants — cycle 3, 2026 — supplementary official evidence",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://www.walmart.org/content/walmart-org/en_us/how-we-give/grant-eligibility.html",
+          "title": "Spark Good Local Grants — cycle 3, 2026 — supplementary official evidence",
+          "checkedOn": "2026-10-29"
+        }
+      ],
+      "researchNotes": "Public official-source review of historical leads. This records the named programs only; closed rounds and unresolved terms remain explicit.",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Local community benefit"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://www.walmart.org/sg/Join-Spark-Good/program/local-grants",
+          "note": "Official program scope; detailed terms are attached to each program.",
+          "checkedOn": "2026-10-29"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "walmart-spark-good-cycle3-2026"
+  }
+}

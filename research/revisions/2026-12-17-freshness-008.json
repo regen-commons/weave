@@ -1,0 +1,381 @@
+{
+  "version": 2,
+  "id": "2026-12-17-freshness-008",
+  "fundId": "local-seeding-future",
+  "programId": "seeding-future-2027",
+  "reviewedOn": "2026-12-17",
+  "reason": "Replace the missing challenge page with the administrator’s application instructions.",
+  "changedFields": [
+    "application",
+    "evidence"
+  ],
+  "changedPaths": [
+    "application.note",
+    "application.url"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        "https://www.welthungerhilfe.org/global-food-system-challenge/your-application/",
+        "https://www.gfsc-apply.whh.org/"
+      ]
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Future call announced for January 1–February 15, 2027. Seed, Growth and Grand Prize have distinct maturity criteria.",
+      "after": "Apply January 1 to February 15, 2027. First-time applicants need a portal profile. Seed, Growth and Grand Prize awards have different maturity criteria. No exact cutoff time was verified."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Future call announced for January 1–February 15, 2027. Seed, Growth and Grand Prize have distinct maturity criteria.",
+      "after": "Apply January 1 to February 15, 2027. First-time applicants need a portal profile. Seed, Growth and Grand Prize awards have different maturity criteria. No exact cutoff time was verified."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "url"
+      ],
+      "before": "https://www.welthungerhilfe.org/global-food-system-challenge/f/",
+      "after": "https://www.welthungerhilfe.org/global-food-system-challenge/your-application/"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Future call announced for January 1–February 15, 2027. Seed, Growth and Grand Prize have distinct maturity criteria.",
+      "after": "Apply January 1 to February 15, 2027. First-time applicants need a portal profile. Seed, Growth and Grand Prize awards have different maturity criteria. No exact cutoff time was verified."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.welthungerhilfe.org/global-food-system-challenge/your-application/",
+          "fields": [
+            "application.url",
+            "application.note",
+            "application.opensOn",
+            "application.closesOn"
+          ],
+          "checkedOn": "2026-12-17",
+          "note": "The administrator links the application and gives the 2027 window."
+        },
+        {
+          "url": "https://www.gfsc-apply.whh.org/",
+          "fields": [
+            "application.note"
+          ],
+          "checkedOn": "2026-12-17",
+          "note": "First-time applicants register a profile."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.welthungerhilfe.org/global-food-system-challenge/your-application/",
+          "title": "Welthungerhilfe, Your Application",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.gfsc-apply.whh.org/",
+          "title": "Global Food System Challenge portal",
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "65317aa31b310a5f6fb6d1cbd1bbef40c7ce06f00701dd91b58ad17d5b543b46",
+  "sources": [
+    {
+      "url": "https://www.welthungerhilfe.org/global-food-system-challenge/your-application/",
+      "title": "Welthungerhilfe, Your Application",
+      "checkedOn": "2026-12-17"
+    },
+    {
+      "url": "https://www.gfsc-apply.whh.org/",
+      "title": "Global Food System Challenge portal",
+      "checkedOn": "2026-12-17"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        64,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "url"
+          ],
+          "before": "https://www.welthungerhilfe.org/global-food-system-challenge/f/",
+          "after": "https://www.welthungerhilfe.org/global-food-system-challenge/your-application/"
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Future call announced for January 1–February 15, 2027. Seed, Growth and Grand Prize have distinct maturity criteria.",
+          "after": "Apply January 1 to February 15, 2027. First-time applicants need a portal profile. Seed, Growth and Grand Prize awards have different maturity criteria. No exact cutoff time was verified."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.welthungerhilfe.org/global-food-system-challenge/your-application/",
+              "fields": [
+                "application.url",
+                "application.note",
+                "application.opensOn",
+                "application.closesOn"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "The administrator links the application and gives the 2027 window."
+            },
+            {
+              "url": "https://www.gfsc-apply.whh.org/",
+              "fields": [
+                "application.note"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "First-time applicants register a profile."
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "abf75650c7b57b4d735c351ab3d7a18f00009416d7c3b406d3e79ca755f595aa",
+      "afterSha256": "3404d88f2d5f3551ef5b41ccdaef36ff47f706abca7e219f26dd47cb917c206a"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        64,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.welthungerhilfe.org/global-food-system-challenge/your-application/",
+              "title": "Welthungerhilfe, Your Application",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://www.gfsc-apply.whh.org/",
+              "title": "Global Food System Challenge portal",
+              "checkedOn": "2026-12-17"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "fc82f8fa59bfc41aa734a28a86e56bd80db0075633e52c98df1e771b16d05597",
+      "afterSha256": "6272735e28592f36586b79403c88522ef7a8229bcbbf68db2f7572ae2e06b54d"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/supplemental-funders.json": "d8d1b3f31fce7c84f54c5e245c086dff6e6b2beff1fdc78a9b11c3fd8db292ee"
+  },
+  "expectedFundSha256": "18f1106d67c1cdcd849442d55e14794d40135e54c74be52442755999db878324",
+  "priorFundRecord": {
+    "id": "local-seeding-future",
+    "name": "Seeding The Future Foundation / Welthungerhilfe",
+    "displayName": "Seeding The Future Foundation / Welthungerhilfe",
+    "program": "Global Food System Challenge: 2027",
+    "description": "Funding and support for Food systems, Nutrition, Regenerative agriculture. See each program for availability, conditions and unresolved terms.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Food systems",
+      "Nutrition",
+      "Regenerative agriculture"
+    ],
+    "regions": [],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://www.welthungerhilfe.org/global-food-system-challenge/f/",
+    "evidenceUrl": "https://www.welthungerhilfe.org/global-food-system-challenge/f/",
+    "additionalSources": [
+      "https://www.seedingthefuture.org/"
+    ],
+    "sourceUrl": "https://www.welthungerhilfe.org/global-food-system-challenge/f/",
+    "access": "future",
+    "accessDetail": "Future call announced for January 1–February 15, 2027. Seed, Growth and Grand Prize have distinct maturity criteria.",
+    "amount": "Published tiers: $25k Seed, $100k Growth, $250k Grand Prize; not a continuous award range.",
+    "timing": "Future call announced for January 1–February 15, 2027. Seed, Growth and Grand Prize have distinct maturity criteria.",
+    "deadlineDate": "2027-02-15",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-29",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "history-verification-2026-10-29",
+      "candidateId": "history-lead-044",
+      "upstreamRecordId": null,
+      "aliases": "Seeding The Future Foundation / Welthungerhilfe"
+    },
+    "enrichment": {
+      "sourceRecordId": "local-seeding-future",
+      "researchedOn": "2026-10-29",
+      "name": "Seeding The Future Foundation / Welthungerhilfe",
+      "summary": "Funding and support for Food systems, Nutrition, Regenerative agriculture. See each program for availability, conditions and unresolved terms.",
+      "themes": [
+        "Food systems",
+        "Nutrition",
+        "Regenerative agriculture"
+      ],
+      "regions": [],
+      "programs": [
+        {
+          "id": "seeding-future-2027",
+          "name": "Global Food System Challenge: 2027",
+          "instrument": "mixed",
+          "focus": [
+            "Food systems",
+            "Nutrition",
+            "Regenerative agriculture"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Global, subject to the call's sanctions exclusions.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Organization applicant with proof of concept; for-profits pre-Series A with assets at most $10m; no harm to other challenge domains"
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "not_stated",
+            "note": "Published tiers: $25k Seed, $100k Growth, $250k Grand Prize; not a continuous award range."
+          },
+          "application": {
+            "route": "future",
+            "url": "https://www.welthungerhilfe.org/global-food-system-challenge/f/",
+            "opensOn": "2027-01-01",
+            "closesOn": "2027-02-15",
+            "deadlineInstant": null,
+            "note": "Future call announced for January 1–February 15, 2027. Seed, Growth and Grand Prize have distinct maturity criteria."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "focus",
+                "application",
+                "applicants",
+                "geography",
+                "award"
+              ],
+              "url": "https://www.welthungerhilfe.org/global-food-system-challenge/f/",
+              "note": "Official program evidence for the stated terms; limits and source conflicts remain in application notes and unknowns.",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "fields": [
+                "application"
+              ],
+              "url": "https://www.seedingthefuture.org/",
+              "note": "Supplementary official context; see application notes for the source comparison.",
+              "checkedOn": "2026-10-29"
+            }
+          ],
+          "unknowns": [
+            "Cutoff timezone, final award agreement and fiscal sponsorship",
+            "Fiscal sponsorship not established"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.welthungerhilfe.org/global-food-system-challenge/f/",
+          "title": "Global Food System Challenge — 2027",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://www.seedingthefuture.org/",
+          "title": "Global Food System Challenge — 2027 — supplementary official evidence",
+          "checkedOn": "2026-10-29"
+        }
+      ],
+      "researchNotes": "Public official-source review of historical leads. This records the named programs only; closed rounds and unresolved terms remain explicit.",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Food systems",
+        "Nutrition",
+        "Regenerative agriculture"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://www.welthungerhilfe.org/global-food-system-challenge/f/",
+          "note": "Official program scope; detailed terms are attached to each program.",
+          "checkedOn": "2026-10-29"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "seeding-future-2027"
+  }
+}

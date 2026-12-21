@@ -396,7 +396,7 @@
               "opensOn": "2026-11-03",
               "closesOn": "2027-01-03",
               "deadlineInstant": "2027-01-03T11:00:00Z",
-              "note": "Second call deadline: January 3, 2027 at 12:00 (noon) CET. Submit through https://nlnet.nl/propose/. Proposals that miss the deadline go to the next call."
+              "note": "Choose Restack in the NLnet proposal form and validate your email with a token before submitting. The second call closes January 3, 2027 at noon CET."
             },
             "costs": {
               "supported": [
@@ -472,6 +472,24 @@
                 ],
                 "note": "First-proposal range, no deadline postponement, and the cap on facilities and administrative costs.",
                 "checkedOn": "2026-11-15"
+              },
+              {
+                "url": "https://nlnet.nl/restack/",
+                "fields": [
+                  "application.note",
+                  "application.closesOn",
+                  "application.deadlineInstant"
+                ],
+                "checkedOn": "2026-12-17",
+                "note": "The second call closes at noon CET on January 3."
+              },
+              {
+                "url": "https://nlnet.nl/propose/",
+                "fields": [
+                  "application.note"
+                ],
+                "checkedOn": "2026-12-17",
+                "note": "Email validation is required before submission."
               }
             ],
             "unknowns": [
@@ -705,6 +723,16 @@
             "url": "https://nlnet.nl/propose/",
             "title": "NLnet CodeSupply: apply",
             "checkedOn": "2026-11-30"
+          },
+          {
+            "url": "https://nlnet.nl/restack/",
+            "title": "NLnet Restack, second call",
+            "checkedOn": "2026-12-17"
+          },
+          {
+            "url": "https://nlnet.nl/propose/",
+            "title": "NLnet proposal form",
+            "checkedOn": "2026-12-17"
           }
         ],
         "researchNotes": "Official program terms checked October 29, 2026. Eligibility requires applicant-level review; closed and conditional future rounds remain labeled. Deadline timezone: CET (UTC+1). ",
@@ -1838,7 +1866,7 @@
             "geography": {
               "workCountries": [],
               "applicantCountries": [],
-              "scope": "Work in Africa, Asia, Caribbean, Latin America and Middle East; high-income applicants may partner locally. Named countries are verified examples, not exhaustive eligibility lists.  Applicant scope: Eligible local organizations or higher-income-country organizations with local partners. Work scope: Africa, Asia, Caribbean, Latin America and Middle East, with stated regional exclusions.",
+              "scope": "Work in Africa, Asia, the Caribbean, Latin America, Oceania or the Middle East. Upper-income country organizations must work with local partners. The guidelines exclude post-Soviet and Balkan states.",
               "exclusions": [
                 "Post-Soviet and Balkan countries"
               ]
@@ -1850,9 +1878,10 @@
                 "Community organizations",
                 "Universities"
               ],
-              "fiscalSponsorship": "unknown",
+              "fiscalSponsorship": "accepted",
               "requirements": [
-                "Local capacity and practical outcomes; use stricter one-proposal-per-calendar-year rule pending clarification"
+                "Build local capacity and show practical results. If a fiscal sponsor is used, the sponsor should submit as lead.",
+                "Check the date of the previous concept. The FAQ says to wait 12 months. Only one full proposal invitation is allowed per calendar year."
               ],
               "exclusions": [
                 "Government/religious entities as lead applicants"
@@ -1872,7 +1901,7 @@
               "opensOn": "2026-10-15",
               "closesOn": "2026-12-22",
               "deadlineInstant": null,
-              "note": "Annual concept window October 15–December 22; second window May 1–June 15. Weekend/holiday dates shift to next business day. No time stated."
+              "note": "Use a GMA account and the access code in the instructions. Submit a concept October 15 to December 22 or May 1 to June 15. Weekend and US holiday deadlines move to the next business day. Full proposals are by invitation. No cutoff hour or time zone is stated."
             },
             "costs": {
               "supported": [],
@@ -1904,12 +1933,40 @@
                 "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
                 "note": "Annual windows and two-stage process.",
                 "checkedOn": "2026-10-29"
+              },
+              {
+                "url": "https://cfhfoundation.grantsmanagement08.com/",
+                "fields": [
+                  "applicants.requirements",
+                  "geography.scope",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-17",
+                "note": "The guidelines include Oceania, specify local partnerships and distinguish concepts per cycle from invitations per year."
+              },
+              {
+                "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
+                "fields": [
+                  "application.note"
+                ],
+                "checkedOn": "2026-12-17",
+                "note": "The annual windows have a weekend and holiday adjustment. Use the published access instructions."
+              },
+              {
+                "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=7",
+                "fields": [
+                  "applicants.fiscalSponsorship",
+                  "applicants.requirements",
+                  "unknowns",
+                  "geography.scope"
+                ],
+                "checkedOn": "2026-12-17",
+                "note": "Sponsors should lead when used. The FAQ gives a 12-month interval between concepts and a country income test."
               }
             ],
             "unknowns": [
-              "Fiscal sponsorship",
-              "One proposal per year versus per cycle wording",
-              "Deadline time"
+              "The overview allows one concept per grant cycle. The FAQ says one every 12 months. Confirm before reapplying sooner.",
+              "The deadline hour and time zone are unknown. Confirm country eligibility and sponsor arrangements."
             ]
           }
         ],
@@ -1923,6 +1980,21 @@
             "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
             "title": "How to apply",
             "checkedOn": "2026-10-29"
+          },
+          {
+            "url": "https://cfhfoundation.grantsmanagement08.com/",
+            "title": "Conservation, Food and Health Foundation guidelines",
+            "checkedOn": "2026-12-17"
+          },
+          {
+            "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
+            "title": "Foundation application instructions",
+            "checkedOn": "2026-12-17"
+          },
+          {
+            "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=7",
+            "title": "Foundation frequently asked questions",
+            "checkedOn": "2026-12-17"
           }
         ],
         "researchNotes": "Official program terms checked October 29, 2026. Eligibility requires applicant-level review; closed and conditional future rounds remain labeled. Exact deadline time is not established unless stated in the program terms. Date basis: 2026 occurrence inferred from published annual schedule.",
@@ -2145,16 +2217,16 @@
               "min": 125000,
               "max": 125000,
               "durationMonths": 12,
-              "basis": "current_offer",
+              "basis": "historical",
               "note": "USD 100,000 stipend plus USD 25,000 project budget; not an organization grant. Embedded track is separate."
             },
             "application": {
-              "route": "open",
+              "route": "closed",
               "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
-              "opensOn": null,
+              "opensOn": "2026-10-20",
               "closesOn": "2026-12-17",
               "deadlineInstant": "2026-12-18T07:59:00Z",
-              "note": "Letter of intent deadline 23:59 Pacific; full application follows selection."
+              "note": "The letter of intent deadline passed on December 17, 2026 at 11:59 p.m. Pacific. Mozilla does not accept late submissions or extensions. Only shortlisted applicants can submit a full application by March 12, 2027."
             },
             "costs": {
               "supported": [],
@@ -2192,6 +2264,44 @@
                 "url": "https://www.mozillafoundation.org/documents/501/Mozilla_Foundation_Grant_Eligibility_Guidelines_tNhKrgM.pdf",
                 "note": "Funding restrictions.",
                 "checkedOn": "2026-10-29"
+              },
+              {
+                "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+                "fields": [
+                  "application.note"
+                ],
+                "checkedOn": "2026-12-17",
+                "note": "Applicants may submit directly without nomination."
+              },
+              {
+                "url": "https://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_Fellowship_RFP-3.pdf",
+                "fields": [
+                  "application.opensOn",
+                  "application.note",
+                  "application.closesOn",
+                  "application.deadlineInstant"
+                ],
+                "checkedOn": "2026-12-17",
+                "note": "The letter of intent portal opened October 20. The full application is a separate invited step."
+              },
+              {
+                "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+                "checkedOn": "2026-12-20",
+                "fields": [
+                  "application.note",
+                  "application.closesOn",
+                  "application.route",
+                  "award.basis"
+                ],
+                "note": "The letter of intent window ended December 17 at 11:59 p.m. Pacific."
+              },
+              {
+                "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/",
+                "checkedOn": "2026-12-20",
+                "fields": [
+                  "application.note"
+                ],
+                "note": "The FAQ rules out late applications and extensions."
               }
             ],
             "unknowns": [
@@ -2230,6 +2340,26 @@
             "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/incubator/human-scale-ai/call-for-proposals/",
             "title": "Human Scale AI incubator: freshness review",
             "checkedOn": "2026-12-03"
+          },
+          {
+            "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+            "title": "Mozilla Foundation, 2027 call",
+            "checkedOn": "2026-12-17"
+          },
+          {
+            "url": "https://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_Fellowship_RFP-3.pdf",
+            "title": "Mozilla Fellowships 2027–2028 RFP",
+            "checkedOn": "2026-12-17"
+          },
+          {
+            "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+            "title": "Mozilla Foundation 2027 fellowship call",
+            "checkedOn": "2026-12-20"
+          },
+          {
+            "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/",
+            "title": "2027 Mozilla Fellows application FAQ",
+            "checkedOn": "2026-12-20"
           }
         ],
         "researchNotes": "Official program terms checked October 29, 2026. Eligibility requires applicant-level review; closed and conditional future rounds remain labeled. Deadline timezone: PST (UTC−8). ",
@@ -2642,7 +2772,7 @@
               "opensOn": "2026-11-15",
               "closesOn": "2027-01-08",
               "deadlineInstant": "2027-01-08T22:59:00Z",
-              "note": "Application platform explicitly says eighth call opened November 15, 2026 and closes January 8, 2027 at 23:59 CET; funding approval caveat retained."
+              "note": "Register and complete the eligibility check by January 8, 2027 at 23:59 CET. Technical support ends at 17:00 CET. Prepare registration certificates, three years of financial statements, the revenue template and accounting and procurement guidelines. Only invited applicants submit a full proposal and budget by March 16, 2027. Funding remains subject to approval."
             },
             "costs": {
               "supported": [],
@@ -2691,6 +2821,31 @@
                   "unknowns"
                 ],
                 "note": "Application platform explicitly says eighth call opened November 15, 2026 and closes January 8, 2027 at 23:59 CET; funding approval caveat retained."
+              },
+              {
+                "url": "https://oap.iki-small-grants.de/",
+                "checkedOn": "2026-12-20",
+                "fields": [
+                  "application.note",
+                  "application.closesOn"
+                ],
+                "note": "The January deadline is for eligibility checks. Technical support ends earlier that day."
+              },
+              {
+                "url": "https://iki-small-grants.de/funding/",
+                "checkedOn": "2026-12-20",
+                "fields": [
+                  "application.note"
+                ],
+                "note": "The fund expects eligibility decisions by February 2 and invited proposals by March 16, 2027."
+              },
+              {
+                "url": "https://iki-small-grants.de/wp-content/uploads/2026/10/Funding-Information-2027-Call-8.pdf",
+                "checkedOn": "2026-12-20",
+                "fields": [
+                  "application.note"
+                ],
+                "note": "The eligibility stage requires registration and financial records, a revenue template and accounting and procurement guidelines."
               }
             ],
             "unknowns": [
@@ -2720,6 +2875,21 @@
             "url": "https://oap.iki-small-grants.de/",
             "title": "IKI Small Grants: eighth call 2027: freshness review",
             "checkedOn": "2026-12-03"
+          },
+          {
+            "url": "https://oap.iki-small-grants.de/",
+            "title": "IKI Small Grants application platform",
+            "checkedOn": "2026-12-20"
+          },
+          {
+            "url": "https://iki-small-grants.de/funding/",
+            "title": "IKI Small Grants eighth call",
+            "checkedOn": "2026-12-20"
+          },
+          {
+            "url": "https://iki-small-grants.de/wp-content/uploads/2026/10/Funding-Information-2027-Call-8.pdf",
+            "title": "IKI Small Grants funding information, section 3",
+            "checkedOn": "2026-12-20"
           }
         ],
         "researchNotes": "Official program terms checked October 29, 2026. Eligibility requires applicant-level review; closed and conditional future rounds remain labeled. Exact deadline time is not established unless stated in the program terms. ",
@@ -8149,7 +8319,7 @@
               "types": [],
               "fiscalSponsorship": "unknown",
               "requirements": [
-                "Demonstrate real usage and a path to Celo transaction or protocol revenue growth"
+                "Show real usage and a path to Celo transaction or revenue growth. Provide evidence of at least 5,000 daily transactions using a two-week moving average."
               ],
               "exclusions": []
             },
@@ -8184,11 +8354,30 @@
                 "url": "https://www.prezenti.xyz/",
                 "note": "Official program evidence for the stated terms; limits and source conflicts remain in application notes and unknowns.",
                 "checkedOn": "2026-10-29"
+              },
+              {
+                "url": "https://anchor.prezenti.xyz/",
+                "fields": [
+                  "applicants.requirements",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-17",
+                "note": "The form requires usage evidence and lists its first stage above 5,000 transactions."
+              },
+              {
+                "url": "https://www.prezenti.xyz/grants",
+                "fields": [
+                  "unknowns",
+                  "applicants.requirements"
+                ],
+                "checkedOn": "2026-12-17",
+                "note": "The published funding tiers begin at 10,000 daily transactions."
               }
             ],
             "unknowns": [
               "Final award, cutoff time and legal eligibility",
-              "Fiscal sponsorship not established"
+              "Fiscal sponsorship not established",
+              "The form says at least 5,000 but its first stage says more than 5,000. Published funding tiers start at 10,000. Confirm treatment of lower volumes."
             ]
           },
           {
@@ -8268,7 +8457,8 @@
               "types": [],
               "fiscalSponsorship": "unknown",
               "requirements": [
-                "Celo mainnet deployment used by builders or agents; ERC-8004 and Self Protocol Agent ID compliance"
+                "Provide a working Celo mainnet deployment and verifiable onchain activity.",
+                "Agent projects must register under ERC-8004. AI infrastructure projects are exempt from that registration. Self Protocol Agent ID is a separate requirement."
               ],
               "exclusions": []
             },
@@ -8303,6 +8493,22 @@
                 "url": "https://www.prezenti.xyz/",
                 "note": "Official program evidence for the stated terms; limits and source conflicts remain in application notes and unknowns.",
                 "checkedOn": "2026-10-29"
+              },
+              {
+                "url": "https://frontier.prezenti.xyz/",
+                "fields": [
+                  "applicants.requirements"
+                ],
+                "checkedOn": "2026-12-17",
+                "note": "The form requires a working deployment and Self Agent ID. AI infrastructure is exempt from ERC-8004 registration."
+              },
+              {
+                "url": "https://www.prezenti.xyz/grants",
+                "fields": [
+                  "applicants.requirements"
+                ],
+                "checkedOn": "2026-12-17",
+                "note": "The grant terms limit ERC-8004 registration to agent projects."
               }
             ],
             "unknowns": [
@@ -8316,6 +8522,26 @@
             "url": "https://www.prezenti.xyz/",
             "title": "Anchor Pool — 2026",
             "checkedOn": "2026-10-29"
+          },
+          {
+            "url": "https://anchor.prezenti.xyz/",
+            "title": "Prezenti Anchor application",
+            "checkedOn": "2026-12-17"
+          },
+          {
+            "url": "https://www.prezenti.xyz/grants",
+            "title": "Prezenti grants and funding tiers",
+            "checkedOn": "2026-12-17"
+          },
+          {
+            "url": "https://frontier.prezenti.xyz/",
+            "title": "Prezenti Frontier application",
+            "checkedOn": "2026-12-17"
+          },
+          {
+            "url": "https://www.prezenti.xyz/grants",
+            "title": "Prezenti Frontier grant requirements",
+            "checkedOn": "2026-12-17"
           }
         ],
         "researchNotes": "Public official-source review of historical leads. This records the named programs only; closed rounds and unresolved terms remain explicit.",
@@ -12110,11 +12336,11 @@
             },
             "application": {
               "route": "future",
-              "url": "https://www.welthungerhilfe.org/global-food-system-challenge/f/",
+              "url": "https://www.welthungerhilfe.org/global-food-system-challenge/your-application/",
               "opensOn": "2027-01-01",
               "closesOn": "2027-02-15",
               "deadlineInstant": null,
-              "note": "Future call announced for January 1–February 15, 2027. Seed, Growth and Grand Prize have distinct maturity criteria."
+              "note": "Apply January 1 to February 15, 2027. First-time applicants need a portal profile. Seed, Growth and Grand Prize awards have different maturity criteria. No exact cutoff time was verified."
             },
             "costs": {
               "supported": [],
@@ -12140,6 +12366,25 @@
                 "url": "https://www.seedingthefuture.org/",
                 "note": "Supplementary official context; see application notes for the source comparison.",
                 "checkedOn": "2026-10-29"
+              },
+              {
+                "url": "https://www.welthungerhilfe.org/global-food-system-challenge/your-application/",
+                "fields": [
+                  "application.url",
+                  "application.note",
+                  "application.opensOn",
+                  "application.closesOn"
+                ],
+                "checkedOn": "2026-12-17",
+                "note": "The administrator links the application and gives the 2027 window."
+              },
+              {
+                "url": "https://www.gfsc-apply.whh.org/",
+                "fields": [
+                  "application.note"
+                ],
+                "checkedOn": "2026-12-17",
+                "note": "First-time applicants register a profile."
               }
             ],
             "unknowns": [
@@ -12158,6 +12403,16 @@
             "url": "https://www.seedingthefuture.org/",
             "title": "Global Food System Challenge — 2027 — supplementary official evidence",
             "checkedOn": "2026-10-29"
+          },
+          {
+            "url": "https://www.welthungerhilfe.org/global-food-system-challenge/your-application/",
+            "title": "Welthungerhilfe, Your Application",
+            "checkedOn": "2026-12-17"
+          },
+          {
+            "url": "https://www.gfsc-apply.whh.org/",
+            "title": "Global Food System Challenge portal",
+            "checkedOn": "2026-12-17"
           }
         ],
         "researchNotes": "Public official-source review of historical leads. This records the named programs only; closed rounds and unresolved terms remain explicit.",
@@ -15124,16 +15379,16 @@
               "min": 250,
               "max": 5000,
               "durationMonths": null,
-              "basis": "current_offer",
+              "basis": "historical",
               "note": ""
             },
             "application": {
-              "route": "open",
-              "url": "https://www.walmart.org/sg/Join-Spark-Good/program/local-grants",
+              "route": "closed",
+              "url": "https://www.walmart.org/sparkgood/Join-Spark-Good/program/local-grants",
               "opensOn": "2026-08-01",
-              "closesOn": "2026-12-31",
+              "closesOn": "2026-11-30",
               "deadlineInstant": null,
-              "note": "FY27 cycle 3 corresponds to the calendar-2026 grant year. Electronic payment setup and nondiscrimination/reputation rules apply."
+              "note": "November 30, 2026 was the last submission day for FY27. Cycle 3 ends December 31. Walmart gives no cutoff hour or time zone. Only an authorized user of a Deed-verified Spark Good account could apply."
             },
             "costs": {
               "supported": [],
@@ -15167,11 +15422,33 @@
                 "url": "https://www.walmart.org/content/walmart-org/en_us/how-we-give/grant-eligibility.html",
                 "note": "Supplementary official context; see application notes for the source comparison.",
                 "checkedOn": "2026-10-29"
+              },
+              {
+                "url": "https://www.walmart.org/sparkgood/Join-Spark-Good/program/local-grants",
+                "fields": [
+                  "application.url",
+                  "application.route",
+                  "application.closesOn",
+                  "application.note",
+                  "award.basis",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-17",
+                "note": "November 30 is the explicit last submission day. The cycle continues through December 31."
+              },
+              {
+                "url": "https://www.walmart.org/content/walmart-org/en_us/sparkgood/Join-Spark-Good/program/local-grants.html",
+                "fields": [
+                  "application.note",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-17",
+                "note": "The second rendering gives the same dates and account requirements."
               }
             ],
             "unknowns": [
-              "Cutoff timezone, local facility decisions and organization-specific verification",
-              "Fiscal sponsorship not established"
+              "Walmart lists December 31 as the cycle end but separately sets November 30 as the submission cutoff. No later submission window or exact cutoff time was verified.",
+              "Facility decisions and fiscal sponsorship remain unconfirmed."
             ]
           }
         ],
@@ -15190,6 +15467,16 @@
             "url": "https://www.walmart.org/content/walmart-org/en_us/how-we-give/grant-eligibility.html",
             "title": "Spark Good Local Grants — cycle 3, 2026 — supplementary official evidence",
             "checkedOn": "2026-10-29"
+          },
+          {
+            "url": "https://www.walmart.org/sparkgood/Join-Spark-Good/program/local-grants",
+            "title": "Walmart Spark Good Local Grants, FY27 guidelines",
+            "checkedOn": "2026-12-17"
+          },
+          {
+            "url": "https://www.walmart.org/content/walmart-org/en_us/sparkgood/Join-Spark-Good/program/local-grants.html",
+            "title": "Walmart, Local Grants program guidelines",
+            "checkedOn": "2026-12-17"
           }
         ],
         "researchNotes": "Public official-source review of historical leads. This records the named programs only; closed rounds and unresolved terms remain explicit.",
@@ -16083,7 +16370,8 @@
               "requirements": [
                 "Eligible US nonprofit, accredited public/nonprofit higher education institution, state/local agency or federally recognized tribe",
                 "Current SAM.gov and Grants.gov registrations",
-                "Named humanities scholars with commitment letters; lecture/forum proposals must address NOFO interest areas"
+                "Named humanities scholars with commitment letters; lecture/forum proposals must address NOFO interest areas",
+                "The applicant must contribute substantively. A fiscal sponsor cannot apply on behalf of an ineligible organization."
               ],
               "exclusions": []
             },
@@ -16092,16 +16380,16 @@
               "min": null,
               "max": 500000,
               "durationMonths": null,
-              "basis": "current_offer",
+              "basis": "historical",
               "note": "Planning up to USD 75,000; implementation up to USD 500,000; exceptional Chairman's awards up to USD 2 million. No required match."
             },
             "application": {
-              "route": "open",
+              "route": "closed",
               "url": "https://www.neh.gov/grants/public/public-humanities-projects",
               "opensOn": "2026-10-15",
               "closesOn": "2026-12-16",
               "deadlineInstant": "2026-12-17T04:59:00Z",
-              "note": "Deadline December 16, 11:59 pm Eastern. Follow the amended NOFO; the opportunity number still contains December 9. NOFO project start begins November 2027 while overview says October."
+              "note": "Applications closed December 16, 2026 at 11:59 p.m. Eastern. The amended notice controls despite the December 9 number. Projects start between November 1, 2027 and March 1, 2028."
             },
             "costs": {
               "supported": [],
@@ -16127,11 +16415,42 @@
                 "url": "https://www.neh.gov/sites/default/files/2026-10/Public%20Humanities%20Projects%202026%20NOFO.pdf",
                 "note": "Supplementary official context; see application notes for the source comparison.",
                 "checkedOn": "2026-10-29"
+              },
+              {
+                "url": "https://www.neh.gov/grants/public/public-humanities-projects",
+                "fields": [
+                  "application.route",
+                  "application.note",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-17",
+                "note": "NEH marks the cycle past its deadline and gives November 1, 2027 as the earliest start."
+              },
+              {
+                "url": "https://simpler.grants.gov/opportunity/502a1727-5555-4ce5-b929-2f3d78a884a9",
+                "fields": [
+                  "application.route",
+                  "award.basis"
+                ],
+                "checkedOn": "2026-12-17",
+                "note": "The listing marks the opportunity closed December 16, 2026."
+              },
+              {
+                "url": "https://www.neh.gov/sites/default/files/2026-10/Public%20Humanities%20Projects%202026%20NOFO.pdf",
+                "fields": [
+                  "application.closesOn",
+                  "application.deadlineInstant",
+                  "application.note",
+                  "applicants.requirements",
+                  "unknowns",
+                  "award.basis"
+                ],
+                "checkedOn": "2026-12-17",
+                "note": "The amended notice gives the Eastern cutoff, the project start range and limits on fiscal agents and sponsors."
               }
             ],
             "unknowns": [
-              "Project-start discrepancy, fiscal sponsorship and category-specific limitations",
-              "Fiscal sponsorship not established"
+              "Check category-specific restrictions in the amended notice. A fiscal sponsor cannot apply on behalf of an ineligible organization. A fiscal agent alone does not qualify."
             ]
           }
         ],
@@ -16145,6 +16464,21 @@
             "url": "https://www.neh.gov/sites/default/files/2026-10/Public%20Humanities%20Projects%202026%20NOFO.pdf",
             "title": "Public Humanities Projects — December 2026 — supplementary official evidence",
             "checkedOn": "2026-10-29"
+          },
+          {
+            "url": "https://www.neh.gov/grants/public/public-humanities-projects",
+            "title": "NEH Public Humanities Projects",
+            "checkedOn": "2026-12-17"
+          },
+          {
+            "url": "https://simpler.grants.gov/opportunity/502a1727-5555-4ce5-b929-2f3d78a884a9",
+            "title": "Grants.gov, Public Humanities Projects",
+            "checkedOn": "2026-12-17"
+          },
+          {
+            "url": "https://www.neh.gov/sites/default/files/2026-10/Public%20Humanities%20Projects%202026%20NOFO.pdf",
+            "title": "Amended Public Humanities Projects notice",
+            "checkedOn": "2026-12-17"
           }
         ],
         "researchNotes": "Public official-source review of historical leads. This records the named programs only; closed rounds and unresolved terms remain explicit.",
@@ -20178,16 +20512,16 @@
               "min": null,
               "max": null,
               "durationMonths": null,
-              "basis": "current_offer",
+              "basis": "historical",
               "note": "Guidelines use a dollar sign without a currency code: planning 50,000 to 250,000; implementation 250,000 to 1,000,000, with discretionary exceptions up to 1,500,000. These are project ranges, not the round pool."
             },
             "application": {
-              "route": "open",
+              "route": "closed",
               "opensOn": null,
               "closesOn": "2026-12-18",
               "deadlineInstant": "2026-12-19T01:00:00Z",
               "url": "https://faast.waterboards.ca.gov/",
-              "note": "Submit through FAAST by December 18, 2026 at 5 p.m. PST. A WBKey account is required; use the 2027 Nonpoint Source Clean Water Act section 319 questionnaire and required attachments."
+              "note": "The December 18, 2026 deadline at 5 p.m. Pacific has passed. Applications required a WBKey account and a complete FAAST submission. Regional consultation was a minimum criterion. A waiver required a separate decision."
             },
             "costs": {
               "supported": [
@@ -20238,6 +20572,36 @@
                 ],
                 "note": "Official application service and account requirement read.",
                 "checkedOn": "2026-12-07"
+              },
+              {
+                "url": "https://www.waterboards.ca.gov/water_issues/programs/nps/319grants.html",
+                "checkedOn": "2026-12-20",
+                "fields": [
+                  "application.note",
+                  "application.closesOn",
+                  "application.route",
+                  "award.basis"
+                ],
+                "note": "The board lists December 18, 2026 at 5 p.m. as the proposal deadline."
+              },
+              {
+                "url": "https://data.ca.gov/%40california-state-library/california-grants-portal",
+                "checkedOn": "2026-12-20",
+                "fields": [
+                  "application.note",
+                  "application.closesOn",
+                  "application.route",
+                  "award.basis"
+                ],
+                "note": "The state dataset lists the 2027 Nonpoint Source Grant Program as closed."
+              },
+              {
+                "url": "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf",
+                "checkedOn": "2026-12-20",
+                "fields": [
+                  "application.note"
+                ],
+                "note": "Table 1 and footnote 5 require sharing the proposal, scope and budget with the coordinator and incorporating feedback. See section I.C on waivers."
               }
             ],
             "unknowns": [
@@ -20267,6 +20631,21 @@
             "url": "https://www.waterboards.ca.gov/",
             "title": "State Water Resources Control Board",
             "checkedOn": "2026-12-07"
+          },
+          {
+            "url": "https://www.waterboards.ca.gov/water_issues/programs/nps/319grants.html",
+            "title": "California Nonpoint Source Grant Program",
+            "checkedOn": "2026-12-20"
+          },
+          {
+            "url": "https://data.ca.gov/%40california-state-library/california-grants-portal",
+            "title": "California Grants Portal, grants offered",
+            "checkedOn": "2026-12-20"
+          },
+          {
+            "url": "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf",
+            "title": "2027 Nonpoint Source Grant Program guidelines",
+            "checkedOn": "2026-12-20"
           }
         ],
         "researchNotes": "Official owner terms and application route read on December 7, 2026. Published uncertainties retained; no eligibility decision.",
@@ -20393,7 +20772,7 @@
               "closesOn": "2027-01-08",
               "deadlineInstant": null,
               "url": "https://app.apporteeditais.com.br/edital-publico/3266aece-d1f2-4dd9-a870-7cf1af951341",
-              "note": "Free applications through Apporte close January 8, 2027 at 18:00. The platform shows a Brasília clock, but the call does not expressly assign a timezone to the deadline; exact UTC cutoff remains unset."
+              "note": "Apply through Apporte by January 8, 2027 using the cultural entity’s account or its legal representative’s account. A third-party account can disqualify the submission. The cutoff hour and time zone could not be reconfirmed."
             },
             "costs": {
               "supported": [
@@ -20468,12 +20847,33 @@
                 ],
                 "note": "Section 1 excludes receiving the 005 prize after selection under the 006 TCC.",
                 "checkedOn": "2026-12-07"
+              },
+              {
+                "url": "https://cultura.lages.sc.gov.br/noticia?id=400",
+                "checkedOn": "2026-12-20",
+                "fields": [
+                  "application.note",
+                  "application.closesOn",
+                  "unknowns"
+                ],
+                "note": "The municipality confirms January 8 for Edital 006 and directs applicants to Apporte."
+              },
+              {
+                "url": "https://nyc3.digitaloceanspaces.com/apporte2-prod/editals/3266aece-d1f2-4dd9-a870-7cf1af951341/pdf/edital-006-tcc-90b500c8-1795550521825.pdf",
+                "checkedOn": "2026-12-20",
+                "fields": [
+                  "application.note",
+                  "application.closesOn",
+                  "unknowns"
+                ],
+                "note": "The notice restricts the submitting account and names January 8, 2027. It refers applicants to Annex 10."
               }
             ],
             "unknowns": [
               "Fiscal sponsorship is not specified; the applicant must satisfy CNPJ and certification requirements itself.",
               "The municipal directory reverses the 005 and 006 labels. The binding PDF and application page identify this TCC as 006/2026.",
-              "Deadline timezone is not explicit in the binding call."
+              "Deadline timezone is not explicit in the binding call.",
+              "The previously listed 18:00 cutoff could not be confirmed from the municipal notice or the accessible call text. Check Annex 10 and amendments before relying on a specific hour."
             ]
           }
         ],
@@ -20507,6 +20907,16 @@
             "url": "https://nyc3.digitaloceanspaces.com/apporte2-prod/editals/c7e8988d-41c5-4221-a240-c8af05a60644/pdf/edital-005---premiaaao-cultura-09ad75ff-1795551168222.pdf",
             "title": "Edital 005/2026: cross-call exclusion",
             "checkedOn": "2026-12-07"
+          },
+          {
+            "url": "https://cultura.lages.sc.gov.br/noticia?id=400",
+            "title": "Lages municipal announcement",
+            "checkedOn": "2026-12-20"
+          },
+          {
+            "url": "https://nyc3.digitaloceanspaces.com/apporte2-prod/editals/3266aece-d1f2-4dd9-a870-7cf1af951341/pdf/edital-006-tcc-90b500c8-1795550521825.pdf",
+            "title": "Edital 006/2026 Cultura Viva, sections 3 and 6",
+            "checkedOn": "2026-12-20"
           }
         ],
         "researchNotes": "Official owner terms and application route read on December 7, 2026. Published uncertainties retained; no eligibility decision.",
@@ -21110,12 +21520,12 @@
           "note": "Scale-up grant for a six- to twelve-month intervention. The 2027 guidelines publish no award amount or currency. Matching funds are optional."
         },
         "application": {
-          "route": "open",
+          "route": "closed",
           "opensOn": "2026-11-30",
           "closesOn": "2026-12-20",
           "deadlineInstant": "2026-12-20T22:59:00Z",
           "url": "https://www.actrustfoundation.org/grant_application",
-          "note": "Initial applications close December 20, 2026 at 11:59 p.m. WAT through ACT Connect. Shortlisted applicants are invited to submit a full proposal and budget."
+          "note": "ACT marks initial applications closed as of December 20, 2026 at 11:59 p.m. WAT. Only shortlisted organizations are invited to submit a full proposal and budget."
         },
         "costs": {
           "supported": [],
@@ -21175,6 +21585,24 @@
               "application.note"
             ],
             "note": "Initial applications close December 20, 2026 at 11:59 p.m. WAT through ACT Connect. Shortlisted applicants are invited to submit a full proposal and budget."
+          },
+          {
+            "url": "https://www.actrustfoundation.org/grant_application",
+            "checkedOn": "2026-12-20",
+            "fields": [
+              "application.note",
+              "application.closesOn",
+              "application.route"
+            ],
+            "note": "The owner explicitly marks applications closed and retains the extended cutoff."
+          },
+          {
+            "url": "https://www.actrustfoundation.org/grants",
+            "checkedOn": "2026-12-20",
+            "fields": [
+              "application.note"
+            ],
+            "note": "The initial deadline was December 20, 2026 at 11:59 p.m. WAT."
           }
         ],
         "unknowns": [
