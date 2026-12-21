@@ -3,6 +3,9 @@ import fs from 'node:fs';
 import {loadRevisions,undoEdit} from '../../scripts/revision-history.mjs';
 
 const root=new URL('../../',import.meta.url);
+const december21Discovery=JSON.parse(fs.readFileSync(
+  new URL('research/maintenance-history/discovery-2026-12-21/preservation.json',root)
+));
 const december7Discovery=JSON.parse(fs.readFileSync(
   new URL('research/maintenance-history/discovery-2026-12-07/preservation.json',root)
 ));
@@ -23,6 +26,8 @@ function undo(document,edit,message) {
 // Undo new revisions before undoing the discoveries they may have changed.
 export function december7Catalog(data) {
   const restored=structuredClone(data);
+  assert.deepEqual(restored.funds.splice(-december21Discovery.newFundIds.length).map(f=>f.id),december21Discovery.newFundIds);
+  Object.assign(restored,december21Discovery.priorTopLevel);
   for(const revision of laterRevisions) {
     const index=restored.funds.findIndex(f=>f.id===revision.fundId);
     assert.deepEqual(restored.funds[index],revision.resultFundRecord,'freshness may only change the archived fund record');
@@ -44,18 +49,23 @@ function catalogBeforeTargetedDiscovery(data) {
   return restored;
 }
 
+function undoDiscoveryInputs(restored,path,archive) {
+  if(path==='research/supplemental-funders.json') {
+    assert.deepEqual(restored.funds.splice(-archive.fundAdditions.length),archive.fundAdditions);
+  } else if(path==='research/history-intake.json') {
+    assert.deepEqual(restored.reviewed.splice(-archive.intakeAdditions.length),archive.intakeAdditions);
+  } else if(path.endsWith('/program-conditions.json')) {
+    assert.deepEqual(restored.conditions.splice(-archive.conditionAdditions.length),archive.conditionAdditions);
+  }
+}
+
 function inputBeforeTargetedDiscovery(path,value) {
   const restored=structuredClone(value);
+  undoDiscoveryInputs(restored,path,december21Discovery);
   for(const revision of laterRevisions) for(const edit of [...revision.edits].reverse()) {
     if(edit.path===path) undo(restored,edit);
   }
-  if(path==='research/supplemental-funders.json') {
-    assert.deepEqual(restored.funds.splice(-december7Discovery.fundAdditions.length),december7Discovery.fundAdditions);
-  } else if(path==='research/history-intake.json') {
-    assert.deepEqual(restored.reviewed.splice(-december7Discovery.intakeAdditions.length),december7Discovery.intakeAdditions);
-  } else if(path.endsWith('/program-conditions.json')) {
-    assert.deepEqual(restored.conditions.splice(-december7Discovery.conditionAdditions.length),december7Discovery.conditionAdditions);
-  }
+  undoDiscoveryInputs(restored,path,december7Discovery);
   const {addition,newFundIds,intakeAdditions,conditionAdditions}=targetedDiscoveryArchive;
   if(path==='research/supplemental-funders.json') {
     assert.deepEqual(restored.funds.splice(-newFundIds.length).map(row=>row.fund.id),newFundIds);

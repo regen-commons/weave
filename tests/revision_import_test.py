@@ -90,6 +90,25 @@ def rewind_revision(root, catalog, revision):
     (root / 'research/revisions' / (revision['id'] + '.json')).unlink()
 
 
+def rewind_discovery(root, catalog, day):
+    archive = read(root, f'research/maintenance-history/discovery-{day}/preservation.json')
+    for path, key, additions in (
+        ('research/supplemental-funders.json', 'funds', 'fundAdditions'),
+        ('research/program-conditions.json', 'conditions', 'conditionAdditions'),
+    ):
+        doc = read(root, path)
+        rows, expected = doc[key], archive[additions]
+        if rows[-len(expected):] != expected:
+            raise AssertionError(f'{day} additions differ from their archive')
+        del rows[-len(expected):]
+        (root / path).write_bytes(encoded(doc))
+    count = len(archive['newFundIds'])
+    if [row['id'] for row in catalog['funds'][-count:]] != archive['newFundIds']:
+        raise AssertionError(f'{day} catalog identities differ from their archive')
+    del catalog['funds'][-count:]
+    catalog.update(archive['priorTopLevel'])
+
+
 def rewind_journal(root):
     """Return a copy to the empty journal the synthetic replays start from.
 
@@ -101,8 +120,10 @@ def rewind_journal(root):
     if not history:
         return
     catalog = read(root, 'dist/data/funders.json')
-    while history and history[-1]['reviewedOn'] > '2026-12-07':
-        rewind_revision(root, catalog, history.pop())
+    for day in ('2026-12-21', '2026-12-07'):
+        while history and history[-1]['reviewedOn'] > day:
+            rewind_revision(root, catalog, history.pop())
+        rewind_discovery(root, catalog, day)
     # CodeSupply was appended after the journaled state. Verify and undo that
     # append on this temporary copy before checking the archived input hashes.
     discovery = read(root, 'research/maintenance-history/discovery-2026-11-30/preservation.json')
@@ -111,17 +132,6 @@ def rewind_journal(root):
     conditions_path = 'research/program-conditions.json'
     manifest = read(root, manifest_path)
     conditions = read(root, conditions_path)
-    december7 = read(root, 'research/maintenance-history/discovery-2026-12-07/preservation.json')
-    for rows, expected in ((manifest['funds'], december7['fundAdditions']),
-                           (conditions['conditions'], december7['conditionAdditions'])):
-        if rows[-len(expected):] != expected:
-            raise AssertionError('December 7 additions differ from their archive')
-        del rows[-len(expected):]
-    count = len(december7['newFundIds'])
-    if [row['id'] for row in catalog['funds'][-count:]] != december7['newFundIds']:
-        raise AssertionError('December 7 catalog identities differ from their archive')
-    del catalog['funds'][-count:]
-    catalog.update(december7['priorTopLevel'])
     targeted = read(root, 'research/maintenance-history/discovery-2026-12-03/preservation.json')
     targeted_addition = targeted['addition']
     new_fund_count = len(targeted['newFundIds'])

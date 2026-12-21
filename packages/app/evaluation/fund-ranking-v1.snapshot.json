@@ -1,7 +1,7 @@
 {
   "version": 1,
   "dataset": "fund-ranking-v1",
-  "rankedAt": "2026-12-21T07:02:45.572Z",
+  "rankedAt": "2026-12-21T22:30:30.977Z",
   "depth": 5,
   "collation": "en-US",
   "paths": {
@@ -208,8 +208,8 @@
         {"id":"recL861Z2dFguYZJ1::humanities-in-place","name":"Mellon Foundation: Humanities in Place"},
         {"id":"recngyJvK8E46evcP::katapult-ocean-seed-to-series-b-impact-investment","name":"Katapult: Katapult Ocean: seed to Series B impact investment"},
         {"id":"recMeowpS3NjVI8E9::azim-premji-ngo-grants","name":"Azim Premji Foundation: Grants to not-for-profit organisations"},
-        {"id":"local-arbitrum-foundation::arbifuel","name":"Arbitrum Foundation: ArbiFuel: gas sponsorship"},
-        {"id":"local-celo::celo-proof-of-ship","name":"Celo: Proof of Ship"}
+        {"id":"local-gnrf::gnrf-research-innovation-2026","name":"Ghana National Research Fund: Research and Innovation Grant: Climate-Resilient Agriculture and Genomics for Biodiversity Conservation, Sustainable Use and Genetic Improvement, 2026"},
+        {"id":"local-arbitrum-foundation::arbifuel","name":"Arbitrum Foundation: ArbiFuel: gas sponsorship"}
       ],
       "funding": [
         {"id":"recpw4qdfUAaI8McW::prolongar-garabatos-resource-access-2021","name":"Prolongar Foundation: Garabatos: free learning-resource access (2021)"},
@@ -400,8 +400,8 @@
         {"id":"local-floss-fund::floss-fund","name":"FLOSS/fund: Open-source sustainability funding"},
         {"id":"local-futo::futo-microgrants","name":"FUTO: FUTO microgrants"},
         {"id":"local-gcc::gcc-digital-commons","name":"GCC: Digital Commons funding"},
-        {"id":"local-geode-labs::geode-labs","name":"Geode Labs: Ethereum community infrastructure grants"},
-        {"id":"local-sovereign-tech::sovereign-tech-fund","name":"Sovereign Tech Agency: Sovereign Tech Fund"}
+        {"id":"local-gem-coop::gem-fellowship-2027","name":"gem.coop: Gem Fellowship: 2027"},
+        {"id":"local-geode-labs::geode-labs","name":"Geode Labs: Ethereum community infrastructure grants"}
       ],
       "funding": [
         {"id":"local-floss-fund::floss-fund","name":"FLOSS/fund: Open-source sustainability funding"},

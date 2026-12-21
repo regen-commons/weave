@@ -1,22 +1,22 @@
 {
   "version": 1,
-  "checkedOn": "2026-12-07",
-  "recordCount": 704,
+  "checkedOn": "2026-12-21",
+  "recordCount": 706,
   "baselineCount": 593,
   "researchCounts": {
     "not_a_funder": 18,
-    "program_reviewed": 663,
+    "program_reviewed": 665,
     "source_reviewed": 14,
     "unresolved": 9
   },
   "fieldCoverage": {
-    "focus": 692,
-    "eligibility": 605,
-    "numericAward": 190,
-    "currentNumericAward": 62,
-    "datedDeadline": 200,
-    "upcomingDatedDeadline": 8,
-    "applicationRoute": 562
+    "focus": 694,
+    "eligibility": 607,
+    "numericAward": 192,
+    "currentNumericAward": 64,
+    "datedDeadline": 202,
+    "upcomingDatedDeadline": 10,
+    "applicationRoute": 564
   },
   "sourceWarningCount": 5,
   "records": [
@@ -13763,7 +13763,32 @@
       "sources": [
         "https://www.nsf.gov/funding/submitting-proposal"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://www.nsf.gov/",
+          "finalUrl": "https://www.nsf.gov/",
+          "checkedOn": "2026-12-21",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "5b4873feda09d5e53ed63f6ced72088f681ca01770876b97bc2afcb542860b5a"
+        },
+        {
+          "url": "https://www.nsf.gov/funding/undergraduates",
+          "finalUrl": "https://www.nsf.gov/funding/undergraduates",
+          "checkedOn": "2026-12-21",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "9225748cdc342bef40f674fe96fd92c996d6e772d6077bafa4a164ca2059808e"
+        },
+        {
+          "url": "https://www.nsf.gov/funding/submitting-proposal",
+          "finalUrl": "https://www.nsf.gov/funding/submitting-proposal",
+          "checkedOn": "2026-12-21",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "1c3565c16fd25f0dc8e616b33822673f508b043e5560e39ca1a6e6c26c8c20cc"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recNrcMSWtSI1Gzpq",
@@ -23787,10 +23812,57 @@
         "https://nyc3.digitaloceanspaces.com/apporte2-prod/editals/3266aece-d1f2-4dd9-a870-7cf1af951341/pdf/edital-006-tcc-90b500c8-1795550521825.pdf"
       ],
       "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-gem-coop",
+      "name": "gem.coop",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 4,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": true,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": true,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://gem.coop/fellowship/",
+        "https://docs.google.com/forms/d/e/1FAIpQLSck5jZlrnTMrsKsnmdPBRBNhGKn1-BB3rbi1p-dPcrrsjRlTA/viewform",
+        "https://gem.coop/policies/terms/",
+        "https://gem.coop/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-gnrf",
+      "name": "Ghana National Research Fund",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 3,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": true,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": true,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://cms.gnrf.gov.gh/sites/default/files/2026-12/GNRF_SGCI3_Call_AENR_FINAL_30Nov26.pdf",
+        "https://www.gnrf.gov.gh/funding-calls/gnrf-research-and-innovation-grant-2026-climate-resilient-agriculture-and-genomics-for-biodiversity-conservation-sustainable-use-and-genetic-improvement",
+        "https://grants.gnrf.gov.gh/login"
+      ],
+      "retrievals": []
     }
   ],
   "notes": "All original and supplemental records have a research disposition. Source overviews, program terms and failed/unresolved checks are distinct. Unknown terms remain unknown. Retrieval entries describe collection, not a claim that terms were verified. Original30 pilot reviews were retained from October14; expanded research was checked October15.",
-  "compiledAt": "2026-12-21T07:02:45.572444+00:00",
+  "compiledAt": "2026-12-21T22:30:30.977735+00:00",
   "fieldDefinitions": {
     "currentNumericAward": "A numeric amount in published program terms, even if that intake is closed; not a promise of current availability.",
     "datedDeadline": "At least one source closing date, including historical or closed calls.",

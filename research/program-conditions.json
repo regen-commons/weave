@@ -2302,6 +2302,86 @@
       "sourceUrl": "https://frontier.prezenti.xyz/",
       "checkedOn": "2026-12-17",
       "kind": "prerequisite"
+    },
+    {
+      "id": "gem-fellowship-2027-requirement-1",
+      "fundId": "local-gem-coop",
+      "programId": "gem-fellowship-2027",
+      "category": "manual",
+      "requirement": "Propose work on an existing Ruby-related open-source project. If you do not own it, document the project’s interest in mentoring you or accepting your work.",
+      "sourceUrl": "https://gem.coop/fellowship/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "gem-fellowship-2027-requirement-2",
+      "fundId": "local-gem-coop",
+      "programId": "gem-fellowship-2027",
+      "category": "manual",
+      "requirement": "Provide the project URL, work plan and requested amount. Disclose any AI use. The form excludes projects it calls “vibecoded”.",
+      "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSck5jZlrnTMrsKsnmdPBRBNhGKn1-BB3rbi1p-dPcrrsjRlTA/viewform",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "gem-fellowship-2027-requirement-3",
+      "fundId": "local-gem-coop",
+      "programId": "gem-fellowship-2027",
+      "category": "manual",
+      "requirement": "Confirm how you can receive payment and accept responsibility for local taxes. Payment follows verification of completed work.",
+      "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSck5jZlrnTMrsKsnmdPBRBNhGKn1-BB3rbi1p-dPcrrsjRlTA/viewform",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "gnrf-research-innovation-2026-requirement-1",
+      "fundId": "local-gnrf",
+      "programId": "gnrf-research-innovation-2026",
+      "category": "manual",
+      "requirement": "Apply through an eligible Ghanaian research institution. The lead investigator needs a PhD or equivalent, a research track record and employment or formal affiliation with the host.",
+      "sourceUrl": "https://cms.gnrf.gov.gh/sites/default/files/2026-12/GNRF_SGCI3_Call_AENR_FINAL_30Nov26.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "gnrf-research-innovation-2026-requirement-2",
+      "fundId": "local-gnrf",
+      "programId": "gnrf-research-innovation-2026",
+      "category": "manual",
+      "requirement": "Submit one proposal per investigator and team. The lead investigator cannot take any role on another proposal in this call.",
+      "sourceUrl": "https://cms.gnrf.gov.gh/sites/default/files/2026-12/GNRF_SGCI3_Call_AENR_FINAL_30Nov26.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "gnrf-research-innovation-2026-requirement-3",
+      "fundId": "local-gnrf",
+      "programId": "gnrf-research-innovation-2026",
+      "category": "manual",
+      "requirement": "Build an interdisciplinary team with at least 30% women and include at least three early-career researchers over the project’s lifetime.",
+      "sourceUrl": "https://cms.gnrf.gov.gh/sites/default/files/2026-12/GNRF_SGCI3_Call_AENR_FINAL_30Nov26.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "gnrf-research-innovation-2026-requirement-4",
+      "fundId": "local-gnrf",
+      "programId": "gnrf-research-innovation-2026",
+      "category": "manual",
+      "requirement": "Address one or both themes. Show community partnership, infrastructure access, financial and safeguarding capacity, and identify required approvals.",
+      "sourceUrl": "https://cms.gnrf.gov.gh/sites/default/files/2026-12/GNRF_SGCI3_Call_AENR_FINAL_30Nov26.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "gnrf-research-innovation-2026-requirement-5",
+      "fundId": "local-gnrf",
+      "programId": "gnrf-research-innovation-2026",
+      "category": "manual",
+      "requirement": "Include the host letter, partner letters where applicable, budget, work plan, CVs, data plan, screening checklist and declaration. Disclose ethics, intellectual property and conflicts of interest.",
+      "sourceUrl": "https://cms.gnrf.gov.gh/sites/default/files/2026-12/GNRF_SGCI3_Call_AENR_FINAL_30Nov26.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
     }
   ]
 }
