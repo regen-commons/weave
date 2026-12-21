@@ -13,10 +13,10 @@
     "focus": 692,
     "eligibility": 605,
     "numericAward": 190,
-    "currentNumericAward": 66,
-    "datedDeadline": 199,
-    "upcomingDatedDeadline": 13,
-    "applicationRoute": 560
+    "currentNumericAward": 62,
+    "datedDeadline": 200,
+    "upcomingDatedDeadline": 8,
+    "applicationRoute": 562
   },
   "sourceWarningCount": 5,
   "records": [
@@ -723,7 +723,7 @@
       "name": "Allianz Foundation",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 1,
+      "sourceCount": 2,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -732,9 +732,10 @@
         "currentNumericAward": true,
         "datedDeadline": false,
         "upcomingDatedDeadline": false,
-        "applicationRoute": false
+        "applicationRoute": true
       },
       "sources": [
+        "https://allianzfoundation.org/idea-portal/",
         "https://allianzfoundation.org/idea-portal/"
       ],
       "retrievals": []
@@ -1212,7 +1213,7 @@
       "name": "Aspire Coronation Trust (ACT) Foundation",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 6,
+      "sourceCount": 8,
       "programCount": 2,
       "fields": {
         "focus": true,
@@ -1220,7 +1221,7 @@
         "numericAward": false,
         "currentNumericAward": false,
         "datedDeadline": true,
-        "upcomingDatedDeadline": true,
+        "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
@@ -1228,6 +1229,8 @@
         "https://www.actrustfoundation.org/grant_application",
         "https://www.actrustfoundation.org/grants",
         "https://actconnect.actrustfoundation.org/secure/subscriber/programmes/6b0449db6a0818b94dc7b8d4?programmeName=2027%20GRANT%20APPLICATION",
+        "https://www.actrustfoundation.org/grant_application",
+        "https://www.actrustfoundation.org/grants",
         "https://www.actrustfoundation.org/grant_application",
         "https://www.actrustfoundation.org/grants"
       ],
@@ -3683,21 +3686,28 @@
       "name": "Climate Resilience Fund",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 3,
+      "sourceCount": 10,
       "programCount": 1,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": true,
-        "currentNumericAward": true,
+        "currentNumericAward": false,
         "datedDeadline": true,
-        "upcomingDatedDeadline": true,
+        "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
         "https://www.climateresiliencefund.org/",
         "https://climatesmartcommunity.org/Funding/",
-        "https://climatesmartcommunity.org/Funding/"
+        "https://climatesmartcommunity.org/Funding/",
+        "https://climatesmartcommunity.org/Funding/",
+        "https://crf.smapply.us/prog/csci_2027_application/",
+        "https://docs.google.com/document/d/1gz-C7N-Af02ffkqkMTa4dZrEavdvu2Gt6CjMMnHez4E",
+        "https://climatesmartcommunity.org/Funding/",
+        "https://crf.smapply.us/prog/csci_2027_application/",
+        "https://climatesmartcommunity.org/Registry/",
+        "https://climatesmartcommunity.org/home/climate-adaptation-practitioners/"
       ],
       "retrievals": [],
       "followUp": {
@@ -5070,7 +5080,7 @@
       "name": "Digital Freedom Fund (DFF)",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-14",
-      "sourceCount": 1,
+      "sourceCount": 2,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -5082,6 +5092,7 @@
         "applicationRoute": true
       },
       "sources": [
+        "https://digitalfreedomfund.org/grants/",
         "https://digitalfreedomfund.org/grants/"
       ],
       "retrievals": []
@@ -7475,7 +7486,7 @@
       "name": "Foundation EVZ (Remembrance, Responsibility & Future)",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -7488,6 +7499,7 @@
       },
       "sources": [
         "https://www.stiftung-evz.de/en",
+        "https://www.stiftung-evz.de/en/what-we-support/young-civil-societies-for-democracy/",
         "https://www.stiftung-evz.de/en/what-we-support/young-civil-societies-for-democracy/"
       ],
       "retrievals": []
@@ -8811,7 +8823,7 @@
       "name": "GlobalGiving",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 3,
+      "sourceCount": 5,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -8824,6 +8836,8 @@
       },
       "sources": [
         "https://support.globalgiving.org/hc/en-us/articles/39772852954132-How-can-a-nonprofit-join-GlobalGiving",
+        "https://support.globalgiving.org/hc/en-us/articles/360026469131-I-am-not-a-registered-nonprofit-organization-Can-I-still-apply-for-GlobalGiving",
+        "https://support.globalgiving.org/hc/en-us/articles/360026469171-What-is-a-fiscal-sponsor",
         "https://support.globalgiving.org/hc/en-us/articles/360026469131-I-am-not-a-registered-nonprofit-organization-Can-I-still-apply-for-GlobalGiving",
         "https://support.globalgiving.org/hc/en-us/articles/360026469171-What-is-a-fiscal-sponsor"
       ],
@@ -9504,7 +9518,7 @@
       "name": "Heinz Endowments",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 3,
+      "sourceCount": 4,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -9518,7 +9532,8 @@
       "sources": [
         "https://www.heinz.org/",
         "https://www.heinz.org/grants/",
-        "https://www.heinz.org/grants/community-partners-fund"
+        "https://www.heinz.org/grants/community-partners-fund",
+        "https://www.heinz.org/grants/"
       ],
       "retrievals": [],
       "followUp": {
@@ -10100,7 +10115,7 @@
       "name": "IMPAQTO",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -10113,6 +10128,7 @@
       },
       "sources": [
         "https://impaqto.net/",
+        "https://www.impaqtocapital.com/investment",
         "https://www.impaqtocapital.com/investment"
       ],
       "retrievals": [],
@@ -12213,14 +12229,14 @@
       "name": "Liberation Ventures",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-16",
-      "sourceCount": 4,
+      "sourceCount": 5,
       "programCount": 2,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": true,
         "currentNumericAward": false,
-        "datedDeadline": false,
+        "datedDeadline": true,
         "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
@@ -12228,7 +12244,8 @@
         "https://www.liberationventures.org/",
         "https://docs.google.com/document/d/1TjxFSwUS5HWDxrlhInQ8_faRV1EfE6Qes98yWNXnKpM/edit?tab=t.0",
         "https://liberationventures.tfaforms.net/3",
-        "https://www.liberationventures.org/get-involved/"
+        "https://www.liberationventures.org/get-involved/",
+        "https://liberationventures.tfaforms.net/3"
       ],
       "retrievals": [],
       "followUp": {
@@ -15340,7 +15357,7 @@
       "name": "Polk Bros. Foundation",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -15353,6 +15370,7 @@
       },
       "sources": [
         "https://www.polkbrosfdn.org/our-grantmaking",
+        "https://www.polkbrosfdn.org/our-grantmaking/open-application",
         "https://www.polkbrosfdn.org/our-grantmaking/open-application"
       ],
       "retrievals": []
@@ -18284,7 +18302,7 @@
       "name": "Temasek Foundation",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -18297,7 +18315,8 @@
       },
       "sources": [
         "https://www.temasekfoundation.org.sg/",
-        "https://www.temasekfoundation.org.sg/grant-calls/liveability-sustainability-innovations"
+        "https://www.temasekfoundation.org.sg/grant-calls/liveability-sustainability-innovations",
+        "https://www.temasekfoundation.org.sg/grant-calls"
       ],
       "retrievals": [],
       "followUp": {
@@ -18566,7 +18585,7 @@
       "name": "The Ernest Cook Trust",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 3,
+      "sourceCount": 4,
       "programCount": 2,
       "fields": {
         "focus": true,
@@ -18580,7 +18599,8 @@
       "sources": [
         "https://ernestcooktrust.org.uk/grants/",
         "https://ernestcooktrust.org.uk/wp-content/uploads/Communities-Grant-06.2026-1.pdf",
-        "https://ernestcooktrust.org.uk/wp-content/uploads/OLLGrant-10.2026-for-expressions-of-interest.pdf"
+        "https://ernestcooktrust.org.uk/wp-content/uploads/OLLGrant-10.2026-for-expressions-of-interest.pdf",
+        "https://ernestcooktrust.org.uk/wp-content/uploads/Communities-Grant-06.2026-1.pdf"
       ],
       "retrievals": []
     },
@@ -18632,7 +18652,7 @@
       "name": "The Grable Foundation",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-25",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -18640,11 +18660,12 @@
         "numericAward": false,
         "currentNumericAward": false,
         "datedDeadline": true,
-        "upcomingDatedDeadline": false,
+        "upcomingDatedDeadline": true,
         "applicationRoute": true
       },
       "sources": [
         "https://grable.org/",
+        "https://grable.org/apply-for-a-grant/",
         "https://grable.org/apply-for-a-grant/"
       ],
       "retrievals": []
@@ -18915,7 +18936,7 @@
       "name": "The San Francisco Foundation (SFF)",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-14",
-      "sourceCount": 1,
+      "sourceCount": 2,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -18927,6 +18948,7 @@
         "applicationRoute": true
       },
       "sources": [
+        "https://sff.org/what-we-do/funding/rrf/",
         "https://sff.org/what-we-do/funding/rrf/"
       ],
       "retrievals": []
@@ -19468,7 +19490,7 @@
       "name": "UMI",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -19477,11 +19499,12 @@
         "currentNumericAward": false,
         "datedDeadline": false,
         "upcomingDatedDeadline": false,
-        "applicationRoute": false
+        "applicationRoute": true
       },
       "sources": [
         "https://umifund.org/",
-        "https://umifund.org/what-we-do/"
+        "https://umifund.org/what-we-do/",
+        "https://umifund.org/"
       ],
       "retrievals": [],
       "followUp": {
@@ -21254,7 +21277,7 @@
       "name": "NLnet Foundation",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 20,
+      "sourceCount": 22,
       "programCount": 6,
       "fields": {
         "focus": true,
@@ -21285,6 +21308,8 @@
         "https://nlnet.nl/codesupply/faq/",
         "https://nlnet.nl/foundation/policies/generativeAI/2.0/",
         "https://nlnet.nl/foundation/",
+        "https://nlnet.nl/propose/",
+        "https://nlnet.nl/restack/",
         "https://nlnet.nl/propose/"
       ],
       "retrievals": []
@@ -21412,7 +21437,7 @@
       "name": "Conservation, Food and Health Foundation",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 2,
+      "sourceCount": 5,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -21425,7 +21450,10 @@
       },
       "sources": [
         "https://cfhfoundation.grantsmanagement08.com/",
-        "https://cfhfoundation.grantsmanagement08.com/?page_id=6"
+        "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
+        "https://cfhfoundation.grantsmanagement08.com/",
+        "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
+        "https://cfhfoundation.grantsmanagement08.com/?page_id=7"
       ],
       "retrievals": []
     },
@@ -21434,15 +21462,15 @@
       "name": "Mozilla Foundation",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 6,
+      "sourceCount": 10,
       "programCount": 2,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": true,
-        "currentNumericAward": true,
+        "currentNumericAward": false,
         "datedDeadline": true,
-        "upcomingDatedDeadline": true,
+        "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
@@ -21451,7 +21479,11 @@
         "https://www.mozillafoundation.org/documents/501/Mozilla_Foundation_Grant_Eligibility_Guidelines_tNhKrgM.pdf",
         "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
         "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/",
-        "https://www.mozillafoundation.org/en/what-we-do/grantmaking/incubator/human-scale-ai/call-for-proposals/"
+        "https://www.mozillafoundation.org/en/what-we-do/grantmaking/incubator/human-scale-ai/call-for-proposals/",
+        "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+        "https://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_Fellowship_RFP-3.pdf",
+        "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+        "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/"
       ],
       "retrievals": []
     },
@@ -21483,7 +21515,7 @@
       "name": "International Climate Initiative / GIZ",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 4,
+      "sourceCount": 7,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -21498,7 +21530,10 @@
         "https://iki-small-grants.de/funding/",
         "https://iki-small-grants.de/wp-content/uploads/2026/10/Funding-Information-2027-Call-8.pdf",
         "https://iki-small-grants.de/funding/",
-        "https://oap.iki-small-grants.de/"
+        "https://oap.iki-small-grants.de/",
+        "https://oap.iki-small-grants.de/",
+        "https://iki-small-grants.de/funding/",
+        "https://iki-small-grants.de/wp-content/uploads/2026/10/Funding-Information-2027-Call-8.pdf"
       ],
       "retrievals": []
     },
@@ -22160,7 +22195,7 @@
       "name": "Prezenti",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 1,
+      "sourceCount": 5,
       "programCount": 3,
       "fields": {
         "focus": true,
@@ -22172,7 +22207,11 @@
         "applicationRoute": true
       },
       "sources": [
-        "https://www.prezenti.xyz/"
+        "https://www.prezenti.xyz/",
+        "https://anchor.prezenti.xyz/",
+        "https://www.prezenti.xyz/grants",
+        "https://frontier.prezenti.xyz/",
+        "https://www.prezenti.xyz/grants"
       ],
       "retrievals": []
     },
@@ -22681,7 +22720,7 @@
       "name": "Seeding The Future Foundation / Welthungerhilfe",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 2,
+      "sourceCount": 4,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -22694,7 +22733,9 @@
       },
       "sources": [
         "https://www.welthungerhilfe.org/global-food-system-challenge/f/",
-        "https://www.seedingthefuture.org/"
+        "https://www.seedingthefuture.org/",
+        "https://www.welthungerhilfe.org/global-food-system-challenge/your-application/",
+        "https://www.gfsc-apply.whh.org/"
       ],
       "retrievals": []
     },
@@ -23059,21 +23100,23 @@
       "name": "Walmart",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 3,
+      "sourceCount": 5,
       "programCount": 1,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": true,
-        "currentNumericAward": true,
+        "currentNumericAward": false,
         "datedDeadline": true,
-        "upcomingDatedDeadline": true,
+        "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
         "https://www.walmart.org/sg/Join-Spark-Good/program/local-grants",
         "https://www.walmart.org/what-we-do/strengthening-community/spark-good/spark-good-facility-giving",
-        "https://www.walmart.org/content/walmart-org/en_us/how-we-give/grant-eligibility.html"
+        "https://www.walmart.org/content/walmart-org/en_us/how-we-give/grant-eligibility.html",
+        "https://www.walmart.org/sparkgood/Join-Spark-Good/program/local-grants",
+        "https://www.walmart.org/content/walmart-org/en_us/sparkgood/Join-Spark-Good/program/local-grants.html"
       ],
       "retrievals": []
     },
@@ -23190,19 +23233,22 @@
       "name": "National Endowment for the Humanities",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 2,
+      "sourceCount": 5,
       "programCount": 1,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": true,
-        "currentNumericAward": true,
+        "currentNumericAward": false,
         "datedDeadline": true,
-        "upcomingDatedDeadline": true,
+        "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
         "https://www.neh.gov/grants/public/public-humanities-projects",
+        "https://www.neh.gov/sites/default/files/2026-10/Public%20Humanities%20Projects%202026%20NOFO.pdf",
+        "https://www.neh.gov/grants/public/public-humanities-projects",
+        "https://simpler.grants.gov/opportunity/502a1727-5555-4ce5-b929-2f3d78a884a9",
         "https://www.neh.gov/sites/default/files/2026-10/Public%20Humanities%20Projects%202026%20NOFO.pdf"
       ],
       "retrievals": []
@@ -23692,7 +23738,7 @@
       "name": "California State Water Resources Control Board",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-07",
-      "sourceCount": 4,
+      "sourceCount": 7,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -23700,14 +23746,17 @@
         "numericAward": false,
         "currentNumericAward": false,
         "datedDeadline": true,
-        "upcomingDatedDeadline": true,
+        "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
         "https://www.waterboards.ca.gov/water_issues/programs/nps/319grants.html",
         "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf",
         "https://faast.waterboards.ca.gov/",
-        "https://www.waterboards.ca.gov/"
+        "https://www.waterboards.ca.gov/",
+        "https://www.waterboards.ca.gov/water_issues/programs/nps/319grants.html",
+        "https://data.ca.gov/%40california-state-library/california-grants-portal",
+        "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf"
       ],
       "retrievals": []
     },
@@ -23716,7 +23765,7 @@
       "name": "Fundação Cultural de Lages",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-07",
-      "sourceCount": 6,
+      "sourceCount": 8,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -23733,13 +23782,15 @@
         "https://app.apporteeditais.com.br/edital-publico/3266aece-d1f2-4dd9-a870-7cf1af951341",
         "https://cultura.lages.sc.gov.br/noticia?id=400",
         "https://cultura.lages.sc.gov.br/editais",
-        "https://nyc3.digitaloceanspaces.com/apporte2-prod/editals/c7e8988d-41c5-4221-a240-c8af05a60644/pdf/edital-005---premiaaao-cultura-09ad75ff-1795551168222.pdf"
+        "https://nyc3.digitaloceanspaces.com/apporte2-prod/editals/c7e8988d-41c5-4221-a240-c8af05a60644/pdf/edital-005---premiaaao-cultura-09ad75ff-1795551168222.pdf",
+        "https://cultura.lages.sc.gov.br/noticia?id=400",
+        "https://nyc3.digitaloceanspaces.com/apporte2-prod/editals/3266aece-d1f2-4dd9-a870-7cf1af951341/pdf/edital-006-tcc-90b500c8-1795550521825.pdf"
       ],
       "retrievals": []
     }
   ],
   "notes": "All original and supplemental records have a research disposition. Source overviews, program terms and failed/unresolved checks are distinct. Unknown terms remain unknown. Retrieval entries describe collection, not a claim that terms were verified. Original30 pilot reviews were retained from October14; expanded research was checked October15.",
-  "compiledAt": "2026-12-17T00:32:12.671630+00:00",
+  "compiledAt": "2026-12-21T07:02:45.572444+00:00",
   "fieldDefinitions": {
     "currentNumericAward": "A numeric amount in published program terms, even if that intake is closed; not a promise of current availability.",
     "datedDeadline": "At least one source closing date, including historical or closed calls.",

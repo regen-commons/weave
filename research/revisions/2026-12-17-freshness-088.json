@@ -1,0 +1,450 @@
+{
+  "version": 2,
+  "id": "2026-12-17-freshness-088",
+  "fundId": "recFVyoKyWdGPK8LG",
+  "programId": "idea-portal-funding",
+  "reviewedOn": "2026-12-17",
+  "reason": "The portal invites short concept notes. The FAQ narrows where most project work and spending must take place.",
+  "changedFields": [
+    "geography",
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.note",
+    "application.route",
+    "geography.scope",
+    "unknowns"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 0,
+      "removed": [],
+      "added": [
+        "https://allianzfoundation.org/idea-portal/"
+      ]
+    },
+    {
+      "keys": [
+        "access"
+      ],
+      "before": "unconfirmed",
+      "after": "inquiry"
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Idea portal and FAQ reviewed; a precise closing date was not verified.",
+      "after": "Submit a short concept note through the Idea Portal. Check the current priorities before applying. No closing date was verified."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Idea portal and FAQ reviewed; a precise closing date was not verified.",
+      "after": "Submit a short concept note through the Idea Portal. Check the current priorities before applying. No closing date was verified."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "geography",
+        "scope"
+      ],
+      "before": "Europe and the Mediterranean; full geographic eligibility requires checking the current FAQ.",
+      "after": "Projects must focus on impact in Europe. Most delivery and spending must take place in Council of Europe member states or Kosovo."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "route"
+      ],
+      "before": "unconfirmed",
+      "after": "inquiry"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Idea portal and FAQ reviewed; a precise closing date was not verified.",
+      "after": "Submit a short concept note through the Idea Portal. Check the current priorities before applying. No closing date was verified."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://allianzfoundation.org/idea-portal/",
+          "fields": [
+            "application.route",
+            "application.note",
+            "geography.scope",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-17",
+          "note": "The first step is a concept note. The geographic rule concerns where activities and spending take place."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "unknowns"
+      ],
+      "at": 0,
+      "removed": [
+        "Full eligibility and fiscal sponsorship must be confirmed with the funder."
+      ],
+      "added": [
+        "Confirm the project’s geographic fit and any fiscal sponsorship arrangements."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://allianzfoundation.org/idea-portal/",
+          "title": "Allianz Foundation, Idea Portal and FAQ",
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "1c3c37cbe008f262c5cc95326147c623695a2c47bf4524fab67a09172f321392",
+  "sources": [
+    {
+      "url": "https://allianzfoundation.org/idea-portal/",
+      "title": "Allianz Foundation, Idea Portal and FAQ",
+      "checkedOn": "2026-12-17"
+    }
+  ],
+  "screening": {
+    "conditions": [
+      {
+        "id": "idea-portal-funding-dec17-1",
+        "fundId": "recFVyoKyWdGPK8LG",
+        "programId": "idea-portal-funding",
+        "category": "geography",
+        "requirement": "Most project delivery and spending must take place in Council of Europe member states or Kosovo.",
+        "sourceUrl": "https://allianzfoundation.org/idea-portal/",
+        "checkedOn": "2026-12-17",
+        "kind": "prerequisite"
+      }
+    ],
+    "rules": []
+  },
+  "edits": [
+    {
+      "path": "research/expanded-2.json",
+      "keys": [
+        4,
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "geography",
+            "scope"
+          ],
+          "before": "Europe and the Mediterranean; full geographic eligibility requires checking the current FAQ.",
+          "after": "Projects must focus on impact in Europe. Most delivery and spending must take place in Council of Europe member states or Kosovo."
+        },
+        {
+          "keys": [
+            "application",
+            "route"
+          ],
+          "before": "unconfirmed",
+          "after": "inquiry"
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Idea portal and FAQ reviewed; a precise closing date was not verified.",
+          "after": "Submit a short concept note through the Idea Portal. Check the current priorities before applying. No closing date was verified."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 1,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://allianzfoundation.org/idea-portal/",
+              "fields": [
+                "application.route",
+                "application.note",
+                "geography.scope",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "The first step is a concept note. The geographic rule concerns where activities and spending take place."
+            }
+          ]
+        },
+        {
+          "keys": [
+            "unknowns"
+          ],
+          "at": 0,
+          "removed": [
+            "Full eligibility and fiscal sponsorship must be confirmed with the funder."
+          ],
+          "added": [
+            "Confirm the project’s geographic fit and any fiscal sponsorship arrangements."
+          ]
+        }
+      ],
+      "beforeSha256": "6a74b143f634436b12ab5dc5786d408abaaac0c4e59bcbcc2230a84fa3690a27",
+      "afterSha256": "3b3f1919e02ad8d58ac1e878c043a4afcdb964e86040d17e143b6ea43761295b"
+    },
+    {
+      "path": "research/expanded-2.json",
+      "keys": [
+        4,
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 1,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://allianzfoundation.org/idea-portal/",
+              "title": "Allianz Foundation, Idea Portal and FAQ",
+              "checkedOn": "2026-12-17"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "7ce4b28a9b765721982b215d744b8f3979ba1f8e4ce3d2cd507b10f5311261cf",
+      "afterSha256": "fa8880144afce8b041f5afa1bed21b19dc482df2c8bf37dd3ee05519dd914d65"
+    },
+    {
+      "path": "research/program-conditions.json",
+      "keys": [
+        "conditions"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 244,
+          "removed": [],
+          "added": [
+            {
+              "id": "idea-portal-funding-dec17-1",
+              "fundId": "recFVyoKyWdGPK8LG",
+              "programId": "idea-portal-funding",
+              "category": "geography",
+              "requirement": "Most project delivery and spending must take place in Council of Europe member states or Kosovo.",
+              "sourceUrl": "https://allianzfoundation.org/idea-portal/",
+              "checkedOn": "2026-12-17",
+              "kind": "prerequisite"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "87badc421e367b24c5b5106f8777558680435a0209d8fbb19cfe391be72a0d9a",
+      "afterSha256": "46568efd10b1d9e8626badbe146403082d0836186ef07b3a4b06be1da2d32f46"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/expanded-2.json": "e1308f35ab86625a98e45776d2d70050225a0af2072fab4739699e37aece1513",
+    "research/program-conditions.json": "35a6f6dc1a3e044c36d4d31e4b49dfec13e78151396d8dd0795f8d7f796b0d7a"
+  },
+  "expectedFundSha256": "cf40e425ae8149a7a94358d08af8bcf66d9ef845d76b3647f5fa28e5d18b1e59",
+  "priorFundRecord": {
+    "id": "recFVyoKyWdGPK8LG",
+    "name": "Allianz Foundation",
+    "displayName": "Allianz Foundation",
+    "program": "Idea Portal funding",
+    "description": "Allianz Foundation supports civil society, culture and climate action for future generations in Europe and the Mediterranean.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Arts & culture",
+      "Governance & civic engagement",
+      "Climate & environment"
+    ],
+    "regions": [
+      "Europe",
+      "Middle East"
+    ],
+    "approaches": [
+      "Solidarity",
+      "Systems change",
+      "Participatory",
+      "Inclusion",
+      "Justice",
+      "Rights",
+      "Equity",
+      "Alliances",
+      "Movements",
+      "Collaboratives",
+      "Collaboration",
+      "Coalitions",
+      "Field-building",
+      "Ecosystems",
+      "Weaving",
+      "Networks-of-networks"
+    ],
+    "grantBands": [
+      "Medium"
+    ],
+    "website": "https://allianzfoundation.org",
+    "evidenceUrl": "https://allianzfoundation.org/idea-portal/",
+    "additionalSources": [],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "unconfirmed",
+    "accessDetail": "Idea portal and FAQ reviewed; a precise closing date was not verified.",
+    "amount": "Normally up to €300,000 and no more than 75% of total project cost; minimum not stated.",
+    "timing": "Idea portal and FAQ reviewed; a precise closing date was not verified.",
+    "deadlineDate": null,
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [],
+    "fieldsFilled": 12,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "recFVyoKyWdGPK8LG",
+      "researchedOn": "2026-10-15",
+      "name": "Allianz Foundation",
+      "summary": "Allianz Foundation supports civil society, culture and climate action for future generations in Europe and the Mediterranean.",
+      "themes": [],
+      "regions": [],
+      "focus": [
+        "Civil society",
+        "Arts and culture",
+        "Climate action"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "idea-portal-funding",
+          "name": "Idea Portal funding",
+          "instrument": "grant",
+          "focus": [
+            "Civil society",
+            "Culture",
+            "Climate action"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Europe and the Mediterranean; full geographic eligibility requires checking the current FAQ.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Nonprofit organizations"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Legal entity or organization; individuals cannot apply.",
+              "Normally nonprofit; exceptions require exclusively nonprofit project purposes.",
+              "At least 25% of project costs must come from secured own or third-party funds.",
+              "Project duration must be 6–36 months."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "EUR",
+            "min": null,
+            "max": 300000,
+            "durationMonths": 36,
+            "basis": "current_offer",
+            "note": "Normally up to €300,000 and no more than 75% of total project cost; minimum not stated."
+          },
+          "application": {
+            "route": "unconfirmed",
+            "url": "https://allianzfoundation.org/idea-portal/",
+            "opensOn": null,
+            "closesOn": null,
+            "deadlineInstant": null,
+            "note": "Idea portal and FAQ reviewed; a precise closing date was not verified."
+          },
+          "costs": {
+            "supported": [
+              "Administrative and infrastructure costs related to the organization"
+            ],
+            "excluded": [
+              "In-kind contributions cannot count toward the financing plan"
+            ]
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.focus",
+                "programs.0.beneficiaries",
+                "programs.0.geography",
+                "programs.0.applicants",
+                "programs.0.award",
+                "programs.0.application",
+                "programs.0.costs"
+              ],
+              "url": "https://allianzfoundation.org/idea-portal/",
+              "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "Full eligibility and fiscal sponsorship must be confirmed with the funder."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://allianzfoundation.org/idea-portal/",
+          "title": "Allianz Foundation — official source",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus"
+          ],
+          "url": "https://allianzfoundation.org/idea-portal/",
+          "note": "Allianz Foundation supports civil society, culture and climate action for future generations in Europe and the Mediterranean.",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": ""
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "idea-portal-funding"
+  }
+}

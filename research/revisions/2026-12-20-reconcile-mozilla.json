@@ -1,0 +1,603 @@
+{
+  "version": 2,
+  "id": "2026-12-20-reconcile-mozilla",
+  "fundId": "local-mozilla",
+  "programId": "mozilla-independent-fellow-2027",
+  "reviewedOn": "2026-12-20",
+  "reason": "The letter of intent deadline passed on December 17, 2026 at 11:59 p.m. Pacific. Mozilla does not accept late submissions or extensions. Only shortlisted applicants can submit a full application by March 12, 2027.",
+  "changedFields": [
+    "award",
+    "application",
+    "evidence"
+  ],
+  "changedPaths": [
+    "application.note",
+    "application.route",
+    "award.basis"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 7,
+      "removed": [],
+      "added": [
+        "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+        "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/"
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        1,
+        "award",
+        "basis"
+      ],
+      "before": "current_offer",
+      "after": "historical"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        1,
+        "application",
+        "route"
+      ],
+      "before": "open",
+      "after": "closed"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        1,
+        "application",
+        "note"
+      ],
+      "before": "Apply directly by December 17, 2026 at 11:59 p.m. Pacific. Nomination is optional. Only shortlisted applicants are invited to submit a full application by March 12, 2027.",
+      "after": "The letter of intent deadline passed on December 17, 2026 at 11:59 p.m. Pacific. Mozilla does not accept late submissions or extensions. Only shortlisted applicants can submit a full application by March 12, 2027."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        1,
+        "evidence"
+      ],
+      "at": 5,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+          "checkedOn": "2026-12-20",
+          "fields": [
+            "application.note",
+            "application.closesOn",
+            "application.route",
+            "award.basis"
+          ],
+          "note": "The letter of intent window ended December 17 at 11:59 p.m. Pacific."
+        },
+        {
+          "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/",
+          "checkedOn": "2026-12-20",
+          "fields": [
+            "application.note"
+          ],
+          "note": "The FAQ rules out late applications and extensions."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 8,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+          "title": "Mozilla Foundation 2027 fellowship call",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/",
+          "title": "2027 Mozilla Fellows application FAQ",
+          "checkedOn": "2026-12-20"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "47576e9a94fd1cbdcaa3a763abd70b9f03469eac3986718f01c353fd90851e7a",
+  "sources": [
+    {
+      "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+      "title": "Mozilla Foundation 2027 fellowship call",
+      "checkedOn": "2026-12-20"
+    },
+    {
+      "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/",
+      "title": "2027 Mozilla Fellows application FAQ",
+      "checkedOn": "2026-12-20"
+    }
+  ],
+  "screening": {
+    "rules": [],
+    "conditions": []
+  },
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        7,
+        "enrichment",
+        "programs",
+        1
+      ],
+      "changes": [
+        {
+          "keys": [
+            "award",
+            "basis"
+          ],
+          "before": "current_offer",
+          "after": "historical"
+        },
+        {
+          "keys": [
+            "application",
+            "route"
+          ],
+          "before": "open",
+          "after": "closed"
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Apply directly by December 17, 2026 at 11:59 p.m. Pacific. Nomination is optional. Only shortlisted applicants are invited to submit a full application by March 12, 2027.",
+          "after": "The letter of intent deadline passed on December 17, 2026 at 11:59 p.m. Pacific. Mozilla does not accept late submissions or extensions. Only shortlisted applicants can submit a full application by March 12, 2027."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 5,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+              "checkedOn": "2026-12-20",
+              "fields": [
+                "application.note",
+                "application.closesOn",
+                "application.route",
+                "award.basis"
+              ],
+              "note": "The letter of intent window ended December 17 at 11:59 p.m. Pacific."
+            },
+            {
+              "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/",
+              "checkedOn": "2026-12-20",
+              "fields": [
+                "application.note"
+              ],
+              "note": "The FAQ rules out late applications and extensions."
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "c2587dcd412cb5247897c94ed5e125acbcb3d15b8dae064028ea3a740a14cb72",
+      "afterSha256": "f620a25361c210cb4ee8a82d68917bfc884f72c55ebf51222868ffc01bc10b78"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        7,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 8,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+              "title": "Mozilla Foundation 2027 fellowship call",
+              "checkedOn": "2026-12-20"
+            },
+            {
+              "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/",
+              "title": "2027 Mozilla Fellows application FAQ",
+              "checkedOn": "2026-12-20"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "32e662fdb1ec1e6a7e2ebbf636bb7592c8c9e1ab941232bf7d3625edc3fbb3db",
+      "afterSha256": "64211b66f52a7cdd8aee02b015d3b868293982b72eece164ec48404967644221"
+    },
+    {
+      "path": "research/program-conditions.json",
+      "keys": [
+        "conditions"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 52,
+          "removed": [
+            {
+              "fundId": "local-mozilla",
+              "programId": "mozilla-independent-fellow-2027",
+              "id": "mozilla-independent-fellow-2027-requirement-1",
+              "category": "applicant_model",
+              "requirement": "Relevant technical or creative practice; US-funding eligibility",
+              "sourceUrl": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/",
+              "checkedOn": "2026-10-29",
+              "kind": "prerequisite"
+            },
+            {
+              "fundId": "local-mozilla",
+              "programId": "mozilla-independent-fellow-2027",
+              "id": "mozilla-independent-fellow-2027-requirement-2",
+              "category": "geography",
+              "requirement": "Global applicants subject to Mozilla funding and sanctions conditions.",
+              "sourceUrl": "https://www.mozillafoundation.org/documents/501/Mozilla_Foundation_Grant_Eligibility_Guidelines_tNhKrgM.pdf",
+              "checkedOn": "2026-10-29",
+              "kind": "prerequisite"
+            }
+          ],
+          "added": []
+        }
+      ],
+      "beforeSha256": "ac9f2babbe19a3a3a885d2a6cbe0839cbefc412f3c6b380035b2bbc1026e4347",
+      "afterSha256": "1ca39e3747b07b706dbfe2dabc4b311c39c89ed1c7a4d9b1e9a18ebf0c1669eb"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/program-conditions.json": "48d32bbdf2c980c8a9b0d691bab13ff33d51aded6d0eccbcb87411cf6e0abead",
+    "research/supplemental-funders.json": "791ad276084b6d735b2cd6d0a15a7b1f864f1a08acffb89cd5242a0e6a55ca48"
+  },
+  "expectedFundSha256": "0f8e5c9840dadfef1fa66c734992deb8f0b840e85d38f3e17b36a470ff7e784e",
+  "priorFundRecord": {
+    "id": "local-mozilla",
+    "name": "Mozilla Foundation",
+    "displayName": "Mozilla Foundation",
+    "program": "Human Scale AI incubator",
+    "description": "An incubator for working AI technologies built around human agency.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Open technology",
+      "Community governance",
+      "AI"
+    ],
+    "regions": [],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://www.mozillafoundation.org/ca/what-we-do/grantmaking/incubator/human-scale-ai/call-for-proposals/",
+    "evidenceUrl": "https://www.mozillafoundation.org/ca/what-we-do/grantmaking/incubator/human-scale-ai/call-for-proposals/",
+    "additionalSources": [
+      "https://www.mozillafoundation.org/ca/what-we-do/grantmaking/incubator/human-scale-ai/call-for-proposals/faqs/",
+      "https://www.mozillafoundation.org/documents/501/Mozilla_Foundation_Grant_Eligibility_Guidelines_tNhKrgM.pdf",
+      "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+      "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/",
+      "https://www.mozillafoundation.org/en/what-we-do/grantmaking/incubator/human-scale-ai/call-for-proposals/",
+      "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+      "https://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_Fellowship_RFP-3.pdf"
+    ],
+    "sourceUrl": "https://www.mozillafoundation.org/ca/what-we-do/grantmaking/incubator/human-scale-ai/call-for-proposals/",
+    "access": "closed",
+    "accessDetail": "English owner call gives November 20, 2026 23:59 PST (UTC-8). Published cutoff has passed.",
+    "amount": "Initial grant USD 300,000. Possible additional USD 200,000 over two years is conditional, not part of the initial award.",
+    "timing": "English owner call gives November 20, 2026 23:59 PST (UTC-8). Published cutoff has passed.",
+    "deadlineDate": "2026-11-20",
+    "deadlineInstant": "2026-11-21T07:59:00Z",
+    "verifiedOn": "2026-10-29",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "priority-2026-10-29",
+      "candidateId": "mozilla-human-scale-ai",
+      "upstreamRecordId": null,
+      "aliases": ""
+    },
+    "enrichment": {
+      "sourceRecordId": "local-mozilla",
+      "researchedOn": "2026-10-29",
+      "name": "Mozilla Foundation",
+      "summary": "An incubator for working AI technologies built around human agency.",
+      "themes": [
+        "Open technology",
+        "Community governance",
+        "AI"
+      ],
+      "regions": [],
+      "programs": [
+        {
+          "id": "mozilla-human-scale-ai",
+          "name": "Human Scale AI incubator",
+          "instrument": "grant",
+          "focus": [
+            "Open technology",
+            "Community governance",
+            "AI"
+          ],
+          "beneficiaries": [
+            "Communities using agency-preserving AI"
+          ],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Global eligibility subject to US funding and sanctions restrictions. Named countries are verified examples, not exhaustive eligibility lists.  Applicant scope: Global, subject to US grant, banking and sanctions rules. Work scope: Global public-benefit technology; specific jurisdiction restrictions still apply.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Nonprofits",
+              "Companies",
+              "Individuals or teams"
+            ],
+            "fiscalSponsorship": "accepted",
+            "requirements": [
+              "Working technology with users; AI central to the product",
+              "Charitable public benefit; ability to receive US funds and USD bank transfers"
+            ],
+            "exclusions": [
+              "Generic chatbot prototypes",
+              "Governance-only work without technology"
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": 300000,
+            "max": 300000,
+            "durationMonths": 12,
+            "basis": "historical",
+            "note": "Initial grant USD 300,000. Possible additional USD 200,000 over two years is conditional, not part of the initial award."
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://www.mozillafoundation.org/ca/what-we-do/grantmaking/incubator/human-scale-ai/call-for-proposals/",
+            "opensOn": null,
+            "closesOn": "2026-11-20",
+            "deadlineInstant": "2026-11-21T07:59:00Z",
+            "note": "English owner call gives November 20, 2026 23:59 PST (UTC-8). Published cutoff has passed."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "focus",
+                "beneficiaries",
+                "geography",
+                "applicants",
+                "application",
+                "award",
+                "costs"
+              ],
+              "url": "https://www.mozillafoundation.org/ca/what-we-do/grantmaking/incubator/human-scale-ai/call-for-proposals/",
+              "note": "Official program overview; supports stated terms only, with missing terms and source conflicts retained below. Supplementary evidence narrows particular fields.",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "fields": [
+                "applicants",
+                "award"
+              ],
+              "url": "https://www.mozillafoundation.org/ca/what-we-do/grantmaking/incubator/human-scale-ai/call-for-proposals/faqs/",
+              "note": "Fiscal sponsorship and award structure.",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "fields": [
+                "applicants",
+                "geography"
+              ],
+              "url": "https://www.mozillafoundation.org/documents/501/Mozilla_Foundation_Grant_Eligibility_Guidelines_tNhKrgM.pdf",
+              "note": "Legal, banking and sanctions rules.",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/incubator/human-scale-ai/call-for-proposals/",
+              "checkedOn": "2026-12-03",
+              "fields": [
+                "application",
+                "unknowns",
+                "award.basis"
+              ],
+              "note": "English owner call gives November 20, 2026 23:59 PST (UTC-8). Published cutoff has passed."
+            }
+          ],
+          "unknowns": [
+            "Project-specific legal and sanctions eligibility",
+            "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+          ]
+        },
+        {
+          "id": "mozilla-independent-fellow-2027",
+          "name": "Independent Fellowship 2027–28",
+          "instrument": "fellowship",
+          "focus": [
+            "Open infrastructure",
+            "Public-interest technology"
+          ],
+          "beneficiaries": [
+            "Communities affected by public-interest technology"
+          ],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Global applicants subject to Mozilla funding and sanctions conditions. Named countries are examples, not exhaustive eligibility lists. Applicant scope: Global individuals, subject to grant and sanctions conditions. Work scope: Public-interest technology; no exhaustive work-country list captured.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Individuals"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Relevant technical or creative practice; US-funding eligibility"
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "USD",
+            "min": 125000,
+            "max": 125000,
+            "durationMonths": 12,
+            "basis": "current_offer",
+            "note": "USD 100,000 stipend plus USD 25,000 project budget; not an organization grant. Embedded track is separate."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+            "opensOn": "2026-10-20",
+            "closesOn": "2026-12-17",
+            "deadlineInstant": "2026-12-18T07:59:00Z",
+            "note": "Apply directly by December 17, 2026 at 11:59 p.m. Pacific. Nomination is optional. Only shortlisted applicants are invited to submit a full application by March 12, 2027."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "focus",
+                "beneficiaries",
+                "geography",
+                "applicants",
+                "application",
+                "award",
+                "costs"
+              ],
+              "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+              "note": "Official program overview; supports stated terms only, with missing terms and source conflicts retained below. Supplementary evidence narrows particular fields.",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "fields": [
+                "award",
+                "applicants"
+              ],
+              "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/",
+              "note": "Independent versus embedded tracks.",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "fields": [
+                "applicants",
+                "geography"
+              ],
+              "url": "https://www.mozillafoundation.org/documents/501/Mozilla_Foundation_Grant_Eligibility_Guidelines_tNhKrgM.pdf",
+              "note": "Funding restrictions.",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+              "fields": [
+                "application.note"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "Applicants may submit directly without nomination."
+            },
+            {
+              "url": "https://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_Fellowship_RFP-3.pdf",
+              "fields": [
+                "application.opensOn",
+                "application.note",
+                "application.closesOn",
+                "application.deadlineInstant"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "The letter of intent portal opened October 20. The full application is a separate invited step."
+            }
+          ],
+          "unknowns": [
+            "Individual availability and track fit",
+            "Fiscal sponsor relevance"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.mozillafoundation.org/ca/what-we-do/grantmaking/incubator/human-scale-ai/call-for-proposals/",
+          "title": "Human Scale AI incubator",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://www.mozillafoundation.org/ca/what-we-do/grantmaking/incubator/human-scale-ai/call-for-proposals/faqs/",
+          "title": "Human Scale AI FAQs",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://www.mozillafoundation.org/documents/501/Mozilla_Foundation_Grant_Eligibility_Guidelines_tNhKrgM.pdf",
+          "title": "Mozilla grant eligibility",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+          "title": "Independent Fellowship 2027–28",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/",
+          "title": "Fellowship FAQs",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/incubator/human-scale-ai/call-for-proposals/",
+          "title": "Human Scale AI incubator: freshness review",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+          "title": "Mozilla Foundation, 2027 call",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_Fellowship_RFP-3.pdf",
+          "title": "Mozilla Fellowships 2027–2028 RFP",
+          "checkedOn": "2026-12-17"
+        }
+      ],
+      "researchNotes": "Official program terms checked October 29, 2026. Eligibility requires applicant-level review; closed and conditional future rounds remain labeled. Deadline timezone: PST (UTC−8). ",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Open technology",
+        "Community governance",
+        "AI"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://www.mozillafoundation.org/ca/what-we-do/grantmaking/incubator/human-scale-ai/call-for-proposals/",
+          "note": "Official program focus.",
+          "checkedOn": "2026-10-29"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "mozilla-human-scale-ai"
+  }
+}

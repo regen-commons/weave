@@ -1,0 +1,614 @@
+{
+  "version": 2,
+  "id": "2026-12-17-freshness-138",
+  "fundId": "local-cfh",
+  "programId": "cfh-project-grants",
+  "reviewedOn": "2026-12-17",
+  "reason": "The sponsor should lead when used. The FAQ and guidelines disagree on repeat concepts, and both include Oceania.",
+  "changedFields": [
+    "geography",
+    "applicants",
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "applicants.fiscalSponsorship",
+    "applicants.requirements",
+    "application.note",
+    "geography.scope",
+    "unknowns"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        "https://cfhfoundation.grantsmanagement08.com/",
+        "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
+        "https://cfhfoundation.grantsmanagement08.com/?page_id=7"
+      ]
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Annual concept window October 15–December 22; second window May 1–June 15. Weekend/holiday dates shift to next business day. No time stated.",
+      "after": "Use a GMA account and the access code in the instructions. Submit a concept October 15 to December 22 or May 1 to June 15. Weekend and US holiday deadlines move to the next business day. Full proposals are by invitation. No cutoff hour or time zone is stated."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Annual concept window October 15–December 22; second window May 1–June 15. Weekend/holiday dates shift to next business day. No time stated.",
+      "after": "Use a GMA account and the access code in the instructions. Submit a concept October 15 to December 22 or May 1 to June 15. Weekend and US holiday deadlines move to the next business day. Full proposals are by invitation. No cutoff hour or time zone is stated."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "geography",
+        "scope"
+      ],
+      "before": "Work in Africa, Asia, Caribbean, Latin America and Middle East; high-income applicants may partner locally. Named countries are verified examples, not exhaustive eligibility lists.  Applicant scope: Eligible local organizations or higher-income-country organizations with local partners. Work scope: Africa, Asia, Caribbean, Latin America and Middle East, with stated regional exclusions.",
+      "after": "Work in Africa, Asia, the Caribbean, Latin America, Oceania or the Middle East. Upper-income country organizations must work with local partners. The guidelines exclude post-Soviet and Balkan states."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "applicants",
+        "fiscalSponsorship"
+      ],
+      "before": "unknown",
+      "after": "accepted"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "applicants",
+        "requirements"
+      ],
+      "at": 0,
+      "removed": [
+        "Local capacity and practical outcomes; use stricter one-proposal-per-calendar-year rule pending clarification"
+      ],
+      "added": [
+        "Build local capacity and show practical results. If a fiscal sponsor is used, the sponsor should submit as lead.",
+        "Check the date of the previous concept. The FAQ says to wait 12 months. Only one full proposal invitation is allowed per calendar year."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Annual concept window October 15–December 22; second window May 1–June 15. Weekend/holiday dates shift to next business day. No time stated.",
+      "after": "Use a GMA account and the access code in the instructions. Submit a concept October 15 to December 22 or May 1 to June 15. Weekend and US holiday deadlines move to the next business day. Full proposals are by invitation. No cutoff hour or time zone is stated."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://cfhfoundation.grantsmanagement08.com/",
+          "fields": [
+            "applicants.requirements",
+            "geography.scope",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-17",
+          "note": "The guidelines include Oceania, specify local partnerships and distinguish concepts per cycle from invitations per year."
+        },
+        {
+          "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
+          "fields": [
+            "application.note"
+          ],
+          "checkedOn": "2026-12-17",
+          "note": "The annual windows have a weekend and holiday adjustment. Use the published access instructions."
+        },
+        {
+          "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=7",
+          "fields": [
+            "applicants.fiscalSponsorship",
+            "applicants.requirements",
+            "unknowns",
+            "geography.scope"
+          ],
+          "checkedOn": "2026-12-17",
+          "note": "Sponsors should lead when used. The FAQ gives a 12-month interval between concepts and a country income test."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "unknowns"
+      ],
+      "at": 0,
+      "removed": [
+        "Fiscal sponsorship",
+        "One proposal per year versus per cycle wording",
+        "Deadline time"
+      ],
+      "added": [
+        "The overview allows one concept per grant cycle. The FAQ says one every 12 months. Confirm before reapplying sooner.",
+        "The deadline hour and time zone are unknown. Confirm country eligibility and sponsor arrangements."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://cfhfoundation.grantsmanagement08.com/",
+          "title": "Conservation, Food and Health Foundation guidelines",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
+          "title": "Foundation application instructions",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=7",
+          "title": "Foundation frequently asked questions",
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "988afd8004ba80b322a03304e3d8535beb09e3e00a065c0c59c036daa33c542d",
+  "sources": [
+    {
+      "url": "https://cfhfoundation.grantsmanagement08.com/",
+      "title": "Conservation, Food and Health Foundation guidelines",
+      "checkedOn": "2026-12-17"
+    },
+    {
+      "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
+      "title": "Foundation application instructions",
+      "checkedOn": "2026-12-17"
+    },
+    {
+      "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=7",
+      "title": "Foundation frequently asked questions",
+      "checkedOn": "2026-12-17"
+    }
+  ],
+  "screening": {
+    "conditions": [
+      {
+        "id": "cfh-project-grants-dec17-1",
+        "fundId": "local-cfh",
+        "programId": "cfh-project-grants",
+        "category": "applicant_model",
+        "requirement": "If using a fiscal sponsor, the sponsor should lead. Check the FAQ’s 12-month wait between concepts before reapplying.",
+        "sourceUrl": "https://cfhfoundation.grantsmanagement08.com/?page_id=7",
+        "checkedOn": "2026-12-17",
+        "kind": "prerequisite"
+      },
+      {
+        "id": "cfh-project-grants-dec17-2",
+        "fundId": "local-cfh",
+        "programId": "cfh-project-grants",
+        "category": "geography",
+        "requirement": "Work in an eligible country in Africa, Asia, the Caribbean, Latin America, Oceania or the Middle East. Check regional exclusions and local partnerships.",
+        "sourceUrl": "https://cfhfoundation.grantsmanagement08.com/",
+        "checkedOn": "2026-12-17",
+        "kind": "prerequisite"
+      }
+    ],
+    "rules": []
+  },
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        6,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "geography",
+            "scope"
+          ],
+          "before": "Work in Africa, Asia, Caribbean, Latin America and Middle East; high-income applicants may partner locally. Named countries are verified examples, not exhaustive eligibility lists.  Applicant scope: Eligible local organizations or higher-income-country organizations with local partners. Work scope: Africa, Asia, Caribbean, Latin America and Middle East, with stated regional exclusions.",
+          "after": "Work in Africa, Asia, the Caribbean, Latin America, Oceania or the Middle East. Upper-income country organizations must work with local partners. The guidelines exclude post-Soviet and Balkan states."
+        },
+        {
+          "keys": [
+            "applicants",
+            "fiscalSponsorship"
+          ],
+          "before": "unknown",
+          "after": "accepted"
+        },
+        {
+          "keys": [
+            "applicants",
+            "requirements"
+          ],
+          "at": 0,
+          "removed": [
+            "Local capacity and practical outcomes; use stricter one-proposal-per-calendar-year rule pending clarification"
+          ],
+          "added": [
+            "Build local capacity and show practical results. If a fiscal sponsor is used, the sponsor should submit as lead.",
+            "Check the date of the previous concept. The FAQ says to wait 12 months. Only one full proposal invitation is allowed per calendar year."
+          ]
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Annual concept window October 15–December 22; second window May 1–June 15. Weekend/holiday dates shift to next business day. No time stated.",
+          "after": "Use a GMA account and the access code in the instructions. Submit a concept October 15 to December 22 or May 1 to June 15. Weekend and US holiday deadlines move to the next business day. Full proposals are by invitation. No cutoff hour or time zone is stated."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://cfhfoundation.grantsmanagement08.com/",
+              "fields": [
+                "applicants.requirements",
+                "geography.scope",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "The guidelines include Oceania, specify local partnerships and distinguish concepts per cycle from invitations per year."
+            },
+            {
+              "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
+              "fields": [
+                "application.note"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "The annual windows have a weekend and holiday adjustment. Use the published access instructions."
+            },
+            {
+              "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=7",
+              "fields": [
+                "applicants.fiscalSponsorship",
+                "applicants.requirements",
+                "unknowns",
+                "geography.scope"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "Sponsors should lead when used. The FAQ gives a 12-month interval between concepts and a country income test."
+            }
+          ]
+        },
+        {
+          "keys": [
+            "unknowns"
+          ],
+          "at": 0,
+          "removed": [
+            "Fiscal sponsorship",
+            "One proposal per year versus per cycle wording",
+            "Deadline time"
+          ],
+          "added": [
+            "The overview allows one concept per grant cycle. The FAQ says one every 12 months. Confirm before reapplying sooner.",
+            "The deadline hour and time zone are unknown. Confirm country eligibility and sponsor arrangements."
+          ]
+        }
+      ],
+      "beforeSha256": "a047b1374ef842428ea360c1fd7ab1f5530043f49860b5a43af47725adce4b89",
+      "afterSha256": "bbbcbefd7e8fccd5b9a511a4c042e8463a026dad9afb61fdec0acf8e228a9ced"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        6,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://cfhfoundation.grantsmanagement08.com/",
+              "title": "Conservation, Food and Health Foundation guidelines",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
+              "title": "Foundation application instructions",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=7",
+              "title": "Foundation frequently asked questions",
+              "checkedOn": "2026-12-17"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "578a121da35d5488e9cfbdd1beed99a40157939c7833dc4b4eb03537f961906c",
+      "afterSha256": "d11a205d7ea31152d6c23e0dc70eb93fe124c2bb2b1bbef23ba76aa2ca9f00aa"
+    },
+    {
+      "path": "research/program-conditions.json",
+      "keys": [
+        "conditions"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 45,
+          "removed": [
+            {
+              "fundId": "local-cfh",
+              "programId": "cfh-project-grants",
+              "id": "cfh-project-grants-requirement-1",
+              "category": "applicant_model",
+              "requirement": "Local capacity and practical outcomes; use stricter one-proposal-per-calendar-year rule pending clarification",
+              "sourceUrl": "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
+              "checkedOn": "2026-10-29",
+              "kind": "prerequisite"
+            },
+            {
+              "fundId": "local-cfh",
+              "programId": "cfh-project-grants",
+              "id": "cfh-project-grants-requirement-2",
+              "category": "geography",
+              "requirement": "Work in Africa, Asia, Caribbean, Latin America and Middle East; high-income applicants may partner locally.",
+              "sourceUrl": "https://cfhfoundation.grantsmanagement08.com/",
+              "checkedOn": "2026-10-29",
+              "kind": "prerequisite"
+            }
+          ],
+          "added": []
+        },
+        {
+          "keys": [],
+          "at": 242,
+          "removed": [],
+          "added": [
+            {
+              "id": "cfh-project-grants-dec17-1",
+              "fundId": "local-cfh",
+              "programId": "cfh-project-grants",
+              "category": "applicant_model",
+              "requirement": "If using a fiscal sponsor, the sponsor should lead. Check the FAQ’s 12-month wait between concepts before reapplying.",
+              "sourceUrl": "https://cfhfoundation.grantsmanagement08.com/?page_id=7",
+              "checkedOn": "2026-12-17",
+              "kind": "prerequisite"
+            },
+            {
+              "id": "cfh-project-grants-dec17-2",
+              "fundId": "local-cfh",
+              "programId": "cfh-project-grants",
+              "category": "geography",
+              "requirement": "Work in an eligible country in Africa, Asia, the Caribbean, Latin America, Oceania or the Middle East. Check regional exclusions and local partnerships.",
+              "sourceUrl": "https://cfhfoundation.grantsmanagement08.com/",
+              "checkedOn": "2026-12-17",
+              "kind": "prerequisite"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "2d5a31028c31089f6a337a4ee271ae5cbe6d3d4f01aa2756c0776d6dd1db0bf2",
+      "afterSha256": "bada5a265567b541d064e48c4cc30383f04b60583ff723409ac5d4f23a2e3ae6"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/program-conditions.json": "f7fc04e6ec607cada289611d7b0fc1bbb3e491f33be0d8ef15ebdaba1b960ce6",
+    "research/supplemental-funders.json": "4bfee75c0d717381307cfd3c4b91159ce2c510209321004ff3b9f486e84978a9"
+  },
+  "expectedFundSha256": "87e581ae2ea53d36aee43bd655fea900c08dfd5782e1387ab434e41d303a8599",
+  "priorFundRecord": {
+    "id": "local-cfh",
+    "name": "Conservation, Food and Health Foundation",
+    "displayName": "Conservation, Food and Health Foundation",
+    "program": "Conservation, Food and Health project grants",
+    "description": "Applied projects improving conservation, local food systems and health.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Conservation",
+      "Agroecology",
+      "Local capacity"
+    ],
+    "regions": [],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://cfhfoundation.grantsmanagement08.com/",
+    "evidenceUrl": "https://cfhfoundation.grantsmanagement08.com/",
+    "additionalSources": [
+      "https://cfhfoundation.grantsmanagement08.com/?page_id=6"
+    ],
+    "sourceUrl": "https://cfhfoundation.grantsmanagement08.com/",
+    "access": "open",
+    "accessDetail": "Annual concept window October 15–December 22; second window May 1–June 15. Weekend/holiday dates shift to next business day. No time stated.",
+    "amount": "No formal minimum or maximum. USD 25,000–50,000 per year is anticipated size, not eligibility bounds; usually one or two years.",
+    "timing": "Annual concept window October 15–December 22; second window May 1–June 15. Weekend/holiday dates shift to next business day. No time stated.",
+    "deadlineDate": "2026-12-22",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-29",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "priority-2026-10-29",
+      "candidateId": "cfh-project-grants",
+      "upstreamRecordId": null,
+      "aliases": ""
+    },
+    "enrichment": {
+      "sourceRecordId": "local-cfh",
+      "researchedOn": "2026-10-29",
+      "name": "Conservation, Food and Health Foundation",
+      "summary": "Applied projects improving conservation, local food systems and health.",
+      "themes": [
+        "Conservation",
+        "Agroecology",
+        "Local capacity"
+      ],
+      "regions": [],
+      "programs": [
+        {
+          "id": "cfh-project-grants",
+          "name": "Conservation, Food and Health project grants",
+          "instrument": "grant",
+          "focus": [
+            "Conservation",
+            "Agroecology",
+            "Local capacity"
+          ],
+          "beneficiaries": [
+            "Local communities in supported regions"
+          ],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Work in Africa, Asia, Caribbean, Latin America and Middle East; high-income applicants may partner locally. Named countries are verified examples, not exhaustive eligibility lists.  Applicant scope: Eligible local organizations or higher-income-country organizations with local partners. Work scope: Africa, Asia, Caribbean, Latin America and Middle East, with stated regional exclusions.",
+            "exclusions": [
+              "Post-Soviet and Balkan countries"
+            ]
+          },
+          "applicants": {
+            "types": [
+              "Nonprofits",
+              "NGOs",
+              "Community organizations",
+              "Universities"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Local capacity and practical outcomes; use stricter one-proposal-per-calendar-year rule pending clarification"
+            ],
+            "exclusions": [
+              "Government/religious entities as lead applicants"
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "No formal minimum or maximum. USD 25,000–50,000 per year is anticipated size, not eligibility bounds; usually one or two years."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://cfhfoundation.grantsmanagement08.com/",
+            "opensOn": "2026-10-15",
+            "closesOn": "2026-12-22",
+            "deadlineInstant": null,
+            "note": "Annual concept window October 15–December 22; second window May 1–June 15. Weekend/holiday dates shift to next business day. No time stated."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": [
+              "General overhead",
+              "Buildings and capital campaigns"
+            ]
+          },
+          "evidence": [
+            {
+              "fields": [
+                "focus",
+                "beneficiaries",
+                "geography",
+                "applicants",
+                "application",
+                "award",
+                "costs"
+              ],
+              "url": "https://cfhfoundation.grantsmanagement08.com/",
+              "note": "Official program overview; supports stated terms only, with missing terms and source conflicts retained below. Supplementary evidence narrows particular fields.",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "fields": [
+                "application",
+                "applicants"
+              ],
+              "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
+              "note": "Annual windows and two-stage process.",
+              "checkedOn": "2026-10-29"
+            }
+          ],
+          "unknowns": [
+            "Fiscal sponsorship",
+            "One proposal per year versus per cycle wording",
+            "Deadline time"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://cfhfoundation.grantsmanagement08.com/",
+          "title": "Conservation, Food and Health project grants",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
+          "title": "How to apply",
+          "checkedOn": "2026-10-29"
+        }
+      ],
+      "researchNotes": "Official program terms checked October 29, 2026. Eligibility requires applicant-level review; closed and conditional future rounds remain labeled. Exact deadline time is not established unless stated in the program terms. Date basis: 2026 occurrence inferred from published annual schedule.",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Conservation",
+        "Agroecology",
+        "Local capacity"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://cfhfoundation.grantsmanagement08.com/",
+          "note": "Official program focus.",
+          "checkedOn": "2026-10-29"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "cfh-project-grants"
+  }
+}

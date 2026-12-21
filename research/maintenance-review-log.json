@@ -22279,6 +22279,3079 @@
       ],
       "nextReviewOn": "2026-12-23",
       "note": "The organizer confirms January 1 through February 15, 2027. Verify the application form at opening."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec5HkWMAyGk3tsQw::xoese-cycle-5",
+      "fundId": "rec5HkWMAyGk3tsQw",
+      "programId": "xoese-cycle-5",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "failed",
+      "review": "failed",
+      "result": "failed",
+      "fields": [],
+      "sourceUrls": [
+        "https://xoese.org/appel-a-notes-conceptuelles-du-fonds-xoese/",
+        "https://www.xoese.org",
+        "https://xoese.org/subventions/"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "XOESE call and replacement grant pages failed certificate checks. Older indexed pages cannot confirm a new cycle."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec8s51eDugwS5OMe::tejiendo-caminos-para-la-vida2024-network-alliance-option",
+      "fundId": "rec8s51eDugwS5OMe",
+      "programId": "tejiendo-caminos-para-la-vida2024-network-alliance-option",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route",
+        "application.closesOn",
+        "application.deadlineInstant",
+        "award.note"
+      ],
+      "sourceUrls": [
+        "https://fondocentroamericano.org/wp-content/uploads/2024/07/CONVOCATORIA-GENERAL-2024_FCAM.pdf"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "FCAM option 5 allowed USD 5,000 to 25,000 annually. Spanish submissions closed August 23, 2024 at 17:00 Guatemala time without extensions."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec6kmJhaMxKVs8FI::operational-core-support-historical",
+      "fundId": "rec6kmJhaMxKVs8FI",
+      "programId": "operational-core-support-historical",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "failed",
+      "review": "failed",
+      "result": "failed",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.rfsu.se/globalassets/pdf/rapporter/booklet_all_studies_240215.pdf",
+        "https://www.womenfundgeorgia.org",
+        "http://www.womenfundgeorgia.org"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "The historical study returned 404 and the fund’s addresses timed out. No current operational grant terms recovered."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec7HniiPMgAE26b4::grassroots-grantmaking-model-2022",
+      "fundId": "rec7HniiPMgAE26b4",
+      "programId": "grassroots-grantmaking-model-2022",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "retrieved",
+      "review": "reviewed-no-terms",
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://assets.performance.gov/cx/equity-action-plans/2022/EO%2013985_IAF_Equity%20Action%20Plan_2022.pdf",
+        "https://www.iaf.gov/",
+        "https://www.usa.gov/agencies/inter-american-foundation"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "The federal directory identifies IAF but the agency and plan returned 403. No current grassroots intake established."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recgDAwfqtJyo2MEx::rapid-response-organizing-grants",
+      "fundId": "recgDAwfqtJyo2MEx",
+      "programId": "rapid-response-organizing-grants",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route",
+        "application.opensOn",
+        "applicants.requirements"
+      ],
+      "sourceUrls": [
+        "https://www.emergentfund.net/apply"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "The owner pauses grants through 2026 and resumes January 1, 2027. Active US charitable status or sponsorship is required. No closing date inferred."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recxPzJLA9G0btOLd::reforming-local-government-funding-in-scotland2026",
+      "fundId": "recxPzJLA9G0btOLd",
+      "programId": "reforming-local-government-funding-in-scotland2026",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "retrieved",
+      "review": "reviewed-no-terms",
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.jrf.org.uk/funding"
+      ],
+      "nextReviewOn": "2026-12-18",
+      "note": "JRF describes mostly invited work. The Scottish commission and any amendments could not be recovered. November 6 remains unconfirmed."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "local-neh::neh-public-humanities-dec2026",
+      "fundId": "local-neh",
+      "programId": "neh-public-humanities-dec2026",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "applicants.requirements",
+        "application.closesOn",
+        "application.note",
+        "application.route",
+        "award.basis",
+        "unknowns"
+      ],
+      "sourceUrls": [
+        "https://www.neh.gov/grants/public/public-humanities-projects",
+        "https://simpler.grants.gov/opportunity/502a1727-5555-4ce5-b929-2f3d78a884a9",
+        "https://www.neh.gov/sites/default/files/2026-10/Public%20Humanities%20Projects%202026%20NOFO.pdf"
+      ],
+      "nextReviewOn": "2027-03-17",
+      "note": "NEH and Grants.gov mark the December 16 competition closed. The amended notice resolves the project start and sponsor questions."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "local-seeding-future::seeding-future-2027",
+      "fundId": "local-seeding-future",
+      "programId": "seeding-future-2027",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.closesOn",
+        "application.note",
+        "application.opensOn",
+        "application.url"
+      ],
+      "sourceUrls": [
+        "https://www.welthungerhilfe.org/global-food-system-challenge/your-application/",
+        "https://www.gfsc-apply.whh.org/"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "Replace the missing challenge page with the administrator’s application instructions."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec0ean6CkrBpBXS6::acumen-patient-capital",
+      "fundId": "rec0ean6CkrBpBXS6",
+      "programId": "acumen-patient-capital",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://acumen.org/entrepreneurs/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "Acumen limits solicitations to selected regional offices and sectors."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec0vsf0SAH62AhbO::awdf-inua-2025",
+      "fundId": "rec0vsf0SAH62AhbO",
+      "programId": "awdf-inua-2025",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://awdf.org/grants/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "AWDF marks the 2025 call closed. No reopening inferred."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec0y2s5zy4X70JtJ::acento-fondo-raiz-2026",
+      "fundId": "rec0y2s5zy4X70JtJ",
+      "programId": "acento-fondo-raiz-2026",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://www.acento.org/fondo-raiz/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "Acento marks the pilot finished and gives March 2026 as its results period."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec1oGozP3IFZCnEP::calala-radix-call-2-2026",
+      "fundId": "rec1oGozP3IFZCnEP",
+      "programId": "calala-radix-call-2-2026",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://calala.org/fondo-radix/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "Calala marks both Radix calls closed."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec8lXue3GOCbPO3y::trustafrica-collaborative-grants",
+      "fundId": "rec8lXue3GOCbPO3y",
+      "programId": "trustafrica-collaborative-grants",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "failed",
+      "review": "failed",
+      "result": "failed",
+      "fields": [],
+      "sourceUrls": [
+        "https://trustafrica.org/ta-grantmaking-policy/"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "Policy page timed out. The indexed version predates this review."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec9CMaxZrbqRucEc::cultural-survival-keepers-earth",
+      "fundId": "rec9CMaxZrbqRucEc",
+      "programId": "cultural-survival-keepers-earth",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note",
+        "award.max"
+      ],
+      "sourceUrls": [
+        "https://www.culturalsurvival.org/programs/advocacy/koef"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "A public call alternates with two invitation years. The stated maximum is USD 12,000. No current public window established."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recaG6yRbu1o2rddA::tewa-samman",
+      "fundId": "recaG6yRbu1o2rddA",
+      "programId": "tewa-samman",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "beneficiaries"
+      ],
+      "sourceUrls": [
+        "https://tewa.org.np/grantmaking/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "Samman supports early-stage grassroots women’s groups. Application materials alone do not establish intake."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recCvkEOPreDPUIz9::cages-early-years-community",
+      "fundId": "recCvkEOPreDPUIz9",
+      "programId": "cages-early-years-community",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route",
+        "applicants.types"
+      ],
+      "sourceUrls": [
+        "https://cagesfoundation.org/our-focus/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "CAGES accepts applications throughout the year for this community stream with distributions three times a year. Aboriginal control or leadership is required."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recDvQXMuF1bQoAwg::gulbenkian-humanity-prize-2026",
+      "fundId": "recDvQXMuF1bQoAwg",
+      "programId": "gulbenkian-humanity-prize-2026",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "failed",
+      "review": "failed",
+      "result": "failed",
+      "fields": [],
+      "sourceUrls": [
+        "https://gulbenkian.pt/en/the-foundation/gulbenkian-prize-for-humanity/"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "Retrieval did not establish the terms. Recheck the owner before relying on this lead. The owner links the 2026 winners. No next deadline inferred."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rececYcdB0nVm0IKo::wfa-sfm",
+      "fundId": "rececYcdB0nVm0IKo",
+      "programId": "wfa-sfm",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://www.womensfundasia.org/strengthening-feminist-movements/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The program tells readers to await the next call. No opening date is given."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recFLzbBT3g2KKbee::rwjf-msi-research-capacity-2026",
+      "fundId": "recFLzbBT3g2KKbee",
+      "programId": "rwjf-msi-research-capacity-2026",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route",
+        "application.closesOn",
+        "application.deadlineInstant"
+      ],
+      "sourceUrls": [
+        "https://beta.rwjf.org/en/grants/active-funding-opportunities/2026/seeding-research-networking-and-capacity-building-at-minority-serving-institutions.html"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "RWJF marks initial applications closed October 1, 2026 at 3 p.m. EDT."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recFpK7qVHetGUWhU::akf-juntos-mozambique",
+      "fundId": "recFpK7qVHetGUWhU",
+      "programId": "akf-juntos-mozambique",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "geography.scope"
+      ],
+      "sourceUrls": [
+        "https://akf.org/article/celebrating-community-led-innovation-akf-and-the-la-caixa-foundation-award-grants-to-10-mozambican-csos-under-juntos-initiative/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The award announcement covers ten Mozambican civil society organizations. It gives no new application route."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recJ1RkPCopa1OU3p::acf-energy-access-transitions",
+      "fundId": "recJ1RkPCopa1OU3p",
+      "programId": "acf-energy-access-transitions",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://africanclimatefoundation.org/contact-us/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "ACF identifies grantees and excludes unsolicited proposals."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recKO8T9ix5EGIaaM::amplifychange-opportunity",
+      "fundId": "recKO8T9ix5EGIaaM",
+      "programId": "amplifychange-opportunity",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "failed",
+      "review": "failed",
+      "result": "failed",
+      "fields": [],
+      "sourceUrls": [
+        "https://amplifychange.org/grant-type/opportunity-grant/"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "Retrieval did not establish the terms. Recheck the owner before relying on this lead. The grant page gives 2028 for opening without an exact date."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recLOzkrqFSKKa1bh::uaf-africa-rapid-response",
+      "fundId": "recLOzkrqFSKKa1bh",
+      "programId": "uaf-africa-rapid-response",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "failed",
+      "review": "failed",
+      "result": "failed",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.uaf-africa.org/apply-for-a-grant/",
+        "https://www.uaf-africa.org/faqs/"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "The rapid response page, FAQs and form timed out. No intake or closure determination."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recMeowpS3NjVI8E9::azim-premji-ngo-grants",
+      "fundId": "recMeowpS3NjVI8E9",
+      "programId": "azim-premji-ngo-grants",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "failed",
+      "review": "failed",
+      "result": "failed",
+      "fields": [],
+      "sourceUrls": [
+        "https://azimpremjifoundation.org/apply-for-a-grant/"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "Retrieval did not establish the terms. Recheck the owner before relying on this lead. NGO registration precedes access to the grant portal."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recNbRe8qFuyWtmN6::tara-just-energy-transition",
+      "fundId": "recNbRe8qFuyWtmN6",
+      "programId": "tara-just-energy-transition",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://taraclimate.org/contact-us/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "Tara identifies opportunities with partners and excludes unsolicited requests."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recNlZ47PGyebvRdD::lottery-awards-all-england",
+      "fundId": "recNlZ47PGyebvRdD",
+      "programId": "lottery-awards-all-england",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "failed",
+      "review": "failed",
+      "result": "failed",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/national-lottery-awards-for-all-england/how-to-apply"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "Retrieval did not establish the terms. Recheck the owner before relying on this lead. Submit at least 16 weeks before funds are needed and wait for a decision before spending."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recOUk0NdykPghost::wff-sustainability-2026",
+      "fundId": "recOUk0NdykPghost",
+      "programId": "wff-sustainability-2026",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route",
+        "application.closesOn"
+      ],
+      "sourceUrls": [
+        "https://womensfundfiji.org/sustainability-grant/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The 2026 sustainability call is closed. June 8 is published without a verified time zone."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recQDYdEaFyN9tVhh::elrha-r2hc-responsive",
+      "fundId": "recQDYdEaFyN9tVhh",
+      "programId": "elrha-r2hc-responsive",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://www.elrha.org/funding-opportunities/r2hc-responsive-research-mechanism"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "Elrha explicitly marks the mechanism closed."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recslK6agNM5nqNt8::dff-litigation-track",
+      "fundId": "recslK6agNM5nqNt8",
+      "programId": "dff-litigation-track",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://digitalfreedomfund.org/grants/"
+      ],
+      "nextReviewOn": "2027-03-17",
+      "note": "The fund now expects its next call in February 2027."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recxJkRCEYB5QkEQ5::red-umbrella-core-2026",
+      "fundId": "recxJkRCEYB5QkEQ5",
+      "programId": "red-umbrella-core-2026",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "failed",
+      "review": "failed",
+      "result": "failed",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.redumbrellafund.org/apply-for-a-grant/"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "Retrieval did not establish the terms. Recheck the owner before relying on this lead. The application deadline was July 19, 2026. The published midnight and summer time convention remain unresolved."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recxmWk9XCOOqAGIH::a-team-food-land-grants",
+      "fundId": "recxmWk9XCOOqAGIH",
+      "programId": "a-team-food-land-grants",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://www.ateamfoundation.org/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The foundation generally selects long-term partners and declines unsolicited applications."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recxVFL28owJztZw2::wellcome-early-career",
+      "fundId": "recxVFL28owJztZw2",
+      "programId": "wellcome-early-career",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route",
+        "award.max",
+        "geography.scope"
+      ],
+      "sourceUrls": [
+        "https://wellcome.org/research-funding/schemes/wellcome-early-career-awards"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "Year-round intake. Up to GBP 400,000 for research expenses. Hosts must be in the UK or eligible lower-income economies in the specified regions, excluding India."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec01JcunIGky0zBC::black-maternal-health-inequalities-2026-grant-cycle",
+      "fundId": "rec01JcunIGky0zBC",
+      "programId": "black-maternal-health-inequalities-2026-grant-cycle",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://www.jrnyconsulting.com/reducinginequalities"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The administrator marks the South East London maternal health call closed."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec01JcunIGky0zBC::impact-on-urban-health-partnership-conversation",
+      "fundId": "rec01JcunIGky0zBC",
+      "programId": "impact-on-urban-health-partnership-conversation",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://urbanhealth.org.uk/partnerships/become-a-partner"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The partnership route starts a conversation. It is separate from a funding application."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec0C6ZOWqBGlKkcc::2026-movement-infrastructure-grants",
+      "fundId": "rec0C6ZOWqBGlKkcc",
+      "programId": "2026-movement-infrastructure-grants",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://mosaicenvironment.org/grantmaking/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "No open call in 2026. Mosaic excludes solicitations outside its process."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec0fmRqA7l4LaKRJ::woven-existing-partner-support",
+      "fundId": "rec0fmRqA7l4LaKRJ",
+      "programId": "woven-existing-partner-support",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://wovenfoundation.org/how-we-work/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "Woven is not engaging new partners."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec0mEeC7MFmiXPBf::ignitor-fund",
+      "fundId": "rec0mEeC7MFmiXPBf",
+      "programId": "ignitor-fund",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "failed",
+      "review": "failed",
+      "result": "failed",
+      "fields": [],
+      "sourceUrls": [
+        "https://englishfoundation.org.au/what-we-do-ignitor-fund/"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "The Ignitor page timed out. An older invitation-only notice was excluded from verification."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec0rNYaJDcOzoaow::mission44-grantmaking-policy",
+      "fundId": "rec0rNYaJDcOzoaow",
+      "programId": "mission44-grantmaking-policy",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://mission44.org/our-grantmaking-approach"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "Aligned nonprofits may inquire. Mission 44 invites applications subject to fit and available funds."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec0tiMMVsByS59fU::market-building-philanthropy",
+      "fundId": "rec0tiMMVsByS59fU",
+      "programId": "market-building-philanthropy",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "retrieved",
+      "review": "reviewed-no-terms",
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.buildersvision.com/what-we-do/"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "The capital strategy describes how investments are made but gives no program-specific intake terms."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec0vSlKqMT1w9WyA::city-run-youth-climate-competitions",
+      "fundId": "rec0vSlKqMT1w9WyA",
+      "programId": "city-run-youth-climate-competitions",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://youthclimateactionfund.org/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "Municipal competitions select youth projects. The city allocation is distinct from an individual award."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec0YgrcdqtENIIeS::kim-jackson-scholarship-anu-administered-2025-application",
+      "fundId": "rec0YgrcdqtENIIeS",
+      "programId": "kim-jackson-scholarship-anu-administered-2025-application",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "retrieved",
+      "review": "reviewed-no-terms",
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://study.anu.edu.au/scholarships/find-scholarship/kim-jackson-scholarship"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "ANU now displays a March 11 to May 8, 2026 admissions period. It does not verify the catalog’s 2025 round."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec12koo34gIqM2WQ::hive-fund-grantmaking",
+      "fundId": "rec12koo34gIqM2WQ",
+      "programId": "hive-fund-grantmaking",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://hivefund.org/faq"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The FAQ explicitly rules out an open application process at present."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec1CG8NCVaa52Jc7::amazon-defenders-fund",
+      "fundId": "rec1CG8NCVaa52Jc7",
+      "programId": "amazon-defenders-fund",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://amazonwatch.org/get-involved/amazon-defenders-fund"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "Amazon Watch describes partner requests and emergency mobilization. No general intake established."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec1dixbBd0lNXPfC::hewlett-foundation-general-grantmaking-policy",
+      "fundId": "rec1dixbBd0lNXPfC",
+      "programId": "hewlett-foundation-general-grantmaking-policy",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://hewlett.org/grantmaking-faq/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "Hewlett occasionally invites inquiries through named open processes."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec1H2UfyfA1LNDtk::globalgiving-nonprofit-platform-onboarding",
+      "fundId": "rec1H2UfyfA1LNDtk",
+      "programId": "globalgiving-nonprofit-platform-onboarding",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "applicants.fiscalSponsorship",
+        "unknowns"
+      ],
+      "sourceUrls": [
+        "https://support.globalgiving.org/hc/en-us/articles/360026469131-I-am-not-a-registered-nonprofit-organization-Can-I-still-apply-for-GlobalGiving",
+        "https://support.globalgiving.org/hc/en-us/articles/360026469171-What-is-a-fiscal-sponsor"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The registration and sponsorship articles give different instructions for unregistered applicants."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec1M8byZizyBlA6W::yaff-feminist-funding",
+      "fundId": "rec1M8byZizyBlA6W",
+      "programId": "yaff-feminist-funding",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://www.ahrnfoundation.org/funds.php"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "General and immediate-response forms are published without confirmed call dates."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec1RNkblcRl57q0t::indigenous-womens-leadership-award-2026",
+      "fundId": "rec1RNkblcRl57q0t",
+      "programId": "indigenous-womens-leadership-award-2026",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route",
+        "application.opensOn",
+        "application.closesOn"
+      ],
+      "sourceUrls": [
+        "https://fimi-iiwf-25176774.hs-sites-eu1.com/hubfs/2026_leadership_award-en.pdf"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The award notice runs April 13 to May 13, 2026. No new period inferred."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec2b850wnD7Ezz2q::edc-environmental-defender-partnerships",
+      "fundId": "rec2b850wnD7Ezz2q",
+      "programId": "edc-environmental-defender-partnerships",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://www.defenderscollaborative.org/how-we-work"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "Staff review referrals from network contacts and do not accept public unsolicited applications."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec2gBA2AFVWAeiLU::ayni-2026-call",
+      "fundId": "rec2gBA2AFVWAeiLU",
+      "programId": "ayni-2026-call",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route",
+        "application.opensOn",
+        "application.closesOn"
+      ],
+      "sourceUrls": [
+        "https://fimi-iiwf.org/en/convocatorias/ayni-call-for-proposals-2026/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "Ayni accepted submissions June 1 to June 30, 2026 from groups without prior support from this fund."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec2mFQYhMJvTUSbT::spark-cash-and-village-planning-programme",
+      "fundId": "rec2mFQYhMJvTUSbT",
+      "programId": "spark-cash-and-village-planning-programme",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://www.sparkmicrogrants.org/what-we-do"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The two-year community process combines six months of village planning with cash grants. No public intake established."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec2MVN4Je5LrrDAa::actions-urgentes-2022-policy",
+      "fundId": "rec2MVN4Je5LrrDAa",
+      "programId": "actions-urgentes-2022-policy",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "retrieved",
+      "review": "reviewed-no-terms",
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://stuut.info/Le-fonds-ACTIONS-URGENTES-de-Marius-Jacob-est-lance-644",
+        "https://growfunding.be/fr/matchfunders/fondationmariusjacob"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "The third-party notice and a thin partner page cannot confirm the current urgent grants policy."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec2OpWFxRgw1iZWR::main-collaborative-grantmaking",
+      "fundId": "rec2OpWFxRgw1iZWR",
+      "programId": "main-collaborative-grantmaking",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://agroecologyfund.org/grantmaking/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "Advisors, funders and long-term partners nominate potential recipients. No open calls."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec38RCX15JuGLvKX::invitation-only-childhood-adversity-grants",
+      "fundId": "rec38RCX15JuGLvKX",
+      "programId": "invitation-only-childhood-adversity-grants",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://www.treehousefamilyfoundation.org/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "Treehouse accepts proposals by invitation only."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec3apPRRGP4Fqkvw::community-led-systemic-change-partnership-support",
+      "fundId": "rec3apPRRGP4Fqkvw",
+      "programId": "community-led-systemic-change-partnership-support",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://fondationdaniellemitterrand.org/proposer-un-partenariat/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The partnership form includes financial support among several options."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec3mpT8ju7FliY7E::annual-challenge-2022",
+      "fundId": "rec3mpT8ju7FliY7E",
+      "programId": "annual-challenge-2022",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route",
+        "application.closesOn",
+        "application.deadlineInstant"
+      ],
+      "sourceUrls": [
+        "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/documents/2022-challenge-faq.pdf"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The first CyberGrants submission was due June 27, 2022 at 11:59 p.m. Eastern."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec3S8Tc5hTOOXWRY::grants-for-girls-ready-to-bring-about-change-2024",
+      "fundId": "rec3S8Tc5hTOOXWRY",
+      "programId": "grants-for-girls-ready-to-bring-about-change-2024",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route",
+        "application.closesOn"
+      ],
+      "sourceUrls": [
+        "https://womenfundarmenia.org/grants-for-girls-ready-to-bring-about-change/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The call states October 21, 2024. Later news concerns other opportunities."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec3ZVYYpsqvE8qjo::mino-niibi-fund-for-indigenous-cultures",
+      "fundId": "rec3ZVYYpsqvE8qjo",
+      "programId": "mino-niibi-fund-for-indigenous-cultures",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://www.nativeland.org/mino-niibi-fund"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The Mino-Niibi Fund is by invitation only."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec41lKUUqsWKl6wE::onside2025-group-grants",
+      "fundId": "rec41lKUUqsWKl6wE",
+      "programId": "onside2025-group-grants",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://www.onsidefund.org/onside-2025"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The ONSIDE page reports no open calls."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recc3etQL3z6CaqqF::sff-rapid-response-movement",
+      "fundId": "recc3etQL3z6CaqqF",
+      "programId": "sff-rapid-response-movement",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note",
+        "application.route",
+        "unknowns"
+      ],
+      "sourceUrls": [
+        "https://sff.org/what-we-do/funding/rrf/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The San Francisco Foundation pauses processing while continuing to accept applications."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recYn5utG7XAVs30n::doria-open-call",
+      "fundId": "recYn5utG7XAVs30n",
+      "programId": "doria-open-call",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "applicants.types",
+        "applicants.exclusions"
+      ],
+      "sourceUrls": [
+        "https://www.doriafeministfund.org/en/faqs"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "Doria accepts collective applicants and excludes individuals. Portal access failed and a current window was not established."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec6wQIVWX6v3SjAi::climate-and-special-interest-partnerships",
+      "fundId": "rec6wQIVWX6v3SjAi",
+      "programId": "climate-and-special-interest-partnerships",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://www.kreitmanfoundation.org.uk/strategy"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "A brief introduction is welcome but capacity for new partners is low."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec89DjJs1dqPyQ2g::arts-learning-education-and-employment-grants",
+      "fundId": "rec89DjJs1dqPyQ2g",
+      "programId": "arts-learning-education-and-employment-grants",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://www.fryfoundation.org/apply/eligibility-for-funding"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "Eligible applicants may send an inquiry before submitting a full application."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recajijjqqfeV50Ug::early-stage-social-impact-portfolio",
+      "fundId": "recajijjqqfeV50Ug",
+      "programId": "early-stage-social-impact-portfolio",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route",
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://www.drkfoundation.org/apply/faq/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "DRK accepts online submissions year-round and excludes emailed applications."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recaoWDJ9bgmtXQAM::international-conservation-grants",
+      "fundId": "recaoWDJ9bgmtXQAM",
+      "programId": "international-conservation-grants",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://www.nebf.org/fundingpriorities"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The international program welcomes inquiries from nonprofit organizations."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recaqnTpevZ1BFdxj::veddis-philanthropic-partnerships",
+      "fundId": "recaqnTpevZ1BFdxj",
+      "programId": "veddis-philanthropic-partnerships",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "focus"
+      ],
+      "sourceUrls": [
+        "https://veddis.org/who-we-are/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "Veddis supports work at the intersection of technology and policy. No current solicitation established."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recArexI3efS8Oxcc::growald-venture-philanthropy-partnerships",
+      "fundId": "recArexI3efS8Oxcc",
+      "programId": "growald-venture-philanthropy-partnerships",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "focus"
+      ],
+      "sourceUrls": [
+        "https://www.growaldclimatefund.org/our-approach"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "Growald identifies clean energy transition and organizational development priorities. No application dates confirmed."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recAvdiiKReP1w4cp::uusc-grassroots-partnership-grantmaking",
+      "fundId": "recAvdiiKReP1w4cp",
+      "programId": "uusc-grassroots-partnership-grantmaking",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "retrieved",
+      "review": "reviewed-no-terms",
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.uusc.org/what-we-do/partner-support/"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "The partner support model does not establish new applicant access or a specific round."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recAZhC8LmcCyhMB2::communities-grant",
+      "fundId": "recAZhC8LmcCyhMB2",
+      "programId": "communities-grant",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note",
+        "award.max"
+      ],
+      "sourceUrls": [
+        "https://ernestcooktrust.org.uk/wp-content/uploads/Communities-Grant-06.2026-1.pdf"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The program guide limits the round by available funds."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recB4EfLh3AZGu6SD::justtransition-integratedcapital-fund",
+      "fundId": "recB4EfLh3AZGu6SD",
+      "programId": "justtransition-integratedcapital-fund",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "retrieved",
+      "review": "reviewed-no-terms",
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://justicefunders.org/jtic-fund/"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "The movement-controlled fund describes its governance without establishing a new investee intake."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recB7S1RKY2vqDj9d::gfcf-community-philanthropy-grants",
+      "fundId": "recB7S1RKY2vqDj9d",
+      "programId": "gfcf-community-philanthropy-grants",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://globalfundcommunityfoundations.org/what-we-do/grants/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The fund welcomes inquiries even when it does not hold an open call."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recbd68qoyoEdTvNH::wrf-arkansas-systems-change-partnerships",
+      "fundId": "recbd68qoyoEdTvNH",
+      "programId": "wrf-arkansas-systems-change-partnerships",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://www.wrfoundation.org/grantapplication"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "Start through a funding request or convening. A later invitation is required."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recbjZ6tq5NKxHXgX::preselected-charitable-grants-2024",
+      "fundId": "recbjZ6tq5NKxHXgX",
+      "programId": "preselected-charitable-grants-2024",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "retrieved",
+      "review": "reviewed-no-terms",
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://projects.propublica.org/nonprofits/full_text/202503149349103280/IRS990PF",
+        "https://www.peoplessupportfoundation.org/"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "The filing was blocked. Background material does not confirm the preselection rule."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recBs8uBOhFW7LtS4::climate-movement-project-support-model",
+      "fundId": "recBs8uBOhFW7LtS4",
+      "programId": "climate-movement-project-support-model",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note",
+        "application.route",
+        "application.url",
+        "unknowns"
+      ],
+      "sourceUrls": [
+        "https://umifund.org/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "UMI Fund says it cannot consider unsolicited proposals or respond to funding inquiries."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recc3mESQS78GnwWa::minderoo-artist-fund-individual-artist-opportunities",
+      "fundId": "recc3mESQS78GnwWa",
+      "programId": "minderoo-artist-fund-individual-artist-opportunities",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "retrieved",
+      "review": "reviewed-no-terms",
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://grants.minderoo.org/about/vyqWqjde",
+        "https://www.minderoo.org/stories/artist-fund-2027/"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "The newly located 2027 cohort notice gives September 15, 2026 for expressions of interest. Do not attach a year to the undated FAQ without confirming round identity."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recC5RM5NZBgkEyyl::regional-early-childhood-network-support",
+      "fundId": "recC5RM5NZBgkEyyl",
+      "programId": "regional-early-childhood-network-support",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "focus"
+      ],
+      "sourceUrls": [
+        "https://www.ecdnetworksfund.org/work"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The program backs early childhood networks. New partner intake remains unclear."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "reccZG8TtBrCwLG7R::shell-foundation-clean-energy-partnerships",
+      "fundId": "reccZG8TtBrCwLG7R",
+      "programId": "shell-foundation-clean-energy-partnerships",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://shellfoundation.org/partner-with-us/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "Aligned teams can submit a short introduction. Follow-up depends on fit."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recd4HCmYA7awlzWx::grantmaking-selection-and-support-policy",
+      "fundId": "recd4HCmYA7awlzWx",
+      "programId": "grantmaking-selection-and-support-policy",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://www.opensocietyfoundations.org/grants/faq"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "Individual programs choose calls, letters of inquiry or invitation. Check directly with the relevant program."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recD5mfbCpYYLj6Cb::endowments-loi-grant-process",
+      "fundId": "recD5mfbCpYYLj6Cb",
+      "programId": "endowments-loi-grant-process",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note",
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://www.heinz.org/grants/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The Endowments explain how applicants without a staff contact can start."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recdE25j9Oi21tWcN::eed-support",
+      "fundId": "recdE25j9Oi21tWcN",
+      "programId": "eed-support",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://democracyendowment.eu/support"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "EED expressly accepts rolling submissions."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recdhJcjEZKkLavhw::impaqto-capital-revenue-based-investment",
+      "fundId": "recdhJcjEZKkLavhw",
+      "programId": "impaqto-capital-revenue-based-investment",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "applicants.requirements",
+        "application.note",
+        "award.max",
+        "award.min",
+        "award.note",
+        "geography.scope",
+        "unknowns"
+      ],
+      "sourceUrls": [
+        "https://www.impaqtocapital.com/investment"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "IMPAQTO now lists four countries, USD 500,000 in minimum annual revenue and USD 250,000 to USD 2 million in financing."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recdsbQZbg3HXlss5::cmi-2-0-member-administered-funding-types-2021-25",
+      "fundId": "recdsbQZbg3HXlss5",
+      "programId": "cmi-2-0-member-administered-funding-types-2021-25",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://aidstream.s3.us-west-2.amazonaws.com/documents/Annual-Report-2023-v2-with-four-annex-20240606030607.pdf"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The partnership report documents historical grants administered by members. The evaluation tender is separate."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recdSrToNEtxTCGDg::cfs-charity-grant-application-policy",
+      "fundId": "recdSrToNEtxTCGDg",
+      "programId": "cfs-charity-grant-application-policy",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://cf.org.sg/charities/apply-for-charity-grants/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "CFS requests a program proposal for review. No donor commitment implied."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recdtH2oqZYE8SM0X::chw-partner-project-grants-fy2024-reported-policy",
+      "fundId": "recdtH2oqZYE8SM0X",
+      "programId": "chw-partner-project-grants-fy2024-reported-policy",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "failed",
+      "review": "failed",
+      "result": "failed",
+      "fields": [],
+      "sourceUrls": [
+        "https://register-of-charities.charitycommission.gov.uk/en/charity-search?p_p_id=uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet&p_p_lifecycle=2&p_p_state=maximized&p_p_mode=view&p_p_resource_id=%2Faccounts-resource&p_p_cacheability=cacheLevelPage&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_objectiveId=A16583309&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_mvcRenderCommandName=%2Ffull-print&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_organisationNumber=5032910&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_organisationNumber=5032910"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "Only front matter extracted from the annual accounts. Partner-request terms were unreadable."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recDvpyWIZWZdJx7u::grantmaking-policy-2024-own-filing",
+      "fundId": "recDvpyWIZWZdJx7u",
+      "programId": "grantmaking-policy-2024-own-filing",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "retrieved",
+      "review": "reviewed-no-terms",
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://projects.propublica.org/nonprofits/full_text/202513219349103746/IRS990PF",
+        "https://www.vivofdn.org"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "The filing was blocked. The foundation’s overview gives no current application rules."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "receN9XhUJunL3MKU::lotterywest-community-grants",
+      "fundId": "receN9XhUJunL3MKU",
+      "programId": "lotterywest-community-grants",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.url"
+      ],
+      "sourceUrls": [
+        "https://www.lotterywest.wa.gov.au/grants/applying-for-a-grant"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The application page links the grants portal. Individual dates were not checked."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recFIdBhxnNe2if09::impact-investments",
+      "fundId": "recFIdBhxnNe2if09",
+      "programId": "impact-investments",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "instrument"
+      ],
+      "sourceUrls": [
+        "https://legofoundation.com/what-we-support/impact-investing/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The foundation describes investments with financial returns for child-focused initiatives. Intake remains unconfirmed."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recfKckTc7DzaMk3h::caf-america-donor-recommended-grants",
+      "fundId": "recfKckTc7DzaMk3h",
+      "programId": "caf-america-donor-recommended-grants",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://cafamerica.org/who-we-serve/foreign-nonprofits/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The organization submits a signed Grant Eligibility Application before donor consideration."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recFVyoKyWdGPK8LG::idea-portal-funding",
+      "fundId": "recFVyoKyWdGPK8LG",
+      "programId": "idea-portal-funding",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note",
+        "application.route",
+        "award.max",
+        "geography.scope",
+        "unknowns"
+      ],
+      "sourceUrls": [
+        "https://allianzfoundation.org/idea-portal/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The portal invites short concept notes. The FAQ narrows where most project work and spending must take place."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recFwcjaAedkvUDTo::protection-grants",
+      "fundId": "recFwcjaAedkvUDTo",
+      "programId": "protection-grants",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.url"
+      ],
+      "sourceUrls": [
+        "https://www.frontlinedefenders.org/en/programme/protection-grants"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The owner provides a secure application and asks for safe follow-up arrangements."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recFxZFi5iEQcXozr::collaboration-grants",
+      "fundId": "recFxZFi5iEQcXozr",
+      "programId": "collaboration-grants",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://fenomenalfunds.org/grantmaking/collaboration-grants/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The 2022 Collaboration Lab was curated for Prospera members. A planned sunset alone does not establish a final program disposition."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recg4hjcfF8JGHSxi::enteric-fermentation-rd-accelerator",
+      "fundId": "recg4hjcfF8JGHSxi",
+      "programId": "enteric-fermentation-rd-accelerator",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "focus"
+      ],
+      "sourceUrls": [
+        "https://www.globalmethanehub.org/enteric-fermentation-rd-accelerator/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "Research focuses on livestock methane and mitigation. A current grant submission window was not established."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recGeW87mrSquMgaY::collectrify2025-2027-funding-priorities",
+      "fundId": "recGeW87mrSquMgaY",
+      "programId": "collectrify2025-2027-funding-priorities",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "focus"
+      ],
+      "sourceUrls": [
+        "https://www.collectrify.org/five-funding-priorities"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The five stated priorities cover frontline communities and clean energy. No intake confirmed."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recgIrQmPUweFACza::with-and-for-girls-fund-published2018-2022-model",
+      "fundId": "recgIrQmPUweFACza",
+      "programId": "with-and-for-girls-fund-published2018-2022-model",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "failed",
+      "review": "failed",
+      "result": "failed",
+      "fields": [],
+      "sourceUrls": [
+        "https://wearepurposeful.org/wp-content/uploads/2023/05/5-Years-of-Resourcing-Resistance-opt.pdf"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "The report and owner could not be retrieved directly. Older indexed material was excluded."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recGm9J59gbSNB9XT::us-based-organization-grant-due-diligence-fy2024-reported-policy",
+      "fundId": "recGm9J59gbSNB9XT",
+      "programId": "us-based-organization-grant-due-diligence-fy2024-reported-policy",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "failed",
+      "review": "failed",
+      "result": "failed",
+      "fields": [],
+      "sourceUrls": [
+        "https://ajws.org/wp-content/uploads/2024/12/AJWS-Form-990_2024.pdf"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "The return and grantmaking page were blocked. No current check of the policy."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recGrWuo2s6fUYukL::blaustein-group-general-and-project-grants",
+      "fundId": "recGrWuo2s6fUYukL",
+      "programId": "blaustein-group-general-and-project-grants",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://blaufund.org/proposal-guidelines/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "Each foundation decides separately on rolling proposals."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recGtJ8c8bS1jBMEQ::core-grantmaking-2027-cycle-closed-2028-exploration",
+      "fundId": "recGtJ8c8bS1jBMEQ",
+      "programId": "core-grantmaking-2027-cycle-closed-2028-exploration",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.closesOn",
+        "application.note",
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://liberationventures.tfaforms.net/3"
+      ],
+      "nextReviewOn": "2027-03-17",
+      "note": "The exploration form explicitly closes the 2027 Core cycle on July 10, 2026. Later expressions of interest concern 2028."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recGtJ8c8bS1jBMEQ::rapid-response-grantmaking-ongoing-exploration",
+      "fundId": "recGtJ8c8bS1jBMEQ",
+      "programId": "rapid-response-grantmaking-ongoing-exploration",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route",
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://liberationventures.tfaforms.net/3"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "Separate rapid response support runs throughout the year with a typical four to six weeks to disbursement."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rech45m3XeRZIEcmi::young-civil-societies-for-democracy",
+      "fundId": "rech45m3XeRZIEcmi",
+      "programId": "young-civil-societies-for-democracy",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://www.stiftung-evz.de/en/what-we-support/young-civil-societies-for-democracy/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "EVZ now expects the next call in spring 2027."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rechAQfhlT9kamjd4::small-grants-modality",
+      "fundId": "rechAQfhlT9kamjd4",
+      "programId": "small-grants-modality",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "award.max",
+        "applicants.requirements"
+      ],
+      "sourceUrls": [
+        "https://untf.unwomen.org/en/learning-hub/knowledge-products/small-grants"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The modality covers budgets below USD 200,000 with grants up to USD 150,000. No active call established."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recHCa40qAYJmSO8W::df-boi-msme-loan-2023-policy",
+      "fundId": "recHCa40qAYJmSO8W",
+      "programId": "df-boi-msme-loan-2023-policy",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "retrieved",
+      "review": "reviewed-no-terms",
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.boi.ng/product/bol-aliko-dangote-foundation-fund/",
+        "https://www.boi.ng/wp-content/uploads/2024/06/2023-BOI-Annual-Report_69156386.pdf"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "The bank’s product title and general portal announcement do not establish fund-specific terms."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recHJ2IB6L3bl8JhK::clac-nonprofit-partnerships",
+      "fundId": "recHJ2IB6L3bl8JhK",
+      "programId": "clac-nonprofit-partnerships",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route",
+        "applicants.types"
+      ],
+      "sourceUrls": [
+        "https://www.clacfoundation.ca/apply-for-partnership"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "CLAC invites nonprofit partnership discussions on employment, skills and worker rights."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rechmUs1r9hitZknx::great-apes-and-gibbons-grant-procedures-in2024-return",
+      "fundId": "rechmUs1r9hitZknx",
+      "programId": "great-apes-and-gibbons-grant-procedures-in2024-return",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "retrieved",
+      "review": "reviewed-no-terms",
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://pdf.guidestar.org/PDF_Images/2024/383/332/2024-383332791-202523109349101372-F.pdf",
+        "https://www.arcusfoundation.org"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "The historical filing describes website concepts before invited inquiries, but the mirror is not an owner page and the owner address failed."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rechmUs1r9hitZknx::social-justice-grant-procedures-in2024-return",
+      "fundId": "rechmUs1r9hitZknx",
+      "programId": "social-justice-grant-procedures-in2024-return",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "retrieved",
+      "review": "reviewed-no-terms",
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://pdf.guidestar.org/PDF_Images/2024/383/332/2024-383332791-202523109349101372-F.pdf",
+        "https://www.arcusfoundation.org"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "The mirrored filing describes invited concepts or inquiries. No current official Social Justice access verified."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rechS5IVmPsHHv6uc::karl-mathiasen-and-susan-gross-equity-innovation-fund",
+      "fundId": "rechS5IVmPsHHv6uc",
+      "programId": "karl-mathiasen-and-susan-gross-equity-innovation-fund",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://changeelemental.org/equity-innovation-fund/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "Change Elemental discusses subsidies during early exploration of an engagement."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rechSSU7GI1UucNVn::tarsadia-charitable-partnership-inquiries",
+      "fundId": "rechSSU7GI1UucNVn",
+      "programId": "tarsadia-charitable-partnership-inquiries",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://tarsadiafoundation.org/our-approach/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "Tarsadia welcomes initial contact from organizations that could use its services."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rechT7nks1eBCJIPp::mulago-fellowship",
+      "fundId": "rechT7nks1eBCJIPp",
+      "programId": "mulago-fellowship",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://www.mulagofoundation.org/our-fellowships"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The fellowship begins with a short form. Selection is expected early in 2027 without a verified submission cutoff."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recHtVI3SinIzIpeh::da-emergent-partnership-2017",
+      "fundId": "recHtVI3SinIzIpeh",
+      "programId": "da-emergent-partnership-2017",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "retrieved",
+      "review": "reviewed-no-terms",
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.tccgrp.com/wp-content/uploads/2018/09/Visionary-Resistance-Inside-the-Rapid-Response-Model-of-the-Emergent-Fund.pdf",
+        "https://www.democracyalliance.org/"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "The retrospective covers the 2017 nominations network. It cannot establish present terms for this partnership."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recidJA2T2lSaiQQn::strategy-aligned-grant-inquiry",
+      "fundId": "recidJA2T2lSaiQQn",
+      "programId": "strategy-aligned-grant-inquiry",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://www.laudesfoundation.org/contact/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "Submit a grant inquiry through the contact form. Staff follow up on aligned requests."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "reciJ2vBOeJMProix::children-and-youth-grantmaking",
+      "fundId": "reciJ2vBOeJMProix",
+      "programId": "children-and-youth-grantmaking",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.closesOn",
+        "application.note",
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://grable.org/apply-for-a-grant/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The December inquiry deadline passed. The July 2027 decision calendar gives the next general inquiry cutoff."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recJBiQ9bQMqKY0f4::nathan-cummings-venture-grants",
+      "fundId": "recJBiQ9bQMqKY0f4",
+      "programId": "nathan-cummings-venture-grants",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://nathancummings.org/become-a-partner/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "REEJ accepts inquiries throughout the year. The Israel-Palestine portfolio remains invitation-only."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recJEEW5Xb7M83ZKx::tmu-collaboration-grants",
+      "fundId": "recJEEW5Xb7M83ZKx",
+      "programId": "tmu-collaboration-grants",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://www.tmuny.org/apply"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "An initial inquiry precedes a possible invitation. No year assigned to recurring deadlines."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recJMUAajUjtUWuIP::christensen-fund-published-invitation-policy2023",
+      "fundId": "recJMUAajUjtUWuIP",
+      "programId": "christensen-fund-published-invitation-policy2023",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://www.christensenfund.org/wp-content/uploads/2025/04/2023-Public-Disclosure-Copy-The-Christensen-Fund.pdf"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The owner’s historical filing specifies invited proposals only. Current access remains unverified."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recJqlgnyR9K4tUUm::innovation-award-2024-25",
+      "fundId": "recJqlgnyR9K4tUUm",
+      "programId": "innovation-award-2024-25",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "retrieved",
+      "review": "reviewed-no-terms",
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.faireducation.org.uk/s/FEA-Trustees-Report-2024_25-Web.pdf"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "The trustees’ report documents past innovation awards. No new cycle or binding application terms established."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recKh64COKZTTxfJJ::reconstruction-women-s-fund-urgent-grants",
+      "fundId": "recKh64COKZTTxfJJ",
+      "programId": "reconstruction-women-s-fund-urgent-grants",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://www.rwfund.org/programi/program-urgentnih-grantova/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "Serbian instructions accept proposals continuously by email or post."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recKkrUEyYu4JTxvZ::general-project-grants-year-round-letter-of-intent",
+      "fundId": "recKkrUEyYu4JTxvZ",
+      "programId": "general-project-grants-year-round-letter-of-intent",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route",
+        "geography.scope"
+      ],
+      "sourceUrls": [
+        "https://climaesociedade.org/como-solicitar-uma-doacao/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The institute accepts letters of intent year-round. Projects must benefit Brazil."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recKqniDctHq4TTN6::research-funding-application-policy",
+      "fundId": "recKqniDctHq4TTN6",
+      "programId": "research-funding-application-policy",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://idrc-crdi.ca/en/funding/applying"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "IDRC directs applicants to specific open or closed calls. No universal dates."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recKrkeaycruvDGkb::international-acceleration-program",
+      "fundId": "recKrkeaycruvDGkb",
+      "programId": "international-acceleration-program",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://dovetailimpact.org/grantmaking"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The accelerator uses an annual open call distinct from invited scale portfolios. No date inferred."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recKSuZ5GqdZrIOqJ::open-application-introductions",
+      "fundId": "recKSuZ5GqdZrIOqJ",
+      "programId": "open-application-introductions",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note",
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://www.polkbrosfdn.org/our-grantmaking/open-application"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The May board cycle’s introduction deadline passed. The foundation lists the next introduction and proposal dates separately."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recKwMngX9BIYzaPl::global-movements-partner-travel-support-2023",
+      "fundId": "recKwMngX9BIYzaPl",
+      "programId": "global-movements-partner-travel-support-2023",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://whyhunger.org/updates-from-the-global-movements-program-at-whyhunger/blog/"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The program update describes travel grants for partners to represent movements. No public call established."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recKZhrajN6s5GjOs::fho-collaborative-grantmaking-2018",
+      "fundId": "recKZhrajN6s5GjOs",
+      "programId": "fho-collaborative-grantmaking-2018",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "retrieved",
+      "review": "reviewed-no-terms",
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.marketscreener.com/news/latest/Nine-National-Foundations-Join-to-Address-Nationwide-Housing-Instability-26022082/",
+        "https://www.housingisopportunity.org/"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "The owner describes housing stability work but does not establish the historical announcement’s current application terms."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recL861Z2dFguYZJ1::humanities-in-place",
+      "fundId": "recL861Z2dFguYZJ1",
+      "programId": "humanities-in-place",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://www.mellon.org/grant-programs/humanities-in-place"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "Mellon accepts funding inquiries on a rolling basis before invited proposals."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "reclez3QBN9EzsCiI::feminist-grantmaking-strategy-2021-2025",
+      "fundId": "reclez3QBN9EzsCiI",
+      "programId": "feminist-grantmaking-strategy-2021-2025",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "retrieved",
+      "review": "reviewed-no-terms",
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.mones.org.mn/_files/ugd/f24046_889c10ec2e624178a3f04499e92c14cc.pdf",
+        "https://www.mones.org.mn/_files/ugd/f24046_059fe269a2cf41b79dc8564556a14161.pdf"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "The report records a 2021 to 2025 strategic plan. A later call could not be established."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "reclHcYByCsa4Pnxf::accelerate7",
+      "fundId": "reclHcYByCsa4Pnxf",
+      "programId": "accelerate7",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "focus",
+        "geography.scope"
+      ],
+      "sourceUrls": [
+        "https://www.lightrock.com/about/private-equity/accelerate7"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The investment thesis targets growth-stage energy access firms in sub-Saharan Africa, South Asia and Southeast Asia."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recLK5jvDTUN2xxqX::better-food-policy-fund-grantmaking",
+      "fundId": "recLK5jvDTUN2xxqX",
+      "programId": "better-food-policy-fund-grantmaking",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "failed",
+      "review": "failed",
+      "result": "failed",
+      "fields": [],
+      "sourceUrls": [
+        "https://betterfoodpolicy.org/grantmaking-overview/",
+        "https://betterfoodpolicy.org/welcome/faqs/"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "Direct requests were blocked and older indexed guidance cannot verify a current grant cycle."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recLO2MrB5qYtgi5l::raf-general-grantmaking",
+      "fundId": "recLO2MrB5qYtgi5l",
+      "programId": "raf-general-grantmaking",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "failed",
+      "review": "failed",
+      "result": "failed",
+      "fields": [],
+      "sourceUrls": [
+        "https://regenerativeagriculturefoundation.org/our-grants/"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "Retrieval did not establish the terms. Recheck the owner before relying on this lead. The foundation invites general grants in summer and welcomes brief ideas for periodic review."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "reclxJBQLIVk2XfgO::scale-up-impact-ngo-partner-expansion-support",
+      "fundId": "reclxJBQLIVk2XfgO",
+      "programId": "scale-up-impact-ngo-partner-expansion-support",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://www.thehumansafetynet.org/amplifying-impact/venture-philantrophy/scale-up-impact"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The program identifies existing NGO partner models to expand. No open round verified."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "reclxU78tRp1kn2rw::liveability-sustainability-innovations",
+      "fundId": "reclxU78tRp1kn2rw",
+      "programId": "liveability-sustainability-innovations",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note",
+        "application.route",
+        "application.url"
+      ],
+      "sourceUrls": [
+        "https://www.temasekfoundation.org.sg/grant-calls"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "The old link redirects to the homepage. The grant calls page confirms the active intake."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "reclYfoGjYuF1YXqF::stul-statutory-item2-distributions",
+      "fundId": "reclYfoGjYuF1YXqF",
+      "programId": "stul-statutory-item2-distributions",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "retrieved",
+      "review": "reviewed-no-terms",
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://abr.business.gov.au/ABN/View?id=45931892596",
+        "https://abr.business.gov.au/Help/DGR",
+        "https://www.legislation.gov.au/F2019L01227/2022-02-25/2022-02-25/text/original/epub/OEBPS/document_1/document_1.html"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "The ABN entry confirms Item 2 status only. It does not specify a grant application process."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recM69Qg1wcBAqxjm::cjsf-nvf-administered-support-2022",
+      "fundId": "recM69Qg1wcBAqxjm",
+      "programId": "cjsf-nvf-administered-support-2022",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "retrieved",
+      "review": "reviewed-no-terms",
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.cjsfund.org/",
+        "https://newventurefund.org/2022/06/29/helping-the-organizations-that-help-us-all/",
+        "https://newventurefund.org/wp-content/uploads/2023/11/NVF-2022-Public-Disclosure-Copy-257292001.pdf"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "The fund describes its education justice work. Current applicability of the former administrator’s procedures remains unclear."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recMf4BRZYJ2L40e1::drosos-youth-partnership-funding",
+      "fundId": "recMf4BRZYJ2L40e1",
+      "programId": "drosos-youth-partnership-funding",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://www.drosos.org/how-we-work/partner-us"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "Drosos accepts requests without fixed deadlines."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recMfonrwNjrNhAaM::mercator-switzerland-project-funding",
+      "fundId": "recMfonrwNjrNhAaM",
+      "programId": "mercator-switzerland-project-funding",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "failed",
+      "review": "failed",
+      "result": "failed",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.stiftung-mercator.ch/foerderung",
+        "https://www.stiftung-mercator.ch/faq"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "Both official pages returned script shells without readable application terms."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recmg3HFVYXZYVHR2::masana-general-support-grants-2025-funding-model-description",
+      "fundId": "recmg3HFVYXZYVHR2",
+      "programId": "masana-general-support-grants-2025-funding-model-description",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://www.masanawaafrika.org/our-approach"
+      ],
+      "nextReviewOn": "2027-01-16",
+      "note": "Masana describes flexible multi-year general support and capacity building. No current application method confirmed."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recMs7it8z2uXJ8Kb::indigenous-women-s-flow-fund-selection-policy-described-in-2023",
+      "fundId": "recMs7it8z2uXJ8Kb",
+      "programId": "indigenous-women-s-flow-fund-selection-policy-described-in-2023",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "retrieved",
+      "review": "reviewed-no-terms",
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.proximate.press/latest-stories/arianne-shaffer-on-four-years-of-flow-funding",
+        "https://ssir.org/articles/entry/power_to_the_people",
+        "https://kindleproject.org"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "Third-party accounts and general background do not confirm the current Flow Fund selection procedure."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "local-mozilla::mozilla-independent-fellow-2027",
+      "fundId": "local-mozilla",
+      "programId": "mozilla-independent-fellow-2027",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.closesOn",
+        "application.deadlineInstant",
+        "application.note",
+        "application.opensOn"
+      ],
+      "sourceUrls": [
+        "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+        "https://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_Fellowship_RFP-3.pdf"
+      ],
+      "nextReviewOn": "2026-12-18",
+      "note": "The fellowship RFP establishes the opening date and distinguishes direct letters of intent from invited applications."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "local-california-state-water-board::california-nps-2027",
+      "fundId": "local-california-state-water-board",
+      "programId": "california-nps-2027",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.closesOn",
+        "application.deadlineInstant",
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf",
+        "https://faast.waterboards.ca.gov/LoginLinks/ActiveRfpList.aspx"
+      ],
+      "nextReviewOn": "2026-12-18",
+      "note": "The guidelines require FAAST submission by 5 p.m. Pacific. The active list confirms December 18, 2026."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "rec9fBEyvIAOuPbVi::climate-smart-communities-initiative2027",
+      "fundId": "rec9fBEyvIAOuPbVi",
+      "programId": "climate-smart-communities-initiative2027",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "applicants.fiscalSponsorship",
+        "applicants.requirements",
+        "application.closesOn",
+        "application.note",
+        "unknowns"
+      ],
+      "sourceUrls": [
+        "https://climatesmartcommunity.org/Funding/",
+        "https://crf.smapply.us/prog/csci_2027_application/",
+        "https://docs.google.com/document/d/1gz-C7N-Af02ffkqkMTa4dZrEavdvu2Gt6CjMMnHez4E"
+      ],
+      "nextReviewOn": "2026-12-18",
+      "note": "The dated extension sets both first steps in 2026. The portal displays a conflicting year. The applicant FAQ explains sponsorship."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "recHkD4BDnZUV7FSg::act-foundation-2027-scale-up-grants",
+      "fundId": "recHkD4BDnZUV7FSg",
+      "programId": "act-foundation-2027-scale-up-grants",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.closesOn",
+        "application.deadlineInstant",
+        "applicants.requirements"
+      ],
+      "sourceUrls": [
+        "https://www.actrustfoundation.org/grant_application"
+      ],
+      "nextReviewOn": "2026-12-18",
+      "note": "The initial application is due December 20 at 11:59 p.m. WAT. The owner requires 24 months of operation. Account steps remain unconfirmed."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "local-cfh::cfh-project-grants",
+      "fundId": "local-cfh",
+      "programId": "cfh-project-grants",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "applicants.fiscalSponsorship",
+        "applicants.requirements",
+        "application.note",
+        "geography.scope",
+        "unknowns"
+      ],
+      "sourceUrls": [
+        "https://cfhfoundation.grantsmanagement08.com/",
+        "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
+        "https://cfhfoundation.grantsmanagement08.com/?page_id=7"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "The sponsor should lead when used. The FAQ and guidelines disagree on repeat concepts, and both include Oceania."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "local-prezenti::prezenti-anchor-2026",
+      "fundId": "local-prezenti",
+      "programId": "prezenti-anchor-2026",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "applicants.requirements",
+        "unknowns"
+      ],
+      "sourceUrls": [
+        "https://anchor.prezenti.xyz/",
+        "https://www.prezenti.xyz/grants"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "Separate the minimum transaction evidence requested by the form from the published award tiers."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "local-prezenti::prezenti-frontier-2026",
+      "fundId": "local-prezenti",
+      "programId": "prezenti-frontier-2026",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "applicants.requirements"
+      ],
+      "sourceUrls": [
+        "https://frontier.prezenti.xyz/",
+        "https://www.prezenti.xyz/grants"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "Prezenti exempts AI infrastructure from the agent registration step and lists Self Agent ID separately."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "local-walmart::walmart-spark-good-cycle3-2026",
+      "fundId": "local-walmart",
+      "programId": "walmart-spark-good-cycle3-2026",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.closesOn",
+        "application.note",
+        "application.route",
+        "application.url",
+        "award.basis",
+        "unknowns"
+      ],
+      "sourceUrls": [
+        "https://www.walmart.org/sparkgood/Join-Spark-Good/program/local-grants",
+        "https://www.walmart.org/content/walmart-org/en_us/sparkgood/Join-Spark-Good/program/local-grants.html"
+      ],
+      "nextReviewOn": "2027-03-17",
+      "note": "The FY27 guidelines distinguish the last day to submit from the end of cycle 3."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "local-nlnet::nlnet-codesupply-call2-2027",
+      "fundId": "local-nlnet",
+      "programId": "nlnet-codesupply-call2-2027",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.closesOn",
+        "application.deadlineInstant"
+      ],
+      "sourceUrls": [
+        "https://nlnet.nl/codesupply/"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "CodeSupply closes January 3, 2027 at noon CET. Validate email before submission."
+    },
+    {
+      "runId": "thursday-freshness-2026-12-17",
+      "recordKey": "local-nlnet::nlnet-restack-call2-2027",
+      "fundId": "local-nlnet",
+      "programId": "nlnet-restack-call2-2027",
+      "attemptedOn": "2026-12-17",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-17",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.closesOn",
+        "application.deadlineInstant",
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://nlnet.nl/restack/",
+        "https://nlnet.nl/propose/"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "The submission form requires email validation before submitting a Restack proposal."
+    },
+    {
+      "runId": "deadline-reconciliation-2026-12-20",
+      "recordKey": "local-mozilla::mozilla-independent-fellow-2027",
+      "fundId": "local-mozilla",
+      "programId": "mozilla-independent-fellow-2027",
+      "attemptedOn": "2026-12-20",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-20",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.closesOn",
+        "application.note",
+        "application.route",
+        "award.basis"
+      ],
+      "sourceUrls": [
+        "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+        "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/"
+      ],
+      "nextReviewOn": "2027-03-20",
+      "note": "The letter of intent deadline passed on December 17, 2026 at 11:59 p.m. Pacific. Mozilla does not accept late submissions or extensions. Only shortlisted applicants can submit a full application by March 12, 2027."
+    },
+    {
+      "runId": "deadline-reconciliation-2026-12-20",
+      "recordKey": "local-california-state-water-board::california-nps-2027",
+      "fundId": "local-california-state-water-board",
+      "programId": "california-nps-2027",
+      "attemptedOn": "2026-12-20",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-20",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.closesOn",
+        "application.note",
+        "application.route",
+        "award.basis"
+      ],
+      "sourceUrls": [
+        "https://www.waterboards.ca.gov/water_issues/programs/nps/319grants.html",
+        "https://data.ca.gov/%40california-state-library/california-grants-portal",
+        "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf"
+      ],
+      "nextReviewOn": "2027-03-20",
+      "note": "The December 18, 2026 deadline at 5 p.m. Pacific has passed. Applications required a WBKey account and a complete FAAST submission. Regional consultation was a minimum criterion. A waiver required a separate decision."
+    },
+    {
+      "runId": "deadline-reconciliation-2026-12-20",
+      "recordKey": "rec9fBEyvIAOuPbVi::climate-smart-communities-initiative2027",
+      "fundId": "rec9fBEyvIAOuPbVi",
+      "programId": "climate-smart-communities-initiative2027",
+      "attemptedOn": "2026-12-20",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-20",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.closesOn",
+        "application.note",
+        "application.route",
+        "award.basis",
+        "unknowns"
+      ],
+      "sourceUrls": [
+        "https://climatesmartcommunity.org/Funding/",
+        "https://crf.smapply.us/prog/csci_2027_application/",
+        "https://climatesmartcommunity.org/Registry/",
+        "https://climatesmartcommunity.org/home/climate-adaptation-practitioners/"
+      ],
+      "nextReviewOn": "2026-12-27",
+      "note": "The dated extension set December 18, 2026 for the letter of intent and practitioner registry application. That date has passed. No cutoff hour was confirmed. Full proposals in March 2027 are by invitation. Registry acceptance is required for funding."
+    },
+    {
+      "runId": "deadline-reconciliation-2026-12-20",
+      "recordKey": "recHkD4BDnZUV7FSg::act-foundation-2027-scale-up-grants",
+      "fundId": "recHkD4BDnZUV7FSg",
+      "programId": "act-foundation-2027-scale-up-grants",
+      "attemptedOn": "2026-12-20",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-20",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.closesOn",
+        "application.note",
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://www.actrustfoundation.org/grant_application",
+        "https://www.actrustfoundation.org/grants"
+      ],
+      "nextReviewOn": "2027-03-20",
+      "note": "ACT marks initial applications closed as of December 20, 2026 at 11:59 p.m. WAT. Only shortlisted organizations are invited to submit a full proposal and budget."
+    },
+    {
+      "runId": "deadline-reconciliation-2026-12-20",
+      "recordKey": "local-iki::iki-small-grants-2027",
+      "fundId": "local-iki",
+      "programId": "iki-small-grants-2027",
+      "attemptedOn": "2026-12-20",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-20",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.closesOn",
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://oap.iki-small-grants.de/",
+        "https://iki-small-grants.de/funding/",
+        "https://iki-small-grants.de/wp-content/uploads/2026/10/Funding-Information-2027-Call-8.pdf"
+      ],
+      "nextReviewOn": "2026-12-27",
+      "note": "Register and complete the eligibility check by January 8, 2027 at 23:59 CET. Technical support ends at 17:00 CET. Prepare registration certificates, three years of financial statements, the revenue template and accounting and procurement guidelines. Only invited applicants submit a full proposal and budget by March 16, 2027. Funding remains subject to approval."
+    },
+    {
+      "runId": "deadline-reconciliation-2026-12-20",
+      "recordKey": "local-fundacao-cultural-lages::lages-cultura-viva-tcc-006-2026",
+      "fundId": "local-fundacao-cultural-lages",
+      "programId": "lages-cultura-viva-tcc-006-2026",
+      "attemptedOn": "2026-12-20",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-20",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.closesOn",
+        "application.note",
+        "unknowns"
+      ],
+      "sourceUrls": [
+        "https://cultura.lages.sc.gov.br/noticia?id=400",
+        "https://nyc3.digitaloceanspaces.com/apporte2-prod/editals/3266aece-d1f2-4dd9-a870-7cf1af951341/pdf/edital-006-tcc-90b500c8-1795550521825.pdf"
+      ],
+      "nextReviewOn": "2026-12-27",
+      "note": "Apply through Apporte by January 8, 2027 using the cultural entity’s account or its legal representative’s account. A third-party account can disqualify the submission. The cutoff hour and time zone could not be reconfirmed."
+    },
+    {
+      "runId": "deadline-reconciliation-2026-12-20",
+      "recordKey": "recxPzJLA9G0btOLd::reforming-local-government-funding-in-scotland2026",
+      "fundId": "recxPzJLA9G0btOLd",
+      "programId": "reforming-local-government-funding-in-scotland2026",
+      "attemptedOn": "2026-12-20",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "retrieved",
+      "review": "reviewed-no-terms",
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://www.jrf.org.uk/funding"
+      ],
+      "nextReviewOn": "2026-12-21",
+      "note": "The funding page lists no new Scotland commission or amendment. No round-specific confirmation was available."
     }
   ],
   "runs": [
@@ -35687,6 +38760,1607 @@
       "coverageLimitations": [
         "Machine collection only. No theme or place searches counted. Verify every round at its owner. The UKRI feed is a recent sample. Brazil covers only general proposal windows.",
         "California redirected to its storage host. Some RFPSear.ch records had no deadline. Both reads succeeded on retry."
+      ]
+    },
+    {
+      "id": "thursday-freshness-2026-12-17",
+      "runType": "thursday-freshness",
+      "localDate": "2026-12-17",
+      "researchDate": "2026-12-17",
+      "timeZone": "America/Los_Angeles",
+      "baselineCommit": "e36270ac20d420b8bcda26920aa239c12eb56a75",
+      "recoveredOn": "2026-12-20",
+      "recoveryBase": "c9be2e1b0172381fe573b2ba1900bf6464fb2e7d",
+      "plan": {
+        "records": 779,
+        "priority": 8,
+        "oldestDueSelected": 125,
+        "otherOverdue": 463,
+        "orderedRecordKeys": [
+          "rec5HkWMAyGk3tsQw::xoese-cycle-5",
+          "rec8s51eDugwS5OMe::tejiendo-caminos-para-la-vida2024-network-alliance-option",
+          "rec6kmJhaMxKVs8FI::operational-core-support-historical",
+          "rec7HniiPMgAE26b4::grassroots-grantmaking-model-2022",
+          "recgDAwfqtJyo2MEx::rapid-response-organizing-grants",
+          "recxPzJLA9G0btOLd::reforming-local-government-funding-in-scotland2026",
+          "local-neh::neh-public-humanities-dec2026",
+          "local-seeding-future::seeding-future-2027",
+          "rec0ean6CkrBpBXS6::acumen-patient-capital",
+          "rec0vsf0SAH62AhbO::awdf-inua-2025",
+          "rec0y2s5zy4X70JtJ::acento-fondo-raiz-2026",
+          "rec1oGozP3IFZCnEP::calala-radix-call-2-2026",
+          "rec8lXue3GOCbPO3y::trustafrica-collaborative-grants",
+          "rec9CMaxZrbqRucEc::cultural-survival-keepers-earth",
+          "recaG6yRbu1o2rddA::tewa-samman",
+          "recCvkEOPreDPUIz9::cages-early-years-community",
+          "recDvQXMuF1bQoAwg::gulbenkian-humanity-prize-2026",
+          "rececYcdB0nVm0IKo::wfa-sfm",
+          "recFLzbBT3g2KKbee::rwjf-msi-research-capacity-2026",
+          "recFpK7qVHetGUWhU::akf-juntos-mozambique",
+          "recJ1RkPCopa1OU3p::acf-energy-access-transitions",
+          "recKO8T9ix5EGIaaM::amplifychange-opportunity",
+          "recLOzkrqFSKKa1bh::uaf-africa-rapid-response",
+          "recMeowpS3NjVI8E9::azim-premji-ngo-grants",
+          "recNbRe8qFuyWtmN6::tara-just-energy-transition",
+          "recNlZ47PGyebvRdD::lottery-awards-all-england",
+          "recOUk0NdykPghost::wff-sustainability-2026",
+          "recQDYdEaFyN9tVhh::elrha-r2hc-responsive",
+          "recslK6agNM5nqNt8::dff-litigation-track",
+          "recxJkRCEYB5QkEQ5::red-umbrella-core-2026",
+          "recxmWk9XCOOqAGIH::a-team-food-land-grants",
+          "recxVFL28owJztZw2::wellcome-early-career",
+          "rec01JcunIGky0zBC::black-maternal-health-inequalities-2026-grant-cycle",
+          "rec01JcunIGky0zBC::impact-on-urban-health-partnership-conversation",
+          "rec0C6ZOWqBGlKkcc::2026-movement-infrastructure-grants",
+          "rec0fmRqA7l4LaKRJ::woven-existing-partner-support",
+          "rec0mEeC7MFmiXPBf::ignitor-fund",
+          "rec0rNYaJDcOzoaow::mission44-grantmaking-policy",
+          "rec0tiMMVsByS59fU::market-building-philanthropy",
+          "rec0vSlKqMT1w9WyA::city-run-youth-climate-competitions",
+          "rec0YgrcdqtENIIeS::kim-jackson-scholarship-anu-administered-2025-application",
+          "rec12koo34gIqM2WQ::hive-fund-grantmaking",
+          "rec1CG8NCVaa52Jc7::amazon-defenders-fund",
+          "rec1dixbBd0lNXPfC::hewlett-foundation-general-grantmaking-policy",
+          "rec1H2UfyfA1LNDtk::globalgiving-nonprofit-platform-onboarding",
+          "rec1M8byZizyBlA6W::yaff-feminist-funding",
+          "rec1RNkblcRl57q0t::indigenous-womens-leadership-award-2026",
+          "rec2b850wnD7Ezz2q::edc-environmental-defender-partnerships",
+          "rec2gBA2AFVWAeiLU::ayni-2026-call",
+          "rec2mFQYhMJvTUSbT::spark-cash-and-village-planning-programme",
+          "rec2MVN4Je5LrrDAa::actions-urgentes-2022-policy",
+          "rec2OpWFxRgw1iZWR::main-collaborative-grantmaking",
+          "rec38RCX15JuGLvKX::invitation-only-childhood-adversity-grants",
+          "rec3apPRRGP4Fqkvw::community-led-systemic-change-partnership-support",
+          "rec3mpT8ju7FliY7E::annual-challenge-2022",
+          "rec3S8Tc5hTOOXWRY::grants-for-girls-ready-to-bring-about-change-2024",
+          "rec3ZVYYpsqvE8qjo::mino-niibi-fund-for-indigenous-cultures",
+          "rec41lKUUqsWKl6wE::onside2025-group-grants",
+          "recc3etQL3z6CaqqF::sff-rapid-response-movement",
+          "recYn5utG7XAVs30n::doria-open-call",
+          "rec6wQIVWX6v3SjAi::climate-and-special-interest-partnerships",
+          "rec89DjJs1dqPyQ2g::arts-learning-education-and-employment-grants",
+          "recajijjqqfeV50Ug::early-stage-social-impact-portfolio",
+          "recaoWDJ9bgmtXQAM::international-conservation-grants",
+          "recaqnTpevZ1BFdxj::veddis-philanthropic-partnerships",
+          "recArexI3efS8Oxcc::growald-venture-philanthropy-partnerships",
+          "recAvdiiKReP1w4cp::uusc-grassroots-partnership-grantmaking",
+          "recAZhC8LmcCyhMB2::communities-grant",
+          "recB4EfLh3AZGu6SD::justtransition-integratedcapital-fund",
+          "recB7S1RKY2vqDj9d::gfcf-community-philanthropy-grants",
+          "recbd68qoyoEdTvNH::wrf-arkansas-systems-change-partnerships",
+          "recbjZ6tq5NKxHXgX::preselected-charitable-grants-2024",
+          "recBs8uBOhFW7LtS4::climate-movement-project-support-model",
+          "recc3mESQS78GnwWa::minderoo-artist-fund-individual-artist-opportunities",
+          "recC5RM5NZBgkEyyl::regional-early-childhood-network-support",
+          "reccZG8TtBrCwLG7R::shell-foundation-clean-energy-partnerships",
+          "recd4HCmYA7awlzWx::grantmaking-selection-and-support-policy",
+          "recD5mfbCpYYLj6Cb::endowments-loi-grant-process",
+          "recdE25j9Oi21tWcN::eed-support",
+          "recdhJcjEZKkLavhw::impaqto-capital-revenue-based-investment",
+          "recdsbQZbg3HXlss5::cmi-2-0-member-administered-funding-types-2021-25",
+          "recdSrToNEtxTCGDg::cfs-charity-grant-application-policy",
+          "recdtH2oqZYE8SM0X::chw-partner-project-grants-fy2024-reported-policy",
+          "recDvpyWIZWZdJx7u::grantmaking-policy-2024-own-filing",
+          "receN9XhUJunL3MKU::lotterywest-community-grants",
+          "recFIdBhxnNe2if09::impact-investments",
+          "recfKckTc7DzaMk3h::caf-america-donor-recommended-grants",
+          "recFVyoKyWdGPK8LG::idea-portal-funding",
+          "recFwcjaAedkvUDTo::protection-grants",
+          "recFxZFi5iEQcXozr::collaboration-grants",
+          "recg4hjcfF8JGHSxi::enteric-fermentation-rd-accelerator",
+          "recGeW87mrSquMgaY::collectrify2025-2027-funding-priorities",
+          "recgIrQmPUweFACza::with-and-for-girls-fund-published2018-2022-model",
+          "recGm9J59gbSNB9XT::us-based-organization-grant-due-diligence-fy2024-reported-policy",
+          "recGrWuo2s6fUYukL::blaustein-group-general-and-project-grants",
+          "recGtJ8c8bS1jBMEQ::core-grantmaking-2027-cycle-closed-2028-exploration",
+          "recGtJ8c8bS1jBMEQ::rapid-response-grantmaking-ongoing-exploration",
+          "rech45m3XeRZIEcmi::young-civil-societies-for-democracy",
+          "rechAQfhlT9kamjd4::small-grants-modality",
+          "recHCa40qAYJmSO8W::df-boi-msme-loan-2023-policy",
+          "recHJ2IB6L3bl8JhK::clac-nonprofit-partnerships",
+          "rechmUs1r9hitZknx::great-apes-and-gibbons-grant-procedures-in2024-return",
+          "rechmUs1r9hitZknx::social-justice-grant-procedures-in2024-return",
+          "rechS5IVmPsHHv6uc::karl-mathiasen-and-susan-gross-equity-innovation-fund",
+          "rechSSU7GI1UucNVn::tarsadia-charitable-partnership-inquiries",
+          "rechT7nks1eBCJIPp::mulago-fellowship",
+          "recHtVI3SinIzIpeh::da-emergent-partnership-2017",
+          "recidJA2T2lSaiQQn::strategy-aligned-grant-inquiry",
+          "reciJ2vBOeJMProix::children-and-youth-grantmaking",
+          "recJBiQ9bQMqKY0f4::nathan-cummings-venture-grants",
+          "recJEEW5Xb7M83ZKx::tmu-collaboration-grants",
+          "recJMUAajUjtUWuIP::christensen-fund-published-invitation-policy2023",
+          "recJqlgnyR9K4tUUm::innovation-award-2024-25",
+          "recKh64COKZTTxfJJ::reconstruction-women-s-fund-urgent-grants",
+          "recKkrUEyYu4JTxvZ::general-project-grants-year-round-letter-of-intent",
+          "recKqniDctHq4TTN6::research-funding-application-policy",
+          "recKrkeaycruvDGkb::international-acceleration-program",
+          "recKSuZ5GqdZrIOqJ::open-application-introductions",
+          "recKwMngX9BIYzaPl::global-movements-partner-travel-support-2023",
+          "recKZhrajN6s5GjOs::fho-collaborative-grantmaking-2018",
+          "recL861Z2dFguYZJ1::humanities-in-place",
+          "reclez3QBN9EzsCiI::feminist-grantmaking-strategy-2021-2025",
+          "reclHcYByCsa4Pnxf::accelerate7",
+          "recLK5jvDTUN2xxqX::better-food-policy-fund-grantmaking",
+          "recLO2MrB5qYtgi5l::raf-general-grantmaking",
+          "reclxJBQLIVk2XfgO::scale-up-impact-ngo-partner-expansion-support",
+          "reclxU78tRp1kn2rw::liveability-sustainability-innovations",
+          "reclYfoGjYuF1YXqF::stul-statutory-item2-distributions",
+          "recM69Qg1wcBAqxjm::cjsf-nvf-administered-support-2022",
+          "recMf4BRZYJ2L40e1::drosos-youth-partnership-funding",
+          "recMfonrwNjrNhAaM::mercator-switzerland-project-funding",
+          "recmg3HFVYXZYVHR2::masana-general-support-grants-2025-funding-model-description",
+          "recMs7it8z2uXJ8Kb::indigenous-women-s-flow-fund-selection-policy-described-in-2023"
+        ],
+        "dailyHandoffKeys": [
+          "local-mozilla::mozilla-independent-fellow-2027",
+          "local-california-state-water-board::california-nps-2027",
+          "rec9fBEyvIAOuPbVi::climate-smart-communities-initiative2027",
+          "recHkD4BDnZUV7FSg::act-foundation-2027-scale-up-grants",
+          "local-cfh::cfh-project-grants",
+          "local-prezenti::prezenti-anchor-2026",
+          "local-prezenti::prezenti-frontier-2026",
+          "local-walmart::walmart-spark-good-cycle3-2026",
+          "local-nlnet::nlnet-codesupply-call2-2027",
+          "local-nlnet::nlnet-restack-call2-2027"
+        ]
+      },
+      "appliedRevisions": [
+        "2026-12-17-freshness-007",
+        "2026-12-17-freshness-008",
+        "2026-12-17-freshness-029",
+        "2026-12-17-freshness-045",
+        "2026-12-17-freshness-059",
+        "2026-12-17-freshness-068",
+        "2026-12-17-freshness-073",
+        "2026-12-17-freshness-078",
+        "2026-12-17-freshness-080",
+        "2026-12-17-freshness-088",
+        "2026-12-17-freshness-096",
+        "2026-12-17-freshness-098",
+        "2026-12-17-freshness-109",
+        "2026-12-17-freshness-118",
+        "2026-12-17-freshness-127",
+        "2026-12-17-freshness-134",
+        "2026-12-17-freshness-136",
+        "2026-12-17-freshness-138",
+        "2026-12-17-freshness-139",
+        "2026-12-17-freshness-140",
+        "2026-12-17-freshness-141",
+        "2026-12-17-freshness-143"
+      ],
+      "result": "Recovered 22 revisions from 143 distinct attempts. The first 133 follow the Thursday plan. The remaining ten came from the daily monitor.",
+      "coverageLimitations": [
+        "An interrupted pass left a local catalog and no published draft. The saved proposals were replayed in order against unchanged catalog inputs. The original field dates are preserved.",
+        "Failed reads, incomplete retrievals and pages without current terms did not advance verification dates. Owner links are recorded per entry. No registry sweep or discovery search was claimed."
+      ],
+      "outcomes": {
+        "failed": 16,
+        "partial": 107,
+        "reviewed-no-terms": 20
+      },
+      "wholeRecordVerifications": 0,
+      "searches": [],
+      "sources": [
+        {
+          "url": "http://www.womenfundgeorgia.org",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec6kmJhaMxKVs8FI::operational-core-support-historical"
+          ]
+        },
+        {
+          "url": "https://abr.business.gov.au/ABN/View?id=45931892596",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "reclYfoGjYuF1YXqF::stul-statutory-item2-distributions"
+          ]
+        },
+        {
+          "url": "https://abr.business.gov.au/Help/DGR",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "reclYfoGjYuF1YXqF::stul-statutory-item2-distributions"
+          ]
+        },
+        {
+          "url": "https://acumen.org/entrepreneurs/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec0ean6CkrBpBXS6::acumen-patient-capital"
+          ]
+        },
+        {
+          "url": "https://africanclimatefoundation.org/contact-us/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recJ1RkPCopa1OU3p::acf-energy-access-transitions"
+          ]
+        },
+        {
+          "url": "https://agroecologyfund.org/grantmaking/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec2OpWFxRgw1iZWR::main-collaborative-grantmaking"
+          ]
+        },
+        {
+          "url": "https://aidstream.s3.us-west-2.amazonaws.com/documents/Annual-Report-2023-v2-with-four-annex-20240606030607.pdf",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recdsbQZbg3HXlss5::cmi-2-0-member-administered-funding-types-2021-25"
+          ]
+        },
+        {
+          "url": "https://ajws.org/wp-content/uploads/2024/12/AJWS-Form-990_2024.pdf",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recGm9J59gbSNB9XT::us-based-organization-grant-due-diligence-fy2024-reported-policy"
+          ]
+        },
+        {
+          "url": "https://akf.org/article/celebrating-community-led-innovation-akf-and-the-la-caixa-foundation-award-grants-to-10-mozambican-csos-under-juntos-initiative/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recFpK7qVHetGUWhU::akf-juntos-mozambique"
+          ]
+        },
+        {
+          "url": "https://allianzfoundation.org/idea-portal/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recFVyoKyWdGPK8LG::idea-portal-funding"
+          ]
+        },
+        {
+          "url": "https://amazonwatch.org/get-involved/amazon-defenders-fund",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec1CG8NCVaa52Jc7::amazon-defenders-fund"
+          ]
+        },
+        {
+          "url": "https://amplifychange.org/grant-type/opportunity-grant/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recKO8T9ix5EGIaaM::amplifychange-opportunity"
+          ]
+        },
+        {
+          "url": "https://anchor.prezenti.xyz/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "local-prezenti::prezenti-anchor-2026"
+          ]
+        },
+        {
+          "url": "https://assets.mofoprod.net/network/documents/PUBLIC_2027_2028_Fellowship_RFP-3.pdf",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "local-mozilla::mozilla-independent-fellow-2027"
+          ]
+        },
+        {
+          "url": "https://assets.performance.gov/cx/equity-action-plans/2022/EO%2013985_IAF_Equity%20Action%20Plan_2022.pdf",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec7HniiPMgAE26b4::grassroots-grantmaking-model-2022"
+          ]
+        },
+        {
+          "url": "https://awdf.org/grants/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec0vsf0SAH62AhbO::awdf-inua-2025"
+          ]
+        },
+        {
+          "url": "https://azimpremjifoundation.org/apply-for-a-grant/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recMeowpS3NjVI8E9::azim-premji-ngo-grants"
+          ]
+        },
+        {
+          "url": "https://beta.rwjf.org/en/grants/active-funding-opportunities/2026/seeding-research-networking-and-capacity-building-at-minority-serving-institutions.html",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recFLzbBT3g2KKbee::rwjf-msi-research-capacity-2026"
+          ]
+        },
+        {
+          "url": "https://betterfoodpolicy.org/grantmaking-overview/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recLK5jvDTUN2xxqX::better-food-policy-fund-grantmaking"
+          ]
+        },
+        {
+          "url": "https://betterfoodpolicy.org/welcome/faqs/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recLK5jvDTUN2xxqX::better-food-policy-fund-grantmaking"
+          ]
+        },
+        {
+          "url": "https://blaufund.org/proposal-guidelines/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recGrWuo2s6fUYukL::blaustein-group-general-and-project-grants"
+          ]
+        },
+        {
+          "url": "https://cafamerica.org/who-we-serve/foreign-nonprofits/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recfKckTc7DzaMk3h::caf-america-donor-recommended-grants"
+          ]
+        },
+        {
+          "url": "https://cagesfoundation.org/our-focus/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recCvkEOPreDPUIz9::cages-early-years-community"
+          ]
+        },
+        {
+          "url": "https://calala.org/fondo-radix/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec1oGozP3IFZCnEP::calala-radix-call-2-2026"
+          ]
+        },
+        {
+          "url": "https://cf.org.sg/charities/apply-for-charity-grants/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recdSrToNEtxTCGDg::cfs-charity-grant-application-policy"
+          ]
+        },
+        {
+          "url": "https://cfhfoundation.grantsmanagement08.com/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "local-cfh::cfh-project-grants"
+          ]
+        },
+        {
+          "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "local-cfh::cfh-project-grants"
+          ]
+        },
+        {
+          "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=7",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "local-cfh::cfh-project-grants"
+          ]
+        },
+        {
+          "url": "https://changeelemental.org/equity-innovation-fund/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rechS5IVmPsHHv6uc::karl-mathiasen-and-susan-gross-equity-innovation-fund"
+          ]
+        },
+        {
+          "url": "https://climaesociedade.org/como-solicitar-uma-doacao/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recKkrUEyYu4JTxvZ::general-project-grants-year-round-letter-of-intent"
+          ]
+        },
+        {
+          "url": "https://climatesmartcommunity.org/Funding/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec9fBEyvIAOuPbVi::climate-smart-communities-initiative2027"
+          ]
+        },
+        {
+          "url": "https://crf.smapply.us/prog/csci_2027_application/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec9fBEyvIAOuPbVi::climate-smart-communities-initiative2027"
+          ]
+        },
+        {
+          "url": "https://democracyendowment.eu/support",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recdE25j9Oi21tWcN::eed-support"
+          ]
+        },
+        {
+          "url": "https://digitalfreedomfund.org/grants/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recslK6agNM5nqNt8::dff-litigation-track"
+          ]
+        },
+        {
+          "url": "https://docs.google.com/document/d/1gz-C7N-Af02ffkqkMTa4dZrEavdvu2Gt6CjMMnHez4E",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec9fBEyvIAOuPbVi::climate-smart-communities-initiative2027"
+          ]
+        },
+        {
+          "url": "https://dovetailimpact.org/grantmaking",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recKrkeaycruvDGkb::international-acceleration-program"
+          ]
+        },
+        {
+          "url": "https://englishfoundation.org.au/what-we-do-ignitor-fund/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec0mEeC7MFmiXPBf::ignitor-fund"
+          ]
+        },
+        {
+          "url": "https://ernestcooktrust.org.uk/wp-content/uploads/Communities-Grant-06.2026-1.pdf",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recAZhC8LmcCyhMB2::communities-grant"
+          ]
+        },
+        {
+          "url": "https://faast.waterboards.ca.gov/LoginLinks/ActiveRfpList.aspx",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "local-california-state-water-board::california-nps-2027"
+          ]
+        },
+        {
+          "url": "https://fenomenalfunds.org/grantmaking/collaboration-grants/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recFxZFi5iEQcXozr::collaboration-grants"
+          ]
+        },
+        {
+          "url": "https://fimi-iiwf-25176774.hs-sites-eu1.com/hubfs/2026_leadership_award-en.pdf",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec1RNkblcRl57q0t::indigenous-womens-leadership-award-2026"
+          ]
+        },
+        {
+          "url": "https://fimi-iiwf.org/en/convocatorias/ayni-call-for-proposals-2026/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec2gBA2AFVWAeiLU::ayni-2026-call"
+          ]
+        },
+        {
+          "url": "https://fondationdaniellemitterrand.org/proposer-un-partenariat/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec3apPRRGP4Fqkvw::community-led-systemic-change-partnership-support"
+          ]
+        },
+        {
+          "url": "https://fondocentroamericano.org/wp-content/uploads/2024/07/CONVOCATORIA-GENERAL-2024_FCAM.pdf",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec8s51eDugwS5OMe::tejiendo-caminos-para-la-vida2024-network-alliance-option"
+          ]
+        },
+        {
+          "url": "https://frontier.prezenti.xyz/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "local-prezenti::prezenti-frontier-2026"
+          ]
+        },
+        {
+          "url": "https://globalfundcommunityfoundations.org/what-we-do/grants/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recB7S1RKY2vqDj9d::gfcf-community-philanthropy-grants"
+          ]
+        },
+        {
+          "url": "https://grable.org/apply-for-a-grant/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "reciJ2vBOeJMProix::children-and-youth-grantmaking"
+          ]
+        },
+        {
+          "url": "https://grants.minderoo.org/about/vyqWqjde",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recc3mESQS78GnwWa::minderoo-artist-fund-individual-artist-opportunities"
+          ]
+        },
+        {
+          "url": "https://growfunding.be/fr/matchfunders/fondationmariusjacob",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec2MVN4Je5LrrDAa::actions-urgentes-2022-policy"
+          ]
+        },
+        {
+          "url": "https://gulbenkian.pt/en/the-foundation/gulbenkian-prize-for-humanity/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recDvQXMuF1bQoAwg::gulbenkian-humanity-prize-2026"
+          ]
+        },
+        {
+          "url": "https://hewlett.org/grantmaking-faq/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec1dixbBd0lNXPfC::hewlett-foundation-general-grantmaking-policy"
+          ]
+        },
+        {
+          "url": "https://hivefund.org/faq",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec12koo34gIqM2WQ::hive-fund-grantmaking"
+          ]
+        },
+        {
+          "url": "https://idrc-crdi.ca/en/funding/applying",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recKqniDctHq4TTN6::research-funding-application-policy"
+          ]
+        },
+        {
+          "url": "https://justicefunders.org/jtic-fund/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recB4EfLh3AZGu6SD::justtransition-integratedcapital-fund"
+          ]
+        },
+        {
+          "url": "https://kindleproject.org",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recMs7it8z2uXJ8Kb::indigenous-women-s-flow-fund-selection-policy-described-in-2023"
+          ]
+        },
+        {
+          "url": "https://legofoundation.com/what-we-support/impact-investing/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recFIdBhxnNe2if09::impact-investments"
+          ]
+        },
+        {
+          "url": "https://liberationventures.tfaforms.net/3",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recGtJ8c8bS1jBMEQ::core-grantmaking-2027-cycle-closed-2028-exploration",
+            "recGtJ8c8bS1jBMEQ::rapid-response-grantmaking-ongoing-exploration"
+          ]
+        },
+        {
+          "url": "https://mission44.org/our-grantmaking-approach",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec0rNYaJDcOzoaow::mission44-grantmaking-policy"
+          ]
+        },
+        {
+          "url": "https://mosaicenvironment.org/grantmaking/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec0C6ZOWqBGlKkcc::2026-movement-infrastructure-grants"
+          ]
+        },
+        {
+          "url": "https://nathancummings.org/become-a-partner/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recJBiQ9bQMqKY0f4::nathan-cummings-venture-grants"
+          ]
+        },
+        {
+          "url": "https://newventurefund.org/2022/06/29/helping-the-organizations-that-help-us-all/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recM69Qg1wcBAqxjm::cjsf-nvf-administered-support-2022"
+          ]
+        },
+        {
+          "url": "https://newventurefund.org/wp-content/uploads/2023/11/NVF-2022-Public-Disclosure-Copy-257292001.pdf",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recM69Qg1wcBAqxjm::cjsf-nvf-administered-support-2022"
+          ]
+        },
+        {
+          "url": "https://nlnet.nl/codesupply/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "local-nlnet::nlnet-codesupply-call2-2027"
+          ]
+        },
+        {
+          "url": "https://nlnet.nl/propose/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "local-nlnet::nlnet-restack-call2-2027"
+          ]
+        },
+        {
+          "url": "https://nlnet.nl/restack/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "local-nlnet::nlnet-restack-call2-2027"
+          ]
+        },
+        {
+          "url": "https://pdf.guidestar.org/PDF_Images/2024/383/332/2024-383332791-202523109349101372-F.pdf",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rechmUs1r9hitZknx::great-apes-and-gibbons-grant-procedures-in2024-return",
+            "rechmUs1r9hitZknx::social-justice-grant-procedures-in2024-return"
+          ]
+        },
+        {
+          "url": "https://projects.propublica.org/nonprofits/full_text/202503149349103280/IRS990PF",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recbjZ6tq5NKxHXgX::preselected-charitable-grants-2024"
+          ]
+        },
+        {
+          "url": "https://projects.propublica.org/nonprofits/full_text/202513219349103746/IRS990PF",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recDvpyWIZWZdJx7u::grantmaking-policy-2024-own-filing"
+          ]
+        },
+        {
+          "url": "https://regenerativeagriculturefoundation.org/our-grants/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recLO2MrB5qYtgi5l::raf-general-grantmaking"
+          ]
+        },
+        {
+          "url": "https://register-of-charities.charitycommission.gov.uk/en/charity-search?p_p_id=uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet&p_p_lifecycle=2&p_p_state=maximized&p_p_mode=view&p_p_resource_id=%2Faccounts-resource&p_p_cacheability=cacheLevelPage&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_objectiveId=A16583309&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_mvcRenderCommandName=%2Ffull-print&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_organisationNumber=5032910&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_organisationNumber=5032910",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recdtH2oqZYE8SM0X::chw-partner-project-grants-fy2024-reported-policy"
+          ]
+        },
+        {
+          "url": "https://sff.org/what-we-do/funding/rrf/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recc3etQL3z6CaqqF::sff-rapid-response-movement"
+          ]
+        },
+        {
+          "url": "https://shellfoundation.org/partner-with-us/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "reccZG8TtBrCwLG7R::shell-foundation-clean-energy-partnerships"
+          ]
+        },
+        {
+          "url": "https://simpler.grants.gov/opportunity/502a1727-5555-4ce5-b929-2f3d78a884a9",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "local-neh::neh-public-humanities-dec2026"
+          ]
+        },
+        {
+          "url": "https://ssir.org/articles/entry/power_to_the_people",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recMs7it8z2uXJ8Kb::indigenous-women-s-flow-fund-selection-policy-described-in-2023"
+          ]
+        },
+        {
+          "url": "https://study.anu.edu.au/scholarships/find-scholarship/kim-jackson-scholarship",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec0YgrcdqtENIIeS::kim-jackson-scholarship-anu-administered-2025-application"
+          ]
+        },
+        {
+          "url": "https://stuut.info/Le-fonds-ACTIONS-URGENTES-de-Marius-Jacob-est-lance-644",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec2MVN4Je5LrrDAa::actions-urgentes-2022-policy"
+          ]
+        },
+        {
+          "url": "https://support.globalgiving.org/hc/en-us/articles/360026469131-I-am-not-a-registered-nonprofit-organization-Can-I-still-apply-for-GlobalGiving",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec1H2UfyfA1LNDtk::globalgiving-nonprofit-platform-onboarding"
+          ]
+        },
+        {
+          "url": "https://support.globalgiving.org/hc/en-us/articles/360026469171-What-is-a-fiscal-sponsor",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec1H2UfyfA1LNDtk::globalgiving-nonprofit-platform-onboarding"
+          ]
+        },
+        {
+          "url": "https://taraclimate.org/contact-us/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recNbRe8qFuyWtmN6::tara-just-energy-transition"
+          ]
+        },
+        {
+          "url": "https://tarsadiafoundation.org/our-approach/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rechSSU7GI1UucNVn::tarsadia-charitable-partnership-inquiries"
+          ]
+        },
+        {
+          "url": "https://tewa.org.np/grantmaking/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recaG6yRbu1o2rddA::tewa-samman"
+          ]
+        },
+        {
+          "url": "https://trustafrica.org/ta-grantmaking-policy/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec8lXue3GOCbPO3y::trustafrica-collaborative-grants"
+          ]
+        },
+        {
+          "url": "https://umifund.org/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recBs8uBOhFW7LtS4::climate-movement-project-support-model"
+          ]
+        },
+        {
+          "url": "https://untf.unwomen.org/en/learning-hub/knowledge-products/small-grants",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rechAQfhlT9kamjd4::small-grants-modality"
+          ]
+        },
+        {
+          "url": "https://urbanhealth.org.uk/partnerships/become-a-partner",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec01JcunIGky0zBC::impact-on-urban-health-partnership-conversation"
+          ]
+        },
+        {
+          "url": "https://veddis.org/who-we-are/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recaqnTpevZ1BFdxj::veddis-philanthropic-partnerships"
+          ]
+        },
+        {
+          "url": "https://wearepurposeful.org/wp-content/uploads/2023/05/5-Years-of-Resourcing-Resistance-opt.pdf",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recgIrQmPUweFACza::with-and-for-girls-fund-published2018-2022-model"
+          ]
+        },
+        {
+          "url": "https://wellcome.org/research-funding/schemes/wellcome-early-career-awards",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recxVFL28owJztZw2::wellcome-early-career"
+          ]
+        },
+        {
+          "url": "https://whyhunger.org/updates-from-the-global-movements-program-at-whyhunger/blog/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recKwMngX9BIYzaPl::global-movements-partner-travel-support-2023"
+          ]
+        },
+        {
+          "url": "https://womenfundarmenia.org/grants-for-girls-ready-to-bring-about-change/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec3S8Tc5hTOOXWRY::grants-for-girls-ready-to-bring-about-change-2024"
+          ]
+        },
+        {
+          "url": "https://womensfundfiji.org/sustainability-grant/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recOUk0NdykPghost::wff-sustainability-2026"
+          ]
+        },
+        {
+          "url": "https://wovenfoundation.org/how-we-work/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec0fmRqA7l4LaKRJ::woven-existing-partner-support"
+          ]
+        },
+        {
+          "url": "https://www.acento.org/fondo-raiz/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec0y2s5zy4X70JtJ::acento-fondo-raiz-2026"
+          ]
+        },
+        {
+          "url": "https://www.actrustfoundation.org/grant_application",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recHkD4BDnZUV7FSg::act-foundation-2027-scale-up-grants"
+          ]
+        },
+        {
+          "url": "https://www.ahrnfoundation.org/funds.php",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec1M8byZizyBlA6W::yaff-feminist-funding"
+          ]
+        },
+        {
+          "url": "https://www.arcusfoundation.org",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rechmUs1r9hitZknx::great-apes-and-gibbons-grant-procedures-in2024-return",
+            "rechmUs1r9hitZknx::social-justice-grant-procedures-in2024-return"
+          ]
+        },
+        {
+          "url": "https://www.ateamfoundation.org/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recxmWk9XCOOqAGIH::a-team-food-land-grants"
+          ]
+        },
+        {
+          "url": "https://www.boi.ng/product/bol-aliko-dangote-foundation-fund/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recHCa40qAYJmSO8W::df-boi-msme-loan-2023-policy"
+          ]
+        },
+        {
+          "url": "https://www.boi.ng/wp-content/uploads/2024/06/2023-BOI-Annual-Report_69156386.pdf",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recHCa40qAYJmSO8W::df-boi-msme-loan-2023-policy"
+          ]
+        },
+        {
+          "url": "https://www.buildersvision.com/what-we-do/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec0tiMMVsByS59fU::market-building-philanthropy"
+          ]
+        },
+        {
+          "url": "https://www.christensenfund.org/wp-content/uploads/2025/04/2023-Public-Disclosure-Copy-The-Christensen-Fund.pdf",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recJMUAajUjtUWuIP::christensen-fund-published-invitation-policy2023"
+          ]
+        },
+        {
+          "url": "https://www.cjsfund.org/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recM69Qg1wcBAqxjm::cjsf-nvf-administered-support-2022"
+          ]
+        },
+        {
+          "url": "https://www.clacfoundation.ca/apply-for-partnership",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recHJ2IB6L3bl8JhK::clac-nonprofit-partnerships"
+          ]
+        },
+        {
+          "url": "https://www.collectrify.org/five-funding-priorities",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recGeW87mrSquMgaY::collectrify2025-2027-funding-priorities"
+          ]
+        },
+        {
+          "url": "https://www.culturalsurvival.org/programs/advocacy/koef",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec9CMaxZrbqRucEc::cultural-survival-keepers-earth"
+          ]
+        },
+        {
+          "url": "https://www.defenderscollaborative.org/how-we-work",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec2b850wnD7Ezz2q::edc-environmental-defender-partnerships"
+          ]
+        },
+        {
+          "url": "https://www.democracyalliance.org/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recHtVI3SinIzIpeh::da-emergent-partnership-2017"
+          ]
+        },
+        {
+          "url": "https://www.doriafeministfund.org/en/faqs",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recYn5utG7XAVs30n::doria-open-call"
+          ]
+        },
+        {
+          "url": "https://www.drkfoundation.org/apply/faq/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recajijjqqfeV50Ug::early-stage-social-impact-portfolio"
+          ]
+        },
+        {
+          "url": "https://www.drosos.org/how-we-work/partner-us",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recMf4BRZYJ2L40e1::drosos-youth-partnership-funding"
+          ]
+        },
+        {
+          "url": "https://www.ecdnetworksfund.org/work",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recC5RM5NZBgkEyyl::regional-early-childhood-network-support"
+          ]
+        },
+        {
+          "url": "https://www.elrha.org/funding-opportunities/r2hc-responsive-research-mechanism",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recQDYdEaFyN9tVhh::elrha-r2hc-responsive"
+          ]
+        },
+        {
+          "url": "https://www.emergentfund.net/apply",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recgDAwfqtJyo2MEx::rapid-response-organizing-grants"
+          ]
+        },
+        {
+          "url": "https://www.faireducation.org.uk/s/FEA-Trustees-Report-2024_25-Web.pdf",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recJqlgnyR9K4tUUm::innovation-award-2024-25"
+          ]
+        },
+        {
+          "url": "https://www.frontlinedefenders.org/en/programme/protection-grants",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recFwcjaAedkvUDTo::protection-grants"
+          ]
+        },
+        {
+          "url": "https://www.fryfoundation.org/apply/eligibility-for-funding",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec89DjJs1dqPyQ2g::arts-learning-education-and-employment-grants"
+          ]
+        },
+        {
+          "url": "https://www.gfsc-apply.whh.org/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "local-seeding-future::seeding-future-2027"
+          ]
+        },
+        {
+          "url": "https://www.globalmethanehub.org/enteric-fermentation-rd-accelerator/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recg4hjcfF8JGHSxi::enteric-fermentation-rd-accelerator"
+          ]
+        },
+        {
+          "url": "https://www.growaldclimatefund.org/our-approach",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recArexI3efS8Oxcc::growald-venture-philanthropy-partnerships"
+          ]
+        },
+        {
+          "url": "https://www.heinz.org/grants/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recD5mfbCpYYLj6Cb::endowments-loi-grant-process"
+          ]
+        },
+        {
+          "url": "https://www.housingisopportunity.org/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recKZhrajN6s5GjOs::fho-collaborative-grantmaking-2018"
+          ]
+        },
+        {
+          "url": "https://www.iaf.gov/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec7HniiPMgAE26b4::grassroots-grantmaking-model-2022"
+          ]
+        },
+        {
+          "url": "https://www.impaqtocapital.com/investment",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recdhJcjEZKkLavhw::impaqto-capital-revenue-based-investment"
+          ]
+        },
+        {
+          "url": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/documents/2022-challenge-faq.pdf",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec3mpT8ju7FliY7E::annual-challenge-2022"
+          ]
+        },
+        {
+          "url": "https://www.jrf.org.uk/funding",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recxPzJLA9G0btOLd::reforming-local-government-funding-in-scotland2026"
+          ]
+        },
+        {
+          "url": "https://www.jrnyconsulting.com/reducinginequalities",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec01JcunIGky0zBC::black-maternal-health-inequalities-2026-grant-cycle"
+          ]
+        },
+        {
+          "url": "https://www.kreitmanfoundation.org.uk/strategy",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec6wQIVWX6v3SjAi::climate-and-special-interest-partnerships"
+          ]
+        },
+        {
+          "url": "https://www.laudesfoundation.org/contact/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recidJA2T2lSaiQQn::strategy-aligned-grant-inquiry"
+          ]
+        },
+        {
+          "url": "https://www.legislation.gov.au/F2019L01227/2022-02-25/2022-02-25/text/original/epub/OEBPS/document_1/document_1.html",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "reclYfoGjYuF1YXqF::stul-statutory-item2-distributions"
+          ]
+        },
+        {
+          "url": "https://www.lightrock.com/about/private-equity/accelerate7",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "reclHcYByCsa4Pnxf::accelerate7"
+          ]
+        },
+        {
+          "url": "https://www.lotterywest.wa.gov.au/grants/applying-for-a-grant",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "receN9XhUJunL3MKU::lotterywest-community-grants"
+          ]
+        },
+        {
+          "url": "https://www.marketscreener.com/news/latest/Nine-National-Foundations-Join-to-Address-Nationwide-Housing-Instability-26022082/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recKZhrajN6s5GjOs::fho-collaborative-grantmaking-2018"
+          ]
+        },
+        {
+          "url": "https://www.masanawaafrika.org/our-approach",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recmg3HFVYXZYVHR2::masana-general-support-grants-2025-funding-model-description"
+          ]
+        },
+        {
+          "url": "https://www.mellon.org/grant-programs/humanities-in-place",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recL861Z2dFguYZJ1::humanities-in-place"
+          ]
+        },
+        {
+          "url": "https://www.minderoo.org/stories/artist-fund-2027/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recc3mESQS78GnwWa::minderoo-artist-fund-individual-artist-opportunities"
+          ]
+        },
+        {
+          "url": "https://www.mones.org.mn/_files/ugd/f24046_059fe269a2cf41b79dc8564556a14161.pdf",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "reclez3QBN9EzsCiI::feminist-grantmaking-strategy-2021-2025"
+          ]
+        },
+        {
+          "url": "https://www.mones.org.mn/_files/ugd/f24046_889c10ec2e624178a3f04499e92c14cc.pdf",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "reclez3QBN9EzsCiI::feminist-grantmaking-strategy-2021-2025"
+          ]
+        },
+        {
+          "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "local-mozilla::mozilla-independent-fellow-2027"
+          ]
+        },
+        {
+          "url": "https://www.mulagofoundation.org/our-fellowships",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rechT7nks1eBCJIPp::mulago-fellowship"
+          ]
+        },
+        {
+          "url": "https://www.nativeland.org/mino-niibi-fund",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec3ZVYYpsqvE8qjo::mino-niibi-fund-for-indigenous-cultures"
+          ]
+        },
+        {
+          "url": "https://www.nebf.org/fundingpriorities",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recaoWDJ9bgmtXQAM::international-conservation-grants"
+          ]
+        },
+        {
+          "url": "https://www.neh.gov/grants/public/public-humanities-projects",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "local-neh::neh-public-humanities-dec2026"
+          ]
+        },
+        {
+          "url": "https://www.neh.gov/sites/default/files/2026-10/Public%20Humanities%20Projects%202026%20NOFO.pdf",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "local-neh::neh-public-humanities-dec2026"
+          ]
+        },
+        {
+          "url": "https://www.onsidefund.org/onside-2025",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec41lKUUqsWKl6wE::onside2025-group-grants"
+          ]
+        },
+        {
+          "url": "https://www.opensocietyfoundations.org/grants/faq",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recd4HCmYA7awlzWx::grantmaking-selection-and-support-policy"
+          ]
+        },
+        {
+          "url": "https://www.peoplessupportfoundation.org/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recbjZ6tq5NKxHXgX::preselected-charitable-grants-2024"
+          ]
+        },
+        {
+          "url": "https://www.polkbrosfdn.org/our-grantmaking/open-application",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recKSuZ5GqdZrIOqJ::open-application-introductions"
+          ]
+        },
+        {
+          "url": "https://www.prezenti.xyz/grants",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "local-prezenti::prezenti-anchor-2026",
+            "local-prezenti::prezenti-frontier-2026"
+          ]
+        },
+        {
+          "url": "https://www.proximate.press/latest-stories/arianne-shaffer-on-four-years-of-flow-funding",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recMs7it8z2uXJ8Kb::indigenous-women-s-flow-fund-selection-policy-described-in-2023"
+          ]
+        },
+        {
+          "url": "https://www.redumbrellafund.org/apply-for-a-grant/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recxJkRCEYB5QkEQ5::red-umbrella-core-2026"
+          ]
+        },
+        {
+          "url": "https://www.rfsu.se/globalassets/pdf/rapporter/booklet_all_studies_240215.pdf",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec6kmJhaMxKVs8FI::operational-core-support-historical"
+          ]
+        },
+        {
+          "url": "https://www.rwfund.org/programi/program-urgentnih-grantova/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recKh64COKZTTxfJJ::reconstruction-women-s-fund-urgent-grants"
+          ]
+        },
+        {
+          "url": "https://www.sparkmicrogrants.org/what-we-do",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec2mFQYhMJvTUSbT::spark-cash-and-village-planning-programme"
+          ]
+        },
+        {
+          "url": "https://www.stiftung-evz.de/en/what-we-support/young-civil-societies-for-democracy/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rech45m3XeRZIEcmi::young-civil-societies-for-democracy"
+          ]
+        },
+        {
+          "url": "https://www.stiftung-mercator.ch/faq",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recMfonrwNjrNhAaM::mercator-switzerland-project-funding"
+          ]
+        },
+        {
+          "url": "https://www.stiftung-mercator.ch/foerderung",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recMfonrwNjrNhAaM::mercator-switzerland-project-funding"
+          ]
+        },
+        {
+          "url": "https://www.tccgrp.com/wp-content/uploads/2018/09/Visionary-Resistance-Inside-the-Rapid-Response-Model-of-the-Emergent-Fund.pdf",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recHtVI3SinIzIpeh::da-emergent-partnership-2017"
+          ]
+        },
+        {
+          "url": "https://www.temasekfoundation.org.sg/grant-calls",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "reclxU78tRp1kn2rw::liveability-sustainability-innovations"
+          ]
+        },
+        {
+          "url": "https://www.thehumansafetynet.org/amplifying-impact/venture-philantrophy/scale-up-impact",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "reclxJBQLIVk2XfgO::scale-up-impact-ngo-partner-expansion-support"
+          ]
+        },
+        {
+          "url": "https://www.tmuny.org/apply",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recJEEW5Xb7M83ZKx::tmu-collaboration-grants"
+          ]
+        },
+        {
+          "url": "https://www.tnlcommunityfund.org.uk/funding/funding-programmes/national-lottery-awards-for-all-england/how-to-apply",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recNlZ47PGyebvRdD::lottery-awards-all-england"
+          ]
+        },
+        {
+          "url": "https://www.treehousefamilyfoundation.org/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec38RCX15JuGLvKX::invitation-only-childhood-adversity-grants"
+          ]
+        },
+        {
+          "url": "https://www.uaf-africa.org/apply-for-a-grant/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recLOzkrqFSKKa1bh::uaf-africa-rapid-response"
+          ]
+        },
+        {
+          "url": "https://www.uaf-africa.org/faqs/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recLOzkrqFSKKa1bh::uaf-africa-rapid-response"
+          ]
+        },
+        {
+          "url": "https://www.usa.gov/agencies/inter-american-foundation",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec7HniiPMgAE26b4::grassroots-grantmaking-model-2022"
+          ]
+        },
+        {
+          "url": "https://www.uusc.org/what-we-do/partner-support/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recAvdiiKReP1w4cp::uusc-grassroots-partnership-grantmaking"
+          ]
+        },
+        {
+          "url": "https://www.vivofdn.org",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recDvpyWIZWZdJx7u::grantmaking-policy-2024-own-filing"
+          ]
+        },
+        {
+          "url": "https://www.walmart.org/content/walmart-org/en_us/sparkgood/Join-Spark-Good/program/local-grants.html",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "local-walmart::walmart-spark-good-cycle3-2026"
+          ]
+        },
+        {
+          "url": "https://www.walmart.org/sparkgood/Join-Spark-Good/program/local-grants",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "local-walmart::walmart-spark-good-cycle3-2026"
+          ]
+        },
+        {
+          "url": "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "local-california-state-water-board::california-nps-2027"
+          ]
+        },
+        {
+          "url": "https://www.welthungerhilfe.org/global-food-system-challenge/your-application/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "local-seeding-future::seeding-future-2027"
+          ]
+        },
+        {
+          "url": "https://www.womenfundgeorgia.org",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec6kmJhaMxKVs8FI::operational-core-support-historical"
+          ]
+        },
+        {
+          "url": "https://www.womensfundasia.org/strengthening-feminist-movements/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rececYcdB0nVm0IKo::wfa-sfm"
+          ]
+        },
+        {
+          "url": "https://www.wrfoundation.org/grantapplication",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "recbd68qoyoEdTvNH::wrf-arkansas-systems-change-partnerships"
+          ]
+        },
+        {
+          "url": "https://www.xoese.org",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec5HkWMAyGk3tsQw::xoese-cycle-5"
+          ]
+        },
+        {
+          "url": "https://xoese.org/appel-a-notes-conceptuelles-du-fonds-xoese/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec5HkWMAyGk3tsQw::xoese-cycle-5"
+          ]
+        },
+        {
+          "url": "https://xoese.org/subventions/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec5HkWMAyGk3tsQw::xoese-cycle-5"
+          ]
+        },
+        {
+          "url": "https://youthclimateactionfund.org/",
+          "attemptedOn": "2026-12-17",
+          "records": [
+            "rec0vSlKqMT1w9WyA::city-run-youth-climate-competitions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deadline-reconciliation-2026-12-20",
+      "runType": "priority-review",
+      "localDate": "2026-12-20",
+      "researchDate": "2026-12-20",
+      "timeZone": "America/Los_Angeles",
+      "baselineCommit": "c9be2e1b0172381fe573b2ba1900bf6464fb2e7d",
+      "openPullRequestsInspected": [
+        317
+      ],
+      "appliedRevisions": [
+        "2026-12-20-reconcile-mozilla",
+        "2026-12-20-reconcile-water-board",
+        "2026-12-20-reconcile-csci",
+        "2026-12-20-reconcile-act",
+        "2026-12-20-reconcile-iki",
+        "2026-12-20-reconcile-lages"
+      ],
+      "result": "Rechecked elapsed cutoffs and two January milestones after the Thursday pass. Four initial application periods ended. IKI and Lages retain their January 8 dates.",
+      "coverageLimitations": [
+        "The Scotland call is absent from the funding page. No closure was inferred. The CSCI portal year conflicts with the dated notice. Lages did not expose the cutoff hour on the public page."
+      ],
+      "outcomes": {
+        "partial": 6,
+        "reviewed-no-terms": 1
+      },
+      "wholeRecordVerifications": 0,
+      "searches": [],
+      "sources": [
+        {
+          "url": "https://climatesmartcommunity.org/Funding/",
+          "attemptedOn": "2026-12-20",
+          "records": [
+            "rec9fBEyvIAOuPbVi::climate-smart-communities-initiative2027"
+          ]
+        },
+        {
+          "url": "https://climatesmartcommunity.org/Registry/",
+          "attemptedOn": "2026-12-20",
+          "records": [
+            "rec9fBEyvIAOuPbVi::climate-smart-communities-initiative2027"
+          ]
+        },
+        {
+          "url": "https://climatesmartcommunity.org/home/climate-adaptation-practitioners/",
+          "attemptedOn": "2026-12-20",
+          "records": [
+            "rec9fBEyvIAOuPbVi::climate-smart-communities-initiative2027"
+          ]
+        },
+        {
+          "url": "https://crf.smapply.us/prog/csci_2027_application/",
+          "attemptedOn": "2026-12-20",
+          "records": [
+            "rec9fBEyvIAOuPbVi::climate-smart-communities-initiative2027"
+          ]
+        },
+        {
+          "url": "https://cultura.lages.sc.gov.br/noticia?id=400",
+          "attemptedOn": "2026-12-20",
+          "records": [
+            "local-fundacao-cultural-lages::lages-cultura-viva-tcc-006-2026"
+          ]
+        },
+        {
+          "url": "https://data.ca.gov/%40california-state-library/california-grants-portal",
+          "attemptedOn": "2026-12-20",
+          "records": [
+            "local-california-state-water-board::california-nps-2027"
+          ]
+        },
+        {
+          "url": "https://iki-small-grants.de/funding/",
+          "attemptedOn": "2026-12-20",
+          "records": [
+            "local-iki::iki-small-grants-2027"
+          ]
+        },
+        {
+          "url": "https://iki-small-grants.de/wp-content/uploads/2026/10/Funding-Information-2027-Call-8.pdf",
+          "attemptedOn": "2026-12-20",
+          "records": [
+            "local-iki::iki-small-grants-2027"
+          ]
+        },
+        {
+          "url": "https://nyc3.digitaloceanspaces.com/apporte2-prod/editals/3266aece-d1f2-4dd9-a870-7cf1af951341/pdf/edital-006-tcc-90b500c8-1795550521825.pdf",
+          "attemptedOn": "2026-12-20",
+          "records": [
+            "local-fundacao-cultural-lages::lages-cultura-viva-tcc-006-2026"
+          ]
+        },
+        {
+          "url": "https://oap.iki-small-grants.de/",
+          "attemptedOn": "2026-12-20",
+          "records": [
+            "local-iki::iki-small-grants-2027"
+          ]
+        },
+        {
+          "url": "https://www.actrustfoundation.org/grant_application",
+          "attemptedOn": "2026-12-20",
+          "records": [
+            "recHkD4BDnZUV7FSg::act-foundation-2027-scale-up-grants"
+          ]
+        },
+        {
+          "url": "https://www.actrustfoundation.org/grants",
+          "attemptedOn": "2026-12-20",
+          "records": [
+            "recHkD4BDnZUV7FSg::act-foundation-2027-scale-up-grants"
+          ]
+        },
+        {
+          "url": "https://www.jrf.org.uk/funding",
+          "attemptedOn": "2026-12-20",
+          "records": [
+            "recxPzJLA9G0btOLd::reforming-local-government-funding-in-scotland2026"
+          ]
+        },
+        {
+          "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+          "attemptedOn": "2026-12-20",
+          "records": [
+            "local-mozilla::mozilla-independent-fellow-2027"
+          ]
+        },
+        {
+          "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/",
+          "attemptedOn": "2026-12-20",
+          "records": [
+            "local-mozilla::mozilla-independent-fellow-2027"
+          ]
+        },
+        {
+          "url": "https://www.waterboards.ca.gov/water_issues/programs/nps/319grants.html",
+          "attemptedOn": "2026-12-20",
+          "records": [
+            "local-california-state-water-board::california-nps-2027"
+          ]
+        },
+        {
+          "url": "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf",
+          "attemptedOn": "2026-12-20",
+          "records": [
+            "local-california-state-water-board::california-nps-2027"
+          ]
+        }
       ]
     }
   ]

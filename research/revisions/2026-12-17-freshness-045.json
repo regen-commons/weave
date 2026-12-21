@@ -1,0 +1,361 @@
+{
+  "version": 2,
+  "id": "2026-12-17-freshness-045",
+  "fundId": "rec1H2UfyfA1LNDtk",
+  "programId": "globalgiving-nonprofit-platform-onboarding",
+  "reviewedOn": "2026-12-17",
+  "reason": "The registration and sponsorship articles give different instructions for unregistered applicants.",
+  "changedFields": [
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "unknowns"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        "https://support.globalgiving.org/hc/en-us/articles/360026469131-I-am-not-a-registered-nonprofit-organization-Can-I-still-apply-for-GlobalGiving",
+        "https://support.globalgiving.org/hc/en-us/articles/360026469171-What-is-a-fiscal-sponsor"
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://support.globalgiving.org/hc/en-us/articles/360026469131-I-am-not-a-registered-nonprofit-organization-Can-I-still-apply-for-GlobalGiving",
+          "fields": [
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-17",
+          "note": "The general guidance asks applicants to obtain nonprofit registration first."
+        },
+        {
+          "url": "https://support.globalgiving.org/hc/en-us/articles/360026469171-What-is-a-fiscal-sponsor",
+          "fields": [
+            "unknowns",
+            "applicants.fiscalSponsorship"
+          ],
+          "checkedOn": "2026-12-17",
+          "note": "The specific sponsor instructions require both parties to complete due diligence."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "unknowns"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        "The general registration article requires nonprofit status. The sponsor guide separately tells unregistered applicants how to apply with a registered sponsor. Confirm this route before relying on it."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 3,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://support.globalgiving.org/hc/en-us/articles/360026469131-I-am-not-a-registered-nonprofit-organization-Can-I-still-apply-for-GlobalGiving",
+          "title": "GlobalGiving, nonprofit registration",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://support.globalgiving.org/hc/en-us/articles/360026469171-What-is-a-fiscal-sponsor",
+          "title": "GlobalGiving, fiscal sponsorship",
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "d2373b74da61cf10b8ae26f28a05b746e174c4d1bdd16aca38ae49c2683f7947",
+  "sources": [
+    {
+      "url": "https://support.globalgiving.org/hc/en-us/articles/360026469131-I-am-not-a-registered-nonprofit-organization-Can-I-still-apply-for-GlobalGiving",
+      "title": "GlobalGiving, nonprofit registration",
+      "checkedOn": "2026-12-17"
+    },
+    {
+      "url": "https://support.globalgiving.org/hc/en-us/articles/360026469171-What-is-a-fiscal-sponsor",
+      "title": "GlobalGiving, fiscal sponsorship",
+      "checkedOn": "2026-12-17"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/expanded-2.json",
+      "keys": [
+        75,
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://support.globalgiving.org/hc/en-us/articles/360026469131-I-am-not-a-registered-nonprofit-organization-Can-I-still-apply-for-GlobalGiving",
+              "fields": [
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "The general guidance asks applicants to obtain nonprofit registration first."
+            },
+            {
+              "url": "https://support.globalgiving.org/hc/en-us/articles/360026469171-What-is-a-fiscal-sponsor",
+              "fields": [
+                "unknowns",
+                "applicants.fiscalSponsorship"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "The specific sponsor instructions require both parties to complete due diligence."
+            }
+          ]
+        },
+        {
+          "keys": [
+            "unknowns"
+          ],
+          "at": 2,
+          "removed": [],
+          "added": [
+            "The general registration article requires nonprofit status. The sponsor guide separately tells unregistered applicants how to apply with a registered sponsor. Confirm this route before relying on it."
+          ]
+        }
+      ],
+      "beforeSha256": "706980358a825093042a994eb5654a49e22bfcf0c70affee6194f3402d2a73aa",
+      "afterSha256": "2c32a8b6fccd3788d44522d240daa894ca40ba08150a400aeb5c7b7621f6de7e"
+    },
+    {
+      "path": "research/expanded-2.json",
+      "keys": [
+        75,
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 3,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://support.globalgiving.org/hc/en-us/articles/360026469131-I-am-not-a-registered-nonprofit-organization-Can-I-still-apply-for-GlobalGiving",
+              "title": "GlobalGiving, nonprofit registration",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://support.globalgiving.org/hc/en-us/articles/360026469171-What-is-a-fiscal-sponsor",
+              "title": "GlobalGiving, fiscal sponsorship",
+              "checkedOn": "2026-12-17"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "47bb5fc0e8060cb3d0755881cb5e813899edfdef1059361f4b9544994a5102fa",
+      "afterSha256": "b8f60039764f3cdbabeeb2fae68e8f274e17039631b29c76102f74c26898890c"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/expanded-2.json": "9dc7c8d2880164fa8e118db41349b9e0fcc9e1a074faf3a1af9b046bca2f110d"
+  },
+  "expectedFundSha256": "ea74bac4ad007f7485b66c07abaeda41c47a30e0d7ef318b6207979c7d3e0cc5",
+  "priorFundRecord": {
+    "id": "rec1H2UfyfA1LNDtk",
+    "name": "GlobalGiving",
+    "displayName": "GlobalGiving",
+    "program": "GlobalGiving nonprofit platform onboarding",
+    "description": "GlobalGiving offers a vetted crowdfunding platform and support for nonprofit fundraising; joining does not guarantee donations or a grant.",
+    "descriptionBasis": "primary",
+    "sectors": [],
+    "regions": [],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://support.globalgiving.org/hc/en-us/articles/39772852954132-How-can-a-nonprofit-join-GlobalGiving",
+    "evidenceUrl": "https://support.globalgiving.org/hc/en-us/articles/39772852954132-How-can-a-nonprofit-join-GlobalGiving",
+    "additionalSources": [
+      "https://support.globalgiving.org/hc/en-us/articles/360026469131-I-am-not-a-registered-nonprofit-organization-Can-I-still-apply-for-GlobalGiving",
+      "https://support.globalgiving.org/hc/en-us/articles/360026469171-What-is-a-fiscal-sponsor"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "directory",
+    "accessDetail": "Fundraising-platform qualification, not an application for a guaranteed project grant. No fixed award or closing date verified.",
+    "amount": "No fixed grant amount: participating projects raise donations through the platform.",
+    "timing": "Fundraising-platform qualification, not an application for a guaranteed project grant. No fixed award or closing date verified.",
+    "deadlineDate": null,
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [
+      "Website blank",
+      "Application information blank",
+      "Sparse record"
+    ],
+    "fieldsFilled": 1,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "rec1H2UfyfA1LNDtk",
+      "researchedOn": "2026-10-15",
+      "name": "GlobalGiving",
+      "summary": "GlobalGiving offers a vetted crowdfunding platform and support for nonprofit fundraising; joining does not guarantee donations or a grant.",
+      "themes": [],
+      "regions": [],
+      "focus": [
+        "Nonprofit fundraising",
+        "Crowdfunding",
+        "Capacity building"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "globalgiving-nonprofit-platform-onboarding",
+          "name": "GlobalGiving nonprofit platform onboarding",
+          "instrument": "unknown",
+          "focus": [
+            "nonprofit fundraising"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [],
+            "fiscalSponsorship": "accepted",
+            "requirements": [
+              "Registered nonprofit applicant or eligible unregistered project working with a registered nonprofit fiscal sponsor.",
+              "Sponsored projects and sponsors each complete GlobalGiving applications."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "not_stated",
+            "note": "No fixed grant amount: participating projects raise donations through the platform."
+          },
+          "application": {
+            "route": "directory",
+            "url": "https://support.globalgiving.org/hc/en-us/articles/360026469131-I-am-not-a-registered-nonprofit-organization-Can-I-still-apply-for-GlobalGiving",
+            "opensOn": null,
+            "closesOn": null,
+            "deadlineInstant": null,
+            "note": "Fundraising-platform qualification, not an application for a guaranteed project grant. No fixed award or closing date verified."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.focus",
+                "programs.0.beneficiaries",
+                "programs.0.geography",
+                "programs.0.applicants",
+                "programs.0.award",
+                "programs.0.application",
+                "programs.0.costs"
+              ],
+              "url": "https://support.globalgiving.org/hc/en-us/articles/360026469131-I-am-not-a-registered-nonprofit-organization-Can-I-still-apply-for-GlobalGiving",
+              "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "fields": [
+                "programs.0.applicants"
+              ],
+              "url": "https://support.globalgiving.org/hc/en-us/articles/360026469171-What-is-a-fiscal-sponsor",
+              "note": "Both sponsor and project must complete applications; GlobalGiving does not provide/find sponsors.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "Platform fees and ongoing fundraising requirements were not established in the reviewed sponsorship articles.",
+            "Platform qualification does not establish terms for a separate funding campaign."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://support.globalgiving.org/hc/en-us/articles/39772852954132-How-can-a-nonprofit-join-GlobalGiving",
+          "title": "GlobalGiving — official source",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://support.globalgiving.org/hc/en-us/articles/360026469131-I-am-not-a-registered-nonprofit-organization-Can-I-still-apply-for-GlobalGiving",
+          "title": "GlobalGiving nonprofit platform onboarding — official policy",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://support.globalgiving.org/hc/en-us/articles/360026469171-What-is-a-fiscal-sponsor",
+          "title": "GlobalGiving nonprofit platform onboarding — official policy",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus"
+          ],
+          "url": "https://support.globalgiving.org/hc/en-us/articles/39772852954132-How-can-a-nonprofit-join-GlobalGiving",
+          "note": "GlobalGiving offers a vetted crowdfunding platform and support for nonprofit fundraising; joining does not guarantee donations or a grant.",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "Followed current support policies for registration and sponsorship. Added qualification terms while preserving the distinction between crowdfunding access and a direct grant. GlobalGiving itself cannot supply a fiscal sponsor."
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "globalgiving-nonprofit-platform-onboarding",
+    "followUp": {
+      "checkedOn": "2026-10-15",
+      "sourceRecordId": "rec1H2UfyfA1LNDtk",
+      "previousStatus": "source_reviewed",
+      "outcome": "program_terms_added",
+      "sources": [
+        {
+          "url": "https://support.globalgiving.org/hc/en-us/articles/360026469171-What-is-a-fiscal-sponsor",
+          "title": "GlobalGiving — fiscal sponsorship",
+          "outcome": "policy"
+        },
+        {
+          "url": "https://support.globalgiving.org/hc/en-us/articles/360026469131-I-am-not-a-registered-nonprofit-organization-Can-I-still-apply-for-GlobalGiving",
+          "title": "GlobalGiving nonprofit platform onboarding",
+          "outcome": "policy"
+        }
+      ],
+      "notes": "Followed current support policies for registration and sponsorship. Added qualification terms while preserving the distinction between crowdfunding access and a direct grant. GlobalGiving itself cannot supply a fiscal sponsor.",
+      "remainingGaps": [
+        "award",
+        "deadline"
+      ]
+    }
+  }
+}
