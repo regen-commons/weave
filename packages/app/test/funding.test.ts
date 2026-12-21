@@ -459,6 +459,13 @@ test("a card's link drops a removed chip in the same drawing, from the choices i
 // "Open call" beside "Ended". The card's access sign, its deadline tag, the Closing filter and the
 // rubric must give one answer at every moment, wherever the browser's clock is set.
 test("a call ends at one moment for its access sign, deadline tag, Closing filter and score, in every time zone", () => {
+  // Exercise the transition while these rounds still accepted applications.
+  // Today's catalog already records both as closed, regardless of the test clock.
+  const funds = ["csci", "mozilla"].map((slug) => {
+    const path = new URL(`../../../research/revisions/2026-12-20-reconcile-${slug}.json`, import.meta.url);
+    return z.object({ priorFundRecord: FundSchema }).parse(JSON.parse(readFileSync(path, "utf8"))).priorFundRecord;
+  });
+  const beforeClosure = catalogEntries({ ...bundle, catalog: { ...bundle.catalog, funds } });
   const zones = ["America/Los_Angeles", "UTC", "Africa/Nairobi", "Pacific/Kiritimati"];
   const cases = [
     // A source date with no stated time ends with its UTC day (DL-103).
@@ -479,7 +486,7 @@ test("a call ends at one moment for its access sign, deadline tag, Closing filte
       for (const { id, at: moment, closed } of cases) {
         const now = new Date(moment);
         const where = `${id} at ${moment} in ${zone}`;
-        const entry = entries.find((candidate) => candidate.id === id)!;
+        const entry = beforeClosure.find((candidate) => candidate.id === id)!;
         const fund = FundSchema.parse(programFund(entry.fund, entry.program));
         const access = effectiveAccess(fund, now);
         assert.equal(access === "closed", closed, `access sign: ${where}`);
