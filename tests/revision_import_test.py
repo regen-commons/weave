@@ -90,6 +90,27 @@ def rewind_revision(root, catalog, revision):
     (root / 'research/revisions' / (revision['id'] + '.json')).unlink()
 
 
+def rewind_batch(root, catalog, name):
+    """Remove a large discovery batch, checking it against the counts and hashes in its archive."""
+    archive = read(root, f'research/maintenance-history/{name}/preservation.json')
+    count = len(archive['newFundIds'])
+    for path, key, size, expected in (
+        ('research/supplemental-funders.json', 'funds', count, archive['fundAdditionsSha256']),
+        ('research/program-conditions.json', 'conditions', archive['conditionAdditions'], archive['conditionAdditionsSha256']),
+    ):
+        document = read(root, path)
+        rows = document[key][-size:]
+        packed = json.dumps(rows, ensure_ascii=False, separators=(',', ':')).encode()
+        if len(rows) != size or hashlib.sha256(packed).hexdigest() != expected:
+            raise AssertionError(f'{name} additions differ from their archive')
+        del document[key][-size:]
+        (root / path).write_bytes(encoded(document))
+    if [row['id'] for row in catalog['funds'][-count:]] != archive['newFundIds']:
+        raise AssertionError(f'{name} catalog identities differ from their archive')
+    del catalog['funds'][-count:]
+    catalog.update(archive['priorTopLevel'])
+
+
 def rewind_journal(root):
     """Return a copy to the empty journal the synthetic replays start from.
 
@@ -101,6 +122,10 @@ def rewind_journal(root):
     if not history:
         return
     catalog = read(root, 'dist/data/funders.json')
+    batch = 'targeted-discovery-2026-12-21'
+    while len(history) > read(root, f'research/maintenance-history/{batch}/preservation.json')['journalLength']:
+        rewind_revision(root, catalog, history.pop())
+    rewind_batch(root, catalog, batch)
     while history and history[-1]['reviewedOn'] > '2026-12-07':
         rewind_revision(root, catalog, history.pop())
     # CodeSupply was appended after the journaled state. Verify and undo that
