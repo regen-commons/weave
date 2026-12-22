@@ -120,8 +120,9 @@ def rewind_journal(root):
     if not history:
         return
     catalog = read(root, 'dist/data/funders.json')
-    for day in ('2026-12-21', '2026-12-07'):
-        while history and history[-1]['reviewedOn'] > day:
+    # Each discovery came after this many revisions. A later revision can carry an earlier review date.
+    for day, journal_length in (('2026-12-21', 90), ('2026-12-07', 43)):
+        while len(history) > journal_length:
             rewind_revision(root, catalog, history.pop())
         rewind_discovery(root, catalog, day)
     # CodeSupply was appended after the journaled state. Verify and undo that
