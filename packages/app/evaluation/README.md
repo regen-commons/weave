@@ -145,6 +145,10 @@ the money pair N-05 failed on the old matchers.
   rule is applied, not that the reader is right; `src/themes.test.ts` covers the reader.
 - One pair was changed after a run. P-07 first named one community monitoring project;
   seven fit equally, so it asks for any of them. Its reason says so.
+- F-01 was changed when the catalog grew by 336 funders on 21 December 2026. All On's 2026
+  challenge fell to 11th and EKOenergy to 19th for Tech and Sun. Both calls are closed, so
+  two programs open to applications or inquiries in the same field took their places. Fit
+  does not read whether a call is open, so that did not cause the drop.
 - Green Goods' Certified record and Tech and Sun's were not read from the live index:
   their public records here are written from their owners' public-safe profiles and
   public repositories. Partners for you searches the projects its snapshot holds (the
