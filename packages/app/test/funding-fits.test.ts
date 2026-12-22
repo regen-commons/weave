@@ -35,7 +35,12 @@ const results = evaluateCatalog(bundle, projectFrom(card)!, now);
 const level = (score: number | null) => fundingFit(score);
 
 test("Matches shows the funds Funding ranks first for the same card, where it used to say nothing matched (DL-141)", () => {
-  // Before: only the matcher's "research lead" group was shown, and this card has none.
+  // Before: only the matcher's "research lead" group was shown, and this card had none. The funders added
+  // on December 21 give it some, so this comparison keeps to the catalog it was written for.
+  const { newFundIds } = JSON.parse(readFileSync(new URL("../../../research/maintenance-history/targeted-discovery-2026-12-21/preservation.json", import.meta.url), "utf8")) as { newFundIds: string[] };
+  const earlier = { ...bundle, catalog: { ...bundle.catalog, funds: bundle.catalog.funds.filter((fund) => !newFundIds.includes(fund.id)) } };
+  const entries = catalogEntries(earlier);
+  const results = evaluateCatalog(earlier, projectFrom(card)!, now);
   assert.equal(results.filter((result) => result.group === "lead").length, 0, "the old block was empty for this card");
   const fits = fundingFits(entries, results, now);
   assert.equal(fits.first.length, 2);
