@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import {createHash} from 'node:crypto';
 import {freshnessPlan} from '../scripts/research-plan.mjs';
+import {loadRevisions} from '../scripts/revision-history.mjs';
 import {upcomingWindows} from '../dist/deadlines.mjs';
 import {december7Catalog,freshnessRevisions,catalogBeforeFreshness,catalogWithoutCodeSupply} from './helpers/freshness-2026-12-03.mjs';
 
@@ -87,13 +88,16 @@ test('29 retired periods retain award terms and cannot remain upcoming applicati
   assert.equal(closed.length,29);
   const windows=upcomingWindows(catalog.funds,new Date('2026-12-03T12:00:00Z'),365);
   const conditions=read('dist/data/program-conditions.json').conditions;
+  // A later revision may open a new round, with its own conditions.
+  const history=loadRevisions(new URL('../',import.meta.url));
+  const revisedLater=new Set(history.slice(history.findIndex(r=>r.id===freshnessRevisions.at(-1).id)+1).map(r=>r.programId));
   for(const r of closed) {
     const expected={...r.beforeProgram.award};
     if(expected.basis==='current_offer') expected.basis='historical';
     assert.deepEqual(r.afterProgram.award,expected,r.id);
     assert.deepEqual(r.afterProgram.applicants,r.beforeProgram.applicants,r.id);
     assert.ok(!windows.some(w=>w.fund.id===r.fundId&&w.program.id===r.programId),r.id);
-    assert.ok(!conditions.some(c=>c.fundId===r.fundId&&c.programId===r.programId),r.id);
+    assert.ok(revisedLater.has(r.programId)||!conditions.some(c=>c.fundId===r.fundId&&c.programId===r.programId),r.id);
     assert.ok(r.sources.length>0);
   }
 });

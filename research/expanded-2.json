@@ -7677,7 +7677,7 @@
           "opensOn": null,
           "closesOn": "2026-03-27",
           "deadlineInstant": null,
-          "note": "2026 cycle is closed; website specifies March 27 at 6pm EST without an unambiguous daylight-saving offset."
+          "note": "The 2026 cycle closed March 27, 2026 at 6 PM, labeled EST by the site without a clear daylight-saving offset. The fund expects the 2027 cycle to open in early 2027 and gives no date."
         },
         "costs": {
           "supported": [
@@ -7709,6 +7709,14 @@
             "url": "https://wildseedsfund.org/our-work/wildseeds-grants/",
             "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
             "checkedOn": "2026-10-15"
+          },
+          {
+            "url": "https://wildseedsfund.org/our-work/wildseeds-grants/",
+            "checkedOn": "2026-12-22",
+            "fields": [
+              "application.note"
+            ],
+            "note": "The page says the 2026 cycle is closed and the 2027 cycle is expected to open in early 2027."
           }
         ],
         "unknowns": [
@@ -7721,6 +7729,11 @@
         "url": "https://wildseedsfund.org/our-work/wildseeds-grants/",
         "title": "Food and Farm Communications Fund — official source",
         "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://wildseedsfund.org/our-work/wildseeds-grants/",
+        "title": "Wildseeds Grants | Wildseeds Fund",
+        "checkedOn": "2026-12-22"
       }
     ],
     "evidence": [
@@ -15772,7 +15785,7 @@
           "opensOn": "2026-07-22",
           "closesOn": "2026-08-19",
           "deadlineInstant": "2026-08-19T17:00:00-04:00",
-          "note": "Closed August 19, 2026 at 5 pm Eastern Time."
+          "note": "The 2026 round closed August 19, 2026 at 5 pm Eastern Time. The 2027 Seed round runs July 21 to August 18, 2027 at 5 pm Eastern Time. Check its terms separately."
         },
         "costs": {
           "supported": [
@@ -15796,6 +15809,14 @@
             "url": "https://otf.ca/our-grants/community-investments-grants/seed-grant",
             "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
             "checkedOn": "2026-10-15"
+          },
+          {
+            "url": "https://otf.ca/our-grants/grant-application-deadlines",
+            "checkedOn": "2026-12-22",
+            "fields": [
+              "application.note"
+            ],
+            "note": "The deadlines page gives July 21 to August 18, 2027 at 5:00 p.m. ET for Seed grants."
           }
         ],
         "unknowns": [
@@ -15808,6 +15829,11 @@
         "url": "https://otf.ca/our-grants/community-investments-grants/seed-grant",
         "title": "Ontario Trillium Foundation — Seed Grant 2026",
         "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://otf.ca/our-grants/grant-application-deadlines",
+        "title": "Grant application deadlines | Ontario Trillium Foundation",
+        "checkedOn": "2026-12-22"
       }
     ],
     "evidence": [
@@ -19779,16 +19805,16 @@
           "min": null,
           "max": null,
           "durationMonths": 36,
-          "basis": "current_offer",
+          "basis": "historical",
           "note": "Up to £20,000 per year for up to three years. Annual cap retained as stated; no total per-grant ceiling inferred."
         },
         "application": {
-          "route": "inquiry",
-          "url": "https://ernestcooktrust.org.uk/wp-content/uploads/OLLGrant-10.2026-for-expressions-of-interest.pdf",
+          "route": "closed",
+          "url": "https://ernestcooktrust.org.uk/wp-content/uploads/OLLGrant-10.2026.pdf",
           "opensOn": null,
           "closesOn": "2026-10-30",
           "deadlineInstant": "2026-10-30T17:00:00Z",
-          "note": "Expression of Interest due 30 October 2026 at 5pm UK time; successful applicants are invited to the full application."
+          "note": "Expressions of interest closed October 30, 2026 at 5 PM UK time. The trust says it will announce the next application window on its website and social media in 2027."
         },
         "costs": {
           "supported": [
@@ -19834,10 +19860,23 @@
             "url": "https://ernestcooktrust.org.uk/wp-content/uploads/OLLGrant-10.2026-for-expressions-of-interest.pdf",
             "checkedOn": "2026-10-16",
             "note": "Current official programme guide specifies a two-stage EOI then invited application and 30 October 5pm deadline."
+          },
+          {
+            "url": "https://ernestcooktrust.org.uk/wp-content/uploads/OLLGrant-10.2026.pdf",
+            "checkedOn": "2026-12-22",
+            "fields": [
+              "application.route",
+              "application.url",
+              "application.note",
+              "award.basis",
+              "unknowns"
+            ],
+            "note": "The current leaflet no longer gives a deadline and says the next application window will be announced in 2027."
           }
         ],
         "unknowns": [
-          "Full eligibility and fiscal sponsorship must be confirmed with the funder."
+          "Full eligibility and fiscal sponsorship must be confirmed with the funder.",
+          "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
         ]
       },
       {
@@ -19947,6 +19986,11 @@
         "url": "https://ernestcooktrust.org.uk/wp-content/uploads/Communities-Grant-06.2026-1.pdf",
         "title": "Ernest Cook Trust, Communities Grant guidance",
         "checkedOn": "2026-12-17"
+      },
+      {
+        "url": "https://ernestcooktrust.org.uk/wp-content/uploads/OLLGrant-10.2026.pdf",
+        "title": "Outdoor Learning Leader Grant leaflet, October 2026 | The Ernest Cook Trust",
+        "checkedOn": "2026-12-22"
       }
     ],
     "evidence": [

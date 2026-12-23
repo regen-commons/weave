@@ -306,6 +306,54 @@
       "checkedOn": "2026-10-15"
     },
     {
+      "fundId": "recW0qENgVtZUExIs",
+      "programId": "fy27-youth-environmental-education-track1",
+      "field": "applicantType",
+      "operator": "exclude",
+      "values": [
+        "business"
+      ],
+      "reason": "The FY27 round 2 request for proposals says for-profit organizations are not eligible.",
+      "sourceUrl": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf",
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "fundId": "recW0qENgVtZUExIs",
+      "programId": "fy27-youth-environmental-education-track2",
+      "field": "applicantType",
+      "operator": "exclude",
+      "values": [
+        "business"
+      ],
+      "reason": "The FY27 round 2 request for proposals says for-profit organizations are not eligible.",
+      "sourceUrl": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf",
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "fundId": "recW0qENgVtZUExIs",
+      "programId": "fy27-youth-environmental-education-track3",
+      "field": "applicantType",
+      "operator": "exclude",
+      "values": [
+        "business"
+      ],
+      "reason": "The FY27 round 2 request for proposals says for-profit organizations are not eligible.",
+      "sourceUrl": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf",
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "fundId": "recW0qENgVtZUExIs",
+      "programId": "fy27-youth-environmental-education-track4",
+      "field": "applicantType",
+      "operator": "exclude",
+      "values": [
+        "business"
+      ],
+      "reason": "The FY27 round 2 request for proposals says for-profit organizations are not eligible.",
+      "sourceUrl": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf",
+      "checkedOn": "2026-12-22"
+    },
+    {
       "fundId": "rec6Ud55viWnEOWo4",
       "programId": "african-collaborative-grantmaking",
       "field": "applicantType",
@@ -832,18 +880,6 @@
       "checkedOn": "2026-10-15"
     },
     {
-      "fundId": "recW0qENgVtZUExIs",
-      "programId": "fy27-youth-environmental-education-track1",
-      "field": "applicantType",
-      "operator": "exclude",
-      "values": [
-        "business"
-      ],
-      "reason": "The FY27 Youth Environmental Education RFP explicitly excludes for-profit organizations.",
-      "sourceUrl": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-1_Final_6.23.26.pdf",
-      "checkedOn": "2026-10-15"
-    },
-    {
       "fundId": "recIHYWXmBakUeMjs",
       "programId": "survivor-leadership-fund-nepal2026",
       "field": "applicantBaseCountry",
@@ -1071,128 +1107,6 @@
       "kind": "priority",
       "reason": "The published regional priority is Southeast Asia; support elsewhere as necessary remains possible.",
       "sourceUrl": "https://samdhana.org/program/grants?page=0",
-      "checkedOn": "2026-10-25"
-    },
-    {
-      "fundId": "recWEDUiWQLkmBLn7",
-      "programId": "action-grants",
-      "field": "applicantBaseCountry",
-      "operator": "only",
-      "values": [
-        "AL",
-        "AD",
-        "AM",
-        "AT",
-        "AZ",
-        "BY",
-        "BE",
-        "BA",
-        "BG",
-        "HR",
-        "CY",
-        "CZ",
-        "DK",
-        "EE",
-        "FI",
-        "FR",
-        "GE",
-        "DE",
-        "GR",
-        "HU",
-        "IS",
-        "IE",
-        "IT",
-        "LV",
-        "LI",
-        "LT",
-        "LU",
-        "MT",
-        "MD",
-        "MC",
-        "ME",
-        "NL",
-        "MK",
-        "NO",
-        "PL",
-        "PT",
-        "RO",
-        "RU",
-        "SM",
-        "RS",
-        "SK",
-        "SI",
-        "ES",
-        "SE",
-        "CH",
-        "TR",
-        "UA",
-        "GB",
-        "VA"
-      ],
-      "kind": "priority",
-      "reason": "The official selection criteria prioritize groups across geographic Europe, including European groups working with global-majority movements. This is a ranking caution, not an exhaustive eligibility list.",
-      "sourceUrl": "https://guerrillafoundation.org/what-we-fund/",
-      "checkedOn": "2026-10-25"
-    },
-    {
-      "fundId": "recWEDUiWQLkmBLn7",
-      "programId": "reflex-grants",
-      "field": "applicantBaseCountry",
-      "operator": "only",
-      "values": [
-        "AL",
-        "AD",
-        "AM",
-        "AT",
-        "AZ",
-        "BY",
-        "BE",
-        "BA",
-        "BG",
-        "HR",
-        "CY",
-        "CZ",
-        "DK",
-        "EE",
-        "FI",
-        "FR",
-        "GE",
-        "DE",
-        "GR",
-        "HU",
-        "IS",
-        "IE",
-        "IT",
-        "LV",
-        "LI",
-        "LT",
-        "LU",
-        "MT",
-        "MD",
-        "MC",
-        "ME",
-        "NL",
-        "MK",
-        "NO",
-        "PL",
-        "PT",
-        "RO",
-        "RU",
-        "SM",
-        "RS",
-        "SK",
-        "SI",
-        "ES",
-        "SE",
-        "CH",
-        "TR",
-        "UA",
-        "GB",
-        "VA"
-      ],
-      "kind": "priority",
-      "reason": "The official selection criteria prioritize groups across geographic Europe, including European groups working with global-majority movements. This is a ranking caution, not an exhaustive eligibility list.",
-      "sourceUrl": "https://guerrillafoundation.org/what-we-fund/",
       "checkedOn": "2026-10-25"
     },
     {
@@ -1573,32 +1487,6 @@
       "checkedOn": "2026-10-16",
       "reason": "This programme explicitly excludes organisations based outside the UK. Specific postcode eligibility and governance requirements remain.",
       "localRequirement": "Specified UK postcode prefixes; confirm the exact programme area."
-    },
-    {
-      "fundId": "recAZhC8LmcCyhMB2",
-      "programId": "outdoor-learning-leader-grant",
-      "field": "applicantBaseCountry",
-      "operator": "only",
-      "values": [
-        "GB"
-      ],
-      "sourceUrl": "https://ernestcooktrust.org.uk/wp-content/uploads/OLLGrant-10.2026-for-expressions-of-interest.pdf",
-      "checkedOn": "2026-10-16",
-      "reason": "This programme explicitly excludes organisations based outside the UK. Specific postcode eligibility and governance requirements remain.",
-      "localRequirement": "Specified UK postcode prefixes; confirm the exact programme area."
-    },
-    {
-      "fundId": "recAZhC8LmcCyhMB2",
-      "programId": "outdoor-learning-leader-grant",
-      "field": "benefitCountries",
-      "operator": "only",
-      "values": [
-        "GB"
-      ],
-      "sourceUrl": "https://ernestcooktrust.org.uk/wp-content/uploads/OLLGrant-10.2026-for-expressions-of-interest.pdf",
-      "checkedOn": "2026-10-16",
-      "reason": "Work must directly benefit individuals or groups within the specified UK postcode areas. This is a benefit rule, not a blanket ban on every activity outside the UK.",
-      "localRequirement": "CA, LA, GL, SN, BS or LE postcode areas; verify the funded component."
     },
     {
       "fundId": "recc3etQL3z6CaqqF",
