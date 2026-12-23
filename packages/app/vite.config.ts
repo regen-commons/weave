@@ -217,7 +217,7 @@ export default defineConfig(({ mode }) => {
             },
           ],
           // Only the imported public catalog release and screening assets, never device drafts.
-          maximumFileSizeToCacheInBytes: 4 * 1024 * 1024,
+          maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,
         },
       })]),
     ],
