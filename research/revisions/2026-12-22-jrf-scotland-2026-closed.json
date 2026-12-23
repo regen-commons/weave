@@ -1,0 +1,419 @@
+{
+  "version": 2,
+  "id": "2026-12-22-jrf-scotland-2026-closed",
+  "fundId": "recxPzJLA9G0btOLd",
+  "programId": "reforming-local-government-funding-in-scotland2026",
+  "reviewedOn": "2026-12-22",
+  "reason": "The published November 6, 2026 cutoff has passed and the funder lists no extension.",
+  "changedFields": [
+    "award",
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.note",
+    "application.route",
+    "award.basis",
+    "unknowns"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        "https://www.jrf.org.uk/funding"
+      ]
+    },
+    {
+      "keys": [
+        "access"
+      ],
+      "before": "open",
+      "after": "closed"
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Proposals due 5 PM November 6, 2026; exact timezone not stated in page.",
+      "after": "Proposals were due by 5 PM on November 6, 2026, as published on this page when it was read on October 15. That date has passed. The funding page now lists no calls and says most funding is by invitation."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Proposals due 5 PM November 6, 2026; exact timezone not stated in page.",
+      "after": "Proposals were due by 5 PM on November 6, 2026, as published on this page when it was read on October 15. That date has passed. The funding page now lists no calls and says most funding is by invitation."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "award",
+        "basis"
+      ],
+      "before": "current_offer",
+      "after": "historical"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "route"
+      ],
+      "before": "open",
+      "after": "closed"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Proposals due 5 PM November 6, 2026; exact timezone not stated in page.",
+      "after": "Proposals were due by 5 PM on November 6, 2026, as published on this page when it was read on October 15. That date has passed. The funding page now lists no calls and says most funding is by invitation."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.jrf.org.uk/funding",
+          "checkedOn": "2026-12-22",
+          "fields": [
+            "application.route",
+            "application.note",
+            "award.basis",
+            "unknowns"
+          ],
+          "note": "The funding page lists no call for proposals and no extension of the Scotland call. The closure rests on the November 6 cutoff recorded from this page on October 15."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "unknowns"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.jrf.org.uk/funding",
+          "title": "Funding | Joseph Rowntree Foundation",
+          "checkedOn": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "568c16f0c4a570cc2d4a57003a8308006acecb3b6a25eabbd872327419419b85",
+  "sources": [
+    {
+      "url": "https://www.jrf.org.uk/funding",
+      "title": "Funding | Joseph Rowntree Foundation",
+      "checkedOn": "2026-12-22"
+    }
+  ],
+  "screening": {
+    "conditions": [],
+    "rules": []
+  },
+  "edits": [
+    {
+      "path": "research/expanded-1.json",
+      "keys": [
+        97,
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "award",
+            "basis"
+          ],
+          "before": "current_offer",
+          "after": "historical"
+        },
+        {
+          "keys": [
+            "application",
+            "route"
+          ],
+          "before": "open",
+          "after": "closed"
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Proposals due 5 PM November 6, 2026; exact timezone not stated in page.",
+          "after": "Proposals were due by 5 PM on November 6, 2026, as published on this page when it was read on October 15. That date has passed. The funding page now lists no calls and says most funding is by invitation."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 1,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.jrf.org.uk/funding",
+              "checkedOn": "2026-12-22",
+              "fields": [
+                "application.route",
+                "application.note",
+                "award.basis",
+                "unknowns"
+              ],
+              "note": "The funding page lists no call for proposals and no extension of the Scotland call. The closure rests on the November 6 cutoff recorded from this page on October 15."
+            }
+          ]
+        },
+        {
+          "keys": [
+            "unknowns"
+          ],
+          "at": 1,
+          "removed": [],
+          "added": [
+            "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+          ]
+        }
+      ],
+      "beforeSha256": "0881980489a334f1fe1790b0ffe13c531203cdce5a60f82a5509e8bcf51d48a2",
+      "afterSha256": "0874ebf45c9fbf4d48a7f17bb5c845f8166161f6e3377a9e5fe0568049a1a2c7"
+    },
+    {
+      "path": "research/expanded-1.json",
+      "keys": [
+        97,
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.jrf.org.uk/funding",
+              "title": "Funding | Joseph Rowntree Foundation",
+              "checkedOn": "2026-12-22"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "616ad3c5f3cfcf3e063ff0925865cb50c62f4deace4308c1aab7b1b3059e16da",
+      "afterSha256": "6f4b7c76e4639620ab573a32b803d5376f7e51140faf097fc00347f62717b6ad"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/expanded-1.json": "ee8bc833155720864af54e18ef0f00d901d8d6841df1ee20f81a123a181b49f4"
+  },
+  "expectedFundSha256": "2af2e6baa99a515ef478ecd270cdd3fbd4f9a781440170fdca4b47a589bcf7f6",
+  "priorFundRecord": {
+    "id": "recxPzJLA9G0btOLd",
+    "name": "Joseph Rowntree Foundation (UK)",
+    "displayName": "Joseph Rowntree Foundation (UK)",
+    "program": "Reforming local government funding in Scotland 2026",
+    "description": "Combines research, advocacy, funding and investment to accelerate a future free from poverty in which people and the planet can flourish.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Economics & finance",
+      "Employment & livelihoods",
+      "Gender & racial equity",
+      "Climate & environment",
+      "Children & youth",
+      "Governance & civic engagement"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "approaches": [
+      "Movements",
+      "Solidarity",
+      "Field-building",
+      "Systems change"
+    ],
+    "grantBands": [
+      "Large"
+    ],
+    "website": "https://www.jrf.org.uk",
+    "evidenceUrl": "https://www.jrf.org.uk/",
+    "additionalSources": [
+      "https://www.jrf.org.uk/funding"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "open",
+    "accessDetail": "Proposals due 5 PM November 6, 2026; exact timezone not stated in page.",
+    "amount": "Total commissioned-project budget£30,000 inclusive of VAT; not a foundation-wide grant ceiling.",
+    "timing": "Proposals due 5 PM November 6, 2026; exact timezone not stated in page.",
+    "deadlineDate": "2026-11-06",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [],
+    "fieldsFilled": 12,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "recxPzJLA9G0btOLd",
+      "researchedOn": "2026-10-15",
+      "name": "Joseph Rowntree Foundation (UK)",
+      "summary": "Combines research, advocacy, funding and investment to accelerate a future free from poverty in which people and the planet can flourish.",
+      "themes": [],
+      "regions": [
+        "Europe"
+      ],
+      "focus": [
+        "poverty",
+        "economic security",
+        "community power",
+        "social investment"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "reforming-local-government-funding-in-scotland2026",
+          "name": "Reforming local government funding in Scotland 2026",
+          "instrument": "grant",
+          "focus": [
+            "poverty",
+            "Scottish local-government finance"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Research concerns Scotland; applicant-base restrictions not stated.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "research organizations",
+              "consultancies",
+              "research teams"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Expertise in local government finance, public services and poverty, especially Scotland."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "GBP",
+            "min": null,
+            "max": 30000,
+            "durationMonths": 3,
+            "basis": "current_offer",
+            "note": "Total commissioned-project budget£30,000 inclusive of VAT; not a foundation-wide grant ceiling."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://www.jrf.org.uk/funding",
+            "opensOn": null,
+            "closesOn": "2026-11-06",
+            "deadlineInstant": null,
+            "note": "Proposals due 5 PM November 6, 2026; exact timezone not stated in page."
+          },
+          "costs": {
+            "supported": [
+              "Research on Scottish local-government finance and poverty"
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.focus",
+                "programs.0.geography",
+                "programs.0.applicants",
+                "programs.0.award",
+                "programs.0.application",
+                "programs.0.costs"
+              ],
+              "url": "https://www.jrf.org.uk/funding",
+              "note": "Reviewed Reforming local government funding in Scotland 2026: Proposals due 5 PM November 6, 2026; exact timezone not stated in page. Expertise in local government finance, public services and poverty, especially Scotland.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "Full brief controls supplier/legal requirements and any sponsor policy."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.jrf.org.uk/",
+          "title": "Home | Joseph Rowntree Foundation",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.jrf.org.uk/funding",
+          "title": "Reforming local government funding in Scotland 2026 — official program guidance",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus"
+          ],
+          "url": "https://www.jrf.org.uk/",
+          "note": "Combines research, advocacy, funding and investment to accelerate a future free from poverty in which people and the planet can flourish.",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "Research publications and investment practice are distinct from current grant competitions. Policy follow-up: Read the current Funding page, which contains a specific November 2026 research call beyond predominantly invited grants. Added£30,000 inclusive-VAT project budget, roughly three months and eligible research teams; the£50–100 million strategic commitment remains an aggregate."
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "reforming-local-government-funding-in-scotland2026",
+    "followUp": {
+      "checkedOn": "2026-10-15",
+      "sourceRecordId": "recxPzJLA9G0btOLd",
+      "previousStatus": "source_reviewed",
+      "outcome": "program_terms_added",
+      "sources": [
+        {
+          "url": "https://www.jrf.org.uk/funding",
+          "title": "Reforming local government funding in Scotland 2026 — official program guidance",
+          "outcome": "policy"
+        }
+      ],
+      "notes": "Read the current Funding page, which contains a specific November 2026 research call beyond predominantly invited grants. Added£30,000 inclusive-VAT project budget, roughly three months and eligible research teams; the£50–100 million strategic commitment remains an aggregate.",
+      "remainingGaps": [
+        "eligibility"
+      ]
+    }
+  }
+}

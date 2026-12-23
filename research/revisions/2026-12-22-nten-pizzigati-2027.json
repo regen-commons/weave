@@ -1,0 +1,562 @@
+{
+  "version": 2,
+  "id": "2026-12-22-nten-pizzigati-2027",
+  "fundId": "local-nten",
+  "programId": "nten-pizzigati",
+  "reviewedOn": "2026-12-22",
+  "reason": "The 2027 prize opened on December 15, 2026.",
+  "changedFields": [
+    "award",
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.closesOn",
+    "application.note",
+    "application.opensOn",
+    "application.route",
+    "award.basis",
+    "award.note",
+    "unknowns"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 0,
+      "removed": [],
+      "added": [
+        "https://www.nten.org/change/pizzigati-prize"
+      ]
+    },
+    {
+      "keys": [
+        "access"
+      ],
+      "before": "closed",
+      "after": "open"
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "2026 round closed and winner named; stale application heading is not evidence of a new round.",
+      "after": "Applications for the 2027 prize are due February 8, 2027 and community feedback is due February 15. Applicants hear back on March 1. No cutoff time or timezone is printed. The top of the page still shows the 2026 deadline, but the 2027 timeline and form are live."
+    },
+    {
+      "keys": [
+        "amount"
+      ],
+      "before": "Historical award terms: USD 10,000. Annual prize amount for the reviewed cycle.",
+      "after": "Cash prize of USD 10,000 for the 2027 cycle."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "2026 round closed and winner named; stale application heading is not evidence of a new round.",
+      "after": "Applications for the 2027 prize are due February 8, 2027 and community feedback is due February 15. Applicants hear back on March 1. No cutoff time or timezone is printed. The top of the page still shows the 2026 deadline, but the 2027 timeline and form are live."
+    },
+    {
+      "keys": [
+        "deadlineDate"
+      ],
+      "before": "2026-02-02",
+      "after": "2027-02-08"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "award",
+        "basis"
+      ],
+      "before": "historical",
+      "after": "current_offer"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "award",
+        "note"
+      ],
+      "before": "Historical award terms: USD 10,000. Annual prize amount for the reviewed cycle.",
+      "after": "Cash prize of USD 10,000 for the 2027 cycle."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "route"
+      ],
+      "before": "closed",
+      "after": "open"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "opensOn"
+      ],
+      "before": null,
+      "after": "2026-12-15"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "closesOn"
+      ],
+      "before": "2026-02-02",
+      "after": "2027-02-08"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "2026 round closed and winner named; stale application heading is not evidence of a new round.",
+      "after": "Applications for the 2027 prize are due February 8, 2027 and community feedback is due February 15. Applicants hear back on March 1. No cutoff time or timezone is printed. The top of the page still shows the 2026 deadline, but the 2027 timeline and form are live."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.nten.org/change/pizzigati-prize",
+          "checkedOn": "2026-12-22",
+          "fields": [
+            "application",
+            "award.basis",
+            "award.note",
+            "unknowns"
+          ],
+          "note": "The 2027 section gives the opening on December 15, 2026, the February 8, 2027 due date and a $10,000 cash prize."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "unknowns"
+      ],
+      "at": 0,
+      "removed": [
+        "Next deadline"
+      ],
+      "added": [
+        "Deadline time and timezone"
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.nten.org/change/pizzigati-prize",
+          "title": "Antonio Pizzigati Prize for Software in the Public Interest | NTEN",
+          "checkedOn": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "e50636207aec281795b81db08ff032ddb3e6df933b1496b014f60354bfbce3bd",
+  "sources": [
+    {
+      "url": "https://www.nten.org/change/pizzigati-prize",
+      "title": "Antonio Pizzigati Prize for Software in the Public Interest | NTEN",
+      "checkedOn": "2026-12-22"
+    }
+  ],
+  "screening": {
+    "conditions": [
+      {
+        "fundId": "local-nten",
+        "programId": "nten-pizzigati",
+        "id": "nten-pizzigati-requirement-1",
+        "category": "applicant_model",
+        "requirement": "OSI-compatible open source; free distribution; at least one nonprofit user and broader potential",
+        "sourceUrl": "https://www.nten.org/change/pizzigati-prize",
+        "checkedOn": "2026-12-22",
+        "kind": "prerequisite"
+      },
+      {
+        "fundId": "local-nten",
+        "programId": "nten-pizzigati",
+        "id": "nten-pizzigati-requirement-2",
+        "category": "geography",
+        "requirement": "No explicit applicant-country restriction established in reviewed page.",
+        "sourceUrl": "https://www.nten.org/change/pizzigati-prize",
+        "checkedOn": "2026-12-22",
+        "kind": "prerequisite"
+      }
+    ],
+    "rules": []
+  },
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        18,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "award",
+            "basis"
+          ],
+          "before": "historical",
+          "after": "current_offer"
+        },
+        {
+          "keys": [
+            "award",
+            "note"
+          ],
+          "before": "Historical award terms: USD 10,000. Annual prize amount for the reviewed cycle.",
+          "after": "Cash prize of USD 10,000 for the 2027 cycle."
+        },
+        {
+          "keys": [
+            "application",
+            "route"
+          ],
+          "before": "closed",
+          "after": "open"
+        },
+        {
+          "keys": [
+            "application",
+            "opensOn"
+          ],
+          "before": null,
+          "after": "2026-12-15"
+        },
+        {
+          "keys": [
+            "application",
+            "closesOn"
+          ],
+          "before": "2026-02-02",
+          "after": "2027-02-08"
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "2026 round closed and winner named; stale application heading is not evidence of a new round.",
+          "after": "Applications for the 2027 prize are due February 8, 2027 and community feedback is due February 15. Applicants hear back on March 1. No cutoff time or timezone is printed. The top of the page still shows the 2026 deadline, but the 2027 timeline and form are live."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 1,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.nten.org/change/pizzigati-prize",
+              "checkedOn": "2026-12-22",
+              "fields": [
+                "application",
+                "award.basis",
+                "award.note",
+                "unknowns"
+              ],
+              "note": "The 2027 section gives the opening on December 15, 2026, the February 8, 2027 due date and a $10,000 cash prize."
+            }
+          ]
+        },
+        {
+          "keys": [
+            "unknowns"
+          ],
+          "at": 0,
+          "removed": [
+            "Next deadline"
+          ],
+          "added": [
+            "Deadline time and timezone"
+          ]
+        }
+      ],
+      "beforeSha256": "2f4248f6eba4e519d6078e063c21988e2ee7e4a05e4d93a208a2ea941c46fd56",
+      "afterSha256": "4ad552e72f8f305c7ecf02f7b2049f409c2213f307e09d5579742497713ea23d"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        18,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 1,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.nten.org/change/pizzigati-prize",
+              "title": "Antonio Pizzigati Prize for Software in the Public Interest | NTEN",
+              "checkedOn": "2026-12-22"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "499ccc91e6609849f745e581922dc7376b483eb0113f724011ce39bdbfe275ec",
+      "afterSha256": "af3481c6920c841a135838acba5b2ecac0314e6c46e088f6551b1c202dfae682"
+    },
+    {
+      "path": "research/program-conditions.json",
+      "keys": [
+        "conditions"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 70,
+          "removed": [
+            {
+              "fundId": "local-nten",
+              "programId": "nten-pizzigati",
+              "id": "nten-pizzigati-requirement-1",
+              "category": "applicant_model",
+              "requirement": "OSI-compatible open source; free distribution; at least one nonprofit user and broader potential",
+              "sourceUrl": "https://www.nten.org/change/pizzigati-prize",
+              "checkedOn": "2026-10-29",
+              "kind": "prerequisite"
+            },
+            {
+              "fundId": "local-nten",
+              "programId": "nten-pizzigati",
+              "id": "nten-pizzigati-requirement-2",
+              "category": "geography",
+              "requirement": "No explicit applicant-country restriction established in reviewed page.",
+              "sourceUrl": "https://www.nten.org/change/pizzigati-prize",
+              "checkedOn": "2026-10-29",
+              "kind": "prerequisite"
+            }
+          ],
+          "added": []
+        },
+        {
+          "keys": [],
+          "at": 1308,
+          "removed": [],
+          "added": [
+            {
+              "fundId": "local-nten",
+              "programId": "nten-pizzigati",
+              "id": "nten-pizzigati-requirement-1",
+              "category": "applicant_model",
+              "requirement": "OSI-compatible open source; free distribution; at least one nonprofit user and broader potential",
+              "sourceUrl": "https://www.nten.org/change/pizzigati-prize",
+              "checkedOn": "2026-12-22",
+              "kind": "prerequisite"
+            },
+            {
+              "fundId": "local-nten",
+              "programId": "nten-pizzigati",
+              "id": "nten-pizzigati-requirement-2",
+              "category": "geography",
+              "requirement": "No explicit applicant-country restriction established in reviewed page.",
+              "sourceUrl": "https://www.nten.org/change/pizzigati-prize",
+              "checkedOn": "2026-12-22",
+              "kind": "prerequisite"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "06eb0cdc53c64e43e6a1c5803e0b15bbf1fd9e70cf401a63593031aa70f4486d",
+      "afterSha256": "fa54ab36e90f4cbfccac91e04e21e5ffeac9e5537bbb89185b90cbd9f28a7dc5"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/program-conditions.json": "d0d7b058cc58983cc96f7bca0df8d3c30c7d40c9d2f90ef3423fc55cf29180fc",
+    "research/supplemental-funders.json": "b345656675f48fa5e48877cfde102a646b40b3de6a3405dc38b127a79e231f95"
+  },
+  "expectedFundSha256": "f5520c59698b5fc167ea241bc4cedc444811abc0ab9c97f56907cbc4159cb823",
+  "priorFundRecord": {
+    "id": "local-nten",
+    "name": "NTEN",
+    "displayName": "NTEN",
+    "program": "Antonio Pizzigati Prize for Software in the Public Interest",
+    "description": "Recognition for useful open-source software serving nonprofits.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Open source",
+      "Nonprofit technology"
+    ],
+    "regions": [],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://www.nten.org/change/pizzigati-prize",
+    "evidenceUrl": "https://www.nten.org/change/pizzigati-prize",
+    "additionalSources": [],
+    "sourceUrl": "https://www.nten.org/change/pizzigati-prize",
+    "access": "closed",
+    "accessDetail": "2026 round closed and winner named; stale application heading is not evidence of a new round.",
+    "amount": "Historical award terms: USD 10,000. Annual prize amount for the reviewed cycle.",
+    "timing": "2026 round closed and winner named; stale application heading is not evidence of a new round.",
+    "deadlineDate": "2026-02-02",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-29",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "remaining-2026-10-29",
+      "candidateId": "nten-pizzigati",
+      "upstreamRecordId": null,
+      "aliases": [
+        "Pizzigati Prize"
+      ]
+    },
+    "enrichment": {
+      "sourceRecordId": "local-nten",
+      "researchedOn": "2026-10-29",
+      "name": "NTEN",
+      "summary": "Recognition for useful open-source software serving nonprofits.",
+      "themes": [
+        "Open source",
+        "Nonprofit technology"
+      ],
+      "regions": [],
+      "programs": [
+        {
+          "id": "nten-pizzigati",
+          "name": "Antonio Pizzigati Prize for Software in the Public Interest",
+          "instrument": "prize",
+          "focus": [
+            "Open source",
+            "Nonprofit technology"
+          ],
+          "beneficiaries": [
+            "Nonprofits using public-interest software"
+          ],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "No explicit applicant-country restriction established in reviewed page. Named countries are examples, not exhaustive eligibility lists. Work scope: No explicit applicant-country restriction established in reviewed page.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Developers",
+              "Teams",
+              "Organizations"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "OSI-compatible open source; free distribution; at least one nonprofit user and broader potential"
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "USD",
+            "min": 10000,
+            "max": 10000,
+            "durationMonths": null,
+            "basis": "historical",
+            "note": "Historical award terms: USD 10,000. Annual prize amount for the reviewed cycle."
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://www.nten.org/change/pizzigati-prize",
+            "opensOn": null,
+            "closesOn": "2026-02-02",
+            "deadlineInstant": null,
+            "note": "2026 round closed and winner named; stale application heading is not evidence of a new round."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "focus",
+                "beneficiaries",
+                "geography",
+                "applicants",
+                "application",
+                "award",
+                "costs"
+              ],
+              "url": "https://www.nten.org/change/pizzigati-prize",
+              "note": "Official program overview; supports stated terms only, with missing terms and source conflicts retained below. Supplementary evidence narrows particular fields.",
+              "checkedOn": "2026-10-29"
+            }
+          ],
+          "unknowns": [
+            "Next deadline",
+            "Geographic exceptions",
+            "Fiscal sponsorship"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.nten.org/change/pizzigati-prize",
+          "title": "Antonio Pizzigati Prize for Software in the Public Interest",
+          "checkedOn": "2026-10-29"
+        }
+      ],
+      "researchNotes": "Official program information checked October 29, 2026. Missing legal, geographic, award and application terms remain unverified; program review does not establish eligibility or an open round.",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Open source",
+        "Nonprofit technology"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://www.nten.org/change/pizzigati-prize",
+          "note": "Official program overview; detailed terms may remain unresolved.",
+          "checkedOn": "2026-10-29"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "nten-pizzigati"
+  }
+}

@@ -3011,16 +3011,16 @@
               "min": null,
               "max": null,
               "durationMonths": null,
-              "basis": "historical",
+              "basis": "current_offer",
               "note": "Chapter describes $1,000; ISO currency not explicit in captured text and remains null."
             },
             "application": {
-              "route": "closed",
+              "route": "open",
               "url": "https://www.awesomefoundation.org/en/chapters/conservationandclimate",
               "opensOn": null,
-              "closesOn": "2026-11-27",
+              "closesOn": "2027-01-29",
               "deadlineInstant": null,
-              "note": "Chapter lists November 27, 2026 followed by January 29, 2027. Retire the passed application period; next round held for full review."
+              "note": "The next deadline is January 29, 2027. Later 2027 deadlines are March 26, May 28, July 30, September 24 and November 26. No cutoff time or timezone is printed."
             },
             "costs": {
               "supported": [],
@@ -3064,13 +3064,22 @@
                   "award.basis"
                 ],
                 "note": "Chapter lists November 27, 2026 followed by January 29, 2027. Retire the passed application period; next round held for full review."
+              },
+              {
+                "url": "https://www.awesomefoundation.org/en/chapters/conservationandclimate",
+                "checkedOn": "2026-12-22",
+                "fields": [
+                  "application",
+                  "award.basis",
+                  "unknowns"
+                ],
+                "note": "The chapter lists its 2027 deadlines, the tipping point of $1000 or less, payment accounts and the English requirement."
               }
             ],
             "unknowns": [
               "ISO currency confirmation",
               "Deadline time/timezone",
-              "Fiscal sponsorship",
-              "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+              "Fiscal sponsorship"
             ]
           }
         ],
@@ -3089,6 +3098,11 @@
             "url": "https://www.awesomefoundation.org/en/chapters/conservationandclimate",
             "title": "Conservation and Climate chapter microgrants: freshness review",
             "checkedOn": "2026-12-03"
+          },
+          {
+            "url": "https://www.awesomefoundation.org/en/chapters/conservationandclimate",
+            "title": "Conservation and Climate | The Awesome Foundation",
+            "checkedOn": "2026-12-22"
           }
         ],
         "researchNotes": "Official program information checked October 29, 2026. Missing legal, geographic, award and application terms remain unverified; program review does not establish eligibility or an open round.",
@@ -3747,12 +3761,12 @@
               "note": "Historical award terms: up to EUR 40,000. First-partner short-term projects generally up to EUR 40,000, often 6–18 months. Larger invited partnerships excluded."
             },
             "application": {
-              "route": "closed",
+              "route": "future",
               "url": "https://www.ekoenergy.org/our-results/climate-fund/climate-fund-funding-information/",
               "opensOn": null,
               "closesOn": null,
               "deadlineInstant": null,
-              "note": "No open call. A possible December 2026 call is explicitly unconfirmed; no future deadline assigned."
+              "note": "No open call is running. The funder says the next open call will be launched in December 2027. A closed call from December 2026 to February 2027 is by invitation to a limited number of local nonprofits."
             },
             "costs": {
               "supported": [
@@ -3788,10 +3802,19 @@
                 "url": "https://www.ekoenergy.org/wp-content/uploads/EKOenergy-Climate-Funt-project-selection-description-short-term-projects.pdf",
                 "note": "Small-project selection conditions.",
                 "checkedOn": "2026-10-29"
+              },
+              {
+                "url": "https://www.ekoenergy.org/our-results/climate-fund/climate-fund-funding-information/",
+                "checkedOn": "2026-12-22",
+                "fields": [
+                  "application",
+                  "unknowns"
+                ],
+                "note": "The page says there are no open calls, describes the invitation-only call and announces the next open call for December 2027."
               }
             ],
             "unknowns": [
-              "Next call confirmation",
+              "Opening day, closing date and terms of the December 2027 call",
               "Applicant-base and fiscal-sponsor rules"
             ]
           }
@@ -3806,6 +3829,11 @@
             "url": "https://www.ekoenergy.org/wp-content/uploads/EKOenergy-Climate-Funt-project-selection-description-short-term-projects.pdf",
             "title": "Short-term project selection",
             "checkedOn": "2026-10-29"
+          },
+          {
+            "url": "https://www.ekoenergy.org/our-results/climate-fund/climate-fund-funding-information/",
+            "title": "Climate Fund: funding information | EKOenergy",
+            "checkedOn": "2026-12-22"
           }
         ],
         "researchNotes": "Official program information checked October 29, 2026. Missing legal, geographic, award and application terms remain unverified; program review does not establish eligibility or an open round.",
@@ -4429,16 +4457,16 @@
               "min": 10000,
               "max": 10000,
               "durationMonths": null,
-              "basis": "historical",
-              "note": "Historical award terms: USD 10,000. Annual prize amount for the reviewed cycle."
+              "basis": "current_offer",
+              "note": "Cash prize of USD 10,000 for the 2027 cycle."
             },
             "application": {
-              "route": "closed",
+              "route": "open",
               "url": "https://www.nten.org/change/pizzigati-prize",
-              "opensOn": null,
-              "closesOn": "2026-02-02",
+              "opensOn": "2026-12-15",
+              "closesOn": "2027-02-08",
               "deadlineInstant": null,
-              "note": "2026 round closed and winner named; stale application heading is not evidence of a new round."
+              "note": "Applications for the 2027 prize are due February 8, 2027 and community feedback is due February 15. Applicants hear back on March 1. No cutoff time or timezone is printed. The top of the page still shows the 2026 deadline, but the 2027 timeline and form are live."
             },
             "costs": {
               "supported": [],
@@ -4458,10 +4486,21 @@
                 "url": "https://www.nten.org/change/pizzigati-prize",
                 "note": "Official program overview; supports stated terms only, with missing terms and source conflicts retained below. Supplementary evidence narrows particular fields.",
                 "checkedOn": "2026-10-29"
+              },
+              {
+                "url": "https://www.nten.org/change/pizzigati-prize",
+                "checkedOn": "2026-12-22",
+                "fields": [
+                  "application",
+                  "award.basis",
+                  "award.note",
+                  "unknowns"
+                ],
+                "note": "The 2027 section gives the opening on December 15, 2026, the February 8, 2027 due date and a $10,000 cash prize."
               }
             ],
             "unknowns": [
-              "Next deadline",
+              "Deadline time and timezone",
               "Geographic exceptions",
               "Fiscal sponsorship"
             ]
@@ -4472,6 +4511,11 @@
             "url": "https://www.nten.org/change/pizzigati-prize",
             "title": "Antonio Pizzigati Prize for Software in the Public Interest",
             "checkedOn": "2026-10-29"
+          },
+          {
+            "url": "https://www.nten.org/change/pizzigati-prize",
+            "title": "Antonio Pizzigati Prize for Software in the Public Interest | NTEN",
+            "checkedOn": "2026-12-22"
           }
         ],
         "researchNotes": "Official program information checked October 29, 2026. Missing legal, geographic, award and application terms remain unverified; program review does not establish eligibility or an open round.",
@@ -8036,12 +8080,12 @@
               "note": "Matching depends on eligible donations and each round's rules."
             },
             "application": {
-              "route": "unconfirmed",
-              "url": "https://docs.giveth.io/quadraticfunding",
-              "opensOn": null,
-              "closesOn": null,
-              "deadlineInstant": null,
-              "note": "QF mechanism verified, but the live round page is in maintenance. No active application window established."
+              "route": "closed",
+              "url": "https://docs.giveth.io/what-is-giveth/the-giveconomy/winter-qf-round-guide/for-projects",
+              "opensOn": "2026-11-19",
+              "closesOn": "2026-12-22",
+              "deadlineInstant": "2026-12-23T04:59:00Z",
+              "note": "The Winter QF Round takes no applications. Givers NFT holders could nominate projects until December 22, 2026 at 11:59 PM ET. Donations run until January 10, 2027. The 75,000 USDC matching pool is shared, with at most 4,500 USDC per project. Giveth publishes the rules of each later round separately."
             },
             "costs": {
               "supported": [],
@@ -8066,10 +8110,29 @@
                 "url": "https://giveth.io/qf",
                 "note": "Supplementary official context; see application notes for the source comparison.",
                 "checkedOn": "2026-10-29"
+              },
+              {
+                "url": "https://docs.giveth.io/what-is-giveth/the-giveconomy/winter-qf-round-guide",
+                "checkedOn": "2026-12-22",
+                "fields": [
+                  "application",
+                  "unknowns"
+                ],
+                "note": "The guide gives the nomination and donation dates, the matching pool and the cap per project."
+              },
+              {
+                "url": "https://docs.giveth.io/what-is-giveth/the-giveconomy/winter-qf-round-guide/for-projects",
+                "checkedOn": "2026-12-22",
+                "fields": [
+                  "application",
+                  "unknowns"
+                ],
+                "note": "The project page says there is no application and that nominations end December 22, 2026 at 11:59 PM ET."
               }
             ],
             "unknowns": [
-              "Current round, eligibility, matching pool and cutoff",
+              "Dates, matching pool and entry rules of the next round",
+              "Projects in this round needed GIVbacks eligibility and a recipient address on all seven supported networks. Later rounds may differ.",
               "Fiscal sponsorship not established"
             ]
           }
@@ -8084,6 +8147,16 @@
             "url": "https://giveth.io/qf",
             "title": "Quadratic funding — intake unconfirmed — supplementary official evidence",
             "checkedOn": "2026-10-29"
+          },
+          {
+            "url": "https://docs.giveth.io/what-is-giveth/the-giveconomy/winter-qf-round-guide",
+            "title": "Winter QF Round Guide | Giveth Docs",
+            "checkedOn": "2026-12-22"
+          },
+          {
+            "url": "https://docs.giveth.io/what-is-giveth/the-giveconomy/winter-qf-round-guide/for-projects",
+            "title": "Winter QF Round Guide: For Projects | Giveth Docs",
+            "checkedOn": "2026-12-22"
           }
         ],
         "researchNotes": "Public official-source review of historical leads. This records the named programs only; closed rounds and unresolved terms remain explicit.",
@@ -12170,26 +12243,38 @@
               "exclusions": []
             },
             "applicants": {
-              "types": [],
+              "types": [
+                "Entrepreneurs and startups",
+                "University research groups",
+                "Nonprofits",
+                "Community leaders",
+                "Teams inside large companies or organizations"
+              ],
               "fiscalSponsorship": "unknown",
-              "requirements": [],
-              "exclusions": []
+              "requirements": [
+                "The project, startup, initiative or program must be active now and already produce results in reducing, avoiding or sequestering greenhouse gas emissions.",
+                "Applications must be in English, complete and written by the applicant. Generating or substantially editing the application with AI tools can lead to disqualification.",
+                "United States sanctions apply. Check the published country restrictions before applying."
+              ],
+              "exclusions": [
+                "Past work, unimplemented ideas and untested hypotheses."
+              ]
             },
             "award": {
               "currency": null,
               "min": null,
               "max": null,
               "durationMonths": null,
-              "basis": "historical",
-              "note": ""
+              "basis": "current_offer",
+              "note": "Ten winners receive $50,000 each. The page prints only a dollar sign, so the currency and matching bounds stay unset."
             },
             "application": {
-              "route": "closed",
-              "url": "https://www.climatecurve.org/applications-closed",
-              "opensOn": null,
-              "closesOn": null,
-              "deadlineInstant": null,
-              "note": "Official site and application portal currently closed. Site describes annual November 1 opening; no dated new call inferred from that recurrence."
+              "route": "open",
+              "url": "https://kcp-conduit.org/apply/kcp/",
+              "opensOn": "2026-11-01",
+              "closesOn": "2027-01-15",
+              "deadlineInstant": "2027-01-16T11:59:00Z",
+              "note": "The portal closes January 15, 2027 at 11:59 PM UTC-12:00. It may close sooner, once 500 eligible and complete applications are in, so apply early. Applicants request an account first. Twenty finalists are due in spring 2027 and ten winners in July. The older applications-closed page is still online, but the prize page links to this portal."
             },
             "costs": {
               "supported": [],
@@ -12212,10 +12297,37 @@
                 "url": "https://kcp-conduit.org/apply/kcp/",
                 "note": "Supplementary official context; see application notes for the source comparison.",
                 "checkedOn": "2026-10-29"
+              },
+              {
+                "url": "https://kcp-conduit.org/apply/kcp/",
+                "checkedOn": "2026-12-22",
+                "fields": [
+                  "application"
+                ],
+                "note": "The portal invites applications for the 2027 prize and gives January 15, 2027 at 11:59 PM UTC-12:00 or the 500 application cap."
+              },
+              {
+                "url": "https://www.climatecurve.org/faq",
+                "checkedOn": "2026-12-22",
+                "fields": [
+                  "application",
+                  "applicants",
+                  "unknowns"
+                ],
+                "note": "The timeline gives a November 1, 2026 opening. The answers cover who can apply, active projects, English, AI use and sanctions."
+              },
+              {
+                "url": "https://www.climatecurve.org/kcp",
+                "checkedOn": "2026-12-22",
+                "fields": [
+                  "award",
+                  "application"
+                ],
+                "note": "The prize page says 10 winners are awarded $50,000 each and links to the application portal."
               }
             ],
             "unknowns": [
-              "Confirmed next cycle, award terms, eligibility and deadline",
+              "The prize page does not name the currency of the $50,000 awards.",
               "Fiscal sponsorship not established"
             ]
           }
@@ -12230,6 +12342,21 @@
             "url": "https://kcp-conduit.org/apply/kcp/",
             "title": "Keeling Curve Prize — between rounds — supplementary official evidence",
             "checkedOn": "2026-10-29"
+          },
+          {
+            "url": "https://kcp-conduit.org/apply/kcp/",
+            "title": "Keeling Curve Prize application portal",
+            "checkedOn": "2026-12-22"
+          },
+          {
+            "url": "https://www.climatecurve.org/faq",
+            "title": "Frequently asked questions | Climate Curve",
+            "checkedOn": "2026-12-22"
+          },
+          {
+            "url": "https://www.climatecurve.org/kcp",
+            "title": "Keeling Curve Prize | Climate Curve",
+            "checkedOn": "2026-12-22"
           }
         ],
         "researchNotes": "Public official-source review of historical leads. This records the named programs only; closed rounds and unresolved terms remain explicit.",
@@ -12521,7 +12648,7 @@
               "opensOn": "2026-01-20",
               "closesOn": "2026-02-12",
               "deadlineInstant": "2026-02-12T22:00:00Z",
-              "note": "2026 applications closed February 12 at 5 p.m. EST; fall disbursement is not a second application window."
+              "note": "2026 applications closed February 12 at 5 p.m. EST. The foundation usually opened its cycle each January, but says it will change its funding timeline in 2027. No 2027 date is published, so do not count on a January opening."
             },
             "costs": {
               "supported": [],
@@ -12539,6 +12666,14 @@
                 "url": "https://www.honnoldfoundation.org/become-a-partner",
                 "note": "Official program evidence for the stated terms; limits and source conflicts remain in application notes and unknowns.",
                 "checkedOn": "2026-10-29"
+              },
+              {
+                "url": "https://www.honnoldfoundation.org/become-a-partner",
+                "checkedOn": "2026-12-22",
+                "fields": [
+                  "application.note"
+                ],
+                "note": "The page says the grant cycle has historically opened each January and that the timeline will change in 2027."
               }
             ],
             "unknowns": [
@@ -12551,6 +12686,11 @@
             "url": "https://www.honnoldfoundation.org/become-a-partner",
             "title": "Core Fund — 2026, closed",
             "checkedOn": "2026-10-29"
+          },
+          {
+            "url": "https://www.honnoldfoundation.org/become-a-partner",
+            "title": "Become a partner | Honnold Foundation",
+            "checkedOn": "2026-12-22"
           }
         ],
         "researchNotes": "Public official-source review of historical leads. This records the named programs only; closed rounds and unresolved terms remain explicit.",
@@ -13679,10 +13819,10 @@
             "application": {
               "route": "future",
               "url": "https://maearth.com/fundraise",
-              "opensOn": null,
-              "closesOn": null,
+              "opensOn": "2027-02-01",
+              "closesOn": "2027-02-28",
               "deadlineInstant": null,
-              "note": "Round 4 is announced for April 22, 2027; the project application window is not separately established. Round 3 applications closed May 31, 2026. Do not treat the later donor round as an application deadline."
+              "note": "Projects apply from February 1 to 28, 2027 and hear back by March 31. The donor round then runs from April 22 to May 14. No cutoff time or timezone is printed."
             },
             "costs": {
               "supported": [],
@@ -13707,10 +13847,20 @@
                 "url": "https://news.maearth.com/p/applications-for-funding-round-3-close-may-31",
                 "note": "Supplementary official context; see application notes for the source comparison.",
                 "checkedOn": "2026-10-29"
+              },
+              {
+                "url": "https://maearth.com/fundraise",
+                "checkedOn": "2026-12-22",
+                "fields": [
+                  "application",
+                  "unknowns"
+                ],
+                "note": "The timeline gives applications February 1 to 28, 2027, notice by March 31 and a funding round from April 22 to May 14."
               }
             ],
             "unknowns": [
-              "Round 4 application opening, deadline, selection rules and final matching award"
+              "Round 4 selection rules and final matching award",
+              "Deadline time and timezone"
             ]
           }
         ],
@@ -13724,6 +13874,11 @@
             "url": "https://news.maearth.com/p/applications-for-funding-round-3-close-may-31",
             "title": "Ma Earth Round 4 — future — supplementary official evidence",
             "checkedOn": "2026-10-29"
+          },
+          {
+            "url": "https://maearth.com/fundraise",
+            "title": "Fundraise with Ma Earth",
+            "checkedOn": "2026-12-22"
           }
         ],
         "researchNotes": "Public official-source review of historical leads. This records the named programs only; closed rounds and unresolved terms remain explicit.",

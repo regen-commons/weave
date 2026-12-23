@@ -1,0 +1,881 @@
+{
+  "version": 2,
+  "id": "2026-12-22-chesapeake-youth-education-round-2-track-1",
+  "fundId": "recW0qENgVtZUExIs",
+  "programId": "fy27-youth-environmental-education-track1",
+  "reviewedOn": "2026-12-22",
+  "reason": "The trust published the second FY27 round.",
+  "changedFields": [
+    "award",
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.closesOn",
+    "application.note",
+    "application.opensOn",
+    "application.route",
+    "application.url",
+    "award.basis",
+    "award.note",
+    "unknowns"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 3,
+      "removed": [],
+      "added": [
+        "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf"
+      ]
+    },
+    {
+      "keys": [
+        "access"
+      ],
+      "before": "closed",
+      "after": "open"
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "FY 27 round 1 closed July 9, 2026 at 4 PM, labeled EST by the source; no timezone instant inferred from this summer label.",
+      "after": "Round 2 was released October 16, 2026 and closes January 7, 2027 at 4:00 PM EST, as printed on the cover of the request for proposals. The submission section prints January 7, 2026, so no exact cutoff time is recorded. Awards are due by February 26, and projects can start from March 1. Round 1 closed July 9, 2026."
+    },
+    {
+      "keys": [
+        "amount"
+      ],
+      "before": "Closed FY 27 round 1 Track 1 ceiling US$10,000; separate tracks must not be combined into a single award.",
+      "after": "FY27 round 2, track 1: up to US$10,000. Separate tracks must not be combined into a single award."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "FY 27 round 1 closed July 9, 2026 at 4 PM, labeled EST by the source; no timezone instant inferred from this summer label.",
+      "after": "Round 2 was released October 16, 2026 and closes January 7, 2027 at 4:00 PM EST, as printed on the cover of the request for proposals. The submission section prints January 7, 2026, so no exact cutoff time is recorded. Awards are due by February 26, and projects can start from March 1. Round 1 closed July 9, 2026."
+    },
+    {
+      "keys": [
+        "deadlineDate"
+      ],
+      "before": "2026-07-09",
+      "after": "2027-01-07"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "award",
+        "basis"
+      ],
+      "before": "historical",
+      "after": "current_offer"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "award",
+        "note"
+      ],
+      "before": "Closed FY 27 round 1 Track 1 ceiling US$10,000; separate tracks must not be combined into a single award.",
+      "after": "FY27 round 2, track 1: up to US$10,000. Separate tracks must not be combined into a single award."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "route"
+      ],
+      "before": "closed",
+      "after": "open"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "url"
+      ],
+      "before": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-1_Final_6.23.26.pdf",
+      "after": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "opensOn"
+      ],
+      "before": "2026-04-30",
+      "after": "2026-10-16"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "closesOn"
+      ],
+      "before": "2026-07-09",
+      "after": "2027-01-07"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "FY 27 round 1 closed July 9, 2026 at 4 PM, labeled EST by the source; no timezone instant inferred from this summer label.",
+      "after": "Round 2 was released October 16, 2026 and closes January 7, 2027 at 4:00 PM EST, as printed on the cover of the request for proposals. The submission section prints January 7, 2026, so no exact cutoff time is recorded. Awards are due by February 26, and projects can start from March 1. Round 1 closed July 9, 2026."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf",
+          "checkedOn": "2026-12-22",
+          "fields": [
+            "application",
+            "award",
+            "unknowns"
+          ],
+          "note": "The FY27 round 2 request gives the January 7, 2027 deadline, the US$10,000 limit for track 1, the 12-month project period, eligible places and the exclusion of for-profit organizations."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "unknowns"
+      ],
+      "at": 0,
+      "removed": [
+        "Fiscal sponsorship and next round not established; federal cost rules apply."
+      ],
+      "added": [
+        "The request prints two different years for its deadline. Confirm January 7, 2027 with the trust.",
+        "Fiscal sponsorship not established; federal cost rules apply."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 4,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf",
+          "title": "FY27 Youth Environmental Education Grant Program: Request for Proposals, Round 2",
+          "checkedOn": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "79b9e350dee14dc2a31affe17c780ffbfa45bb1a39f7feaa92a167b022d97778",
+  "sources": [
+    {
+      "url": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf",
+      "title": "FY27 Youth Environmental Education Grant Program: Request for Proposals, Round 2",
+      "checkedOn": "2026-12-22"
+    }
+  ],
+  "screening": {
+    "conditions": [
+      {
+        "id": "fy27-youth-environmental-education-track1-dec22-1",
+        "fundId": "recW0qENgVtZUExIs",
+        "programId": "fy27-youth-environmental-education-track1",
+        "category": "geography",
+        "requirement": "Work in Maryland or in the Chesapeake Bay watershed parts of the District of Columbia, Delaware, Pennsylvania, Virginia or West Virginia.",
+        "sourceUrl": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf",
+        "checkedOn": "2026-12-22",
+        "kind": "prerequisite"
+      }
+    ],
+    "rules": [
+      {
+        "fundId": "recW0qENgVtZUExIs",
+        "programId": "fy27-youth-environmental-education-track1",
+        "field": "applicantType",
+        "operator": "exclude",
+        "values": [
+          "business"
+        ],
+        "reason": "The FY27 round 2 request for proposals says for-profit organizations are not eligible.",
+        "sourceUrl": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf",
+        "checkedOn": "2026-12-22"
+      }
+    ]
+  },
+  "edits": [
+    {
+      "path": "research/expanded-1.json",
+      "keys": [
+        25,
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "award",
+            "basis"
+          ],
+          "before": "historical",
+          "after": "current_offer"
+        },
+        {
+          "keys": [
+            "award",
+            "note"
+          ],
+          "before": "Closed FY 27 round 1 Track 1 ceiling US$10,000; separate tracks must not be combined into a single award.",
+          "after": "FY27 round 2, track 1: up to US$10,000. Separate tracks must not be combined into a single award."
+        },
+        {
+          "keys": [
+            "application",
+            "route"
+          ],
+          "before": "closed",
+          "after": "open"
+        },
+        {
+          "keys": [
+            "application",
+            "url"
+          ],
+          "before": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-1_Final_6.23.26.pdf",
+          "after": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf"
+        },
+        {
+          "keys": [
+            "application",
+            "opensOn"
+          ],
+          "before": "2026-04-30",
+          "after": "2026-10-16"
+        },
+        {
+          "keys": [
+            "application",
+            "closesOn"
+          ],
+          "before": "2026-07-09",
+          "after": "2027-01-07"
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "FY 27 round 1 closed July 9, 2026 at 4 PM, labeled EST by the source; no timezone instant inferred from this summer label.",
+          "after": "Round 2 was released October 16, 2026 and closes January 7, 2027 at 4:00 PM EST, as printed on the cover of the request for proposals. The submission section prints January 7, 2026, so no exact cutoff time is recorded. Awards are due by February 26, and projects can start from March 1. Round 1 closed July 9, 2026."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 1,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf",
+              "checkedOn": "2026-12-22",
+              "fields": [
+                "application",
+                "award",
+                "unknowns"
+              ],
+              "note": "The FY27 round 2 request gives the January 7, 2027 deadline, the US$10,000 limit for track 1, the 12-month project period, eligible places and the exclusion of for-profit organizations."
+            }
+          ]
+        },
+        {
+          "keys": [
+            "unknowns"
+          ],
+          "at": 0,
+          "removed": [
+            "Fiscal sponsorship and next round not established; federal cost rules apply."
+          ],
+          "added": [
+            "The request prints two different years for its deadline. Confirm January 7, 2027 with the trust.",
+            "Fiscal sponsorship not established; federal cost rules apply."
+          ]
+        }
+      ],
+      "beforeSha256": "d4dd59881d66caea247b37dbf92034c909d6931c16536e5fe3a42a9a8b1f3329",
+      "afterSha256": "eb09826a8e2dc81f40c9702eb1c88d5e9ecfac0fb7cc36f56713f69b4549ee84"
+    },
+    {
+      "path": "research/expanded-1.json",
+      "keys": [
+        25,
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 4,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf",
+              "title": "FY27 Youth Environmental Education Grant Program: Request for Proposals, Round 2",
+              "checkedOn": "2026-12-22"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "0fc64bc97803509bbb99041c57ece1333ae019c16d90d0b09d488a3c322233f8",
+      "afterSha256": "29e59aff32c36f1ca0cff81dbdd770946551a0d1e2021db0e49ce1baffd677ae"
+    },
+    {
+      "path": "research/program-conditions.json",
+      "keys": [
+        "conditions"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 1311,
+          "removed": [],
+          "added": [
+            {
+              "id": "fy27-youth-environmental-education-track1-dec22-1",
+              "fundId": "recW0qENgVtZUExIs",
+              "programId": "fy27-youth-environmental-education-track1",
+              "category": "geography",
+              "requirement": "Work in Maryland or in the Chesapeake Bay watershed parts of the District of Columbia, Delaware, Pennsylvania, Virginia or West Virginia.",
+              "sourceUrl": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf",
+              "checkedOn": "2026-12-22",
+              "kind": "prerequisite"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "0e76c473587646c138d8252724c2ed906744a3749961fb9fe100006ff9dc677a",
+      "afterSha256": "b1767d0b5841dbc69b030e7487ab94ebb171cd552975bcf1ba943e0967ecb0ae"
+    },
+    {
+      "path": "research/eligibility-rules.json",
+      "keys": [
+        "rules"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 14,
+          "removed": [],
+          "added": [
+            {
+              "fundId": "recW0qENgVtZUExIs",
+              "programId": "fy27-youth-environmental-education-track1",
+              "field": "applicantType",
+              "operator": "exclude",
+              "values": [
+                "business"
+              ],
+              "reason": "The FY27 round 2 request for proposals says for-profit organizations are not eligible.",
+              "sourceUrl": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf",
+              "checkedOn": "2026-12-22"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "5129e7a100838c976423b7cfe468f2e4b968a207ba13be318f4667ab5acc793f",
+      "afterSha256": "f5eca547020b1ee0e6cde61f0da2212b9752250a84f2c18010186074eeb8085a"
+    },
+    {
+      "path": "research/expanded-eligibility-1.json",
+      "keys": [
+        "rules"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 14,
+          "removed": [
+            {
+              "fundId": "recW0qENgVtZUExIs",
+              "programId": "fy27-youth-environmental-education-track1",
+              "field": "applicantType",
+              "operator": "exclude",
+              "values": [
+                "business"
+              ],
+              "reason": "The FY27 Youth Environmental Education RFP explicitly excludes for-profit organizations.",
+              "sourceUrl": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-1_Final_6.23.26.pdf",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "added": []
+        }
+      ],
+      "beforeSha256": "ca51f4b444283b4cf43e4e1a61179627a7b8335c1901818c2ec42d2f0d7959c0",
+      "afterSha256": "f2b54ffc3de391abc3fe73010e854f5854fb573508f51ae8abadee345959feaf"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/eligibility-rules.json": "f721b0ddeb30b661033fa2f0034f8fc0803b5c71d6ae7f1274e0ae0948f6a557",
+    "research/expanded-1.json": "1d03d1b102bd8dd051897ddaf27dfd767c6b4930a7c215e83fc00f55a5b51dc9",
+    "research/expanded-eligibility-1.json": "d63f014be49bc16daab8d0b33df9cdf041dbe96874c6ee2578f8e3945ede568c",
+    "research/program-conditions.json": "5c50e3e57641e3aff4e549c3ed6c70648243ebeaca86164c9dd77c4c59caf583"
+  },
+  "expectedFundSha256": "b4653d95ffa01e61cedc82962822c90a2bc4d97c7de707557d9d313fd8489479",
+  "priorFundRecord": {
+    "id": "recW0qENgVtZUExIs",
+    "name": "Chesapeake Bay Trust",
+    "displayName": "Chesapeake Bay Trust",
+    "program": "FY27 Youth Environmental Education: Track1",
+    "description": "Runs multiple environmental grant and service programs supporting community participation, conservation and climate resilience in the Chesapeake region.",
+    "descriptionBasis": "primary",
+    "sectors": [],
+    "regions": [],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://cbtrust.org/grants/",
+    "evidenceUrl": "https://cbtrust.org/grants/",
+    "additionalSources": [
+      "https://cbtrust.org/chesapeake-climate-corps/apply/hosts/",
+      "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-1_Final_6.23.26.pdf",
+      "https://cbtrust.org/grants/youth-environmental-education-grant-program/"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "closed",
+    "accessDetail": "FY 27 round 1 closed July 9, 2026 at 4 PM, labeled EST by the source; no timezone instant inferred from this summer label.",
+    "amount": "Closed FY 27 round 1 Track 1 ceiling US$10,000; separate tracks must not be combined into a single award.",
+    "timing": "FY 27 round 1 closed July 9, 2026 at 4 PM, labeled EST by the source; no timezone instant inferred from this summer label.",
+    "deadlineDate": "2026-07-09",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [
+      "Website blank",
+      "Application information blank",
+      "Sparse record"
+    ],
+    "fieldsFilled": 1,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "recW0qENgVtZUExIs",
+      "researchedOn": "2026-10-15",
+      "name": "Chesapeake Bay Trust",
+      "summary": "Runs multiple environmental grant and service programs supporting community participation, conservation and climate resilience in the Chesapeake region.",
+      "themes": [],
+      "regions": [],
+      "focus": [
+        "environmental restoration",
+        "community engagement",
+        "climate resilience"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "fy27-youth-environmental-education-track1",
+          "name": "FY27 Youth Environmental Education: Track1",
+          "instrument": "grant",
+          "focus": [
+            "environmental restoration",
+            "community engagement",
+            "climate resilience"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [
+              "US"
+            ],
+            "applicantCountries": [],
+            "scope": "Maryland or Chesapeake Bay watershed portions of DC, Delaware, Pennsylvania, Virginia and West Virginia.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "nonprofits",
+              "schools",
+              "community and civic groups",
+              "faith-based organizations",
+              "public agencies",
+              "higher-education institutions"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Use the relevant outdoor youth investigation, habitat, educator development or in-school MWEE track."
+            ],
+            "exclusions": [
+              "For-profit organizations"
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": null,
+            "max": 10000,
+            "durationMonths": 12,
+            "basis": "historical",
+            "note": "Closed FY 27 round 1 Track 1 ceiling US$10,000; separate tracks must not be combined into a single award."
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-1_Final_6.23.26.pdf",
+            "opensOn": "2026-04-30",
+            "closesOn": "2026-07-09",
+            "deadlineInstant": null,
+            "note": "FY 27 round 1 closed July 9, 2026 at 4 PM, labeled EST by the source; no timezone instant inferred from this summer label."
+          },
+          "costs": {
+            "supported": [
+              "Environmental education",
+              "Field trips and transport",
+              "Project supplies",
+              "Educator training"
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.focus",
+                "programs.0.geography",
+                "programs.0.applicants",
+                "programs.0.award",
+                "programs.0.application",
+                "programs.0.costs"
+              ],
+              "url": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-1_Final_6.23.26.pdf",
+              "note": "Reviewed FY 27 Youth Environmental Education — Track 1: FY 27 round 1 closed July 9, 2026 at 4 PM, labeled EST by the source; no timezone instant inferred from this summer label. Use the relevant outdoor youth investigation, habitat, educator development or in-school MWEE track.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "Fiscal sponsorship and next round not established; federal cost rules apply."
+          ]
+        },
+        {
+          "id": "fy27-youth-environmental-education-track2",
+          "name": "FY27 Youth Environmental Education: Track2",
+          "instrument": "grant",
+          "focus": [
+            "environmental restoration",
+            "community engagement",
+            "climate resilience"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [
+              "US"
+            ],
+            "applicantCountries": [],
+            "scope": "Maryland or Chesapeake Bay watershed portions of DC, Delaware, Pennsylvania, Virginia and West Virginia.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "nonprofits",
+              "schools",
+              "community and civic groups",
+              "faith-based organizations",
+              "public agencies",
+              "higher-education institutions"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Use the relevant outdoor youth investigation, habitat, educator development or in-school MWEE track."
+            ],
+            "exclusions": [
+              "For-profit organizations"
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": null,
+            "max": 10000,
+            "durationMonths": 12,
+            "basis": "historical",
+            "note": "Closed FY 27 round 1 Track 2 ceiling US$10,000; separate tracks must not be combined into a single award."
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-1_Final_6.23.26.pdf",
+            "opensOn": "2026-04-30",
+            "closesOn": "2026-07-09",
+            "deadlineInstant": null,
+            "note": "FY 27 round 1 closed July 9, 2026 at 4 PM, labeled EST by the source; no timezone instant inferred from this summer label."
+          },
+          "costs": {
+            "supported": [
+              "Environmental education",
+              "Field trips and transport",
+              "Project supplies",
+              "Educator training"
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.1.focus",
+                "programs.1.geography",
+                "programs.1.applicants",
+                "programs.1.award",
+                "programs.1.application",
+                "programs.1.costs"
+              ],
+              "url": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-1_Final_6.23.26.pdf",
+              "note": "Reviewed FY 27 Youth Environmental Education — Track 2: FY 27 round 1 closed July 9, 2026 at 4 PM, labeled EST by the source; no timezone instant inferred from this summer label. Use the relevant outdoor youth investigation, habitat, educator development or in-school MWEE track.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "Fiscal sponsorship and next round not established; federal cost rules apply."
+          ]
+        },
+        {
+          "id": "fy27-youth-environmental-education-track3",
+          "name": "FY27 Youth Environmental Education: Track3",
+          "instrument": "grant",
+          "focus": [
+            "environmental restoration",
+            "community engagement",
+            "climate resilience"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [
+              "US"
+            ],
+            "applicantCountries": [],
+            "scope": "Maryland or Chesapeake Bay watershed portions of DC, Delaware, Pennsylvania, Virginia and West Virginia.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "nonprofits",
+              "schools",
+              "community and civic groups",
+              "faith-based organizations",
+              "public agencies",
+              "higher-education institutions"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Use the relevant outdoor youth investigation, habitat, educator development or in-school MWEE track."
+            ],
+            "exclusions": [
+              "For-profit organizations"
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": null,
+            "max": 5000,
+            "durationMonths": 12,
+            "basis": "historical",
+            "note": "Closed FY 27 round 1 Track 3 ceiling US$5,000; separate tracks must not be combined into a single award."
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-1_Final_6.23.26.pdf",
+            "opensOn": "2026-04-30",
+            "closesOn": "2026-07-09",
+            "deadlineInstant": null,
+            "note": "FY 27 round 1 closed July 9, 2026 at 4 PM, labeled EST by the source; no timezone instant inferred from this summer label."
+          },
+          "costs": {
+            "supported": [
+              "Environmental education",
+              "Field trips and transport",
+              "Project supplies",
+              "Educator training"
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.2.focus",
+                "programs.2.geography",
+                "programs.2.applicants",
+                "programs.2.award",
+                "programs.2.application",
+                "programs.2.costs"
+              ],
+              "url": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-1_Final_6.23.26.pdf",
+              "note": "Reviewed FY 27 Youth Environmental Education — Track 3: FY 27 round 1 closed July 9, 2026 at 4 PM, labeled EST by the source; no timezone instant inferred from this summer label. Use the relevant outdoor youth investigation, habitat, educator development or in-school MWEE track.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "Fiscal sponsorship and next round not established; federal cost rules apply."
+          ]
+        },
+        {
+          "id": "fy27-youth-environmental-education-track4",
+          "name": "FY27 Youth Environmental Education: Track4",
+          "instrument": "grant",
+          "focus": [
+            "environmental restoration",
+            "community engagement",
+            "climate resilience"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [
+              "US"
+            ],
+            "applicantCountries": [],
+            "scope": "Maryland or Chesapeake Bay watershed portions of DC, Delaware, Pennsylvania, Virginia and West Virginia.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "nonprofits",
+              "schools",
+              "community and civic groups",
+              "faith-based organizations",
+              "public agencies",
+              "higher-education institutions"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Use the relevant outdoor youth investigation, habitat, educator development or in-school MWEE track.",
+              "Non-Title 1 schools or schools below 50% free/reduced meal participation require matching at least half of outdoor field-experience costs."
+            ],
+            "exclusions": [
+              "For-profit organizations"
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": null,
+            "max": 5000,
+            "durationMonths": 12,
+            "basis": "historical",
+            "note": "Closed FY 27 round 1 Track 4 ceiling US$5,000; separate tracks must not be combined into a single award."
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-1_Final_6.23.26.pdf",
+            "opensOn": "2026-04-30",
+            "closesOn": "2026-07-09",
+            "deadlineInstant": null,
+            "note": "FY 27 round 1 closed July 9, 2026 at 4 PM, labeled EST by the source; no timezone instant inferred from this summer label."
+          },
+          "costs": {
+            "supported": [
+              "Environmental education",
+              "Field trips and transport",
+              "Project supplies",
+              "Educator training"
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.3.focus",
+                "programs.3.geography",
+                "programs.3.applicants",
+                "programs.3.award",
+                "programs.3.application",
+                "programs.3.costs"
+              ],
+              "url": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-1_Final_6.23.26.pdf",
+              "note": "Reviewed FY 27 Youth Environmental Education — Track 4: FY 27 round 1 closed July 9, 2026 at 4 PM, labeled EST by the source; no timezone instant inferred from this summer label. Use the relevant outdoor youth investigation, habitat, educator development or in-school MWEE track.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "Fiscal sponsorship and next round not established; federal cost rules apply."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://cbtrust.org/grants/",
+          "title": "Chesapeake Bay Trust — official overview",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://cbtrust.org/chesapeake-climate-corps/apply/hosts/",
+          "title": "Become a Host Organization - Chesapeake Bay Trust",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-1_Final_6.23.26.pdf",
+          "title": "FY 27 Youth Environmental Education — Track 1 — official program guidance",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://cbtrust.org/grants/youth-environmental-education-grant-program/",
+          "title": "Official research source",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus"
+          ],
+          "url": "https://cbtrust.org/grants/",
+          "note": "Runs multiple environmental grant and service programs supporting community participation, conservation and climate resilience in the Chesapeake region.",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "Programs have different jurisdictions and applicant requirements. Corps stipends, program pools and individual grants are distinct. Policy follow-up: Read the live closed status and eight-page FY 27 RFP, following several grant pages beyond the homepage. Added four separately capped tracks,12 month period, exact closed date, watershed restrictions and school match conditions. Corps stipend and host-placement amounts were not mixed into these grants."
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "fy27-youth-environmental-education-track1",
+    "followUp": {
+      "checkedOn": "2026-10-15",
+      "sourceRecordId": "recW0qENgVtZUExIs",
+      "previousStatus": "source_reviewed",
+      "outcome": "program_terms_added",
+      "sources": [
+        {
+          "url": "https://cbtrust.org/grants/youth-environmental-education-grant-program/",
+          "title": "Official research source",
+          "outcome": "policy"
+        },
+        {
+          "url": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-1_Final_6.23.26.pdf",
+          "title": "FY 27 Youth Environmental Education — Track 1 — official program guidance",
+          "outcome": "policy"
+        }
+      ],
+      "notes": "Read the live closed status and eight-page FY 27 RFP, following several grant pages beyond the homepage. Added four separately capped tracks,12 month period, exact closed date, watershed restrictions and school match conditions. Corps stipend and host-placement amounts were not mixed into these grants.",
+      "remainingGaps": [
+        "eligibility",
+        "deadline"
+      ]
+    }
+  }
+}

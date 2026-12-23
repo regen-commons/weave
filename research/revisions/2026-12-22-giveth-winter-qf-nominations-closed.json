@@ -1,0 +1,502 @@
+{
+  "version": 2,
+  "id": "2026-12-22-giveth-winter-qf-nominations-closed",
+  "fundId": "local-giveth",
+  "programId": "giveth-qf",
+  "reviewedOn": "2026-12-22",
+  "reason": "Nominations for the Winter QF Round, the only way a project could join it, have ended.",
+  "changedFields": [
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.closesOn",
+    "application.deadlineInstant",
+    "application.note",
+    "application.opensOn",
+    "application.route",
+    "application.url",
+    "unknowns"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        "https://docs.giveth.io/what-is-giveth/the-giveconomy/winter-qf-round-guide",
+        "https://docs.giveth.io/what-is-giveth/the-giveconomy/winter-qf-round-guide/for-projects"
+      ]
+    },
+    {
+      "keys": [
+        "access"
+      ],
+      "before": "unconfirmed",
+      "after": "closed"
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "QF mechanism verified, but the live round page is in maintenance. No active application window established.",
+      "after": "The Winter QF Round takes no applications. Givers NFT holders could nominate projects until December 22, 2026 at 11:59 PM ET. Donations run until January 10, 2027. The 75,000 USDC matching pool is shared, with at most 4,500 USDC per project. Giveth publishes the rules of each later round separately."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "QF mechanism verified, but the live round page is in maintenance. No active application window established.",
+      "after": "The Winter QF Round takes no applications. Givers NFT holders could nominate projects until December 22, 2026 at 11:59 PM ET. Donations run until January 10, 2027. The 75,000 USDC matching pool is shared, with at most 4,500 USDC per project. Giveth publishes the rules of each later round separately."
+    },
+    {
+      "keys": [
+        "deadlineDate"
+      ],
+      "before": null,
+      "after": "2026-12-22"
+    },
+    {
+      "keys": [
+        "deadlineInstant"
+      ],
+      "before": null,
+      "after": "2026-12-23T04:59:00Z"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "route"
+      ],
+      "before": "unconfirmed",
+      "after": "closed"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "url"
+      ],
+      "before": "https://docs.giveth.io/quadraticfunding",
+      "after": "https://docs.giveth.io/what-is-giveth/the-giveconomy/winter-qf-round-guide/for-projects"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "opensOn"
+      ],
+      "before": null,
+      "after": "2026-11-19"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "closesOn"
+      ],
+      "before": null,
+      "after": "2026-12-22"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "deadlineInstant"
+      ],
+      "before": null,
+      "after": "2026-12-23T04:59:00Z"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "QF mechanism verified, but the live round page is in maintenance. No active application window established.",
+      "after": "The Winter QF Round takes no applications. Givers NFT holders could nominate projects until December 22, 2026 at 11:59 PM ET. Donations run until January 10, 2027. The 75,000 USDC matching pool is shared, with at most 4,500 USDC per project. Giveth publishes the rules of each later round separately."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://docs.giveth.io/what-is-giveth/the-giveconomy/winter-qf-round-guide",
+          "checkedOn": "2026-12-22",
+          "fields": [
+            "application",
+            "unknowns"
+          ],
+          "note": "The guide gives the nomination and donation dates, the matching pool and the cap per project."
+        },
+        {
+          "url": "https://docs.giveth.io/what-is-giveth/the-giveconomy/winter-qf-round-guide/for-projects",
+          "checkedOn": "2026-12-22",
+          "fields": [
+            "application",
+            "unknowns"
+          ],
+          "note": "The project page says there is no application and that nominations end December 22, 2026 at 11:59 PM ET."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "unknowns"
+      ],
+      "at": 0,
+      "removed": [
+        "Current round, eligibility, matching pool and cutoff"
+      ],
+      "added": [
+        "Dates, matching pool and entry rules of the next round",
+        "Projects in this round needed GIVbacks eligibility and a recipient address on all seven supported networks. Later rounds may differ."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://docs.giveth.io/what-is-giveth/the-giveconomy/winter-qf-round-guide",
+          "title": "Winter QF Round Guide | Giveth Docs",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "url": "https://docs.giveth.io/what-is-giveth/the-giveconomy/winter-qf-round-guide/for-projects",
+          "title": "Winter QF Round Guide: For Projects | Giveth Docs",
+          "checkedOn": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "405eb95b539de0b8b7bfa030ce84d9999f82861b790d79dec3e4ce78f6f2fc66",
+  "sources": [
+    {
+      "url": "https://docs.giveth.io/what-is-giveth/the-giveconomy/winter-qf-round-guide",
+      "title": "Winter QF Round Guide | Giveth Docs",
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "url": "https://docs.giveth.io/what-is-giveth/the-giveconomy/winter-qf-round-guide/for-projects",
+      "title": "Winter QF Round Guide: For Projects | Giveth Docs",
+      "checkedOn": "2026-12-22"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        38,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "route"
+          ],
+          "before": "unconfirmed",
+          "after": "closed"
+        },
+        {
+          "keys": [
+            "application",
+            "url"
+          ],
+          "before": "https://docs.giveth.io/quadraticfunding",
+          "after": "https://docs.giveth.io/what-is-giveth/the-giveconomy/winter-qf-round-guide/for-projects"
+        },
+        {
+          "keys": [
+            "application",
+            "opensOn"
+          ],
+          "before": null,
+          "after": "2026-11-19"
+        },
+        {
+          "keys": [
+            "application",
+            "closesOn"
+          ],
+          "before": null,
+          "after": "2026-12-22"
+        },
+        {
+          "keys": [
+            "application",
+            "deadlineInstant"
+          ],
+          "before": null,
+          "after": "2026-12-23T04:59:00Z"
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "QF mechanism verified, but the live round page is in maintenance. No active application window established.",
+          "after": "The Winter QF Round takes no applications. Givers NFT holders could nominate projects until December 22, 2026 at 11:59 PM ET. Donations run until January 10, 2027. The 75,000 USDC matching pool is shared, with at most 4,500 USDC per project. Giveth publishes the rules of each later round separately."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://docs.giveth.io/what-is-giveth/the-giveconomy/winter-qf-round-guide",
+              "checkedOn": "2026-12-22",
+              "fields": [
+                "application",
+                "unknowns"
+              ],
+              "note": "The guide gives the nomination and donation dates, the matching pool and the cap per project."
+            },
+            {
+              "url": "https://docs.giveth.io/what-is-giveth/the-giveconomy/winter-qf-round-guide/for-projects",
+              "checkedOn": "2026-12-22",
+              "fields": [
+                "application",
+                "unknowns"
+              ],
+              "note": "The project page says there is no application and that nominations end December 22, 2026 at 11:59 PM ET."
+            }
+          ]
+        },
+        {
+          "keys": [
+            "unknowns"
+          ],
+          "at": 0,
+          "removed": [
+            "Current round, eligibility, matching pool and cutoff"
+          ],
+          "added": [
+            "Dates, matching pool and entry rules of the next round",
+            "Projects in this round needed GIVbacks eligibility and a recipient address on all seven supported networks. Later rounds may differ."
+          ]
+        }
+      ],
+      "beforeSha256": "a656877a10c119f67400d2a734057bbf367714705d5684f933ebf572120649ee",
+      "afterSha256": "5f388289de1311f0b569036711444d7b5f904a006908841c22f0db65c1b4b769"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        38,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://docs.giveth.io/what-is-giveth/the-giveconomy/winter-qf-round-guide",
+              "title": "Winter QF Round Guide | Giveth Docs",
+              "checkedOn": "2026-12-22"
+            },
+            {
+              "url": "https://docs.giveth.io/what-is-giveth/the-giveconomy/winter-qf-round-guide/for-projects",
+              "title": "Winter QF Round Guide: For Projects | Giveth Docs",
+              "checkedOn": "2026-12-22"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "4392e7a5683d0f0e91b9b5b01e87c511e756718e90d02e1a9dc5490620e7d396",
+      "afterSha256": "012477fd3f8f07b98f6bd4793ff85c956a888ee61f051af9bcc0a10527e61767"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/supplemental-funders.json": "a874c1ce61a634abcc7802b33cc6a99cf1625c4fa5733701c99d16322e94d706"
+  },
+  "expectedFundSha256": "5e20ff506392f6ea2ec1793cfc842f88bb50d66019b77073ca4abe7ee1b10880",
+  "priorFundRecord": {
+    "id": "local-giveth",
+    "name": "Giveth",
+    "displayName": "Giveth",
+    "program": "Quadratic funding",
+    "description": "Funding and support for Public goods crowdfunding. See each program for availability, conditions and unresolved terms.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Public goods crowdfunding"
+    ],
+    "regions": [],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://docs.giveth.io/quadraticfunding",
+    "evidenceUrl": "https://docs.giveth.io/quadraticfunding",
+    "additionalSources": [
+      "https://giveth.io/qf"
+    ],
+    "sourceUrl": "https://docs.giveth.io/quadraticfunding",
+    "access": "unconfirmed",
+    "accessDetail": "QF mechanism verified, but the live round page is in maintenance. No active application window established.",
+    "amount": "Matching depends on eligible donations and each round's rules.",
+    "timing": "QF mechanism verified, but the live round page is in maintenance. No active application window established.",
+    "deadlineDate": null,
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-29",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "history-verification-2026-10-29",
+      "candidateId": "history-lead-003",
+      "upstreamRecordId": null,
+      "aliases": "Giveth"
+    },
+    "enrichment": {
+      "sourceRecordId": "local-giveth",
+      "researchedOn": "2026-10-29",
+      "name": "Giveth",
+      "summary": "Funding and support for Public goods crowdfunding. See each program for availability, conditions and unresolved terms.",
+      "themes": [
+        "Public goods crowdfunding"
+      ],
+      "regions": [],
+      "programs": [
+        {
+          "id": "giveth-qf",
+          "name": "Quadratic funding",
+          "instrument": "grant",
+          "focus": [
+            "Public goods crowdfunding"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "No exhaustive applicant or work-country eligibility list established.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Meet the selected round's project eligibility and anti-abuse rules"
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "not_stated",
+            "note": "Matching depends on eligible donations and each round's rules."
+          },
+          "application": {
+            "route": "unconfirmed",
+            "url": "https://docs.giveth.io/quadraticfunding",
+            "opensOn": null,
+            "closesOn": null,
+            "deadlineInstant": null,
+            "note": "QF mechanism verified, but the live round page is in maintenance. No active application window established."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "focus",
+                "application",
+                "applicants",
+                "award"
+              ],
+              "url": "https://docs.giveth.io/quadraticfunding",
+              "note": "Official program evidence for the stated terms; limits and source conflicts remain in application notes and unknowns.",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "fields": [
+                "application"
+              ],
+              "url": "https://giveth.io/qf",
+              "note": "Supplementary official context; see application notes for the source comparison.",
+              "checkedOn": "2026-10-29"
+            }
+          ],
+          "unknowns": [
+            "Current round, eligibility, matching pool and cutoff",
+            "Fiscal sponsorship not established"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://docs.giveth.io/quadraticfunding",
+          "title": "Quadratic funding — intake unconfirmed",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://giveth.io/qf",
+          "title": "Quadratic funding — intake unconfirmed — supplementary official evidence",
+          "checkedOn": "2026-10-29"
+        }
+      ],
+      "researchNotes": "Public official-source review of historical leads. This records the named programs only; closed rounds and unresolved terms remain explicit.",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Public goods crowdfunding"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://docs.giveth.io/quadraticfunding",
+          "note": "Official program scope; detailed terms are attached to each program.",
+          "checkedOn": "2026-10-29"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "giveth-qf"
+  }
+}

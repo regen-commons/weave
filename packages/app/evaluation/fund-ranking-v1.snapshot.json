@@ -1,7 +1,7 @@
 {
   "version": 1,
   "dataset": "fund-ranking-v1",
-  "rankedAt": "2026-12-23T06:45:26.554Z",
+  "rankedAt": "2026-12-23T08:01:20.892Z",
   "depth": 5,
   "collation": "en-US",
   "paths": {
@@ -137,7 +137,7 @@
         {"id":"local-btrust::local-btrust-starter","name":"Btrust: Open-Source Starter Grant"},
         {"id":"local-international-press-institute::ipi-ai-accelerator-2027","name":"International Press Institute: Global AI Accelerator for Media: 2027 cohort"},
         {"id":"local-mongabay::mongabay-eva-tan-2027-es","name":"Mongabay: Beca Y. Eva Tan de Periodismo Ambiental: Spanish-language edition 2027"},
-        {"id":"local-research-software-catalyst::local-rscf-exploratory-2026","name":"Research Software Catalyst Fund: Exploratory grants: 2026 round"}
+        {"id":"local-nten::nten-pizzigati","name":"NTEN: Antonio Pizzigati Prize for Software in the Public Interest"}
       ],
       "funding": [
         {"id":"recPlQHG3eeKsKSKC::thematic-project-support-grants","name":"SAGE Fund (Strengthening Accountability...): Thematic project-support grants"},
@@ -305,7 +305,7 @@
         {"id":"local-the-earth-foundation::the-earth-prize-2027","name":"The Earth Foundation: The Earth Prize 2027"},
         {"id":"local-celebrate-urban-birds::celebrate-urban-birds-2027","name":"Cornell Lab of Ornithology: Celebrate Urban Birds: Celebrate Urban Birds mini-grants: 2027"},
         {"id":"local-python-software-foundation::psf-grants-may-september-2027","name":"Python Software Foundation: PSF Grants Program: funding round May to September 2027"},
-        {"id":"recGrWuo2s6fUYukL::blaustein-group-general-and-project-grants","name":"Blaustein Philanthropic Group: Blaustein group general and project grants"}
+        {"id":"local-awesome::awesome-conservation-climate","name":"The Awesome Foundation: Conservation and Climate chapter microgrants"}
       ],
       "funding": [
         {"id":"recpw4qdfUAaI8McW::prolongar-garabatos-resource-access-2021","name":"Prolongar Foundation: Garabatos: free learning-resource access (2021)"},

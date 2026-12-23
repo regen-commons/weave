@@ -102,8 +102,11 @@ test('unknown currency, award terms and intake dates never become invented bound
  assert.equal(icca.application.route,'unconfirmed');assert.equal(icca.application.closesOn,null);
  assert(icca.unknowns.includes('Whether intake remains open'));
  assert.equal(program('la-county-ciag-2027').application.deadlineInstant,null);
- for(const id of ['ekoenergy-climate-fund','ieee-epics-oct2026','comcast-innovation','icann-grants','nten-pizzigati','wwf-nedbank','cepf-cerrado-small-2026','unesco-ifcd-2026'])
+ for(const id of ['ieee-epics-oct2026','comcast-innovation','icann-grants','wwf-nedbank','cepf-cerrado-small-2026','unesco-ifcd-2026'])
   assert.equal(program(id).application.route,'closed');
+ // The next EKOenergy call has a month but no day, and the NTEN deadline has no time.
+ assert.deepEqual([program('ekoenergy-climate-fund').application.route,program('ekoenergy-climate-fund').application.opensOn],['future',null]);
+ assert.deepEqual([program('nten-pizzigati').application.route,program('nten-pizzigati').application.deadlineInstant],['open',null]);
  assert.equal(program('table-mountain-small').award.basis,'historical');
  assert.equal(program('pollination-seed').award.max,null);
 });

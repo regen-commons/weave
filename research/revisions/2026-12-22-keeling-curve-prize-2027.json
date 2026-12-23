@@ -1,0 +1,756 @@
+{
+  "version": 2,
+  "id": "2026-12-22-keeling-curve-prize-2027",
+  "fundId": "local-climate-curve",
+  "programId": "keeling-curve-prize",
+  "reviewedOn": "2026-12-22",
+  "reason": "The official portal accepts applications for the 2027 prize. The older closed page has not been updated.",
+  "changedFields": [
+    "applicants",
+    "award",
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "applicants.exclusions",
+    "applicants.requirements",
+    "applicants.types",
+    "application.closesOn",
+    "application.deadlineInstant",
+    "application.note",
+    "application.opensOn",
+    "application.route",
+    "application.url",
+    "award.basis",
+    "award.note",
+    "unknowns"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        "https://kcp-conduit.org/apply/kcp/",
+        "https://www.climatecurve.org/faq",
+        "https://www.climatecurve.org/kcp"
+      ]
+    },
+    {
+      "keys": [
+        "access"
+      ],
+      "before": "closed",
+      "after": "open"
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Official site and application portal currently closed. Site describes annual November 1 opening; no dated new call inferred from that recurrence.",
+      "after": "The portal closes January 15, 2027 at 11:59 PM UTC-12:00. It may close sooner, once 500 eligible and complete applications are in, so apply early. Applicants request an account first. Twenty finalists are due in spring 2027 and ten winners in July. The older applications-closed page is still online, but the prize page links to this portal."
+    },
+    {
+      "keys": [
+        "amount"
+      ],
+      "before": "Award size not established",
+      "after": "Ten winners receive $50,000 each. The page prints only a dollar sign, so the currency and matching bounds stay unset."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Official site and application portal currently closed. Site describes annual November 1 opening; no dated new call inferred from that recurrence.",
+      "after": "The portal closes January 15, 2027 at 11:59 PM UTC-12:00. It may close sooner, once 500 eligible and complete applications are in, so apply early. Applicants request an account first. Twenty finalists are due in spring 2027 and ten winners in July. The older applications-closed page is still online, but the prize page links to this portal."
+    },
+    {
+      "keys": [
+        "deadlineDate"
+      ],
+      "before": null,
+      "after": "2027-01-15"
+    },
+    {
+      "keys": [
+        "deadlineInstant"
+      ],
+      "before": null,
+      "after": "2027-01-16T11:59:00Z"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "applicants",
+        "types"
+      ],
+      "at": 0,
+      "removed": [],
+      "added": [
+        "Entrepreneurs and startups",
+        "University research groups",
+        "Nonprofits",
+        "Community leaders",
+        "Teams inside large companies or organizations"
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "applicants",
+        "requirements"
+      ],
+      "at": 0,
+      "removed": [],
+      "added": [
+        "The project, startup, initiative or program must be active now and already produce results in reducing, avoiding or sequestering greenhouse gas emissions.",
+        "Applications must be in English, complete and written by the applicant. Generating or substantially editing the application with AI tools can lead to disqualification.",
+        "United States sanctions apply. Check the published country restrictions before applying."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "applicants",
+        "exclusions"
+      ],
+      "at": 0,
+      "removed": [],
+      "added": [
+        "Past work, unimplemented ideas and untested hypotheses."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "award",
+        "basis"
+      ],
+      "before": "historical",
+      "after": "current_offer"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "award",
+        "note"
+      ],
+      "before": "",
+      "after": "Ten winners receive $50,000 each. The page prints only a dollar sign, so the currency and matching bounds stay unset."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "route"
+      ],
+      "before": "closed",
+      "after": "open"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "url"
+      ],
+      "before": "https://www.climatecurve.org/applications-closed",
+      "after": "https://kcp-conduit.org/apply/kcp/"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "opensOn"
+      ],
+      "before": null,
+      "after": "2026-11-01"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "closesOn"
+      ],
+      "before": null,
+      "after": "2027-01-15"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "deadlineInstant"
+      ],
+      "before": null,
+      "after": "2027-01-16T11:59:00Z"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Official site and application portal currently closed. Site describes annual November 1 opening; no dated new call inferred from that recurrence.",
+      "after": "The portal closes January 15, 2027 at 11:59 PM UTC-12:00. It may close sooner, once 500 eligible and complete applications are in, so apply early. Applicants request an account first. Twenty finalists are due in spring 2027 and ten winners in July. The older applications-closed page is still online, but the prize page links to this portal."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://kcp-conduit.org/apply/kcp/",
+          "checkedOn": "2026-12-22",
+          "fields": [
+            "application"
+          ],
+          "note": "The portal invites applications for the 2027 prize and gives January 15, 2027 at 11:59 PM UTC-12:00 or the 500 application cap."
+        },
+        {
+          "url": "https://www.climatecurve.org/faq",
+          "checkedOn": "2026-12-22",
+          "fields": [
+            "application",
+            "applicants",
+            "unknowns"
+          ],
+          "note": "The timeline gives a November 1, 2026 opening. The answers cover who can apply, active projects, English, AI use and sanctions."
+        },
+        {
+          "url": "https://www.climatecurve.org/kcp",
+          "checkedOn": "2026-12-22",
+          "fields": [
+            "award",
+            "application"
+          ],
+          "note": "The prize page says 10 winners are awarded $50,000 each and links to the application portal."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "unknowns"
+      ],
+      "at": 0,
+      "removed": [
+        "Confirmed next cycle, award terms, eligibility and deadline"
+      ],
+      "added": [
+        "The prize page does not name the currency of the $50,000 awards."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://kcp-conduit.org/apply/kcp/",
+          "title": "Keeling Curve Prize application portal",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "url": "https://www.climatecurve.org/faq",
+          "title": "Frequently asked questions | Climate Curve",
+          "checkedOn": "2026-12-22"
+        },
+        {
+          "url": "https://www.climatecurve.org/kcp",
+          "title": "Keeling Curve Prize | Climate Curve",
+          "checkedOn": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "a33850e93ac209920df12aeecc6fdf5dad081f5a4f7ac4e06b335f35135bf299",
+  "sources": [
+    {
+      "url": "https://kcp-conduit.org/apply/kcp/",
+      "title": "Keeling Curve Prize application portal",
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "url": "https://www.climatecurve.org/faq",
+      "title": "Frequently asked questions | Climate Curve",
+      "checkedOn": "2026-12-22"
+    },
+    {
+      "url": "https://www.climatecurve.org/kcp",
+      "title": "Keeling Curve Prize | Climate Curve",
+      "checkedOn": "2026-12-22"
+    }
+  ],
+  "screening": {
+    "conditions": [
+      {
+        "id": "keeling-curve-prize-dec22-1",
+        "fundId": "local-climate-curve",
+        "programId": "keeling-curve-prize",
+        "category": "stage",
+        "requirement": "The project, startup, initiative or program must be active now and already produce results in reducing, avoiding or sequestering greenhouse gas emissions.",
+        "sourceUrl": "https://www.climatecurve.org/faq",
+        "checkedOn": "2026-12-22",
+        "kind": "prerequisite"
+      },
+      {
+        "id": "keeling-curve-prize-dec22-2",
+        "fundId": "local-climate-curve",
+        "programId": "keeling-curve-prize",
+        "category": "manual",
+        "requirement": "Applications must be in English, complete and written by the applicant. Generating or substantially editing the application with AI tools can lead to disqualification.",
+        "sourceUrl": "https://www.climatecurve.org/faq",
+        "checkedOn": "2026-12-22",
+        "kind": "prerequisite"
+      },
+      {
+        "id": "keeling-curve-prize-dec22-3",
+        "fundId": "local-climate-curve",
+        "programId": "keeling-curve-prize",
+        "category": "geography",
+        "requirement": "United States sanctions apply. Check the published country restrictions before applying.",
+        "sourceUrl": "https://www.climatecurve.org/faq",
+        "checkedOn": "2026-12-22",
+        "kind": "prerequisite"
+      }
+    ],
+    "rules": []
+  },
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        63,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "applicants",
+            "types"
+          ],
+          "at": 0,
+          "removed": [],
+          "added": [
+            "Entrepreneurs and startups",
+            "University research groups",
+            "Nonprofits",
+            "Community leaders",
+            "Teams inside large companies or organizations"
+          ]
+        },
+        {
+          "keys": [
+            "applicants",
+            "requirements"
+          ],
+          "at": 0,
+          "removed": [],
+          "added": [
+            "The project, startup, initiative or program must be active now and already produce results in reducing, avoiding or sequestering greenhouse gas emissions.",
+            "Applications must be in English, complete and written by the applicant. Generating or substantially editing the application with AI tools can lead to disqualification.",
+            "United States sanctions apply. Check the published country restrictions before applying."
+          ]
+        },
+        {
+          "keys": [
+            "applicants",
+            "exclusions"
+          ],
+          "at": 0,
+          "removed": [],
+          "added": [
+            "Past work, unimplemented ideas and untested hypotheses."
+          ]
+        },
+        {
+          "keys": [
+            "award",
+            "basis"
+          ],
+          "before": "historical",
+          "after": "current_offer"
+        },
+        {
+          "keys": [
+            "award",
+            "note"
+          ],
+          "before": "",
+          "after": "Ten winners receive $50,000 each. The page prints only a dollar sign, so the currency and matching bounds stay unset."
+        },
+        {
+          "keys": [
+            "application",
+            "route"
+          ],
+          "before": "closed",
+          "after": "open"
+        },
+        {
+          "keys": [
+            "application",
+            "url"
+          ],
+          "before": "https://www.climatecurve.org/applications-closed",
+          "after": "https://kcp-conduit.org/apply/kcp/"
+        },
+        {
+          "keys": [
+            "application",
+            "opensOn"
+          ],
+          "before": null,
+          "after": "2026-11-01"
+        },
+        {
+          "keys": [
+            "application",
+            "closesOn"
+          ],
+          "before": null,
+          "after": "2027-01-15"
+        },
+        {
+          "keys": [
+            "application",
+            "deadlineInstant"
+          ],
+          "before": null,
+          "after": "2027-01-16T11:59:00Z"
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Official site and application portal currently closed. Site describes annual November 1 opening; no dated new call inferred from that recurrence.",
+          "after": "The portal closes January 15, 2027 at 11:59 PM UTC-12:00. It may close sooner, once 500 eligible and complete applications are in, so apply early. Applicants request an account first. Twenty finalists are due in spring 2027 and ten winners in July. The older applications-closed page is still online, but the prize page links to this portal."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://kcp-conduit.org/apply/kcp/",
+              "checkedOn": "2026-12-22",
+              "fields": [
+                "application"
+              ],
+              "note": "The portal invites applications for the 2027 prize and gives January 15, 2027 at 11:59 PM UTC-12:00 or the 500 application cap."
+            },
+            {
+              "url": "https://www.climatecurve.org/faq",
+              "checkedOn": "2026-12-22",
+              "fields": [
+                "application",
+                "applicants",
+                "unknowns"
+              ],
+              "note": "The timeline gives a November 1, 2026 opening. The answers cover who can apply, active projects, English, AI use and sanctions."
+            },
+            {
+              "url": "https://www.climatecurve.org/kcp",
+              "checkedOn": "2026-12-22",
+              "fields": [
+                "award",
+                "application"
+              ],
+              "note": "The prize page says 10 winners are awarded $50,000 each and links to the application portal."
+            }
+          ]
+        },
+        {
+          "keys": [
+            "unknowns"
+          ],
+          "at": 0,
+          "removed": [
+            "Confirmed next cycle, award terms, eligibility and deadline"
+          ],
+          "added": [
+            "The prize page does not name the currency of the $50,000 awards."
+          ]
+        }
+      ],
+      "beforeSha256": "6277068ba791e8885d7315857eace835145bbe4ab92094245394b5802979116e",
+      "afterSha256": "f2caea0a538ccdea0aa76bb948f82b001cbe6beb6d0bda1d5bca321a2b4a68a8"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        63,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://kcp-conduit.org/apply/kcp/",
+              "title": "Keeling Curve Prize application portal",
+              "checkedOn": "2026-12-22"
+            },
+            {
+              "url": "https://www.climatecurve.org/faq",
+              "title": "Frequently asked questions | Climate Curve",
+              "checkedOn": "2026-12-22"
+            },
+            {
+              "url": "https://www.climatecurve.org/kcp",
+              "title": "Keeling Curve Prize | Climate Curve",
+              "checkedOn": "2026-12-22"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "5e66d0405945e33ca87cd7fec94ff0add271759e9fd5948935675849ef2878cf",
+      "afterSha256": "ad678ea9318ad7592317c34b7f1bf5439c82e8c43a9389f6570ab35974130d14"
+    },
+    {
+      "path": "research/program-conditions.json",
+      "keys": [
+        "conditions"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 1305,
+          "removed": [],
+          "added": [
+            {
+              "id": "keeling-curve-prize-dec22-1",
+              "fundId": "local-climate-curve",
+              "programId": "keeling-curve-prize",
+              "category": "stage",
+              "requirement": "The project, startup, initiative or program must be active now and already produce results in reducing, avoiding or sequestering greenhouse gas emissions.",
+              "sourceUrl": "https://www.climatecurve.org/faq",
+              "checkedOn": "2026-12-22",
+              "kind": "prerequisite"
+            },
+            {
+              "id": "keeling-curve-prize-dec22-2",
+              "fundId": "local-climate-curve",
+              "programId": "keeling-curve-prize",
+              "category": "manual",
+              "requirement": "Applications must be in English, complete and written by the applicant. Generating or substantially editing the application with AI tools can lead to disqualification.",
+              "sourceUrl": "https://www.climatecurve.org/faq",
+              "checkedOn": "2026-12-22",
+              "kind": "prerequisite"
+            },
+            {
+              "id": "keeling-curve-prize-dec22-3",
+              "fundId": "local-climate-curve",
+              "programId": "keeling-curve-prize",
+              "category": "geography",
+              "requirement": "United States sanctions apply. Check the published country restrictions before applying.",
+              "sourceUrl": "https://www.climatecurve.org/faq",
+              "checkedOn": "2026-12-22",
+              "kind": "prerequisite"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "44ad60351295b67f934e8a9251f3766c1a9646a5fe92715670d5630fdce1e5ab",
+      "afterSha256": "b2a079bb578f33a0a9be66df10214d4d967c3e5af980a2b9cd01481c7e92bf83"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/program-conditions.json": "ecd5cfb9d46b4b776177aa924a39b8d1e2f7d1755920b86eab0793e2359d6e46",
+    "research/supplemental-funders.json": "95d954dcd77842ef53db370c3b3b019cb1103c86c93cb64f2d6b9b3fd6de7590"
+  },
+  "expectedFundSha256": "7d3cf9d9e73e186bbce9dc762d6f631c5d0a927f87cf5aaf7f8f281f194d4b7e",
+  "priorFundRecord": {
+    "id": "local-climate-curve",
+    "name": "Climate Curve",
+    "displayName": "Climate Curve",
+    "program": "Keeling Curve Prize",
+    "description": "Funding and support for Climate mitigation, Decarbonization. See each program for availability, conditions and unresolved terms.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Climate mitigation",
+      "Decarbonization"
+    ],
+    "regions": [],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://www.climatecurve.org/applications-closed",
+    "evidenceUrl": "https://www.climatecurve.org/applications-closed",
+    "additionalSources": [
+      "https://kcp-conduit.org/apply/kcp/"
+    ],
+    "sourceUrl": "https://www.climatecurve.org/applications-closed",
+    "access": "closed",
+    "accessDetail": "Official site and application portal currently closed. Site describes annual November 1 opening; no dated new call inferred from that recurrence.",
+    "amount": "Award size not established",
+    "timing": "Official site and application portal currently closed. Site describes annual November 1 opening; no dated new call inferred from that recurrence.",
+    "deadlineDate": null,
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-29",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "history-verification-2026-10-29",
+      "candidateId": "history-lead-043",
+      "upstreamRecordId": null,
+      "aliases": "Climate Curve"
+    },
+    "enrichment": {
+      "sourceRecordId": "local-climate-curve",
+      "researchedOn": "2026-10-29",
+      "name": "Climate Curve",
+      "summary": "Funding and support for Climate mitigation, Decarbonization. See each program for availability, conditions and unresolved terms.",
+      "themes": [
+        "Climate mitigation",
+        "Decarbonization"
+      ],
+      "regions": [],
+      "programs": [
+        {
+          "id": "keeling-curve-prize",
+          "name": "Keeling Curve Prize",
+          "instrument": "prize",
+          "focus": [
+            "Climate mitigation",
+            "Decarbonization"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "No exhaustive applicant or work-country eligibility list established.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [],
+            "fiscalSponsorship": "unknown",
+            "requirements": [],
+            "exclusions": []
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "historical",
+            "note": ""
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://www.climatecurve.org/applications-closed",
+            "opensOn": null,
+            "closesOn": null,
+            "deadlineInstant": null,
+            "note": "Official site and application portal currently closed. Site describes annual November 1 opening; no dated new call inferred from that recurrence."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "focus",
+                "application"
+              ],
+              "url": "https://www.climatecurve.org/applications-closed",
+              "note": "Official program evidence for the stated terms; limits and source conflicts remain in application notes and unknowns.",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "fields": [
+                "application"
+              ],
+              "url": "https://kcp-conduit.org/apply/kcp/",
+              "note": "Supplementary official context; see application notes for the source comparison.",
+              "checkedOn": "2026-10-29"
+            }
+          ],
+          "unknowns": [
+            "Confirmed next cycle, award terms, eligibility and deadline",
+            "Fiscal sponsorship not established"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.climatecurve.org/applications-closed",
+          "title": "Keeling Curve Prize — between rounds",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://kcp-conduit.org/apply/kcp/",
+          "title": "Keeling Curve Prize — between rounds — supplementary official evidence",
+          "checkedOn": "2026-10-29"
+        }
+      ],
+      "researchNotes": "Public official-source review of historical leads. This records the named programs only; closed rounds and unresolved terms remain explicit.",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Climate mitigation",
+        "Decarbonization"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://www.climatecurve.org/applications-closed",
+          "note": "Official program scope; detailed terms are attached to each program.",
+          "checkedOn": "2026-10-29"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "keeling-curve-prize"
+  }
+}

@@ -1,0 +1,570 @@
+{
+  "version": 2,
+  "id": "2026-12-22-wikimedia-rapid-fund-cycle-4",
+  "fundId": "rece79DyyxR5xz6Ik",
+  "programId": "legacy-rapid-fund",
+  "reviewedOn": "2026-12-22",
+  "reason": "Cycle 4 is the next published deadline after the closed cycle 3.",
+  "changedFields": [
+    "award",
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.closesOn",
+    "application.note",
+    "application.route",
+    "award.basis",
+    "unknowns"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        "https://meta.wikimedia.org/wiki/Grants:Project/Rapid"
+      ]
+    },
+    {
+      "keys": [
+        "access"
+      ],
+      "before": "closed",
+      "after": "open"
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Cycle 3 cutoff November 1, 2026 has passed. Owner publishes February 1, 2027 for distinct cycle 4, held for a separate round review.",
+      "after": "Cycle 4 closes February 1, 2027 and is reviewed from February 2 to March 2. Cycle 5 closes April 1, 2027. No cutoff time or timezone is printed. Applicants in India use a separate route."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Cycle 3 cutoff November 1, 2026 has passed. Owner publishes February 1, 2027 for distinct cycle 4, held for a separate round review.",
+      "after": "Cycle 4 closes February 1, 2027 and is reviewed from February 2 to March 2. Cycle 5 closes April 1, 2027. No cutoff time or timezone is printed. Applicants in India use a separate route."
+    },
+    {
+      "keys": [
+        "deadlineDate"
+      ],
+      "before": "2026-11-01",
+      "after": "2027-02-01"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "award",
+        "basis"
+      ],
+      "before": "historical",
+      "after": "current_offer"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "route"
+      ],
+      "before": "closed",
+      "after": "open"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "closesOn"
+      ],
+      "before": "2026-11-01",
+      "after": "2027-02-01"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Cycle 3 cutoff November 1, 2026 has passed. Owner publishes February 1, 2027 for distinct cycle 4, held for a separate round review.",
+      "after": "Cycle 4 closes February 1, 2027 and is reviewed from February 2 to March 2. Cycle 5 closes April 1, 2027. No cutoff time or timezone is printed. Applicants in India use a separate route."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 3,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+          "checkedOn": "2026-12-22",
+          "fields": [
+            "application",
+            "award.basis",
+            "unknowns"
+          ],
+          "note": "The page lists cycle 4 with a February 1, 2027 deadline, cycle 5 with April 1, grants of USD 500 to 5,000 and projects of 1 to 12 months."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "unknowns"
+      ],
+      "at": 2,
+      "removed": [
+        "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+      ],
+      "added": [
+        "Deadline time and timezone"
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 3,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+          "title": "Grants:Project/Rapid | Meta-Wiki",
+          "checkedOn": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "fada5a60b7f7ca10cb5675fc5cca395a70b38b59cc55fa080575a9db4c4edc6d",
+  "sources": [
+    {
+      "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+      "title": "Grants:Project/Rapid | Meta-Wiki",
+      "checkedOn": "2026-12-22"
+    }
+  ],
+  "screening": {
+    "conditions": [
+      {
+        "id": "legacy-rapid-fund-dec22-1",
+        "fundId": "rece79DyyxR5xz6Ik",
+        "programId": "legacy-rapid-fund",
+        "category": "membership",
+        "requirement": "Be a Wikimedia community member or part of a Wikimedia group or organization, or include active community members on the team.",
+        "sourceUrl": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+        "checkedOn": "2026-12-22",
+        "kind": "prerequisite"
+      },
+      {
+        "id": "legacy-rapid-fund-dec22-2",
+        "fundId": "rece79DyyxR5xz6Ik",
+        "programId": "legacy-rapid-fund",
+        "category": "manual",
+        "requirement": "Show recent contributions to the target Wikimedia project and experience organizing or training. Team members can cover this.",
+        "sourceUrl": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+        "checkedOn": "2026-12-22",
+        "kind": "prerequisite"
+      },
+      {
+        "id": "legacy-rapid-fund-dec22-3",
+        "fundId": "rece79DyyxR5xz6Ik",
+        "programId": "legacy-rapid-fund",
+        "category": "geography",
+        "requirement": "Applicants in India cannot use this fund. Check the regional routes for Nigeria and for Central and Eastern Europe.",
+        "sourceUrl": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+        "checkedOn": "2026-12-22",
+        "kind": "prerequisite"
+      }
+    ],
+    "rules": []
+  },
+  "edits": [
+    {
+      "path": "research/expanded-1.json",
+      "keys": [
+        180,
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "award",
+            "basis"
+          ],
+          "before": "historical",
+          "after": "current_offer"
+        },
+        {
+          "keys": [
+            "application",
+            "route"
+          ],
+          "before": "closed",
+          "after": "open"
+        },
+        {
+          "keys": [
+            "application",
+            "closesOn"
+          ],
+          "before": "2026-11-01",
+          "after": "2027-02-01"
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Cycle 3 cutoff November 1, 2026 has passed. Owner publishes February 1, 2027 for distinct cycle 4, held for a separate round review.",
+          "after": "Cycle 4 closes February 1, 2027 and is reviewed from February 2 to March 2. Cycle 5 closes April 1, 2027. No cutoff time or timezone is printed. Applicants in India use a separate route."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 3,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+              "checkedOn": "2026-12-22",
+              "fields": [
+                "application",
+                "award.basis",
+                "unknowns"
+              ],
+              "note": "The page lists cycle 4 with a February 1, 2027 deadline, cycle 5 with April 1, grants of USD 500 to 5,000 and projects of 1 to 12 months."
+            }
+          ]
+        },
+        {
+          "keys": [
+            "unknowns"
+          ],
+          "at": 2,
+          "removed": [
+            "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+          ],
+          "added": [
+            "Deadline time and timezone"
+          ]
+        }
+      ],
+      "beforeSha256": "dc347457bf9af01b3672f3c45733cd9bbc335b79b120ea0d35cc939731e93410",
+      "afterSha256": "10315b3c7fc83754cacde44dce803c715d958c033ce908235bedfb55cc794a8d"
+    },
+    {
+      "path": "research/expanded-1.json",
+      "keys": [
+        180,
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 3,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+              "title": "Grants:Project/Rapid | Meta-Wiki",
+              "checkedOn": "2026-12-22"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "022dd5e1d6fed9149e4f225c7b448d0ffe7c6dd84754896a85eabf519f57e10c",
+      "afterSha256": "2a5cc29457448370a3cc3913bd126a9dd4437bc69980ac79e9cbf7ee2e4e593e"
+    },
+    {
+      "path": "research/program-conditions.json",
+      "keys": [
+        "conditions"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 1310,
+          "removed": [],
+          "added": [
+            {
+              "id": "legacy-rapid-fund-dec22-1",
+              "fundId": "rece79DyyxR5xz6Ik",
+              "programId": "legacy-rapid-fund",
+              "category": "membership",
+              "requirement": "Be a Wikimedia community member or part of a Wikimedia group or organization, or include active community members on the team.",
+              "sourceUrl": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+              "checkedOn": "2026-12-22",
+              "kind": "prerequisite"
+            },
+            {
+              "id": "legacy-rapid-fund-dec22-2",
+              "fundId": "rece79DyyxR5xz6Ik",
+              "programId": "legacy-rapid-fund",
+              "category": "manual",
+              "requirement": "Show recent contributions to the target Wikimedia project and experience organizing or training. Team members can cover this.",
+              "sourceUrl": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+              "checkedOn": "2026-12-22",
+              "kind": "prerequisite"
+            },
+            {
+              "id": "legacy-rapid-fund-dec22-3",
+              "fundId": "rece79DyyxR5xz6Ik",
+              "programId": "legacy-rapid-fund",
+              "category": "geography",
+              "requirement": "Applicants in India cannot use this fund. Check the regional routes for Nigeria and for Central and Eastern Europe.",
+              "sourceUrl": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+              "checkedOn": "2026-12-22",
+              "kind": "prerequisite"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "fa54ab36e90f4cbfccac91e04e21e5ffeac9e5537bbb89185b90cbd9f28a7dc5",
+      "afterSha256": "ec8f959ffdc71f8e8c549eb3647915619f1fcbb766f87d0e1d7045b0f6129247"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/expanded-1.json": "76818b340aa59bc39a6ad1f0ec315ca782c847150dad926e5115726e70dc3f85",
+    "research/program-conditions.json": "a29fe5bd7191af7a79847955762f8a2de2f346372e4778f38179c19636da704b"
+  },
+  "expectedFundSha256": "9b27780ef792af71f261221e5795c10cd8805271893592a2d108802bbba5f8c1",
+  "priorFundRecord": {
+    "id": "rece79DyyxR5xz6Ik",
+    "name": "Wikimedia Foundation",
+    "displayName": "Wikimedia Foundation",
+    "program": "Rapid Fund",
+    "description": "Supports Wikimedia community work expanding free and open knowledge, including small projects, community organizing and contributions to Wikimedia platforms.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Science & technology",
+      "Education & childhood development",
+      "Governance & civic engagement"
+    ],
+    "regions": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "North America",
+      "Latin America & Caribbean",
+      "Middle East",
+      "Oceania"
+    ],
+    "approaches": [
+      "Communities of practice",
+      "Equity",
+      "Justice",
+      "Rights",
+      "Power",
+      "Wellbeing",
+      "Inclusion",
+      "Participatory",
+      "Collaboration",
+      "Field-building",
+      "Systems change",
+      "Ecosystems",
+      "Narrative change",
+      "Trust",
+      "Relationships",
+      "Solidarity",
+      "Weaving",
+      "Networks-of-networks",
+      "Bridging"
+    ],
+    "grantBands": [
+      "Small"
+    ],
+    "website": "https://wikimediafoundation.org/",
+    "evidenceUrl": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+    "additionalSources": [
+      "https://meta.wikimedia.org/wiki/Grants:Programs/Wikimedia_Community_Fund/Rapid_Fund",
+      "https://meta.wikimedia.org/wiki/Grants:Project/Rapid"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "closed",
+    "accessDetail": "Cycle 3 cutoff November 1, 2026 has passed. Owner publishes February 1, 2027 for distinct cycle 4, held for a separate round review.",
+    "amount": "US$500–5,000 equivalent per project, paid in local currency; annual applicant caps are separate.",
+    "timing": "Cycle 3 cutoff November 1, 2026 has passed. Owner publishes February 1, 2027 for distinct cycle 4, held for a separate round review.",
+    "deadlineDate": "2026-11-01",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [
+      "Geographic detail field contains reach/membership notes"
+    ],
+    "fieldsFilled": 12,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "rece79DyyxR5xz6Ik",
+      "researchedOn": "2026-10-15",
+      "name": "Wikimedia Foundation",
+      "summary": "Supports Wikimedia community work expanding free and open knowledge, including small projects, community organizing and contributions to Wikimedia platforms.",
+      "themes": [],
+      "regions": [
+        "Africa",
+        "Asia",
+        "Europe",
+        "North America",
+        "Latin America & Caribbean",
+        "Middle East",
+        "Oceania"
+      ],
+      "focus": [
+        "free knowledge",
+        "Wikimedia communities",
+        "open content"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "legacy-rapid-fund",
+          "name": "Rapid Fund",
+          "instrument": "grant",
+          "focus": [
+            "Wikimedia projects",
+            "free knowledge"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Regional alternatives apply: India, Nigeria and most CEE nontechnical projects use different routes.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "individuals",
+              "groups",
+              "Wikimedia affiliates",
+              "organizations"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Wikimedia-focused project; relevant contribution and organizing experience or active community involvement.",
+              "Future project lasting1–12months; compliance and community conduct requirements apply."
+            ],
+            "exclusions": [
+              "Applicants based in India or Nigeria for this Rapid Fund route.",
+              "Third-party website improvements, paid editing, lobbying and proposed research."
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": 500,
+            "max": 5000,
+            "durationMonths": null,
+            "basis": "historical",
+            "note": "US$500–5,000 equivalent per project, paid in local currency; annual applicant caps are separate."
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+            "opensOn": null,
+            "closesOn": "2026-11-01",
+            "deadlineInstant": null,
+            "note": "Cycle 3 cutoff November 1, 2026 has passed. Owner publishes February 1, 2027 for distinct cycle 4, held for a separate round review."
+          },
+          "costs": {
+            "supported": [
+              "Project delivery",
+              "Project-related travel",
+              "Eligible shared equipment"
+            ],
+            "excluded": [
+              "Conference travel scholarships",
+              "Open-access publication fees"
+            ]
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.application",
+                "programs.0.applicants",
+                "programs.0.geography",
+                "programs.0.award",
+                "programs.0.costs"
+              ],
+              "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+              "note": "Official guidance establishes the access and conditions recorded; missing values remain unverified.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "fields": [
+                "programs.0.focus"
+              ],
+              "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+              "note": "The reviewed official funder or program overview supports the listed focus.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+              "checkedOn": "2026-12-03",
+              "fields": [
+                "application",
+                "unknowns",
+                "award.basis"
+              ],
+              "note": "Cycle 3 cutoff November 1, 2026 has passed. Owner publishes February 1, 2027 for distinct cycle 4, held for a separate round review."
+            }
+          ],
+          "unknowns": [
+            "Check region, conduct, existing grants, sponsorship and youth-safety rules.",
+            "Fiscal sponsor acceptability not inferred from on-behalf restrictions.",
+            "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+          "title": "Wikimedia Foundation — Rapid Fund",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://meta.wikimedia.org/wiki/Grants:Programs/Wikimedia_Community_Fund/Rapid_Fund",
+          "title": "Wikimedia Rapid Fund — original official URL, redirects to Grants:Project/Rapid",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+          "title": "Rapid Fund: freshness review",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus"
+          ],
+          "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+          "note": "Supports Wikimedia community work expanding free and open knowledge, including small projects, community organizing and contributions to Wikimedia platforms.",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "Rapid Fund applicant-base exclusions apply to that program only; regional and national programs have distinct routes."
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "legacy-rapid-fund"
+  }
+}

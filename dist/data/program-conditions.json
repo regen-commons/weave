@@ -264,26 +264,6 @@
       "requirement": "Specified UK postcode prefixes; confirm the exact programme area."
     },
     {
-      "fundId": "recAZhC8LmcCyhMB2",
-      "programId": "outdoor-learning-leader-grant",
-      "sourceUrl": "https://ernestcooktrust.org.uk/wp-content/uploads/OLLGrant-10.2026-for-expressions-of-interest.pdf",
-      "checkedOn": "2026-10-16",
-      "id": "local-applicantBaseCountry-fcaaaefb75",
-      "category": "geography",
-      "kind": "prerequisite",
-      "requirement": "Specified UK postcode prefixes; confirm the exact programme area."
-    },
-    {
-      "fundId": "recAZhC8LmcCyhMB2",
-      "programId": "outdoor-learning-leader-grant",
-      "sourceUrl": "https://ernestcooktrust.org.uk/wp-content/uploads/OLLGrant-10.2026-for-expressions-of-interest.pdf",
-      "checkedOn": "2026-10-16",
-      "id": "local-benefitCountries-684751c7b5",
-      "category": "geography",
-      "kind": "prerequisite",
-      "requirement": "CA, LA, GL, SN, BS or LE postcode areas; verify the funded component."
-    },
-    {
       "fundId": "recc3etQL3z6CaqqF",
       "programId": "sff-rapid-response-movement",
       "sourceUrl": "https://sff.org/what-we-do/funding/rrf/",
@@ -700,26 +680,6 @@
       "category": "geography",
       "requirement": "Global program; legal and country exclusions need detailed applicant-guide review.",
       "sourceUrl": "https://www.icann.org/en/grant-program",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-nten",
-      "programId": "nten-pizzigati",
-      "id": "nten-pizzigati-requirement-1",
-      "category": "applicant_model",
-      "requirement": "OSI-compatible open source; free distribution; at least one nonprofit user and broader potential",
-      "sourceUrl": "https://www.nten.org/change/pizzigati-prize",
-      "checkedOn": "2026-10-29",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "local-nten",
-      "programId": "nten-pizzigati",
-      "id": "nten-pizzigati-requirement-2",
-      "category": "geography",
-      "requirement": "No explicit applicant-country restriction established in reviewed page.",
-      "sourceUrl": "https://www.nten.org/change/pizzigati-prize",
       "checkedOn": "2026-10-29",
       "kind": "prerequisite"
     },
@@ -13031,6 +12991,156 @@
       "requirement": "Include the host letter, partner letters where applicable, budget, work plan, CVs, data plan, screening checklist and declaration. Disclose ethics, intellectual property and conflicts of interest.",
       "sourceUrl": "https://cms.gnrf.gov.gh/sites/default/files/2026-12/GNRF_SGCI3_Call_AENR_FINAL_30Nov26.pdf",
       "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "keeling-curve-prize-dec22-1",
+      "fundId": "local-climate-curve",
+      "programId": "keeling-curve-prize",
+      "category": "stage",
+      "requirement": "The project, startup, initiative or program must be active now and already produce results in reducing, avoiding or sequestering greenhouse gas emissions.",
+      "sourceUrl": "https://www.climatecurve.org/faq",
+      "checkedOn": "2026-12-22",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "keeling-curve-prize-dec22-2",
+      "fundId": "local-climate-curve",
+      "programId": "keeling-curve-prize",
+      "category": "manual",
+      "requirement": "Applications must be in English, complete and written by the applicant. Generating or substantially editing the application with AI tools can lead to disqualification.",
+      "sourceUrl": "https://www.climatecurve.org/faq",
+      "checkedOn": "2026-12-22",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "keeling-curve-prize-dec22-3",
+      "fundId": "local-climate-curve",
+      "programId": "keeling-curve-prize",
+      "category": "geography",
+      "requirement": "United States sanctions apply. Check the published country restrictions before applying.",
+      "sourceUrl": "https://www.climatecurve.org/faq",
+      "checkedOn": "2026-12-22",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "awesome-conservation-climate-dec22-1",
+      "fundId": "local-awesome",
+      "programId": "awesome-conservation-climate",
+      "category": "stage",
+      "requirement": "The idea is innovative and close to being carried out, and a grant of $1000 or less decides whether it happens.",
+      "sourceUrl": "https://www.awesomefoundation.org/en/chapters/conservationandclimate",
+      "checkedOn": "2026-12-22",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "awesome-conservation-climate-dec22-2",
+      "fundId": "local-awesome",
+      "programId": "awesome-conservation-climate",
+      "category": "manual",
+      "requirement": "Apply in English and hold, or be able to open, a PayPal, Wise or Venmo account to receive the grant.",
+      "sourceUrl": "https://www.awesomefoundation.org/en/chapters/conservationandclimate",
+      "checkedOn": "2026-12-22",
+      "kind": "prerequisite"
+    },
+    {
+      "fundId": "local-nten",
+      "programId": "nten-pizzigati",
+      "id": "nten-pizzigati-requirement-1",
+      "category": "applicant_model",
+      "requirement": "OSI-compatible open source; free distribution; at least one nonprofit user and broader potential",
+      "sourceUrl": "https://www.nten.org/change/pizzigati-prize",
+      "checkedOn": "2026-12-22",
+      "kind": "prerequisite"
+    },
+    {
+      "fundId": "local-nten",
+      "programId": "nten-pizzigati",
+      "id": "nten-pizzigati-requirement-2",
+      "category": "geography",
+      "requirement": "No explicit applicant-country restriction established in reviewed page.",
+      "sourceUrl": "https://www.nten.org/change/pizzigati-prize",
+      "checkedOn": "2026-12-22",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "legacy-rapid-fund-dec22-1",
+      "fundId": "rece79DyyxR5xz6Ik",
+      "programId": "legacy-rapid-fund",
+      "category": "membership",
+      "requirement": "Be a Wikimedia community member or part of a Wikimedia group or organization, or include active community members on the team.",
+      "sourceUrl": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+      "checkedOn": "2026-12-22",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "legacy-rapid-fund-dec22-2",
+      "fundId": "rece79DyyxR5xz6Ik",
+      "programId": "legacy-rapid-fund",
+      "category": "manual",
+      "requirement": "Show recent contributions to the target Wikimedia project and experience organizing or training. Team members can cover this.",
+      "sourceUrl": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+      "checkedOn": "2026-12-22",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "legacy-rapid-fund-dec22-3",
+      "fundId": "rece79DyyxR5xz6Ik",
+      "programId": "legacy-rapid-fund",
+      "category": "geography",
+      "requirement": "Applicants in India cannot use this fund. Check the regional routes for Nigeria and for Central and Eastern Europe.",
+      "sourceUrl": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+      "checkedOn": "2026-12-22",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "fy27-youth-environmental-education-track1-dec22-1",
+      "fundId": "recW0qENgVtZUExIs",
+      "programId": "fy27-youth-environmental-education-track1",
+      "category": "geography",
+      "requirement": "Work in Maryland or in the Chesapeake Bay watershed parts of the District of Columbia, Delaware, Pennsylvania, Virginia or West Virginia.",
+      "sourceUrl": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf",
+      "checkedOn": "2026-12-22",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "fy27-youth-environmental-education-track2-dec22-1",
+      "fundId": "recW0qENgVtZUExIs",
+      "programId": "fy27-youth-environmental-education-track2",
+      "category": "geography",
+      "requirement": "Work in Maryland or in the Chesapeake Bay watershed parts of the District of Columbia, Delaware, Pennsylvania, Virginia or West Virginia.",
+      "sourceUrl": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf",
+      "checkedOn": "2026-12-22",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "fy27-youth-environmental-education-track3-dec22-1",
+      "fundId": "recW0qENgVtZUExIs",
+      "programId": "fy27-youth-environmental-education-track3",
+      "category": "geography",
+      "requirement": "Work in Maryland or in the Chesapeake Bay watershed parts of the District of Columbia, Delaware, Pennsylvania, Virginia or West Virginia.",
+      "sourceUrl": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf",
+      "checkedOn": "2026-12-22",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "fy27-youth-environmental-education-track4-dec22-1",
+      "fundId": "recW0qENgVtZUExIs",
+      "programId": "fy27-youth-environmental-education-track4",
+      "category": "geography",
+      "requirement": "Work in Maryland or in the Chesapeake Bay watershed parts of the District of Columbia, Delaware, Pennsylvania, Virginia or West Virginia.",
+      "sourceUrl": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf",
+      "checkedOn": "2026-12-22",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "fy27-youth-environmental-education-track4-dec22-2",
+      "fundId": "recW0qENgVtZUExIs",
+      "programId": "fy27-youth-environmental-education-track4",
+      "category": "manual",
+      "requirement": "Schools without Title 1 status, or with fewer than half of students on free and reduced meals, must match at least half of the outdoor field experience costs.",
+      "sourceUrl": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf",
+      "checkedOn": "2026-12-22",
       "kind": "prerequisite"
     }
   ]
