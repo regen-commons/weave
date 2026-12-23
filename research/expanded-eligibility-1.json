@@ -181,18 +181,6 @@
       "checkedOn": "2026-10-15"
     },
     {
-      "fundId": "recW0qENgVtZUExIs",
-      "programId": "fy27-youth-environmental-education-track1",
-      "field": "applicantType",
-      "operator": "exclude",
-      "values": [
-        "business"
-      ],
-      "reason": "The FY27 Youth Environmental Education RFP explicitly excludes for-profit organizations.",
-      "sourceUrl": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-1_Final_6.23.26.pdf",
-      "checkedOn": "2026-10-15"
-    },
-    {
       "fundId": "recIHYWXmBakUeMjs",
       "programId": "survivor-leadership-fund-nepal2026",
       "field": "applicantBaseCountry",

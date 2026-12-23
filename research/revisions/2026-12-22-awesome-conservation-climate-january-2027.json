@@ -1,0 +1,521 @@
+{
+  "version": 2,
+  "id": "2026-12-22-awesome-conservation-climate-january-2027",
+  "fundId": "local-awesome",
+  "programId": "awesome-conservation-climate",
+  "reviewedOn": "2026-12-22",
+  "reason": "The chapter accepts applications for its January 29, 2027 deadline.",
+  "changedFields": [
+    "award",
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.closesOn",
+    "application.note",
+    "application.route",
+    "award.basis",
+    "unknowns"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        "https://www.awesomefoundation.org/en/chapters/conservationandclimate"
+      ]
+    },
+    {
+      "keys": [
+        "access"
+      ],
+      "before": "closed",
+      "after": "open"
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Chapter lists November 27, 2026 followed by January 29, 2027. Retire the passed application period; next round held for full review.",
+      "after": "The next deadline is January 29, 2027. Later 2027 deadlines are March 26, May 28, July 30, September 24 and November 26. No cutoff time or timezone is printed."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Chapter lists November 27, 2026 followed by January 29, 2027. Retire the passed application period; next round held for full review.",
+      "after": "The next deadline is January 29, 2027. Later 2027 deadlines are March 26, May 28, July 30, September 24 and November 26. No cutoff time or timezone is printed."
+    },
+    {
+      "keys": [
+        "deadlineDate"
+      ],
+      "before": "2026-11-27",
+      "after": "2027-01-29"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "award",
+        "basis"
+      ],
+      "before": "historical",
+      "after": "current_offer"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "route"
+      ],
+      "before": "closed",
+      "after": "open"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "closesOn"
+      ],
+      "before": "2026-11-27",
+      "after": "2027-01-29"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Chapter lists November 27, 2026 followed by January 29, 2027. Retire the passed application period; next round held for full review.",
+      "after": "The next deadline is January 29, 2027. Later 2027 deadlines are March 26, May 28, July 30, September 24 and November 26. No cutoff time or timezone is printed."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 3,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.awesomefoundation.org/en/chapters/conservationandclimate",
+          "checkedOn": "2026-12-22",
+          "fields": [
+            "application",
+            "award.basis",
+            "unknowns"
+          ],
+          "note": "The chapter lists its 2027 deadlines, the tipping point of $1000 or less, payment accounts and the English requirement."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "unknowns"
+      ],
+      "at": 3,
+      "removed": [
+        "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+      ],
+      "added": []
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 3,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.awesomefoundation.org/en/chapters/conservationandclimate",
+          "title": "Conservation and Climate | The Awesome Foundation",
+          "checkedOn": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "9104ea89fc5cfef9bea3c383d027c9064e029c3ef483289ee9256287f324d7ae",
+  "sources": [
+    {
+      "url": "https://www.awesomefoundation.org/en/chapters/conservationandclimate",
+      "title": "Conservation and Climate | The Awesome Foundation",
+      "checkedOn": "2026-12-22"
+    }
+  ],
+  "screening": {
+    "conditions": [
+      {
+        "id": "awesome-conservation-climate-dec22-1",
+        "fundId": "local-awesome",
+        "programId": "awesome-conservation-climate",
+        "category": "stage",
+        "requirement": "The idea is innovative and close to being carried out, and a grant of $1000 or less decides whether it happens.",
+        "sourceUrl": "https://www.awesomefoundation.org/en/chapters/conservationandclimate",
+        "checkedOn": "2026-12-22",
+        "kind": "prerequisite"
+      },
+      {
+        "id": "awesome-conservation-climate-dec22-2",
+        "fundId": "local-awesome",
+        "programId": "awesome-conservation-climate",
+        "category": "manual",
+        "requirement": "Apply in English and hold, or be able to open, a PayPal, Wise or Venmo account to receive the grant.",
+        "sourceUrl": "https://www.awesomefoundation.org/en/chapters/conservationandclimate",
+        "checkedOn": "2026-12-22",
+        "kind": "prerequisite"
+      }
+    ],
+    "rules": []
+  },
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        10,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "award",
+            "basis"
+          ],
+          "before": "historical",
+          "after": "current_offer"
+        },
+        {
+          "keys": [
+            "application",
+            "route"
+          ],
+          "before": "closed",
+          "after": "open"
+        },
+        {
+          "keys": [
+            "application",
+            "closesOn"
+          ],
+          "before": "2026-11-27",
+          "after": "2027-01-29"
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Chapter lists November 27, 2026 followed by January 29, 2027. Retire the passed application period; next round held for full review.",
+          "after": "The next deadline is January 29, 2027. Later 2027 deadlines are March 26, May 28, July 30, September 24 and November 26. No cutoff time or timezone is printed."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 3,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.awesomefoundation.org/en/chapters/conservationandclimate",
+              "checkedOn": "2026-12-22",
+              "fields": [
+                "application",
+                "award.basis",
+                "unknowns"
+              ],
+              "note": "The chapter lists its 2027 deadlines, the tipping point of $1000 or less, payment accounts and the English requirement."
+            }
+          ]
+        },
+        {
+          "keys": [
+            "unknowns"
+          ],
+          "at": 3,
+          "removed": [
+            "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+          ],
+          "added": []
+        }
+      ],
+      "beforeSha256": "443b117f43e30a915c7532e65a3de05630df45249f37c1e020abdd7bbc819d49",
+      "afterSha256": "58cd2af0b971f1b7d7ced94dfe6c5864af02ce4b271751e6ff6c91d211ab832d"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        10,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 3,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.awesomefoundation.org/en/chapters/conservationandclimate",
+              "title": "Conservation and Climate | The Awesome Foundation",
+              "checkedOn": "2026-12-22"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "09677d83f52f9f9d834bc327010a0dc8f970e23897741cf95e8c45a7daf28df4",
+      "afterSha256": "67425036c3443b598a261d1d9b3de7c6569f81a239c3c7f27b79541472eeec42"
+    },
+    {
+      "path": "research/program-conditions.json",
+      "keys": [
+        "conditions"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 1308,
+          "removed": [],
+          "added": [
+            {
+              "id": "awesome-conservation-climate-dec22-1",
+              "fundId": "local-awesome",
+              "programId": "awesome-conservation-climate",
+              "category": "stage",
+              "requirement": "The idea is innovative and close to being carried out, and a grant of $1000 or less decides whether it happens.",
+              "sourceUrl": "https://www.awesomefoundation.org/en/chapters/conservationandclimate",
+              "checkedOn": "2026-12-22",
+              "kind": "prerequisite"
+            },
+            {
+              "id": "awesome-conservation-climate-dec22-2",
+              "fundId": "local-awesome",
+              "programId": "awesome-conservation-climate",
+              "category": "manual",
+              "requirement": "Apply in English and hold, or be able to open, a PayPal, Wise or Venmo account to receive the grant.",
+              "sourceUrl": "https://www.awesomefoundation.org/en/chapters/conservationandclimate",
+              "checkedOn": "2026-12-22",
+              "kind": "prerequisite"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "b2a079bb578f33a0a9be66df10214d4d967c3e5af980a2b9cd01481c7e92bf83",
+      "afterSha256": "06eb0cdc53c64e43e6a1c5803e0b15bbf1fd9e70cf401a63593031aa70f4486d"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/program-conditions.json": "074e85b379b546f82c3a50ea4133c9795787f60de73b5e5b7b7a00002c92ac72",
+    "research/supplemental-funders.json": "f6c52fdf85ce0177679c681d0c29426a79ab97bb708b66dec8a85b3a68e0374a"
+  },
+  "expectedFundSha256": "62d1206b3dc87c4231210472b216c5bab62d79fb167bb90abfc83734a2cdd359",
+  "priorFundRecord": {
+    "id": "local-awesome",
+    "name": "The Awesome Foundation",
+    "displayName": "The Awesome Foundation",
+    "program": "Conservation and Climate chapter microgrants",
+    "description": "Small grants for distinctive environmental ideas close to implementation.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Conservation",
+      "Climate",
+      "Community innovation"
+    ],
+    "regions": [],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://www.awesomefoundation.org/en/chapters/conservationandclimate",
+    "evidenceUrl": "https://www.awesomefoundation.org/en/chapters/conservationandclimate",
+    "additionalSources": [
+      "https://www.awesomefoundation.org/en/faq",
+      "https://www.awesomefoundation.org/en/chapters/conservationandclimate"
+    ],
+    "sourceUrl": "https://www.awesomefoundation.org/en/chapters/conservationandclimate",
+    "access": "closed",
+    "accessDetail": "Chapter lists November 27, 2026 followed by January 29, 2027. Retire the passed application period; next round held for full review.",
+    "amount": "Chapter describes $1,000; ISO currency not explicit in captured text and remains null.",
+    "timing": "Chapter lists November 27, 2026 followed by January 29, 2027. Retire the passed application period; next round held for full review.",
+    "deadlineDate": "2026-11-27",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-29",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "remaining-2026-10-29",
+      "candidateId": "awesome-conservation-climate",
+      "upstreamRecordId": null,
+      "aliases": []
+    },
+    "enrichment": {
+      "sourceRecordId": "local-awesome",
+      "researchedOn": "2026-10-29",
+      "name": "The Awesome Foundation",
+      "summary": "Small grants for distinctive environmental ideas close to implementation.",
+      "themes": [
+        "Conservation",
+        "Climate",
+        "Community innovation"
+      ],
+      "regions": [],
+      "programs": [
+        {
+          "id": "awesome-conservation-climate",
+          "name": "Conservation and Climate chapter microgrants",
+          "instrument": "grant",
+          "focus": [
+            "Conservation",
+            "Climate",
+            "Community innovation"
+          ],
+          "beneficiaries": [
+            "Environmental projects and their communities worldwide"
+          ],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Worldwide chapter. Named countries are examples, not exhaustive eligibility lists. Applicant scope: Worldwide chapter accepts individuals and small teams. Work scope: Worldwide environmental ideas.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Individuals",
+              "Small teams"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Innovative idea near implementation; PayPal, Wise or Venmo payment access"
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "historical",
+            "note": "Chapter describes $1,000; ISO currency not explicit in captured text and remains null."
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://www.awesomefoundation.org/en/chapters/conservationandclimate",
+            "opensOn": null,
+            "closesOn": "2026-11-27",
+            "deadlineInstant": null,
+            "note": "Chapter lists November 27, 2026 followed by January 29, 2027. Retire the passed application period; next round held for full review."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": [
+              "Salaries",
+              "Operations",
+              "Travel",
+              "Personal expenses"
+            ]
+          },
+          "evidence": [
+            {
+              "fields": [
+                "focus",
+                "beneficiaries",
+                "geography",
+                "applicants",
+                "application",
+                "award",
+                "costs"
+              ],
+              "url": "https://www.awesomefoundation.org/en/chapters/conservationandclimate",
+              "note": "Official program overview; supports stated terms only, with missing terms and source conflicts retained below. Supplementary evidence narrows particular fields.",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "fields": [
+                "applicants",
+                "award"
+              ],
+              "url": "https://www.awesomefoundation.org/en/faq",
+              "note": "Chapter model and general application rules.",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "url": "https://www.awesomefoundation.org/en/chapters/conservationandclimate",
+              "checkedOn": "2026-12-03",
+              "fields": [
+                "application",
+                "unknowns",
+                "award.basis"
+              ],
+              "note": "Chapter lists November 27, 2026 followed by January 29, 2027. Retire the passed application period; next round held for full review."
+            }
+          ],
+          "unknowns": [
+            "ISO currency confirmation",
+            "Deadline time/timezone",
+            "Fiscal sponsorship",
+            "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.awesomefoundation.org/en/chapters/conservationandclimate",
+          "title": "Conservation and Climate chapter microgrants",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://www.awesomefoundation.org/en/faq",
+          "title": "Awesome Foundation FAQs",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://www.awesomefoundation.org/en/chapters/conservationandclimate",
+          "title": "Conservation and Climate chapter microgrants: freshness review",
+          "checkedOn": "2026-12-03"
+        }
+      ],
+      "researchNotes": "Official program information checked October 29, 2026. Missing legal, geographic, award and application terms remain unverified; program review does not establish eligibility or an open round.",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Conservation",
+        "Climate",
+        "Community innovation"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://www.awesomefoundation.org/en/chapters/conservationandclimate",
+          "note": "Official program overview; detailed terms may remain unresolved.",
+          "checkedOn": "2026-10-29"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "awesome-conservation-climate"
+  }
+}

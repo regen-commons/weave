@@ -1,0 +1,316 @@
+{
+  "version": 2,
+  "id": "2026-12-22-echoing-green-2027-entry",
+  "fundId": "recf4a8tAnP66gO6C",
+  "programId": "2026-echoing-green-fellowship",
+  "reviewedOn": "2026-12-22",
+  "reason": "Entry to later fellowships now starts with a free talent platform. The 2026 round stays closed.",
+  "changedFields": [
+    "application",
+    "evidence"
+  ],
+  "changedPaths": [
+    "application.note"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 0,
+      "removed": [],
+      "added": [
+        "https://echoinggreen.org/fellowship/apply/"
+      ]
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Official application page states 2026 fellowship applications closed.",
+      "after": "The 2026 fellowship is closed. Only members of the free Echoing Green Talent Platform will be invited to apply for later fellowships. Requests to join are taken all year. Those sent by March 31, 2027 are answered in April. Fellowship selection dates are due in early 2027."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Official application page states 2026 fellowship applications closed.",
+      "after": "The 2026 fellowship is closed. Only members of the free Echoing Green Talent Platform will be invited to apply for later fellowships. Requests to join are taken all year. Those sent by March 31, 2027 are answered in April. Fellowship selection dates are due in early 2027."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Official application page states 2026 fellowship applications closed.",
+      "after": "The 2026 fellowship is closed. Only members of the free Echoing Green Talent Platform will be invited to apply for later fellowships. Requests to join are taken all year. Those sent by March 31, 2027 are answered in April. Fellowship selection dates are due in early 2027."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://echoinggreen.org/fellowship/apply/",
+          "checkedOn": "2026-12-22",
+          "fields": [
+            "application.note"
+          ],
+          "note": "The page says the fellowship now starts with the Talent Platform, gives March 31, 2027 for the first group and promises selection dates in early 2027."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://echoinggreen.org/fellowship/apply/",
+          "title": "Talent Platform | Echoing Green",
+          "checkedOn": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "94f8dd0719a6d92b8c2c94f3541f716a87fe4f5771bcf88a0806cb0995e1dc3b",
+  "sources": [
+    {
+      "url": "https://echoinggreen.org/fellowship/apply/",
+      "title": "Talent Platform | Echoing Green",
+      "checkedOn": "2026-12-22"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/expanded-0.json",
+      "keys": [
+        46,
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Official application page states 2026 fellowship applications closed.",
+          "after": "The 2026 fellowship is closed. Only members of the free Echoing Green Talent Platform will be invited to apply for later fellowships. Requests to join are taken all year. Those sent by March 31, 2027 are answered in April. Fellowship selection dates are due in early 2027."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 1,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://echoinggreen.org/fellowship/apply/",
+              "checkedOn": "2026-12-22",
+              "fields": [
+                "application.note"
+              ],
+              "note": "The page says the fellowship now starts with the Talent Platform, gives March 31, 2027 for the first group and promises selection dates in early 2027."
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "948b9a31504a38ba942f282b43373b70559fca322f936f12405896eba75161df",
+      "afterSha256": "6b9a7e4ecd4c8c3719cfa5a2a8cb770570664a27ab2b0c4a579cc1a67e76cbe3"
+    },
+    {
+      "path": "research/expanded-0.json",
+      "keys": [
+        46,
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 1,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://echoinggreen.org/fellowship/apply/",
+              "title": "Talent Platform | Echoing Green",
+              "checkedOn": "2026-12-22"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "91ab40ee21c246fcc4aef4e3653f8a30439474641c0e141e7379500a5735db8a",
+      "afterSha256": "ca59aa9f3131bd4e5f3a9f5bfcd5eef7781d56dfb48256280c29a8bbd29bea15"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/expanded-0.json": "600abb5abd7ca9ff7fda716ac4a66123bef0bc3836a01a4df809b007108f0d1a"
+  },
+  "expectedFundSha256": "f0e8e29521f014f4f46dac50fa4881c10c6653c8e94fac3bee68ae7693397f23",
+  "priorFundRecord": {
+    "id": "recf4a8tAnP66gO6C",
+    "name": "Echoing Green",
+    "displayName": "Echoing Green",
+    "program": "2026 Echoing Green Fellowship",
+    "description": "Supports early-stage social entrepreneurs through a fellowship and leadership development.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Business & entrepreneurship",
+      "Employment & livelihoods",
+      "Gender & racial equity",
+      "Systems change"
+    ],
+    "regions": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "North America",
+      "Latin America & Caribbean",
+      "Middle East",
+      "Oceania"
+    ],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://echoinggreen.org/",
+    "evidenceUrl": "https://echoinggreen.org/fellowship/apply/",
+    "additionalSources": [],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "closed",
+    "accessDetail": "Official application page states 2026 fellowship applications closed.",
+    "amount": "No current per-award range or fixed duration verified.",
+    "timing": "Official application page states 2026 fellowship applications closed.",
+    "deadlineDate": null,
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [
+      "Application information blank",
+      "Geographic detail field contains reach/membership notes"
+    ],
+    "fieldsFilled": 6,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "recf4a8tAnP66gO6C",
+      "researchedOn": "2026-10-15",
+      "name": "Echoing Green",
+      "summary": "Supports early-stage social entrepreneurs through a fellowship and leadership development.",
+      "themes": [
+        "Social entrepreneurship",
+        "Systems change"
+      ],
+      "regions": [
+        "Africa",
+        "Asia",
+        "Europe",
+        "North America",
+        "Latin America & Caribbean",
+        "Middle East",
+        "Oceania"
+      ],
+      "focus": [
+        "Social entrepreneurship",
+        "Systems change"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "2026-echoing-green-fellowship",
+          "name": "2026 Echoing Green Fellowship",
+          "instrument": "fellowship",
+          "focus": [
+            "Social entrepreneurship",
+            "Systems change"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Specific country eligibility not established.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Original founder"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "At least 18 by 1 June 2026.",
+              "English proficiency; sole or original co-founder with decision-making authority."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "not_stated",
+            "note": "No current per-award range or fixed duration verified."
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://echoinggreen.org/fellowship/apply/",
+            "opensOn": null,
+            "closesOn": null,
+            "deadlineInstant": null,
+            "note": "Official application page states 2026 fellowship applications closed."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.name",
+                "programs.0.instrument",
+                "programs.0.applicants",
+                "programs.0.application"
+              ],
+              "url": "https://echoinggreen.org/fellowship/apply/",
+              "note": "Program or grantmaking policy provides the stated terms; missing fields remain unknown.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "Fiscal sponsorship unless explicitly described",
+            "Unstated award terms and cost restrictions require confirmation"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://echoinggreen.org/fellowship/apply/",
+          "title": "Fellowship Application - Echoing Green",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "2026 applicant criteria reviewed; current award amount and future cycle not established.",
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://echoinggreen.org/fellowship/apply/",
+          "note": "Official source describes the mission and activities summarised here.",
+          "checkedOn": "2026-10-15"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "2026-echoing-green-fellowship"
+  }
+}

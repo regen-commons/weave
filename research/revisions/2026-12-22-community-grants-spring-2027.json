@@ -1,0 +1,431 @@
+{
+  "version": 2,
+  "id": "2026-12-22-community-grants-spring-2027",
+  "fundId": "recUpaIA3NSYYQY8w",
+  "programId": "community-grants",
+  "reviewedOn": "2026-12-22",
+  "reason": "The foundation publishes the spring 2027 window that follows the closed fall 2026 round.",
+  "changedFields": [
+    "application",
+    "evidence"
+  ],
+  "changedPaths": [
+    "application.closesOn",
+    "application.note",
+    "application.opensOn",
+    "application.route"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        "https://www.wpgfdn.org/granting/community-grants/"
+      ]
+    },
+    {
+      "keys": [
+        "access"
+      ],
+      "before": "closed",
+      "after": "future"
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "The fall 2026 application window ended October 30 at noon. The foundation lists a separate spring 2027 window from February 19 to March 19. Check the new terms separately.",
+      "after": "The spring 2027 round accepts applications from February 19 to March 19, 2027. The deadline is noon on the last day, and no timezone is printed, so no exact cutoff time is recorded. Decisions are due in June. The fall 2026 round ran from October 2 to October 30."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "The fall 2026 application window ended October 30 at noon. The foundation lists a separate spring 2027 window from February 19 to March 19. Check the new terms separately.",
+      "after": "The spring 2027 round accepts applications from February 19 to March 19, 2027. The deadline is noon on the last day, and no timezone is printed, so no exact cutoff time is recorded. Decisions are due in June. The fall 2026 round ran from October 2 to October 30."
+    },
+    {
+      "keys": [
+        "deadlineDate"
+      ],
+      "before": "2026-10-30",
+      "after": "2027-03-19"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "route"
+      ],
+      "before": "closed",
+      "after": "future"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "opensOn"
+      ],
+      "before": "2026-10-02",
+      "after": "2027-02-19"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "closesOn"
+      ],
+      "before": "2026-10-30",
+      "after": "2027-03-19"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "The fall 2026 application window ended October 30 at noon. The foundation lists a separate spring 2027 window from February 19 to March 19. Check the new terms separately.",
+      "after": "The spring 2027 round accepts applications from February 19 to March 19, 2027. The deadline is noon on the last day, and no timezone is printed, so no exact cutoff time is recorded. Decisions are due in June. The fall 2026 round ran from October 2 to October 30."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 4,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.wpgfdn.org/granting/community-grants/",
+          "checkedOn": "2026-12-22",
+          "fields": [
+            "application"
+          ],
+          "note": "The page lists Spring 2027, February 19 to March 19, with a deadline at noon on the last day and a decision in June."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 3,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.wpgfdn.org/granting/community-grants/",
+          "title": "Community Grants | The Winnipeg Foundation",
+          "checkedOn": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "87e4c20458a6dc13bf81b86be34c8a63ceee8287e8b64ba79f065a05563a8066",
+  "sources": [
+    {
+      "url": "https://www.wpgfdn.org/granting/community-grants/",
+      "title": "Community Grants | The Winnipeg Foundation",
+      "checkedOn": "2026-12-22"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/expanded-1.json",
+      "keys": [
+        181,
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "route"
+          ],
+          "before": "closed",
+          "after": "future"
+        },
+        {
+          "keys": [
+            "application",
+            "opensOn"
+          ],
+          "before": "2026-10-02",
+          "after": "2027-02-19"
+        },
+        {
+          "keys": [
+            "application",
+            "closesOn"
+          ],
+          "before": "2026-10-30",
+          "after": "2027-03-19"
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "The fall 2026 application window ended October 30 at noon. The foundation lists a separate spring 2027 window from February 19 to March 19. Check the new terms separately.",
+          "after": "The spring 2027 round accepts applications from February 19 to March 19, 2027. The deadline is noon on the last day, and no timezone is printed, so no exact cutoff time is recorded. Decisions are due in June. The fall 2026 round ran from October 2 to October 30."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 4,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.wpgfdn.org/granting/community-grants/",
+              "checkedOn": "2026-12-22",
+              "fields": [
+                "application"
+              ],
+              "note": "The page lists Spring 2027, February 19 to March 19, with a deadline at noon on the last day and a decision in June."
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "208cf386368f0ec43311478a527421a72ceb65a955d5e157afd8612e62401fc1",
+      "afterSha256": "68d932191f2f14a628e619c2e4ac91aaa2adf0d8f7e892a6634bb0c58c55713a"
+    },
+    {
+      "path": "research/expanded-1.json",
+      "keys": [
+        181,
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 3,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.wpgfdn.org/granting/community-grants/",
+              "title": "Community Grants | The Winnipeg Foundation",
+              "checkedOn": "2026-12-22"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "8e68ca505f74ec290a8157ec0e8130e14a15026d286b58470c0068d1888e01f0",
+      "afterSha256": "a3b44a91f7031245871610a848cbc1d014bc00855f773faa2ee71d05b1f65328"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/expanded-1.json": "3a43f0bab381b9941c143ee0e6f9a38ec5c3f0e716d19e0e52de41da437added"
+  },
+  "expectedFundSha256": "10fb38b84ea0bfcf351573bc895b2ca1c37dfb1c4cdd56fd8d124ab305dcafc6",
+  "priorFundRecord": {
+    "id": "recUpaIA3NSYYQY8w",
+    "name": "Winnipeg Foundation",
+    "displayName": "Winnipeg Foundation",
+    "program": "Community Grants",
+    "description": "A community endowment foundation supporting Winnipeg charitable organizations and long-term community wellbeing.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Economics & finance",
+      "Employment & livelihoods",
+      "Governance & civic engagement"
+    ],
+    "regions": [
+      "North America"
+    ],
+    "approaches": [
+      "Collaboration",
+      "Networks",
+      "Systems change"
+    ],
+    "grantBands": [
+      "Medium",
+      "Large"
+    ],
+    "website": "https://www.wpgfdn.org",
+    "evidenceUrl": "https://www.wpgfdn.org/",
+    "additionalSources": [
+      "https://www.wpgfdn.org/granting/community-grants/",
+      "https://www.wpgfdn.org/granting/community-grants/"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "closed",
+    "accessDetail": "The fall 2026 application window ended October 30 at noon. The foundation lists a separate spring 2027 window from February 19 to March 19. Check the new terms separately.",
+    "amount": "Requests capped at$100,000; the reviewed page does not separately identify currency, so numeric matching bounds remain unknown.",
+    "timing": "The fall 2026 application window ended October 30 at noon. The foundation lists a separate spring 2027 window from February 19 to March 19. Check the new terms separately.",
+    "deadlineDate": "2026-10-30",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [],
+    "fieldsFilled": 10,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "recUpaIA3NSYYQY8w",
+      "researchedOn": "2026-10-15",
+      "name": "Winnipeg Foundation",
+      "summary": "A community endowment foundation supporting Winnipeg charitable organizations and long-term community wellbeing.",
+      "themes": [],
+      "regions": [
+        "North America"
+      ],
+      "focus": [
+        "community philanthropy",
+        "Winnipeg",
+        "charitable services"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "community-grants",
+          "name": "Community Grants",
+          "instrument": "grant",
+          "focus": [
+            "community philanthropy",
+            "Winnipeg",
+            "charitable services"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Winnipeg benefit required; some work may take place outside the city.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "CRA-registered charities",
+              "qualified CRA donees by prior contact"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Primary benefit to Winnipeg residents; outside-city projects must also benefit Winnipeg.",
+              "Reporting and previous-grant restrictions apply."
+            ],
+            "exclusions": [
+              "Individuals.",
+              "Government bodies."
+            ]
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "not_stated",
+            "note": "Requests capped at$100,000; the reviewed page does not separately identify currency, so numeric matching bounds remain unknown."
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://www.wpgfdn.org/granting/community-grants/",
+            "opensOn": "2026-10-02",
+            "closesOn": "2026-10-30",
+            "deadlineInstant": null,
+            "note": "The fall 2026 application window ended October 30 at noon. The foundation lists a separate spring 2027 window from February 19 to March 19. Check the new terms separately."
+          },
+          "costs": {
+            "supported": [
+              "Program and short-term operating costs",
+              "Equipment and renovations",
+              "Planning and organizational development"
+            ],
+            "excluded": [
+              "Retroactive project costs",
+              "Fundraising campaigns",
+              "Deficit reduction and mortgage repayment",
+              "Political or exclusively religious activities"
+            ]
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.application",
+                "programs.0.applicants",
+                "programs.0.geography",
+                "programs.0.award",
+                "programs.0.costs"
+              ],
+              "url": "https://www.wpgfdn.org/granting/community-grants/",
+              "note": "Official guidance establishes the access and conditions recorded; missing values remain unverified.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "fields": [
+                "programs.0.focus"
+              ],
+              "url": "https://www.wpgfdn.org/",
+              "note": "The reviewed official funder or program overview supports the listed focus.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "fields": [
+                "programs.0.geography"
+              ],
+              "url": "https://www.wpgfdn.org/granting/community-grants/",
+              "checkedOn": "2026-10-16",
+              "note": "Community Grants must primarily benefit Winnipeg residents, including projects taking place elsewhere. Canadian benefit alone is insufficient."
+            },
+            {
+              "url": "https://www.wpgfdn.org/granting/community-grants/",
+              "checkedOn": "2026-12-16",
+              "fields": [
+                "application.route",
+                "application.note"
+              ],
+              "note": "The fall 2026 application window ended October 30 at noon. The foundation lists a separate spring 2027 window from February 19 to March 19. Check the new terms separately."
+            }
+          ],
+          "unknowns": [
+            "Confirm currency, deadline timezone, qualification and collaboration conditions.",
+            "Multi-year grantees cannot apply during their funding period."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.wpgfdn.org/",
+          "title": "Winnipeg Foundation — official overview",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.wpgfdn.org/granting/community-grants/",
+          "title": "Community grants - Winnipeg Foundation Community grants - Winnipeg Foundation",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.wpgfdn.org/granting/community-grants/",
+          "checkedOn": "2026-12-16",
+          "title": "Winnipeg Foundation funding notice"
+        }
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus"
+          ],
+          "url": "https://www.wpgfdn.org/",
+          "note": "A community endowment foundation supporting Winnipeg charitable organizations and long-term community wellbeing.",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "2025 distributions and the number of supported charities are historical totals, not award ranges. Current programs require separate eligibility review."
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "community-grants"
+  }
+}

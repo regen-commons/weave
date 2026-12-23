@@ -90,6 +90,40 @@ test('December 17 recovery keeps all attempts and the subsequent deadline correc
   }
 });
 
+test('December 22 corrections follow published dates and keep earlier rounds and source sweeps', () => {
+  const log=read('research/maintenance-review-log.json');
+  const run=log.runs.find(r=>r.id==='research-corrections-2026-12-22');
+  const entries=log.entries.filter(e=>e.runId===run.id);
+  const journal=new Map(loadRevisions(new URL('../', import.meta.url)).map(r=>[r.id,r]));
+  const changes=run.appliedRevisions.map(id=>journal.get(id));
+  assert.equal(changes.length,21);
+  assert.equal(entries.length,34);
+  assert.ok(entries.every(e=>e.verifiedOn===null));
+  const after=new Map();
+  for(const r of changes) {
+    assert.equal(r.reviewedOn,run.localDate);
+    assert.ok(entries.some(e=>e.fundId===r.fundId && e.programId===r.programId && e.result==='partial'), r.id);
+    // The earlier terms and evidence stay, in the archive and in the record.
+    assert.deepEqual(r.afterProgram.evidence.slice(0,r.beforeProgram.evidence.length),r.beforeProgram.evidence);
+    assert.equal(r.afterProgram.name,r.beforeProgram.name);
+    assert.equal(r.afterProgram.award.max,r.beforeProgram.award.max);
+    if(r.afterProgram.application.route==='closed') assert.notEqual(r.afterProgram.award.basis,'current_offer');
+    after.set(r.programId,r.afterProgram.application);
+  }
+  assert.equal(after.get('keeling-curve-prize').deadlineInstant,'2027-01-16T11:59:00Z');
+  assert.equal(after.get('research-grant-program-institutional-track').deadlineInstant,'2027-02-25T21:00:00Z');
+  // The request prints two years for this deadline, so it has a date but no exact time.
+  for(const track of [1,2,3,4]) {
+    const application=after.get('fy27-youth-environmental-education-track'+track);
+    assert.deepEqual([application.closesOn,application.deadlineInstant],['2027-01-07',null]);
+  }
+  // Records named for one round never take over the next one.
+  for(const id of ['seed-grant-2026','honnold-core-2026','wildseeds-2026-one-year-grants','2026-echoing-green-fellowship']) assert.equal(after.get(id).route,'closed');
+  // Testing access is not a sweep, so it cannot postpone one that already has a schedule.
+  for(const source of registry.sources.filter(s=>s.lastUsed?.runId===run.id)) assert.match(source.lastUsed.result,/^Access check only/, source.id);
+  for(const id of ['karma-gap','terra-viva','eu-funding-tenders','opportunities-for-africans']) assert.notEqual(registry.sources.find(s=>s.id===id).lastUsed.runId,run.id);
+});
+
 test('every registry source says what it covers, how to reach it and how far to trust it', () => {
   const themes = new Set(coverage.themes.map(theme => theme.id));
   const ids = new Set();

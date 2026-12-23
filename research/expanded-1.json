@@ -3082,16 +3082,16 @@
           "min": null,
           "max": 10000,
           "durationMonths": 12,
-          "basis": "historical",
-          "note": "Closed FY 27 round 1 Track 1 ceiling US$10,000; separate tracks must not be combined into a single award."
+          "basis": "current_offer",
+          "note": "FY27 round 2, track 1: up to US$10,000. Separate tracks must not be combined into a single award."
         },
         "application": {
-          "route": "closed",
-          "url": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-1_Final_6.23.26.pdf",
-          "opensOn": "2026-04-30",
-          "closesOn": "2026-07-09",
+          "route": "open",
+          "url": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf",
+          "opensOn": "2026-10-16",
+          "closesOn": "2027-01-07",
           "deadlineInstant": null,
-          "note": "FY 27 round 1 closed July 9, 2026 at 4 PM, labeled EST by the source; no timezone instant inferred from this summer label."
+          "note": "Round 2 was released October 16, 2026 and closes January 7, 2027 at 4:00 PM EST, as printed on the cover of the request for proposals. The submission section prints January 7, 2026, so no exact cutoff time is recorded. Awards are due by February 26, and projects can start from March 1. Round 1 closed July 9, 2026."
         },
         "costs": {
           "supported": [
@@ -3115,10 +3115,21 @@
             "url": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-1_Final_6.23.26.pdf",
             "note": "Reviewed FY 27 Youth Environmental Education — Track 1: FY 27 round 1 closed July 9, 2026 at 4 PM, labeled EST by the source; no timezone instant inferred from this summer label. Use the relevant outdoor youth investigation, habitat, educator development or in-school MWEE track.",
             "checkedOn": "2026-10-15"
+          },
+          {
+            "url": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf",
+            "checkedOn": "2026-12-22",
+            "fields": [
+              "application",
+              "award",
+              "unknowns"
+            ],
+            "note": "The FY27 round 2 request gives the January 7, 2027 deadline, the US$10,000 limit for track 1, the 12-month project period, eligible places and the exclusion of for-profit organizations."
           }
         ],
         "unknowns": [
-          "Fiscal sponsorship and next round not established; federal cost rules apply."
+          "The request prints two different years for its deadline. Confirm January 7, 2027 with the trust.",
+          "Fiscal sponsorship not established; federal cost rules apply."
         ]
       },
       {
@@ -3161,16 +3172,16 @@
           "min": null,
           "max": 10000,
           "durationMonths": 12,
-          "basis": "historical",
-          "note": "Closed FY 27 round 1 Track 2 ceiling US$10,000; separate tracks must not be combined into a single award."
+          "basis": "current_offer",
+          "note": "FY27 round 2, track 2: up to US$10,000. Separate tracks must not be combined into a single award."
         },
         "application": {
-          "route": "closed",
-          "url": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-1_Final_6.23.26.pdf",
-          "opensOn": "2026-04-30",
-          "closesOn": "2026-07-09",
+          "route": "open",
+          "url": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf",
+          "opensOn": "2026-10-16",
+          "closesOn": "2027-01-07",
           "deadlineInstant": null,
-          "note": "FY 27 round 1 closed July 9, 2026 at 4 PM, labeled EST by the source; no timezone instant inferred from this summer label."
+          "note": "Round 2 was released October 16, 2026 and closes January 7, 2027 at 4:00 PM EST, as printed on the cover of the request for proposals. The submission section prints January 7, 2026, so no exact cutoff time is recorded. Awards are due by February 26, and projects can start from March 1. Round 1 closed July 9, 2026."
         },
         "costs": {
           "supported": [
@@ -3194,10 +3205,21 @@
             "url": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-1_Final_6.23.26.pdf",
             "note": "Reviewed FY 27 Youth Environmental Education — Track 2: FY 27 round 1 closed July 9, 2026 at 4 PM, labeled EST by the source; no timezone instant inferred from this summer label. Use the relevant outdoor youth investigation, habitat, educator development or in-school MWEE track.",
             "checkedOn": "2026-10-15"
+          },
+          {
+            "url": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf",
+            "checkedOn": "2026-12-22",
+            "fields": [
+              "application",
+              "award",
+              "unknowns"
+            ],
+            "note": "The FY27 round 2 request gives the January 7, 2027 deadline, the US$10,000 limit for track 2, the 12-month project period, eligible places and the exclusion of for-profit organizations."
           }
         ],
         "unknowns": [
-          "Fiscal sponsorship and next round not established; federal cost rules apply."
+          "The request prints two different years for its deadline. Confirm January 7, 2027 with the trust.",
+          "Fiscal sponsorship not established; federal cost rules apply."
         ]
       },
       {
@@ -3240,16 +3262,16 @@
           "min": null,
           "max": 5000,
           "durationMonths": 12,
-          "basis": "historical",
-          "note": "Closed FY 27 round 1 Track 3 ceiling US$5,000; separate tracks must not be combined into a single award."
+          "basis": "current_offer",
+          "note": "FY27 round 2, track 3: up to US$5,000. Separate tracks must not be combined into a single award."
         },
         "application": {
-          "route": "closed",
-          "url": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-1_Final_6.23.26.pdf",
-          "opensOn": "2026-04-30",
-          "closesOn": "2026-07-09",
+          "route": "open",
+          "url": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf",
+          "opensOn": "2026-10-16",
+          "closesOn": "2027-01-07",
           "deadlineInstant": null,
-          "note": "FY 27 round 1 closed July 9, 2026 at 4 PM, labeled EST by the source; no timezone instant inferred from this summer label."
+          "note": "Round 2 was released October 16, 2026 and closes January 7, 2027 at 4:00 PM EST, as printed on the cover of the request for proposals. The submission section prints January 7, 2026, so no exact cutoff time is recorded. Awards are due by February 26, and projects can start from March 1. Round 1 closed July 9, 2026."
         },
         "costs": {
           "supported": [
@@ -3273,10 +3295,21 @@
             "url": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-1_Final_6.23.26.pdf",
             "note": "Reviewed FY 27 Youth Environmental Education — Track 3: FY 27 round 1 closed July 9, 2026 at 4 PM, labeled EST by the source; no timezone instant inferred from this summer label. Use the relevant outdoor youth investigation, habitat, educator development or in-school MWEE track.",
             "checkedOn": "2026-10-15"
+          },
+          {
+            "url": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf",
+            "checkedOn": "2026-12-22",
+            "fields": [
+              "application",
+              "award",
+              "unknowns"
+            ],
+            "note": "The FY27 round 2 request gives the January 7, 2027 deadline, the US$5,000 limit for track 3, the 12-month project period, eligible places and the exclusion of for-profit organizations."
           }
         ],
         "unknowns": [
-          "Fiscal sponsorship and next round not established; federal cost rules apply."
+          "The request prints two different years for its deadline. Confirm January 7, 2027 with the trust.",
+          "Fiscal sponsorship not established; federal cost rules apply."
         ]
       },
       {
@@ -3320,16 +3353,16 @@
           "min": null,
           "max": 5000,
           "durationMonths": 12,
-          "basis": "historical",
-          "note": "Closed FY 27 round 1 Track 4 ceiling US$5,000; separate tracks must not be combined into a single award."
+          "basis": "current_offer",
+          "note": "FY27 round 2, track 4: up to US$5,000. Separate tracks must not be combined into a single award."
         },
         "application": {
-          "route": "closed",
-          "url": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-1_Final_6.23.26.pdf",
-          "opensOn": "2026-04-30",
-          "closesOn": "2026-07-09",
+          "route": "open",
+          "url": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf",
+          "opensOn": "2026-10-16",
+          "closesOn": "2027-01-07",
           "deadlineInstant": null,
-          "note": "FY 27 round 1 closed July 9, 2026 at 4 PM, labeled EST by the source; no timezone instant inferred from this summer label."
+          "note": "Round 2 was released October 16, 2026 and closes January 7, 2027 at 4:00 PM EST, as printed on the cover of the request for proposals. The submission section prints January 7, 2026, so no exact cutoff time is recorded. Awards are due by February 26, and projects can start from March 1. Round 1 closed July 9, 2026."
         },
         "costs": {
           "supported": [
@@ -3353,10 +3386,21 @@
             "url": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-1_Final_6.23.26.pdf",
             "note": "Reviewed FY 27 Youth Environmental Education — Track 4: FY 27 round 1 closed July 9, 2026 at 4 PM, labeled EST by the source; no timezone instant inferred from this summer label. Use the relevant outdoor youth investigation, habitat, educator development or in-school MWEE track.",
             "checkedOn": "2026-10-15"
+          },
+          {
+            "url": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf",
+            "checkedOn": "2026-12-22",
+            "fields": [
+              "application",
+              "award",
+              "unknowns"
+            ],
+            "note": "The FY27 round 2 request gives the January 7, 2027 deadline, the US$5,000 limit for track 4, the 12-month project period, eligible places and the exclusion of for-profit organizations."
           }
         ],
         "unknowns": [
-          "Fiscal sponsorship and next round not established; federal cost rules apply."
+          "The request prints two different years for its deadline. Confirm January 7, 2027 with the trust.",
+          "Fiscal sponsorship not established; federal cost rules apply."
         ]
       }
     ],
@@ -3380,6 +3424,11 @@
         "url": "https://cbtrust.org/grants/youth-environmental-education-grant-program/",
         "title": "Official research source",
         "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf",
+        "title": "FY27 Youth Environmental Education Grant Program: Request for Proposals, Round 2",
+        "checkedOn": "2026-12-22"
       }
     ],
     "evidence": [
@@ -9790,16 +9839,16 @@
           "min": 10000,
           "max": 30000,
           "durationMonths": null,
-          "basis": "current_offer",
+          "basis": "historical",
           "note": "Published Action Grant range; Reflex grants are separate."
         },
         "application": {
-          "route": "inquiry",
-          "url": "https://guerrillafoundation.org/grantmaking/application-process/",
+          "route": "closed",
+          "url": "https://guerrillafoundation.org/apply-for-funding/",
           "opensOn": null,
           "closesOn": null,
           "deadlineInstant": null,
-          "note": "Register interest first; this is not an application. Aligned groups may be invited into a two-stage Activist Council review."
+          "note": "The foundation says it cannot take new webform submissions this year because of a very high volume of requests. It aims to reopen the form early in 2027, or once it has a better process. No date is given."
         },
         "costs": {
           "supported": [],
@@ -9830,6 +9879,15 @@
             "url": "https://guerrillafoundation.org/what-we-fund/",
             "note": "Own selection criteria prioritize geographic Europe and European groups collaborating with global-majority movements. No project or applicant location is inferred from thematic similarity.",
             "checkedOn": "2026-10-25"
+          },
+          {
+            "url": "https://guerrillafoundation.org/apply-for-funding/",
+            "checkedOn": "2026-12-22",
+            "fields": [
+              "application",
+              "award.basis"
+            ],
+            "note": "The apply page states that new webform submissions are not accepted this year and that reopening is planned for early next year."
           }
         ],
         "unknowns": [
@@ -9863,16 +9921,16 @@
           "min": 2000,
           "max": 10000,
           "durationMonths": null,
-          "basis": "current_offer",
+          "basis": "historical",
           "note": "Published Reflex Grant range."
         },
         "application": {
-          "route": "inquiry",
-          "url": "https://guerrillafoundation.org/grantmaking/application-process/",
+          "route": "closed",
+          "url": "https://guerrillafoundation.org/apply-for-funding/",
           "opensOn": null,
           "closesOn": null,
           "deadlineInstant": null,
-          "note": "Interest registration precedes invitation. Invited applications reviewed continuously; generally decided within three weeks."
+          "note": "The foundation says it cannot take new webform submissions this year because of a very high volume of requests. It aims to reopen the form early in 2027, or once it has a better process. No date is given."
         },
         "costs": {
           "supported": [],
@@ -9903,6 +9961,15 @@
             "url": "https://guerrillafoundation.org/what-we-fund/",
             "note": "Own selection criteria prioritize geographic Europe and European groups collaborating with global-majority movements. No project or applicant location is inferred from thematic similarity.",
             "checkedOn": "2026-10-25"
+          },
+          {
+            "url": "https://guerrillafoundation.org/apply-for-funding/",
+            "checkedOn": "2026-12-22",
+            "fields": [
+              "application",
+              "award.basis"
+            ],
+            "note": "The apply page states that new webform submissions are not accepted this year and that reopening is planned for early next year."
           }
         ],
         "unknowns": [
@@ -9920,6 +9987,11 @@
         "url": "https://guerrillafoundation.org/grantmaking/application-process/",
         "title": "Action Grants — official program guidance",
         "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://guerrillafoundation.org/apply-for-funding/",
+        "title": "Apply for funding | Guerrilla Foundation",
+        "checkedOn": "2026-12-22"
       }
     ],
     "evidence": [
@@ -12487,16 +12559,16 @@
           "min": null,
           "max": 30000,
           "durationMonths": 3,
-          "basis": "current_offer",
+          "basis": "historical",
           "note": "Total commissioned-project budget£30,000 inclusive of VAT; not a foundation-wide grant ceiling."
         },
         "application": {
-          "route": "open",
+          "route": "closed",
           "url": "https://www.jrf.org.uk/funding",
           "opensOn": null,
           "closesOn": "2026-11-06",
           "deadlineInstant": null,
-          "note": "Proposals due 5 PM November 6, 2026; exact timezone not stated in page."
+          "note": "Proposals were due by 5 PM on November 6, 2026, as published on this page when it was read on October 15. That date has passed. The funding page now lists no calls and says most funding is by invitation."
         },
         "costs": {
           "supported": [
@@ -12517,10 +12589,22 @@
             "url": "https://www.jrf.org.uk/funding",
             "note": "Reviewed Reforming local government funding in Scotland 2026: Proposals due 5 PM November 6, 2026; exact timezone not stated in page. Expertise in local government finance, public services and poverty, especially Scotland.",
             "checkedOn": "2026-10-15"
+          },
+          {
+            "url": "https://www.jrf.org.uk/funding",
+            "checkedOn": "2026-12-22",
+            "fields": [
+              "application.route",
+              "application.note",
+              "award.basis",
+              "unknowns"
+            ],
+            "note": "The funding page lists no call for proposals and no extension of the Scotland call. The closure rests on the November 6 cutoff recorded from this page on October 15."
           }
         ],
         "unknowns": [
-          "Full brief controls supplier/legal requirements and any sponsor policy."
+          "Full brief controls supplier/legal requirements and any sponsor policy.",
+          "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
         ]
       }
     ],
@@ -12534,6 +12618,11 @@
         "url": "https://www.jrf.org.uk/funding",
         "title": "Reforming local government funding in Scotland 2026 — official program guidance",
         "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://www.jrf.org.uk/funding",
+        "title": "Funding | Joseph Rowntree Foundation",
+        "checkedOn": "2026-12-22"
       }
     ],
     "evidence": [
@@ -22618,16 +22707,16 @@
           "min": 500,
           "max": 5000,
           "durationMonths": null,
-          "basis": "historical",
+          "basis": "current_offer",
           "note": "US$500–5,000 equivalent per project, paid in local currency; annual applicant caps are separate."
         },
         "application": {
-          "route": "closed",
+          "route": "open",
           "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
           "opensOn": null,
-          "closesOn": "2026-11-01",
+          "closesOn": "2027-02-01",
           "deadlineInstant": null,
-          "note": "Cycle 3 cutoff November 1, 2026 has passed. Owner publishes February 1, 2027 for distinct cycle 4, held for a separate round review."
+          "note": "Cycle 4 closes February 1, 2027 and is reviewed from February 2 to March 2. Cycle 5 closes April 1, 2027. No cutoff time or timezone is printed. Applicants in India use a separate route."
         },
         "costs": {
           "supported": [
@@ -22670,12 +22759,22 @@
               "award.basis"
             ],
             "note": "Cycle 3 cutoff November 1, 2026 has passed. Owner publishes February 1, 2027 for distinct cycle 4, held for a separate round review."
+          },
+          {
+            "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+            "checkedOn": "2026-12-22",
+            "fields": [
+              "application",
+              "award.basis",
+              "unknowns"
+            ],
+            "note": "The page lists cycle 4 with a February 1, 2027 deadline, cycle 5 with April 1, grants of USD 500 to 5,000 and projects of 1 to 12 months."
           }
         ],
         "unknowns": [
           "Check region, conduct, existing grants, sponsorship and youth-safety rules.",
           "Fiscal sponsor acceptability not inferred from on-behalf restrictions.",
-          "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+          "Deadline time and timezone"
         ]
       }
     ],
@@ -22694,6 +22793,11 @@
         "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
         "title": "Rapid Fund: freshness review",
         "checkedOn": "2026-12-03"
+      },
+      {
+        "url": "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
+        "title": "Grants:Project/Rapid | Meta-Wiki",
+        "checkedOn": "2026-12-22"
       }
     ],
     "evidence": [
@@ -22765,12 +22869,12 @@
           "note": "Requests capped at$100,000; the reviewed page does not separately identify currency, so numeric matching bounds remain unknown."
         },
         "application": {
-          "route": "closed",
+          "route": "future",
           "url": "https://www.wpgfdn.org/granting/community-grants/",
-          "opensOn": "2026-10-02",
-          "closesOn": "2026-10-30",
+          "opensOn": "2027-02-19",
+          "closesOn": "2027-03-19",
           "deadlineInstant": null,
-          "note": "The fall 2026 application window ended October 30 at noon. The foundation lists a separate spring 2027 window from February 19 to March 19. Check the new terms separately."
+          "note": "The spring 2027 round accepts applications from February 19 to March 19, 2027. The deadline is noon on the last day, and no timezone is printed, so no exact cutoff time is recorded. Decisions are due in June. The fall 2026 round ran from October 2 to October 30."
         },
         "costs": {
           "supported": [
@@ -22822,6 +22926,14 @@
               "application.note"
             ],
             "note": "The fall 2026 application window ended October 30 at noon. The foundation lists a separate spring 2027 window from February 19 to March 19. Check the new terms separately."
+          },
+          {
+            "url": "https://www.wpgfdn.org/granting/community-grants/",
+            "checkedOn": "2026-12-22",
+            "fields": [
+              "application"
+            ],
+            "note": "The page lists Spring 2027, February 19 to March 19, with a deadline at noon on the last day and a decision in June."
           }
         ],
         "unknowns": [
@@ -22845,6 +22957,11 @@
         "url": "https://www.wpgfdn.org/granting/community-grants/",
         "checkedOn": "2026-12-16",
         "title": "Winnipeg Foundation funding notice"
+      },
+      {
+        "url": "https://www.wpgfdn.org/granting/community-grants/",
+        "title": "Community Grants | The Winnipeg Foundation",
+        "checkedOn": "2026-12-22"
       }
     ],
     "evidence": [

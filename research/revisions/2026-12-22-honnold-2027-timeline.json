@@ -1,0 +1,303 @@
+{
+  "version": 2,
+  "id": "2026-12-22-honnold-2027-timeline",
+  "fundId": "local-honnold",
+  "programId": "honnold-core-2026",
+  "reviewedOn": "2026-12-22",
+  "reason": "The funder says its usual January opening will change in 2027. The 2026 round stays closed.",
+  "changedFields": [
+    "application",
+    "evidence"
+  ],
+  "changedPaths": [
+    "application.note"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 0,
+      "removed": [],
+      "added": [
+        "https://www.honnoldfoundation.org/become-a-partner"
+      ]
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "2026 applications closed February 12 at 5 p.m. EST; fall disbursement is not a second application window.",
+      "after": "2026 applications closed February 12 at 5 p.m. EST. The foundation usually opened its cycle each January, but says it will change its funding timeline in 2027. No 2027 date is published, so do not count on a January opening."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "2026 applications closed February 12 at 5 p.m. EST; fall disbursement is not a second application window.",
+      "after": "2026 applications closed February 12 at 5 p.m. EST. The foundation usually opened its cycle each January, but says it will change its funding timeline in 2027. No 2027 date is published, so do not count on a January opening."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "2026 applications closed February 12 at 5 p.m. EST; fall disbursement is not a second application window.",
+      "after": "2026 applications closed February 12 at 5 p.m. EST. The foundation usually opened its cycle each January, but says it will change its funding timeline in 2027. No 2027 date is published, so do not count on a January opening."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.honnoldfoundation.org/become-a-partner",
+          "checkedOn": "2026-12-22",
+          "fields": [
+            "application.note"
+          ],
+          "note": "The page says the grant cycle has historically opened each January and that the timeline will change in 2027."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.honnoldfoundation.org/become-a-partner",
+          "title": "Become a partner | Honnold Foundation",
+          "checkedOn": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "48b1d07b4f69524bff22151c8b1d4bddc34b82c156c0ddc346988367fa88bef3",
+  "sources": [
+    {
+      "url": "https://www.honnoldfoundation.org/become-a-partner",
+      "title": "Become a partner | Honnold Foundation",
+      "checkedOn": "2026-12-22"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        65,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "2026 applications closed February 12 at 5 p.m. EST; fall disbursement is not a second application window.",
+          "after": "2026 applications closed February 12 at 5 p.m. EST. The foundation usually opened its cycle each January, but says it will change its funding timeline in 2027. No 2027 date is published, so do not count on a January opening."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 1,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.honnoldfoundation.org/become-a-partner",
+              "checkedOn": "2026-12-22",
+              "fields": [
+                "application.note"
+              ],
+              "note": "The page says the grant cycle has historically opened each January and that the timeline will change in 2027."
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "13b4aa96ba34d8d186a1b8ef844bd7958218be987c4d75b1b2d3ca68471f659b",
+      "afterSha256": "7b1ae8e03364bcfbb6e7c817928af02ac820aa3dbf294d42dd776a1e52826210"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        65,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 1,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.honnoldfoundation.org/become-a-partner",
+              "title": "Become a partner | Honnold Foundation",
+              "checkedOn": "2026-12-22"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "1b76238244b1d82fbbef3a4cd930d7383c8bdc4b6924444c0cc5e114fd4d84f8",
+      "afterSha256": "cfaaf8184a077b9222d5611b99b0b60e3473dc0e7ea309b9053a5509103f266e"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/supplemental-funders.json": "ce808daf68c4d2dfcdc3c404e3e66b82584bcc279a345a85366d690af331a16a"
+  },
+  "expectedFundSha256": "6c95f5cec12fe695d6718972e9444eb7c35445595e391502cc9d5b87e840883a",
+  "priorFundRecord": {
+    "id": "local-honnold",
+    "name": "Honnold Foundation",
+    "displayName": "Honnold Foundation",
+    "program": "Core Fund: 2026",
+    "description": "Funding and support for Solar energy access, Community equity. See each program for availability, conditions and unresolved terms.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Solar energy access",
+      "Community equity"
+    ],
+    "regions": [],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://www.honnoldfoundation.org/become-a-partner",
+    "evidenceUrl": "https://www.honnoldfoundation.org/become-a-partner",
+    "additionalSources": [],
+    "sourceUrl": "https://www.honnoldfoundation.org/become-a-partner",
+    "access": "closed",
+    "accessDetail": "2026 applications closed February 12 at 5 p.m. EST; fall disbursement is not a second application window.",
+    "amount": "Typical published grants $25k–$150k; currency not established on reviewed page.",
+    "timing": "2026 applications closed February 12 at 5 p.m. EST; fall disbursement is not a second application window.",
+    "deadlineDate": "2026-02-12",
+    "deadlineInstant": "2026-02-12T22:00:00Z",
+    "verifiedOn": "2026-10-29",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "history-verification-2026-10-29",
+      "candidateId": "history-lead-045",
+      "upstreamRecordId": null,
+      "aliases": "Honnold Foundation"
+    },
+    "enrichment": {
+      "sourceRecordId": "local-honnold",
+      "researchedOn": "2026-10-29",
+      "name": "Honnold Foundation",
+      "summary": "Funding and support for Solar energy access, Community equity. See each program for availability, conditions and unresolved terms.",
+      "themes": [
+        "Solar energy access",
+        "Community equity"
+      ],
+      "regions": [],
+      "programs": [
+        {
+          "id": "honnold-core-2026",
+          "name": "Core Fund: 2026",
+          "instrument": "grant",
+          "focus": [
+            "Solar energy access",
+            "Community equity"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Worldwide; funding prioritizes the Americas and climate-vulnerable island nations.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [],
+            "fiscalSponsorship": "accepted",
+            "requirements": [
+              "Community connection; charitable status or fiscal sponsor, or eligible US Tribal entity; most funding for solar infrastructure; identified technical installer"
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "historical",
+            "note": "Typical published grants $25k–$150k; currency not established on reviewed page."
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://www.honnoldfoundation.org/become-a-partner",
+            "opensOn": "2026-01-20",
+            "closesOn": "2026-02-12",
+            "deadlineInstant": "2026-02-12T22:00:00Z",
+            "note": "2026 applications closed February 12 at 5 p.m. EST; fall disbursement is not a second application window."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "focus",
+                "application",
+                "applicants",
+                "geography",
+                "award"
+              ],
+              "url": "https://www.honnoldfoundation.org/become-a-partner",
+              "note": "Official program evidence for the stated terms; limits and source conflicts remain in application notes and unknowns.",
+              "checkedOn": "2026-10-29"
+            }
+          ],
+          "unknowns": [
+            "Next intake and final grant terms"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.honnoldfoundation.org/become-a-partner",
+          "title": "Core Fund — 2026, closed",
+          "checkedOn": "2026-10-29"
+        }
+      ],
+      "researchNotes": "Public official-source review of historical leads. This records the named programs only; closed rounds and unresolved terms remain explicit.",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Solar energy access",
+        "Community equity"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://www.honnoldfoundation.org/become-a-partner",
+          "note": "Official program scope; detailed terms are attached to each program.",
+          "checkedOn": "2026-10-29"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "honnold-core-2026"
+  }
+}
