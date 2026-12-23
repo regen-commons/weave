@@ -1,0 +1,398 @@
+{
+  "version": 2,
+  "id": "2026-12-22-ma-earth-round4-dates",
+  "fundId": "local-ma-earth",
+  "programId": "ma-earth-round4",
+  "reviewedOn": "2026-12-22",
+  "reason": "The funder now publishes the project application window for Round 4.",
+  "changedFields": [
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.closesOn",
+    "application.note",
+    "application.opensOn",
+    "unknowns"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        "https://maearth.com/fundraise"
+      ]
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Round 4 is announced for April 22, 2027; the project application window is not separately established. Round 3 applications closed May 31, 2026. Do not treat the later donor round as an application deadline.",
+      "after": "Projects apply from February 1 to 28, 2027 and hear back by March 31. The donor round then runs from April 22 to May 14. No cutoff time or timezone is printed."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Round 4 is announced for April 22, 2027; the project application window is not separately established. Round 3 applications closed May 31, 2026. Do not treat the later donor round as an application deadline.",
+      "after": "Projects apply from February 1 to 28, 2027 and hear back by March 31. The donor round then runs from April 22 to May 14. No cutoff time or timezone is printed."
+    },
+    {
+      "keys": [
+        "deadlineDate"
+      ],
+      "before": null,
+      "after": "2027-02-28"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "opensOn"
+      ],
+      "before": null,
+      "after": "2027-02-01"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "closesOn"
+      ],
+      "before": null,
+      "after": "2027-02-28"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Round 4 is announced for April 22, 2027; the project application window is not separately established. Round 3 applications closed May 31, 2026. Do not treat the later donor round as an application deadline.",
+      "after": "Projects apply from February 1 to 28, 2027 and hear back by March 31. The donor round then runs from April 22 to May 14. No cutoff time or timezone is printed."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://maearth.com/fundraise",
+          "checkedOn": "2026-12-22",
+          "fields": [
+            "application",
+            "unknowns"
+          ],
+          "note": "The timeline gives applications February 1 to 28, 2027, notice by March 31 and a funding round from April 22 to May 14."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "unknowns"
+      ],
+      "at": 0,
+      "removed": [
+        "Round 4 application opening, deadline, selection rules and final matching award"
+      ],
+      "added": [
+        "Round 4 selection rules and final matching award",
+        "Deadline time and timezone"
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://maearth.com/fundraise",
+          "title": "Fundraise with Ma Earth",
+          "checkedOn": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "2fede421f33619589ddc57f164b2cc24f696fc3bc6ecff77da6d8153ef39753c",
+  "sources": [
+    {
+      "url": "https://maearth.com/fundraise",
+      "title": "Fundraise with Ma Earth",
+      "checkedOn": "2026-12-22"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        73,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "opensOn"
+          ],
+          "before": null,
+          "after": "2027-02-01"
+        },
+        {
+          "keys": [
+            "application",
+            "closesOn"
+          ],
+          "before": null,
+          "after": "2027-02-28"
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Round 4 is announced for April 22, 2027; the project application window is not separately established. Round 3 applications closed May 31, 2026. Do not treat the later donor round as an application deadline.",
+          "after": "Projects apply from February 1 to 28, 2027 and hear back by March 31. The donor round then runs from April 22 to May 14. No cutoff time or timezone is printed."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://maearth.com/fundraise",
+              "checkedOn": "2026-12-22",
+              "fields": [
+                "application",
+                "unknowns"
+              ],
+              "note": "The timeline gives applications February 1 to 28, 2027, notice by March 31 and a funding round from April 22 to May 14."
+            }
+          ]
+        },
+        {
+          "keys": [
+            "unknowns"
+          ],
+          "at": 0,
+          "removed": [
+            "Round 4 application opening, deadline, selection rules and final matching award"
+          ],
+          "added": [
+            "Round 4 selection rules and final matching award",
+            "Deadline time and timezone"
+          ]
+        }
+      ],
+      "beforeSha256": "1aadb8d05a3dc620c3d6fc022f105770f2dd352821ed5641dcde58fa03e04229",
+      "afterSha256": "3491f1b55bac1ccb9fa67db3c3d4579b47665f447de9bd5dfd1cf20adc0ca97b"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        73,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://maearth.com/fundraise",
+              "title": "Fundraise with Ma Earth",
+              "checkedOn": "2026-12-22"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "893ecbae95aaca7079d975e371af2d546064026be291e84b4bf9f922891bf14e",
+      "afterSha256": "4881fb1e8cd6528e06344a0671214d2844ad7a785a971a1604d496be5831ea5b"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/supplemental-funders.json": "60b096a941fdc23cf9fe9a9d465fd8ebee4f524e01a51d7df19a13bc16d25c3f"
+  },
+  "expectedFundSha256": "67f760ef221bf750d887d0e8e7108304dce0eb0ae3ecc9ba748d3719785f2d71",
+  "priorFundRecord": {
+    "id": "local-ma-earth",
+    "name": "Ma Earth",
+    "displayName": "Ma Earth",
+    "program": "Ma Earth Round 4",
+    "description": "Funding and support for Nature restoration, Community-led conservation. See each program for availability, conditions and unresolved terms.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Nature restoration",
+      "Community-led conservation"
+    ],
+    "regions": [],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://maearth.com/fundraise",
+    "evidenceUrl": "https://maearth.com/fundraise",
+    "additionalSources": [
+      "https://news.maearth.com/p/applications-for-funding-round-3-close-may-31"
+    ],
+    "sourceUrl": "https://maearth.com/fundraise",
+    "access": "future",
+    "accessDetail": "Round 4 is announced for April 22, 2027; the project application window is not separately established. Round 3 applications closed May 31, 2026. Do not treat the later donor round as an application deadline.",
+    "amount": "Project fundraising scopes of USD 2,000–15,000; matching support is discretionary and the USD 500,000 pool is not a per-project award.",
+    "timing": "Round 4 is announced for April 22, 2027; the project application window is not separately established. Round 3 applications closed May 31, 2026. Do not treat the later donor round as an application deadline.",
+    "deadlineDate": null,
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-29",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "history-verification-2026-10-29",
+      "candidateId": "history-lead-055",
+      "upstreamRecordId": null,
+      "aliases": "Ma Earth"
+    },
+    "enrichment": {
+      "sourceRecordId": "local-ma-earth",
+      "researchedOn": "2026-10-29",
+      "name": "Ma Earth",
+      "summary": "Funding and support for Nature restoration, Community-led conservation. See each program for availability, conditions and unresolved terms.",
+      "themes": [
+        "Nature restoration",
+        "Community-led conservation"
+      ],
+      "regions": [],
+      "programs": [
+        {
+          "id": "ma-earth-round4",
+          "name": "Ma Earth Round 4",
+          "instrument": "grant",
+          "focus": [
+            "Nature restoration",
+            "Community-led conservation"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "No exhaustive applicant or work-country eligibility list established.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [],
+            "fiscalSponsorship": "accepted",
+            "requirements": [
+              "Established community-led nature project with a track record",
+              "Host partner if not a registered nonprofit or outside Stripe-supported countries"
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "not_stated",
+            "note": "Project fundraising scopes of USD 2,000–15,000; matching support is discretionary and the USD 500,000 pool is not a per-project award."
+          },
+          "application": {
+            "route": "future",
+            "url": "https://maearth.com/fundraise",
+            "opensOn": null,
+            "closesOn": null,
+            "deadlineInstant": null,
+            "note": "Round 4 is announced for April 22, 2027; the project application window is not separately established. Round 3 applications closed May 31, 2026. Do not treat the later donor round as an application deadline."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "focus",
+                "application",
+                "applicants",
+                "award"
+              ],
+              "url": "https://maearth.com/fundraise",
+              "note": "Official program evidence for the stated terms; limits and source conflicts remain in application notes and unknowns.",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "fields": [
+                "application"
+              ],
+              "url": "https://news.maearth.com/p/applications-for-funding-round-3-close-may-31",
+              "note": "Supplementary official context; see application notes for the source comparison.",
+              "checkedOn": "2026-10-29"
+            }
+          ],
+          "unknowns": [
+            "Round 4 application opening, deadline, selection rules and final matching award"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://maearth.com/fundraise",
+          "title": "Ma Earth Round 4 — future",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://news.maearth.com/p/applications-for-funding-round-3-close-may-31",
+          "title": "Ma Earth Round 4 — future — supplementary official evidence",
+          "checkedOn": "2026-10-29"
+        }
+      ],
+      "researchNotes": "Public official-source review of historical leads. This records the named programs only; closed rounds and unresolved terms remain explicit.",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Nature restoration",
+        "Community-led conservation"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://maearth.com/fundraise",
+          "note": "Official program scope; detailed terms are attached to each program.",
+          "checkedOn": "2026-10-29"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "ma-earth-round4"
+  }
+}

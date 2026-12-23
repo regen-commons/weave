@@ -13,10 +13,10 @@
     "focus": 1030,
     "eligibility": 943,
     "numericAward": 435,
-    "currentNumericAward": 298,
-    "datedDeadline": 390,
-    "upcomingDatedDeadline": 155,
-    "applicationRoute": 900
+    "currentNumericAward": 299,
+    "datedDeadline": 393,
+    "upcomingDatedDeadline": 160,
+    "applicationRoute": 901
   },
   "sourceWarningCount": 5,
   "records": [
@@ -2971,22 +2971,23 @@
       "name": "Chesapeake Bay Trust",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 4,
+      "sourceCount": 5,
       "programCount": 4,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": true,
-        "currentNumericAward": false,
+        "currentNumericAward": true,
         "datedDeadline": true,
-        "upcomingDatedDeadline": false,
+        "upcomingDatedDeadline": true,
         "applicationRoute": true
       },
       "sources": [
         "https://cbtrust.org/grants/",
         "https://cbtrust.org/chesapeake-climate-corps/apply/hosts/",
         "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-1_Final_6.23.26.pdf",
-        "https://cbtrust.org/grants/youth-environmental-education-grant-program/"
+        "https://cbtrust.org/grants/youth-environmental-education-grant-program/",
+        "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf"
       ],
       "retrievals": [],
       "followUp": {
@@ -5505,7 +5506,7 @@
       "name": "Echoing Green",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 1,
+      "sourceCount": 2,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -5517,6 +5518,7 @@
         "applicationRoute": true
       },
       "sources": [
+        "https://echoinggreen.org/fellowship/apply/",
         "https://echoinggreen.org/fellowship/apply/"
       ],
       "retrievals": []
@@ -7352,7 +7354,7 @@
       "name": "Food and Farm Communications Fund",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 1,
+      "sourceCount": 2,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -7364,6 +7366,7 @@
         "applicationRoute": true
       },
       "sources": [
+        "https://wildseedsfund.org/our-work/wildseeds-grants/",
         "https://wildseedsfund.org/our-work/wildseeds-grants/"
       ],
       "retrievals": []
@@ -9089,20 +9092,21 @@
       "name": "Guerrilla Foundation",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-25",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 2,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": true,
-        "currentNumericAward": true,
+        "currentNumericAward": false,
         "datedDeadline": false,
         "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
         "https://guerrillafoundation.org/what-we-fund/",
-        "https://guerrillafoundation.org/grantmaking/application-process/"
+        "https://guerrillafoundation.org/grantmaking/application-process/",
+        "https://guerrillafoundation.org/apply-for-funding/"
       ],
       "retrievals": []
     },
@@ -10925,7 +10929,7 @@
       "name": "Internet Society Foundation",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 3,
+      "sourceCount": 4,
       "programCount": 3,
       "fields": {
         "focus": true,
@@ -10939,7 +10943,8 @@
       "sources": [
         "https://www.isocfoundation.org/",
         "https://www.isocfoundation.org/grant-programme/research-grant-programme/",
-        "https://www.isocfoundation.org/grant-programme/community-centered-connectivity/"
+        "https://www.isocfoundation.org/grant-programme/community-centered-connectivity/",
+        "https://www.isocfoundation.org/grant-programme/research-grant-programme/"
       ],
       "retrievals": []
     },
@@ -11243,19 +11248,20 @@
       "name": "Joseph Rowntree Foundation (UK)",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": true,
-        "currentNumericAward": true,
+        "currentNumericAward": false,
         "datedDeadline": true,
         "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
         "https://www.jrf.org.uk/",
+        "https://www.jrf.org.uk/funding",
         "https://www.jrf.org.uk/funding"
       ],
       "retrievals": [],
@@ -14558,7 +14564,7 @@
       "name": "Ontario Trillium Foundation (OTF)",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 1,
+      "sourceCount": 2,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -14570,7 +14576,8 @@
         "applicationRoute": true
       },
       "sources": [
-        "https://otf.ca/our-grants/community-investments-grants/seed-grant"
+        "https://otf.ca/our-grants/community-investments-grants/seed-grant",
+        "https://otf.ca/our-grants/grant-application-deadlines"
       ],
       "retrievals": []
     },
@@ -18585,7 +18592,7 @@
       "name": "The Ernest Cook Trust",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 4,
+      "sourceCount": 5,
       "programCount": 2,
       "fields": {
         "focus": true,
@@ -18600,7 +18607,8 @@
         "https://ernestcooktrust.org.uk/grants/",
         "https://ernestcooktrust.org.uk/wp-content/uploads/Communities-Grant-06.2026-1.pdf",
         "https://ernestcooktrust.org.uk/wp-content/uploads/OLLGrant-10.2026-for-expressions-of-interest.pdf",
-        "https://ernestcooktrust.org.uk/wp-content/uploads/Communities-Grant-06.2026-1.pdf"
+        "https://ernestcooktrust.org.uk/wp-content/uploads/Communities-Grant-06.2026-1.pdf",
+        "https://ernestcooktrust.org.uk/wp-content/uploads/OLLGrant-10.2026.pdf"
       ],
       "retrievals": []
     },
@@ -20455,20 +20463,21 @@
       "name": "Wikimedia Foundation",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 3,
+      "sourceCount": 4,
       "programCount": 1,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": true,
-        "currentNumericAward": false,
+        "currentNumericAward": true,
         "datedDeadline": true,
-        "upcomingDatedDeadline": false,
+        "upcomingDatedDeadline": true,
         "applicationRoute": true
       },
       "sources": [
         "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
         "https://meta.wikimedia.org/wiki/Grants:Programs/Wikimedia_Community_Fund/Rapid_Fund",
+        "https://meta.wikimedia.org/wiki/Grants:Project/Rapid",
         "https://meta.wikimedia.org/wiki/Grants:Project/Rapid"
       ],
       "retrievals": []
@@ -20541,7 +20550,7 @@
       "name": "Winnipeg Foundation",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 3,
+      "sourceCount": 4,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -20554,6 +20563,7 @@
       },
       "sources": [
         "https://www.wpgfdn.org/",
+        "https://www.wpgfdn.org/granting/community-grants/",
         "https://www.wpgfdn.org/granting/community-grants/",
         "https://www.wpgfdn.org/granting/community-grants/"
       ],
@@ -21542,7 +21552,7 @@
       "name": "The Awesome Foundation",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 3,
+      "sourceCount": 4,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -21550,12 +21560,13 @@
         "numericAward": false,
         "currentNumericAward": false,
         "datedDeadline": true,
-        "upcomingDatedDeadline": false,
+        "upcomingDatedDeadline": true,
         "applicationRoute": true
       },
       "sources": [
         "https://www.awesomefoundation.org/en/chapters/conservationandclimate",
         "https://www.awesomefoundation.org/en/faq",
+        "https://www.awesomefoundation.org/en/chapters/conservationandclimate",
         "https://www.awesomefoundation.org/en/chapters/conservationandclimate"
       ],
       "retrievals": []
@@ -21629,7 +21640,7 @@
       "name": "EKOenergy Climate Fund",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -21642,7 +21653,8 @@
       },
       "sources": [
         "https://www.ekoenergy.org/our-results/climate-fund/climate-fund-funding-information/",
-        "https://www.ekoenergy.org/wp-content/uploads/EKOenergy-Climate-Funt-project-selection-description-short-term-projects.pdf"
+        "https://www.ekoenergy.org/wp-content/uploads/EKOenergy-Climate-Funt-project-selection-description-short-term-projects.pdf",
+        "https://www.ekoenergy.org/our-results/climate-fund/climate-fund-funding-information/"
       ],
       "retrievals": []
     },
@@ -21714,18 +21726,19 @@
       "name": "NTEN",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 1,
+      "sourceCount": 2,
       "programCount": 1,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": true,
-        "currentNumericAward": false,
+        "currentNumericAward": true,
         "datedDeadline": true,
-        "upcomingDatedDeadline": false,
+        "upcomingDatedDeadline": true,
         "applicationRoute": true
       },
       "sources": [
+        "https://www.nten.org/change/pizzigati-prize",
         "https://www.nten.org/change/pizzigati-prize"
       ],
       "retrievals": []
@@ -22151,20 +22164,22 @@
       "name": "Giveth",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 2,
+      "sourceCount": 4,
       "programCount": 1,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": false,
         "currentNumericAward": false,
-        "datedDeadline": false,
+        "datedDeadline": true,
         "upcomingDatedDeadline": false,
-        "applicationRoute": false
+        "applicationRoute": true
       },
       "sources": [
         "https://docs.giveth.io/quadraticfunding",
-        "https://giveth.io/qf"
+        "https://giveth.io/qf",
+        "https://docs.giveth.io/what-is-giveth/the-giveconomy/winter-qf-round-guide",
+        "https://docs.giveth.io/what-is-giveth/the-giveconomy/winter-qf-round-guide/for-projects"
       ],
       "retrievals": []
     },
@@ -22698,20 +22713,23 @@
       "name": "Climate Curve",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 2,
+      "sourceCount": 5,
       "programCount": 1,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": false,
         "currentNumericAward": false,
-        "datedDeadline": false,
-        "upcomingDatedDeadline": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": true,
         "applicationRoute": true
       },
       "sources": [
         "https://www.climatecurve.org/applications-closed",
-        "https://kcp-conduit.org/apply/kcp/"
+        "https://kcp-conduit.org/apply/kcp/",
+        "https://kcp-conduit.org/apply/kcp/",
+        "https://www.climatecurve.org/faq",
+        "https://www.climatecurve.org/kcp"
       ],
       "retrievals": []
     },
@@ -22744,7 +22762,7 @@
       "name": "Honnold Foundation",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 1,
+      "sourceCount": 2,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -22756,6 +22774,7 @@
         "applicationRoute": true
       },
       "sources": [
+        "https://www.honnoldfoundation.org/become-a-partner",
         "https://www.honnoldfoundation.org/become-a-partner"
       ],
       "retrievals": []
@@ -22917,20 +22936,21 @@
       "name": "Ma Earth",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": false,
         "currentNumericAward": false,
-        "datedDeadline": false,
+        "datedDeadline": true,
         "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
         "https://maearth.com/fundraise",
-        "https://news.maearth.com/p/applications-for-funding-round-3-close-may-31"
+        "https://news.maearth.com/p/applications-for-funding-round-3-close-may-31",
+        "https://maearth.com/fundraise"
       ],
       "retrievals": []
     },
@@ -31336,7 +31356,7 @@
     }
   ],
   "notes": "All original and supplemental records have a research disposition. Source overviews, program terms and failed/unresolved checks are distinct. Unknown terms remain unknown. Retrieval entries describe collection, not a claim that terms were verified. Original30 pilot reviews were retained from October14; expanded research was checked October15.",
-  "compiledAt": "2026-12-23T06:45:26.554982+00:00",
+  "compiledAt": "2026-12-23T08:01:20.892684+00:00",
   "fieldDefinitions": {
     "currentNumericAward": "A numeric amount in published program terms, even if that intake is closed; not a promise of current availability.",
     "datedDeadline": "At least one source closing date, including historical or closed calls.",

@@ -1,0 +1,551 @@
+{
+  "version": 2,
+  "id": "2026-12-22-reflex-grants-intake-paused",
+  "fundId": "recWEDUiWQLkmBLn7",
+  "programId": "reflex-grants",
+  "reviewedOn": "2026-12-22",
+  "reason": "The foundation has stopped taking new webform submissions for the rest of 2026.",
+  "changedFields": [
+    "award",
+    "application",
+    "evidence"
+  ],
+  "changedPaths": [
+    "application.note",
+    "application.route",
+    "application.url",
+    "award.basis"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "program"
+      ],
+      "before": "Reflex Grants",
+      "after": "Action Grants"
+    },
+    {
+      "keys": [
+        "access"
+      ],
+      "before": "inquiry",
+      "after": "closed"
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Interest registration precedes invitation. Invited applications reviewed continuously; generally decided within three weeks.",
+      "after": "The foundation says it cannot take new webform submissions this year because of a very high volume of requests. It aims to reopen the form early in 2027, or once it has a better process. No date is given."
+    },
+    {
+      "keys": [
+        "amount"
+      ],
+      "before": "Published Reflex Grant range.",
+      "after": "Published Action Grant range; Reflex grants are separate."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Interest registration precedes invitation. Invited applications reviewed continuously; generally decided within three weeks.",
+      "after": "The foundation says it cannot take new webform submissions this year because of a very high volume of requests. It aims to reopen the form early in 2027, or once it has a better process. No date is given."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        1,
+        "award",
+        "basis"
+      ],
+      "before": "current_offer",
+      "after": "historical"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        1,
+        "application",
+        "route"
+      ],
+      "before": "inquiry",
+      "after": "closed"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        1,
+        "application",
+        "url"
+      ],
+      "before": "https://guerrillafoundation.org/grantmaking/application-process/",
+      "after": "https://guerrillafoundation.org/apply-for-funding/"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        1,
+        "application",
+        "note"
+      ],
+      "before": "Interest registration precedes invitation. Invited applications reviewed continuously; generally decided within three weeks.",
+      "after": "The foundation says it cannot take new webform submissions this year because of a very high volume of requests. It aims to reopen the form early in 2027, or once it has a better process. No date is given."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        1,
+        "evidence"
+      ],
+      "at": 3,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://guerrillafoundation.org/apply-for-funding/",
+          "checkedOn": "2026-12-22",
+          "fields": [
+            "application",
+            "award.basis"
+          ],
+          "note": "The apply page states that new webform submissions are not accepted this year and that reopening is planned for early next year."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "displayProgramId"
+      ],
+      "before": "reflex-grants",
+      "after": "action-grants"
+    }
+  ],
+  "resultFundSha256": "6430dd0fb6e2995b2a1d15398dc45e97b215e29eedc8acac483d2c6b0118522d",
+  "sources": [
+    {
+      "url": "https://guerrillafoundation.org/apply-for-funding/",
+      "title": "Apply for funding | Guerrilla Foundation",
+      "checkedOn": "2026-12-22"
+    }
+  ],
+  "screening": {
+    "conditions": [],
+    "rules": []
+  },
+  "edits": [
+    {
+      "path": "research/expanded-1.json",
+      "keys": [
+        78,
+        "programs",
+        1
+      ],
+      "changes": [
+        {
+          "keys": [
+            "award",
+            "basis"
+          ],
+          "before": "current_offer",
+          "after": "historical"
+        },
+        {
+          "keys": [
+            "application",
+            "route"
+          ],
+          "before": "inquiry",
+          "after": "closed"
+        },
+        {
+          "keys": [
+            "application",
+            "url"
+          ],
+          "before": "https://guerrillafoundation.org/grantmaking/application-process/",
+          "after": "https://guerrillafoundation.org/apply-for-funding/"
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Interest registration precedes invitation. Invited applications reviewed continuously; generally decided within three weeks.",
+          "after": "The foundation says it cannot take new webform submissions this year because of a very high volume of requests. It aims to reopen the form early in 2027, or once it has a better process. No date is given."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 3,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://guerrillafoundation.org/apply-for-funding/",
+              "checkedOn": "2026-12-22",
+              "fields": [
+                "application",
+                "award.basis"
+              ],
+              "note": "The apply page states that new webform submissions are not accepted this year and that reopening is planned for early next year."
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "081f17d48966832150d12b0f0be2595fb1d01af14d5c5d79edcbe8a8152b8b8b",
+      "afterSha256": "6a068c26267ccd3fc98d094fe7504afb8d61eae49a86608391ef98c5e749cf06"
+    },
+    {
+      "path": "research/expanded-eligibility-10.json",
+      "keys": [
+        "rules"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 6,
+          "removed": [
+            {
+              "fundId": "recWEDUiWQLkmBLn7",
+              "programId": "reflex-grants",
+              "field": "applicantBaseCountry",
+              "operator": "only",
+              "values": [
+                "AL",
+                "AD",
+                "AM",
+                "AT",
+                "AZ",
+                "BY",
+                "BE",
+                "BA",
+                "BG",
+                "HR",
+                "CY",
+                "CZ",
+                "DK",
+                "EE",
+                "FI",
+                "FR",
+                "GE",
+                "DE",
+                "GR",
+                "HU",
+                "IS",
+                "IE",
+                "IT",
+                "LV",
+                "LI",
+                "LT",
+                "LU",
+                "MT",
+                "MD",
+                "MC",
+                "ME",
+                "NL",
+                "MK",
+                "NO",
+                "PL",
+                "PT",
+                "RO",
+                "RU",
+                "SM",
+                "RS",
+                "SK",
+                "SI",
+                "ES",
+                "SE",
+                "CH",
+                "TR",
+                "UA",
+                "GB",
+                "VA"
+              ],
+              "kind": "priority",
+              "reason": "The official selection criteria prioritize groups across geographic Europe, including European groups working with global-majority movements. This is a ranking caution, not an exhaustive eligibility list.",
+              "sourceUrl": "https://guerrillafoundation.org/what-we-fund/",
+              "checkedOn": "2026-10-25"
+            }
+          ],
+          "added": []
+        }
+      ],
+      "beforeSha256": "a4ed21123bd78bd758e8592eb20d00dcbe8c008ed2d4ec13f7f993d8d707d525",
+      "afterSha256": "beb6ead7c613e3f6ea7b239862642523e2d229fd25e84b3dc14d739742b381ef"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/expanded-1.json": "95d91a358af0355d5308615a519c1eef0795cd4c2cfd98f377fd6df428ad989d",
+    "research/expanded-eligibility-10.json": "9967fd913f38931e4595602fa1900f0488025ae101034a3d4de96f7ca102ca12"
+  },
+  "expectedFundSha256": "97e4d6cc78e4e0b54c727146cc7d8e6bc6d0ca7362294deeb24a9c7703c38fff",
+  "priorFundRecord": {
+    "id": "recWEDUiWQLkmBLn7",
+    "name": "Guerrilla Foundation",
+    "displayName": "Guerrilla Foundation",
+    "program": "Reflex Grants",
+    "description": "Supports grassroots activists and movements working for systemic social and ecological change in Europe.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Climate & environment",
+      "Gender & racial equity",
+      "Economics & finance",
+      "Employment & livelihoods",
+      "Governance & civic engagement",
+      "Refugees & migration"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "approaches": [
+      "Systems change",
+      "Equity",
+      "Justice",
+      "Power",
+      "Decolonization",
+      "Intersectionality",
+      "Grassroots organizing",
+      "Participatory",
+      "Indigenous actors",
+      "Frontline defenders",
+      "Networks-of-networks",
+      "Collaboration",
+      "Communities of practice",
+      "Narrative change",
+      "Solidarity"
+    ],
+    "grantBands": [
+      "Micro",
+      "Small"
+    ],
+    "website": "https://guerrillafoundation.org/what-we-fund/",
+    "evidenceUrl": "https://guerrillafoundation.org/what-we-fund/",
+    "additionalSources": [
+      "https://guerrillafoundation.org/grantmaking/application-process/",
+      "https://guerrillafoundation.org/apply-for-funding/"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "inquiry",
+    "accessDetail": "Interest registration precedes invitation. Invited applications reviewed continuously; generally decided within three weeks.",
+    "amount": "Published Reflex Grant range.",
+    "timing": "Interest registration precedes invitation. Invited applications reviewed continuously; generally decided within three weeks.",
+    "deadlineDate": null,
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-25",
+    "qualityFlags": [
+      "Website blank"
+    ],
+    "fieldsFilled": 11,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "recWEDUiWQLkmBLn7",
+      "researchedOn": "2026-10-25",
+      "name": "Guerrilla Foundation",
+      "summary": "Supports grassroots activists and movements working for systemic social and ecological change in Europe.",
+      "themes": [],
+      "regions": [
+        "Europe"
+      ],
+      "focus": [
+        "grassroots activism",
+        "social justice",
+        "ecological justice"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "action-grants",
+          "name": "Action Grants",
+          "instrument": "grant",
+          "focus": [
+            "grassroots activism",
+            "social justice",
+            "ecological justice"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Priority for groups across geographic Europe, including European groups collaborating with movements in global-majority territories. This is not an exhaustive applicant-country exclusion.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [],
+            "fiscalSponsorship": "unknown",
+            "requirements": [],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "EUR",
+            "min": 10000,
+            "max": 30000,
+            "durationMonths": null,
+            "basis": "historical",
+            "note": "Published Action Grant range; Reflex grants are separate."
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://guerrillafoundation.org/apply-for-funding/",
+            "opensOn": null,
+            "closesOn": null,
+            "deadlineInstant": null,
+            "note": "The foundation says it cannot take new webform submissions this year because of a very high volume of requests. It aims to reopen the form early in 2027, or once it has a better process. No date is given."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.application",
+                "programs.0.award"
+              ],
+              "url": "https://guerrillafoundation.org/grantmaking/application-process/",
+              "note": "Official guidance establishes the access and conditions recorded; missing values remain unverified.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "fields": [
+                "programs.0.focus"
+              ],
+              "url": "https://guerrillafoundation.org/what-we-fund/",
+              "note": "The reviewed official funder or program overview supports the listed focus.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "fields": [
+                "geography"
+              ],
+              "url": "https://guerrillafoundation.org/what-we-fund/",
+              "note": "Own selection criteria prioritize geographic Europe and European groups collaborating with global-majority movements. No project or applicant location is inferred from thematic similarity.",
+              "checkedOn": "2026-10-25"
+            },
+            {
+              "url": "https://guerrillafoundation.org/apply-for-funding/",
+              "checkedOn": "2026-12-22",
+              "fields": [
+                "application",
+                "award.basis"
+              ],
+              "note": "The apply page states that new webform submissions are not accepted this year and that reopening is planned for early next year."
+            }
+          ],
+          "unknowns": [
+            "Full selection and geographic criteria, fiscal sponsor and award duration require confirmation."
+          ]
+        },
+        {
+          "id": "reflex-grants",
+          "name": "Reflex Grants",
+          "instrument": "grant",
+          "focus": [
+            "grassroots activism",
+            "social justice",
+            "ecological justice"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Priority for groups across geographic Europe, including European groups collaborating with movements in global-majority territories. This is not an exhaustive applicant-country exclusion.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [],
+            "fiscalSponsorship": "unknown",
+            "requirements": [],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "EUR",
+            "min": 2000,
+            "max": 10000,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "Published Reflex Grant range."
+          },
+          "application": {
+            "route": "inquiry",
+            "url": "https://guerrillafoundation.org/grantmaking/application-process/",
+            "opensOn": null,
+            "closesOn": null,
+            "deadlineInstant": null,
+            "note": "Interest registration precedes invitation. Invited applications reviewed continuously; generally decided within three weeks."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.1.application",
+                "programs.1.award"
+              ],
+              "url": "https://guerrillafoundation.org/grantmaking/application-process/",
+              "note": "Official guidance establishes the access and conditions recorded; missing values remain unverified.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "fields": [
+                "programs.1.focus"
+              ],
+              "url": "https://guerrillafoundation.org/what-we-fund/",
+              "note": "The reviewed official funder or program overview supports the listed focus.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "fields": [
+                "geography"
+              ],
+              "url": "https://guerrillafoundation.org/what-we-fund/",
+              "note": "Own selection criteria prioritize geographic Europe and European groups collaborating with global-majority movements. No project or applicant location is inferred from thematic similarity.",
+              "checkedOn": "2026-10-25"
+            }
+          ],
+          "unknowns": [
+            "Full criteria and invitation-stage conditions require confirmation."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://guerrillafoundation.org/what-we-fund/",
+          "title": "Application Process – Guerrilla Foundation Accessibility Tools Increase Text Decrease Text Grayscale High Contrast Negative Contrast Light Background Links Underline Readable Font Reset",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://guerrillafoundation.org/grantmaking/application-process/",
+          "title": "Action Grants — official program guidance",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://guerrillafoundation.org/apply-for-funding/",
+          "title": "Apply for funding | Guerrilla Foundation",
+          "checkedOn": "2026-12-22"
+        }
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus"
+          ],
+          "url": "https://guerrillafoundation.org/what-we-fund/",
+          "note": "Supports grassroots activists and movements working for systemic social and ecological change in Europe.",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "Second pass reviewed the actual application guide. Interest registration is distinct from an invited grant application; Action and Reflex ranges remain separate."
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "reflex-grants"
+  }
+}

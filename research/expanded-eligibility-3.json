@@ -88,32 +88,6 @@
       "localRequirement": "Specified UK postcode prefixes; confirm the exact programme area."
     },
     {
-      "fundId": "recAZhC8LmcCyhMB2",
-      "programId": "outdoor-learning-leader-grant",
-      "field": "applicantBaseCountry",
-      "operator": "only",
-      "values": [
-        "GB"
-      ],
-      "sourceUrl": "https://ernestcooktrust.org.uk/wp-content/uploads/OLLGrant-10.2026-for-expressions-of-interest.pdf",
-      "checkedOn": "2026-10-16",
-      "reason": "This programme explicitly excludes organisations based outside the UK. Specific postcode eligibility and governance requirements remain.",
-      "localRequirement": "Specified UK postcode prefixes; confirm the exact programme area."
-    },
-    {
-      "fundId": "recAZhC8LmcCyhMB2",
-      "programId": "outdoor-learning-leader-grant",
-      "field": "benefitCountries",
-      "operator": "only",
-      "values": [
-        "GB"
-      ],
-      "sourceUrl": "https://ernestcooktrust.org.uk/wp-content/uploads/OLLGrant-10.2026-for-expressions-of-interest.pdf",
-      "checkedOn": "2026-10-16",
-      "reason": "Work must directly benefit individuals or groups within the specified UK postcode areas. This is a benefit rule, not a blanket ban on every activity outside the UK.",
-      "localRequirement": "CA, LA, GL, SN, BS or LE postcode areas; verify the funded component."
-    },
-    {
       "fundId": "recc3etQL3z6CaqqF",
       "programId": "sff-rapid-response-movement",
       "field": "benefitCountries",

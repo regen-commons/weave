@@ -1,0 +1,615 @@
+{
+  "version": 2,
+  "id": "2026-12-22-isoc-research-institutional-2027",
+  "fundId": "recOExYwWRXF9whgo",
+  "programId": "research-grant-program-institutional-track",
+  "reviewedOn": "2026-12-22",
+  "reason": "The foundation announced its 2027 window and a new letter of interest stage.",
+  "changedFields": [
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.closesOn",
+    "application.deadlineInstant",
+    "application.note",
+    "application.opensOn",
+    "application.route",
+    "unknowns"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        "https://www.isocfoundation.org/grant-programme/research-grant-programme/"
+      ]
+    },
+    {
+      "keys": [
+        "access"
+      ],
+      "before": "closed",
+      "after": "future"
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Published 2026 window elapsed; portal registration is not current open-call evidence.",
+      "after": "Letters of interest are accepted from February 2 to February 25, 2027 at 21:00 UTC. Selected applicants are invited to submit a full application in the second quarter. Projects can run up to 24 months. The 2026 window closed on May 22."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Published 2026 window elapsed; portal registration is not current open-call evidence.",
+      "after": "Letters of interest are accepted from February 2 to February 25, 2027 at 21:00 UTC. Selected applicants are invited to submit a full application in the second quarter. Projects can run up to 24 months. The 2026 window closed on May 22."
+    },
+    {
+      "keys": [
+        "deadlineDate"
+      ],
+      "before": "2026-05-22",
+      "after": "2027-02-25"
+    },
+    {
+      "keys": [
+        "deadlineInstant"
+      ],
+      "before": "2026-05-22T21:00:00Z",
+      "after": "2027-02-25T21:00:00Z"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "route"
+      ],
+      "before": "closed",
+      "after": "future"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "opensOn"
+      ],
+      "before": "2026-04-07",
+      "after": "2027-02-02"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "closesOn"
+      ],
+      "before": "2026-05-22",
+      "after": "2027-02-25"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "deadlineInstant"
+      ],
+      "before": "2026-05-22T21:00:00Z",
+      "after": "2027-02-25T21:00:00Z"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Published 2026 window elapsed; portal registration is not current open-call evidence.",
+      "after": "Letters of interest are accepted from February 2 to February 25, 2027 at 21:00 UTC. Selected applicants are invited to submit a full application in the second quarter. Projects can run up to 24 months. The 2026 window closed on May 22."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.isocfoundation.org/grant-programme/research-grant-programme/",
+          "checkedOn": "2026-12-22",
+          "fields": [
+            "application",
+            "unknowns"
+          ],
+          "note": "The page gives the 2027 letter of interest window, the invited full application stage and the 24-month limit."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "unknowns"
+      ],
+      "at": 0,
+      "removed": [],
+      "added": [
+        "The page asks applicants to register in Fluxx 24 hours before the deadline, but its questions section says a letter of interest needs no account. Confirm before the deadline."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 3,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.isocfoundation.org/grant-programme/research-grant-programme/",
+          "title": "Research Grant Program | Internet Society Foundation",
+          "checkedOn": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "1790f158994dd73450960874644b0542a27920e91a3311136bd99f8ac9552006",
+  "sources": [
+    {
+      "url": "https://www.isocfoundation.org/grant-programme/research-grant-programme/",
+      "title": "Research Grant Program | Internet Society Foundation",
+      "checkedOn": "2026-12-22"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/expanded-0.json",
+      "keys": [
+        94,
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "route"
+          ],
+          "before": "closed",
+          "after": "future"
+        },
+        {
+          "keys": [
+            "application",
+            "opensOn"
+          ],
+          "before": "2026-04-07",
+          "after": "2027-02-02"
+        },
+        {
+          "keys": [
+            "application",
+            "closesOn"
+          ],
+          "before": "2026-05-22",
+          "after": "2027-02-25"
+        },
+        {
+          "keys": [
+            "application",
+            "deadlineInstant"
+          ],
+          "before": "2026-05-22T21:00:00Z",
+          "after": "2027-02-25T21:00:00Z"
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Published 2026 window elapsed; portal registration is not current open-call evidence.",
+          "after": "Letters of interest are accepted from February 2 to February 25, 2027 at 21:00 UTC. Selected applicants are invited to submit a full application in the second quarter. Projects can run up to 24 months. The 2026 window closed on May 22."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 1,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.isocfoundation.org/grant-programme/research-grant-programme/",
+              "checkedOn": "2026-12-22",
+              "fields": [
+                "application",
+                "unknowns"
+              ],
+              "note": "The page gives the 2027 letter of interest window, the invited full application stage and the 24-month limit."
+            }
+          ]
+        },
+        {
+          "keys": [
+            "unknowns"
+          ],
+          "at": 0,
+          "removed": [],
+          "added": [
+            "The page asks applicants to register in Fluxx 24 hours before the deadline, but its questions section says a letter of interest needs no account. Confirm before the deadline."
+          ]
+        }
+      ],
+      "beforeSha256": "c088ba6508c481fdd97693a2f37454a3fb45859a8366462a14f3dbdf9223cb27",
+      "afterSha256": "4577efc181aa2c243ed7b79a910b4706554e7365440422fd39ba06836b8e9282"
+    },
+    {
+      "path": "research/expanded-0.json",
+      "keys": [
+        94,
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.isocfoundation.org/grant-programme/community-centered-connectivity/",
+              "title": "Community-Centered Connectivity — Catalyst",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "url": "https://www.isocfoundation.org/grant-programme/research-grant-programme/",
+              "title": "Research Grant Program | Internet Society Foundation",
+              "checkedOn": "2026-12-22"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "d6de3d5a675d1e9e248a8039f38d5022b989766ec3a182fb56611ac6e468bbb1",
+      "afterSha256": "e83b6fbab430b7df34b9fc6792bfe9f974eaef5deaef1a530c21025a7e52fb29"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/expanded-0.json": "7a7e16308bfa39f565f38f3ad4ff0518628bee27ec4560985b87794f0f869278"
+  },
+  "expectedFundSha256": "48b7653c971e105bba8733876f8f15d832fa7e4baec4417536ac5721ef53b60f",
+  "priorFundRecord": {
+    "id": "recOExYwWRXF9whgo",
+    "name": "Internet Society Foundation",
+    "displayName": "Internet Society Foundation",
+    "program": "Research Grant Program: institutional track",
+    "description": "Funds research and initiatives advancing an inclusive, reliable, resilient and trustworthy Internet.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Science & technology",
+      "Infrastructure & transportation",
+      "Employment & livelihoods",
+      "Education & childhood development",
+      "Governance & civic engagement"
+    ],
+    "regions": [
+      "Africa",
+      "Asia",
+      "Latin America & Caribbean",
+      "North America"
+    ],
+    "approaches": [
+      "Trust",
+      "Networks-of-networks"
+    ],
+    "grantBands": [
+      "Medium"
+    ],
+    "website": "https://www.isocfoundation.org/",
+    "evidenceUrl": "https://www.isocfoundation.org/",
+    "additionalSources": [
+      "https://www.isocfoundation.org/grant-programme/research-grant-programme/",
+      "https://www.isocfoundation.org/grant-programme/community-centered-connectivity/"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "closed",
+    "accessDetail": "Published 2026 window elapsed; portal registration is not current open-call evidence.",
+    "amount": "Institutional ceiling only. Independent researchers have a separate USD 200,000 ceiling and degree/publication requirements.",
+    "timing": "Published 2026 window elapsed; portal registration is not current open-call evidence.",
+    "deadlineDate": "2026-05-22",
+    "deadlineInstant": "2026-05-22T21:00:00Z",
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [
+      "Website blank"
+    ],
+    "fieldsFilled": 11,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "recOExYwWRXF9whgo",
+      "researchedOn": "2026-10-15",
+      "name": "Internet Society Foundation",
+      "summary": "Funds research and initiatives advancing an inclusive, reliable, resilient and trustworthy Internet.",
+      "themes": [
+        "Internet access",
+        "Digital inclusion",
+        "Internet research"
+      ],
+      "regions": [
+        "Africa",
+        "Asia",
+        "Latin America & Caribbean",
+        "North America"
+      ],
+      "focus": [
+        "Internet access",
+        "Digital inclusion",
+        "Internet research"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "research-grant-program-institutional-track",
+          "name": "Research Grant Program: institutional track",
+          "instrument": "grant",
+          "focus": [
+            "Applied Internet research",
+            "Inclusive Internet",
+            "Sustainable infrastructure",
+            "Meaningful connectivity",
+            "Trustworthy Internet"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Specific country eligibility not established.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Public research institution",
+              "Public university"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Public research institutions require 501(c)(3) or equivalent status and mission alignment.",
+              "Research must be applied, openly published and ethically certified where applicable.",
+              "Register in Fluxx at least 24 hours before deadline."
+            ],
+            "exclusions": [
+              "Private institutions"
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": null,
+            "max": 500000,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "Institutional ceiling only. Independent researchers have a separate USD 200,000 ceiling and degree/publication requirements."
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://www.isocfoundation.org/grant-programme/research-grant-programme/",
+            "opensOn": "2026-04-07",
+            "closesOn": "2026-05-22",
+            "deadlineInstant": "2026-05-22T21:00:00Z",
+            "note": "Published 2026 window elapsed; portal registration is not current open-call evidence."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.name",
+                "programs.0.focus",
+                "programs.0.applicants",
+                "programs.0.award",
+                "programs.0.application"
+              ],
+              "url": "https://www.isocfoundation.org/grant-programme/research-grant-programme/",
+              "note": "Program or grantmaking policy provides the stated terms; missing fields remain unknown.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "Fiscal sponsorship unless explicitly described",
+            "Unstated award terms and cost restrictions require confirmation"
+          ]
+        },
+        {
+          "id": "isoc-ccc-catalyst",
+          "name": "Community-Centered Connectivity: Catalyst",
+          "instrument": "grant",
+          "focus": [
+            "Digital inclusion",
+            "Community connectivity"
+          ],
+          "beneficiaries": [
+            "Disconnected or underserved communities, including Indigenous people, women/girls and displaced people"
+          ],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Global community connectivity program. Named countries are examples, not exhaustive eligibility lists. Applicant scope: Global registered entities, subject to foundation and payment eligibility. Work scope: Community-centered connectivity worldwide.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Registered nonprofits",
+              "Social enterprises subject to clarification"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "At least one community solution; address at least two of availability, affordability and adoption",
+              "Previous USD 20,000 grant management preferred",
+              "Bank able to receive US foundation funds; technical experience and community support"
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "USD",
+            "min": null,
+            "max": 50000,
+            "durationMonths": 12,
+            "basis": "historical",
+            "note": "Historical award terms: up to USD 50,000. Catalyst track ceiling; larger System grants are invitation-only and excluded."
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://www.isocfoundation.org/grant-programme/community-centered-connectivity/",
+            "opensOn": "2026-03-17",
+            "closesOn": "2026-05-07",
+            "deadlineInstant": "2026-05-07T21:00:00Z",
+            "note": "2026 cycle closed; next cycle unknown. Register in https://isocfoundation.fluxx.io at least 24 hours before a future deadline."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "focus",
+                "beneficiaries",
+                "geography",
+                "applicants",
+                "application",
+                "award",
+                "costs"
+              ],
+              "url": "https://www.isocfoundation.org/grant-programme/community-centered-connectivity/",
+              "note": "Official program overview; supports stated terms only, with missing terms and source conflicts retained below. Supplementary evidence narrows particular fields.",
+              "checkedOn": "2026-10-29"
+            }
+          ],
+          "unknowns": [
+            "Next round",
+            "Fiscal sponsorship",
+            "Page body mentions social enterprises while header specifies nonprofit equivalency; confirm before treating enterprises as eligible"
+          ]
+        },
+        {
+          "id": "isoc-ccc-scaling",
+          "name": "Community-Centered Connectivity: Scaling",
+          "instrument": "grant",
+          "focus": [
+            "Digital inclusion",
+            "Community connectivity"
+          ],
+          "beneficiaries": [
+            "Disconnected or underserved communities, including Indigenous people, women/girls and displaced people"
+          ],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Global community connectivity program. Named countries are examples, not exhaustive eligibility lists. Applicant scope: Global registered entities, subject to foundation and payment eligibility. Work scope: Community-centered connectivity worldwide.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Registered nonprofits",
+              "Social enterprises subject to clarification"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Proven work across communities; address availability, affordability and adoption",
+              "Experience managing at least USD 50,000 grants",
+              "Bank able to receive US foundation funds; technical experience and community support"
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "USD",
+            "min": null,
+            "max": 200000,
+            "durationMonths": 18,
+            "basis": "historical",
+            "note": "Historical award terms: up to USD 200,000. Scaling track ceiling; larger System grants are invitation-only and excluded."
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://www.isocfoundation.org/grant-programme/community-centered-connectivity/",
+            "opensOn": "2026-03-17",
+            "closesOn": "2026-05-07",
+            "deadlineInstant": "2026-05-07T21:00:00Z",
+            "note": "2026 cycle closed; next cycle unknown. Register in https://isocfoundation.fluxx.io at least 24 hours before a future deadline."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "focus",
+                "beneficiaries",
+                "geography",
+                "applicants",
+                "application",
+                "award",
+                "costs"
+              ],
+              "url": "https://www.isocfoundation.org/grant-programme/community-centered-connectivity/",
+              "note": "Official program overview; supports stated terms only, with missing terms and source conflicts retained below. Supplementary evidence narrows particular fields.",
+              "checkedOn": "2026-10-29"
+            }
+          ],
+          "unknowns": [
+            "Next round",
+            "Fiscal sponsorship",
+            "Page body mentions social enterprises while header specifies nonprofit equivalency; confirm before treating enterprises as eligible"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.isocfoundation.org/",
+          "title": "Internet Society Foundation | The Internet transforms lives",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.isocfoundation.org/grant-programme/research-grant-programme/",
+          "title": "Research Grant Program | Internet Society Foundation",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.isocfoundation.org/grant-programme/community-centered-connectivity/",
+          "title": "Community-Centered Connectivity — Catalyst",
+          "checkedOn": "2026-10-29"
+        }
+      ],
+      "researchNotes": "Official content reviewed. Broad directory regions are discovery tags, not strict eligibility. No unverified numeric limits were inferred.",
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://www.isocfoundation.org/",
+          "note": "Official source describes the mission and activities summarised here.",
+          "checkedOn": "2026-10-15"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "research-grant-program-institutional-track"
+  }
+}

@@ -200,7 +200,7 @@
         "cost": "free",
         "terms": "Public listings; an EU Login account is needed only to apply."
       },
-      "query": "Script-rendered: use a real browser. Filter calls for proposals by status open and forthcoming and by programme (Horizon Europe, LIFE, Creative Europe, CERV). The topic page and the call document are the evidence. Check whether applicants outside the EU are eligible. First-use/retry note (2026-11-24): Brave rendered results. Excluded closed status and selected Creative Europe: 20 results. Other programme filters and binding documents not completed.",
+      "query": "Script-rendered: use a real browser. Filter calls for proposals by status open and forthcoming and by programme (Horizon Europe, LIFE, Creative Europe, CERV). The topic page and the call document are the evidence. Check whether applicants outside the EU are eligible. First-use/retry note (2026-11-24): Brave rendered results. Excluded closed status and selected Creative Europe: 20 results. Other programme filters and binding documents not completed. Access check (2026-12-22): the open and forthcoming status filter also returns topics whose first listed deadline has passed. Filter on the deadline date too.",
       "reliability": {
         "level": "official",
         "note": "First attempted in November 2026; individual call terms require owner verification."
@@ -322,13 +322,13 @@
         "cost": "registration",
         "terms": "Public listings; some documents need a free account."
       },
-      "query": "Read current grant opportunities, then the guidelines document. First-use/retry note (2026-11-24): HTTP 403; current opportunities and guidelines not enumerated.",
+      "query": "Read current grant opportunities, then the guidelines document. First-use/retry note (2026-11-24): HTTP 403; current opportunities and guidelines not enumerated. Access check (2026-12-22): the public feed at https://www.grants.gov.au/public_data/rss/rss.xml returned 127 opportunities. The site is offline from 5pm AEDT on December 24, 2026 to 5pm AEDT on January 3, 2027, so a failed read then says nothing about the calls.",
       "reliability": {
         "level": "official",
-        "note": "First attempted November 24, 2026; retrieval or listing remains incomplete."
+        "note": "First attempted November 24, 2026, when the site refused the request. The feed and listing answered on December 22."
       },
       "cadenceDays": 56,
-      "status": "candidate",
+      "status": "active",
       "lastUsed": {
         "on": "2026-11-24",
         "runId": "monday-discovery-2026-11-23-retry",
@@ -638,8 +638,8 @@
     },
     {
       "id": "gitcoin-explorer",
-      "name": "Gitcoin Grants explorer",
-      "url": "https://explorer.gitcoin.co/",
+      "name": "Gitcoin apps directory (formerly the Grants explorer)",
+      "url": "https://gitcoin.co/apps",
       "kind": "ecosystem-list",
       "role": "discovery-only",
       "covers": {
@@ -661,7 +661,7 @@
         "cost": "free",
         "terms": "Public pages."
       },
-      "query": "List active and upcoming rounds. Each round has its own operator and eligibility: verify on the operator's page. Record matching pools as pools, never as awards. First-use/retry note (2026-11-24): Web HTTP 502; Brave DNS ERR_NAME_NOT_RESOLVED. No rounds enumerated.",
+      "query": "Keep the existing source ID. The explorer address no longer resolves. The directory lists 29 funding apps and grant programs, not current rounds. Follow each program to its operator for rounds, dates and eligibility. Record matching pools as pools, never as awards.",
       "reliability": {
         "level": "community",
         "note": "Rounds are run by many operators. First attempted November 24, 2026; retrieval or listing remains incomplete."
@@ -774,7 +774,7 @@
         "cost": "free",
         "terms": "Public JSON and CC0 exports. Verify terms on each issuer’s site."
       },
-      "query": "Keep the existing source ID. Compare updatedAt and deadlines. Check each issuer and distinguish bounties from grants.",
+      "query": "Keep the existing source ID. Compare updatedAt and deadlines. Check each issuer and distinguish bounties from grants. Access check (2026-12-22): the older registry at https://gapapi.karmahq.xyz/v2/program-registry/search?status=active still answers, with 82 active programs.",
       "reliability": {
         "level": "community",
         "note": "Community-maintained registry of web3 funding programs. End dates shown are the registry's, not evidence."
@@ -965,7 +965,7 @@
         "cost": "free",
         "terms": "Open data on grants already made, published by UK funders to the 360Giving standard. Check each publisher's licence before reusing data."
       },
-      "query": "Search awarded grants by keyword and place to find who funds similar work, then look for that funder's current program on its own site. It lists past grants, not open calls. First-use/retry note (2026-11-24): Public historical grants index and CC BY 4.0 notice readable. Community arts London search failed; funded-by investigation incomplete.",
+      "query": "Search awarded grants by keyword and place to find who funds similar work, then look for that funder's current program on its own site. It lists past grants, not open calls. First-use/retry note (2026-11-24): Public historical grants index and CC BY 4.0 notice readable. Community arts London search failed; funded-by investigation incomplete. Access check (2026-12-22): a public interface at https://api.threesixtygiving.org/api/v1/org/ also answers without a key.",
       "reliability": {
         "level": "curated",
         "note": "Publisher-supplied data. First attempted in November 2026; individual call terms require owner verification."
@@ -1083,7 +1083,7 @@
         "cost": "free",
         "terms": "Public listing pages; a paid tier exists and is not used."
       },
-      "query": "Read category pages such as /category/energy-climate-change/ (first page each run) and follow every lead to the owner.",
+      "query": "Read category pages such as /category/energy-climate-change/ (first page each run) and follow every lead to the owner. Access check (2026-12-22): category and tag feeds work, such as /tag/lac/feed/ and /category/energy-climate-change/feed/, with ten recent items each.",
       "reliability": {
         "level": "curated",
         "note": "Summaries can be out of date or wrong; never import its text."
@@ -1125,7 +1125,7 @@
         "cost": "free",
         "terms": "Public listing pages with a paid tier."
       },
-      "query": "Blocked: plain fetches and a browser both get HTTP 403 behind a bot challenge, which a run must not bypass. Try once per cadence and record the gap.",
+      "query": "Blocked: plain fetches and a browser both get HTTP 403 behind a bot challenge, which a run must not bypass. Try once per cadence and record the gap. Access check (2026-12-22): the main feed at https://www2.fundsforngos.org/feed/ answers plain requests with 25 items, all from one day. The pages still return 403 and the terms could not be read, so read them before relying on the feed.",
       "reliability": {
         "level": "curated",
         "note": "Unreachable for every run so far."
@@ -1163,13 +1163,13 @@
         "cost": "registration",
         "terms": "Brazilian platform of editais; some detail needs a free account."
       },
-      "query": "List open editais by area, then verify at the sponsor's own edital. Confirm access on first use. First-use/retry note (2026-11-24): Redirected to produtos.prosas.com.br/editais; registration links and loading feed, no edital list. Enumeration incomplete.",
+      "query": "List open editais by area, then verify at the sponsor's own edital. Confirm access on first use. First-use/retry note (2026-11-24): Redirected to produtos.prosas.com.br/editais; registration links and loading feed, no edital list. Enumeration incomplete. Access check (2026-12-22): plain requests and Chrome both end on a page that never loads the list of calls. This is the third failed listing read.",
       "reliability": {
         "level": "curated",
         "note": "First attempted November 24, 2026; retrieval or listing remains incomplete."
       },
       "cadenceDays": 14,
-      "status": "candidate",
+      "status": "blocked",
       "lastUsed": {
         "on": "2026-12-21",
         "runId": "monday-discovery-2026-12-21",
@@ -1206,7 +1206,7 @@
         "cost": "free",
         "terms": "Public blog listings."
       },
-      "query": "Read the grants and fellowships categories and follow leads to owners. First-use/retry note (2026-11-24): Latest fellowship listing led to Tor Community Fellowship at the owner's forum; linked application is a Nextcloud shell. Held for full application terms.",
+      "query": "Read the grants and fellowships categories and follow leads to owners. First-use/retry note (2026-11-24): Latest fellowship listing led to Tor Community Fellowship at the owner's forum; linked application is a Nextcloud shell. Held for full application terms. Access check (2026-12-22): use the main feed. The Uganda and Kenya tag feeds stopped in March 2024 and March 2023.",
       "reliability": {
         "level": "community",
         "note": "First attempted in November 2026; individual call terms require owner verification."
@@ -1833,8 +1833,12 @@
         "note": "Use only fields published by this owner. Check the binding document and all amendments."
       },
       "cadenceDays": 7,
-      "status": "candidate",
-      "lastUsed": null,
+      "status": "active",
+      "lastUsed": {
+        "on": "2026-12-22",
+        "runId": "research-corrections-2026-12-22",
+        "result": "Access check only, no leads taken. Two calls are marked open, closing February 5 and February 15, 2027. Groups without a CNPJ can apply through a fiscal partner."
+      },
       "researchNote": {
         "observedOn": "2026-12-16",
         "finding": "Two calls have February 2027 deadlines.",
@@ -1882,7 +1886,7 @@
     {
       "id": "ca-environment",
       "name": "Environment and Climate Change Canada",
-      "url": "https://www.canada.ca/en/environment-climate-change/services/environmental-funding.html",
+      "url": "https://www.canada.ca/en/environment-climate-change/services/environmental-funding/programs.html",
       "kind": "government-portal",
       "role": "official-call-directory",
       "covers": {
@@ -1905,14 +1909,18 @@
         "cost": "free",
         "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
       },
-      "query": "Filter accepting applications. Search restoration, freshwater and youth. Verify eligible province and the required local partner.",
+      "query": "Filter accepting applications. Search restoration, freshwater and youth. Verify eligible province and the required local partner. Access check (2026-12-22): plain requests fail, so use a browser.",
       "reliability": {
         "level": "official",
         "note": "Use only fields published by this owner. Check the binding document and all amendments."
       },
       "cadenceDays": 14,
-      "status": "candidate",
-      "lastUsed": null,
+      "status": "active",
+      "lastUsed": {
+        "on": "2026-12-22",
+        "runId": "research-corrections-2026-12-22",
+        "result": "Access check only, no leads taken. Chrome opened the list of ten programs. Two no longer accept applications."
+      },
       "researchNote": {
         "observedOn": "2026-12-16",
         "finding": "Program pages distinguish intake status. The directory includes 2026 programs."
@@ -1945,17 +1953,21 @@
         "cost": "free",
         "terms": "Public listing or overview found. Full access still needs a retrieval test."
       },
-      "query": "Reopen deadlines in a browser. Check Seed, Grow and Capital separately for Ontario groups before using any date.",
+      "query": "Check Seed, Grow and Capital separately for Ontario groups before using any date. The page answers plain requests.",
       "reliability": {
         "level": "official",
         "note": "Use only fields published by this owner. Check the binding document and all amendments."
       },
       "cadenceDays": 28,
-      "status": "candidate",
-      "lastUsed": null,
+      "status": "active",
+      "lastUsed": {
+        "on": "2026-12-22",
+        "runId": "research-corrections-2026-12-22",
+        "result": "Access check only, no leads taken. 2027 windows, all closing at 5 pm Eastern: Capital February 3 to March 3, Seed July 21 to August 18, Grow October 6 to November 3."
+      },
       "researchNote": {
-        "observedOn": "2026-12-16",
-        "finding": "The indexed 2026 grant calendar was visible. A direct read failed."
+        "observedOn": "2026-12-22",
+        "finding": "The deadlines page answers plain requests and gives the 2027 windows."
       }
     },
     {
@@ -2173,7 +2185,7 @@
         "cost": "free",
         "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
       },
-      "query": "Search Ghana ICCA and small grants. Confirm each landscape, local lead and organization type. Separate monitoring contracts from grants.",
+      "query": "Search Ghana ICCA and small grants. Confirm each landscape, local lead and organization type. Separate monitoring contracts from grants. Access check (2026-12-22): plain requests return 403. Use one browser visit per cadence.",
       "reliability": {
         "level": "official",
         "note": "Use only fields published by this owner. Check the binding document and all amendments."
@@ -2344,8 +2356,8 @@
       "status": "candidate",
       "lastUsed": null,
       "researchNote": {
-        "observedOn": "2026-12-16",
-        "finding": "The archive lists FDCU calls. Verify the date of each PDF before treating it as current."
+        "observedOn": "2026-12-22",
+        "finding": "The site certificate has expired, so the page was not read."
       }
     },
     {
@@ -2470,8 +2482,8 @@
       "status": "candidate",
       "lastUsed": null,
       "researchNote": {
-        "observedOn": "2026-12-16",
-        "finding": "2026 talent program and workspace vouchers indexed. Direct page did not render."
+        "observedOn": "2026-12-22",
+        "finding": "The site name still resolves in public DNS, but the server reset the connection. The site was not read."
       }
     },
     {
@@ -2576,14 +2588,18 @@
         "cost": "free",
         "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
       },
-      "query": "Filter funding and innovation. Follow each entry to its issuer. A country tag may refer to the project or a partner.",
+      "query": "Filter funding and innovation. Follow each entry to its issuer. A country tag may refer to the project or a partner. Access check (2026-12-22): plain HTML over nine pages, page=0 to page=8, with a closing date on each entry.",
       "reliability": {
         "level": "curated",
         "note": "Use the listing to find the owner. Confirm terms independently."
       },
       "cadenceDays": 14,
-      "status": "candidate",
-      "lastUsed": null,
+      "status": "active",
+      "lastUsed": {
+        "on": "2026-12-22",
+        "runId": "research-corrections-2026-12-22",
+        "result": "Access check only, no leads taken. The first page listed opportunities closing between December 31, 2026 and April 1, 2027."
+      },
       "researchNote": {
         "observedOn": "2026-12-16",
         "finding": "The South Africa page includes 2027 listings and multinational opportunities."
@@ -2691,7 +2707,7 @@
         "cost": "free",
         "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
       },
-      "query": "Search the publications archive for GEF SGP and community grants. Separate national intermediary roles from direct local awards.",
+      "query": "Search the publications archive for GEF SGP and community grants. Separate national intermediary roles from direct local awards. Access check (2026-12-22): plain requests return 403. The page opens in Chrome. Use one browser visit per cadence.",
       "reliability": {
         "level": "official",
         "note": "Use only fields published by this owner. Check the binding document and all amendments."
@@ -2729,7 +2745,7 @@
         "cost": "free",
         "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
       },
-      "query": "Search ทุนโครงการ and coastal waste. Confirm the actual province and water basin. Do not assume that all islands qualify.",
+      "query": "Search ทุนโครงการ and coastal waste. Confirm the actual province and water basin. Do not assume that all islands qualify. Access check (2026-12-22): plain requests return 403. Use one browser visit per cadence.",
       "reliability": {
         "level": "official",
         "note": "Use only fields published by this owner. Check the binding document and all amendments."
@@ -3046,17 +3062,21 @@
         ]
       },
       "access": {
-        "cost": "registration",
-        "terms": "Public overview. Expect registration or an API key for deeper access. Verify before collecting."
+        "cost": "free",
+        "terms": "The public list needs no account. Applying needs registration."
       },
-      "query": "Filter by agency and country. Download the expression of interest. Confirm the form of support and the first required deadline.",
+      "query": "Filter by agency and country. Download the expression of interest. Confirm the form of support and the first required deadline. Access check (2026-12-22): the public list at https://www.unpartnerportal.org/api/public/projects/?page_size=100 gives title, agency, countries and deadline for each open call.",
       "reliability": {
         "level": "curated",
         "note": "Use the listing to find the owner. Confirm terms independently."
       },
       "cadenceDays": 14,
-      "status": "candidate",
-      "lastUsed": null,
+      "status": "active",
+      "lastUsed": {
+        "on": "2026-12-22",
+        "runId": "research-corrections-2026-12-22",
+        "result": "Access check only, no leads taken. The public list returned 45 open calls: UNICEF 22, WFP 9, UNFPA 7, UNHCR 5, IOM 1 and the UN Secretariat 1."
+      },
       "researchNote": {
         "observedOn": "2026-12-16",
         "finding": "CSO guide updated December 14. Detailed access may require an account.",
@@ -3131,14 +3151,18 @@
         "cost": "free",
         "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
       },
-      "query": "Check calls for proposals and research awards. Separate investments, competitions and procurement.",
+      "query": "Check calls for proposals and research awards. Separate investments, competitions and procurement. Access check (2026-12-22): plain requests return 403 and Chrome meets a bot check, which a run must not bypass.",
       "reliability": {
         "level": "official",
         "note": "Use only fields published by this owner. Check the binding document and all amendments."
       },
       "cadenceDays": 28,
-      "status": "candidate",
-      "lastUsed": null,
+      "status": "blocked",
+      "lastUsed": {
+        "on": "2026-12-22",
+        "runId": "research-corrections-2026-12-22",
+        "result": "Access check only, no leads taken. Refused with a bot check. No listing was read."
+      },
       "researchNote": {
         "observedOn": "2026-12-16",
         "finding": "The index includes closed competitions. No open round inferred."
@@ -3213,17 +3237,21 @@
         "cost": "free",
         "terms": "Public listing or overview found. Full access still needs a retrieval test."
       },
-      "query": "Filter avisos abertos by region and promotor. Read each aviso and its alterações before carrying any terms.",
+      "query": "Filter avisos abertos by region and promotor. Read each aviso and its alterações before carrying any terms. Access check (2026-12-22): https://portugal2030.pt/wp-json/wp/v2/aviso?per_page=100&page=1&_fields=title,link,acf,date returns every notice with start and end dates. Use acf.natureza Concurso for competitive calls and acf.beneficiario Privada for private applicants. The newest notice is dated September 14, 2026, so recent calls may be missing.",
       "reliability": {
         "level": "official",
         "note": "Use only fields published by this owner. Check the binding document and all amendments."
       },
       "cadenceDays": 28,
-      "status": "candidate",
-      "lastUsed": null,
+      "status": "active",
+      "lastUsed": {
+        "on": "2026-12-22",
+        "runId": "research-corrections-2026-12-22",
+        "result": "Access check only, no leads taken. 172 notices returned, 85 with a window that includes today."
+      },
       "researchNote": {
-        "observedOn": "2026-12-16",
-        "finding": "The notices page loaded. Individual deadlines need a rendered search."
+        "observedOn": "2026-12-22",
+        "finding": "The site interface returns start and end dates for all 172 notices, so no rendered search is needed."
       }
     },
     {
@@ -3303,8 +3331,9 @@
       "status": "candidate",
       "lastUsed": null,
       "researchNote": {
-        "observedOn": "2026-12-16",
-        "finding": "The publisher targets processing within 24 hours of publication. API key for programmatic use."
+        "observedOn": "2026-12-22",
+        "finding": "The datastore API returns 401 without a subscription key. d-portal.org lists active projects by country without one. It shows who funds what, not open calls.",
+        "reference": "https://d-portal.org/"
       }
     },
     {
@@ -3497,12 +3526,16 @@
         "level": "official",
         "note": "Use only fields published by this owner. Check the binding document and all amendments."
       },
-      "cadenceDays": 28,
-      "status": "candidate",
-      "lastUsed": null,
+      "cadenceDays": 84,
+      "status": "active",
+      "lastUsed": {
+        "on": "2026-12-22",
+        "runId": "research-corrections-2026-12-22",
+        "result": "Access check only, no leads taken. No open call. The Liberia deadline passed October 30, 2026."
+      },
       "researchNote": {
-        "observedOn": "2026-12-16",
-        "finding": "The Liberia concept deadline passed October 30. Kenya and Mozambique were targeted calls."
+        "observedOn": "2026-12-22",
+        "finding": "The funder expects no further calls in Kenya or Mozambique in 2026 to 2029 and accepts no applications outside its rounds. Calls for Mali and Myanmar go through trusted networks."
       }
     }
   ],
