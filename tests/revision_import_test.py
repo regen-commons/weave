@@ -3,6 +3,7 @@ import copy
 import datetime
 import hashlib
 import json
+import os
 import random
 import runpy
 import shutil
@@ -202,6 +203,17 @@ def rewind_journal(root):
             raise AssertionError('Rewound record differs from its archive: ' + fund_id)
 
 
+def run_audits(root, names):
+    """Run Node test files in a copy of the repository.
+
+    The JavaScript wrapper runs this suite under `node --test`, which sets NODE_TEST_CONTEXT.
+    A nested `node --test` that inherits it skips every file and still exits 0.
+    """
+    env = {key: value for key, value in os.environ.items() if key != 'NODE_TEST_CONTEXT'}
+    return subprocess.run(['node', '--test'] + [f'tests/{name}.test.mjs' for name in names],
+                          cwd=root, env=env, capture_output=True, text=True)
+
+
 class Revisions(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -275,12 +287,6 @@ class Revisions(unittest.TestCase):
         code="import {beforeProgramRevisions} from './scripts/revision-history.mjs';import fs from 'node:fs'; const d=JSON.parse(fs.readFileSync('dist/data/funders.json'));console.log(JSON.stringify(beforeProgramRevisions(d,new URL('./',import.meta.url)).funds));"
         recovered=json.loads(subprocess.check_output(['node','--input-type=module','-e',code],cwd=self.root))
         self.assertEqual(recovered,original)
-        shutil.copytree(REPO/'tests',self.root/'tests',ignore=shutil.ignore_patterns('__pycache__'))
-        historical=['manual-discovery','manual-freshness','history-import','history-verification','region-tags']
-        result=subprocess.run(['node','--test']+['tests/'+name+'.test.mjs' for name in historical],
-                              cwd=self.root,capture_output=True,text=True)
-        self.assertEqual(result.returncode,0,result.stdout+result.stderr)
-
 
     def test_rejected_proposals_leave_all_data_unchanged(self):
         before=self.bytes()
@@ -541,9 +547,11 @@ class NextRevision(unittest.TestCase):
             _,history=load_history(root)
             self.assertEqual(len(history),len(committed)+1)
             # The audits of earlier passes undo this revision first, from its stored changes.
-            replayed=['manual-discovery','manual-freshness','history-verification','region-tags','reverification-2026-11-15']
-            result=subprocess.run(['node','--test']+['tests/'+name+'.test.mjs' for name in replayed],cwd=root,capture_output=True,text=True)
+            # They need this full copy: they also undo the discoveries rewind_journal removes from the replay template.
+            result=run_audits(root,['manual-discovery','manual-freshness','history-import','history-verification',
+                                    'region-tags','reverification-2026-11-15'])
             self.assertEqual(result.returncode,0,result.stdout+result.stderr)
+            self.assertRegex(result.stdout,r'(?m)^\S+ pass [1-9]','No audit ran')
             rewind_revision(root,read(root,'dist/data/funders.json'),history[-1])
             after=inputs()
             self.assertEqual({p for p in before if before[p]!=after.get(p)},{INDEX})
