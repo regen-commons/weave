@@ -1,6 +1,7 @@
 {
   "runId": "monday-discovery-2026-12-21",
-  "baseCommit": "70e8e3ff686fcb8d2d495c9488b6b8c4c84b0c12",
+  "baseCommit": "c2c4668ba9fc5e7def0148270cb0204c2a7b7c80",
+  "journalLength": 90,
   "newFundIds": [
     "local-gem-coop",
     "local-gnrf"
@@ -556,31 +557,31 @@
     "schemaVersion": 2,
     "indexedOn": "2026-10-14",
     "sourceUrl": "https://www.fito.network/funders-database",
-    "reviewedCount": 695,
-    "recordCount": 704,
+    "reviewedCount": 1031,
+    "recordCount": 1040,
     "pilotCount": 30,
     "baselineCount": 593,
-    "supplementalCount": 111,
-    "enrichedCount": 704,
+    "supplementalCount": 447,
+    "enrichedCount": 1040,
     "researchCounts": {
       "not_a_funder": 18,
-      "program_reviewed": 663,
+      "program_reviewed": 999,
       "source_reviewed": 14,
       "unresolved": 9
     },
     "fieldCoverage": {
-      "focus": 692,
-      "eligibility": 605,
-      "numericAward": 190,
-      "currentNumericAward": 62,
-      "datedDeadline": 200,
-      "upcomingDatedDeadline": 8,
-      "applicationRoute": 562
+      "focus": 1028,
+      "eligibility": 941,
+      "numericAward": 433,
+      "currentNumericAward": 296,
+      "datedDeadline": 388,
+      "upcomingDatedDeadline": 154,
+      "applicationRoute": 898
     },
     "enrichmentSchema": "./enrichment.schema.json",
-    "researchCheckedOn": "2026-12-07",
+    "researchCheckedOn": "2026-12-21",
     "sourceWarningCount": 5,
-    "compiledAt": "2026-12-21T07:02:45.572444+00:00",
+    "compiledAt": "2026-12-22T05:07:49.148844+00:00",
     "followUpHistory": [
       {
         "passId": "policy-followup-2026-10-15",

@@ -3,6 +3,7 @@ import copy
 import datetime
 import hashlib
 import json
+import os
 import random
 import runpy
 import shutil
@@ -109,6 +110,27 @@ def rewind_discovery(root, catalog, day):
     catalog.update(archive['priorTopLevel'])
 
 
+def rewind_batch(root, catalog, name):
+    """Remove a large discovery batch, checking it against the counts and hashes in its archive."""
+    archive = read(root, f'research/maintenance-history/{name}/preservation.json')
+    count = len(archive['newFundIds'])
+    for path, key, size, expected in (
+        ('research/supplemental-funders.json', 'funds', count, archive['fundAdditionsSha256']),
+        ('research/program-conditions.json', 'conditions', archive['conditionAdditions'], archive['conditionAdditionsSha256']),
+    ):
+        document = read(root, path)
+        rows = document[key][-size:]
+        packed = json.dumps(rows, ensure_ascii=False, separators=(',', ':')).encode()
+        if len(rows) != size or hashlib.sha256(packed).hexdigest() != expected:
+            raise AssertionError(f'{name} additions differ from their archive')
+        del document[key][-size:]
+        (root / path).write_bytes(encoded(document))
+    if [row['id'] for row in catalog['funds'][-count:]] != archive['newFundIds']:
+        raise AssertionError(f'{name} catalog identities differ from their archive')
+    del catalog['funds'][-count:]
+    catalog.update(archive['priorTopLevel'])
+
+
 def rewind_journal(root):
     """Return a copy to the empty journal the synthetic replays start from.
 
@@ -120,11 +142,18 @@ def rewind_journal(root):
     if not history:
         return
     catalog = read(root, 'dist/data/funders.json')
-    # Each discovery came after this many revisions. A later revision can carry an earlier review date.
-    for day, journal_length in (('2026-12-21', 90), ('2026-12-07', 43)):
+    # Undo each addition after the revisions made on top of it, newest first. The journal's length says which
+    # those are: a later revision can carry an earlier review date, and two additions share December 21.
+    batch = 'targeted-discovery-2026-12-21'
+    length = lambda name: read(root, f'research/maintenance-history/{name}/preservation.json')['journalLength']
+    for journal_length, rewind, name in (
+        (length('discovery-2026-12-21'), rewind_discovery, '2026-12-21'),
+        (length(batch), rewind_batch, batch),
+        (43, rewind_discovery, '2026-12-07'),
+    ):
         while len(history) > journal_length:
             rewind_revision(root, catalog, history.pop())
-        rewind_discovery(root, catalog, day)
+        rewind(root, catalog, name)
     # CodeSupply was appended after the journaled state. Verify and undo that
     # append on this temporary copy before checking the archived input hashes.
     discovery = read(root, 'research/maintenance-history/discovery-2026-11-30/preservation.json')
@@ -186,6 +215,17 @@ def rewind_journal(root):
         # above. Later revisions began after those passes, older ones before.
         if funds[fund_id] != expected[fund_id]:
             raise AssertionError('Rewound record differs from its archive: ' + fund_id)
+
+
+def run_audits(root, names):
+    """Run Node test files in a copy of the repository.
+
+    The JavaScript wrapper runs this suite under `node --test`, which sets NODE_TEST_CONTEXT.
+    A nested `node --test` that inherits it skips every file and still exits 0.
+    """
+    env = {key: value for key, value in os.environ.items() if key != 'NODE_TEST_CONTEXT'}
+    return subprocess.run(['node', '--test'] + [f'tests/{name}.test.mjs' for name in names],
+                          cwd=root, env=env, capture_output=True, text=True)
 
 
 class Revisions(unittest.TestCase):
@@ -261,12 +301,6 @@ class Revisions(unittest.TestCase):
         code="import {beforeProgramRevisions} from './scripts/revision-history.mjs';import fs from 'node:fs'; const d=JSON.parse(fs.readFileSync('dist/data/funders.json'));console.log(JSON.stringify(beforeProgramRevisions(d,new URL('./',import.meta.url)).funds));"
         recovered=json.loads(subprocess.check_output(['node','--input-type=module','-e',code],cwd=self.root))
         self.assertEqual(recovered,original)
-        shutil.copytree(REPO/'tests',self.root/'tests',ignore=shutil.ignore_patterns('__pycache__'))
-        historical=['manual-discovery','manual-freshness','history-import','history-verification','region-tags']
-        result=subprocess.run(['node','--test']+['tests/'+name+'.test.mjs' for name in historical],
-                              cwd=self.root,capture_output=True,text=True)
-        self.assertEqual(result.returncode,0,result.stdout+result.stderr)
-
 
     def test_rejected_proposals_leave_all_data_unchanged(self):
         before=self.bytes()
@@ -527,9 +561,11 @@ class NextRevision(unittest.TestCase):
             _,history=load_history(root)
             self.assertEqual(len(history),len(committed)+1)
             # The audits of earlier passes undo this revision first, from its stored changes.
-            replayed=['manual-discovery','manual-freshness','history-verification','region-tags','reverification-2026-11-15']
-            result=subprocess.run(['node','--test']+['tests/'+name+'.test.mjs' for name in replayed],cwd=root,capture_output=True,text=True)
+            # They need this full copy: they also undo the discoveries rewind_journal removes from the replay template.
+            result=run_audits(root,['manual-discovery','manual-freshness','history-import','history-verification',
+                                    'region-tags','reverification-2026-11-15'])
             self.assertEqual(result.returncode,0,result.stdout+result.stderr)
+            self.assertRegex(result.stdout,r'(?m)^\S+ pass [1-9]','No audit ran')
             rewind_revision(root,read(root,'dist/data/funders.json'),history[-1])
             after=inputs()
             self.assertEqual({p for p in before if before[p]!=after.get(p)},{INDEX})

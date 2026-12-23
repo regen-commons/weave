@@ -112,9 +112,9 @@ const draft = () =>
     }),
   );
 test("the app retains the entire public release and all program identities, including unverified overview records", () => {
-  assert.equal(bundle.catalog.funds.length, 706);
-  assert.equal(entries.length, 781);
-  assert.equal(entries.filter((entry) => entry.program).length, 740);
+  assert.equal(bundle.catalog.funds.length, 1042);
+  assert.equal(entries.length, 1238);
+  assert.equal(entries.filter((entry) => entry.program).length, 1197);
   assert.equal(entries.filter((entry) => !entry.program).length, 41);
   assert.equal(new Set(entries.map((entry) => entry.id)).size, entries.length);
   assert.deepEqual(bundle.catalog, raw);
@@ -184,7 +184,7 @@ test("each program uses the unchanged rubric and full-corpus IDF; every result b
         bundle.conditions,
       ),
     );
-  assert.equal(app.length, 781);
+  assert.equal(app.length, 1238);
   for (const expected of live) {
     const actual = app.find((row) => row.documentId === expected.documentId)!;
     // Readiness, research priority and screening are the rubric's own; only fit is Funding's.
@@ -203,7 +203,7 @@ test("missing condition data keeps screening unavailable rather than treating pr
   assert.ok(results.some((row) => row.readiness.status === "screening"));
 });
 test("visitors keep the whole catalog with no synthetic fit; filtering distinguishes closed cycles and exact dates", () => {
-  assert.equal(filterFunding(entries, emptyFundingFilters, null, at).length, 781);
+  assert.equal(filterFunding(entries, emptyFundingFilters, null, at).length, 1238);
   const closed = entries.filter((entry) => effectiveAccess(programFund(entry.fund, entry.program), at) === "closed");
   assert.ok(closed.length > 0);
   const soon = filterFunding(entries, { ...emptyFundingFilters, closing: "30" }, null, at);

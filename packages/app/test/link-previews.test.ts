@@ -156,7 +156,7 @@ test("the build gives each fund's words and the two sections' previews to the re
   assert.ok(people && people.name && people.programs.length > 0, "a fund with its programs, in the catalog's order");
   assert.deepEqual(previews.pages, [`${PUBLIC_ORIGIN}/`, `${PUBLIC_ORIGIN}/initiatives`, `${PUBLIC_ORIGIN}/funding`],
     "the sitemap's pages: the public sections, not the person's own or the describe steps");
-  assert.ok(JSON.stringify(previews).length < 600_000, "small enough to read on every cold start");
+  assert.ok(JSON.stringify(previews).length < 800_000, "small enough to read on every cold start");
   for (const fund of catalog.funds) {
     const built = previews.funds[fund.id]!;
     if (!fund.enrichment.programs.length) assert.ok(built.lead, fund.id);

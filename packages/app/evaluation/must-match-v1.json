@@ -118,8 +118,8 @@
   ],
   "funds": [
     { "id": "F-01", "persona": "place-based community", "initiative": "tech-and-sun", "within": 10, "status": "gate",
-      "must": ["local-all-on::all-on-challenge-2026", "local-rogeap::rogeap-ctf-round4", "local-rea::rea-dares", "local-ekoenergy::ekoenergy-climate-fund"],
-      "reason": "Tech and Sun's field is energy access (free solar-powered hubs) and it works in Nigeria. All On, ROGEAP and REA's DARES fund off-grid and solar energy access in programs that name Nigeria; EKOenergy funds community solar in low- and middle-income countries. Financial capital for the field and place it works in." },
+      "must": ["local-aecf::aecf-nigeria-window-3-1", "local-rogeap::rogeap-ctf-round4", "local-rea::rea-dares", "local-ieee-smart-village::ieee-smart-village-funding"],
+      "reason": "Tech and Sun's field is energy access (free solar-powered hubs) and it works in Nigeria. ROGEAP and REA's DARES fund off-grid and solar energy access in programs that name Nigeria, and AECF's Window 3.1 funds solar training there; IEEE Smart Village funds electricity with education in communities that lack reliable power. Financial capital for the field and place it works in. Fit only: Window 3.1 takes accredited training institutions. Changed on 21 December 2026: AECF and IEEE replace All On's 2026 challenge and EKOenergy, whose calls are closed." },
     { "id": "F-02", "persona": "place-based community", "initiative": "tech-and-sun", "within": 10, "status": "gate",
       "mustNot": ["rectXjOx3IGNOAPEn::otf-internet-freedom", "local-cpuc::cpuc-cea-lat-round3", "local-funbio::funbio-floresta-viva-sao-francisco-2026"],
       "reason": "Keyword traps. The hub gives people internet, but internet freedom (censorship and surveillance) is not its field. CEA-LAT is for one California ZIP code and Floresta Viva for one Brazilian basin." },

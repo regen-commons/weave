@@ -1,20 +1,24 @@
 import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
 import fs from 'node:fs';
 import {loadRevisions,undoEdit} from '../../scripts/revision-history.mjs';
 
 const root=new URL('../../',import.meta.url);
-const december21Discovery=JSON.parse(fs.readFileSync(
-  new URL('research/maintenance-history/discovery-2026-12-21/preservation.json',root)
-));
 const december7Discovery=JSON.parse(fs.readFileSync(
   new URL('research/maintenance-history/discovery-2026-12-07/preservation.json',root)
 ));
+const december21Discovery=JSON.parse(fs.readFileSync(
+  new URL('research/maintenance-history/discovery-2026-12-21/preservation.json',root)
+));
+const december21Batch=JSON.parse(fs.readFileSync(
+  new URL('research/maintenance-history/targeted-discovery-2026-12-21/preservation.json',root)
+));
 export const freshnessRevisions=loadRevisions(root).filter(r=>r.id.startsWith('2026-12-03-freshness-'));
-// The journal held 90 revisions when the December 21 discovery was added. Position, not date, tells
-// which revisions came after it, because a later one can carry an earlier review date.
-const december21JournalLength=90;
-const afterDecember21=loadRevisions(root).slice(december21JournalLength).reverse();
-const laterRevisions=loadRevisions(root).slice(0,december21JournalLength).filter(r=>r.reviewedOn>'2026-12-07').reverse();
+// Two additions carry the date December 21: the batch, then the Monday discovery on top of it. The journal's
+// length at each tells which revisions came after it. Dates cannot: a later one can carry an earlier review date.
+const afterDiscovery=loadRevisions(root).slice(december21Discovery.journalLength).reverse();
+const afterBatch=loadRevisions(root).slice(december21Batch.journalLength,december21Discovery.journalLength).reverse();
+const laterRevisions=loadRevisions(root).slice(0,december21Batch.journalLength).filter(r=>r.reviewedOn>'2026-12-07').reverse();
 export const latestDiscoveryArchive=JSON.parse(fs.readFileSync(new URL('research/maintenance-history/discovery-2026-11-30/preservation.json',root)));
 const {fundId,addition}=latestDiscoveryArchive;
 export const targetedDiscoveryArchive=JSON.parse(fs.readFileSync(
@@ -27,6 +31,13 @@ function undo(document,edit,message) {
   undoEdit(document,edit);
 }
 
+// The December 21 batch is too large to archive twice, so its archive holds counts and hashes.
+function removeBatch(rows,count,sha256) {
+  const removed=rows.splice(-count);
+  assert.equal(removed.length,count);
+  assert.equal(createHash('sha256').update(JSON.stringify(removed)).digest('hex'),sha256,'batch must match its archive');
+}
+
 function undoCatalogRevisions(restored,revisions) {
   for(const revision of revisions) {
     const index=restored.funds.findIndex(f=>f.id===revision.fundId);
@@ -35,18 +46,34 @@ function undoCatalogRevisions(restored,revisions) {
   }
 }
 
+function undoCatalogAdditions(restored,archive) {
+  assert.deepEqual(restored.funds.splice(-archive.newFundIds.length).map(f=>f.id),archive.newFundIds);
+  Object.assign(restored,archive.priorTopLevel);
+}
+
 function undoInputRevisions(restored,path,revisions) {
   for(const revision of revisions) for(const edit of [...revision.edits].reverse()) {
     if(edit.path===path) undo(restored,edit);
   }
 }
 
+function undoInputAdditions(restored,path,archive) {
+  if(path==='research/supplemental-funders.json') {
+    assert.deepEqual(restored.funds.splice(-archive.fundAdditions.length),archive.fundAdditions);
+  } else if(path==='research/history-intake.json') {
+    assert.deepEqual(restored.reviewed.splice(-archive.intakeAdditions.length),archive.intakeAdditions);
+  } else if(path.endsWith('/program-conditions.json')) {
+    assert.deepEqual(restored.conditions.splice(-archive.conditionAdditions.length),archive.conditionAdditions);
+  }
+}
+
 // Undo new revisions before undoing the discoveries they may have changed.
 export function december7Catalog(data) {
   const restored=structuredClone(data);
-  undoCatalogRevisions(restored,afterDecember21);
-  assert.deepEqual(restored.funds.splice(-december21Discovery.newFundIds.length).map(f=>f.id),december21Discovery.newFundIds);
-  Object.assign(restored,december21Discovery.priorTopLevel);
+  undoCatalogRevisions(restored,afterDiscovery);
+  undoCatalogAdditions(restored,december21Discovery);
+  undoCatalogRevisions(restored,afterBatch);
+  undoCatalogAdditions(restored,december21Batch);
   undoCatalogRevisions(restored,laterRevisions);
   return restored;
 }
@@ -64,22 +91,19 @@ function catalogBeforeTargetedDiscovery(data) {
   return restored;
 }
 
-function undoDiscoveryInputs(restored,path,archive) {
-  if(path==='research/supplemental-funders.json') {
-    assert.deepEqual(restored.funds.splice(-archive.fundAdditions.length),archive.fundAdditions);
-  } else if(path==='research/history-intake.json') {
-    assert.deepEqual(restored.reviewed.splice(-archive.intakeAdditions.length),archive.intakeAdditions);
-  } else if(path.endsWith('/program-conditions.json')) {
-    assert.deepEqual(restored.conditions.splice(-archive.conditionAdditions.length),archive.conditionAdditions);
-  }
-}
-
 function inputBeforeTargetedDiscovery(path,value) {
   const restored=structuredClone(value);
-  undoInputRevisions(restored,path,afterDecember21);
-  undoDiscoveryInputs(restored,path,december21Discovery);
+  // Some revisions hash the whole list, so each addition goes before the revisions that preceded it.
+  undoInputRevisions(restored,path,afterDiscovery);
+  undoInputAdditions(restored,path,december21Discovery);
+  undoInputRevisions(restored,path,afterBatch);
+  if(path==='research/supplemental-funders.json') {
+    removeBatch(restored.funds,december21Batch.newFundIds.length,december21Batch.fundAdditionsSha256);
+  } else if(path.endsWith('/program-conditions.json')) {
+    removeBatch(restored.conditions,december21Batch.conditionAdditions,december21Batch.conditionAdditionsSha256);
+  }
   undoInputRevisions(restored,path,laterRevisions);
-  undoDiscoveryInputs(restored,path,december7Discovery);
+  undoInputAdditions(restored,path,december7Discovery);
   const {addition,newFundIds,intakeAdditions,conditionAdditions}=targetedDiscoveryArchive;
   if(path==='research/supplemental-funders.json') {
     assert.deepEqual(restored.funds.splice(-newFundIds.length).map(row=>row.fund.id),newFundIds);

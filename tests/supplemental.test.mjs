@@ -15,8 +15,8 @@ test('supplemental import preserves immutable upstream identities and distinct p
  assert.equal(ids.length,593);
  assert.equal(new Set(ids).size,593);
  assert.deepEqual(data.funds.slice(0,593).map(f=>f.id),ids);
- assert.equal(data.funds.length,706);
- assert.equal(manifest.funds.length,113);
+ assert.equal(data.funds.length,1042);
+ assert.equal(manifest.funds.length,449);
  for(const {fund} of manifest.funds){
   assert.match(fund.id,/^local-/);
   assert.equal(fund.origin.upstreamRecordId,null);
