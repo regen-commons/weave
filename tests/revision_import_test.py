@@ -144,9 +144,10 @@ def rewind_journal(root):
     catalog = read(root, 'dist/data/funders.json')
     # Undo each addition after the revisions made on top of it, newest first. The journal's length says which
     # those are: a later revision can carry an earlier review date, and two additions share December 21.
-    batch = 'targeted-discovery-2026-12-21'
+    batch, second_batch = 'targeted-discovery-2026-12-21', 'targeted-discovery-2026-12-23'
     length = lambda name: read(root, f'research/maintenance-history/{name}/preservation.json')['journalLength']
     for journal_length, rewind, name in (
+        (length(second_batch), rewind_batch, second_batch),
         (length('discovery-2026-12-21'), rewind_discovery, '2026-12-21'),
         (length(batch), rewind_batch, batch),
         (43, rewind_discovery, '2026-12-07'),

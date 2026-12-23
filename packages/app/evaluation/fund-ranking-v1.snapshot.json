@@ -1,7 +1,7 @@
 {
   "version": 1,
   "dataset": "fund-ranking-v1",
-  "rankedAt": "2026-12-23T08:01:20.892Z",
+  "rankedAt": "2026-12-23T09:13:01.744Z",
   "depth": 5,
   "collation": "en-US",
   "paths": {
@@ -65,21 +65,21 @@
         {"id":"local-aycf::aycf-first-call","name":"Africa Youth Climate Fund: Funding for Youth-Led Climate Action: first call"},
         {"id":"local-kenya-catalytic-jobs-fund::kcjf-26-001","name":"Kenya Catalytic Jobs Fund (KCJF): KCJF innovation call KCJF-26-001: 2026"},
         {"id":"local-stiftung-umverteilen::umverteilen-ag-klima","name":"Stiftung Umverteilen!: AG Klima: Projektförderung"},
-        {"id":"rec1CG8NCVaa52Jc7::amazon-defenders-fund","name":"Amazon Watch: Amazon Defenders Fund"}
+        {"id":"local-fao-kenya-uganda::fao-gef-sgp-kenya","name":"FAO grants in Kenya and Uganda: GEF Small Grants Program, Kenya (FAO)"}
       ],
       "funding": [
+        {"id":"local-fao-kenya-uganda::fao-gef-sgp-kenya","name":"FAO grants in Kenya and Uganda: GEF Small Grants Program, Kenya (FAO)"},
         {"id":"recu4Uz6BAlTZmsjv::2027-global-climate-challenge","name":"MIT Solve: 2027 Global Climate Challenge"},
+        {"id":"local-p4g::p4g-partnerships","name":"P4G: P4G Partnerships"},
         {"id":"recS2Rk0zuF9VWK6K::conservation-partnerships","name":"Synchronicity Earth: Conservation partnerships"},
-        {"id":"recngyJvK8E46evcP::katapult-ocean-seed-to-series-b-impact-investment","name":"Katapult: Katapult Ocean: seed to Series B impact investment"},
-        {"id":"local-japan-ggp-kenya::ggp-kenya","name":"Embassy of Japan in Kenya: Grant Assistance for Grassroots Human Security Projects, Kenya: 2026/27 window"},
-        {"id":"local-brot-fuer-die-welt::brot-kleine-infrastruktur-globaler-sueden","name":"Brot für die Welt: Kirchliche Partnerschaften: Kleine Infrastrukturmaßnahmen im Globalen Süden"}
+        {"id":"recngyJvK8E46evcP::katapult-ocean-seed-to-series-b-impact-investment","name":"Katapult: Katapult Ocean: seed to Series B impact investment"}
       ],
       "mcp": [
+        {"id":"local-fao-kenya-uganda::fao-gef-sgp-kenya","name":"FAO grants in Kenya and Uganda: GEF Small Grants Program, Kenya (FAO)"},
         {"id":"recu4Uz6BAlTZmsjv::2027-global-climate-challenge","name":"MIT Solve: 2027 Global Climate Challenge"},
+        {"id":"local-p4g::p4g-partnerships","name":"P4G: P4G Partnerships"},
         {"id":"recS2Rk0zuF9VWK6K::conservation-partnerships","name":"Synchronicity Earth: Conservation partnerships"},
-        {"id":"recngyJvK8E46evcP::katapult-ocean-seed-to-series-b-impact-investment","name":"Katapult: Katapult Ocean: seed to Series B impact investment"},
-        {"id":"local-japan-ggp-kenya::ggp-kenya","name":"Embassy of Japan in Kenya: Grant Assistance for Grassroots Human Security Projects, Kenya: 2026/27 window"},
-        {"id":"local-brot-fuer-die-welt::brot-kleine-infrastruktur-globaler-sueden","name":"Brot für die Welt: Kirchliche Partnerschaften: Kleine Infrastrukturmaßnahmen im Globalen Süden"}
+        {"id":"recngyJvK8E46evcP::katapult-ocean-seed-to-series-b-impact-investment","name":"Katapult: Katapult Ocean: seed to Series B impact investment"}
       ]
     },
     "fr-04": {
@@ -116,18 +116,18 @@
         {"id":"local-act-grants-india::act-catalyst-grants","name":"ACT Capital Foundation For Social Impact: ACT Catalyst Grants"}
       ],
       "funding": [
+        {"id":"local-banco-proyectos-comunitarios-rurales::bpcr-convocatoria-5","name":"Banco de Proyectos Comunitarios Rurales: 5ta. Convocatoria de Proyectos Socioambientales"},
         {"id":"local-celebrate-urban-birds::celebrate-urban-birds-2027","name":"Cornell Lab of Ornithology: Celebrate Urban Birds: Celebrate Urban Birds mini-grants: 2027"},
         {"id":"local-ibercultura-viva::ibercultura-banco-saberes-2026","name":"IberCultura Viva: Banco de Saberes Culturales y Comunitarios: 2026 edition"},
         {"id":"recKwMngX9BIYzaPl::global-movements-partner-travel-support-2023","name":"WhyHunger: Global Movements partner travel support: published 2023 policy"},
-        {"id":"local-seedmoney::seedmoney-challenge-2027","name":"SeedMoney: SeedMoney Challenge: 2027"},
-        {"id":"recSXIFrDVPes4gvL::woka-grantmaking","name":"Woka Foundation: Woka grantmaking"}
+        {"id":"local-seedmoney::seedmoney-challenge-2027","name":"SeedMoney: SeedMoney Challenge: 2027"}
       ],
       "mcp": [
+        {"id":"local-banco-proyectos-comunitarios-rurales::bpcr-convocatoria-5","name":"Banco de Proyectos Comunitarios Rurales: 5ta. Convocatoria de Proyectos Socioambientales"},
         {"id":"local-celebrate-urban-birds::celebrate-urban-birds-2027","name":"Cornell Lab of Ornithology: Celebrate Urban Birds: Celebrate Urban Birds mini-grants: 2027"},
         {"id":"local-ibercultura-viva::ibercultura-banco-saberes-2026","name":"IberCultura Viva: Banco de Saberes Culturales y Comunitarios: 2026 edition"},
         {"id":"recKwMngX9BIYzaPl::global-movements-partner-travel-support-2023","name":"WhyHunger: Global Movements partner travel support: published 2023 policy"},
-        {"id":"local-seedmoney::seedmoney-challenge-2027","name":"SeedMoney: SeedMoney Challenge: 2027"},
-        {"id":"recSXIFrDVPes4gvL::woka-grantmaking","name":"Woka Foundation: Woka grantmaking"}
+        {"id":"local-seedmoney::seedmoney-challenge-2027","name":"SeedMoney: SeedMoney Challenge: 2027"}
       ]
     },
     "fr-06": {
@@ -188,18 +188,18 @@
         {"id":"rec3ZVYYpsqvE8qjo::mino-niibi-fund-for-indigenous-cultures","name":"The Cultural Conservancy (TCC): Mino-Niibi Fund for Indigenous Cultures"}
       ],
       "funding": [
+        {"id":"local-fao-kenya-uganda::fao-gef-sgp-kenya","name":"FAO grants in Kenya and Uganda: GEF Small Grants Program, Kenya (FAO)"},
         {"id":"recfqabAS9CmB81bA::grant-application-availability","name":"The Carmack Collective: Grant application availability"},
         {"id":"local-terraformation::terraformation-seed-to-forest","name":"Terraformation: Seed to Forest Accelerator"},
         {"id":"recJz756lSH51oLOG::protecting-thesacred-historical2018-call","name":"Seeds of Wisdom: Protecting the Sacred: historical 2018 call"},
-        {"id":"rec4YwL5PQtz6WusR::community-led-indigenous-partnership-grants","name":"Pawanka Fund: Community-led Indigenous partnership grants"},
-        {"id":"reclELHBM37wcMrzW::ayni-small-grants-2026","name":"International Indigenous Women’s Forum (FIMI): AYNI Small Grants 2026"}
+        {"id":"rec4YwL5PQtz6WusR::community-led-indigenous-partnership-grants","name":"Pawanka Fund: Community-led Indigenous partnership grants"}
       ],
       "mcp": [
+        {"id":"local-fao-kenya-uganda::fao-gef-sgp-kenya","name":"FAO grants in Kenya and Uganda: GEF Small Grants Program, Kenya (FAO)"},
         {"id":"recfqabAS9CmB81bA::grant-application-availability","name":"The Carmack Collective: Grant application availability"},
         {"id":"local-terraformation::terraformation-seed-to-forest","name":"Terraformation: Seed to Forest Accelerator"},
         {"id":"recJz756lSH51oLOG::protecting-thesacred-historical2018-call","name":"Seeds of Wisdom: Protecting the Sacred: historical 2018 call"},
-        {"id":"rec4YwL5PQtz6WusR::community-led-indigenous-partnership-grants","name":"Pawanka Fund: Community-led Indigenous partnership grants"},
-        {"id":"reclELHBM37wcMrzW::ayni-small-grants-2026","name":"International Indigenous Women’s Forum (FIMI): AYNI Small Grants 2026"}
+        {"id":"rec4YwL5PQtz6WusR::community-led-indigenous-partnership-grants","name":"Pawanka Fund: Community-led Indigenous partnership grants"}
       ]
     },
     "fr-09": {
@@ -238,16 +238,16 @@
       "funding": [
         {"id":"reczjKmhjVgCxT18y::co-impact-grantmaking","name":"Co-Impact: Co-Impact grantmaking"},
         {"id":"recdtH2oqZYE8SM0X::chw-partner-project-grants-fy2024-reported-policy","name":"Children’s Helpers Worldwide (CHW): CHW partner-project grants: FY2024 reported policy"},
+        {"id":"local-edp-a2e::edp-a2e-fund-8","name":"EDP: A2E Fund: eighth edition"},
         {"id":"recWsbMPObEoeQ6Ed::cartier-philanthropy-partnerships","name":"Cartier Philanthropy: Cartier philanthropy partnerships"},
-        {"id":"local-ibercultura-viva::ibercultura-banco-saberes-2026","name":"IberCultura Viva: Banco de Saberes Culturales y Comunitarios: 2026 edition"},
-        {"id":"rec9F3bWX5p1qmEJz::pathy-flexible-partnership-grantmaking","name":"Pathy Family Foundation: Pathy flexible partnership grantmaking"}
+        {"id":"local-ibercultura-viva::ibercultura-banco-saberes-2026","name":"IberCultura Viva: Banco de Saberes Culturales y Comunitarios: 2026 edition"}
       ],
       "mcp": [
         {"id":"reczjKmhjVgCxT18y::co-impact-grantmaking","name":"Co-Impact: Co-Impact grantmaking"},
         {"id":"recdtH2oqZYE8SM0X::chw-partner-project-grants-fy2024-reported-policy","name":"Children’s Helpers Worldwide (CHW): CHW partner-project grants: FY2024 reported policy"},
+        {"id":"local-edp-a2e::edp-a2e-fund-8","name":"EDP: A2E Fund: eighth edition"},
         {"id":"recWsbMPObEoeQ6Ed::cartier-philanthropy-partnerships","name":"Cartier Philanthropy: Cartier philanthropy partnerships"},
-        {"id":"local-ibercultura-viva::ibercultura-banco-saberes-2026","name":"IberCultura Viva: Banco de Saberes Culturales y Comunitarios: 2026 edition"},
-        {"id":"rec9F3bWX5p1qmEJz::pathy-flexible-partnership-grantmaking","name":"Pathy Family Foundation: Pathy flexible partnership grantmaking"}
+        {"id":"local-ibercultura-viva::ibercultura-banco-saberes-2026","name":"IberCultura Viva: Banco de Saberes Culturales y Comunitarios: 2026 edition"}
       ]
     },
     "fr-11": {
@@ -308,18 +308,18 @@
         {"id":"local-awesome::awesome-conservation-climate","name":"The Awesome Foundation: Conservation and Climate chapter microgrants"}
       ],
       "funding": [
+        {"id":"local-keidanren-nature::kncf-grants-fy2027","name":"Keidanren Nature Conservation Fund: Grant Program: fiscal year 2027"},
         {"id":"recpw4qdfUAaI8McW::prolongar-garabatos-resource-access-2021","name":"Prolongar Foundation: Garabatos: free learning-resource access (2021)"},
         {"id":"recAZhC8LmcCyhMB2::communities-grant","name":"The Ernest Cook Trust: Communities Grant"},
         {"id":"local-climaclic::climaclic-klimaschutzprojekte","name":"ClimaClic gGmbH: Förderung von Klimaschutzprojekten"},
-        {"id":"rec6CaoLQP7toDdP1::ingfoundation-organizational-grantmaking","name":"Ing Foundation: Ing Foundation organizational grantmaking"},
-        {"id":"local-celebrate-urban-birds::celebrate-urban-birds-2027","name":"Cornell Lab of Ornithology: Celebrate Urban Birds: Celebrate Urban Birds mini-grants: 2027"}
+        {"id":"rec6CaoLQP7toDdP1::ingfoundation-organizational-grantmaking","name":"Ing Foundation: Ing Foundation organizational grantmaking"}
       ],
       "mcp": [
+        {"id":"local-keidanren-nature::kncf-grants-fy2027","name":"Keidanren Nature Conservation Fund: Grant Program: fiscal year 2027"},
         {"id":"recpw4qdfUAaI8McW::prolongar-garabatos-resource-access-2021","name":"Prolongar Foundation: Garabatos: free learning-resource access (2021)"},
         {"id":"recAZhC8LmcCyhMB2::communities-grant","name":"The Ernest Cook Trust: Communities Grant"},
         {"id":"local-climaclic::climaclic-klimaschutzprojekte","name":"ClimaClic gGmbH: Förderung von Klimaschutzprojekten"},
-        {"id":"rec6CaoLQP7toDdP1::ingfoundation-organizational-grantmaking","name":"Ing Foundation: Ing Foundation organizational grantmaking"},
-        {"id":"local-celebrate-urban-birds::celebrate-urban-birds-2027","name":"Cornell Lab of Ornithology: Celebrate Urban Birds: Celebrate Urban Birds mini-grants: 2027"}
+        {"id":"rec6CaoLQP7toDdP1::ingfoundation-organizational-grantmaking","name":"Ing Foundation: Ing Foundation organizational grantmaking"}
       ]
     },
     "fr-14": {
@@ -476,18 +476,18 @@
         {"id":"local-eu-delegation-uganda::eu-breaking-barriers-uganda","name":"European Union Delegation to Uganda: Breaking Barriers, Building Futures: 2026 call"}
       ],
       "funding": [
+        {"id":"local-undp-uganda::undp-uganda-buvuma-2026","name":"UNDP Uganda: Buvuma fishing communities low value grants: 2026"},
         {"id":"rec7yMQ7RvWJ8GG0k::grassroots-movement-partnership-grants","name":"Thousand Currents: Grassroots Movement Partnership Grants"},
         {"id":"recDQ6DABaJ4Ig8ar::blossom-nominated-regenerative-hubs","name":"Regenerosity: Blossom: nominated regenerative hubs"},
-        {"id":"recE0tOJKEQZFQ33x::grassroots-feminist-partner-funding","name":"Global Fund for Women: Grassroots feminist partner funding"},
-        {"id":"recOseNXEwti0k0XY::global-resilience-fund-activist-network-grantmaking","name":"Global Resilience Fund: Global Resilience Fund activist-network grantmaking"},
-        {"id":"recu4Uz6BAlTZmsjv::2027-global-climate-challenge","name":"MIT Solve: 2027 Global Climate Challenge"}
+        {"id":"local-undp-uganda::undp-uganda-pes-pilot-2026","name":"UNDP Uganda: Payment for ecosystem services pilot, Rwenzori: 2026"},
+        {"id":"recE0tOJKEQZFQ33x::grassroots-feminist-partner-funding","name":"Global Fund for Women: Grassroots feminist partner funding"}
       ],
       "mcp": [
+        {"id":"local-undp-uganda::undp-uganda-buvuma-2026","name":"UNDP Uganda: Buvuma fishing communities low value grants: 2026"},
         {"id":"rec7yMQ7RvWJ8GG0k::grassroots-movement-partnership-grants","name":"Thousand Currents: Grassroots Movement Partnership Grants"},
         {"id":"recDQ6DABaJ4Ig8ar::blossom-nominated-regenerative-hubs","name":"Regenerosity: Blossom: nominated regenerative hubs"},
-        {"id":"recE0tOJKEQZFQ33x::grassroots-feminist-partner-funding","name":"Global Fund for Women: Grassroots feminist partner funding"},
-        {"id":"recOseNXEwti0k0XY::global-resilience-fund-activist-network-grantmaking","name":"Global Resilience Fund: Global Resilience Fund activist-network grantmaking"},
-        {"id":"recu4Uz6BAlTZmsjv::2027-global-climate-challenge","name":"MIT Solve: 2027 Global Climate Challenge"}
+        {"id":"local-undp-uganda::undp-uganda-pes-pilot-2026","name":"UNDP Uganda: Payment for ecosystem services pilot, Rwenzori: 2026"},
+        {"id":"recE0tOJKEQZFQ33x::grassroots-feminist-partner-funding","name":"Global Fund for Women: Grassroots feminist partner funding"}
       ]
     }
   }
