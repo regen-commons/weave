@@ -37299,6 +37299,189 @@
       ],
       "nextReviewOn": "2027-01-20",
       "note": "New program. Terms read on the owner's pages."
+    },
+    {
+      "runId": "monday-discovery-2026-12-21",
+      "recordKey": "local-gem-coop::gem-fellowship-2027",
+      "fundId": "local-gem-coop",
+      "programId": "gem-fellowship-2027",
+      "attemptedOn": "2026-12-21",
+      "verifiedOn": "2026-12-21",
+      "fieldVerifiedOn": "2026-12-21",
+      "retrieval": "retrieved",
+      "review": "verified",
+      "result": "verified",
+      "fields": [
+        "identity",
+        "name",
+        "instrument",
+        "focus",
+        "geography",
+        "applicants",
+        "award",
+        "application",
+        "costs",
+        "unknowns"
+      ],
+      "sourceUrls": [
+        "https://gem.coop/fellowship/",
+        "https://docs.google.com/forms/d/e/1FAIpQLSck5jZlrnTMrsKsnmdPBRBNhGKn1-BB3rbi1p-dPcrrsjRlTA/viewform",
+        "https://gem.coop/policies/terms/",
+        "https://gem.coop/"
+      ],
+      "nextReviewOn": "2026-12-28",
+      "note": "Application and official FAQ read. The December 31 date has no published time or time zone."
+    },
+    {
+      "runId": "monday-discovery-2026-12-21",
+      "recordKey": "local-gnrf::gnrf-research-innovation-2026",
+      "fundId": "local-gnrf",
+      "programId": "gnrf-research-innovation-2026",
+      "attemptedOn": "2026-12-21",
+      "verifiedOn": "2026-12-21",
+      "fieldVerifiedOn": "2026-12-21",
+      "retrieval": "retrieved",
+      "review": "verified",
+      "result": "verified",
+      "fields": [
+        "identity",
+        "name",
+        "instrument",
+        "focus",
+        "geography",
+        "applicants",
+        "award",
+        "application",
+        "costs",
+        "unknowns"
+      ],
+      "sourceUrls": [
+        "https://cms.gnrf.gov.gh/sites/default/files/2026-12/GNRF_SGCI3_Call_AENR_FINAL_30Nov26.pdf",
+        "https://www.gnrf.gov.gh/funding-calls/gnrf-research-and-innovation-grant-2026-climate-resilient-agriculture-and-genomics-for-biodiversity-conservation-sustainable-use-and-genetic-improvement",
+        "https://grants.gnrf.gov.gh/login"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "Full call and rendered summary disagree. Check the submission deadline again."
+    },
+    {
+      "runId": "monday-discovery-2026-12-21",
+      "recordKey": "local-nlnet::nlnet-restack-call2-2027",
+      "fundId": "local-nlnet",
+      "programId": "nlnet-restack-call2-2027",
+      "attemptedOn": "2026-12-21",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-21",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.deadlineInstant"
+      ],
+      "sourceUrls": [
+        "https://nlnet.nl/restack/"
+      ],
+      "nextReviewOn": "2026-12-28",
+      "note": "Restack second call matches the existing January 3 noon CET deadline."
+    },
+    {
+      "runId": "monday-discovery-2026-12-21",
+      "recordKey": "local-nlnet::nlnet-codesupply-call2-2027",
+      "fundId": "local-nlnet",
+      "programId": "nlnet-codesupply-call2-2027",
+      "attemptedOn": "2026-12-21",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-21",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.deadlineInstant"
+      ],
+      "sourceUrls": [
+        "https://nlnet.nl/codesupply/"
+      ],
+      "nextReviewOn": "2026-12-28",
+      "note": "CodeSupply second call matches the existing January 3 noon CET deadline."
+    },
+    {
+      "runId": "monday-discovery-2026-12-21",
+      "recordKey": "recHkD4BDnZUV7FSg::act-foundation-2027-scale-up-grants",
+      "fundId": "recHkD4BDnZUV7FSg",
+      "programId": "act-foundation-2027-scale-up-grants",
+      "attemptedOn": "2026-12-21",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-21",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route"
+      ],
+      "sourceUrls": [
+        "https://www.actrustfoundation.org/grant_application"
+      ],
+      "nextReviewOn": "2026-12-28",
+      "note": "Owner marks the 2027 cycle closed on December 20 at 23:59 WAT."
+    },
+    {
+      "runId": "monday-discovery-2026-12-21",
+      "recordKey": "local-prezenti::prezenti-anchor-2026",
+      "fundId": "local-prezenti",
+      "programId": "prezenti-anchor-2026",
+      "attemptedOn": "2026-12-21",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-21",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.closesOn"
+      ],
+      "sourceUrls": [
+        "https://www.prezenti.xyz/grants"
+      ],
+      "nextReviewOn": "2026-12-24",
+      "note": "Both existing Prezenti pools have a December 29 date. No hour inferred from a directory."
+    },
+    {
+      "runId": "monday-discovery-2026-12-21",
+      "recordKey": "local-clojurists-together::clojurists-together-annual-2027",
+      "fundId": "local-clojurists-together",
+      "programId": "clojurists-together-annual-2027",
+      "attemptedOn": "2026-12-21",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-21",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.closesOn"
+      ],
+      "sourceUrls": [
+        "https://www.clojuriststogether.org/news/call-for-applications-2027-annual-funding/"
+      ],
+      "nextReviewOn": "2026-12-28",
+      "note": "Annual deadline passed on December 7. No inference about the next quarter."
+    },
+    {
+      "runId": "monday-discovery-2026-12-21",
+      "recordKey": "local-california-state-water-board::california-nps-2027",
+      "fundId": "local-california-state-water-board",
+      "programId": "california-nps-2027",
+      "attemptedOn": "2026-12-21",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-21",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.closesOn"
+      ],
+      "sourceUrls": [
+        "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/2026/nps2027-flyer-082826-acc.pdf"
+      ],
+      "nextReviewOn": "2026-12-28",
+      "note": "Flyer confirms December 18 at 17:00 and points to FAAST."
     }
   ],
   "runs": [
@@ -52827,6 +53010,2781 @@
         "Coverage is thin for AI safety outside international funds, for Cuba, and for states, provinces and municipalities in most countries."
       ],
       "publication": "Draft pull request into develop for review."
+    },
+    {
+      "id": "monday-discovery-2026-12-21",
+      "runType": "monday-discovery",
+      "localDate": "2026-12-21",
+      "researchDate": "2026-12-21",
+      "timeZone": "America/Los_Angeles",
+      "baselineCommit": "70e8e3ff686fcb8d2d495c9488b6b8c4c84b0c12",
+      "defaultBranchCommit": "70e8e3ff686fcb8d2d495c9488b6b8c4c84b0c12",
+      "openPullRequestsInspected": [
+        "https://github.com/regen-commons/weave/pull/317"
+      ],
+      "pullRequestCrossCheck": "Search and repository REST list agreed. Draft 317 changed two platform documents. The base includes 332, with 22 freshness revisions and six deadline corrections. Checked those identities and both runs before discovery.",
+      "plan": {
+        "sourcesDue": 65,
+        "orderedSources": [
+          "af-institut-francais",
+          "afd-projets",
+          "aides-territoires",
+          "asia-isif",
+          "casa-chamadas",
+          "eu-funding-tenders",
+          "gitcoin-explorer",
+          "nac-za",
+          "opportunities-for-africans",
+          "prosas",
+          "act-foundation-grants",
+          "nigeria-3mtt-delivery",
+          "nlnet",
+          "funbio-chamadas",
+          "terra-viva",
+          "nigeria-open-arts",
+          "nigeria-prince-casper-grants",
+          "nigeria-rea-programmes",
+          "nigeria-rele-arts",
+          "nigeria-uspf",
+          "undp-nigeria-news",
+          "fundsforngos",
+          "sovereign-tech",
+          "california-water-board-nps",
+          "clojurists-together-calls",
+          "lages-cultural-calls"
+        ],
+        "cellsDue": 5,
+        "cells": [
+          "open-source-public-goods/US-CA",
+          "climate-restoration/NG",
+          "community-energy-digital-inclusion/BR",
+          "culture-community-education/ZA",
+          "open-source-public-goods/NG"
+        ]
+      },
+      "feedReview": [
+        {
+          "sourceId": "grants-gov",
+          "returned": 1351,
+          "verifiedRounds": 0,
+          "held": 2,
+          "duplicates": 0,
+          "failedReads": 1
+        },
+        {
+          "sourceId": "ca-grants-portal",
+          "returned": 2053,
+          "verifiedRounds": 0,
+          "held": 2,
+          "duplicates": 1,
+          "failedReads": 0
+        },
+        {
+          "sourceId": "ukri-opportunities",
+          "returned": 20,
+          "verifiedRounds": 0,
+          "held": 2,
+          "duplicates": 0,
+          "failedReads": 0
+        },
+        {
+          "sourceId": "karma-gap",
+          "returned": 233,
+          "verifiedRounds": 1,
+          "held": 3,
+          "duplicates": 6,
+          "failedReads": 3
+        },
+        {
+          "sourceId": "br-transferegov",
+          "returned": 21,
+          "verifiedRounds": 0,
+          "held": 1,
+          "duplicates": 0,
+          "failedReads": 0
+        }
+      ],
+      "feedReviewScope": "First persistent snapshot. No earlier changes, missing IDs or holds to reconcile locally. Totals cover collection. Held and duplicate counts describe reviewed feed items only. Failed reads count distinct inaccessible notice or owner URLs in those checks, including shells. A prior CESU hold was checked separately.",
+      "sources": [
+        {
+          "url": "https://api.grants.gov/v1/api/search2",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "grants-gov",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "1351 records collected. 802 posted and 549 forecast notices. Classic notice shell recovered on Simpler. Checked the Californian CESU restriction and NSF dates."
+        },
+        {
+          "url": "https://data.ca.gov/api/3/action/package_show?id=california-grants-portal",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "ca-grants-portal",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "2053 records collected. 157 active, 3 forecast and 1,893 marked closed. NPS already retired. Two grants held. No loan terms inferred."
+        },
+        {
+          "url": "https://www.ukri.org/opportunity/feed/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "ukri-opportunities",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "20 records collected. All 20 links matched across 13 finder pages with 126 unique listings. Read selected notices and distinguished mandatory expressions of interest."
+        },
+        {
+          "url": "https://api.rfpsear.ch/v1/opportunities",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "karma-gap",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "233 records collected. 121 open or upcoming. Seven candidate links included six represented programmes and one separate credit scheme. Gem verified from owner terms."
+        },
+        {
+          "url": "https://api-publica.transferegov.gestao.gov.br/downloads/dadosgov/siconv_programa.zip",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "br-transferegov",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "21 records collected. 21 general windows. Reviewed legal forms and states separately. The ODbL archive also showed 216 unexpired program and earmark or special-beneficiary window pairs, 92 with OSC rows. No general access inferred."
+        },
+        {
+          "url": "https://www.institutfrancais.com/fr/programme/aide-projet/connect-create-renforcer-liens-culturels-afrique-europe",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "af-institut-francais",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Public partnership call. The July 9 to October 13 window has passed. No later residency window verified."
+        },
+        {
+          "url": "https://www.afd.fr/fr/appels-a-projets/liste",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "afd-projets",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Two public listings. The Africa supply-chain call requires European buyers and ends February 4. The Bolivia civil protection listing concerns a French offer. Check binding terms."
+        },
+        {
+          "url": "https://www.data.gouv.fr/dataservices/api-aides-territoires",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "aides-territoires",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Public data.gouv entry confirms open access. API documentation loaded. No commune-level award data obtained."
+        },
+        {
+          "url": "https://apnic.foundation/grants/isif-asia/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "asia-isif",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Public programme page confirms the 2026 concept stage closed. An invitation to a full proposal would be a separate step."
+        },
+        {
+          "url": "https://casa.org.br/chamadas/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "casa-chamadas",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "The public directory lists the fire response and other visible calls under Chamadas Encerradas. No new round identified."
+        },
+        {
+          "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/calls-for-proposals",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "eu-funding-tenders",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Brave excluded closed topics. The 598 active or forthcoming results included Horizon Europe 364, Creative Europe 23, CERV 19 and LIFE 2. Read the LIFE energy facility conditions. Other topics only sampled."
+        },
+        {
+          "url": "https://explorer.gitcoin.co/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "gitcoin-explorer",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Explorer failed again. The Gitcoin programme page explains the process but did not establish the active and upcoming rounds."
+        },
+        {
+          "url": "https://www.nac.org.za/latest-funding-calls/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "nac-za",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Read PESP 7 and annual project calls. May 29 and March 13 deadlines have passed. No later project round verified."
+        },
+        {
+          "url": "https://www.opportunitiesforafricans.com/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "opportunities-for-africans",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Grants category returned older posts. Checked recent fellowship listings and followed the Africa AiPreneur and racial equity leads. Terms incomplete."
+        },
+        {
+          "url": "https://prosas.com.br/editais",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "prosas",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Redirected to the public Central de Editais page. The listing stayed at Carregando feed. No account used."
+        },
+        {
+          "url": "https://www.actrustfoundation.org/grants",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "act-foundation-grants",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "The grants page was blocked and ACT Connect gave a shell. The official 2027 application page confirms the December 20 close already recorded. No new Changemakers terms found."
+        },
+        {
+          "url": "https://delivery.3mtt.gov.ng/?tier=FUNDED",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "nigeria-3mtt-delivery",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Funded Delivery Partner cohort 5 paid in stages per successful fellow. December 14 at 23:59 WAT has passed. No new funded intake verified."
+        },
+        {
+          "url": "https://nlnet.nl/funding.html",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "nlnet",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Funding page returned no text. Dated news and the Restack and CodeSupply pages confirm January 3 at noon CET for both existing calls."
+        },
+        {
+          "url": "https://chamadas.funbio.org.br/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "funbio-chamadas",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Directory says new selections are coming. No open call link to follow. Existing terms unchanged."
+        },
+        {
+          "url": "https://www.terravivagrants.org/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "terra-viva",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Followed all ten energy and climate leads on page one. Nine owner pages returned content. Halcyon failed. No paid database used."
+        },
+        {
+          "url": "https://www.openartsworld.org/blog/open-arts-fund-call-for-applications-2026",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "nigeria-open-arts",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Reviewed the annual and community fund notice. November 10 has passed. No new cycle confirmed."
+        },
+        {
+          "url": "https://princecasper.org/grants/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "nigeria-prince-casper-grants",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "The grants page still advertises September opening. The application portal says applications are closed."
+        },
+        {
+          "url": "https://www.rea.gov.ng/apply",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "nigeria-rea-programmes",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "REA Apply reports no current DARES intake. The separate programme description does not establish a new window. AMP link failed."
+        },
+        {
+          "url": "https://www.releartsfoundation.org/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "nigeria-rele-arts",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "R2 residency matches the existing programme. The separate Young Contemporaries 2027 application form failed."
+        },
+        {
+          "url": "https://uspf.gov.ng/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "nigeria-uspf",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Homepage linked a Changemaker Challenge demo day. Its destination exposed no readable application terms."
+        },
+        {
+          "url": "https://www.undp.org/nigeria/news-centre",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "undp-nigeria-news",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Read the news centre and both Phase 8 calls. The April deadline passed. The October 2026 Part 2 notice gives a 2025 cutoff and needs clarification."
+        },
+        {
+          "url": "https://www.fundsforngos.org/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "fundsforngos",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "One Brave visit reached a Cloudflare challenge. No listing was read."
+        },
+        {
+          "url": "https://www.sovereign.tech/programs",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "sovereign-tech",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Read Fund, Resilience, Fellowship, Standards, Challenge and EU pilot pages. Fund is represented. No distinct new round fully verified."
+        },
+        {
+          "url": "https://www.waterboards.ca.gov/water_issues/programs/nps/319grants.html",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "california-water-board-nps",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Read the flyer, guidelines and FAAST landing page. December 18 at 17:00 has passed. The 2027 NPS round is already retired."
+        },
+        {
+          "url": "https://www.clojuriststogether.org/news/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "clojurists-together-calls",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Annual funding moved to voting after the December 7 cutoff. No new quarterly application window established."
+        },
+        {
+          "url": "https://cultura.lages.sc.gov.br/editais",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "lages-cultural-calls",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Municipal labels still conflict with the prior binding identities. Both Apporte pages returned shells. Keep 005 held and 006 unchanged."
+        },
+        {
+          "url": "https://www.prezenti.xyz/grants",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "application.closesOn"
+          ],
+          "finding": "Both existing Prezenti pools have a December 29 date. No hour inferred from a directory.",
+          "fieldVerifiedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.ukri.org/opportunity/",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Finder reconciled with RSS across every page."
+        },
+        {
+          "url": "https://www.nsf.gov/funding/opportunities/pesose-pathways-enable-secure-open-source-ecosystems/nsf26-506/solicitation",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "March 2, 2027 at 17:00 in the submitting organisation’s local time. No preliminary proposal required. Phase details still need review."
+        },
+        {
+          "url": "https://shutternetwork.discourse.group/t/shutter-dao-0x36-impact-pilot-program-round-2-grant-guide-application-template/1051",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "karma-gap",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "The DAO forum gives a December 21 evidence milestone. No independent binding terms or precise time established."
+        },
+        {
+          "url": "https://ethchiangmai.com/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "karma-gap",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "No readable terms returned. No verification or closure inferred."
+        },
+        {
+          "url": "https://gem.coop/fellowship/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "karma-gap",
+          "retrieval": "retrieved",
+          "review": "verified",
+          "verifiedOn": "2026-12-21",
+          "fields": [
+            "name",
+            "instrument",
+            "focus",
+            "geography",
+            "applicants",
+            "award",
+            "application",
+            "costs",
+            "unknowns",
+            "summary"
+          ],
+          "finding": "Read the fellowship and FAQ including payment outside the US.",
+          "fieldVerifiedOn": "2026-12-21"
+        },
+        {
+          "url": "https://arbitrum.foundation/grants",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "karma-gap",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "ArbiFuel already cataloged. Dune credits are separate non-cash support."
+        },
+        {
+          "url": "https://blog.arbitrum.foundation/introducing-the-arbitrum-security-program-apply-to-secure-your-smart-contracts/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "karma-gap",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "The security programme matches the existing identity."
+        },
+        {
+          "url": "https://operatorportal.lido.fi/community-lifeguards-initiative",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "karma-gap",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Community staking is already represented."
+        },
+        {
+          "url": "https://lido.fi/lego",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "karma-gap",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "LEGO is already represented."
+        },
+        {
+          "url": "https://sponsorships.prezenti.xyz/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "karma-gap",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "No readable terms returned. No verification or closure inferred."
+        },
+        {
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSck5jZlrnTMrsKsnmdPBRBNhGKn1-BB3rbi1p-dPcrrsjRlTA/viewform",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "application.url",
+            "applicants",
+            "award.max",
+            "costs"
+          ],
+          "finding": "Public application includes required terms, project link, tax responsibility and AI disclosure.",
+          "fieldVerifiedOn": "2026-12-21"
+        },
+        {
+          "url": "https://gem.coop/",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Owner confirms the Ruby repository and links to the fellowship."
+        },
+        {
+          "url": "https://www.iscc.ca.gov/climate-bond-funding.html",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "ca-grants-portal",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "The council lists January 8, 2027 for submissions. Read the binding guidelines before proposing."
+        },
+        {
+          "url": "https://wildlife.ca.gov/Grants/Duck-Stamp",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "ca-grants-portal",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "The owner lists January 22, 2027 at 17:00. Confirm the time zone in amendments."
+        },
+        {
+          "url": "https://www.grants.gov/search-results-detail/364194",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "grants-gov",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Classic portal produced a shell. Simpler returned the notice."
+        },
+        {
+          "url": "https://www.ukri.org/opportunity/ukri-sustainable-efficiencies-in-urban-environments/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "ukri-opportunities",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Mandatory February 9 expression of interest before April 28, 2027 full submission. Both are at 16:00 UK time."
+        },
+        {
+          "url": "https://www.ukri.org/opportunity/full-adopt-grant-round-11/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "ukri-opportunities",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "February 3, 2027 at 11:00 UK time. Competition terms still needed."
+        },
+        {
+          "url": "https://contribsys.com/",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Contributed Systems identifies its public company name."
+        },
+        {
+          "url": "https://gem.coop/terms/",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "No readable terms returned. No verification or closure inferred."
+        },
+        {
+          "url": "https://gem.coop/about/",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Background on the project."
+        },
+        {
+          "url": "https://gem.coop/policies/terms/",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "name"
+          ],
+          "finding": "California cooperative identity established in the operator terms.",
+          "fieldVerifiedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.ukri.org/opportunity/connecting-culture-fund/",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "September 30, 2027 closing date. Research eligibility remains to be checked."
+        },
+        {
+          "url": "https://www.ukri.org/opportunity/biodiversa-2026-to-2027-novel-ecosystems-biodivfuture/",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Full application date alone cannot establish access past the pre-proposal stage."
+        },
+        {
+          "url": "https://cms.gnrf.gov.gh/sites/default/files/2026-12/GNRF_SGCI3_Call_AENR_FINAL_30Nov26.pdf",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "verified",
+          "verifiedOn": "2026-12-21",
+          "fields": [
+            "name",
+            "instrument",
+            "focus",
+            "geography",
+            "applicants",
+            "award",
+            "application",
+            "costs",
+            "unknowns",
+            "summary"
+          ],
+          "finding": "Call sections 3 to 7 cover award, eligibility, costs, submission and dates.",
+          "fieldVerifiedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.gov.br/mdr/pt-br/acesso-a-informacao/docs-sei/manual_da_acao_00sx_17_07_2026_versao_7_.pdf",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "br-transferegov",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Ministry manual does not by itself identify an accessible OSC funding round."
+        },
+        {
+          "url": "https://simpler.grants.gov/opportunity/b110341e-2f52-4eae-8145-7990dea42ddc",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "grants-gov",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "USGS G27AS00090 closes December 23 and requires a Californian CESU partner."
+        },
+        {
+          "url": "https://simpler.grants.gov/opportunity/d73aadd1-0820-44ff-859a-bdd517d1e9ba",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "grants-gov",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Prior hold G27AS00057 is marked closed on December 7."
+        },
+        {
+          "url": "https://ethchiangmai.com/media/2026/hackathon",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "karma-gap",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "No readable terms returned. No verification or closure inferred."
+        },
+        {
+          "url": "https://aides-territoires.beta.gouv.fr/api",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "aides-territoires",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "API formats listed. No commune or beneficiary data retrieved."
+        },
+        {
+          "url": "https://conference-recherche.afd.fr/fr/appels-a-projets/itp-approvisionnement-durable-en-Afrique",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "afd-projets",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "European purchasing companies lead the Africa supply-chain call. February 4 closing date."
+        },
+        {
+          "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/life/wp-call/2027/call-fiche_life-2027-cet-enercomfacility_en.pdf",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "eu-funding-tenders",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Sections 4 and 6 require at least three beneficiaries in three eligible countries. EU, listed EEA and LIFE-associated countries are covered. The notice gives March 2, 2027 at 17:00 CET, differing from the March 1 list card."
+        },
+        {
+          "url": "https://www.nac.org.za/new-call-for-presidential-employment-stimulus-programme-pesp-7-applications/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "nac-za",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "PESP 7 cutoff was May 29."
+        },
+        {
+          "url": "https://www.nac.org.za/new-call-for-the-nac-annual-project-funding-applications-for-2026-2027/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "nac-za",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Annual project deadline was March 13."
+        },
+        {
+          "url": "https://www.nac.org.za/nac-call-for-fundingarts-organisation-support-funding/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "nac-za",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Organisation support notice read. No new intake confirmed."
+        },
+        {
+          "url": "https://nlnet.nl/news/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "nlnet",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Dated January deadline announcement found."
+        },
+        {
+          "url": "https://www.terravivagrants.org/category/energy-climate-change/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "terra-viva",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Followed all ten external owner links on page one."
+        },
+        {
+          "url": "https://nlnet.nl/news/2026/20261103-call.html",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "nlnet",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "January 3 at noon CET stated in the November announcement."
+        },
+        {
+          "url": "https://www.releartsfoundation.org/r2-residency-program",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "nigeria-rele-arts",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Existing R2 programme describes January to December applications for one to three months."
+        },
+        {
+          "url": "https://forms.gle/jnvAWEjZBaT5c4Rn9",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "nigeria-rele-arts",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "No readable terms returned. No verification or closure inferred."
+        },
+        {
+          "url": "https://cep.mit.edu/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "terra-viva",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Regular applications due January 4. Confirm competition rules."
+        },
+        {
+          "url": "https://www.international-climate-initiative.com/en/find-funding/large-grants/large-grants-2026/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "terra-viva",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Outline due February 9 at 14:00 CET. Consortium terms outstanding."
+        },
+        {
+          "url": "https://resco-master.eu/admission/deadlines/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "terra-viva",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "February 28, 2027 date applies to scholarship and self-funded applicants."
+        },
+        {
+          "url": "https://energylab.org.au/programs/scaleup/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "terra-viva",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Applications listed until March 8. Cash component unclear."
+        },
+        {
+          "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/international-climate-protection-fellowship",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "terra-viva",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Programme page retrieved. Separate investigator tracks still need review."
+        },
+        {
+          "url": "https://fellowship.acumenacademy.org/green-rise-east-africa-fellowship",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "terra-viva",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "December 22 deadline for eight East African countries. Ghana is outside the list."
+        },
+        {
+          "url": "https://halcyonaccelerator.org/climate-innovation-in-mexico-programa-de-innovacion-climatica-en-mexico-2027/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "terra-viva",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "No readable terms returned. No verification or closure inferred."
+        },
+        {
+          "url": "https://www.climate.columbia.edu/stanley-park-climate-finance-scholarships",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "terra-viva",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Scholarship overview. Admission prerequisites not checked."
+        },
+        {
+          "url": "https://www.cambridge-africa.cam.ac.uk/initiatives/2026-call-for-applications/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "terra-viva",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Research call found. Partnership and award terms incomplete."
+        },
+        {
+          "url": "https://freeelectrons.org/2027-program/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "terra-viva",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Programme page reached. Need application terms and funding mechanism."
+        },
+        {
+          "url": "https://www.sovereign.tech/programs/fund",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "sovereign-tech",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Existing funding platform confirmed."
+        },
+        {
+          "url": "https://www.sovereign.tech/programs/resilience",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "sovereign-tech",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Resilience work reviewed. No separate open grant confirmed."
+        },
+        {
+          "url": "https://www.sovereign.tech/programs/fellowship",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "sovereign-tech",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Fellowship programme checked for a new intake."
+        },
+        {
+          "url": "https://www.sovereign.tech/programs/standards",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "sovereign-tech",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Standards pilot dates do not establish a new intake."
+        },
+        {
+          "url": "https://www.sovereign.tech/programs/challenges",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "sovereign-tech",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Challenge programme reviewed. No new binding call confirmed."
+        },
+        {
+          "url": "https://www.sovereign.tech/programs/eu-sovereign-tech-fund",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "sovereign-tech",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Pilot overview read. Separate round and lead eligibility not established."
+        },
+        {
+          "url": "https://app.apporteeditais.com.br/edital-publico/3266aece-d1f2-4dd9-a870-7cf1af951341",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "lages-cultural-calls",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "No readable terms returned. No verification or closure inferred."
+        },
+        {
+          "url": "https://app.apporteeditais.com.br/edital-publico/c7e8988d-41c5-4221-a240-c8af05a60644",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "lages-cultural-calls",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "No readable terms returned. No verification or closure inferred."
+        },
+        {
+          "url": "https://www.opportunitiesforafricans.com/category/fellowships/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "opportunities-for-africans",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Fellowship category sampled for current African opportunities."
+        },
+        {
+          "url": "https://www.opportunitiesforafricans.com/the-cassava-technologies-aisca-africa-aipreneur-prize-2027/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "opportunities-for-africans",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "AiPreneur listing followed to the organisers."
+        },
+        {
+          "url": "https://www.opportunitiesforafricans.com/the-atlantic-fellows-for-racial-equity-afre-programme-2027-for-young-changemakers/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "opportunities-for-africans",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Racial equity listing followed to the programme."
+        },
+        {
+          "url": "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/2026/nps2027-flyer-082826-acc.pdf",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "california-water-board-nps",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "application.closesOn"
+          ],
+          "finding": "Flyer confirms December 18 at 17:00 and points to FAAST.",
+          "fieldVerifiedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "california-water-board-nps",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Annual guidelines identify the submission system. No new round established."
+        },
+        {
+          "url": "https://www.clojuriststogether.org/news/call-for-applications-2027-annual-funding/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "clojurists-together-calls",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "application.closesOn"
+          ],
+          "finding": "Annual deadline passed on December 7. No inference about the next quarter.",
+          "fieldVerifiedOn": "2026-12-21"
+        },
+        {
+          "url": "https://nep.rea.gov.ng/dares.html",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "nigeria-rea-programmes",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "DARES programme description did not establish a new intake."
+        },
+        {
+          "url": "https://amp.gefundp.rea.gov.ng/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "nigeria-rea-programmes",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "No readable terms returned. No verification or closure inferred."
+        },
+        {
+          "url": "https://uspfchangemaker.ng/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "nigeria-uspf",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "No readable terms returned. No verification or closure inferred."
+        },
+        {
+          "url": "https://gitcoin.co/program",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "gitcoin-explorer",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "General round process only."
+        },
+        {
+          "url": "https://mail.actrustfoundation.org/grant_application",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "act-foundation-grants",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "No readable terms returned. No verification or closure inferred."
+        },
+        {
+          "url": "https://www.opportunitiesforafricans.com/category/grants/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "opportunities-for-africans",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Visible category posts were historical."
+        },
+        {
+          "url": "https://www.cassavatechnologies.com/africa-aipreneur-competition/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "opportunities-for-africans",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "No readable terms returned. No verification or closure inferred."
+        },
+        {
+          "url": "https://apply.princecasper.org/FAQ",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "nigeria-prince-casper-grants",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "FAQ distinguishes the cycle pool from individual grants."
+        },
+        {
+          "url": "https://www.undp.org/nigeria/news/call-project-concepts-gef-sgp-operational-phase-8",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "undp-nigeria-news",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "April 14 concept deadline passed."
+        },
+        {
+          "url": "https://www.undp.org/nigeria/news/call-project-concepts-gef-sgp-operational-phase-8-part-2",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "undp-nigeria-news",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "October 2026 post gives October 2025 deadline. Seek a correction."
+        },
+        {
+          "url": "https://faast.waterboards.ca.gov/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "california-water-board-nps",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Landing page only. No signed-in checks."
+        },
+        {
+          "url": "https://www.aiscafrica.org/aipreneur-prize",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "opportunities-for-africans",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "No readable terms returned. No verification or closure inferred."
+        },
+        {
+          "url": "https://www.atlanticfellows.org/program/racial-equity",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "opportunities-for-africans",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Fellowship overview. No binding cohort dates established."
+        },
+        {
+          "url": "https://apply.princecasper.org/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "nigeria-prince-casper-grants",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Application portal says closed."
+        },
+        {
+          "url": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/crea/wp-call/2027/call-fiche_crea-cult-2027-euppa_en.pdf",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "eu-funding-tenders",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Performing arts call document located. Eligibility review incomplete."
+        },
+        {
+          "url": "https://nlnet.nl/codesupply/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "nlnet",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "application.deadlineInstant"
+          ],
+          "finding": "CodeSupply second call matches the existing January 3 noon CET deadline.",
+          "fieldVerifiedOn": "2026-12-21"
+        },
+        {
+          "url": "https://nlnet.nl/restack/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "nlnet",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "application.deadlineInstant"
+          ],
+          "finding": "Restack second call matches the existing January 3 noon CET deadline.",
+          "fieldVerifiedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.clojuriststogether.org/open-source/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "clojurists-together-calls",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "General application process distinct from the dated annual call."
+        },
+        {
+          "url": "https://goodsfdn.com/about",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "No readable terms returned. No verification or closure inferred."
+        },
+        {
+          "url": "https://napacoseedlibrary.org/find-seeds",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Seed library locations found. No explicit software or licensing connection."
+        },
+        {
+          "url": "https://www.cpuc.ca.gov/industries-and-topics/internet-and-phone/california-advanced-services-fund/casf-infrastructure-grant",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Broadband infrastructure rather than a dedicated open-source call."
+        },
+        {
+          "url": "https://es.greenbusinessca.org/greengrant/",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "No open-source terms verified."
+        },
+        {
+          "url": "https://www.nsf.gov/funding/opportunities/pesose-pathways-enable-secure-open-source-ecosystems",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Solicitation linked. See the phase review hold."
+        },
+        {
+          "url": "https://acresal.gov.ng/acresal-prepares-for-500m-additional-financing-to-scale-impact-and-ensure-sustainability/",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Financing for a project does not establish a public subgrant."
+        },
+        {
+          "url": "https://lasparkportal.lagosstate.gov.ng/lagos-plants-13401-trees-targets-20000-in-2026-as-greening-campaign-gathers-pace/",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "LASPARK lists free tree seedlings at two nurseries."
+        },
+        {
+          "url": "https://www.boi.ng/sustainability/adaptation-fund/",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "No readable terms returned. No verification or closure inferred."
+        },
+        {
+          "url": "https://katsinastate.gov.ng/2026/08/27/governor-radda-inaugurates-kt1t-committees-targets-greener-katsina/",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "No readable terms returned. No verification or closure inferred."
+        },
+        {
+          "url": "https://anambrastate.gov.ng/onitsha-south-begins-tree-planting-across-17-wards-to-promote-greener-environment/",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "No readable terms returned. No verification or closure inferred."
+        },
+        {
+          "url": "https://www.gov.br/cidades/pt-br/assuntos/noticias-1/noticia-mcid-n-2444",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Municipal PPP structuring notice. No grant to community groups established."
+        },
+        {
+          "url": "https://www.gov.br/compras/pt-br/acesso-a-informacao/noticias/novo-decreto-fortalece-reaproveitamento-de-bens-publicos-para-ampliar-a-inclusao-digital/",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Equipment reuse framework. No new public award confirmed."
+        },
+        {
+          "url": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36322/",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Sandbox announcement needs binding call terms."
+        },
+        {
+          "url": "https://patiodigital.sme.prefeitura.sp.gov.br/doacoes/",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Donor intake for city education projects."
+        },
+        {
+          "url": "https://prefeitura.pbh.gov.br/noticias/mais-cem-equipamentos-sao-entregues-familias-pela-politica-de-inclusao-digital-da-pbh",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Computer distribution to eligible families linked to social benefits."
+        },
+        {
+          "url": "https://prefeitura.pbh.gov.br/prodabel/perguntas-frequentes",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Municipal programme FAQ reviewed for access."
+        },
+        {
+          "url": "https://doisvizinhos.pr.gov.br/site/conteudo/430905533-mais-de-700-criancas-e-jovens-sao-benefi.html",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Project report. No current equipment application established."
+        },
+        {
+          "url": "https://www.capetown.gov.za/city-connect/find-grants-and-funding/social-enterprises/get-grants-in-aid-funding/",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Two fiscal years share an October 31, 2026 cutoff."
+        },
+        {
+          "url": "https://www.netherlandsandyou.nl/web/south-africa/themes/international-cultural-cooperation",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Overview only. No specific new award verified."
+        },
+        {
+          "url": "https://www.westerncape.gov.za/service/arts-and-culture-funding",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Province confirms March 9 close."
+        },
+        {
+          "url": "https://www.era.ca/global-technology-grant/nigeria/",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Existing ERA Nigeria resource. No second record."
+        },
+        {
+          "url": "https://econ.gov.ng/why-submit",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "No readable terms returned. No verification or closure inferred."
+        },
+        {
+          "url": "https://innovation.anambrastate.gov.ng/page/innovation-support-programs/",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Anambra innovation support overview. No new open-source round established."
+        },
+        {
+          "url": "https://itireikatelcda.lg.gov.ng/odunayo-urges-itire-ikate-youths-to-key-into-lagos-learn2earn-programme/",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "No readable terms returned. No verification or closure inferred."
+        },
+        {
+          "url": "https://niya.gov.ng/",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "No readable terms returned. No verification or closure inferred."
+        },
+        {
+          "url": "https://lasparkportal.lagosstate.gov.ng/lagos-seeks-greater-private-sector-support-as-tree-planting-drive-targets-climate-resilience/",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "State seedling distribution announcement."
+        },
+        {
+          "url": "https://www.gov.br/mcom/pt-br/noticias/2026/copy_of_julho/o-que-e-e-como-funciona-um-ponto-de-inclusao-digital-pid",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Ministry describes free public digital access."
+        },
+        {
+          "url": "https://www.gov.br/mcom/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/computadores-para-inclusao-1",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Existing national equipment programme."
+        },
+        {
+          "url": "https://estado.rs.gov.br/governo-inicia-entrega-de-40-mil-chromebooks-para-escolas-da-rede-estadual",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "State school Chromebook distribution. No new intake verified."
+        },
+        {
+          "url": "https://www.capetown.gov.za/local-and-communities/creative-community/public-and-community-art/creatively-collaborate-with-the-city/",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "City collaboration options. No specific equipment entitlement."
+        },
+        {
+          "url": "https://lagosstate.gov.ng/news/all/view/685fea8b5e4c9d6cecab782e",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "No readable terms returned. No verification or closure inferred."
+        },
+        {
+          "url": "https://von.gov.ng/ngo-plants-2000-trees-to-combat-erosion/",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Reported planting activity rather than a direct application."
+        },
+        {
+          "url": "https://lasric.lagosstate.gov.ng/",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "No readable terms returned. No verification or closure inferred."
+        },
+        {
+          "url": "https://www.gnrf.gov.gh/funding-calls/gnrf-research-and-innovation-grant-2026-climate-resilient-agriculture-and-genomics-for-biodiversity-conservation-sustainable-use-and-genetic-improvement",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "name",
+            "application",
+            "applicants",
+            "award",
+            "unknowns"
+          ],
+          "finding": "The rendered summary shows January 19. The timeline and linked call give January 20 at 17:00 GMT. No amendment found.",
+          "fieldVerifiedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.undp.org/ghana/press-releases/3rd-call-proposals-monitoring-and-evaluation-support-projects-territories-and-areas-conserved-local-communities-iccas-ghana",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "ICCA monitoring call ended November 6."
+        },
+        {
+          "url": "https://www.undp.org/ghana/news/2nd-call-proposals-community-led-conservation-under-icca-gsi-phase-ii-2026",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Community-led conservation call ended October 2."
+        },
+        {
+          "url": "https://mlnr.gov.gh/ghanas-green-revolution-president-mahama-launches-tree-for-life-initiative-to-plant-7-million-trees-and-restore-the-environment/",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Tree for Life launch. Current seedling distribution route unconfirmed."
+        },
+        {
+          "url": "https://meltwater.org/edtech-fellowship/",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "EdTech cohort 3 cutoff was January 30, 2026 despite open wording."
+        },
+        {
+          "url": "https://moc.gov.gh/about/one-million-coders/",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Free training confirmed, including online options. Registration portal availability unverified."
+        },
+        {
+          "url": "https://meltwater.org/mest-ai-startup-program/",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Overview says live. Its dated schedule and application system give July 20, 2026."
+        },
+        {
+          "url": "https://www.era.ca/global-technology-grant/ghana/",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Year-round Ghana device requests are subject to delivery and documented need."
+        },
+        {
+          "url": "https://grants.gnrf.gov.gh/login",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "application.url"
+          ],
+          "finding": "Brave rendered researcher registration and login. No signed-in review.",
+          "fieldVerifiedOn": "2026-12-21"
+        },
+        {
+          "url": "https://onemillioncoders.gov.gh/",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "No readable terms returned. No verification or closure inferred."
+        },
+        {
+          "url": "https://www.gnrf.gov.gh/",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "No readable terms returned. No verification or closure inferred."
+        },
+        {
+          "url": "https://mestaistartupprogram.smapply.us/prog/mest_ai_startup_program_class_of_2027/",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Class of 2027 closed July 20, 2026 at 23:59 GMT. January is the programme start."
+        },
+        {
+          "url": "https://investors.ghanacic.org/",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "No readable terms returned. No verification or closure inferred."
+        },
+        {
+          "url": "https://clojuriststogether.org/news/call-for-applications-2027-annual-funding/",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "No readable terms returned. No verification or closure inferred."
+        },
+        {
+          "url": "https://www.actrustfoundation.org/grant_application",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "act-foundation-grants",
+          "retrieval": "retrieved",
+          "review": "verified-fields",
+          "verifiedOn": null,
+          "fields": [
+            "application.route"
+          ],
+          "finding": "Owner marks the 2027 cycle closed on December 20 at 23:59 WAT.",
+          "fieldVerifiedOn": "2026-12-21"
+        },
+        {
+          "url": "https://actconnect.actrustfoundation.org/secure/subscriber/programmes/6b0449db6a0818b94dc7b8d4?programmeName=2027+GRANT+APPLICATION",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "act-foundation-grants",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "No readable terms returned. No verification or closure inferred."
+        },
+        {
+          "url": "https://forms.gle/6kbiJTms2c2J97J3A",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "clojurists-together-calls",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "No readable terms returned. No verification or closure inferred."
+        },
+        {
+          "url": "https://www.ukri.org/opportunity/uk-compute-roadmap-community-centres-of-excellence/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "ukri-opportunities",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "January 12 outline deadline. Full application stage not checked."
+        },
+        {
+          "url": "https://www.ukri.org/opportunity/epsrc-network-grant-nov-2023-responsive-mode/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "ukri-opportunities",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Network grant overview. Current submission process needs review."
+        },
+        {
+          "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/LIFE-2027-CET-ENERCOMFACILITY",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "eu-funding-tenders",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Brave topic detail gives March 2. List card showed March 1. The linked call confirms March 2."
+        },
+        {
+          "url": "https://www.ukri.org/opportunity/page/2/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "ukri-opportunities",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Compared finder links with the RSS sample. No bulk terms verification."
+        },
+        {
+          "url": "https://www.ukri.org/opportunity/page/3/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "ukri-opportunities",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Compared finder links with the RSS sample. No bulk terms verification."
+        },
+        {
+          "url": "https://www.ukri.org/opportunity/page/4/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "ukri-opportunities",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Compared finder links with the RSS sample. No bulk terms verification."
+        },
+        {
+          "url": "https://www.ukri.org/opportunity/page/5/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "ukri-opportunities",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Compared finder links with the RSS sample. No bulk terms verification."
+        },
+        {
+          "url": "https://www.ukri.org/opportunity/page/6/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "ukri-opportunities",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Compared finder links with the RSS sample. No bulk terms verification."
+        },
+        {
+          "url": "https://www.ukri.org/opportunity/page/7/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "ukri-opportunities",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Compared finder links with the RSS sample. No bulk terms verification."
+        },
+        {
+          "url": "https://www.ukri.org/opportunity/page/8/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "ukri-opportunities",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Compared finder links with the RSS sample. No bulk terms verification."
+        },
+        {
+          "url": "https://www.ukri.org/opportunity/page/9/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "ukri-opportunities",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Compared finder links with the RSS sample. No bulk terms verification."
+        },
+        {
+          "url": "https://www.ukri.org/opportunity/page/10/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "ukri-opportunities",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Compared finder links with the RSS sample. No bulk terms verification."
+        },
+        {
+          "url": "https://www.ukri.org/opportunity/page/11/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "ukri-opportunities",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Compared finder links with the RSS sample. No bulk terms verification."
+        },
+        {
+          "url": "https://www.ukri.org/opportunity/page/12/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "ukri-opportunities",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Compared finder links with the RSS sample. No bulk terms verification."
+        },
+        {
+          "url": "https://www.ukri.org/opportunity/page/13/",
+          "attemptedOn": "2026-12-21",
+          "sourceId": "ukri-opportunities",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Compared finder links with the RSS sample. No bulk terms verification."
+        },
+        {
+          "url": "https://www.nsf.gov/",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Mac crawler retrieved public HTML. Collection alone does not verify programme terms."
+        },
+        {
+          "url": "https://www.nsf.gov/funding/undergraduates",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Mac crawler retrieved public HTML. Collection alone does not verify programme terms."
+        },
+        {
+          "url": "https://www.nsf.gov/funding/submitting-proposal",
+          "attemptedOn": "2026-12-21",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Mac crawler retrieved public HTML. Collection alone does not verify programme terms."
+        }
+      ],
+      "searches": [
+        {
+          "query": "site:gov.br \"00SX\" \"2026\" Transferegov edital OSC desenvolvimento sustentável propostas voluntárias 2026",
+          "searchedOn": "2026-12-21",
+          "outcome": "Ministry manual located. No binding tie to a specific voluntary window.",
+          "type": "site-scoped",
+          "language": "pt"
+        },
+        {
+          "query": "site:grants.gov G27AS00090 Californian 2026 USGS",
+          "searchedOn": "2026-12-21",
+          "outcome": "USGS notice is limited to members of the Californian CESU.",
+          "type": "site-scoped",
+          "language": "en"
+        },
+        {
+          "query": "site:gem.coop \"United States\" Oregon gem coop cooperative legal entity terms",
+          "searchedOn": "2026-12-21",
+          "outcome": "Followed the owner and its terms to the California cooperative.",
+          "type": "site-scoped",
+          "language": "en"
+        },
+        {
+          "query": "site:grants.gov G27AS00057 Californian December 2026",
+          "searchedOn": "2026-12-21",
+          "outcome": "Official listing marks the previous Californian CESU notice closed on December 7.",
+          "type": "site-scoped",
+          "language": "en"
+        },
+        {
+          "query": "site:ethchiangmai.com hackathon deadline december 2026",
+          "searchedOn": "2026-12-21",
+          "outcome": "Hackathon page yielded no readable terms.",
+          "type": "site-scoped",
+          "language": "en"
+        },
+        {
+          "query": "site:aides-territoires.beta.gouv.fr commune transition écologique associations aides 2026 2027",
+          "searchedOn": "2026-12-21",
+          "outcome": "No scoped results. API documentation only.",
+          "type": "site-scoped",
+          "language": "fr"
+        },
+        {
+          "query": "site:afd.fr appel à projets 2026 2027 climat OSC Afrique février 2027",
+          "searchedOn": "2026-12-21",
+          "outcome": "Two public listings. The Africa supply-chain call requires European buyers and ends February 4. The Bolivia civil protection listing concerns a French offer. Check binding terms.",
+          "type": "site-scoped",
+          "language": "fr"
+        },
+        {
+          "query": "site:gitcoin.co grants rounds 2026 december 2027 applications",
+          "searchedOn": "2026-12-21",
+          "outcome": "Explorer failed again. The Gitcoin programme page explains the process but did not establish the active and upcoming rounds.",
+          "type": "site-scoped",
+          "language": "en"
+        },
+        {
+          "query": "site:actrustfoundation.org 2027 grants deadline Changemakers applications ACT connect",
+          "searchedOn": "2026-12-21",
+          "outcome": "Bot check on the grants page. Alternate application page failed. No new evidence for ACT Connect, amendments or Changemakers.",
+          "type": "site-scoped",
+          "language": "en"
+        },
+        {
+          "query": "site:atlanticfellows.org AFRE 2027 racial equity apply",
+          "searchedOn": "2026-12-21",
+          "outcome": "No cohort terms established here.",
+          "type": "site-scoped",
+          "language": "en"
+        },
+        {
+          "query": "site:africaaipreneurprize.com Africa Aipreneur prize 2027 Cassava",
+          "searchedOn": "2026-12-21",
+          "outcome": "No result on the guessed domain.",
+          "type": "site-scoped",
+          "language": "en"
+        },
+        {
+          "query": "site:opportunitiesforafricans.com/category/grants/ grants 2026 2027",
+          "searchedOn": "2026-12-21",
+          "outcome": "Grants archive is historical.",
+          "type": "site-scoped",
+          "language": "en"
+        },
+        {
+          "query": "Africa Aipreneur prize 2027 official Cassava deadline",
+          "searchedOn": "2026-12-21",
+          "outcome": "Cassava and AISCA pages gave no usable terms.",
+          "type": "deadline-sweep",
+          "language": "en"
+        },
+        {
+          "query": "site:afremembers.org OR site:afrefellows.org 2027 fellowship cohort apply deadline",
+          "searchedOn": "2026-12-21",
+          "outcome": "No results for these domains.",
+          "type": "site-scoped",
+          "language": "en"
+        },
+        {
+          "query": "site:princecasper.org deadline impact grant November 2026",
+          "searchedOn": "2026-12-21",
+          "outcome": "Impact Grant portal reached via the FAQ.",
+          "type": "site-scoped",
+          "language": "en"
+        },
+        {
+          "query": "site:undp.org/nigeria GEF call for proposals grant 2026 2027",
+          "searchedOn": "2026-12-21",
+          "outcome": "Read the news centre and both Phase 8 calls. The April deadline passed. The October 2026 Part 2 notice gives a 2025 cutoff and needs clarification.",
+          "type": "site-scoped",
+          "language": "en"
+        },
+        {
+          "query": "site:openartsworld.org grants 2027 Community Fund applications",
+          "searchedOn": "2026-12-21",
+          "outcome": "Reviewed the annual and community fund notice. November 10 has passed. No new cycle confirmed.",
+          "type": "site-scoped",
+          "language": "en"
+        },
+        {
+          "query": "Atlantic fellows racial equity 2027 cohort application deadline site:afremembers.org OR site:racialequity.atlanticfellows.org OR site:afrefellowship.org OR site:atlanticfellows.org",
+          "searchedOn": "2026-12-21",
+          "outcome": "Atlantic Fellows overview located. Current application terms unresolved.",
+          "type": "deadline-sweep",
+          "language": "en"
+        },
+        {
+          "query": "site:apply.princecasper.org \"2026\" deadline educator",
+          "searchedOn": "2026-12-21",
+          "outcome": "The grants page still advertises September opening. The application portal says applications are closed.",
+          "type": "site-scoped",
+          "language": "en"
+        },
+        {
+          "query": "site:europa.eu \"CREA-CULT-2027-EUPPA\" eligible applications 2027",
+          "searchedOn": "2026-12-21",
+          "outcome": "Creative Europe fiche located. Full eligibility not checked.",
+          "type": "site-scoped",
+          "language": "en"
+        },
+        {
+          "query": "California open source software maintainers public goods grant 2026 2027 California nonprofits",
+          "searchedOn": "2026-12-21",
+          "outcome": "No distinct California-only round established. Gem was found through RFPSear.ch.",
+          "type": "new-call",
+          "language": "en",
+          "cell": "open-source-public-goods/US-CA",
+          "formOfCapital": "financial"
+        },
+        {
+          "query": "California open source seed library open data land access land trust community seed program 2026 2027",
+          "searchedOn": "2026-12-21",
+          "outcome": "Napa lists seed locations. No software or open-source licensing requirement established.",
+          "type": "new-call",
+          "language": "en",
+          "cell": "open-source-public-goods/US-CA",
+          "formOfCapital": "living"
+        },
+        {
+          "query": "California open source software grants deadline December 2026 January 2027",
+          "searchedOn": "2026-12-21",
+          "outcome": "No additional binding deadline obtained from the aggregators.",
+          "type": "deadline-sweep",
+          "language": "en",
+          "cell": "open-source-public-goods/US-CA",
+          "formOfCapital": "financial"
+        },
+        {
+          "query": "California software libre código abierto subvenciones convocatoria 2026 2027 bienes públicos digitales",
+          "searchedOn": "2026-12-21",
+          "outcome": "CASF covers broadband infrastructure. No software grant established.",
+          "type": "new-call",
+          "language": "es",
+          "cell": "open-source-public-goods/US-CA",
+          "formOfCapital": "financial"
+        },
+        {
+          "query": "California semillas libres biblioteca de semillas código abierto acceso a tierras programa comunitario 2026 2027",
+          "searchedOn": "2026-12-21",
+          "outcome": "No verified open-source land or seed offer.",
+          "type": "new-call",
+          "language": "es",
+          "cell": "open-source-public-goods/US-CA",
+          "formOfCapital": "living"
+        },
+        {
+          "query": "California software libre subvenciones fecha límite diciembre 2026 enero 2027",
+          "searchedOn": "2026-12-21",
+          "outcome": "Green business awards do not establish a software-specific call.",
+          "type": "deadline-sweep",
+          "language": "es",
+          "cell": "open-source-public-goods/US-CA",
+          "formOfCapital": "financial"
+        },
+        {
+          "query": "site:nsf.gov PESOSE deadline 2027 open source ecosystems",
+          "searchedOn": "2026-12-21",
+          "outcome": "PESOSE March 2 deadline read. Phase conditions still need review.",
+          "type": "site-scoped",
+          "language": "en",
+          "cell": "open-source-public-goods/US-CA",
+          "formOfCapital": "financial"
+        },
+        {
+          "query": "Nigeria restoration grants climate biodiversity call for proposals 2026 2027 site:gov.ng",
+          "searchedOn": "2026-12-21",
+          "outcome": "ACReSAL financing announcement did not establish an open subgrant.",
+          "type": "new-call",
+          "language": "en",
+          "cell": "climate-restoration/NG",
+          "formOfCapital": "financial"
+        },
+        {
+          "query": "Nigeria state forestry free seedlings restoration equipment community programme 2026 2027 Lagos site:gov.ng",
+          "searchedOn": "2026-12-21",
+          "outcome": "State agency offers free tree seedlings in Lagos. No equipment window verified.",
+          "type": "new-call",
+          "language": "en",
+          "cell": "climate-restoration/NG",
+          "formOfCapital": "material"
+        },
+        {
+          "query": "climate restoration fund deadlines December 2026 January 2027 Nigeria agroecology",
+          "searchedOn": "2026-12-21",
+          "outcome": "Bank of Industry retrieval failed. Hold the lead.",
+          "type": "deadline-sweep",
+          "language": "en",
+          "cell": "climate-restoration/NG",
+          "formOfCapital": "financial"
+        },
+        {
+          "query": "site:lagosstate.gov.ng local government restoration community grants equipment 2026 tree planting municipal council",
+          "searchedOn": "2026-12-21",
+          "outcome": "LASPARK describes ongoing distribution. No distinct municipal application established.",
+          "type": "site-scoped",
+          "language": "en",
+          "cell": "climate-restoration/NG",
+          "formOfCapital": "material"
+        },
+        {
+          "query": "site:gov.ng local government Nigeria council reforestation grant seedlings support 2026 climate adaptation",
+          "searchedOn": "2026-12-21",
+          "outcome": "Katsina page failed. No verified intake.",
+          "type": "site-scoped",
+          "language": "en",
+          "cell": "climate-restoration/NG",
+          "formOfCapital": "financial"
+        },
+        {
+          "query": "inclusão digital energia comunitária edital apoio projetos 2026 2027 Brasil site:gov.br",
+          "searchedOn": "2026-12-21",
+          "outcome": "PPP preparation is distinct from a community grant.",
+          "type": "new-call",
+          "language": "pt",
+          "cell": "community-energy-digital-inclusion/BR",
+          "formOfCapital": "financial"
+        },
+        {
+          "query": "estado doação computadores inclusão digital equipamentos telecentros 2026 2027 edital site:gov.br",
+          "searchedOn": "2026-12-21",
+          "outcome": "Federal reuse policy does not establish a new round.",
+          "type": "new-call",
+          "language": "pt",
+          "cell": "community-energy-digital-inclusion/BR",
+          "formOfCapital": "material"
+        },
+        {
+          "query": "inclusão digital energia solar comunidade inscrições até dezembro 2026 janeiro 2027 edital Brasil",
+          "searchedOn": "2026-12-21",
+          "outcome": "Indaiatuba announced a sandbox. No cash terms confirmed.",
+          "type": "deadline-sweep",
+          "language": "pt",
+          "cell": "community-energy-digital-inclusion/BR",
+          "formOfCapital": "financial"
+        },
+        {
+          "query": "site:sp.gov.br prefeitura edital doação de equipamentos inclusão digital associações 2026 2027",
+          "searchedOn": "2026-12-21",
+          "outcome": "São Paulo accepts donations. This page is for donors.",
+          "type": "site-scoped",
+          "language": "pt",
+          "cell": "community-energy-digital-inclusion/BR",
+          "formOfCapital": "material"
+        },
+        {
+          "query": "site:rs.gov.br estado edital energia solar comunitária inclusão digital repasse recursos 2026 2027",
+          "searchedOn": "2026-12-21",
+          "outcome": "No confirmed grant for community energy surfaced.",
+          "type": "site-scoped",
+          "language": "pt",
+          "cell": "community-energy-digital-inclusion/BR",
+          "formOfCapital": "financial"
+        },
+        {
+          "query": "South Africa provincial arts funding open call community arts education 2026 2027 site:gov.za",
+          "searchedOn": "2026-12-21",
+          "outcome": "The Cape Town call for 2027/28 and 2028/29 closed October 31.",
+          "type": "new-call",
+          "language": "en",
+          "cell": "culture-community-education/ZA",
+          "formOfCapital": "financial"
+        },
+        {
+          "query": "South Africa provincial arts equipment in kind application community arts centres musical instruments 2026 2027 site:gov.za",
+          "searchedOn": "2026-12-21",
+          "outcome": "Municipal collaboration page has no specific equipment offer verified.",
+          "type": "new-call",
+          "language": "en",
+          "cell": "culture-community-education/ZA",
+          "formOfCapital": "material"
+        },
+        {
+          "query": "South Africa community arts grant deadline December 2026 January 2027 provincial culture funding",
+          "searchedOn": "2026-12-21",
+          "outcome": "No new deadline established from the international cooperation overview.",
+          "type": "deadline-sweep",
+          "language": "en",
+          "cell": "culture-community-education/ZA",
+          "formOfCapital": "financial"
+        },
+        {
+          "query": "site:westerncape.gov.za arts culture funding 2027 equipment call for applications 2026",
+          "searchedOn": "2026-12-21",
+          "outcome": "The provincial 2026/27 application deadline was March 9.",
+          "type": "site-scoped",
+          "language": "en",
+          "cell": "culture-community-education/ZA",
+          "formOfCapital": "financial"
+        },
+        {
+          "query": "site:kzndac.gov.za arts grant in aid instruments equipment 2026 applications 2027",
+          "searchedOn": "2026-12-21",
+          "outcome": "No relevant result returned for this domain.",
+          "type": "site-scoped",
+          "language": "en",
+          "cell": "culture-community-education/ZA",
+          "formOfCapital": "financial"
+        },
+        {
+          "query": "open source software grants Nigeria developers maintainers funding call 2026 2027",
+          "searchedOn": "2026-12-21",
+          "outcome": "No new owner terms found through general directories.",
+          "type": "new-call",
+          "language": "en",
+          "cell": "open-source-public-goods/NG",
+          "formOfCapital": "financial"
+        },
+        {
+          "query": "Nigeria open source software hardware equipment cloud credits donated laptops 2026 2027 developers",
+          "searchedOn": "2026-12-21",
+          "outcome": "ERA Nigeria offers computers. Already in intake.",
+          "type": "new-call",
+          "language": "en",
+          "cell": "open-source-public-goods/NG",
+          "formOfCapital": "material"
+        },
+        {
+          "query": "Nigeria open source software grants deadline December 2026 January 2027 digital public goods",
+          "searchedOn": "2026-12-21",
+          "outcome": "Existing NLnet programmes retain January 3. No new Nigeria-specific round verified.",
+          "type": "deadline-sweep",
+          "language": "en",
+          "cell": "open-source-public-goods/NG",
+          "formOfCapital": "financial"
+        },
+        {
+          "query": "site:gov.ng software grants open source innovation grants 2026 Nigeria state application 2027 LASRIC",
+          "searchedOn": "2026-12-21",
+          "outcome": "Anambra innovation programmes reviewed. No binding open-source terms confirmed.",
+          "type": "site-scoped",
+          "language": "en",
+          "cell": "open-source-public-goods/NG",
+          "formOfCapital": "financial"
+        },
+        {
+          "query": "site:gov.ng local government Lagos youth coding laptops 2026 software training free equipment applications",
+          "searchedOn": "2026-12-21",
+          "outcome": "Itire-Ikate and NiYA pages unavailable. No municipal award verified.",
+          "type": "site-scoped",
+          "language": "en",
+          "cell": "open-source-public-goods/NG",
+          "formOfCapital": "material"
+        },
+        {
+          "query": "site:gov.br doar computadores para inclusão digital solicitar equipamentos ponto de inclusão digital 2026",
+          "searchedOn": "2026-12-21",
+          "outcome": "Belo Horizonte describes a distribution subject to social registration, not a new organisational grant.",
+          "type": "site-scoped",
+          "language": "pt",
+          "cell": "community-energy-digital-inclusion/BR",
+          "formOfCapital": "material"
+        },
+        {
+          "query": "site:pr.gov.br edital doação de computadores inclusão digital 2026 entidades estado",
+          "searchedOn": "2026-12-21",
+          "outcome": "Municipal project report only. No open state equipment window established.",
+          "type": "site-scoped",
+          "language": "pt",
+          "cell": "community-energy-digital-inclusion/BR",
+          "formOfCapital": "material"
+        },
+        {
+          "query": "site:gov.ng council \"seedlings\" distributed local government Nigeria 2026 trees",
+          "searchedOn": "2026-12-21",
+          "outcome": "Onitsha South report reached a challenge.",
+          "type": "site-scoped",
+          "language": "en",
+          "cell": "climate-restoration/NG",
+          "formOfCapital": "material"
+        },
+        {
+          "query": "site:ca.gov open source seed initiative seeds lending library California open source seeds",
+          "searchedOn": "2026-12-21",
+          "outcome": "No eligible seed programme tied to open source verified.",
+          "type": "site-scoped",
+          "language": "en",
+          "cell": "open-source-public-goods/US-CA",
+          "formOfCapital": "living"
+        },
+        {
+          "query": "site:gov.za 2027 funding non profit arts culture 2027/28 call for proposals Western Cape arts 2026",
+          "searchedOn": "2026-12-21",
+          "outcome": "Cape Town and Western Cape dates passed.",
+          "type": "site-scoped",
+          "language": "en",
+          "cell": "culture-community-education/ZA",
+          "formOfCapital": "financial"
+        },
+        {
+          "query": "site:gov.br/comunicacoes \"solicitar\" \"computadores\" ponto inclusão digital doação equipamentos",
+          "searchedOn": "2026-12-21",
+          "outcome": "Ministry describes free public access and refitted equipment. Existing resource.",
+          "type": "site-scoped",
+          "language": "pt",
+          "cell": "community-energy-digital-inclusion/BR",
+          "formOfCapital": "material"
+        },
+        {
+          "query": "site:estado.rs.gov.br inclusão digital doação de computadores escolas 2026 estado",
+          "searchedOn": "2026-12-21",
+          "outcome": "Rio Grande do Sul school distribution relates to 2025.",
+          "type": "site-scoped",
+          "language": "pt",
+          "cell": "community-energy-digital-inclusion/BR",
+          "formOfCapital": "material"
+        },
+        {
+          "query": "site:gov.za provincial community arts equipment donation musical instruments 2026 province South Africa grant in kind",
+          "searchedOn": "2026-12-21",
+          "outcome": "City collaboration route only. No provincial equipment intake confirmed.",
+          "type": "site-scoped",
+          "language": "en",
+          "cell": "culture-community-education/ZA",
+          "formOfCapital": "material"
+        },
+        {
+          "query": "site:lasric.lagosstate.gov.ng innovation grants application deadline 2026 2027",
+          "searchedOn": "2026-12-21",
+          "outcome": "No results. LASRIC site yielded no readable listing.",
+          "type": "site-scoped",
+          "language": "en",
+          "cell": "open-source-public-goods/NG",
+          "formOfCapital": "financial"
+        },
+        {
+          "query": "site:lagosstate.gov.ng local council LCDA Lagos \"laptops\" software 2026 students training",
+          "searchedOn": "2026-12-21",
+          "outcome": "Lagos news shell. No laptop terms verified.",
+          "type": "site-scoped",
+          "language": "en",
+          "cell": "open-source-public-goods/NG",
+          "formOfCapital": "material"
+        },
+        {
+          "query": "site:gov.ng \"local government\" tree seedlings \"2026\" local council distributed trees community 2026",
+          "searchedOn": "2026-12-21",
+          "outcome": "Tree planting reports do not establish current council intake.",
+          "type": "site-scoped",
+          "language": "en",
+          "cell": "climate-restoration/NG",
+          "formOfCapital": "material"
+        },
+        {
+          "query": "Ghana climate adaptation restoration agroecology grants call for proposals Ghana December 2026 January 2027 site:undp.org/ghana",
+          "searchedOn": "2026-12-21",
+          "outcome": "UNDP Ghana’s second and third ICCA windows ended October 2 and November 6.",
+          "type": "new-call",
+          "language": "en",
+          "pilot": "GH",
+          "theme": "climate-restoration",
+          "formOfCapital": "financial"
+        },
+        {
+          "query": "Ghana climate innovation grants 2027 application incubation technical assistance site:ghanacic.org 2026",
+          "searchedOn": "2026-12-21",
+          "outcome": "Investor portal shell. Current funding and incubation terms unresolved.",
+          "type": "new-call",
+          "language": "en",
+          "pilot": "GH",
+          "theme": "climate-restoration",
+          "formOfCapital": "intellectual"
+        },
+        {
+          "query": "Ghana free seedlings restoration technical support 2026 2027 site:fcghana.org OR site:mlnr.gov.gh",
+          "searchedOn": "2026-12-21",
+          "outcome": "Tree for Life announcement found. No current public seedling request route verified.",
+          "type": "new-call",
+          "language": "en",
+          "pilot": "GH",
+          "theme": "climate-restoration",
+          "formOfCapital": "living"
+        },
+        {
+          "query": "Ghana 2027 climate adaptation funding deadline agroecology grant 2026 site:gov.gh OR site:edu.gh",
+          "searchedOn": "2026-12-21",
+          "outcome": "GNRF call and PDF located. Verified a grant with conflicting displayed dates.",
+          "type": "deadline-sweep",
+          "language": "en",
+          "pilot": "GH",
+          "theme": "climate-restoration",
+          "formOfCapital": "financial"
+        },
+        {
+          "query": "Ghana digital inclusion grants seed funding call 2026 2027 startups site:meltwater.org OR site:mestafrica.org OR site:gea.gov.gh",
+          "searchedOn": "2026-12-21",
+          "outcome": "MEST EdTech cohort 3 deadline passed on January 30, 2026.",
+          "type": "new-call",
+          "language": "en",
+          "pilot": "GH",
+          "theme": "community-energy-digital-inclusion",
+          "formOfCapital": "financial"
+        },
+        {
+          "query": "Ghana digital skills equipment training free applications 2026 2027 site:gov.gh OR site:gifec.gov.gh",
+          "searchedOn": "2026-12-21",
+          "outcome": "Ministry confirms free courses and registration link. Availability unverified.",
+          "type": "new-call",
+          "language": "en",
+          "pilot": "GH",
+          "theme": "community-energy-digital-inclusion",
+          "formOfCapital": "experiential"
+        },
+        {
+          "query": "Ghana technology entrepreneurship 2027 applications deadline December 2026 January 2027 site:meltwater.org OR site:mestafrica.org OR site:gea.gov.gh",
+          "searchedOn": "2026-12-21",
+          "outcome": "MEST portal confirms July 20 closure despite live-application copy for 2027.",
+          "type": "deadline-sweep",
+          "language": "en",
+          "pilot": "GH",
+          "theme": "community-energy-digital-inclusion",
+          "formOfCapital": "financial"
+        },
+        {
+          "query": "Ghana digital inclusion non profit schools equipment computers Ghana site:era.ca Ghana grants 2026 2027",
+          "searchedOn": "2026-12-21",
+          "outcome": "ERA Ghana confirms equipment donations year-round, subject to delivery.",
+          "type": "new-call",
+          "language": "en",
+          "pilot": "GH",
+          "theme": "community-energy-digital-inclusion",
+          "formOfCapital": "material"
+        },
+        {
+          "query": "site:gnrf.gov.gh extension January 2027 deadline operational guide GNRF Research Innovation Grant 2026 Ghana",
+          "searchedOn": "2026-12-21",
+          "outcome": "No later amendment identified. Retain the January 19 and 20 discrepancy.",
+          "type": "site-scoped",
+          "language": "en",
+          "pilot": "GH",
+          "theme": "climate-restoration",
+          "formOfCapital": "financial"
+        },
+        {
+          "query": "site:gnrf.gov.gh \"Operational Guide\" Ghana grants research 2026 pdf",
+          "searchedOn": "2026-12-21",
+          "outcome": "The call refers to the guide. No separate public guide established.",
+          "type": "site-scoped",
+          "language": "en",
+          "pilot": "GH",
+          "theme": "climate-restoration",
+          "formOfCapital": "financial"
+        },
+        {
+          "query": "site:meltwater.org MEST AI startup program \"2027\" Ghana application closed deadline funding 2027",
+          "searchedOn": "2026-12-21",
+          "outcome": "The 2027 start is distinct from the July 2026 application deadline.",
+          "type": "site-scoped",
+          "language": "en",
+          "pilot": "GH",
+          "theme": "community-energy-digital-inclusion",
+          "formOfCapital": "financial"
+        }
+      ],
+      "sourceCounts": {
+        "attempted": 181,
+        "retrieved": 147,
+        "retrievalFailed": 34,
+        "verified": 2,
+        "verifiedFields": 10,
+        "reviewedNoTerms": 135,
+        "failed": 34
+      },
+      "countDefinition": "One outcome per URL, combining repeated reads. Two complete reviews rely on the primary call plus linked evidence. Failed means no usable content for the attempted check. No terms inferred from a feed.",
+      "crawler": "Mac Python batch 2, NSF, three pages retrieved for discovery only.",
+      "priorCoverage": {
+        "historyPending": 0,
+        "monthlyNewFundRun": "monday-discovery-2026-12-07"
+      },
+      "appliedAdditions": [
+        {
+          "fundId": "local-gem-coop",
+          "programId": "gem-fellowship-2027"
+        },
+        {
+          "fundId": "local-gnrf",
+          "programId": "gnrf-research-innovation-2026"
+        }
+      ],
+      "appliedRevisions": [],
+      "nonCashResources": [
+        "discovery-2026-12-21-dune",
+        "discovery-2026-12-21-laspark",
+        "discovery-2026-12-21-coders-ghana",
+        "discovery-2026-12-21-era-ghana"
+      ],
+      "deferredLeads": [
+        {
+          "name": "NSF PESOSE",
+          "discoveryUrl": "https://www.nsf.gov/funding/opportunities/pesose-pathways-enable-secure-open-source-ecosystems/nsf26-506/solicitation",
+          "status": "held",
+          "reason": "Confirm phase eligibility, award and submission limits. Full proposals March 2 at 17:00 local to the submitting organisation."
+        },
+        {
+          "name": "USGS Californian CESU G27AS00090",
+          "discoveryUrl": "https://simpler.grants.gov/opportunity/b110341e-2f52-4eae-8145-7990dea42ddc",
+          "status": "held",
+          "reason": "December 23 cutoff. Restricted to an affiliated partner. Need complete agency notice and preliminary steps."
+        },
+        {
+          "name": "Prop 4 invasive species grants",
+          "discoveryUrl": "https://www.iscc.ca.gov/climate-bond-funding.html",
+          "status": "held",
+          "reason": "January 8 listed. Need guidelines and application stages."
+        },
+        {
+          "name": "California Duck Stamp",
+          "discoveryUrl": "https://wildlife.ca.gov/Grants/Duck-Stamp",
+          "status": "held",
+          "reason": "Resolve the time zone discrepancy in the January 22 notice."
+        },
+        {
+          "name": "UKRI sustainable efficiencies in urban environments",
+          "discoveryUrl": "https://www.ukri.org/opportunity/ukri-sustainable-efficiencies-in-urban-environments/",
+          "status": "held",
+          "reason": "February 9 mandatory expression before April 28 full proposal. Check parallel China call and complete cost rules."
+        },
+        {
+          "name": "Full ADOPT round 11",
+          "discoveryUrl": "https://www.ukri.org/opportunity/full-adopt-grant-round-11/",
+          "status": "held",
+          "reason": "February 3, 2027 at 11:00 UK time. Competition terms still needed. Verify the complete terms before adding a round."
+        },
+        {
+          "name": "Shutter impact pilot round 2",
+          "discoveryUrl": "https://shutternetwork.discourse.group/t/shutter-dao-0x36-impact-pilot-program-round-2-grant-guide-application-template/1051",
+          "status": "held",
+          "reason": "December 21 is a completed-work milestone. Forum text alone cannot establish an open application or cutoff hour."
+        },
+        {
+          "name": "ETHChiangmai hackathon",
+          "discoveryUrl": "https://ethchiangmai.com/",
+          "status": "held",
+          "reason": "Need readable organiser rules and milestone dates."
+        },
+        {
+          "name": "Prezenti AI sponsorships",
+          "discoveryUrl": "https://sponsorships.prezenti.xyz/",
+          "status": "held",
+          "reason": "Closed flag unconfirmed at issuer."
+        },
+        {
+          "name": "Ação 00SX",
+          "discoveryUrl": "https://www.gov.br/mdr/pt-br/acesso-a-informacao/docs-sei/manual_da_acao_00sx_17_07_2026_versao_7_.pdf",
+          "status": "held",
+          "reason": "Match OSC and state rows to a binding selection notice. The fiscal window alone does not establish general access."
+        },
+        {
+          "name": "Connecting Culture Fund",
+          "discoveryUrl": "https://www.ukri.org/opportunity/connecting-culture-fund/",
+          "status": "held",
+          "reason": "September 30, 2027 closing date. Research eligibility remains to be checked. Verify the complete terms before adding a round."
+        },
+        {
+          "name": "BiodivFuture",
+          "discoveryUrl": "https://www.ukri.org/opportunity/biodiversa-2026-to-2027-novel-ecosystems-biodivfuture/",
+          "status": "held",
+          "reason": "Full application date alone cannot establish access past the pre-proposal stage. Verify the complete terms before adding a round."
+        },
+        {
+          "name": "UK Compute Roadmap",
+          "discoveryUrl": "https://www.ukri.org/opportunity/uk-compute-roadmap-community-centres-of-excellence/",
+          "status": "held",
+          "reason": "January 12 outline deadline. Full application stage not checked. Verify the complete terms before adding a round."
+        },
+        {
+          "name": "AFD Approvisionnement durable en Afrique",
+          "discoveryUrl": "https://conference-recherche.afd.fr/fr/appels-a-projets/itp-approvisionnement-durable-en-Afrique",
+          "status": "held",
+          "reason": "European purchasing companies lead the Africa supply-chain call. February 4 closing date. Verify the complete terms before adding a round."
+        },
+        {
+          "name": "European Energy Communities Facility",
+          "discoveryUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/life/wp-call/2027/call-fiche_life-2027-cet-enercomfacility_en.pdf",
+          "status": "held",
+          "reason": "The PDF and detail page give March 2 at 17:00 CET. The list card displays March 1. Confirm award and cascade terms."
+        },
+        {
+          "name": "EU Prize for Performing Arts",
+          "discoveryUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/crea/wp-call/2027/call-fiche_crea-cult-2027-euppa_en.pdf",
+          "status": "held",
+          "reason": "Performing arts call document located. Eligibility review incomplete. Verify the complete terms before adding a round."
+        },
+        {
+          "name": "Africa AiPreneur Prize",
+          "discoveryUrl": "https://www.opportunitiesforafricans.com/the-cassava-technologies-aisca-africa-aipreneur-prize-2027/",
+          "status": "held",
+          "reason": "Neither organiser provided readable terms."
+        },
+        {
+          "name": "Atlantic Fellows for Racial Equity",
+          "discoveryUrl": "https://www.atlanticfellows.org/program/racial-equity",
+          "status": "held",
+          "reason": "Fellowship overview. No binding cohort dates established. Verify the complete terms before adding a round."
+        },
+        {
+          "name": "MIT Climate & Energy Prize",
+          "discoveryUrl": "https://cep.mit.edu/",
+          "status": "held",
+          "reason": "Regular applications due January 4. Confirm competition rules. Verify the complete terms before adding a round."
+        },
+        {
+          "name": "IKI Large Grants 2026",
+          "discoveryUrl": "https://www.international-climate-initiative.com/en/find-funding/large-grants/large-grants-2026/",
+          "status": "held",
+          "reason": "Outline due February 9 at 14:00 CET. Consortium terms outstanding. Verify the complete terms before adding a round."
+        },
+        {
+          "name": "RESCO",
+          "discoveryUrl": "https://resco-master.eu/admission/deadlines/",
+          "status": "held",
+          "reason": "February 28, 2027 date applies to scholarship and self-funded applicants. Verify the complete terms before adding a round."
+        },
+        {
+          "name": "EnergyLab Scaleup",
+          "discoveryUrl": "https://energylab.org.au/programs/scaleup/",
+          "status": "held",
+          "reason": "Applications listed until March 8. Cash component unclear. Verify the complete terms before adding a round."
+        },
+        {
+          "name": "International Climate Protection Fellowship",
+          "discoveryUrl": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/international-climate-protection-fellowship",
+          "status": "held",
+          "reason": "Programme page retrieved. Separate investigator tracks still need review. Verify the complete terms before adding a round."
+        },
+        {
+          "name": "Green RISE East Africa",
+          "discoveryUrl": "https://fellowship.acumenacademy.org/green-rise-east-africa-fellowship",
+          "status": "held",
+          "reason": "December 22. Confirm the financial component and complete applicant criteria."
+        },
+        {
+          "name": "Halcyon Mexico",
+          "discoveryUrl": "https://halcyonaccelerator.org/climate-innovation-in-mexico-programa-de-innovacion-climatica-en-mexico-2027/",
+          "status": "held",
+          "reason": "No readable owner terms. Check current intake, award and applicant restrictions."
+        },
+        {
+          "name": "Stanley Park Climate Finance Scholarships",
+          "discoveryUrl": "https://www.climate.columbia.edu/stanley-park-climate-finance-scholarships",
+          "status": "held",
+          "reason": "Scholarship overview. Admission prerequisites not checked. Verify the complete terms before adding a round."
+        },
+        {
+          "name": "Cambridge Africa Climate Collaborative Research Fund",
+          "discoveryUrl": "https://www.cambridge-africa.cam.ac.uk/initiatives/2026-call-for-applications/",
+          "status": "held",
+          "reason": "Research call found. Partnership and award terms incomplete. Verify the complete terms before adding a round."
+        },
+        {
+          "name": "Free Electrons 2027",
+          "discoveryUrl": "https://freeelectrons.org/2027-program/",
+          "status": "held",
+          "reason": "Programme page reached. Need application terms and funding mechanism. Verify the complete terms before adding a round."
+        },
+        {
+          "name": "Young Contemporaries Residency 2027",
+          "discoveryUrl": "https://forms.gle/jnvAWEjZBaT5c4Rn9",
+          "status": "held",
+          "reason": "Form inaccessible. Do not reuse R2 stipend terms."
+        },
+        {
+          "name": "Nigeria GEF SGP phase 8, part 2",
+          "discoveryUrl": "https://www.undp.org/nigeria/news/call-project-concepts-gef-sgp-operational-phase-8-part-2",
+          "status": "held",
+          "reason": "October 2026 post gives October 2025 deadline. Seek a correction. Verify the complete terms before adding a round."
+        },
+        {
+          "name": "Lages Premiação 005",
+          "discoveryUrl": "https://app.apporteeditais.com.br/edital-publico/c7e8988d-41c5-4221-a240-c8af05a60644",
+          "status": "held",
+          "reason": "Municipal numbering conflict and prior CNPJ issue unresolved. Neither portal returned readable terms."
+        },
+        {
+          "name": "Bank of Industry Adaptation Fund",
+          "discoveryUrl": "https://www.boi.ng/sustainability/adaptation-fund/",
+          "status": "held",
+          "reason": "No readable owner terms. Check current intake, award and applicant restrictions."
+        },
+        {
+          "name": "Indaiatuba Sandbox",
+          "discoveryUrl": "https://www.indaiatuba.sp.gov.br/comunicacao/imprensa/noticias/36322/",
+          "status": "held",
+          "reason": "Sandbox announcement needs binding call terms. Verify the complete terms before adding a round."
+        },
+        {
+          "name": "LASRIC",
+          "discoveryUrl": "https://lasric.lagosstate.gov.ng/",
+          "status": "held",
+          "reason": "No readable owner terms. Check current intake, award and applicant restrictions."
+        },
+        {
+          "name": "Ghana Climate Innovation Centre",
+          "discoveryUrl": "https://investors.ghanacic.org/",
+          "status": "held",
+          "reason": "No readable application or current cohort terms."
+        },
+        {
+          "name": "Tree for Life Ghana",
+          "discoveryUrl": "https://mlnr.gov.gh/ghanas-green-revolution-president-mahama-launches-tree-for-life-initiative-to-plant-7-million-trees-and-restore-the-environment/",
+          "status": "held",
+          "reason": "Launch announcement only. Current collection or application route unclear."
+        }
+      ],
+      "countryPilot": {
+        "country": "GH",
+        "language": "en",
+        "themes": [
+          "climate-restoration",
+          "community-energy-digital-inclusion"
+        ],
+        "sourcesToKeep": [
+          "https://www.gnrf.gov.gh/funding-calls/gnrf-research-and-innovation-grant-2026-climate-resilient-agriculture-and-genomics-for-biodiversity-conservation-sustainable-use-and-genetic-improvement",
+          "https://moc.gov.gh/about/one-million-coders/",
+          "https://www.era.ca/global-technology-grant/ghana/"
+        ],
+        "financial": "Ghana National Research Fund. Ghanaian institutional lead required. Up to GHS 1,150,000. Plan for January 19 while the formal January 20 date conflicts with the summary.",
+        "nonCash": "Free One Million Coders courses and ERA equipment requests for schools and nonprofits. Check places and delivery.",
+        "closed": "UNDP ICCA second and third calls, MEST EdTech cohort three and AI class of 2027 passed their published cutoffs. January 2027 is a start date.",
+        "limits": "No access behind the GNRF login. Climate Innovation Centre and seedling intake unresolved. This bounded pilot does not add a regular rotation."
+      },
+      "coverageLimitations": [
+        "The five collections succeeded. Owner review was partial. All unfinished, held and closed-only feed IDs are retained privately. A listing alone never established closure.",
+        "The plan selected 26 manual sources from 65 due. The 39 unselected sources were left for later. UKRI finder links were reconciled, not all terms. Brazil earmarks and specific beneficiaries were screened separately from voluntary windows. Proposal joins and binding notices remain incomplete.",
+        "Directories were sampled. No paid access or sign-ins. FundsforNGOs presented a browser challenge. Gitcoin, Prosas, ACT Connect and Apporte did not expose usable lists or forms.",
+        "The remaining local pass included Lagos, Anambra and local council leads, Brazilian state and municipal channels and the Western Cape. Some municipal sites failed. Seedlings count as living support, separate from the equipment searches.",
+        "No new evidence reopened historical unresolved intake. No missed or partial review advanced a whole-record date."
+      ],
+      "result": "Two new grants and four non-cash resources. All five planned cells searched in every required language. Six existing fields rechecked without changes. No revisions."
     }
   ]
 }

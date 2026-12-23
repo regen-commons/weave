@@ -90561,6 +90561,391 @@
           }
         ]
       }
+    },
+    {
+      "fund": {
+        "id": "local-gem-coop",
+        "name": "gem.coop",
+        "displayName": "gem.coop",
+        "program": "",
+        "description": "A California cooperative project that funds Ruby open-source work with Contributed Systems.",
+        "descriptionBasis": "primary",
+        "sectors": [
+          "Open source",
+          "Technology"
+        ],
+        "regions": [],
+        "approaches": [],
+        "grantBands": [],
+        "website": "https://gem.coop/",
+        "evidenceUrl": "https://gem.coop/fellowship/",
+        "additionalSources": [],
+        "sourceUrl": "https://gem.coop/fellowship/",
+        "access": "unconfirmed",
+        "accessDetail": "",
+        "amount": "",
+        "timing": "",
+        "deadlineDate": null,
+        "deadlineInstant": null,
+        "verifiedOn": "2026-12-21",
+        "qualityFlags": [],
+        "fieldsFilled": 0,
+        "aliasNote": "",
+        "origin": {
+          "kind": "supplemental-research",
+          "batchId": "monday-discovery-2026-12-21",
+          "candidateId": "gem-coop",
+          "upstreamRecordId": null,
+          "aliases": "gem.coop, a project of Spinel Cooperative Corporation"
+        }
+      },
+      "enrichment": {
+        "sourceRecordId": "local-gem-coop",
+        "researchedOn": "2026-12-21",
+        "name": "gem.coop",
+        "summary": "A California cooperative project that funds Ruby open-source work with Contributed Systems.",
+        "themes": [
+          "Open source",
+          "Technology"
+        ],
+        "regions": [],
+        "programs": [
+          {
+            "id": "gem-fellowship-2027",
+            "name": "Gem Fellowship: 2027",
+            "instrument": "grant",
+            "focus": [
+              "Ruby open-source maintenance",
+              "New features for existing Ruby projects"
+            ],
+            "beneficiaries": [],
+            "geography": {
+              "workCountries": [],
+              "applicantCountries": [],
+              "scope": "Individuals outside the US may apply if payment is possible. The call sets no separate location for the work.",
+              "exclusions": []
+            },
+            "applicants": {
+              "types": [
+                "Individual Ruby developers"
+              ],
+              "fiscalSponsorship": "unknown",
+              "requirements": [
+                "Propose work on an existing Ruby-related open-source project. If you do not own it, document the project’s interest in mentoring you or accepting your work.",
+                "Provide the project URL, work plan and requested amount. Disclose any AI use. The form excludes projects it calls “vibecoded”.",
+                "Confirm how you can receive payment and accept responsibility for local taxes. Payment follows verification of completed work."
+              ],
+              "exclusions": [
+                "Seed funding for new projects"
+              ]
+            },
+            "award": {
+              "currency": "USD",
+              "min": 2500,
+              "max": 20000,
+              "durationMonths": null,
+              "basis": "current_offer",
+              "note": "One grant of USD 2,500 to 20,000 per selected project in USD 2,500 steps. Payment follows substantial completion, publication and a final summary."
+            },
+            "application": {
+              "route": "open",
+              "opensOn": null,
+              "closesOn": "2026-12-31",
+              "deadlineInstant": null,
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSck5jZlrnTMrsKsnmdPBRBNhGKn1-BB3rbi1p-dPcrrsjRlTA/viewform",
+              "note": "Apply in December 2026 by December 31. The call gives no exact opening day, cutoff time or time zone. Decisions follow in January 2027."
+            },
+            "costs": {
+              "supported": [
+                "Maintaining or improving existing Ruby open-source projects"
+              ],
+              "excluded": [
+                "Creating a new project"
+              ]
+            },
+            "evidence": [
+              {
+                "url": "https://gem.coop/fellowship/",
+                "fields": [
+                  "name",
+                  "instrument",
+                  "focus",
+                  "geography",
+                  "applicants",
+                  "award",
+                  "application",
+                  "costs",
+                  "unknowns"
+                ],
+                "note": "The call and FAQ cover award steps, applicants outside the US, payment after delivery and the December deadline.",
+                "checkedOn": "2026-12-21"
+              },
+              {
+                "url": "https://docs.google.com/forms/d/e/1FAIpQLSck5jZlrnTMrsKsnmdPBRBNhGKn1-BB3rbi1p-dPcrrsjRlTA/viewform",
+                "fields": [
+                  "application.url",
+                  "applicants",
+                  "award.max",
+                  "costs"
+                ],
+                "note": "The application asks for deliverables and payment details, excludes vibecoded projects and requires AI disclosure and tax acknowledgement.",
+                "checkedOn": "2026-12-21"
+              }
+            ],
+            "unknowns": [
+              "The cutoff hour and time zone are unspecified.",
+              "Fiscal sponsorship, payment availability by country and detailed cost rules are unspecified."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://gem.coop/fellowship/",
+            "title": "Gem Fellowship call and FAQ",
+            "checkedOn": "2026-12-21"
+          },
+          {
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSck5jZlrnTMrsKsnmdPBRBNhGKn1-BB3rbi1p-dPcrrsjRlTA/viewform",
+            "title": "2027 Gem Fellowship application and terms",
+            "checkedOn": "2026-12-21"
+          },
+          {
+            "url": "https://gem.coop/policies/terms/",
+            "title": "gem.coop terms of service",
+            "checkedOn": "2026-12-21"
+          },
+          {
+            "url": "https://gem.coop/",
+            "title": "Ruby package repository and fellowship link",
+            "checkedOn": "2026-12-21"
+          }
+        ],
+        "researchNotes": "The terms identify gem.coop as a project of Spinel Cooperative Corporation in California. The fellowship page identifies Contributed Systems as its grant partner.",
+        "reviewStatus": "program_reviewed",
+        "focus": [
+          "Ruby open-source maintenance",
+          "New features for existing Ruby projects"
+        ],
+        "evidence": [
+          {
+            "url": "https://gem.coop/policies/terms/",
+            "fields": [
+              "name"
+            ],
+            "note": "The terms identify gem.coop as a project of Spinel Cooperative Corporation in California. The fellowship page identifies Contributed Systems as its grant partner.",
+            "checkedOn": "2026-12-21"
+          },
+          {
+            "url": "https://gem.coop/fellowship/",
+            "fields": [
+              "summary",
+              "focus"
+            ],
+            "note": "The fellowship supports open-source Ruby work in partnership with Contributed Systems.",
+            "checkedOn": "2026-12-21"
+          }
+        ]
+      }
+    },
+    {
+      "fund": {
+        "id": "local-gnrf",
+        "name": "Ghana National Research Fund",
+        "displayName": "Ghana National Research Fund",
+        "program": "",
+        "description": "Ghana’s national research fund supports interdisciplinary research on climate resilience and biodiversity.",
+        "descriptionBasis": "primary",
+        "sectors": [
+          "Environment",
+          "Agriculture",
+          "Research"
+        ],
+        "regions": [
+          "Africa"
+        ],
+        "approaches": [],
+        "grantBands": [],
+        "website": "https://www.gnrf.gov.gh/",
+        "evidenceUrl": "https://cms.gnrf.gov.gh/sites/default/files/2026-12/GNRF_SGCI3_Call_AENR_FINAL_30Nov26.pdf",
+        "additionalSources": [],
+        "sourceUrl": "https://cms.gnrf.gov.gh/sites/default/files/2026-12/GNRF_SGCI3_Call_AENR_FINAL_30Nov26.pdf",
+        "access": "unconfirmed",
+        "accessDetail": "",
+        "amount": "",
+        "timing": "",
+        "deadlineDate": null,
+        "deadlineInstant": null,
+        "verifiedOn": "2026-12-21",
+        "qualityFlags": [],
+        "fieldsFilled": 0,
+        "aliasNote": "",
+        "origin": {
+          "kind": "supplemental-research",
+          "batchId": "monday-discovery-2026-12-21",
+          "candidateId": "gnrf",
+          "upstreamRecordId": null,
+          "aliases": "GNRF"
+        }
+      },
+      "enrichment": {
+        "sourceRecordId": "local-gnrf",
+        "researchedOn": "2026-12-21",
+        "name": "Ghana National Research Fund",
+        "summary": "Ghana’s national research fund supports interdisciplinary research on climate resilience and biodiversity.",
+        "themes": [
+          "Environment",
+          "Agriculture",
+          "Research"
+        ],
+        "regions": [
+          "Africa"
+        ],
+        "programs": [
+          {
+            "id": "gnrf-research-innovation-2026",
+            "name": "Research and Innovation Grant: Climate-Resilient Agriculture and Genomics for Biodiversity Conservation, Sustainable Use and Genetic Improvement, 2026",
+            "instrument": "grant",
+            "focus": [
+              "Climate-resilient agriculture",
+              "Biodiversity conservation",
+              "Sustainable land and water management"
+            ],
+            "beneficiaries": [],
+            "geography": {
+              "workCountries": [
+                "GH"
+              ],
+              "applicantCountries": [
+                "GH"
+              ],
+              "scope": "The host must be registered and operating in Ghana. Research must address Ghana’s food systems or biodiversity. The call allows necessary international travel.",
+              "exclusions": []
+            },
+            "applicants": {
+              "types": [
+                "Public universities",
+                "Accredited private universities",
+                "Recognised research institutes",
+                "Public or private organisations with a research mandate"
+              ],
+              "fiscalSponsorship": "unknown",
+              "requirements": [
+                "Apply through an eligible Ghanaian research institution. The lead investigator needs a PhD or equivalent, a research track record and employment or formal affiliation with the host.",
+                "Submit one proposal per investigator and team. The lead investigator cannot take any role on another proposal in this call.",
+                "Build an interdisciplinary team with at least 30% women and include at least three early-career researchers over the project’s lifetime.",
+                "Address one or both themes. Show community partnership, infrastructure access, financial and safeguarding capacity, and identify required approvals.",
+                "Include the host letter, partner letters where applicable, budget, work plan, CVs, data plan, screening checklist and declaration. Disclose ethics, intellectual property and conflicts of interest."
+              ],
+              "exclusions": [
+                "Individual applications"
+              ]
+            },
+            "award": {
+              "currency": "GHS",
+              "min": null,
+              "max": 1150000,
+              "durationMonths": 36,
+              "basis": "current_offer",
+              "note": "Up to GHS 1,150,000 per project for up to 36 months. The GHS 4,600,000 pool covers up to four projects."
+            },
+            "application": {
+              "route": "open",
+              "opensOn": "2026-12-07",
+              "closesOn": "2027-01-20",
+              "deadlineInstant": null,
+              "url": "https://grants.gnrf.gov.gh/login",
+              "note": "Plan to submit by January 19. The summary displays January 19, 2027, while section 7 of the call and the detailed timeline say January 20 at 17:00 GMT. Submit one full proposal online. No concept note or mandatory clinic."
+            },
+            "costs": {
+              "supported": [
+                "Research materials, small equipment, fieldwork, travel, training and dissemination",
+                "Indirect costs up to 13% of direct costs"
+              ],
+              "excluded": [
+                "Salary supplements for existing full-time staff, excess overhead, unjustified capital purchases, pre-agreement expenses and work outside the approved plan"
+              ]
+            },
+            "evidence": [
+              {
+                "url": "https://cms.gnrf.gov.gh/sites/default/files/2026-12/GNRF_SGCI3_Call_AENR_FINAL_30Nov26.pdf",
+                "fields": [
+                  "name",
+                  "instrument",
+                  "focus",
+                  "geography",
+                  "applicants",
+                  "award",
+                  "application",
+                  "costs",
+                  "unknowns"
+                ],
+                "note": "Sections 3 to 7 set the project cap, duration, team rules, costs, required attachments and single-stage deadline. Section 7.2 makes clinics optional.",
+                "checkedOn": "2026-12-21"
+              },
+              {
+                "url": "https://www.gnrf.gov.gh/funding-calls/gnrf-research-and-innovation-grant-2026-climate-resilient-agriculture-and-genomics-for-biodiversity-conservation-sustainable-use-and-genetic-improvement",
+                "fields": [
+                  "name",
+                  "application",
+                  "applicants",
+                  "award",
+                  "unknowns"
+                ],
+                "note": "The summary shows January 19. The detailed timeline on the same page agrees with the PDF on January 20 at 17:00 GMT.",
+                "checkedOn": "2026-12-21"
+              },
+              {
+                "url": "https://grants.gnrf.gov.gh/login",
+                "fields": [
+                  "application.url"
+                ],
+                "note": "Researcher registration and login are available. The signed-in submission screen was not inspected.",
+                "checkedOn": "2026-12-21"
+              }
+            ],
+            "unknowns": [
+              "The summary and formal deadline differ by a day. Confirm the portal cutoff before relying on January 20.",
+              "No fiscal sponsorship route or minimum award is specified. Permissions and partner documents depend on the proposal."
+            ]
+          }
+        ],
+        "sources": [
+          {
+            "url": "https://cms.gnrf.gov.gh/sites/default/files/2026-12/GNRF_SGCI3_Call_AENR_FINAL_30Nov26.pdf",
+            "title": "GNRF 2026 call for proposals",
+            "checkedOn": "2026-12-21"
+          },
+          {
+            "url": "https://www.gnrf.gov.gh/funding-calls/gnrf-research-and-innovation-grant-2026-climate-resilient-agriculture-and-genomics-for-biodiversity-conservation-sustainable-use-and-genetic-improvement",
+            "title": "Research and Innovation Grant 2026 overview and timeline",
+            "checkedOn": "2026-12-21"
+          },
+          {
+            "url": "https://grants.gnrf.gov.gh/login",
+            "title": "GNRF Grants Management System",
+            "checkedOn": "2026-12-21"
+          }
+        ],
+        "researchNotes": "The official call identifies the Ghana National Research Fund, the two research themes and the Ghanaian host requirement.",
+        "reviewStatus": "program_reviewed",
+        "focus": [
+          "Climate-resilient agriculture",
+          "Biodiversity conservation",
+          "Sustainable land and water management"
+        ],
+        "evidence": [
+          {
+            "url": "https://cms.gnrf.gov.gh/sites/default/files/2026-12/GNRF_SGCI3_Call_AENR_FINAL_30Nov26.pdf",
+            "fields": [
+              "name",
+              "summary",
+              "focus"
+            ],
+            "note": "The official call identifies the Ghana National Research Fund, the two research themes and the Ghanaian host requirement.",
+            "checkedOn": "2026-12-21"
+          }
+        ]
+      }
     }
   ],
   "programAdditions": [

@@ -7,13 +7,18 @@ const root=new URL('../../',import.meta.url);
 const december7Discovery=JSON.parse(fs.readFileSync(
   new URL('research/maintenance-history/discovery-2026-12-07/preservation.json',root)
 ));
+const december21Discovery=JSON.parse(fs.readFileSync(
+  new URL('research/maintenance-history/discovery-2026-12-21/preservation.json',root)
+));
 const december21Batch=JSON.parse(fs.readFileSync(
   new URL('research/maintenance-history/targeted-discovery-2026-12-21/preservation.json',root)
 ));
 export const freshnessRevisions=loadRevisions(root).filter(r=>r.id.startsWith('2026-12-03-freshness-'));
-const laterRevisions=loadRevisions(root).filter(r=>r.reviewedOn>'2026-12-07').reverse();
-// The journal's length at the batch tells which revisions came after it; dates cannot, on the same day.
-const afterBatch=new Set(loadRevisions(root).slice(december21Batch.journalLength).map(r=>r.id));
+// Two additions carry the date December 21: the batch, then the Monday discovery on top of it. The journal's
+// length at each tells which revisions came after it. Dates cannot: a later one can carry an earlier review date.
+const afterDiscovery=loadRevisions(root).slice(december21Discovery.journalLength).reverse();
+const afterBatch=loadRevisions(root).slice(december21Batch.journalLength,december21Discovery.journalLength).reverse();
+const laterRevisions=loadRevisions(root).slice(0,december21Batch.journalLength).filter(r=>r.reviewedOn>'2026-12-07').reverse();
 export const latestDiscoveryArchive=JSON.parse(fs.readFileSync(new URL('research/maintenance-history/discovery-2026-11-30/preservation.json',root)));
 const {fundId,addition}=latestDiscoveryArchive;
 export const targetedDiscoveryArchive=JSON.parse(fs.readFileSync(
@@ -33,16 +38,43 @@ function removeBatch(rows,count,sha256) {
   assert.equal(createHash('sha256').update(JSON.stringify(removed)).digest('hex'),sha256,'batch must match its archive');
 }
 
-// Undo new revisions before undoing the discoveries they may have changed.
-export function december7Catalog(data) {
-  const restored=structuredClone(data);
-  for(const revision of laterRevisions) {
+function undoCatalogRevisions(restored,revisions) {
+  for(const revision of revisions) {
     const index=restored.funds.findIndex(f=>f.id===revision.fundId);
     assert.deepEqual(restored.funds[index],revision.resultFundRecord,'freshness may only change the archived fund record');
     restored.funds[index]=structuredClone(revision.priorFundRecord);
   }
-  assert.deepEqual(restored.funds.splice(-december21Batch.newFundIds.length).map(f=>f.id),december21Batch.newFundIds);
-  Object.assign(restored,december21Batch.priorTopLevel);
+}
+
+function undoCatalogAdditions(restored,archive) {
+  assert.deepEqual(restored.funds.splice(-archive.newFundIds.length).map(f=>f.id),archive.newFundIds);
+  Object.assign(restored,archive.priorTopLevel);
+}
+
+function undoInputRevisions(restored,path,revisions) {
+  for(const revision of revisions) for(const edit of [...revision.edits].reverse()) {
+    if(edit.path===path) undo(restored,edit);
+  }
+}
+
+function undoInputAdditions(restored,path,archive) {
+  if(path==='research/supplemental-funders.json') {
+    assert.deepEqual(restored.funds.splice(-archive.fundAdditions.length),archive.fundAdditions);
+  } else if(path==='research/history-intake.json') {
+    assert.deepEqual(restored.reviewed.splice(-archive.intakeAdditions.length),archive.intakeAdditions);
+  } else if(path.endsWith('/program-conditions.json')) {
+    assert.deepEqual(restored.conditions.splice(-archive.conditionAdditions.length),archive.conditionAdditions);
+  }
+}
+
+// Undo new revisions before undoing the discoveries they may have changed.
+export function december7Catalog(data) {
+  const restored=structuredClone(data);
+  undoCatalogRevisions(restored,afterDiscovery);
+  undoCatalogAdditions(restored,december21Discovery);
+  undoCatalogRevisions(restored,afterBatch);
+  undoCatalogAdditions(restored,december21Batch);
+  undoCatalogRevisions(restored,laterRevisions);
   return restored;
 }
 
@@ -61,26 +93,17 @@ function catalogBeforeTargetedDiscovery(data) {
 
 function inputBeforeTargetedDiscovery(path,value) {
   const restored=structuredClone(value);
-  const undoRevisions=revisions=>{
-    for(const revision of revisions) for(const edit of [...revision.edits].reverse()) {
-      if(edit.path===path) undo(restored,edit);
-    }
-  };
-  // Some revisions hash the whole list, so the batch goes before the ones that preceded it.
-  undoRevisions(laterRevisions.filter(r=>afterBatch.has(r.id)));
+  // Some revisions hash the whole list, so each addition goes before the revisions that preceded it.
+  undoInputRevisions(restored,path,afterDiscovery);
+  undoInputAdditions(restored,path,december21Discovery);
+  undoInputRevisions(restored,path,afterBatch);
   if(path==='research/supplemental-funders.json') {
     removeBatch(restored.funds,december21Batch.newFundIds.length,december21Batch.fundAdditionsSha256);
   } else if(path.endsWith('/program-conditions.json')) {
     removeBatch(restored.conditions,december21Batch.conditionAdditions,december21Batch.conditionAdditionsSha256);
   }
-  undoRevisions(laterRevisions.filter(r=>!afterBatch.has(r.id)));
-  if(path==='research/supplemental-funders.json') {
-    assert.deepEqual(restored.funds.splice(-december7Discovery.fundAdditions.length),december7Discovery.fundAdditions);
-  } else if(path==='research/history-intake.json') {
-    assert.deepEqual(restored.reviewed.splice(-december7Discovery.intakeAdditions.length),december7Discovery.intakeAdditions);
-  } else if(path.endsWith('/program-conditions.json')) {
-    assert.deepEqual(restored.conditions.splice(-december7Discovery.conditionAdditions.length),december7Discovery.conditionAdditions);
-  }
+  undoInputRevisions(restored,path,laterRevisions);
+  undoInputAdditions(restored,path,december7Discovery);
   const {addition,newFundIds,intakeAdditions,conditionAdditions}=targetedDiscoveryArchive;
   if(path==='research/supplemental-funders.json') {
     assert.deepEqual(restored.funds.splice(-newFundIds.length).map(row=>row.fund.id),newFundIds);
