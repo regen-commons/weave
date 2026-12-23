@@ -50,9 +50,9 @@
       "cadenceDays": 7,
       "status": "active",
       "lastUsed": {
-        "on": "2026-12-16",
-        "runId": "discovery-feeds-2026-12-16",
-        "result": "789 posted and 544 forecasted notices."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "1351 records collected. 802 posted and 549 forecast notices. Classic notice shell recovered on Simpler. Checked the Californian CESU restriction and NSF dates."
       },
       "feed": "https://api.grants.gov/v1/api/search2"
     },
@@ -91,9 +91,9 @@
       "cadenceDays": 7,
       "status": "active",
       "lastUsed": {
-        "on": "2026-12-16",
-        "runId": "discovery-feeds-2026-12-16",
-        "result": "155 active, 4 forecasted and 1,887 closed rows."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "2053 records collected. 157 active, 3 forecast and 1,893 marked closed. NPS already retired. Two grants held. No loan terms inferred."
       },
       "feed": "https://data.ca.gov/api/3/action/package_show?id=california-grants-portal"
     },
@@ -208,9 +208,9 @@
       "cadenceDays": 14,
       "status": "active",
       "lastUsed": {
-        "on": "2026-11-24",
-        "runId": "monday-discovery-2026-11-23-retry",
-        "result": "Brave rendered results. Excluded closed status and selected Creative Europe: 20 results. Other programme filters and binding documents not completed."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Brave excluded closed topics. The 598 active or forthcoming results included Horizon Europe 364, Creative Europe 23, CERV 19 and LIFE 2. Read the LIFE energy facility conditions. Other topics only sampled."
       }
     },
     {
@@ -289,9 +289,9 @@
       "cadenceDays": 7,
       "status": "active",
       "lastUsed": {
-        "on": "2026-12-16",
-        "runId": "discovery-feeds-2026-12-16",
-        "result": "20 RSS items. Reconcile against the full finder."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "20 records collected. All 20 links matched across 13 finder pages with 126 unique listings. Read selected notices and distinguished mandatory expressions of interest."
       },
       "feed": "https://www.ukri.org/opportunity/feed/"
     },
@@ -367,9 +367,9 @@
       "cadenceDays": 7,
       "status": "active",
       "lastUsed": {
-        "on": "2026-12-07",
-        "runId": "monday-discovery-2026-12-07",
-        "result": "Directory says December 8 while Articulação owner page says closed with December 4 at 23:45 Brasília cutoff. Existing record already retains December 4; no extension inferred."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Directory says new selections are coming. No open call link to follow. Existing terms unchanged."
       }
     },
     {
@@ -407,9 +407,9 @@
       "cadenceDays": 14,
       "status": "active",
       "lastUsed": {
-        "on": "2026-11-24",
-        "runId": "monday-discovery-2026-11-23-retry",
-        "result": "Directory lists emergency fire-response 2026 call open. Call and CasaDigital form read; new program proposed under existing Casa identity."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "The public directory lists the fire response and other visible calls under Chamadas Encerradas. No new round identified."
       }
     },
     {
@@ -444,9 +444,9 @@
       "cadenceDays": 14,
       "status": "active",
       "lastUsed": {
-        "on": "2026-11-24",
-        "runId": "monday-discovery-2026-11-23-retry",
-        "result": "Directory read, PESP 7 post initially retrieved but reread timed out twice. No terms verified; held, no closure inferred."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Read PESP 7 and annual project calls. May 29 and March 13 deadlines have passed. No later project round verified."
       }
     },
     {
@@ -482,9 +482,9 @@
       "cadenceDays": 28,
       "status": "active",
       "lastUsed": {
-        "on": "2026-11-15",
-        "runId": "reverification-2026-11-15",
-        "result": "Restack second call verified."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Funding page returned no text. Dated news and the Restack and CodeSupply pages confirm January 3 at noon CET for both existing calls."
       }
     },
     {
@@ -520,9 +520,9 @@
       "cadenceDays": 28,
       "status": "active",
       "lastUsed": {
-        "on": "2026-11-22",
-        "runId": "dry-run-discovery-2026-11-22",
-        "result": "Programs page retrieved in a browser; four program areas described, no dated call on the page."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Read Fund, Resilience, Fellowship, Standards, Challenge and EU pilot pages. Fund is represented. No distinct new round fully verified."
       }
     },
     {
@@ -669,9 +669,9 @@
       "cadenceDays": 14,
       "status": "candidate",
       "lastUsed": {
-        "on": "2026-11-24",
-        "runId": "monday-discovery-2026-11-23-retry",
-        "result": "Web HTTP 502; Brave DNS ERR_NAME_NOT_RESOLVED. No rounds enumerated."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Explorer failed again. The Gitcoin programme page explains the process but did not establish the active and upcoming rounds."
       }
     },
     {
@@ -782,9 +782,9 @@
       "cadenceDays": 7,
       "status": "active",
       "lastUsed": {
-        "on": "2026-12-16",
-        "runId": "discovery-feeds-2026-12-16",
-        "result": "109 labeled open and 111 closed. Includes non-grant listings."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "233 records collected. 121 open or upcoming. Seven candidate links included six represented programmes and one separate credit scheme. Gem verified from owner terms."
       },
       "feed": "https://api.rfpsear.ch/v1/opportunities"
     },
@@ -1091,9 +1091,9 @@
       "cadenceDays": 7,
       "status": "active",
       "lastUsed": {
-        "on": "2026-12-07",
-        "runId": "monday-discovery-2026-12-07",
-        "result": "Read first energy/climate page and attempted all ten owner links. Some owners inaccessible or terms incomplete. Humboldt owner opens December 7 with an application cap, contrary to aggregator December 6 date."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Followed all ten energy and climate leads on page one. Nine owner pages returned content. Halcyon failed. No paid database used."
       }
     },
     {
@@ -1133,9 +1133,9 @@
       "cadenceDays": 28,
       "status": "blocked",
       "lastUsed": {
-        "on": "2026-11-22",
-        "runId": "dry-run-discovery-2026-11-22",
-        "result": "HTTP 403 behind a bot challenge in a browser. Not bypassed."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "One Brave visit reached a Cloudflare challenge. No listing was read."
       }
     },
     {
@@ -1171,9 +1171,9 @@
       "cadenceDays": 14,
       "status": "candidate",
       "lastUsed": {
-        "on": "2026-11-24",
-        "runId": "monday-discovery-2026-11-23-retry",
-        "result": "Redirected to produtos.prosas.com.br/editais; registration links and loading feed, no edital list. Enumeration incomplete."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Redirected to the public Central de Editais page. The listing stayed at Carregando feed. No account used."
       }
     },
     {
@@ -1214,9 +1214,9 @@
       "cadenceDays": 14,
       "status": "active",
       "lastUsed": {
-        "on": "2026-11-24",
-        "runId": "monday-discovery-2026-11-23-retry",
-        "result": "Latest fellowship listing led to Tor Community Fellowship at the owner's forum; linked application is a Nextcloud shell. Held for full application terms."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Grants category returned older posts. Checked recent fellowship listings and followed the Africa AiPreneur and racial equity leads. Terms incomplete."
       }
     },
     {
@@ -1369,9 +1369,9 @@
       "cadenceDays": 7,
       "status": "active",
       "lastUsed": {
-        "on": "2026-12-03",
-        "runId": "targeted-discovery-2026-12-03",
-        "result": "2027 scale-up round verified. Application portal requires an account."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "The grants page was blocked and ACT Connect gave a shell. The official 2027 application page confirms the December 20 close already recorded. No new Changemakers terms found."
       }
     },
     {
@@ -1407,9 +1407,9 @@
       "cadenceDays": 14,
       "status": "active",
       "lastUsed": {
-        "on": "2026-12-03",
-        "runId": "targeted-discovery-2026-12-03",
-        "result": "REA's dashboard shows no active application; DARES shows embedded forms. No distinct, confirmed new round established."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "REA Apply reports no current DARES intake. The separate programme description does not establish a new window. AMP link failed."
       }
     },
     {
@@ -1445,9 +1445,9 @@
       "cadenceDays": 14,
       "status": "active",
       "lastUsed": {
-        "on": "2026-12-03",
-        "runId": "targeted-discovery-2026-12-03",
-        "result": "2026 Changemaker Challenge deadline passed November 15. General programme material does not establish new public intake."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Homepage linked a Changemaker Challenge demo day. Its destination exposed no readable application terms."
       }
     },
     {
@@ -1484,9 +1484,9 @@
       "cadenceDays": 7,
       "status": "active",
       "lastUsed": {
-        "on": "2026-12-03",
-        "runId": "targeted-discovery-2026-12-03",
-        "result": "Cohort 5 public cutoff and results-based payments verified. Held pending confirmation of the funding agreement classification."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Funded Delivery Partner cohort 5 paid in stages per successful fellow. December 14 at 23:59 WAT has passed. No new funded intake verified."
       }
     },
     {
@@ -1522,9 +1522,9 @@
       "cadenceDays": 14,
       "status": "active",
       "lastUsed": {
-        "on": "2026-12-03",
-        "runId": "targeted-discovery-2026-12-03",
-        "result": "Both 2026 funding streams closed November 10; the Community Fund included event space."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Reviewed the annual and community fund notice. November 10 has passed. No new cycle confirmed."
       }
     },
     {
@@ -1560,9 +1560,9 @@
       "cadenceDays": 14,
       "status": "active",
       "lastUsed": {
-        "on": "2026-12-03",
-        "runId": "targeted-discovery-2026-12-03",
-        "result": "The 2026–27 cycle closed November 6. No later cycle date published."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "The grants page still advertises September opening. The application portal says applications are closed."
       }
     },
     {
@@ -1598,9 +1598,9 @@
       "cadenceDays": 14,
       "status": "active",
       "lastUsed": {
-        "on": "2026-12-03",
-        "runId": "targeted-discovery-2026-12-03",
-        "result": "The R2 Space stipend, workspace and year-round route verified."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "R2 residency matches the existing programme. The separate Young Contemporaries 2027 application form failed."
       }
     },
     {
@@ -1637,9 +1637,9 @@
       "cadenceDays": 14,
       "status": "active",
       "lastUsed": {
-        "on": "2026-12-03",
-        "runId": "targeted-discovery-2026-12-03",
-        "result": "Read the prior GEF Small Grants Programme call as evidence of the publishing channel. No new Nigeria GEF deadline verified."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Read the news centre and both Phase 8 calls. The April deadline passed. The October 2026 Part 2 notice gives a 2025 cutoff and needs clarification."
       }
     },
     {
@@ -1675,9 +1675,9 @@
       "cadenceDays": 14,
       "status": "active",
       "lastUsed": {
-        "on": "2026-12-07",
-        "runId": "monday-discovery-2026-12-07",
-        "result": "Official terms and application route reviewed; program proposed with explicit unknowns."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Annual funding moved to voting after the December 7 cutoff. No new quarterly application window established."
       }
     },
     {
@@ -1713,9 +1713,9 @@
       "cadenceDays": 14,
       "status": "active",
       "lastUsed": {
-        "on": "2026-12-07",
-        "runId": "monday-discovery-2026-12-07",
-        "result": "Official terms and application route reviewed; program proposed with explicit unknowns."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Read the flyer, guidelines and FAAST landing page. December 18 at 17:00 has passed. The 2027 NPS round is already retired."
       }
     },
     {
@@ -1751,9 +1751,9 @@
       "cadenceDays": 14,
       "status": "active",
       "lastUsed": {
-        "on": "2026-12-07",
-        "runId": "monday-discovery-2026-12-07",
-        "result": "Official terms and application route reviewed; program proposed with explicit unknowns."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Municipal labels still conflict with the prior binding identities. Both Apporte pages returned shells. Keep 005 held and 006 unchanged."
       }
     },
     {
@@ -1791,9 +1791,9 @@
       "cadenceDays": 7,
       "status": "active",
       "lastUsed": {
-        "on": "2026-12-16",
-        "runId": "discovery-feeds-2026-12-16",
-        "result": "22 distinct available program IDs with unexpired general proposal dates. Brazilian government Transferegov data, ODbL."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "21 records collected. 21 general windows. Reviewed legal forms and states separately. The ODbL archive also showed 216 unexpired program and earmark or special-beneficiary window pairs, 92 with OSC rows. No general access inferred."
       },
       "researchNote": {
         "observedOn": "2026-12-16",
@@ -2377,14 +2377,18 @@
         "cost": "free",
         "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
       },
-      "query": "Search résidences and partenariats culturels. Separate individual mobility from funding for an organization.",
+      "query": "Search résidences and partenariats culturels. Separate individual mobility from funding for an organization. Check the published project window before following individual mobility links.",
       "reliability": {
         "level": "official",
         "note": "Use only fields published by this owner. Check the binding document and all amendments."
       },
       "cadenceDays": 28,
-      "status": "candidate",
-      "lastUsed": null,
+      "status": "active",
+      "lastUsed": {
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Public partnership call. The July 9 to October 13 window has passed. No later residency window verified."
+      },
       "researchNote": {
         "observedOn": "2026-12-16",
         "finding": "The page names Dakar projects and a 2026 window ending October 13."
@@ -2764,14 +2768,18 @@
         "cost": "free",
         "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
       },
-      "query": "Look for community networks, inclusion and Internet infrastructure. Split concept note and full application milestones.",
+      "query": "Look for community networks, inclusion and Internet infrastructure. Split concept note and full application milestones. Check whether concept notes are still accepted before considering the invitation stage.",
       "reliability": {
         "level": "official",
         "note": "Use only fields published by this owner. Check the binding document and all amendments."
       },
       "cadenceDays": 28,
-      "status": "candidate",
-      "lastUsed": null,
+      "status": "active",
+      "lastUsed": {
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Public programme page confirms the 2026 concept stage closed. An invitation to a full proposal would be a separate step."
+      },
       "researchNote": {
         "observedOn": "2026-12-16",
         "finding": "The foundation marks its 2026 round closed."
@@ -2998,14 +3006,18 @@
         "cost": "free",
         "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
       },
-      "query": "Filter by pays, climat and OSC. Check which entity may lead. A project in Africa may require a European applicant.",
+      "query": "Filter by pays, climat and OSC. Check which entity may lead. A project in Africa may require a European applicant. Open the dated opportunity and check the lead purchaser country separately from the project country.",
       "reliability": {
         "level": "official",
         "note": "Use only fields published by this owner. Check the binding document and all amendments."
       },
       "cadenceDays": 14,
-      "status": "candidate",
-      "lastUsed": null,
+      "status": "active",
+      "lastUsed": {
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Two public listings. The Africa supply-chain call requires European buyers and ends February 4. The Bolivia civil protection listing concerns a French offer. Check binding terms."
+      },
       "researchNote": {
         "observedOn": "2026-12-16",
         "finding": "The December 14 listing has a February 4, 2027 end date."
@@ -3156,16 +3168,20 @@
       },
       "access": {
         "cost": "free",
-        "terms": "Public listing or overview found. Full access still needs a retrieval test."
+        "terms": "Public directory and open API documentation. Access to filtered listings still needs confirmation."
       },
-      "query": "Query by commune, bénéficiaire and transition écologique. Confirm application route with each provider.",
+      "query": "Query by commune, bénéficiaire and transition écologique. Confirm application route with each provider. The public API documentation is at https://aides-territoires.beta.gouv.fr/api. Test actual listing access separately.",
       "reliability": {
         "level": "curated",
         "note": "Use the listing to find the owner. Confirm terms independently."
       },
       "cadenceDays": 28,
-      "status": "candidate",
-      "lastUsed": null,
+      "status": "active",
+      "lastUsed": {
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Public data.gouv entry confirms open access. API documentation loaded. No commune-level award data obtained."
+      },
       "researchNote": {
         "observedOn": "2026-12-16",
         "finding": "French government lists open API access. The endpoint could not be read."

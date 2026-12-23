@@ -1,0 +1,575 @@
+{
+  "version": 2,
+  "id": "2026-12-20-reconcile-water-board",
+  "fundId": "local-california-state-water-board",
+  "programId": "california-nps-2027",
+  "reviewedOn": "2026-12-20",
+  "reason": "The December 18, 2026 deadline at 5 p.m. Pacific has passed. Applications required a WBKey account and a complete FAAST submission. Regional consultation was a minimum criterion. A waiver required a separate decision.",
+  "changedFields": [
+    "award",
+    "application",
+    "evidence"
+  ],
+  "changedPaths": [
+    "application.note",
+    "application.route",
+    "award.basis"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 3,
+      "removed": [],
+      "added": [
+        "https://www.waterboards.ca.gov/water_issues/programs/nps/319grants.html",
+        "https://data.ca.gov/%40california-state-library/california-grants-portal",
+        "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf"
+      ]
+    },
+    {
+      "keys": [
+        "access"
+      ],
+      "before": "open",
+      "after": "closed"
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Submit through FAAST by December 18, 2026 at 5 p.m. PST. A WBKey account is required; use the 2027 Nonpoint Source Clean Water Act section 319 questionnaire and required attachments.",
+      "after": "The December 18, 2026 deadline at 5 p.m. Pacific has passed. Applications required a WBKey account and a complete FAAST submission. Regional consultation was a minimum criterion. A waiver required a separate decision."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Submit through FAAST by December 18, 2026 at 5 p.m. PST. A WBKey account is required; use the 2027 Nonpoint Source Clean Water Act section 319 questionnaire and required attachments.",
+      "after": "The December 18, 2026 deadline at 5 p.m. Pacific has passed. Applications required a WBKey account and a complete FAAST submission. Regional consultation was a minimum criterion. A waiver required a separate decision."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "award",
+        "basis"
+      ],
+      "before": "current_offer",
+      "after": "historical"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "route"
+      ],
+      "before": "open",
+      "after": "closed"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Submit through FAAST by December 18, 2026 at 5 p.m. PST. A WBKey account is required; use the 2027 Nonpoint Source Clean Water Act section 319 questionnaire and required attachments.",
+      "after": "The December 18, 2026 deadline at 5 p.m. Pacific has passed. Applications required a WBKey account and a complete FAAST submission. Regional consultation was a minimum criterion. A waiver required a separate decision."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 3,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.waterboards.ca.gov/water_issues/programs/nps/319grants.html",
+          "checkedOn": "2026-12-20",
+          "fields": [
+            "application.note",
+            "application.closesOn",
+            "application.route",
+            "award.basis"
+          ],
+          "note": "The board lists December 18, 2026 at 5 p.m. as the proposal deadline."
+        },
+        {
+          "url": "https://data.ca.gov/%40california-state-library/california-grants-portal",
+          "checkedOn": "2026-12-20",
+          "fields": [
+            "application.note",
+            "application.closesOn",
+            "application.route",
+            "award.basis"
+          ],
+          "note": "The state dataset lists the 2027 Nonpoint Source Grant Program as closed."
+        },
+        {
+          "url": "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf",
+          "checkedOn": "2026-12-20",
+          "fields": [
+            "application.note"
+          ],
+          "note": "Table 1 and footnote 5 require sharing the proposal, scope and budget with the coordinator and incorporating feedback. See section I.C on waivers."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 4,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.waterboards.ca.gov/water_issues/programs/nps/319grants.html",
+          "title": "California Nonpoint Source Grant Program",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://data.ca.gov/%40california-state-library/california-grants-portal",
+          "title": "California Grants Portal, grants offered",
+          "checkedOn": "2026-12-20"
+        },
+        {
+          "url": "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf",
+          "title": "2027 Nonpoint Source Grant Program guidelines",
+          "checkedOn": "2026-12-20"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "5f7f66f0d2f335ba59d68e475d7ba310755315d5aabb2b106479b70854907b63",
+  "sources": [
+    {
+      "url": "https://www.waterboards.ca.gov/water_issues/programs/nps/319grants.html",
+      "title": "California Nonpoint Source Grant Program",
+      "checkedOn": "2026-12-20"
+    },
+    {
+      "url": "https://data.ca.gov/%40california-state-library/california-grants-portal",
+      "title": "California Grants Portal, grants offered",
+      "checkedOn": "2026-12-20"
+    },
+    {
+      "url": "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf",
+      "title": "2027 Nonpoint Source Grant Program guidelines",
+      "checkedOn": "2026-12-20"
+    }
+  ],
+  "screening": {
+    "rules": [],
+    "conditions": []
+  },
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        109,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "award",
+            "basis"
+          ],
+          "before": "current_offer",
+          "after": "historical"
+        },
+        {
+          "keys": [
+            "application",
+            "route"
+          ],
+          "before": "open",
+          "after": "closed"
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Submit through FAAST by December 18, 2026 at 5 p.m. PST. A WBKey account is required; use the 2027 Nonpoint Source Clean Water Act section 319 questionnaire and required attachments.",
+          "after": "The December 18, 2026 deadline at 5 p.m. Pacific has passed. Applications required a WBKey account and a complete FAAST submission. Regional consultation was a minimum criterion. A waiver required a separate decision."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 3,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.waterboards.ca.gov/water_issues/programs/nps/319grants.html",
+              "checkedOn": "2026-12-20",
+              "fields": [
+                "application.note",
+                "application.closesOn",
+                "application.route",
+                "award.basis"
+              ],
+              "note": "The board lists December 18, 2026 at 5 p.m. as the proposal deadline."
+            },
+            {
+              "url": "https://data.ca.gov/%40california-state-library/california-grants-portal",
+              "checkedOn": "2026-12-20",
+              "fields": [
+                "application.note",
+                "application.closesOn",
+                "application.route",
+                "award.basis"
+              ],
+              "note": "The state dataset lists the 2027 Nonpoint Source Grant Program as closed."
+            },
+            {
+              "url": "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf",
+              "checkedOn": "2026-12-20",
+              "fields": [
+                "application.note"
+              ],
+              "note": "Table 1 and footnote 5 require sharing the proposal, scope and budget with the coordinator and incorporating feedback. See section I.C on waivers."
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "f42eea0970c7952949f21f46e110a69812549110e4583f58f7cae8ed53f2e8a8",
+      "afterSha256": "3171f0213e29a5bf7234ef7bee7536988e05e1e8f1089f7c2297e122531842f6"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        109,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 4,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.waterboards.ca.gov/water_issues/programs/nps/319grants.html",
+              "title": "California Nonpoint Source Grant Program",
+              "checkedOn": "2026-12-20"
+            },
+            {
+              "url": "https://data.ca.gov/%40california-state-library/california-grants-portal",
+              "title": "California Grants Portal, grants offered",
+              "checkedOn": "2026-12-20"
+            },
+            {
+              "url": "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf",
+              "title": "2027 Nonpoint Source Grant Program guidelines",
+              "checkedOn": "2026-12-20"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "d321eaf148331b23bc6c485a42548bb9110443dc78817e65c93801048ac5538c",
+      "afterSha256": "c88247f17f506dd875a9d919d3417751a1e98e2f4b6ddad73076c64e7a081b8a"
+    },
+    {
+      "path": "research/program-conditions.json",
+      "keys": [
+        "conditions"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 221,
+          "removed": [
+            {
+              "fundId": "local-california-state-water-board",
+              "programId": "california-nps-2027",
+              "id": "california-nps-2027-requirement-1",
+              "category": "other",
+              "requirement": "Consult the Regional Water Board grant coordinator on the proposal, scope and budget before applying.",
+              "sourceUrl": "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf",
+              "checkedOn": "2026-12-07",
+              "kind": "prerequisite"
+            },
+            {
+              "fundId": "local-california-state-water-board",
+              "programId": "california-nps-2027",
+              "id": "california-nps-2027-requirement-2",
+              "category": "other",
+              "requirement": "Address a program preference and the applicable watershed-plan requirements. Implementation normally follows a nine-element watershed plan; permitted alternatives require approval.",
+              "sourceUrl": "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf",
+              "checkedOn": "2026-12-07",
+              "kind": "prerequisite"
+            },
+            {
+              "fundId": "local-california-state-water-board",
+              "programId": "california-nps-2027",
+              "id": "california-nps-2027-requirement-3",
+              "category": "other",
+              "requirement": "Generally secure a 25% match of total project cost by agreement execution. Eligible septic work requires 75%; post-fire proposals and approved disadvantaged-community waivers have exceptions.",
+              "sourceUrl": "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf",
+              "checkedOn": "2026-12-07",
+              "kind": "prerequisite"
+            },
+            {
+              "fundId": "local-california-state-water-board",
+              "programId": "california-nps-2027",
+              "id": "california-nps-2027-requirement-4",
+              "category": "other",
+              "requirement": "Tribes must provide a limited sovereign-immunity waiver. Projects must meet the applicable environmental, site-access and grant-agreement requirements.",
+              "sourceUrl": "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf",
+              "checkedOn": "2026-12-07",
+              "kind": "prerequisite"
+            },
+            {
+              "fundId": "local-california-state-water-board",
+              "programId": "california-nps-2027",
+              "id": "california-nps-2027-requirement-5",
+              "category": "other",
+              "requirement": "Start between March and June 2028. Complete planning by February 2030 or implementation by August 2031.",
+              "sourceUrl": "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf",
+              "checkedOn": "2026-12-07",
+              "kind": "prerequisite"
+            }
+          ],
+          "added": []
+        }
+      ],
+      "beforeSha256": "1ca39e3747b07b706dbfe2dabc4b311c39c89ed1c7a4d9b1e9a18ebf0c1669eb",
+      "afterSha256": "3181ada4adf89102bd4eb70f1e2825669b311e20a90b408f988b1307c8284513"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/program-conditions.json": "a93c79ff3a3665e00667a3372e3d8d36ce8b74475e3dbff0e43294f3bca58c45",
+    "research/supplemental-funders.json": "731ad63d8cade59e631121465556b424cfd98411b742b2cd8e5c39d59853c3ac"
+  },
+  "expectedFundSha256": "a861289584c0777f73233bdd151859c2197b00b3843aad0a3949c43ee449bc8e",
+  "priorFundRecord": {
+    "id": "local-california-state-water-board",
+    "name": "California State Water Resources Control Board",
+    "displayName": "California State Water Resources Control Board",
+    "program": "Nonpoint Source Grant Program: 2027",
+    "description": "California public agency administering funding for water quality, including watershed restoration and nonpoint source pollution reduction.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Environment",
+      "Water"
+    ],
+    "regions": [
+      "North America"
+    ],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://www.waterboards.ca.gov/",
+    "evidenceUrl": "https://www.waterboards.ca.gov/water_issues/programs/nps/319grants.html",
+    "additionalSources": [
+      "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf",
+      "https://faast.waterboards.ca.gov/",
+      "https://www.waterboards.ca.gov/"
+    ],
+    "sourceUrl": "https://www.waterboards.ca.gov/water_issues/programs/nps/319grants.html",
+    "access": "open",
+    "accessDetail": "Submit through FAAST by December 18, 2026 at 5 p.m. PST. A WBKey account is required; use the 2027 Nonpoint Source Clean Water Act section 319 questionnaire and required attachments.",
+    "amount": "Guidelines use a dollar sign without a currency code: planning 50,000 to 250,000; implementation 250,000 to 1,000,000, with discretionary exceptions up to 1,500,000. These are project ranges, not the round pool.",
+    "timing": "Submit through FAAST by December 18, 2026 at 5 p.m. PST. A WBKey account is required; use the 2027 Nonpoint Source Clean Water Act section 319 questionnaire and required attachments.",
+    "deadlineDate": "2026-12-18",
+    "deadlineInstant": "2026-12-19T01:00:00Z",
+    "verifiedOn": "2026-12-07",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "monday-discovery-2026-12-07",
+      "candidateId": "california-state-water-board",
+      "upstreamRecordId": null,
+      "aliases": "California State Water Resources Control Board"
+    },
+    "enrichment": {
+      "sourceRecordId": "local-california-state-water-board",
+      "researchedOn": "2026-12-07",
+      "name": "California State Water Resources Control Board",
+      "summary": "California public agency administering funding for water quality, including watershed restoration and nonpoint source pollution reduction.",
+      "themes": [
+        "Environment"
+      ],
+      "regions": [
+        "North America"
+      ],
+      "programs": [
+        {
+          "id": "california-nps-2027",
+          "name": "Nonpoint Source Grant Program: 2027",
+          "instrument": "grant",
+          "focus": [
+            "Watershed restoration",
+            "Nonpoint source pollution",
+            "Water quality",
+            "Post-fire recovery"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [
+              "US"
+            ],
+            "applicantCountries": [],
+            "scope": "Funded work must address California watersheds and the program preferences. Applicant categories are defined by US legal status; no separate applicant residence or incorporation-country list is published.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "501(c)(3) nonprofits",
+              "Federally recognized tribes",
+              "Federal, state, local or other public agencies",
+              "Public colleges"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Consult the Regional Water Board grant coordinator on the proposal, scope and budget before applying.",
+              "Address a program preference and the applicable watershed-plan requirements. Implementation normally follows a nine-element watershed plan; permitted alternatives require approval.",
+              "Generally secure a 25% match of total project cost by agreement execution. Eligible septic work requires 75%; post-fire proposals and approved disadvantaged-community waivers have exceptions.",
+              "Tribes must provide a limited sovereign-immunity waiver. Projects must meet the applicable environmental, site-access and grant-agreement requirements.",
+              "Start between March and June 2028. Complete planning by February 2030 or implementation by August 2031."
+            ],
+            "exclusions": [
+              "Private entities other than 501(c)(3) nonprofits",
+              "Primarily education or outreach; research studies and pilot projects",
+              "Required permit compliance, enforcement settlements, cannabis production and other activities excluded by section I.D"
+            ]
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "Guidelines use a dollar sign without a currency code: planning 50,000 to 250,000; implementation 250,000 to 1,000,000, with discretionary exceptions up to 1,500,000. These are project ranges, not the round pool."
+          },
+          "application": {
+            "route": "open",
+            "opensOn": null,
+            "closesOn": "2026-12-18",
+            "deadlineInstant": "2026-12-19T01:00:00Z",
+            "url": "https://faast.waterboards.ca.gov/",
+            "note": "Submit through FAAST by December 18, 2026 at 5 p.m. PST. A WBKey account is required; use the 2027 Nonpoint Source Clean Water Act section 319 questionnaire and required attachments."
+          },
+          "costs": {
+            "supported": [
+              "Approved engineering, environmental documentation and mitigation",
+              "Project implementation and monitoring",
+              "Eligible indirect costs under grant rules"
+            ],
+            "excluded": [
+              "Proposal preparation",
+              "Non-integral equipment",
+              "Post-completion maintenance",
+              "Costs outside the grant agreement"
+            ]
+          },
+          "evidence": [
+            {
+              "url": "https://www.waterboards.ca.gov/water_issues/programs/nps/319grants.html",
+              "fields": [
+                "name",
+                "instrument",
+                "focus",
+                "award",
+                "application"
+              ],
+              "note": "Owner notice publishes December 18 closing date and project types.",
+              "checkedOn": "2026-12-07"
+            },
+            {
+              "url": "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf",
+              "fields": [
+                "name",
+                "instrument",
+                "focus",
+                "geography",
+                "applicants",
+                "award",
+                "application",
+                "costs",
+                "unknowns"
+              ],
+              "note": "Read minimum requirements, planning and implementation tables, costs, instructions and match provisions. Table visually checked; post-fire exemption distinguished from planning.",
+              "checkedOn": "2026-12-07"
+            },
+            {
+              "url": "https://faast.waterboards.ca.gov/",
+              "fields": [
+                "application"
+              ],
+              "note": "Official application service and account requirement read.",
+              "checkedOn": "2026-12-07"
+            }
+          ],
+          "unknowns": [
+            "Fiscal sponsorship is not addressed in the reviewed guidelines.",
+            "Numeric award fields remain unset because the guidelines do not identify the currency code.",
+            "Regional preferences and watershed-plan alternatives require coordinator review; this summary does not establish project eligibility."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.waterboards.ca.gov/water_issues/programs/nps/319grants.html",
+          "title": "Nonpoint source grant funding",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "url": "https://www.waterboards.ca.gov/water_issues/programs/nps/docs/319grants/nps-grant-guidelines.pdf",
+          "title": "2027 Nonpoint Source Grant Program Guidelines",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "url": "https://faast.waterboards.ca.gov/",
+          "title": "FAAST application service",
+          "checkedOn": "2026-12-07"
+        },
+        {
+          "url": "https://www.waterboards.ca.gov/",
+          "title": "State Water Resources Control Board",
+          "checkedOn": "2026-12-07"
+        }
+      ],
+      "researchNotes": "Official owner terms and application route read on December 7, 2026. Published uncertainties retained; no eligibility decision.",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Watershed restoration",
+        "Nonpoint source pollution",
+        "Water quality",
+        "Post-fire recovery"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.waterboards.ca.gov/",
+          "fields": [
+            "name",
+            "summary",
+            "focus"
+          ],
+          "note": "Official owner identity and purpose.",
+          "checkedOn": "2026-12-07"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "california-nps-2027"
+  }
+}

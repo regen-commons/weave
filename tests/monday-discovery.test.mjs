@@ -6,7 +6,7 @@ import {validateResearch} from '../scripts/research-validation.mjs';
 import {validConditions, checkConditions} from '../dist/matching.mjs';
 import {upcomingWindows} from '../dist/deadlines.mjs';
 import {auditCatalog, auditInput, beforeDiscovery, inputBeforeDiscovery, discoveryArchive} from './helpers/audit-revisions.mjs';
-import {catalogBeforeFreshness,inputBeforeFreshness,latestDiscoveryArchive} from './helpers/freshness-2026-12-03.mjs';
+import {catalogBeforeFreshness,december7Catalog,inputBeforeFreshness,latestDiscoveryArchive,undoCodeSupply} from './helpers/freshness-2026-12-03.mjs';
 
 const read = path => JSON.parse(fs.readFileSync(new URL('../'+path, import.meta.url)));
 const canonical = v => Array.isArray(v) ? v.map(canonical) : v && typeof v === 'object'
@@ -16,6 +16,27 @@ const catalog=auditCatalog(read('dist/data/funders.json'));
 const proposals=read('research/discovery-2026-11-09.json');
 const archive=read('research/maintenance-history/monday-discovery-2026-11-09/preservation.json');
 const schema=read('dist/data/enrichment.schema.json');
+
+test('December 21 calls preserve date uncertainty and require manual eligibility checks', () => {
+  const {fundAdditions,conditionAdditions,intakeAdditions}=read('research/maintenance-history/discovery-2026-12-21/preservation.json');
+  const [gem,ghana]=fundAdditions.map(({fund,enrichment})=>{
+    validateResearch(enrichment,schema);
+    const [program]=enrichment.programs;
+    assert.equal(program.application.deadlineInstant,null);
+    const checks=checkConditions({},fund.id,program.id,conditionAdditions,'2026-12-21');
+    assert.equal(checks.length,program.applicants.requirements.length);
+    assert.ok(checks.every(check=>check.outcome==='needs_confirmation'));
+    return program;
+  });
+  assert.equal(gem.application.closesOn,'2026-12-31');
+  assert.deepEqual([gem.award.currency,gem.award.min,gem.award.max],['USD',2500,20000]);
+  assert.equal(ghana.application.closesOn,'2027-01-20');
+  assert.match(ghana.application.note,/January 19/);
+  assert.deepEqual(ghana.geography.applicantCountries,['GH']);
+  assert.deepEqual([ghana.award.currency,ghana.award.max],['GHS',1150000]);
+  assert.equal(intakeAdditions.length,4);
+  assert.ok(intakeAdditions.every(item=>item.status==='non-cash-program' && !item.programs.length));
+});
 
 test('November 30 discovery preserves prior records and uses the exact CodeSupply cutoff', () => {
   const current=read('dist/data/funders.json');
@@ -34,9 +55,13 @@ test('November 30 discovery preserves prior records and uses the exact CodeSuppl
   assert.ok(checks.every(c=>c.outcome==='needs_confirmation'));
   assert.ok(upcomingWindows([fund],new Date('2027-01-03T10:59:59Z'),21).some(w=>w.program.id===id));
   assert.ok(!upcomingWindows([fund],new Date('2027-01-03T11:00:01Z'),21).some(w=>w.program.id===id));
-  const corrupt=structuredClone(current);
-  corrupt.funds.find(f=>f.id===fund.id).enrichment.programs.at(-1).award.max=1;
-  assert.throws(()=>catalogBeforeFreshness(corrupt),/CodeSupply addition/);
+  // A later Restack revision covers the entire NLnet record. Check each
+  // preservation boundary at its own point in the history.
+  const historical=december7Catalog(current).funds.find(f=>f.id===fund.id);
+  historical.enrichment.programs.find(p=>p.id===id).award.max=1;
+  assert.throws(()=>undoCodeSupply(historical),/CodeSupply addition/);
+  fund.enrichment.programs.find(p=>p.id===id).award.max=1;
+  assert.throws(()=>catalogBeforeFreshness(current),/freshness may only change the archived fund record/);
 });
 
 test('November 23 discovery preserves all prior records and expires the new Casa window', () => {

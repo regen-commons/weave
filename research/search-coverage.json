@@ -74,49 +74,54 @@
   "cells": [
     {
       "id": "open-source-public-goods/US-CA",
-      "lastSearchedOn": "2026-11-22",
-      "runId": "dry-run-discovery-2026-11-22",
+      "lastSearchedOn": "2026-12-21",
+      "runId": "monday-discovery-2026-12-21",
       "forms": {
-        "financial": "2026-11-22",
-        "material": "2026-11-22"
+        "financial": "2026-12-21",
+        "material": "2026-11-22",
+        "living": "2026-12-21"
       },
-      "result": "English and Spanish. One lead followed to its owner and held (NSF PESOSE, March 2, 2027); no California-specific open-source call found; four cloud-credit programs noted as non-cash leads."
+      "result": "English and Spanish. Gem Fellowship verified for a California-based programme with international access. NSF PESOSE held. No seed or land offer tied to open source confirmed."
     },
     {
       "id": "climate-restoration/NG",
-      "lastSearchedOn": "2026-11-22",
-      "runId": "dry-run-discovery-2026-11-22",
+      "lastSearchedOn": "2026-12-21",
+      "runId": "monday-discovery-2026-12-21",
       "forms": {
-        "financial": "2026-11-22"
+        "financial": "2026-12-21",
+        "material": "2026-12-21"
       },
-      "result": "English. GEF SGP Nigeria phase 8 concept call reported closed April 14, 2026, not verified at the owner; no open Nigeria call found. Material support not searched."
+      "result": "Financial and equipment searches. Lagos offers free seedlings. Equipment, funding and local council application terms remain incomplete."
     },
     {
       "id": "community-energy-digital-inclusion/BR",
-      "lastSearchedOn": "2026-11-22",
-      "runId": "dry-run-discovery-2026-11-22",
+      "lastSearchedOn": "2026-12-21",
+      "runId": "monday-discovery-2026-12-21",
       "forms": {
-        "financial": "2026-11-22"
+        "financial": "2026-12-21",
+        "material": "2026-12-21"
       },
-      "result": "Portuguese. Utility energy-efficiency calls found, all past their reported cutoffs; no community energy or digital inclusion call found. Material support not searched."
+      "result": "Portuguese. Checked state and municipal equipment channels. Computadores para Inclusão already recorded. No new grant verified."
     },
     {
       "id": "culture-community-education/ZA",
-      "lastSearchedOn": "2026-11-22",
-      "runId": "dry-run-discovery-2026-11-22",
+      "lastSearchedOn": "2026-12-21",
+      "runId": "monday-discovery-2026-12-21",
       "forms": {
-        "financial": "2026-11-22"
+        "financial": "2026-12-21",
+        "material": "2026-12-21"
       },
-      "result": "English. Reported 2026/27 national and provincial calls all closed between March and May 2026; none verified at owners. Material support not searched."
+      "result": "Western Cape and Cape Town applications closed. No current equipment window verified in the provincial search."
     },
     {
       "id": "open-source-public-goods/NG",
-      "lastSearchedOn": "2026-11-22",
-      "runId": "dry-run-discovery-2026-11-22",
+      "lastSearchedOn": "2026-12-21",
+      "runId": "monday-discovery-2026-12-21",
       "forms": {
-        "financial": "2026-11-22"
+        "financial": "2026-12-21",
+        "material": "2026-12-21"
       },
-      "result": "English. One lead held (USPF challenge, reported open, official page not found); no open-source grant call found. Material support not searched."
+      "result": "English. National, state and council channels checked. ERA equipment already in intake. No new software grant verified."
     },
     {
       "id": "climate-restoration/BR",

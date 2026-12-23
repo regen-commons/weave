@@ -700,7 +700,7 @@ test("find_funds_for_initiative takes countries as another name for work_countri
   assert.ok(named.length > 0, "a plausible key no longer comes back empty");
   assert.deepEqual(named, await ids({ work_countries: ["ng"] }));
   assert.deepEqual(await ids({ countries: ["NG"], work_countries: ["NG"] }), named);
-  assert.ok(named.includes("local-all-on::all-on-challenge-2026"), "Nigeria's own energy challenge ranks for a Nigerian solar hub");
+  assert.ok(named.includes("local-aecf::aecf-nigeria-window-3-1"), "a fund for solar training in Nigeria ranks for a Nigerian solar hub");
   // A refused argument is coded like every other failure, and says what to send instead.
   const refused = async (args: Record<string, unknown>) => {
     const result = await call(handler, "find_funds_for_initiative", { description: hub, ...args });

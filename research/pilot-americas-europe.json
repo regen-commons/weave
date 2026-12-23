@@ -948,7 +948,7 @@
           "opensOn": null,
           "closesOn": null,
           "deadlineInstant": null,
-          "note": "Last call closed in February 2026. Funder expects late 2026 or early 2027, but no opening date is confirmed."
+          "note": "The previous call closed in February 2026. The next call is expected in February 2027. No exact opening or closing date is confirmed."
         },
         "costs": {
           "supported": [
@@ -971,6 +971,14 @@
             "url": "https://digitalfreedomfund.org/grants/",
             "note": "Grant page specifies Council of Europe litigation, broad applicant forms, strategic impact, past award averages and the closed February call.",
             "checkedOn": "2026-10-14"
+          },
+          {
+            "url": "https://digitalfreedomfund.org/grants/",
+            "fields": [
+              "application.note"
+            ],
+            "checkedOn": "2026-12-17",
+            "note": "The fund now expects its next call in February 2027."
           }
         ],
         "unknowns": [
@@ -986,6 +994,11 @@
         "url": "https://digitalfreedomfund.org/grants/",
         "title": "DFF grant program and criteria",
         "checkedOn": "2026-10-14"
+      },
+      {
+        "url": "https://digitalfreedomfund.org/grants/",
+        "title": "Digital Freedom Fund grant applications",
+        "checkedOn": "2026-12-17"
       }
     ],
     "researchNotes": "Pilot covers this program only; other funder programs may differ."
@@ -1300,7 +1313,7 @@
           "opensOn": null,
           "closesOn": null,
           "deadlineInstant": null,
-          "note": "Rolling applications through grantee portal; first-time applicants need organization registration."
+          "note": "The grantee portal accepts applications throughout the year. New applicants must register their organization. Processing pauses from November 16, 2026 through January 14, 2027. Expect decisions on applications received during the pause at the end of January 2027."
         },
         "costs": {
           "supported": [
@@ -1337,11 +1350,19 @@
             "url": "https://sff.org/what-we-do/funding/rrf/",
             "checkedOn": "2026-10-16",
             "note": "Funding requests must serve residents of the five specified Bay Area counties, not all California. Urgency and movement-building tests also apply."
+          },
+          {
+            "url": "https://sff.org/what-we-do/funding/rrf/",
+            "fields": [
+              "application.note",
+              "unknowns"
+            ],
+            "checkedOn": "2026-12-17",
+            "note": "The San Francisco Foundation pauses processing while continuing to accept applications."
           }
         ],
         "unknowns": [
-          "Whether a temporary pause is introduced after this check",
-          "Case-specific alignment and any current thematic focus"
+          "Timing after the announced processing pause and case-specific fit."
         ]
       }
     ],
@@ -1350,6 +1371,11 @@
         "url": "https://sff.org/what-we-do/funding/rrf/",
         "title": "Rapid Response Fund for Movement Building",
         "checkedOn": "2026-10-14"
+      },
+      {
+        "url": "https://sff.org/what-we-do/funding/rrf/",
+        "title": "Rapid Response Fund for Movement Building",
+        "checkedOn": "2026-12-17"
       }
     ],
     "researchNotes": "Pilot covers this program only; other funder programs may differ."

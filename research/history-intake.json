@@ -2480,6 +2480,82 @@
       "unresolved": [
         "Next intake is unannounced. No cash award established."
       ]
+    },
+    {
+      "id": "discovery-2026-12-21-dune",
+      "runId": "monday-discovery-2026-12-21",
+      "name": "Arbitrum Dune Credit Program",
+      "discoveryUrl": "https://arbitrum.foundation/grants",
+      "status": "non-cash-program",
+      "initialUnresolved": "Check the kind of support and the access route.",
+      "attemptedOn": "2026-12-21",
+      "officialSources": [
+        "https://arbitrum.foundation/grants"
+      ],
+      "programs": [],
+      "findings": [
+        "The Arbitrum Foundation offers monthly Dune credits for public dashboards about Arbitrum."
+      ],
+      "unresolved": [
+        "The amount and availability need confirmation."
+      ]
+    },
+    {
+      "id": "discovery-2026-12-21-laspark",
+      "runId": "monday-discovery-2026-12-21",
+      "name": "LASPARK tree seedlings",
+      "discoveryUrl": "https://lasparkportal.lagosstate.gov.ng/lagos-plants-13401-trees-targets-20000-in-2026-as-greening-campaign-gathers-pace/",
+      "status": "non-cash-program",
+      "initialUnresolved": "Check the kind of support and the access route.",
+      "attemptedOn": "2026-12-21",
+      "officialSources": [
+        "https://lasparkportal.lagosstate.gov.ng/lagos-plants-13401-trees-targets-20000-in-2026-as-greening-campaign-gathers-pace/"
+      ],
+      "programs": [],
+      "findings": [
+        "Lagos residents can request free tree seedlings at the Ikorodu and Agege nurseries."
+      ],
+      "unresolved": [
+        "Confirm stock and collection arrangements."
+      ]
+    },
+    {
+      "id": "discovery-2026-12-21-coders-ghana",
+      "runId": "monday-discovery-2026-12-21",
+      "name": "One Million Coders Programme",
+      "discoveryUrl": "https://moc.gov.gh/about/one-million-coders/",
+      "status": "non-cash-program",
+      "initialUnresolved": "Check the kind of support and the access route.",
+      "attemptedOn": "2026-12-21",
+      "officialSources": [
+        "https://moc.gov.gh/about/one-million-coders/"
+      ],
+      "programs": [],
+      "findings": [
+        "Ghana’s ministry offers free digital training at centres, in virtual classes and through self-paced online courses."
+      ],
+      "unresolved": [
+        "Check registration dates and availability for the chosen course."
+      ]
+    },
+    {
+      "id": "discovery-2026-12-21-era-ghana",
+      "runId": "monday-discovery-2026-12-21",
+      "name": "Global Technology Grant: Ghana",
+      "discoveryUrl": "https://www.era.ca/global-technology-grant/ghana/",
+      "status": "non-cash-program",
+      "initialUnresolved": "Check the kind of support and the access route.",
+      "attemptedOn": "2026-12-21",
+      "officialSources": [
+        "https://www.era.ca/global-technology-grant/ghana/"
+      ],
+      "programs": [],
+      "findings": [
+        "Ghanaian schools and nonprofits can apply year-round for up to 100 refurbished computers. The Electronic Recycling Association requires a community use plan and a location it can serve."
+      ],
+      "unresolved": [
+        "Confirm availability and shipping arrangements. The owner describes the devices as free."
+      ]
     }
   ],
   "verificationSummary": {

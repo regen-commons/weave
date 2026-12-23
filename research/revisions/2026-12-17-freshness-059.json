@@ -1,0 +1,371 @@
+{
+  "version": 2,
+  "id": "2026-12-17-freshness-059",
+  "fundId": "recc3etQL3z6CaqqF",
+  "programId": "sff-rapid-response-movement",
+  "reviewedOn": "2026-12-17",
+  "reason": "The San Francisco Foundation pauses processing while continuing to accept applications.",
+  "changedFields": [
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.note",
+    "unknowns"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 0,
+      "removed": [],
+      "added": [
+        "https://sff.org/what-we-do/funding/rrf/"
+      ]
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Rolling applications through grantee portal; first-time applicants need organization registration.",
+      "after": "The grantee portal accepts applications throughout the year. New applicants must register their organization. Processing pauses from November 16, 2026 through January 14, 2027. Expect decisions on applications received during the pause at the end of January 2027."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Rolling applications through grantee portal; first-time applicants need organization registration.",
+      "after": "The grantee portal accepts applications throughout the year. New applicants must register their organization. Processing pauses from November 16, 2026 through January 14, 2027. Expect decisions on applications received during the pause at the end of January 2027."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Rolling applications through grantee portal; first-time applicants need organization registration.",
+      "after": "The grantee portal accepts applications throughout the year. New applicants must register their organization. Processing pauses from November 16, 2026 through January 14, 2027. Expect decisions on applications received during the pause at the end of January 2027."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://sff.org/what-we-do/funding/rrf/",
+          "fields": [
+            "application.note",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-17",
+          "note": "The San Francisco Foundation pauses processing while continuing to accept applications."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "unknowns"
+      ],
+      "at": 0,
+      "removed": [
+        "Whether a temporary pause is introduced after this check",
+        "Case-specific alignment and any current thematic focus"
+      ],
+      "added": [
+        "Timing after the announced processing pause and case-specific fit."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://sff.org/what-we-do/funding/rrf/",
+          "title": "Rapid Response Fund for Movement Building",
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "8651fcd61828827ee7be266216cb642a61318cd89a978d9356272012472798b5",
+  "sources": [
+    {
+      "url": "https://sff.org/what-we-do/funding/rrf/",
+      "title": "Rapid Response Fund for Movement Building",
+      "checkedOn": "2026-12-17"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/pilot-americas-europe.json",
+      "keys": [
+        10,
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Rolling applications through grantee portal; first-time applicants need organization registration.",
+          "after": "The grantee portal accepts applications throughout the year. New applicants must register their organization. Processing pauses from November 16, 2026 through January 14, 2027. Expect decisions on applications received during the pause at the end of January 2027."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://sff.org/what-we-do/funding/rrf/",
+              "fields": [
+                "application.note",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "The San Francisco Foundation pauses processing while continuing to accept applications."
+            }
+          ]
+        },
+        {
+          "keys": [
+            "unknowns"
+          ],
+          "at": 0,
+          "removed": [
+            "Whether a temporary pause is introduced after this check",
+            "Case-specific alignment and any current thematic focus"
+          ],
+          "added": [
+            "Timing after the announced processing pause and case-specific fit."
+          ]
+        }
+      ],
+      "beforeSha256": "631816b43148a8712d9dc6eefbb880b6f835321ea4691d18223c3f1e120c1c26",
+      "afterSha256": "54064b6923f5c85eec5372cddb319405bed34883ff80f9ea892ae7928060b860"
+    },
+    {
+      "path": "research/pilot-americas-europe.json",
+      "keys": [
+        10,
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 1,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://sff.org/what-we-do/funding/rrf/",
+              "title": "Rapid Response Fund for Movement Building",
+              "checkedOn": "2026-12-17"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "aff311391d1ee62cd7ca88924b92dd42b3c28a2d4506ff335f739373425a7783",
+      "afterSha256": "0f7a6165dcc0cea273372aa69a5d0ef7dec9e9397bd874b4117700025bc7912d"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/pilot-americas-europe.json": "1499d2ea120ff778698de918221efa758737034dfba7ec54deb7e00efcefa05e"
+  },
+  "expectedFundSha256": "469b88cb7a2f64a119f7b6797a1a77dd3065aaac47fb9a0918f962d1dd364318",
+  "priorFundRecord": {
+    "id": "recc3etQL3z6CaqqF",
+    "name": "The San Francisco Foundation (SFF)",
+    "displayName": "The San Francisco Foundation (SFF)",
+    "program": "Rapid Response Fund for Movement Building",
+    "description": "Rapid Response grants support urgent racial and economic equity organizing in five Bay Area counties. Fiscally sponsored projects are eligible; routine operations and previously planned campaigns are excluded.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Gender & racial equity",
+      "Employment & livelihoods",
+      "Education & childhood development",
+      "Infrastructure & transportation",
+      "Governance & civic engagement",
+      "Human rights"
+    ],
+    "regions": [
+      "North America"
+    ],
+    "approaches": [
+      "Equity",
+      "Inclusion",
+      "Justice",
+      "Power",
+      "Solidarity",
+      "Grassroots organizing",
+      "Collaboration",
+      "Place-based",
+      "Participatory",
+      "Movements"
+    ],
+    "grantBands": [
+      "Large"
+    ],
+    "website": "https://sff.org",
+    "evidenceUrl": "https://sff.org/what-we-do/funding/rrf/",
+    "additionalSources": [],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "rolling",
+    "accessDetail": "Rolling applications through grantee portal; first-time applicants need organization registration.",
+    "amount": "One-time USD3,000–20,000; project completed within six months of receipt.",
+    "timing": "Rolling applications through grantee portal; first-time applicants need organization registration.",
+    "deadlineDate": null,
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-14",
+    "qualityFlags": [],
+    "fieldsFilled": 10,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "recc3etQL3z6CaqqF",
+      "researchedOn": "2026-10-14",
+      "name": "The San Francisco Foundation (SFF)",
+      "summary": "Rapid Response grants support urgent racial and economic equity organizing in five Bay Area counties. Fiscally sponsored projects are eligible; routine operations and previously planned campaigns are excluded.",
+      "themes": [
+        "Gender & racial equity",
+        "Governance & civic engagement",
+        "Human rights"
+      ],
+      "regions": [
+        "North America"
+      ],
+      "programs": [
+        {
+          "id": "sff-rapid-response-movement",
+          "name": "Rapid Response Fund for Movement Building",
+          "instrument": "grant",
+          "focus": [
+            "racial equity",
+            "economic equity",
+            "urgent community organizing",
+            "movement building"
+          ],
+          "beneficiaries": [
+            "low-income residents",
+            "people of color",
+            "marginalized communities"
+          ],
+          "geography": {
+            "workCountries": [
+              "US"
+            ],
+            "applicantCountries": [],
+            "scope": "Must serve residents of Alameda, Contra Costa, Marin, San Francisco or San Mateo counties, California. This is not statewide funding.",
+            "exclusions": [
+              "Projects not serving the five specified Bay Area counties"
+            ]
+          },
+          "applicants": {
+            "types": [
+              "501(c)(3) nonprofits",
+              "fiscally sponsored projects",
+              "501(c)(4) organizations"
+            ],
+            "fiscalSponsorship": "accepted",
+            "requirements": [
+              "Respond to an unexpected external event or urgent challenge",
+              "Build community voice and power",
+              "501(c)(4)s provide additional lobbying documents"
+            ],
+            "exclusions": [
+              "Individuals"
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": 3000,
+            "max": 20000,
+            "durationMonths": 6,
+            "basis": "current_offer",
+            "note": "One-time USD3,000–20,000; project completed within six months of receipt."
+          },
+          "application": {
+            "route": "rolling",
+            "url": "https://sff.org/what-we-do/funding/rrf/",
+            "opensOn": null,
+            "closesOn": null,
+            "deadlineInstant": null,
+            "note": "Rolling applications through grantee portal; first-time applicants need organization registration."
+          },
+          "costs": {
+            "supported": [
+              "discrete urgent organizing projects"
+            ],
+            "excluded": [
+              "general operations",
+              "ongoing programs",
+              "capital improvements",
+              "fundraising events",
+              "previously planned campaigns",
+              "internal organizational funding gaps"
+            ]
+          },
+          "evidence": [
+            {
+              "fields": [
+                "focus",
+                "beneficiaries",
+                "geography",
+                "applicants",
+                "award",
+                "application",
+                "costs"
+              ],
+              "url": "https://sff.org/what-we-do/funding/rrf/",
+              "note": "Guidelines specify five-county geography, tax status/fiscal sponsorship, urgency, range, six-month limit, rolling portal and excluded uses.",
+              "checkedOn": "2026-10-14"
+            },
+            {
+              "fields": [
+                "programs.0.geography"
+              ],
+              "url": "https://sff.org/what-we-do/funding/rrf/",
+              "checkedOn": "2026-10-16",
+              "note": "Funding requests must serve residents of the five specified Bay Area counties, not all California. Urgency and movement-building tests also apply."
+            }
+          ],
+          "unknowns": [
+            "Whether a temporary pause is introduced after this check",
+            "Case-specific alignment and any current thematic focus"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sff.org/what-we-do/funding/rrf/",
+          "title": "Rapid Response Fund for Movement Building",
+          "checkedOn": "2026-10-14"
+        }
+      ],
+      "researchNotes": "Pilot covers this program only; other funder programs may differ.",
+      "reviewStatus": "program_reviewed",
+      "focus": [],
+      "evidence": []
+    },
+    "sourceWarnings": [],
+    "isPilot": true,
+    "displayProgramId": "sff-rapid-response-movement"
+  }
+}

@@ -4058,11 +4058,12 @@
             "adaptation practitioner organizations",
             "sole adaptation practitioners"
           ],
-          "fiscalSponsorship": "unknown",
+          "fiscalSponsorship": "accepted",
           "requirements": [
             "Team includes a US community organization, local/regional/Tribal government and adaptation practitioner.",
             "Practitioner applies to Registry by LOI deadline and must be accepted before funding; practitioner receives and administers award.",
-            "Community under 300,000 residents, or regional project up to 500,000."
+            "Community under 300,000 residents, or regional project up to 500,000.",
+            "Fiscal sponsorship applies to the adaptation practitioner organization receiving the grant directly."
           ],
           "exclusions": [
             "Direct grants to government agencies"
@@ -4073,16 +4074,16 @@
           "min": 75000,
           "max": 115000,
           "durationMonths": 12,
-          "basis": "current_offer",
+          "basis": "historical",
           "note": "Typical 2027 range, not a guaranteed minimum or universal ceiling."
         },
         "application": {
-          "route": "open",
+          "route": "closed",
           "url": "https://climatesmartcommunity.org/Funding/",
           "opensOn": "2026-10-06",
           "closesOn": "2026-12-18",
           "deadlineInstant": null,
-          "note": "Dated 2027 call extends LOIs and practitioner registry applications to December 18, 2026. Submitted LOIs remain editable; full applications now March 2027, awards start August 2027. Exact cutoff time not published."
+          "note": "The dated extension set December 18, 2026 for the letter of intent and practitioner registry application. That date has passed. No cutoff hour was confirmed. Full proposals in March 2027 are by invitation. Registry acceptance is required for funding."
         },
         "costs": {
           "supported": [
@@ -4119,10 +4120,75 @@
               "unknowns"
             ],
             "note": "Dated 2027 call extends LOIs and practitioner registry applications to December 18, 2026. Submitted LOIs remain editable; full applications now March 2027, awards start August 2027. Exact cutoff time not published."
+          },
+          {
+            "url": "https://climatesmartcommunity.org/Funding/",
+            "fields": [
+              "application.note",
+              "application.closesOn",
+              "unknowns"
+            ],
+            "checkedOn": "2026-12-17",
+            "note": "The notice dates both steps in 2026, specifies the US jurisdictions and rules out direct awards to government agencies."
+          },
+          {
+            "url": "https://crf.smapply.us/prog/csci_2027_application/",
+            "fields": [
+              "unknowns"
+            ],
+            "checkedOn": "2026-12-17",
+            "note": "The displayed 2027 deadline conflicts with the published sequence of application steps."
+          },
+          {
+            "url": "https://docs.google.com/document/d/1gz-C7N-Af02ffkqkMTa4dZrEavdvu2Gt6CjMMnHez4E",
+            "fields": [
+              "applicants.fiscalSponsorship",
+              "applicants.requirements",
+              "unknowns"
+            ],
+            "checkedOn": "2026-12-17",
+            "note": "The linked FAQ explains fiscal sponsorship for the lead practitioner and indirect costs. Read via its plain text export."
+          },
+          {
+            "url": "https://climatesmartcommunity.org/Funding/",
+            "checkedOn": "2026-12-20",
+            "fields": [
+              "application.note",
+              "application.closesOn",
+              "application.route",
+              "award.basis"
+            ],
+            "note": "The dated extension covers both first steps. January 2027 notifications precede invited proposals in March."
+          },
+          {
+            "url": "https://crf.smapply.us/prog/csci_2027_application/",
+            "checkedOn": "2026-12-20",
+            "fields": [
+              "unknowns"
+            ],
+            "note": "The portal displays December 18, 2027 at 8 p.m. EST, inconsistent with the owner’s dated extension and the sequence of steps."
+          },
+          {
+            "url": "https://climatesmartcommunity.org/Registry/",
+            "checkedOn": "2026-12-20",
+            "fields": [
+              "unknowns"
+            ],
+            "note": "The registry asks for three years providing adaptation services and two or three examples."
+          },
+          {
+            "url": "https://climatesmartcommunity.org/home/climate-adaptation-practitioners/",
+            "checkedOn": "2026-12-20",
+            "fields": [
+              "unknowns"
+            ],
+            "note": "The overview allows two years with specialized training. The registry does not describe that exception."
           }
         ],
         "unknowns": [
-          "Fiscal sponsorship not specified; overhead capped 10% of direct costs; full invitation deadline day unannounced."
+          "The portal lists December 18, 2027 at 8 p.m. EST, after its own January and March 2027 milestones. Follow the dated 2026 extension. The cutoff time for 2026 and the exact March deadline remain unconfirmed.",
+          "Confirm how the 10% indirect cost cap on direct expenses applies to the practitioner’s organization.",
+          "The registry requires three years of adaptation services and two or three project examples. The practitioner overview also describes two years with specialized training. Confirm whether that alternative applies."
         ]
       }
     ],
@@ -4141,6 +4207,41 @@
         "url": "https://climatesmartcommunity.org/Funding/",
         "title": "Climate Smart Communities Initiative 2027: freshness review",
         "checkedOn": "2026-12-03"
+      },
+      {
+        "url": "https://climatesmartcommunity.org/Funding/",
+        "title": "CSCI 2027 grant opportunity and deadline extension",
+        "checkedOn": "2026-12-17"
+      },
+      {
+        "url": "https://crf.smapply.us/prog/csci_2027_application/",
+        "title": "Climate Resilience Fund application portal",
+        "checkedOn": "2026-12-17"
+      },
+      {
+        "url": "https://docs.google.com/document/d/1gz-C7N-Af02ffkqkMTa4dZrEavdvu2Gt6CjMMnHez4E",
+        "title": "CSCI applicant FAQs",
+        "checkedOn": "2026-12-17"
+      },
+      {
+        "url": "https://climatesmartcommunity.org/Funding/",
+        "title": "Climate Smart Communities Initiative 2027 funding notice",
+        "checkedOn": "2026-12-20"
+      },
+      {
+        "url": "https://crf.smapply.us/prog/csci_2027_application/",
+        "title": "Climate Resilience Fund application portal",
+        "checkedOn": "2026-12-20"
+      },
+      {
+        "url": "https://climatesmartcommunity.org/Registry/",
+        "title": "Adaptation practitioner registry",
+        "checkedOn": "2026-12-20"
+      },
+      {
+        "url": "https://climatesmartcommunity.org/home/climate-adaptation-practitioners/",
+        "title": "Practitioner overview",
+        "checkedOn": "2026-12-20"
       }
     ],
     "evidence": [
@@ -10264,7 +10365,7 @@
           "opensOn": null,
           "closesOn": null,
           "deadlineInstant": null,
-          "note": "Current application access and dates require confirmation."
+          "note": "If you have not spoken with staff, submit a letter of inquiry. The Endowments aim to reply within 45 days and invite approved applicants to complete a full application. No cutoff was verified."
         },
         "costs": {
           "supported": [
@@ -10285,6 +10386,14 @@
             "url": "https://www.heinz.org/grants/",
             "note": "Reviewed Endowments LOI grant process: Current application access and dates require confirmation. Align with an Endowments strategy.",
             "checkedOn": "2026-10-15"
+          },
+          {
+            "url": "https://www.heinz.org/grants/",
+            "fields": [
+              "application.note"
+            ],
+            "checkedOn": "2026-12-17",
+            "note": "The Endowments explain how applicants without a staff contact can start."
           }
         ],
         "unknowns": [
@@ -10307,6 +10416,11 @@
         "url": "https://www.heinz.org/grants/community-partners-fund",
         "title": "Community Partners Fund closure",
         "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://www.heinz.org/grants/",
+        "title": "The Heinz Endowments, How to Apply for a Grant",
+        "checkedOn": "2026-12-17"
       }
     ],
     "evidence": [
@@ -19983,11 +20097,11 @@
         },
         "application": {
           "route": "open",
-          "url": "https://www.temasekfoundation.org.sg/grant-calls/liveability-sustainability-innovations",
+          "url": "https://www.temasekfoundation.org.sg/grant-calls",
           "opensOn": null,
           "closesOn": null,
           "deadlineInstant": null,
-          "note": "Current page says conducting call and links Intent to Apply; no dated closure displayed."
+          "note": "Use the Intent to Apply form linked from the Liveability & Sustainability Innovations call. No closing date was verified."
         },
         "costs": {
           "supported": [
@@ -20024,6 +20138,15 @@
             "url": "https://www.temasekfoundation.org.sg/grant-calls/liveability-sustainability-innovations",
             "checkedOn": "2026-10-16",
             "note": "Solutions may originate abroad but must benefit, apply or adapt to Singapore. Applicant location in Singapore is a preference, not a mandatory exclusion."
+          },
+          {
+            "url": "https://www.temasekfoundation.org.sg/grant-calls",
+            "fields": [
+              "application.note",
+              "application.url"
+            ],
+            "checkedOn": "2026-12-17",
+            "note": "The old link redirects to the homepage. The grant calls page confirms the active intake."
           }
         ],
         "unknowns": [
@@ -20041,6 +20164,11 @@
         "url": "https://www.temasekfoundation.org.sg/grant-calls/liveability-sustainability-innovations",
         "title": "Liveability & Sustainability Innovations — official program guidance",
         "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://www.temasekfoundation.org.sg/grant-calls",
+        "title": "Temasek Foundation, Grant Calls",
+        "checkedOn": "2026-12-17"
       }
     ],
     "evidence": [
@@ -20343,9 +20471,9 @@
           "route": "inquiry",
           "url": "https://grable.org/apply-for-a-grant/",
           "opensOn": null,
-          "closesOn": "2026-12-10",
+          "closesOn": "2027-04-10",
           "deadlineInstant": null,
-          "note": "Inquiry form first; full proposals only after invitation. Next published inquiry deadline December10,2026 for March2027 decisions."
+          "note": "For July 2027 decisions, submit an inquiry by April 10, 2027. Invited proposals are due May 10. For March decisions, the December 10 inquiry deadline has passed and invited proposals are due January 15, 2027. Summer program requests have separate rolling review from January to April. No cutoff time or zone is stated."
         },
         "costs": {
           "supported": [
@@ -20383,6 +20511,15 @@
             "url": "https://grable.org/apply-for-a-grant/",
             "note": "Greater Pittsburgh is the program focus. Requests from organizations or schools outside southwestern Pennsylvania require an invitation; this exception remains available.",
             "checkedOn": "2026-10-25"
+          },
+          {
+            "url": "https://grable.org/apply-for-a-grant/",
+            "fields": [
+              "application.note",
+              "application.closesOn"
+            ],
+            "checkedOn": "2026-12-17",
+            "note": "The December inquiry deadline passed. The July 2027 decision calendar gives the next general inquiry cutoff."
           }
         ],
         "unknowns": [
@@ -20400,6 +20537,11 @@
         "url": "https://grable.org/apply-for-a-grant/",
         "title": "Children and youth grantmaking — official program guidance",
         "checkedOn": "2026-10-25"
+      },
+      {
+        "url": "https://grable.org/apply-for-a-grant/",
+        "title": "Grable Foundation grant calendar",
+        "checkedOn": "2026-12-17"
       }
     ],
     "evidence": [
@@ -21245,12 +21387,12 @@
           "note": "Collective five-year impact horizon is not an individual grant duration."
         },
         "application": {
-          "route": "unconfirmed",
-          "url": "https://umifund.org/what-we-do/",
+          "route": "relationship",
+          "url": "https://umifund.org/",
           "opensOn": null,
           "closesOn": null,
           "deadlineInstant": null,
-          "note": "Current application access and dates require confirmation."
+          "note": "The fund does not consider unsolicited proposals or individual funding inquiries. No public application window is confirmed."
         },
         "costs": {
           "supported": [
@@ -21273,10 +21415,21 @@
             "url": "https://umifund.org/what-we-do/",
             "note": "Reviewed Climate movement project-support model: Current application access and dates require confirmation. People-powered climate action connecting movements, community organizing and technical/policy actors.",
             "checkedOn": "2026-10-15"
+          },
+          {
+            "url": "https://umifund.org/",
+            "fields": [
+              "application.note",
+              "application.route",
+              "application.url",
+              "unknowns"
+            ],
+            "checkedOn": "2026-12-17",
+            "note": "UMI Fund says it cannot consider unsolicited proposals or respond to funding inquiries."
           }
         ],
         "unknowns": [
-          "Public applicant access, legal/sponsor rules, award range and intake dates unknown."
+          "Partner selection, legal and sponsorship rules, award range and future dates."
         ]
       }
     ],
@@ -21290,6 +21443,11 @@
         "url": "https://umifund.org/what-we-do/",
         "title": "Climate movement project-support model — official program guidance",
         "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://umifund.org/",
+        "title": "Urban Movement Innovation Fund, funding policy",
+        "checkedOn": "2026-12-17"
       }
     ],
     "evidence": [

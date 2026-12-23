@@ -1,0 +1,412 @@
+{
+  "version": 2,
+  "id": "2026-12-17-freshness-068",
+  "fundId": "recAZhC8LmcCyhMB2",
+  "programId": "communities-grant",
+  "reviewedOn": "2026-12-17",
+  "reason": "The program guide limits the round by available funds.",
+  "changedFields": [
+    "application",
+    "evidence"
+  ],
+  "changedPaths": [
+    "application.note"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        "https://ernestcooktrust.org.uk/wp-content/uploads/Communities-Grant-06.2026-1.pdf"
+      ]
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Page says currently accepting applications; closing date not stated in reviewed overview.",
+      "after": "The 2026/27 guide lists 40 grants. Applications close when the funds run out. Check availability before applying. No fixed deadline is published."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Page says currently accepting applications; closing date not stated in reviewed overview.",
+      "after": "The 2026/27 guide lists 40 grants. Applications close when the funds run out. Check availability before applying. No fixed deadline is published."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        1,
+        "application",
+        "note"
+      ],
+      "before": "Page says currently accepting applications; closing date not stated in reviewed overview.",
+      "after": "The 2026/27 guide lists 40 grants. Applications close when the funds run out. Check availability before applying. No fixed deadline is published."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        1,
+        "evidence"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://ernestcooktrust.org.uk/wp-content/uploads/Communities-Grant-06.2026-1.pdf",
+          "fields": [
+            "application.note"
+          ],
+          "checkedOn": "2026-12-17",
+          "note": "The program guide limits the round by available funds."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 3,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://ernestcooktrust.org.uk/wp-content/uploads/Communities-Grant-06.2026-1.pdf",
+          "title": "Ernest Cook Trust, Communities Grant guidance",
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "356dc31567222ca96b15d61fcc05e8a331c21c1322b82124d83b4a94e061d4a6",
+  "sources": [
+    {
+      "url": "https://ernestcooktrust.org.uk/wp-content/uploads/Communities-Grant-06.2026-1.pdf",
+      "title": "Ernest Cook Trust, Communities Grant guidance",
+      "checkedOn": "2026-12-17"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/expanded-2.json",
+      "keys": [
+        162,
+        "programs",
+        1
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Page says currently accepting applications; closing date not stated in reviewed overview.",
+          "after": "The 2026/27 guide lists 40 grants. Applications close when the funds run out. Check availability before applying. No fixed deadline is published."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://ernestcooktrust.org.uk/wp-content/uploads/Communities-Grant-06.2026-1.pdf",
+              "fields": [
+                "application.note"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "The program guide limits the round by available funds."
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "d5f2543ee99fe5ca8d5ae5c759386850cc94269bde7d734b48e99f148840d3ed",
+      "afterSha256": "b7519692770554733a3ff81b5d7518b24ccc220613944eb6780931bd419957ab"
+    },
+    {
+      "path": "research/expanded-2.json",
+      "keys": [
+        162,
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 3,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://ernestcooktrust.org.uk/wp-content/uploads/Communities-Grant-06.2026-1.pdf",
+              "title": "Ernest Cook Trust, Communities Grant guidance",
+              "checkedOn": "2026-12-17"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "4ee69ab3a55f2d46770a9940816f6db27b2850de3b1bbd42d9a7e62793e0c0d9",
+      "afterSha256": "3508a0a27edb75dbe27cbc2c312f69307fb96390a99965410096096d8d10c448"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/expanded-2.json": "1c8a148bc20cb5176754e6f0061aa06ff73aaf1c1f8d2cf82bd7d6825045b211"
+  },
+  "expectedFundSha256": "faa9296960464a6cb1138ea753b7dc419ad3ece75306062acbc63b1a7c32fde6",
+  "priorFundRecord": {
+    "id": "recAZhC8LmcCyhMB2",
+    "name": "The Ernest Cook Trust",
+    "displayName": "The Ernest Cook Trust",
+    "program": "Communities Grant",
+    "description": "The Ernest Cook Trust supports outdoor learning, access to nature and environmental engagement for young people in the UK.",
+    "descriptionBasis": "primary",
+    "sectors": [],
+    "regions": [],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://ernestcooktrust.org.uk/grants/",
+    "evidenceUrl": "https://ernestcooktrust.org.uk/grants/",
+    "additionalSources": [
+      "https://ernestcooktrust.org.uk/wp-content/uploads/Communities-Grant-06.2026-1.pdf",
+      "https://ernestcooktrust.org.uk/wp-content/uploads/OLLGrant-10.2026-for-expressions-of-interest.pdf"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "open",
+    "accessDetail": "Page says currently accepting applications; closing date not stated in reviewed overview.",
+    "amount": "GBP 500 Communities Grant; current overview lists no closing date.",
+    "timing": "Page says currently accepting applications; closing date not stated in reviewed overview.",
+    "deadlineDate": null,
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [
+      "Website blank",
+      "Application information blank",
+      "Sparse record"
+    ],
+    "fieldsFilled": 1,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "recAZhC8LmcCyhMB2",
+      "researchedOn": "2026-10-15",
+      "name": "The Ernest Cook Trust",
+      "summary": "The Ernest Cook Trust supports outdoor learning, access to nature and environmental engagement for young people in the UK.",
+      "themes": [],
+      "regions": [],
+      "focus": [
+        "Outdoor learning",
+        "Young people",
+        "Nature access"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "outdoor-learning-leader-grant",
+          "name": "Outdoor Learning Leader Grant",
+          "instrument": "grant",
+          "focus": [
+            "Outdoor learning",
+            "Environmental engagement"
+          ],
+          "beneficiaries": [
+            "Young people"
+          ],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Specified postcodes and catchment areas of the UK; full location list must be checked.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Charities",
+              "Nonprofit organizations"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "GBP",
+            "min": null,
+            "max": null,
+            "durationMonths": 36,
+            "basis": "current_offer",
+            "note": "Up to £20,000 per year for up to three years. Annual cap retained as stated; no total per-grant ceiling inferred."
+          },
+          "application": {
+            "route": "inquiry",
+            "url": "https://ernestcooktrust.org.uk/wp-content/uploads/OLLGrant-10.2026-for-expressions-of-interest.pdf",
+            "opensOn": null,
+            "closesOn": "2026-10-30",
+            "deadlineInstant": "2026-10-30T17:00:00Z",
+            "note": "Expression of Interest due 30 October 2026 at 5pm UK time; successful applicants are invited to the full application."
+          },
+          "costs": {
+            "supported": [
+              "Outdoor Learning Leader role"
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.focus",
+                "programs.0.beneficiaries",
+                "programs.0.geography",
+                "programs.0.applicants",
+                "programs.0.award",
+                "programs.0.application",
+                "programs.0.costs"
+              ],
+              "url": "https://ernestcooktrust.org.uk/grants/",
+              "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "fields": [
+                "programs.0.applicants"
+              ],
+              "url": "https://ernestcooktrust.org.uk/wp-content/uploads/OLLGrant-10.2026-for-expressions-of-interest.pdf",
+              "checkedOn": "2026-10-16",
+              "note": "This programme explicitly excludes organisations based outside the UK. Specific postcode eligibility and governance requirements remain."
+            },
+            {
+              "fields": [
+                "programs.0.geography"
+              ],
+              "url": "https://ernestcooktrust.org.uk/wp-content/uploads/OLLGrant-10.2026-for-expressions-of-interest.pdf",
+              "checkedOn": "2026-10-16",
+              "note": "Work must directly benefit individuals or groups within the specified UK postcode areas. This is a benefit rule, not a blanket ban on every activity outside the UK."
+            },
+            {
+              "fields": [
+                "programs.0.application"
+              ],
+              "url": "https://ernestcooktrust.org.uk/wp-content/uploads/OLLGrant-10.2026-for-expressions-of-interest.pdf",
+              "checkedOn": "2026-10-16",
+              "note": "Current official programme guide specifies a two-stage EOI then invited application and 30 October 5pm deadline."
+            }
+          ],
+          "unknowns": [
+            "Full eligibility and fiscal sponsorship must be confirmed with the funder."
+          ]
+        },
+        {
+          "id": "communities-grant",
+          "name": "Communities Grant",
+          "instrument": "grant",
+          "focus": [
+            "Outdoor learning",
+            "Nature access"
+          ],
+          "beneficiaries": [
+            "Young people ages 11–19"
+          ],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Specified postcodes and catchment areas of the UK.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Charities",
+              "Nonprofit organizations"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "GBP",
+            "min": 500,
+            "max": 500,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "GBP 500 Communities Grant; current overview lists no closing date."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://ernestcooktrust.org.uk/grants/",
+            "opensOn": null,
+            "closesOn": null,
+            "deadlineInstant": null,
+            "note": "Page says currently accepting applications; closing date not stated in reviewed overview."
+          },
+          "costs": {
+            "supported": [
+              "Community green spaces",
+              "Transport",
+              "Clothing"
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.1.focus",
+                "programs.1.beneficiaries",
+                "programs.1.geography",
+                "programs.1.applicants",
+                "programs.1.award",
+                "programs.1.application",
+                "programs.1.costs"
+              ],
+              "url": "https://ernestcooktrust.org.uk/grants/",
+              "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "fields": [
+                "programs.1.applicants"
+              ],
+              "url": "https://ernestcooktrust.org.uk/wp-content/uploads/Communities-Grant-06.2026-1.pdf",
+              "checkedOn": "2026-10-16",
+              "note": "This programme explicitly excludes organisations based outside the UK. Specific postcode eligibility and governance requirements remain."
+            }
+          ],
+          "unknowns": [
+            "Full eligibility and fiscal sponsorship must be confirmed with the funder."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ernestcooktrust.org.uk/grants/",
+          "title": "The Ernest Cook Trust — official source",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://ernestcooktrust.org.uk/wp-content/uploads/Communities-Grant-06.2026-1.pdf",
+          "title": "Official programme eligibility guidance",
+          "checkedOn": "2026-10-16"
+        },
+        {
+          "url": "https://ernestcooktrust.org.uk/wp-content/uploads/OLLGrant-10.2026-for-expressions-of-interest.pdf",
+          "title": "Official programme eligibility guidance",
+          "checkedOn": "2026-10-16"
+        }
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus"
+          ],
+          "url": "https://ernestcooktrust.org.uk/grants/",
+          "note": "The Ernest Cook Trust supports outdoor learning, access to nature and environmental engagement for young people in the UK.",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": ""
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "communities-grant"
+  }
+}

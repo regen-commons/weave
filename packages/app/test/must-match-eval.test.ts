@@ -27,7 +27,7 @@ test("the suite is still the one the rubric wrote: Green Goods and Tech and Sun 
   assert.deepEqual([partner("P-01").entry, partner("P-01").must], ["gg-need-pilots", ["tech-and-sun"]]);
   assert.deepEqual([partner("P-03").entry, partner("P-03").must], ["tas-need-record", ["green-goods"]]);
   assert.deepEqual(suite.funds.find((pair) => pair.id === "F-01")!.must, [
-    "local-all-on::all-on-challenge-2026", "local-rogeap::rogeap-ctf-round4", "local-rea::rea-dares", "local-ekoenergy::ekoenergy-climate-fund",
+    "local-aecf::aecf-nigeria-window-3-1", "local-rogeap::rogeap-ctf-round4", "local-rea::rea-dares", "local-ieee-smart-village::ieee-smart-village-funding",
   ]);
   assert.ok(suite.partners.filter(({ mustNot }) => mustNot?.length).length >= 2, "keyword traps stay in the suite");
 });
