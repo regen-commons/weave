@@ -1,6 +1,6 @@
 # Keeping Funding Commons current
 
-Two scheduled routines keep the funder catalog current: discovery on Mondays and a
+The funding catalog has a daily deadline monitor, discovery on Mondays and a
 freshness review on Thursdays. Their workflow lives in the
 [catalog-research skill](../.claude/skills/catalog-research/SKILL.md), with its
 [search playbook](../.claude/skills/catalog-research/search-playbook.md) and
@@ -9,13 +9,14 @@ This page covers how the routines are run and what the first historical search d
 
 ## How the routines run
 
-Both are standalone Codex routines saved on the maintainer's computer, set for 9:00
-a.m. Pacific with **GPT-6 Astra with extra-high reasoning** (`gpt-6-astra`, `xhigh`).
-They are local schedules, separate from the website: the computer and the app must be
-running. The text they are saved with is in
-[routine prompts](../.claude/skills/catalog-research/routine-prompts.md).
+The intended Pacific schedule is 7 a.m. daily for deadlines and 9 a.m. Monday
+and Thursday for catalog work. Verify activation, next run and last completion
+in the scheduler. The website does not run these tasks. The
+[routine prompts](../.claude/skills/catalog-research/routine-prompts.md) describe
+each task. Check the [feed instructions](../.claude/skills/catalog-research/search-playbook.md#feed-collection)
+before the first Monday run and after moving the scheduler to another machine.
 
-Each run proposes changes through a draft pull request labeled `automated/codex`. A
+The monitor reports changes. Weekly runs propose revisions through a draft pull request labeled `automated/codex`. A
 person reviews and merges it. A routine does not merge, deploy or promote to
 production, submit applications or contact funders. A missed or failed run must not
 advance verification dates.

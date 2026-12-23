@@ -10,9 +10,12 @@ const data=json('dist/data/program-conditions.json'), conditions=data.conditions
 const now=new Date('2026-10-16T12:00:00Z');
 const project=normalizeProject({id:'test',name:'Test project',description:'Solar energy and clean electricity',tags:['solar energy'],workCountries:['NG'],benefitCountries:['NG']});
 function rank(fs, p=project, scores=null, cs=conditions, rs=rules, date=now){return rankFunds(fs,p,createLexicalIndex(fs),rs,scores,date,cs);}
-function only(fid,pid){const f=structuredClone(funds.find(f=>f.id===fid));f.enrichment.programs=f.enrichment.programs.filter(p=>p.id===pid);return f;}
-const itf=only('rec7BaQRplxUJvmmS','thrive-grants-2026-cycle');
-const history=conditions.find(c=>c.fundId===itf.id&&c.programId==='thrive-grants-2026-cycle'&&c.category==='history');
+function only(fid,pid,source=funds){const f=structuredClone(source.find(f=>f.id===fid));f.enrichment.programs=f.enrichment.programs.filter(p=>p.id===pid);return f;}
+// These October examples need the conditions from before the two ITF rounds closed.
+const octoberFunds=catalogBeforeFreshness({funds}).funds;
+const octoberChecks=inputBeforeFreshness('research/program-conditions.json',data).conditions;
+const itf=only('rec7BaQRplxUJvmmS','thrive-grants-2026-cycle',octoberFunds);
+const history=octoberChecks.find(c=>c.fundId===itf.id&&c.programId==='thrive-grants-2026-cycle'&&c.category==='history');
 const semantic=fs=>Object.fromEntries(corpusDocuments(fs).map(d=>[d.id,.9]));
 test('sourced conditions validate and cannot silently use a namesake, missing programme or unretained URL',()=>{
  assert.ok(validConditions(data,funds));
@@ -21,7 +24,7 @@ test('sourced conditions validate and cannot silently use a namesake, missing pr
  assert.equal(validConditions({...data,conditions:[conditions[0],conditions[0]]},funds),false);
 });
 test('leadership and previous grants stay unknown; thematic similarity never satisfies them',()=>{
- const m=rank([itf],project,semantic([itf]))[0];
+ const m=rank([itf],project,semantic([itf]),octoberChecks)[0];
  assert.ok(m.score<=39);assert.equal(m.eligibility.status,'needs_confirmation');
  const checks=m.eligibility.programs[0].checks.filter(c=>c.field==='condition');
  assert.ok(checks.some(c=>c.category==='history'&&c.missing));
@@ -31,19 +34,19 @@ test('leadership and previous grants stay unknown; thematic similarity never sat
 test('explicit failure of THRIVE history is a programme conflict, not an invented identity fact',()=>{
  assert.ok(history);
  const p=normalizeProject({...project,programAnswers:{[conditionKey(history)]:{answer:'no',sourceCheckedOn:history.checkedOn}}});
- const thrive=rank([itf],p,semantic([itf]))[0];
+ const thrive=rank([itf],p,semantic([itf]),octoberChecks)[0];
  assert.equal(thrive.score,0);assert.equal(thrive.eligibility.status,'conflict');
- const seed=only(itf.id,'seed-grants-2026-cycle');
- assert.equal(rank([seed],p,semantic([seed]))[0].eligibility.status,'needs_confirmation');
+ const seed=only(itf.id,'seed-grants-2026-cycle',octoberFunds);
+ assert.equal(rank([seed],p,semantic([seed]),octoberChecks)[0].eligibility.status,'needs_confirmation');
 });
 test('yes answers are self-reported, invalidated on source changes, and never assert full eligibility',()=>{
- const cs=conditions.filter(c=>c.fundId===itf.id&&c.programId===itf.enrichment.programs[0].id);
+ const cs=octoberChecks.filter(c=>c.fundId===itf.id&&c.programId===itf.enrichment.programs[0].id);
  const p=normalizeProject({...project,programAnswers:Object.fromEntries(cs.map(c=>[conditionKey(c),{answer:'yes',sourceCheckedOn:c.checkedOn}]))});
- const m=rank([itf],p,semantic([itf]))[0];
+ const m=rank([itf],p,semantic([itf]),octoberChecks)[0];
  assert.equal(m.eligibility.status,'needs_confirmation');assert.ok(m.eligibility.programs[0].checks.filter(c=>c.field==='condition').every(c=>c.outcome==='self_reported'));
  const changed=cs.map(c=>({...c,checkedOn:'2026-10-17'}));
  assert.ok(rank([itf],p,semantic([itf]),changed,[],new Date('2026-10-18'))[0].score<=39);
- const later=rank([itf],{...p,programAnswers:{[conditionKey(history)]:{answer:'no',sourceCheckedOn:history.checkedOn}}},semantic([itf]),conditions,[],new Date('2027-10-18'))[0];
+ const later=rank([itf],{...p,programAnswers:{[conditionKey(history)]:{answer:'no',sourceCheckedOn:history.checkedOn}}},semantic([itf]),octoberChecks,[],new Date('2027-10-18'))[0];
  assert.equal(later.eligibility.status,'needs_confirmation');
 });
 test('selection priorities never become hard exclusions',()=>{
@@ -65,7 +68,7 @@ test('answers stay out of embeddings and round-trip with favorites; material edi
 });
 test('scores are bounded integers, account for every point, apply every stated cap and order monotonically',()=>{
  const ranked=rank(funds,project,semantic(funds));
- assert.equal(ranked.length,704);
+ assert.equal(ranked.length,1042);
  for(const [i,m] of ranked.entries()){
   assert.ok(Number.isInteger(m.score)&&m.score>=0&&m.score<=100);
   assert.equal(m.rawScore,Object.values(m.breakdown).reduce((a,b)=>a+b,0));

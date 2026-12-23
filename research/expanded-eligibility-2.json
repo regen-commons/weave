@@ -28,30 +28,6 @@
       "checkedOn": "2026-10-15"
     },
     {
-      "fundId": "rec7BaQRplxUJvmmS",
-      "programId": "seed-grants-2026-cycle",
-      "field": "applicantType",
-      "operator": "exclude",
-      "values": [
-        "individual"
-      ],
-      "reason": "The SEED eligibility policy supports organizations, collectives and informal groups, not individuals. Assess a sponsored project using its actual applicant; trans leadership and movement-building requirements remain manual.",
-      "sourceUrl": "https://www.transfund.org/apply-for-a-grant",
-      "checkedOn": "2026-10-15"
-    },
-    {
-      "fundId": "rec7BaQRplxUJvmmS",
-      "programId": "thrive-grants-2026-cycle",
-      "field": "applicantType",
-      "operator": "exclude",
-      "values": [
-        "individual"
-      ],
-      "reason": "The THRIVE eligibility policy supports organizations, collectives and informal groups, not individuals. Prior-grantee status, leadership and budget requirements still need review.",
-      "sourceUrl": "https://www.transfund.org/apply-for-a-grant",
-      "checkedOn": "2026-10-15"
-    },
-    {
       "fundId": "recfLiFW4SULFflVi",
       "programId": "strategic-invention-grantmaking",
       "field": "applicantType",
@@ -218,18 +194,6 @@
       ],
       "reason": "The official FAQ expressly says Schusterman does not provide grants to individuals. Invitation and portfolio fit remain necessary manual checks.",
       "sourceUrl": "https://www.schusterman.org/who-we-are/faqs",
-      "checkedOn": "2026-10-15"
-    },
-    {
-      "fundId": "rec9ZobZCM5SshLLF",
-      "programId": "liberia-feminist-agroecology-and-community-forests-2026",
-      "field": "workCountries",
-      "operator": "only",
-      "values": [
-        "LR"
-      ],
-      "reason": "This specific October 2026 call funds feminist agroecology and community forests in Liberia. General Siemenpuu programs elsewhere are distinct; registration, themes, cofinance and community consent still require review.",
-      "sourceUrl": "https://siemenpuu.org/wp-content/uploads/2026/10/Siemenpuu-Call-for-Project-Concept-Papers-in-Liberia.pdf",
       "checkedOn": "2026-10-15"
     },
     {

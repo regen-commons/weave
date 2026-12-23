@@ -1,0 +1,535 @@
+{
+  "version": 2,
+  "id": "2026-12-17-freshness-139",
+  "fundId": "local-prezenti",
+  "programId": "prezenti-anchor-2026",
+  "reviewedOn": "2026-12-17",
+  "reason": "Separate the minimum transaction evidence requested by the form from the published award tiers.",
+  "changedFields": [
+    "applicants",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "applicants.requirements",
+    "unknowns"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 0,
+      "removed": [],
+      "added": [
+        "https://anchor.prezenti.xyz/",
+        "https://www.prezenti.xyz/grants"
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "applicants",
+        "requirements"
+      ],
+      "at": 0,
+      "removed": [
+        "Demonstrate real usage and a path to Celo transaction or protocol revenue growth"
+      ],
+      "added": [
+        "Show real usage and a path to Celo transaction or revenue growth. Provide evidence of at least 5,000 daily transactions using a two-week moving average."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://anchor.prezenti.xyz/",
+          "fields": [
+            "applicants.requirements",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-17",
+          "note": "The form requires usage evidence and lists its first stage above 5,000 transactions."
+        },
+        {
+          "url": "https://www.prezenti.xyz/grants",
+          "fields": [
+            "unknowns",
+            "applicants.requirements"
+          ],
+          "checkedOn": "2026-12-17",
+          "note": "The published funding tiers begin at 10,000 daily transactions."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "unknowns"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        "The form says at least 5,000 but its first stage says more than 5,000. Published funding tiers start at 10,000. Confirm treatment of lower volumes."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://anchor.prezenti.xyz/",
+          "title": "Prezenti Anchor application",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.prezenti.xyz/grants",
+          "title": "Prezenti grants and funding tiers",
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "d4432953d9344de4f8faa8c1d7b6b4577bb8592b67a6c41860fea13f879c2a87",
+  "sources": [
+    {
+      "url": "https://anchor.prezenti.xyz/",
+      "title": "Prezenti Anchor application",
+      "checkedOn": "2026-12-17"
+    },
+    {
+      "url": "https://www.prezenti.xyz/grants",
+      "title": "Prezenti grants and funding tiers",
+      "checkedOn": "2026-12-17"
+    }
+  ],
+  "screening": {
+    "conditions": [
+      {
+        "id": "prezenti-anchor-2026-dec17-1",
+        "fundId": "local-prezenti",
+        "programId": "prezenti-anchor-2026",
+        "category": "manual",
+        "requirement": "Provide evidence of daily transactions over two weeks. The form asks for at least 5,000 per day. Confirm the exact boundary and award tier.",
+        "sourceUrl": "https://anchor.prezenti.xyz/",
+        "checkedOn": "2026-12-17",
+        "kind": "prerequisite"
+      }
+    ],
+    "rules": []
+  },
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        40,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "applicants",
+            "requirements"
+          ],
+          "at": 0,
+          "removed": [
+            "Demonstrate real usage and a path to Celo transaction or protocol revenue growth"
+          ],
+          "added": [
+            "Show real usage and a path to Celo transaction or revenue growth. Provide evidence of at least 5,000 daily transactions using a two-week moving average."
+          ]
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 1,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://anchor.prezenti.xyz/",
+              "fields": [
+                "applicants.requirements",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "The form requires usage evidence and lists its first stage above 5,000 transactions."
+            },
+            {
+              "url": "https://www.prezenti.xyz/grants",
+              "fields": [
+                "unknowns",
+                "applicants.requirements"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "The published funding tiers begin at 10,000 daily transactions."
+            }
+          ]
+        },
+        {
+          "keys": [
+            "unknowns"
+          ],
+          "at": 2,
+          "removed": [],
+          "added": [
+            "The form says at least 5,000 but its first stage says more than 5,000. Published funding tiers start at 10,000. Confirm treatment of lower volumes."
+          ]
+        }
+      ],
+      "beforeSha256": "798e0a658731236e5757f7a40eb6ed0edbd97ef70bbffa012f9d18fa8fee5bab",
+      "afterSha256": "138788203b5b1d682facdb7b2ceed07f8bd6545e5c483197fc37ed38c443df91"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        40,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 1,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://anchor.prezenti.xyz/",
+              "title": "Prezenti Anchor application",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://www.prezenti.xyz/grants",
+              "title": "Prezenti grants and funding tiers",
+              "checkedOn": "2026-12-17"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "200b1b82df8eaaff522fc518db5d6e7c5fdcf2e7361cd846f1618d7d102c4c71",
+      "afterSha256": "04e8c15b1ad873755b47e3375cc69508f565464f87eedf9dcc0eae0a92befb50"
+    },
+    {
+      "path": "research/program-conditions.json",
+      "keys": [
+        "conditions"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 112,
+          "removed": [
+            {
+              "id": "prezenti-anchor-2026-requirement-1",
+              "fundId": "local-prezenti",
+              "programId": "prezenti-anchor-2026",
+              "category": "manual",
+              "kind": "prerequisite",
+              "requirement": "Demonstrate real usage and a path to Celo transaction or protocol revenue growth",
+              "sourceUrl": "https://www.prezenti.xyz/",
+              "checkedOn": "2026-10-29"
+            }
+          ],
+          "added": []
+        },
+        {
+          "keys": [],
+          "at": 243,
+          "removed": [],
+          "added": [
+            {
+              "id": "prezenti-anchor-2026-dec17-1",
+              "fundId": "local-prezenti",
+              "programId": "prezenti-anchor-2026",
+              "category": "manual",
+              "requirement": "Provide evidence of daily transactions over two weeks. The form asks for at least 5,000 per day. Confirm the exact boundary and award tier.",
+              "sourceUrl": "https://anchor.prezenti.xyz/",
+              "checkedOn": "2026-12-17",
+              "kind": "prerequisite"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "bada5a265567b541d064e48c4cc30383f04b60583ff723409ac5d4f23a2e3ae6",
+      "afterSha256": "1992b69db47a243b47d106c9296abf5769c0bb323ee966be586891f960e5b3e6"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/program-conditions.json": "155f8d1f6e177ec2b85f621049ac7e945d2ba4b8f9a45ed35d97a3c86cad7ebc",
+    "research/supplemental-funders.json": "48babb5ce183c8358802702f98ecb08eec31c947c16cd29f80e8c75b314671e2"
+  },
+  "expectedFundSha256": "b6cb5cf59ea6f5680b32c10943da71c801275606070a9c20e26067dd29144fd3",
+  "priorFundRecord": {
+    "id": "local-prezenti",
+    "name": "Prezenti",
+    "displayName": "Prezenti",
+    "program": "Anchor Pool: 2026",
+    "description": "Funding and support for Celo applications. See each program for availability, conditions and unresolved terms.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Celo applications"
+    ],
+    "regions": [],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://www.prezenti.xyz/",
+    "evidenceUrl": "https://www.prezenti.xyz/",
+    "additionalSources": [],
+    "sourceUrl": "https://www.prezenti.xyz/",
+    "access": "open",
+    "accessDetail": "Dated 2026 call overrides the stale Season 3 closed banner. Date-only cutoff; time and timezone unverified.",
+    "amount": "Stage 2 (10k–100k daily transactions): approximately 25k USDm; Stage 3 (100k–500k): approximately 50k; Stage 4: case-specific. Token amounts are not USD bounds.",
+    "timing": "Dated 2026 call overrides the stale Season 3 closed banner. Date-only cutoff; time and timezone unverified.",
+    "deadlineDate": "2026-12-29",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-29",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "history-verification-2026-10-29",
+      "candidateId": "history-lead-005",
+      "upstreamRecordId": null,
+      "aliases": "Prezenti"
+    },
+    "enrichment": {
+      "sourceRecordId": "local-prezenti",
+      "researchedOn": "2026-10-29",
+      "name": "Prezenti",
+      "summary": "Funding and support for Celo applications. See each program for availability, conditions and unresolved terms.",
+      "themes": [
+        "Celo applications"
+      ],
+      "regions": [],
+      "programs": [
+        {
+          "id": "prezenti-anchor-2026",
+          "name": "Anchor Pool: 2026",
+          "instrument": "grant",
+          "focus": [
+            "Celo applications"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "No exhaustive applicant or work-country eligibility list established.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Demonstrate real usage and a path to Celo transaction or protocol revenue growth"
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "not_stated",
+            "note": "Stage 2 (10k–100k daily transactions): approximately 25k USDm; Stage 3 (100k–500k): approximately 50k; Stage 4: case-specific. Token amounts are not USD bounds."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://www.prezenti.xyz/",
+            "opensOn": "2026-08-12",
+            "closesOn": "2026-12-29",
+            "deadlineInstant": null,
+            "note": "Dated 2026 call overrides the stale Season 3 closed banner. Date-only cutoff; time and timezone unverified."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "focus",
+                "application",
+                "applicants",
+                "award"
+              ],
+              "url": "https://www.prezenti.xyz/",
+              "note": "Official program evidence for the stated terms; limits and source conflicts remain in application notes and unknowns.",
+              "checkedOn": "2026-10-29"
+            }
+          ],
+          "unknowns": [
+            "Final award, cutoff time and legal eligibility",
+            "Fiscal sponsorship not established"
+          ]
+        },
+        {
+          "id": "prezenti-boost",
+          "name": "Boost Pool",
+          "instrument": "grant",
+          "focus": [
+            "Celo ecosystem migration"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "No exhaustive applicant or work-country eligibility list established.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Invitation; demonstrated traction in another ecosystem"
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "not_stated",
+            "note": ""
+          },
+          "application": {
+            "route": "restricted",
+            "url": "https://www.prezenti.xyz/",
+            "opensOn": null,
+            "closesOn": null,
+            "deadlineInstant": null,
+            "note": "Invitation-only onboarding with Celo Core Co."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "focus",
+                "application",
+                "applicants"
+              ],
+              "url": "https://www.prezenti.xyz/",
+              "note": "Official program evidence for the stated terms; limits and source conflicts remain in application notes and unknowns.",
+              "checkedOn": "2026-10-29"
+            }
+          ],
+          "unknowns": [
+            "Award and invitation timing",
+            "Fiscal sponsorship not established"
+          ]
+        },
+        {
+          "id": "prezenti-frontier-2026",
+          "name": "Frontier Pool: 2026",
+          "instrument": "grant",
+          "focus": [
+            "Celo AI infrastructure"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "No exhaustive applicant or work-country eligibility list established.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Celo mainnet deployment used by builders or agents; ERC-8004 and Self Protocol Agent ID compliance"
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "not_stated",
+            "note": "15k+ USDm; token-denominated funding."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://www.prezenti.xyz/",
+            "opensOn": "2026-08-12",
+            "closesOn": "2026-12-29",
+            "deadlineInstant": null,
+            "note": "2026 intake; date-only cutoff. Open-source work preferred."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "focus",
+                "application",
+                "applicants",
+                "award"
+              ],
+              "url": "https://www.prezenti.xyz/",
+              "note": "Official program evidence for the stated terms; limits and source conflicts remain in application notes and unknowns.",
+              "checkedOn": "2026-10-29"
+            }
+          ],
+          "unknowns": [
+            "Final award and cutoff timezone",
+            "Fiscal sponsorship not established"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.prezenti.xyz/",
+          "title": "Anchor Pool — 2026",
+          "checkedOn": "2026-10-29"
+        }
+      ],
+      "researchNotes": "Public official-source review of historical leads. This records the named programs only; closed rounds and unresolved terms remain explicit.",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Celo applications"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://www.prezenti.xyz/",
+          "note": "Official program scope; detailed terms are attached to each program.",
+          "checkedOn": "2026-10-29"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "prezenti-anchor-2026"
+  }
+}

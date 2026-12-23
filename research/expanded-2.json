@@ -483,7 +483,7 @@
         "geography": {
           "workCountries": [],
           "applicantCountries": [],
-          "scope": "Europe and the Mediterranean; full geographic eligibility requires checking the current FAQ.",
+          "scope": "Projects must focus on impact in Europe. Most delivery and spending must take place in Council of Europe member states or Kosovo.",
           "exclusions": []
         },
         "applicants": {
@@ -508,12 +508,12 @@
           "note": "Normally up to €300,000 and no more than 75% of total project cost; minimum not stated."
         },
         "application": {
-          "route": "unconfirmed",
+          "route": "inquiry",
           "url": "https://allianzfoundation.org/idea-portal/",
           "opensOn": null,
           "closesOn": null,
           "deadlineInstant": null,
-          "note": "Idea portal and FAQ reviewed; a precise closing date was not verified."
+          "note": "Submit a short concept note through the Idea Portal. Check the current priorities before applying. No closing date was verified."
         },
         "costs": {
           "supported": [
@@ -537,10 +537,21 @@
             "url": "https://allianzfoundation.org/idea-portal/",
             "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
             "checkedOn": "2026-10-15"
+          },
+          {
+            "url": "https://allianzfoundation.org/idea-portal/",
+            "fields": [
+              "application.route",
+              "application.note",
+              "geography.scope",
+              "unknowns"
+            ],
+            "checkedOn": "2026-12-17",
+            "note": "The first step is a concept note. The geographic rule concerns where activities and spending take place."
           }
         ],
         "unknowns": [
-          "Full eligibility and fiscal sponsorship must be confirmed with the funder."
+          "Confirm the project’s geographic fit and any fiscal sponsorship arrangements."
         ]
       }
     ],
@@ -549,6 +560,11 @@
         "url": "https://allianzfoundation.org/idea-portal/",
         "title": "Allianz Foundation — official source",
         "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://allianzfoundation.org/idea-portal/",
+        "title": "Allianz Foundation, Idea Portal and FAQ",
+        "checkedOn": "2026-12-17"
       }
     ],
     "evidence": [
@@ -7401,16 +7417,16 @@
           "min": null,
           "max": 400000,
           "durationMonths": null,
-          "basis": "current_offer",
+          "basis": "historical",
           "note": "Maximum EUR 400,000 per selected project; EUR 2 million is the total 2026 allocation."
         },
         "application": {
-          "route": "open",
+          "route": "closed",
           "url": "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
           "opensOn": null,
           "closesOn": "2026-12-10",
           "deadlineInstant": null,
-          "note": "Initial abstract then supported executive-proposal development; closing may change with remaining resources."
+          "note": "The published December 10, 2026 deadline has passed. The funder allowed changes based on available resources. No later date appeared in the notice."
         },
         "costs": {
           "supported": [],
@@ -7430,6 +7446,16 @@
             "url": "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
             "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
             "checkedOn": "2026-10-15"
+          },
+          {
+            "url": "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+            "checkedOn": "2026-12-16",
+            "fields": [
+              "application.route",
+              "application.note",
+              "award.basis"
+            ],
+            "note": "The published December 10, 2026 deadline has passed. The funder allowed changes based on available resources. No later date appeared in the notice."
           }
         ],
         "unknowns": [
@@ -7448,6 +7474,11 @@
         "url": "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
         "title": "Beni confiscati alle mafie — 2026 initiative — official policy",
         "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://www.fondazioneconilsud.it/bandi/iniziativa-2026-per-la-valorizzazione-dei-beni-confiscati-alle-mafie/",
+        "checkedOn": "2026-12-16",
+        "title": "Fondazione Con Il Sud funding notice"
       }
     ],
     "evidence": [
@@ -9024,11 +9055,29 @@
             "url": "https://support.globalgiving.org/hc/en-us/articles/360026469171-What-is-a-fiscal-sponsor",
             "note": "Both sponsor and project must complete applications; GlobalGiving does not provide/find sponsors.",
             "checkedOn": "2026-10-15"
+          },
+          {
+            "url": "https://support.globalgiving.org/hc/en-us/articles/360026469131-I-am-not-a-registered-nonprofit-organization-Can-I-still-apply-for-GlobalGiving",
+            "fields": [
+              "unknowns"
+            ],
+            "checkedOn": "2026-12-17",
+            "note": "The general guidance asks applicants to obtain nonprofit registration first."
+          },
+          {
+            "url": "https://support.globalgiving.org/hc/en-us/articles/360026469171-What-is-a-fiscal-sponsor",
+            "fields": [
+              "unknowns",
+              "applicants.fiscalSponsorship"
+            ],
+            "checkedOn": "2026-12-17",
+            "note": "The specific sponsor instructions require both parties to complete due diligence."
           }
         ],
         "unknowns": [
           "Platform fees and ongoing fundraising requirements were not established in the reviewed sponsorship articles.",
-          "Platform qualification does not establish terms for a separate funding campaign."
+          "Platform qualification does not establish terms for a separate funding campaign.",
+          "The general registration article requires nonprofit status. The sponsor guide separately tells unregistered applicants how to apply with a registered sponsor. Confirm this route before relying on it."
         ]
       }
     ],
@@ -9047,6 +9096,16 @@
         "url": "https://support.globalgiving.org/hc/en-us/articles/360026469171-What-is-a-fiscal-sponsor",
         "title": "GlobalGiving nonprofit platform onboarding — official policy",
         "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://support.globalgiving.org/hc/en-us/articles/360026469131-I-am-not-a-registered-nonprofit-organization-Can-I-still-apply-for-GlobalGiving",
+        "title": "GlobalGiving, nonprofit registration",
+        "checkedOn": "2026-12-17"
+      },
+      {
+        "url": "https://support.globalgiving.org/hc/en-us/articles/360026469171-What-is-a-fiscal-sponsor",
+        "title": "GlobalGiving, fiscal sponsorship",
+        "checkedOn": "2026-12-17"
       }
     ],
     "evidence": [
@@ -11368,16 +11427,16 @@
           "min": 10000,
           "max": 25000,
           "durationMonths": 12,
-          "basis": "current_offer",
+          "basis": "historical",
           "note": "SEED grants of USD 10,000–25,000 for one year, for groups not previously funded by ITF."
         },
         "application": {
-          "route": "open",
+          "route": "closed",
           "url": "https://www.transfund.org/apply-for-a-grant",
           "opensOn": "2026-10-06",
           "closesOn": "2026-12-07",
           "deadlineInstant": null,
-          "note": "Shared SEED/THRIVE call now gives December 7, 2026 cutoff and a live grants-portal route. One grant type per cycle; no time or timezone established."
+          "note": "The funder now marks applications closed for the shared SEED and THRIVE round. The published December 7 cutoff has passed."
         },
         "costs": {
           "supported": [
@@ -11449,6 +11508,16 @@
               "unknowns"
             ],
             "note": "Shared SEED/THRIVE call now gives December 7, 2026 cutoff and a live grants-portal route. One grant type per cycle; no time or timezone established."
+          },
+          {
+            "url": "https://www.transfund.org/apply-for-a-grant",
+            "checkedOn": "2026-12-16",
+            "fields": [
+              "application.route",
+              "application.note",
+              "award.basis"
+            ],
+            "note": "The funder now marks applications closed for the shared SEED and THRIVE round. The published December 7 cutoff has passed."
           }
         ],
         "unknowns": [
@@ -11494,16 +11563,16 @@
           "min": 25000,
           "max": 50000,
           "durationMonths": 12,
-          "basis": "current_offer",
+          "basis": "historical",
           "note": "THRIVE grants of USD 25,000–50,000 for one year, for previous ITF grantees in good standing."
         },
         "application": {
-          "route": "open",
+          "route": "closed",
           "url": "https://www.transfund.org/apply-for-a-grant",
           "opensOn": "2026-10-06",
           "closesOn": "2026-12-07",
           "deadlineInstant": null,
-          "note": "Shared SEED/THRIVE call now gives December 7, 2026 cutoff and a live grants-portal route. One grant type per cycle; no time or timezone established."
+          "note": "The funder now marks applications closed for the shared SEED and THRIVE round. The published December 7 cutoff has passed."
         },
         "costs": {
           "supported": [
@@ -11574,6 +11643,16 @@
               "unknowns"
             ],
             "note": "Shared SEED/THRIVE call now gives December 7, 2026 cutoff and a live grants-portal route. One grant type per cycle; no time or timezone established."
+          },
+          {
+            "url": "https://www.transfund.org/apply-for-a-grant",
+            "checkedOn": "2026-12-16",
+            "fields": [
+              "application.route",
+              "application.note",
+              "award.basis"
+            ],
+            "note": "The funder now marks applications closed for the shared SEED and THRIVE round. The published December 7 cutoff has passed."
           }
         ],
         "unknowns": [
@@ -11596,6 +11675,11 @@
         "url": "https://www.transfund.org/apply-for-a-grant",
         "title": "THRIVE grants: 2026 cycle: freshness review",
         "checkedOn": "2026-12-03"
+      },
+      {
+        "url": "https://www.transfund.org/apply-for-a-grant",
+        "checkedOn": "2026-12-16",
+        "title": "International Trans Fund (ITF) funding notice"
       }
     ],
     "evidence": [
@@ -13011,12 +13095,12 @@
           "note": "The January 2025 process guide gives a typical core range of USD 25,000–200,000. These guide-era amounts are not confirmed 2028 award limits."
         },
         "application": {
-          "route": "inquiry",
+          "route": "closed",
           "url": "https://liberationventures.tfaforms.net/3",
           "opensOn": null,
-          "closesOn": null,
+          "closesOn": "2026-07-10",
           "deadlineInstant": null,
-          "note": "The current exploration form says 2027 submissions closed on 10 July 2026. New submissions are considered for 2028; this enquiry is not a full grant application."
+          "note": "The 2027 Core cycle closed July 10, 2026. The form considers later submissions for 2028. No cutoff hour or time zone was verified."
         },
         "costs": {
           "supported": [
@@ -13055,6 +13139,16 @@
             "url": "https://www.liberationventures.org/get-involved/",
             "note": "Organization advances the reparations movement.",
             "checkedOn": "2026-10-16"
+          },
+          {
+            "url": "https://liberationventures.tfaforms.net/3",
+            "fields": [
+              "application.route",
+              "application.closesOn",
+              "application.note"
+            ],
+            "checkedOn": "2026-12-17",
+            "note": "The form distinguishes the closed 2027 Core cycle from 2028 exploration and the separate Rapid Response route."
           }
         ],
         "unknowns": [
@@ -13164,6 +13258,11 @@
         "url": "https://www.liberationventures.org/get-involved/",
         "title": "Official programme eligibility and selection criteria",
         "checkedOn": "2026-10-16"
+      },
+      {
+        "url": "https://liberationventures.tfaforms.net/3",
+        "title": "Liberation Ventures, Grantmaking Exploration Form",
+        "checkedOn": "2026-12-17"
       }
     ],
     "evidence": [
@@ -16603,7 +16702,7 @@
           "opensOn": null,
           "closesOn": null,
           "deadlineInstant": null,
-          "note": "Introductions accepted year-round after an eligibility checklist. Full proposals require invitation. Next published Introduction deadline is December 4, 2026 at 5pm CT for potential May 2027 Board consideration."
+          "note": "Introductions are accepted year-round after an eligibility check. For possible August 2027 consideration, submit by March 5, 2027 at 5 p.m. Central. The April 30 deadline is for invited proposals only. Late introductions move to a later cycle."
         },
         "costs": {
           "supported": [],
@@ -16639,6 +16738,14 @@
             "url": "https://www.polkbrosfdn.org/our-grantmaking/open-application",
             "checkedOn": "2026-10-16",
             "note": "The open Introduction route is year-round; full proposals are invited. December 4 5pm CT is the next Introduction review deadline, not the invitation-only full-proposal deadline."
+          },
+          {
+            "url": "https://www.polkbrosfdn.org/our-grantmaking/open-application",
+            "fields": [
+              "application.note"
+            ],
+            "checkedOn": "2026-12-17",
+            "note": "The May board cycle’s introduction deadline passed. The foundation lists the next introduction and proposal dates separately."
           }
         ],
         "unknowns": [
@@ -16656,6 +16763,11 @@
         "url": "https://www.polkbrosfdn.org/our-grantmaking/open-application",
         "title": "Open Application introductions — official terms",
         "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://www.polkbrosfdn.org/our-grantmaking/open-application",
+        "title": "Polk Bros. Foundation, Open Application timeline",
+        "checkedOn": "2026-12-17"
       }
     ],
     "evidence": [
@@ -18330,16 +18442,16 @@
           "min": 30000,
           "max": 150000,
           "durationMonths": null,
-          "basis": "current_offer",
+          "basis": "historical",
           "note": "EUR 30,000–150,000 per selected project; two to four projects expected."
         },
         "application": {
-          "route": "open",
+          "route": "closed",
           "url": "https://siemenpuu.org/wp-content/uploads/2026/10/Siemenpuu-Call-for-Project-Concept-Papers-in-Liberia.pdf",
           "opensOn": null,
           "closesOn": "2026-10-30",
           "deadlineInstant": null,
-          "note": "Concept paper due October 30, 2026; selected applicants invited to full proposal; no deadline time stated."
+          "note": "The Siemenpuu call index confirms the October 30, 2026 deadline for Liberian concept papers. That round has closed."
         },
         "costs": {
           "supported": [],
@@ -18368,6 +18480,16 @@
             "url": "https://siemenpuu.org/wp-content/uploads/2026/08/Siemenpuu-Project-Funding-Criteria-and-Human-Rights-Principles.pdf",
             "note": "2026 general criteria: registration, financial capacity, women’s representation, community consent and 7.5% self-financing.",
             "checkedOn": "2026-10-15"
+          },
+          {
+            "url": "https://siemenpuu.org/en/our-work/calls-for-project-funding/",
+            "checkedOn": "2026-12-16",
+            "fields": [
+              "application.route",
+              "application.note",
+              "award.basis"
+            ],
+            "note": "The Siemenpuu call index confirms the October 30, 2026 deadline for Liberian concept papers. That round has closed."
           }
         ],
         "unknowns": [
@@ -18391,6 +18513,11 @@
         "url": "https://siemenpuu.org/wp-content/uploads/2026/08/Siemenpuu-Project-Funding-Criteria-and-Human-Rights-Principles.pdf",
         "title": "Liberia — Feminist Agroecology and Community Forests 2026 — official policy",
         "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://siemenpuu.org/en/our-work/calls-for-project-funding/",
+        "checkedOn": "2026-12-16",
+        "title": "Siemenpuu Foundation funding notice"
       }
     ],
     "evidence": [
@@ -19753,7 +19880,7 @@
           "opensOn": null,
           "closesOn": null,
           "deadlineInstant": null,
-          "note": "Page says currently accepting applications; closing date not stated in reviewed overview."
+          "note": "The 2026/27 guide lists 40 grants. Applications close when the funds run out. Check availability before applying. No fixed deadline is published."
         },
         "costs": {
           "supported": [
@@ -19785,6 +19912,14 @@
             "url": "https://ernestcooktrust.org.uk/wp-content/uploads/Communities-Grant-06.2026-1.pdf",
             "checkedOn": "2026-10-16",
             "note": "This programme explicitly excludes organisations based outside the UK. Specific postcode eligibility and governance requirements remain."
+          },
+          {
+            "url": "https://ernestcooktrust.org.uk/wp-content/uploads/Communities-Grant-06.2026-1.pdf",
+            "fields": [
+              "application.note"
+            ],
+            "checkedOn": "2026-12-17",
+            "note": "The program guide limits the round by available funds."
           }
         ],
         "unknowns": [
@@ -19807,6 +19942,11 @@
         "url": "https://ernestcooktrust.org.uk/wp-content/uploads/OLLGrant-10.2026-for-expressions-of-interest.pdf",
         "title": "Official programme eligibility guidance",
         "checkedOn": "2026-10-16"
+      },
+      {
+        "url": "https://ernestcooktrust.org.uk/wp-content/uploads/Communities-Grant-06.2026-1.pdf",
+        "title": "Ernest Cook Trust, Communities Grant guidance",
+        "checkedOn": "2026-12-17"
       }
     ],
     "evidence": [

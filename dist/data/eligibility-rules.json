@@ -768,19 +768,6 @@
       "checkedOn": "2026-10-15"
     },
     {
-      "fundId": "recUpaIA3NSYYQY8w",
-      "programId": "community-grants",
-      "field": "applicantType",
-      "operator": "exclude",
-      "values": [
-        "individual",
-        "public-body"
-      ],
-      "reason": "Community Grants explicitly excludes individuals and government bodies. CRA registration and collaboration conditions remain manual.",
-      "sourceUrl": "https://www.wpgfdn.org/granting/community-grants/",
-      "checkedOn": "2026-10-15"
-    },
-    {
       "fundId": "recARZwlX7o6zaou1",
       "programId": "disability-justice-fund-for-women-small-grants",
       "field": "workCountries",
@@ -854,35 +841,6 @@
       ],
       "reason": "The FY27 Youth Environmental Education RFP explicitly excludes for-profit organizations.",
       "sourceUrl": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-1_Final_6.23.26.pdf",
-      "checkedOn": "2026-10-15"
-    },
-    {
-      "fundId": "rec9fBEyvIAOuPbVi",
-      "programId": "climate-smart-communities-initiative2027",
-      "field": "workCountries",
-      "operator": "only",
-      "values": [
-        "US",
-        "PR",
-        "VI",
-        "GU",
-        "MP",
-        "AS"
-      ],
-      "reason": "The2027 CSCI call exhaustively limits projects and partners to US states, DC and the named US territories.",
-      "sourceUrl": "https://climatesmartcommunity.org/Funding/",
-      "checkedOn": "2026-10-15"
-    },
-    {
-      "fundId": "rec9fBEyvIAOuPbVi",
-      "programId": "climate-smart-communities-initiative2027",
-      "field": "applicantType",
-      "operator": "exclude",
-      "values": [
-        "public-body"
-      ],
-      "reason": "CSCI explicitly cannot make awards directly to government agencies; the adaptation practitioner receives the award.",
-      "sourceUrl": "https://climatesmartcommunity.org/Funding/",
       "checkedOn": "2026-10-15"
     },
     {
@@ -1264,30 +1222,6 @@
       "checkedOn": "2026-10-15"
     },
     {
-      "fundId": "rec7BaQRplxUJvmmS",
-      "programId": "seed-grants-2026-cycle",
-      "field": "applicantType",
-      "operator": "exclude",
-      "values": [
-        "individual"
-      ],
-      "reason": "The SEED eligibility policy supports organizations, collectives and informal groups, not individuals. Assess a sponsored project using its actual applicant; trans leadership and movement-building requirements remain manual.",
-      "sourceUrl": "https://www.transfund.org/apply-for-a-grant",
-      "checkedOn": "2026-10-15"
-    },
-    {
-      "fundId": "rec7BaQRplxUJvmmS",
-      "programId": "thrive-grants-2026-cycle",
-      "field": "applicantType",
-      "operator": "exclude",
-      "values": [
-        "individual"
-      ],
-      "reason": "The THRIVE eligibility policy supports organizations, collectives and informal groups, not individuals. Prior-grantee status, leadership and budget requirements still need review.",
-      "sourceUrl": "https://www.transfund.org/apply-for-a-grant",
-      "checkedOn": "2026-10-15"
-    },
-    {
       "fundId": "recfLiFW4SULFflVi",
       "programId": "strategic-invention-grantmaking",
       "field": "applicantType",
@@ -1457,18 +1391,6 @@
       "checkedOn": "2026-10-15"
     },
     {
-      "fundId": "rec9ZobZCM5SshLLF",
-      "programId": "liberia-feminist-agroecology-and-community-forests-2026",
-      "field": "workCountries",
-      "operator": "only",
-      "values": [
-        "LR"
-      ],
-      "reason": "This specific October 2026 call funds feminist agroecology and community forests in Liberia. General Siemenpuu programs elsewhere are distinct; registration, themes, cofinance and community consent still require review.",
-      "sourceUrl": "https://siemenpuu.org/wp-content/uploads/2026/10/Siemenpuu-Call-for-Project-Concept-Papers-in-Liberia.pdf",
-      "checkedOn": "2026-10-15"
-    },
-    {
       "fundId": "recRsnZBC1oRtZLpz",
       "programId": "tci-fellowship-host-organization-grants",
       "field": "applicantType",
@@ -1602,19 +1524,6 @@
       "checkedOn": "2026-10-16",
       "reason": "The Foundation supports B.C. First Nations language, arts and cultural heritage through Council-administered programmes. Canada is only a necessary coarse benefit condition; B.C. and First Nations programme requirements remain. This is a referral, not a direct Foundation application.",
       "localRequirement": "British Columbia First Nations communities and the administering Council programme requirements."
-    },
-    {
-      "fundId": "recUpaIA3NSYYQY8w",
-      "programId": "community-grants",
-      "field": "benefitCountries",
-      "operator": "only",
-      "values": [
-        "CA"
-      ],
-      "sourceUrl": "https://www.wpgfdn.org/granting/community-grants/",
-      "checkedOn": "2026-10-16",
-      "reason": "Community Grants must primarily benefit Winnipeg residents, including projects taking place elsewhere. Canadian benefit alone is insufficient.",
-      "localRequirement": "Primary benefit to Winnipeg residents."
     },
     {
       "fundId": "reclxU78tRp1kn2rw",

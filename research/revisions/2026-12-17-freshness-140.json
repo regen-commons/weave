@@ -1,0 +1,540 @@
+{
+  "version": 2,
+  "id": "2026-12-17-freshness-140",
+  "fundId": "local-prezenti",
+  "programId": "prezenti-frontier-2026",
+  "reviewedOn": "2026-12-17",
+  "reason": "Prezenti exempts AI infrastructure from the agent registration step and lists Self Agent ID separately.",
+  "changedFields": [
+    "applicants",
+    "evidence"
+  ],
+  "changedPaths": [
+    "applicants.requirements"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        "https://frontier.prezenti.xyz/",
+        "https://www.prezenti.xyz/grants"
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        2,
+        "applicants",
+        "requirements"
+      ],
+      "at": 0,
+      "removed": [
+        "Celo mainnet deployment used by builders or agents; ERC-8004 and Self Protocol Agent ID compliance"
+      ],
+      "added": [
+        "Provide a working Celo mainnet deployment and verifiable onchain activity.",
+        "Agent projects must register under ERC-8004. AI infrastructure projects are exempt from that registration. Self Protocol Agent ID is a separate requirement."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        2,
+        "evidence"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://frontier.prezenti.xyz/",
+          "fields": [
+            "applicants.requirements"
+          ],
+          "checkedOn": "2026-12-17",
+          "note": "The form requires a working deployment and Self Agent ID. AI infrastructure is exempt from ERC-8004 registration."
+        },
+        {
+          "url": "https://www.prezenti.xyz/grants",
+          "fields": [
+            "applicants.requirements"
+          ],
+          "checkedOn": "2026-12-17",
+          "note": "The grant terms limit ERC-8004 registration to agent projects."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 3,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://frontier.prezenti.xyz/",
+          "title": "Prezenti Frontier application",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.prezenti.xyz/grants",
+          "title": "Prezenti Frontier grant requirements",
+          "checkedOn": "2026-12-17"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "12aa9285a65d3a62499cd4b375eccba7ccf3eda959f8fd9d6b5e76d8ba5111cb",
+  "sources": [
+    {
+      "url": "https://frontier.prezenti.xyz/",
+      "title": "Prezenti Frontier application",
+      "checkedOn": "2026-12-17"
+    },
+    {
+      "url": "https://www.prezenti.xyz/grants",
+      "title": "Prezenti Frontier grant requirements",
+      "checkedOn": "2026-12-17"
+    }
+  ],
+  "screening": {
+    "conditions": [
+      {
+        "id": "prezenti-frontier-2026-dec17-1",
+        "fundId": "local-prezenti",
+        "programId": "prezenti-frontier-2026",
+        "category": "manual",
+        "requirement": "Verify a working deployment and real transactions on Celo mainnet. Check Self Agent ID separately. ERC-8004 registration applies to agent projects and exempts AI infrastructure.",
+        "sourceUrl": "https://frontier.prezenti.xyz/",
+        "checkedOn": "2026-12-17",
+        "kind": "prerequisite"
+      }
+    ],
+    "rules": []
+  },
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        40,
+        "enrichment",
+        "programs",
+        2
+      ],
+      "changes": [
+        {
+          "keys": [
+            "applicants",
+            "requirements"
+          ],
+          "at": 0,
+          "removed": [
+            "Celo mainnet deployment used by builders or agents; ERC-8004 and Self Protocol Agent ID compliance"
+          ],
+          "added": [
+            "Provide a working Celo mainnet deployment and verifiable onchain activity.",
+            "Agent projects must register under ERC-8004. AI infrastructure projects are exempt from that registration. Self Protocol Agent ID is a separate requirement."
+          ]
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 1,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://frontier.prezenti.xyz/",
+              "fields": [
+                "applicants.requirements"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "The form requires a working deployment and Self Agent ID. AI infrastructure is exempt from ERC-8004 registration."
+            },
+            {
+              "url": "https://www.prezenti.xyz/grants",
+              "fields": [
+                "applicants.requirements"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "The grant terms limit ERC-8004 registration to agent projects."
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "6e98a410653195884bc95c32b0fa78221bd1bdc585a211f7fe67567b77d8f7a2",
+      "afterSha256": "aabeb070f383dee570a4d9f61a52c3c7507178e4151fb0487634718a3e025f7a"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        40,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 3,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://frontier.prezenti.xyz/",
+              "title": "Prezenti Frontier application",
+              "checkedOn": "2026-12-17"
+            },
+            {
+              "url": "https://www.prezenti.xyz/grants",
+              "title": "Prezenti Frontier grant requirements",
+              "checkedOn": "2026-12-17"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "04e8c15b1ad873755b47e3375cc69508f565464f87eedf9dcc0eae0a92befb50",
+      "afterSha256": "601d7123d9ca8f80ae2760f3701fbb474ec9ba01912e6cfd6da30807912ecf7c"
+    },
+    {
+      "path": "research/program-conditions.json",
+      "keys": [
+        "conditions"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 113,
+          "removed": [
+            {
+              "id": "prezenti-frontier-2026-requirement-1",
+              "fundId": "local-prezenti",
+              "programId": "prezenti-frontier-2026",
+              "category": "manual",
+              "kind": "prerequisite",
+              "requirement": "Celo mainnet deployment used by builders or agents; ERC-8004 and Self Protocol Agent ID compliance",
+              "sourceUrl": "https://www.prezenti.xyz/",
+              "checkedOn": "2026-10-29"
+            }
+          ],
+          "added": []
+        },
+        {
+          "keys": [],
+          "at": 243,
+          "removed": [],
+          "added": [
+            {
+              "id": "prezenti-frontier-2026-dec17-1",
+              "fundId": "local-prezenti",
+              "programId": "prezenti-frontier-2026",
+              "category": "manual",
+              "requirement": "Verify a working deployment and real transactions on Celo mainnet. Check Self Agent ID separately. ERC-8004 registration applies to agent projects and exempts AI infrastructure.",
+              "sourceUrl": "https://frontier.prezenti.xyz/",
+              "checkedOn": "2026-12-17",
+              "kind": "prerequisite"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "1992b69db47a243b47d106c9296abf5769c0bb323ee966be586891f960e5b3e6",
+      "afterSha256": "89d75843bebcc9e963388f02c14ab48a9cb222f101f3a46c94fed73aa3702f35"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/program-conditions.json": "50ad5e78f572de1225fcd4ae26eba2c32c6af53f2591c910f2a62e40417165bc",
+    "research/supplemental-funders.json": "86098d5ac82d369c22731a947ec64a3c4c7c6dcdf21932393b33f3ae1708a00b"
+  },
+  "expectedFundSha256": "d4432953d9344de4f8faa8c1d7b6b4577bb8592b67a6c41860fea13f879c2a87",
+  "priorFundRecord": {
+    "id": "local-prezenti",
+    "name": "Prezenti",
+    "displayName": "Prezenti",
+    "program": "Anchor Pool: 2026",
+    "description": "Funding and support for Celo applications. See each program for availability, conditions and unresolved terms.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Celo applications"
+    ],
+    "regions": [],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://www.prezenti.xyz/",
+    "evidenceUrl": "https://www.prezenti.xyz/",
+    "additionalSources": [
+      "https://anchor.prezenti.xyz/",
+      "https://www.prezenti.xyz/grants"
+    ],
+    "sourceUrl": "https://www.prezenti.xyz/",
+    "access": "open",
+    "accessDetail": "Dated 2026 call overrides the stale Season 3 closed banner. Date-only cutoff; time and timezone unverified.",
+    "amount": "Stage 2 (10k–100k daily transactions): approximately 25k USDm; Stage 3 (100k–500k): approximately 50k; Stage 4: case-specific. Token amounts are not USD bounds.",
+    "timing": "Dated 2026 call overrides the stale Season 3 closed banner. Date-only cutoff; time and timezone unverified.",
+    "deadlineDate": "2026-12-29",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-29",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "history-verification-2026-10-29",
+      "candidateId": "history-lead-005",
+      "upstreamRecordId": null,
+      "aliases": "Prezenti"
+    },
+    "enrichment": {
+      "sourceRecordId": "local-prezenti",
+      "researchedOn": "2026-10-29",
+      "name": "Prezenti",
+      "summary": "Funding and support for Celo applications. See each program for availability, conditions and unresolved terms.",
+      "themes": [
+        "Celo applications"
+      ],
+      "regions": [],
+      "programs": [
+        {
+          "id": "prezenti-anchor-2026",
+          "name": "Anchor Pool: 2026",
+          "instrument": "grant",
+          "focus": [
+            "Celo applications"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "No exhaustive applicant or work-country eligibility list established.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Show real usage and a path to Celo transaction or revenue growth. Provide evidence of at least 5,000 daily transactions using a two-week moving average."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "not_stated",
+            "note": "Stage 2 (10k–100k daily transactions): approximately 25k USDm; Stage 3 (100k–500k): approximately 50k; Stage 4: case-specific. Token amounts are not USD bounds."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://www.prezenti.xyz/",
+            "opensOn": "2026-08-12",
+            "closesOn": "2026-12-29",
+            "deadlineInstant": null,
+            "note": "Dated 2026 call overrides the stale Season 3 closed banner. Date-only cutoff; time and timezone unverified."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "focus",
+                "application",
+                "applicants",
+                "award"
+              ],
+              "url": "https://www.prezenti.xyz/",
+              "note": "Official program evidence for the stated terms; limits and source conflicts remain in application notes and unknowns.",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "url": "https://anchor.prezenti.xyz/",
+              "fields": [
+                "applicants.requirements",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "The form requires usage evidence and lists its first stage above 5,000 transactions."
+            },
+            {
+              "url": "https://www.prezenti.xyz/grants",
+              "fields": [
+                "unknowns",
+                "applicants.requirements"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "The published funding tiers begin at 10,000 daily transactions."
+            }
+          ],
+          "unknowns": [
+            "Final award, cutoff time and legal eligibility",
+            "Fiscal sponsorship not established",
+            "The form says at least 5,000 but its first stage says more than 5,000. Published funding tiers start at 10,000. Confirm treatment of lower volumes."
+          ]
+        },
+        {
+          "id": "prezenti-boost",
+          "name": "Boost Pool",
+          "instrument": "grant",
+          "focus": [
+            "Celo ecosystem migration"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "No exhaustive applicant or work-country eligibility list established.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Invitation; demonstrated traction in another ecosystem"
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "not_stated",
+            "note": ""
+          },
+          "application": {
+            "route": "restricted",
+            "url": "https://www.prezenti.xyz/",
+            "opensOn": null,
+            "closesOn": null,
+            "deadlineInstant": null,
+            "note": "Invitation-only onboarding with Celo Core Co."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "focus",
+                "application",
+                "applicants"
+              ],
+              "url": "https://www.prezenti.xyz/",
+              "note": "Official program evidence for the stated terms; limits and source conflicts remain in application notes and unknowns.",
+              "checkedOn": "2026-10-29"
+            }
+          ],
+          "unknowns": [
+            "Award and invitation timing",
+            "Fiscal sponsorship not established"
+          ]
+        },
+        {
+          "id": "prezenti-frontier-2026",
+          "name": "Frontier Pool: 2026",
+          "instrument": "grant",
+          "focus": [
+            "Celo AI infrastructure"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "No exhaustive applicant or work-country eligibility list established.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Celo mainnet deployment used by builders or agents; ERC-8004 and Self Protocol Agent ID compliance"
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "not_stated",
+            "note": "15k+ USDm; token-denominated funding."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://www.prezenti.xyz/",
+            "opensOn": "2026-08-12",
+            "closesOn": "2026-12-29",
+            "deadlineInstant": null,
+            "note": "2026 intake; date-only cutoff. Open-source work preferred."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "focus",
+                "application",
+                "applicants",
+                "award"
+              ],
+              "url": "https://www.prezenti.xyz/",
+              "note": "Official program evidence for the stated terms; limits and source conflicts remain in application notes and unknowns.",
+              "checkedOn": "2026-10-29"
+            }
+          ],
+          "unknowns": [
+            "Final award and cutoff timezone",
+            "Fiscal sponsorship not established"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.prezenti.xyz/",
+          "title": "Anchor Pool — 2026",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://anchor.prezenti.xyz/",
+          "title": "Prezenti Anchor application",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://www.prezenti.xyz/grants",
+          "title": "Prezenti grants and funding tiers",
+          "checkedOn": "2026-12-17"
+        }
+      ],
+      "researchNotes": "Public official-source review of historical leads. This records the named programs only; closed rounds and unresolved terms remain explicit.",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Celo applications"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://www.prezenti.xyz/",
+          "note": "Official program scope; detailed terms are attached to each program.",
+          "checkedOn": "2026-10-29"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "prezenti-anchor-2026"
+  }
+}

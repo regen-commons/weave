@@ -3,6 +3,8 @@ import copy
 import datetime
 import hashlib
 import json
+import os
+import random
 import runpy
 import shutil
 import subprocess
@@ -14,7 +16,7 @@ from unittest.mock import patch
 
 REPO = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO / 'scripts'))
-from revision_import import INDEX, digest, encoded, load_history, read, replace
+from revision_import import INDEX, at, compact, diff, digest, encoded, exact, expanded, load_history, patched, read, undo_edit
 from importlib.util import spec_from_file_location, module_from_spec
 spec = spec_from_file_location('revise_program', REPO / 'scripts/revise-program.py')
 cli = module_from_spec(spec)
@@ -71,6 +73,64 @@ def rewind_names(root, catalog, archive):
             program_name(fund['id'], program)
 
 
+def rewind_revision(root, catalog, revision):
+    for edit in reversed(revision['edits']):
+        document = read(root, edit['path'])
+        undo_edit(document, edit)
+        (root / edit['path']).write_bytes(encoded(document))
+    for path, expected in revision['beforeFileSha256'].items():
+        if hashlib.sha256((root / path).read_bytes()).hexdigest() != expected:
+            # Some original inputs escaped Unicode. Recover those exact
+            # bytes, retaining the archived hash as the authority.
+            escaped = (json.dumps(read(root, path), ensure_ascii=True, indent=2) + '\n').encode()
+            if hashlib.sha256(escaped).hexdigest() != expected:
+                raise AssertionError('Rewound input differs from its archived hash: ' + path)
+            (root / path).write_bytes(escaped)
+    index = next(i for i, f in enumerate(catalog['funds']) if f['id'] == revision['fundId'])
+    catalog['funds'][index] = revision['priorFundRecord']
+    (root / 'research/revisions' / (revision['id'] + '.json')).unlink()
+
+
+def rewind_discovery(root, catalog, day):
+    archive = read(root, f'research/maintenance-history/discovery-{day}/preservation.json')
+    for path, key, additions in (
+        ('research/supplemental-funders.json', 'funds', 'fundAdditions'),
+        ('research/program-conditions.json', 'conditions', 'conditionAdditions'),
+    ):
+        doc = read(root, path)
+        rows, expected = doc[key], archive[additions]
+        if rows[-len(expected):] != expected:
+            raise AssertionError(f'{day} additions differ from their archive')
+        del rows[-len(expected):]
+        (root / path).write_bytes(encoded(doc))
+    count = len(archive['newFundIds'])
+    if [row['id'] for row in catalog['funds'][-count:]] != archive['newFundIds']:
+        raise AssertionError(f'{day} catalog identities differ from their archive')
+    del catalog['funds'][-count:]
+    catalog.update(archive['priorTopLevel'])
+
+
+def rewind_batch(root, catalog, name):
+    """Remove a large discovery batch, checking it against the counts and hashes in its archive."""
+    archive = read(root, f'research/maintenance-history/{name}/preservation.json')
+    count = len(archive['newFundIds'])
+    for path, key, size, expected in (
+        ('research/supplemental-funders.json', 'funds', count, archive['fundAdditionsSha256']),
+        ('research/program-conditions.json', 'conditions', archive['conditionAdditions'], archive['conditionAdditionsSha256']),
+    ):
+        document = read(root, path)
+        rows = document[key][-size:]
+        packed = json.dumps(rows, ensure_ascii=False, separators=(',', ':')).encode()
+        if len(rows) != size or hashlib.sha256(packed).hexdigest() != expected:
+            raise AssertionError(f'{name} additions differ from their archive')
+        del document[key][-size:]
+        (root / path).write_bytes(encoded(document))
+    if [row['id'] for row in catalog['funds'][-count:]] != archive['newFundIds']:
+        raise AssertionError(f'{name} catalog identities differ from their archive')
+    del catalog['funds'][-count:]
+    catalog.update(archive['priorTopLevel'])
+
+
 def rewind_journal(root):
     """Return a copy to the empty journal the synthetic replays start from.
 
@@ -82,6 +142,18 @@ def rewind_journal(root):
     if not history:
         return
     catalog = read(root, 'dist/data/funders.json')
+    # Undo each addition after the revisions made on top of it, newest first. The journal's length says which
+    # those are: a later revision can carry an earlier review date, and two additions share December 21.
+    batch = 'targeted-discovery-2026-12-21'
+    length = lambda name: read(root, f'research/maintenance-history/{name}/preservation.json')['journalLength']
+    for journal_length, rewind, name in (
+        (length('discovery-2026-12-21'), rewind_discovery, '2026-12-21'),
+        (length(batch), rewind_batch, batch),
+        (43, rewind_discovery, '2026-12-07'),
+    ):
+        while len(history) > journal_length:
+            rewind_revision(root, catalog, history.pop())
+        rewind(root, catalog, name)
     # CodeSupply was appended after the journaled state. Verify and undo that
     # append on this temporary copy before checking the archived input hashes.
     discovery = read(root, 'research/maintenance-history/discovery-2026-11-30/preservation.json')
@@ -90,17 +162,6 @@ def rewind_journal(root):
     conditions_path = 'research/program-conditions.json'
     manifest = read(root, manifest_path)
     conditions = read(root, conditions_path)
-    december7 = read(root, 'research/maintenance-history/discovery-2026-12-07/preservation.json')
-    for rows, expected in ((manifest['funds'], december7['fundAdditions']),
-                           (conditions['conditions'], december7['conditionAdditions'])):
-        if rows[-len(expected):] != expected:
-            raise AssertionError('December 7 additions differ from their archive')
-        del rows[-len(expected):]
-    count = len(december7['newFundIds'])
-    if [row['id'] for row in catalog['funds'][-count:]] != december7['newFundIds']:
-        raise AssertionError('December 7 catalog identities differ from their archive')
-    del catalog['funds'][-count:]
-    catalog.update(december7['priorTopLevel'])
     targeted = read(root, 'research/maintenance-history/discovery-2026-12-03/preservation.json')
     targeted_addition = targeted['addition']
     new_fund_count = len(targeted['newFundIds'])
@@ -138,21 +199,7 @@ def rewind_journal(root):
         for archive in archives:
             if position == archive['journalLengthAtRename'] - 1:
                 rewind_names(root, catalog, archive)
-        for edit in reversed(revision['edits']):
-            document = read(root, edit['path'])
-            replace(document, edit['keys'], edit['before'])
-            (root / edit['path']).write_bytes(encoded(document))
-        for path, expected in revision['beforeFileSha256'].items():
-            if hashlib.sha256((root / path).read_bytes()).hexdigest() != expected:
-                # Some original inputs escaped Unicode. Recover those exact
-                # bytes, retaining the archived hash as the authority.
-                escaped = (json.dumps(read(root, path), ensure_ascii=True, indent=2) + '\n').encode()
-                if hashlib.sha256(escaped).hexdigest() != expected:
-                    raise AssertionError('Rewound input differs from its archived hash: ' + path)
-                (root / path).write_bytes(escaped)
-        index = next(i for i, f in enumerate(catalog['funds']) if f['id'] == revision['fundId'])
-        catalog['funds'][index] = revision['priorFundRecord']
-        (root / 'research/revisions' / (revision['id'] + '.json')).unlink()
+        rewind_revision(root, catalog, revision)
     (root / INDEX).write_bytes(encoded({'version': 1, 'revisions': []}))
     (root / 'dist/data/funders.json').write_text(json.dumps(catalog, ensure_ascii=False, separators=(',', ':')))
     subprocess.run(['python3', 'scripts/import-data.py'], cwd=root, check=True, capture_output=True)
@@ -168,6 +215,17 @@ def rewind_journal(root):
         # above. Later revisions began after those passes, older ones before.
         if funds[fund_id] != expected[fund_id]:
             raise AssertionError('Rewound record differs from its archive: ' + fund_id)
+
+
+def run_audits(root, names):
+    """Run Node test files in a copy of the repository.
+
+    The JavaScript wrapper runs this suite under `node --test`, which sets NODE_TEST_CONTEXT.
+    A nested `node --test` that inherits it skips every file and still exits 0.
+    """
+    env = {key: value for key, value in os.environ.items() if key != 'NODE_TEST_CONTEXT'}
+    return subprocess.run(['node', '--test'] + [f'tests/{name}.test.mjs' for name in names],
+                          cwd=root, env=env, capture_output=True, text=True)
 
 
 class Revisions(unittest.TestCase):
@@ -243,12 +301,6 @@ class Revisions(unittest.TestCase):
         code="import {beforeProgramRevisions} from './scripts/revision-history.mjs';import fs from 'node:fs'; const d=JSON.parse(fs.readFileSync('dist/data/funders.json'));console.log(JSON.stringify(beforeProgramRevisions(d,new URL('./',import.meta.url)).funds));"
         recovered=json.loads(subprocess.check_output(['node','--input-type=module','-e',code],cwd=self.root))
         self.assertEqual(recovered,original)
-        shutil.copytree(REPO/'tests',self.root/'tests',ignore=shutil.ignore_patterns('__pycache__'))
-        historical=['manual-discovery','manual-freshness','history-import','history-verification','region-tags']
-        result=subprocess.run(['node','--test']+['tests/'+name+'.test.mjs' for name in historical],
-                              cwd=self.root,capture_output=True,text=True)
-        self.assertEqual(result.returncode,0,result.stdout+result.stderr)
-
 
     def test_rejected_proposals_leave_all_data_unchanged(self):
         before=self.bytes()
@@ -315,7 +367,16 @@ class Revisions(unittest.TestCase):
         self.assertEqual([c['id'] for c in current if c['fundId']==p['fundId']],['new-rule'])
         _,history=load_history(self.root)
         old_edit=next(e for e in history[0]['edits'] if e['path']=='research/program-conditions.json')
-        self.assertEqual(old_edit['before'],old_conditions)
+        undone={'conditions':copy.deepcopy(current)}
+        undo_edit(undone,old_edit)
+        self.assertEqual(exact(undone['conditions']),exact(old_conditions))
+        # One program's rows changed, so only those rows are stored, not the list around them.
+        retired=[c for c in old_conditions if (c['fundId'],c['programId'])==(p['fundId'],p['programId'])]
+        self.assertEqual([r for c in old_edit['changes'] for r in c['removed']],retired)
+        self.assertEqual([r for c in old_edit['changes'] for r in c['added']],p['screening']['conditions'])
+        self.assertLess((self.root/'research/revisions/test-revision.json').stat().st_size,60_000)
+        undone['conditions'].pop()
+        with self.assertRaisesRegex(ValueError,'differs from the recorded revision'):undo_edit(undone,old_edit)
         second=self.proposal(id='same-day-change')
         second['screening']=copy.deepcopy(p['screening'])
         second['screening']['conditions'][0]['requirement']='Different condition on the same day'
@@ -335,6 +396,36 @@ class Revisions(unittest.TestCase):
         path.write_bytes(path.read_bytes()+b' ')
         with self.assertRaisesRegex(ValueError,'checksum'):load_history(self.root)
         with self.assertRaises(subprocess.CalledProcessError):cli.validate(self.root)
+
+    def test_stored_changes_rebuild_the_same_records_in_both_languages(self):
+        fund=next(f for f in self.funds() if f['id']==self.proposal()['fundId'])
+        cli.stage(self.root,self.proposal(),True)
+        after=next(f for f in self.funds() if f['id']==fund['id'])
+        path=self.root/'research/revisions/test-revision.json'
+        stored=json.loads(path.read_text())
+        self.assertEqual(stored['version'],2)
+        self.assertFalse({'resultFundRecord','beforeProgram','afterProgram','retainedSources'} & set(stored))
+        _,history=load_history(self.root)
+        self.assertEqual(exact(history[0]['priorFundRecord']),exact(fund))
+        self.assertEqual(exact(history[0]['resultFundRecord']),exact(after))
+        code="import {loadRevisions} from './scripts/revision-history.mjs';console.log(JSON.stringify(loadRevisions(new URL('./',import.meta.url))));"
+        load=lambda:subprocess.run(['node','--input-type=module','-e',code],cwd=self.root,capture_output=True,text=True)
+        self.assertEqual(json.loads(load().stdout),history)
+        # A change altered after the fact is refused by both, even with the file's own checksum brought up to date.
+        original=path.read_bytes()
+        for tamper in ['value','place','hash','field']:
+            with self.subTest(tamper=tamper):
+                forged=json.loads(original);change=next(c for c in forged['resultChanges'] if 'after' in c)
+                if tamper=='value':change['after']='Invented terms'
+                elif tamper=='place':change['before']='Terms the record never held'
+                elif tamper=='hash':forged['resultFundSha256']='0'*64
+                else:forged['afterProgram']=history[0]['beforeProgram']
+                path.write_bytes(encoded(forged))
+                index=read(self.root,INDEX);index['revisions'][0]['sha256']=hashlib.sha256(path.read_bytes()).hexdigest()
+                (self.root/INDEX).write_bytes(encoded(index))
+                with self.assertRaises(ValueError):load_history(self.root)
+                # The Python check runs with every JavaScript validation, and alone refuses an unknown field.
+                if tamper!='field':self.assertNotEqual(load().returncode,0)
 
     def test_screening_in_multi_digit_source_file_is_retired_and_generated(self):
         rule=read(self.root,'research/expanded-eligibility-10.json')['rules'][0]
@@ -386,6 +477,7 @@ class Revisions(unittest.TestCase):
         archive_path=self.root/entry['path'];original_archive=archive_path.read_bytes()
         forged=json.loads(original_archive);forged['priorFundRecord']['description']='Wrong prior revision'
         forged['expectedFundSha256']=digest(forged['priorFundRecord'])
+        forged['resultFundSha256']=digest(patched(forged['priorFundRecord'],forged['resultChanges']))
         archive_path.write_bytes(encoded(forged));entry['sha256']=hashlib.sha256(archive_path.read_bytes()).hexdigest()
         (self.root/INDEX).write_bytes(encoded(index))
         with self.assertRaisesRegex(ValueError,'exact base'):cli.check_base(self.root,base)
@@ -409,6 +501,97 @@ class Revisions(unittest.TestCase):
         result=subprocess.run(args,cwd=self.root,capture_output=True,text=True)
         self.assertEqual(result.returncode,0,result.stderr)
         self.assertTrue(json.loads(result.stdout)['appliedToLocalCheckout'])
+
+
+
+class NextRevision(unittest.TestCase):
+    def test_a_compact_revision_follows_the_committed_history_and_can_be_undone(self):
+        """What the next routine does: one revision that retires screening, on top of the real journal."""
+        with tempfile.TemporaryDirectory(prefix='funding-revision-next-') as directory:
+            root=Path(directory)
+            for path in ['research','scripts','dist','tests']:
+                shutil.copytree(REPO/path,root/path,ignore=shutil.ignore_patterns('models','assets','fund-vectors.*','__pycache__'))
+            inputs=lambda:{p.relative_to(root).as_posix():p.read_bytes() for p in (root/'research').rglob('*.json')}
+            before=inputs()
+            catalog=read(root,'dist/data/funders.json')
+            _,committed=load_history(root)
+            screened={(c['fundId'],c['programId']) for c in read(root,'research/program-conditions.json')['conditions']}
+            revised={r['fundId'] for r in committed}
+            fund,program=next((f,copy.deepcopy(p)) for f in catalog['funds'] if f['id'] not in revised
+                              for p in f['enrichment']['programs'] if (f['id'],p['id']) in screened)
+            day=max([r['reviewedOn'] for r in committed]+[e['checkedOn'] for e in program['evidence']])
+            url=program['evidence'][0]['url']
+            program['applicants']['requirements'].append('Synthetic requirement for integration testing')
+            program['evidence'].append({'url':url,'fields':['applicants'],'checkedOn':day,'note':'Synthetic fixture'})
+            cli.stage(root,{'version':1,'id':'synthetic-next-revision','fundId':fund['id'],'programId':program['id'],
+                            'expectedFundSha256':digest(fund),'reviewedOn':day,'reason':'Synthetic fixture','afterProgram':program,
+                            'sources':[{'url':url,'title':'Synthetic fixture','checkedOn':day}],
+                            'screening':{'conditions':[],'rules':[]}},True)
+            self.assertLess((root/'research/revisions/synthetic-next-revision.json').stat().st_size,60_000)
+            _,history=load_history(root)
+            self.assertEqual(len(history),len(committed)+1)
+            # The audits of earlier passes undo this revision first, from its stored changes.
+            # They need this full copy: they also undo the discoveries rewind_journal removes from the replay template.
+            result=run_audits(root,['manual-discovery','manual-freshness','history-import','history-verification',
+                                    'region-tags','reverification-2026-11-15'])
+            self.assertEqual(result.returncode,0,result.stdout+result.stderr)
+            self.assertRegex(result.stdout,r'(?m)^\S+ pass [1-9]','No audit ran')
+            rewind_revision(root,read(root,'dist/data/funders.json'),history[-1])
+            after=inputs()
+            self.assertEqual({p for p in before if before[p]!=after.get(p)},{INDEX})
+            self.assertEqual(set(after),set(before))
+
+
+class StoredChanges(unittest.TestCase):
+    def test_every_committed_full_archive_could_be_rebuilt_from_its_changes(self):
+        full=[a for a in (read(REPO,e['path']) for e in read(REPO,INDEX)['revisions']) if a['version']==1]
+        self.assertGreaterEqual(len(full),62)
+        for archive in full:
+            with self.subTest(archive=archive['id']):
+                stored=json.loads(encoded(compact(archive)))
+                rebuilt=expanded(stored)
+                for key in set(archive)-{'version','edits'}:
+                    self.assertEqual(exact(rebuilt[key]),exact(archive[key]),key)
+                for before,edit in zip(archive['edits'],stored['edits']):
+                    document=copy.deepcopy(before['after'])
+                    for key in reversed(before['keys']):document={key:document}
+                    undo_edit(document,edit)
+                    self.assertEqual(exact(at(document,before['keys'])),exact(before['before']))
+                self.assertLess(len(encoded(stored)),40_000)
+
+    def test_a_change_that_cannot_be_rebuilt_is_never_stored(self):
+        archive=copy.deepcopy(next(a for a in (read(REPO,e['path']) for e in read(REPO,INDEX)['revisions']) if a['version']==1))
+        archive['retainedSources'].pop()
+        with self.assertRaisesRegex(ValueError,'cannot be rebuilt'):compact(archive)
+
+    def test_changes_apply_and_undo_exactly(self):
+        row=lambda id,**more:{'id':id,**more}
+        cases=[
+            ({'a':1,'b':2},{'b':2,'a':1}),            # only the order of the keys
+            ({'a':1},{'a':1,'b':None}),({'a':None},{}),  # a key that appears or goes
+            ({'a':1},{'a':True}),({'a':1},{'a':1.0}),    # equal in Python, written differently
+            ([],[1]),([1,2,3],[3,1]),([1,1,1],[1,1]),('x',{'x':1}),
+            ({'rows':[row('a',n=1),row('b',n=1),row('c',n=1)]},{'rows':[row('z'),row('a',n=1),row('c',n=2)]}),
+        ]
+        rng=random.Random(20261219)
+        def value(depth=0):
+            kind=rng.randrange(6 if depth<3 else 3)
+            if kind<3:return rng.choice([None,True,0,1,'','a','é\u2028'])
+            if kind==3:return [value(depth+1) for _ in range(rng.randrange(4))]
+            return {key:value(depth+1) for key in rng.sample(['id','a','b','c'],rng.randrange(4))}
+        def varied(v):
+            if rng.random()<.2:return value(2)
+            if isinstance(v,list):
+                rows=[varied(x) if rng.random()<.4 else x for x in v if rng.random()>.2]
+                return rows+[value(2)] if rng.random()<.3 else rows
+            if isinstance(v,dict):return {k:varied(x) if rng.random()<.4 else x for k,x in v.items()}
+            return v
+        cases+=[(v,varied(v)) for v in (value() for _ in range(3000))]
+        for before,after in cases:
+            changes=json.loads(exact(diff(before,after)))
+            self.assertEqual(exact(patched(before,changes)),exact(after))
+            self.assertEqual(exact(patched(after,changes,undo=True)),exact(before))
+            self.assertEqual(not changes,exact(before)==exact(after))
 
 
 if __name__=='__main__':unittest.main()

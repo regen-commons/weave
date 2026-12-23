@@ -215,6 +215,241 @@
       "id": "2026-12-03-freshness-116",
       "path": "research/revisions/2026-12-03-freshness-116.json",
       "sha256": "9d5931c6ff2c9d2cb5d5c367fe2a45b10fef4a9edd17b730c20d8d6756b69ee3"
+    },
+    {
+      "id": "2026-12-16-priority-008",
+      "path": "research/revisions/2026-12-16-priority-008.json",
+      "sha256": "5b3025974bbde02b1165e3e4033c1bbb5ce061e1ce62932c9e04c7d49863f0e6"
+    },
+    {
+      "id": "2026-12-16-priority-009",
+      "path": "research/revisions/2026-12-16-priority-009.json",
+      "sha256": "3efc44ebf27daf1dc73c8bf289bfa63fc209256732436aea3f20e17b08609831"
+    },
+    {
+      "id": "2026-12-16-priority-010",
+      "path": "research/revisions/2026-12-16-priority-010.json",
+      "sha256": "9a90a99b45ef00af1b1d351b56f98f6dc3d5b72914b7b9976ca03ddf59da41f5"
+    },
+    {
+      "id": "2026-12-16-priority-012",
+      "path": "research/revisions/2026-12-16-priority-012.json",
+      "sha256": "1ebc9bba0788b9f6e03fec8e9400e80cbfb77fc2eb4daf7a6af3a6d217a229f0"
+    },
+    {
+      "id": "2026-12-16-priority-013",
+      "path": "research/revisions/2026-12-16-priority-013.json",
+      "sha256": "9d81c420f8320f605d82498da42e2d1b0dbd2c1e3cfd2f2ae0dc353176a59a30"
+    },
+    {
+      "id": "2026-12-16-priority-014",
+      "path": "research/revisions/2026-12-16-priority-014.json",
+      "sha256": "1902c5e9c6a65f2c6769f505cc160ca7470cd73488c4df9631812202a1775b84"
+    },
+    {
+      "id": "2026-12-16-priority-016",
+      "path": "research/revisions/2026-12-16-priority-016.json",
+      "sha256": "64f2e5825dd1c9f302edf7a2f5c19e6dd76caad4f08c11b3ca70af0f06d596af"
+    },
+    {
+      "id": "2026-12-16-priority-017",
+      "path": "research/revisions/2026-12-16-priority-017.json",
+      "sha256": "7101aff55315e54bc5cfc67891301b07f80216b7595fbd630c84b51e4443868d"
+    },
+    {
+      "id": "2026-12-16-priority-018",
+      "path": "research/revisions/2026-12-16-priority-018.json",
+      "sha256": "3d04c8b1fd901d8943fab2f55b354448e37bee05a2f4331f2dd0ecc480031076"
+    },
+    {
+      "id": "2026-12-16-priority-019",
+      "path": "research/revisions/2026-12-16-priority-019.json",
+      "sha256": "703d1753b046180708947782021c07501e078b031d7eb024196985a4b613b9fa"
+    },
+    {
+      "id": "2026-12-16-priority-020",
+      "path": "research/revisions/2026-12-16-priority-020.json",
+      "sha256": "949a76f10eb51ec73693b00a323d344f40e71342bb31167c59773621fd1df240"
+    },
+    {
+      "id": "2026-12-16-priority-021",
+      "path": "research/revisions/2026-12-16-priority-021.json",
+      "sha256": "efe6a4073fcb38f02c4b45da6d98e823071184b568492639d6804f1c32c76ab0"
+    },
+    {
+      "id": "2026-12-16-priority-022",
+      "path": "research/revisions/2026-12-16-priority-022.json",
+      "sha256": "22f70bf9361d2f6542853ef5076c0c18856aa0817c6c66a48a052d4220cb423e"
+    },
+    {
+      "id": "2026-12-16-priority-023",
+      "path": "research/revisions/2026-12-16-priority-023.json",
+      "sha256": "b4e3116c658fd6ead31b4ba554e003e66201c57dbdafb8b12d3a250900d48d35"
+    },
+    {
+      "id": "2026-12-16-priority-024",
+      "path": "research/revisions/2026-12-16-priority-024.json",
+      "sha256": "93b3d6c57b116fe2b7287000771e43edcd71a345084524fa96584e4415e906fe"
+    },
+    {
+      "id": "2026-12-16-priority-025",
+      "path": "research/revisions/2026-12-16-priority-025.json",
+      "sha256": "963784002175db7d12bafe10074d8b4895c98f5dd946c2571ee0e18cbfca3802"
+    },
+    {
+      "id": "2026-12-16-priority-030",
+      "path": "research/revisions/2026-12-16-priority-030.json",
+      "sha256": "78e21dc23ca8216e4cb7ac3ec9cd6acb5df3ebb1fa629a1286c5fd9c419b034b"
+    },
+    {
+      "id": "2026-12-16-priority-006",
+      "path": "research/revisions/2026-12-16-priority-006.json",
+      "sha256": "2dc1be88045828bf30bf6d4791bb3ab16134ac0d3cc90bc72302eb9511485ebc"
+    },
+    {
+      "id": "2026-12-16-priority-007",
+      "path": "research/revisions/2026-12-16-priority-007.json",
+      "sha256": "7f993ba7ed3037d79a9607da68d9866258cf6e3da0b925505b4a3e489bae4c3f"
+    },
+    {
+      "id": "2026-12-17-freshness-007",
+      "path": "research/revisions/2026-12-17-freshness-007.json",
+      "sha256": "1303061635e22cd69bbe027098afc048088fef3c17f7b460eb3c9d63701afba2"
+    },
+    {
+      "id": "2026-12-17-freshness-008",
+      "path": "research/revisions/2026-12-17-freshness-008.json",
+      "sha256": "c3d9eb2bc8645f30c687774efd275980778d1b544ff6d953b0956e0083e59e20"
+    },
+    {
+      "id": "2026-12-17-freshness-029",
+      "path": "research/revisions/2026-12-17-freshness-029.json",
+      "sha256": "61f36d51513f81a3a0388157e6807cc85fa53f1628ad17e10db203ab9ff04860"
+    },
+    {
+      "id": "2026-12-17-freshness-045",
+      "path": "research/revisions/2026-12-17-freshness-045.json",
+      "sha256": "592e0cd51767a8be8cb862e738167ebecb78bf74d0f497088a1a45c669ad0283"
+    },
+    {
+      "id": "2026-12-17-freshness-059",
+      "path": "research/revisions/2026-12-17-freshness-059.json",
+      "sha256": "e9ac4d57dc123ef85e30626c20901b2399dae16d0da45192793e49270ee77db8"
+    },
+    {
+      "id": "2026-12-17-freshness-068",
+      "path": "research/revisions/2026-12-17-freshness-068.json",
+      "sha256": "66d34b09ccae682e8eeb907efea8eafc6ea4012254e410ef218324daf4223a58"
+    },
+    {
+      "id": "2026-12-17-freshness-073",
+      "path": "research/revisions/2026-12-17-freshness-073.json",
+      "sha256": "850bf16e1712a9cb94013634b786ea1860ae9f86c01168d9db4aeda324a3d2a4"
+    },
+    {
+      "id": "2026-12-17-freshness-078",
+      "path": "research/revisions/2026-12-17-freshness-078.json",
+      "sha256": "2795d569805cf8867abfabd4f096c638004f2be7d081097c813e0a019955713a"
+    },
+    {
+      "id": "2026-12-17-freshness-080",
+      "path": "research/revisions/2026-12-17-freshness-080.json",
+      "sha256": "12ed95495c3ebe7ad98b049e6d60d151109bc01efb6112f63cc32c5bd3337214"
+    },
+    {
+      "id": "2026-12-17-freshness-088",
+      "path": "research/revisions/2026-12-17-freshness-088.json",
+      "sha256": "6d1fbcc326df3129cdf844f97eebd93501371eb08bc49a5c0879ab392cce8368"
+    },
+    {
+      "id": "2026-12-17-freshness-096",
+      "path": "research/revisions/2026-12-17-freshness-096.json",
+      "sha256": "309b31850f884743fafb2fa2b679370eee7c5a0bc8ea2fe4b61d85efe67a08d2"
+    },
+    {
+      "id": "2026-12-17-freshness-098",
+      "path": "research/revisions/2026-12-17-freshness-098.json",
+      "sha256": "f1a9274ad28c11ad0b2402db869be5b791c2d8bae64c23c1ecb598fef3d017c6"
+    },
+    {
+      "id": "2026-12-17-freshness-109",
+      "path": "research/revisions/2026-12-17-freshness-109.json",
+      "sha256": "0664552660dcfbacd098a322d01506d4ddfb3cf155bf8222514131f5d10d328c"
+    },
+    {
+      "id": "2026-12-17-freshness-118",
+      "path": "research/revisions/2026-12-17-freshness-118.json",
+      "sha256": "c8de6f080ce4e5ec30594170b19c608be206d63e915dd6199bf122c696074215"
+    },
+    {
+      "id": "2026-12-17-freshness-127",
+      "path": "research/revisions/2026-12-17-freshness-127.json",
+      "sha256": "dc6e07e7b3503044256609994af79760a82c1a54a433e3a9c97d83cf109f465c"
+    },
+    {
+      "id": "2026-12-17-freshness-134",
+      "path": "research/revisions/2026-12-17-freshness-134.json",
+      "sha256": "3571f316ea41e75b755b316c94527b99edb6221bda0c82c1681555ba3d7a807a"
+    },
+    {
+      "id": "2026-12-17-freshness-136",
+      "path": "research/revisions/2026-12-17-freshness-136.json",
+      "sha256": "e1913cbe3521b5a000aa7fdec6b4d018164dcbda1f9a6b3debbfbe80f24090cb"
+    },
+    {
+      "id": "2026-12-17-freshness-138",
+      "path": "research/revisions/2026-12-17-freshness-138.json",
+      "sha256": "4ecef885c89ded5de38725ad24bf3a6d4504c7d4278fd1edd474e18bf5b45de3"
+    },
+    {
+      "id": "2026-12-17-freshness-139",
+      "path": "research/revisions/2026-12-17-freshness-139.json",
+      "sha256": "84fdf1066a556cec896945aff8f2db355c340a81e7d0be6dbbb52a9cd7e937c8"
+    },
+    {
+      "id": "2026-12-17-freshness-140",
+      "path": "research/revisions/2026-12-17-freshness-140.json",
+      "sha256": "59c6bfb01a39181a607aaf984cb72acf0ef941a47eb4422f646cd69cdf24fd05"
+    },
+    {
+      "id": "2026-12-17-freshness-141",
+      "path": "research/revisions/2026-12-17-freshness-141.json",
+      "sha256": "7242bda8158ce7629d3627d4ab14956ac76d4622f2d0cc4512945037f695165a"
+    },
+    {
+      "id": "2026-12-17-freshness-143",
+      "path": "research/revisions/2026-12-17-freshness-143.json",
+      "sha256": "ce02991a48655697509539e48ceb8520237b21afaae46a0bfc8478446320963f"
+    },
+    {
+      "id": "2026-12-20-reconcile-mozilla",
+      "path": "research/revisions/2026-12-20-reconcile-mozilla.json",
+      "sha256": "1702012bc4363e0d7c911494bab584d419dd64d2c1f11409d184815d52dab3c1"
+    },
+    {
+      "id": "2026-12-20-reconcile-water-board",
+      "path": "research/revisions/2026-12-20-reconcile-water-board.json",
+      "sha256": "24ce8dfb97e9556940294eb40c33fd2f8dfe6dc62872065404060930d0d42d9e"
+    },
+    {
+      "id": "2026-12-20-reconcile-csci",
+      "path": "research/revisions/2026-12-20-reconcile-csci.json",
+      "sha256": "284fa65807c5c6b057b7cc344a5b28f4314036790815a8a6b527a07806fa7d12"
+    },
+    {
+      "id": "2026-12-20-reconcile-act",
+      "path": "research/revisions/2026-12-20-reconcile-act.json",
+      "sha256": "abd7871cfd1141e346b1832401a7398ae8a6c53431408c795c06b99953ac1f50"
+    },
+    {
+      "id": "2026-12-20-reconcile-iki",
+      "path": "research/revisions/2026-12-20-reconcile-iki.json",
+      "sha256": "72054fcec01fbac17a5e18e3954afb3eee5fad00ad13fed9d8dcba8c675f0244"
+    },
+    {
+      "id": "2026-12-20-reconcile-lages",
+      "path": "research/revisions/2026-12-20-reconcile-lages.json",
+      "sha256": "e190b0a7e1e1aa24442bd3c4d43632d3473d774a7abb6c826773e8bb6e012c35"
     }
   ]
 }

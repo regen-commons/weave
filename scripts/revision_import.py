@@ -1,6 +1,7 @@
 """Local, reviewable program revisions. Canonical source inputs remain authoritative."""
 import copy
 import datetime
+import difflib
 import hashlib
 import json
 import re
@@ -41,6 +42,121 @@ def changed_paths(before, after, prefix=''):
     return [prefix] if before != after else []
 
 
+def exact(value):
+    """A value as it would be written, so key order and number form count as differences."""
+    return json.dumps(value, ensure_ascii=False, separators=(',', ':'), allow_nan=False)
+
+
+def same_entry(before, after):
+    """Whether two values are one record whose fields can be compared, rather than two records."""
+    return (isinstance(before, dict) and isinstance(after, dict) and list(before) == list(after)
+            and before.get('id') == after.get('id'))
+
+
+def diff(before, after, keys=()):
+    """Only what differs: a field's two values, or the rows taken out of and put into a list at one place.
+
+    Changes are applied in order and undone in reverse, so each list position is the one in `after`.
+    """
+    if exact(before) == exact(after):
+        return []
+    if isinstance(before, dict) and isinstance(after, dict) and list(before) == list(after):
+        return [change for key in before for change in diff(before[key], after[key], [*keys, key])]
+    if isinstance(before, list) and isinstance(after, list):
+        rows = difflib.SequenceMatcher(None, [exact(r) for r in before], [exact(r) for r in after], autojunk=False)
+        changes = []
+        for tag, a, a_end, b, b_end in rows.get_opcodes():
+            if tag == 'equal':
+                continue
+            pairs = list(zip(before[a:a_end], after[b:b_end]))
+            if a_end - a == b_end - b and all(same_entry(old, new) for old, new in pairs):
+                changes += [change for offset, (old, new) in enumerate(pairs) for change in diff(old, new, [*keys, b + offset])]
+            else:
+                changes.append({'keys': list(keys), 'at': b, 'removed': before[a:a_end], 'added': after[b:b_end]})
+        return changes
+    return [{'keys': list(keys), 'before': before, 'after': after}]
+
+
+def patched(value, changes, undo=False):
+    """A copy of the value with the changes applied or undone. Each place must hold what its change says."""
+    document = [copy.deepcopy(value)]
+    try:
+        for change in reversed(changes) if undo else changes:
+            keys = [0, *change['keys']]
+            rows = 'at' in change
+            expected, wanted = (change['removed'], change['added']) if rows else (change['before'], change['after'])
+            if undo:
+                expected, wanted = wanted, expected
+            held = at(document, keys)
+            place = slice(change['at'], change['at'] + len(expected)) if rows else None
+            if exact(held[place] if rows else held) != exact(expected):
+                raise ValueError('A recorded change does not match the value it applies to')
+            if rows:
+                held[place] = copy.deepcopy(wanted)
+            else:
+                replace(document, keys, wanted)
+    except (KeyError, IndexError, TypeError) as error:
+        raise ValueError('A recorded change does not match the value it applies to') from error
+    return document[0]
+
+
+def undo_edit(document, edit):
+    """Set one input back to what it held before a revision, from either archive version."""
+    if 'changes' in edit:
+        current = at(document, edit['keys'])
+        if digest(current) != edit['afterSha256']:
+            raise ValueError('Input differs from the recorded revision: ' + edit['path'])
+        value = patched(current, edit['changes'], undo=True)
+        if digest(value) != edit['beforeSha256']:
+            raise ValueError('Undone input differs from its recorded hash: ' + edit['path'])
+    else:
+        value = edit['before']
+    replace(document, edit['keys'], value)
+
+
+# A version 2 archive keeps the funder's full record as it was, and everything else as changes with the hash of
+# what they produce. Version 1 archives repeated each record, and the whole list around any screening row that
+# changed. They are committed evidence, so they stay as they are and both versions load.
+STORED = ('version', 'id', 'fundId', 'programId', 'reviewedOn', 'reason', 'changedFields', 'changedPaths', 'resultChanges',
+          'resultFundSha256', 'sources', 'screening', 'edits', 'beforeFileSha256', 'expectedFundSha256', 'priorFundRecord')
+
+
+def program_of(fund, program_id):
+    return next((p for p in fund['enrichment']['programs'] if p['id'] == program_id), None)
+
+
+def expanded(stored):
+    """An archive with its full records, whichever version it was stored in. Edits keep their stored form."""
+    if stored.get('version') == 1:
+        return stored
+    if stored.get('version') != 2 or set(stored) | {'screening'} != set(STORED):
+        raise ValueError('Invalid revision archive')
+    prior = stored['priorFundRecord']
+    result = patched(prior, stored['resultChanges'])
+    if digest(result) != stored['resultFundSha256']:
+        raise ValueError('Rebuilt result differs from its recorded hash: ' + stored['id'])
+    return {**{key: value for key, value in stored.items() if key not in ('resultChanges', 'resultFundSha256')},
+            'beforeProgram': program_of(prior, stored['programId']), 'afterProgram': program_of(result, stored['programId']),
+            'retainedSources': prior['enrichment']['sources'] + stored['sources'], 'resultFundRecord': result}
+
+
+def compact(archive):
+    """The version 2 form of a full archive, refused unless every full value can be rebuilt from it exactly."""
+    prior, result = archive['priorFundRecord'], archive['resultFundRecord']
+    values = {**archive, 'version': 2, 'resultChanges': diff(prior, result), 'resultFundSha256': digest(result),
+              'edits': [{'path': e['path'], 'keys': e['keys'], 'changes': diff(e['before'], e['after']),
+                         'beforeSha256': digest(e['before']), 'afterSha256': digest(e['after'])} for e in archive['edits']]}
+    stored = {key: values[key] for key in STORED if key in values}
+    rebuilt = expanded(stored)
+    if set(rebuilt) != set(archive) or any(
+            exact(rebuilt[key]) != exact(archive[key]) for key in archive if key not in ('version', 'edits')):
+        raise ValueError('Revision cannot be rebuilt from its changes')
+    for full, edit in zip(archive['edits'], stored['edits']):
+        if exact(patched(full['after'], edit['changes'], undo=True)) != exact(full['before']):
+            raise ValueError('Revision edit cannot be undone from its changes: ' + full['path'])
+    return stored
+
+
 def covers(field, path):
     return path == field or path.startswith(field + '.')
 
@@ -70,8 +186,9 @@ def load_history(root):
         if hashlib.sha256(raw).hexdigest() != entry.get('sha256'):
             raise ValueError('Revision archive checksum mismatch: ' + id)
         revision = json.loads(raw)
-        if revision.get('version') != 1 or revision.get('id') != id:
+        if revision.get('version') not in (1, 2) or revision.get('id') != id:
             raise ValueError('Revision archive identity mismatch')
+        revision = expanded(revision)
         before = revision['priorFundRecord']
         if before['id'] != revision['fundId'] or digest(before) != revision['expectedFundSha256']:
             raise ValueError('Prior full record checksum mismatch')
@@ -230,7 +347,8 @@ def prepare(root, proposal):
                'retainedSources': copy.deepcopy(fund['enrichment']['sources']) + proposal['sources'],
                'changedFields': changed, 'changedPaths': field_paths, 'edits': edits,
                'beforeFileSha256': {p: hashlib.sha256((root / p).read_bytes()).hexdigest() for p in file_paths}}
-    # `before` was a reference into the source tree; edit() replaces it, never mutates it.
+    # `before` was a reference into the source tree; edit() replaces it, never mutates it. This full form only
+    # exists while a revision is prepared: the command stores its compact form once the result is known.
     path = f"research/revisions/{proposal['id']}.json"
     if (root / path).exists():
         raise ValueError('Revision archive path already exists; it cannot be overwritten')

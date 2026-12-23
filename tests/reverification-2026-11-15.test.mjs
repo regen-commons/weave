@@ -7,6 +7,7 @@ import {validConditions, checkConditions} from '../dist/matching.mjs';
 import {upcomingWindows} from '../dist/deadlines.mjs';
 import {reverificationArchive as archive} from './helpers/reverification-2026-11-15.mjs';
 import {auditCatalog, auditInput, auditFileHash, beforeRevisions} from './helpers/audit-revisions.mjs';
+import {inputBeforeFreshness} from './helpers/freshness-2026-12-03.mjs';
 
 const read = path => JSON.parse(fs.readFileSync(new URL('../' + path, import.meta.url)));
 const canonical = v => Array.isArray(v) ? v.map(canonical) : v && typeof v === 'object'
@@ -16,7 +17,7 @@ const catalog = read('dist/data/funders.json');
 // Before this pass, and as this pass left it before any later journaled revision.
 const prior = auditCatalog(catalog);
 const afterPass = beforeRevisions(catalog);
-const conditionsFile = read('dist/data/program-conditions.json');
+const conditionsFile = inputBeforeFreshness('research/program-conditions.json',read('research/program-conditions.json'));
 const schema = read('dist/data/enrichment.schema.json');
 const log = read('research/maintenance-review-log.json');
 const run = log.runs.find(r => r.id === archive.runId);
@@ -51,6 +52,7 @@ test('the archive rebuilds the exact catalog, inputs and screening state from be
 });
 
 test('applied rounds sit under existing funders with evidence, unknowns and a screening condition per requirement', () => {
+  const catalog = afterPass;
   assert.ok(validConditions(conditionsFile, catalog.funds));
   for (const [fundId, programId] of applied) {
     assert.ok(prior.funds.some(f => f.id === fundId), 'existing funder ' + fundId);

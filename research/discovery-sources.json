@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "checkedOn": "2026-12-03",
+  "checkedOn": "2026-12-16",
   "about": "The source registry: the funding databases, portals and lists the catalog routines pull leads from. Rules for using it are in .claude/skills/catalog-research/search-playbook.md. A run updates lastUsed for every source it attempts, including failures.",
   "fields": {
     "kind": "government-portal | funder-directory | foundation-database | ecosystem-list | aggregator",
@@ -10,7 +10,9 @@
     "reliability.level": "official | curated | community",
     "cadenceDays": "How often discovery sweeps the source. 0 means never on a schedule.",
     "status": "active (a run has used it) | candidate (listed, not yet used: confirm address, access and query on first use) | blocked (retrieval keeps failing) | retired (kept for history)",
-    "lastUsed": "The latest attempt: date, the run or research pass that made it, and what happened. null until a run attempts it."
+    "lastUsed": "The latest attempt: date, the run or research pass that made it, and what happened. null until a run attempts it.",
+    "feed": "Public machine-readable endpoint. Each feed item stays a lead until reviewed.",
+    "firstUsePerRun": "Maximum new manual sources per Monday. Existing and automated sources keep their own schedules."
   },
   "sources": [
     {
@@ -40,7 +42,7 @@
         "cost": "free",
         "terms": "Public US federal listings. No sign-in to read."
       },
-      "query": "The search page redirects to https://simpler.grants.gov/search, a script-rendered app: a plain fetch, and a browser read taken before the table loads, both return a loading shell, which is not evidence of zero results. Wait for the table, or use the public search API described at https://www.grants.gov/api (confirm the request shape on first use). Filter by status posted and forecasted, then open each opportunity's own page and the agency's notice.",
+      "query": "Use search2 with posted and forecasted. Reconcile IDs to hitCount, then check each notice for preliminary steps.",
       "reliability": {
         "level": "official",
         "note": "The listing is official for the fields it shows; the agency's notice of funding opportunity is the binding document."
@@ -48,10 +50,11 @@
       "cadenceDays": 7,
       "status": "active",
       "lastUsed": {
-        "on": "2026-12-07",
-        "runId": "monday-discovery-2026-12-07",
-        "result": "Classic page was a loading shell. Brave loaded Simpler open/forecast results: 1,348 total, first 25 read. California CESU detail reviewed; binding notice remains held."
-      }
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "1351 records collected. 802 posted and 549 forecast notices. Classic notice shell recovered on Simpler. Checked the Californian CESU restriction and NSF dates."
+      },
+      "feed": "https://api.grants.gov/v1/api/search2"
     },
     {
       "id": "ca-grants-portal",
@@ -78,9 +81,9 @@
       },
       "access": {
         "cost": "free",
-        "terms": "Public listings from California state agencies, grants and loans together."
+        "terms": "Public domain in portal metadata. Skip ContactInfo."
       },
-      "query": "Read the recent listings on the homepage, then each listing at /grants/<slug>/. Tell grants from loans. Follow the listing to the agency's guidelines for the binding deadline time and timezone.",
+      "query": "Check PortalID, LastUpdated, ChangeNotes and deadline against the prior file. Separate loans and grants.",
       "reliability": {
         "level": "official",
         "note": "State-published listing. Times have appeared without a timezone, and guidelines have conflicted with the listing."
@@ -88,10 +91,11 @@
       "cadenceDays": 7,
       "status": "active",
       "lastUsed": {
-        "on": "2026-12-07",
-        "runId": "monday-discovery-2026-12-07",
-        "result": "Read four recent listings; SGM forecast held for binding terms. NPS discovered in cell search and fully reviewed."
-      }
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "2053 records collected. 157 active, 3 forecast and 1,893 marked closed. NPS already retired. Two grants held. No loan terms inferred."
+      },
+      "feed": "https://data.ca.gov/api/3/action/package_show?id=california-grants-portal"
     },
     {
       "id": "epa-grants",
@@ -204,9 +208,9 @@
       "cadenceDays": 14,
       "status": "active",
       "lastUsed": {
-        "on": "2026-11-24",
-        "runId": "monday-discovery-2026-11-23-retry",
-        "result": "Brave rendered results. Excluded closed status and selected Creative Europe: 20 results. Other programme filters and binding documents not completed."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Brave excluded closed topics. The 598 active or forthcoming results included Horizon Europe 364, Creative Europe 23, CERV 19 and LIFE 2. Read the LIFE energy facility conditions. Other topics only sampled."
       }
     },
     {
@@ -277,18 +281,19 @@
         "cost": "free",
         "terms": "Public listings from the UK research councils and Innovate UK."
       },
-      "query": "Filter by status open and upcoming. Check lead-organisation rules: most calls need a UK research organisation, some allow international partners. First-use/retry note (2026-11-24): First page contained open/upcoming opportunities; Open-source semiconductor security followed to owner detail. Institutional eligibility and award read, linked eligibility rules not fully reviewed.",
+      "query": "Poll the feed for new links. Reconcile with open and upcoming lists weekly because a short feed can miss edits.",
       "reliability": {
         "level": "official",
         "note": "First attempted in November 2026; individual call terms require owner verification."
       },
-      "cadenceDays": 28,
+      "cadenceDays": 7,
       "status": "active",
       "lastUsed": {
-        "on": "2026-11-24",
-        "runId": "monday-discovery-2026-11-23-retry",
-        "result": "First page contained open/upcoming opportunities; Open-source semiconductor security followed to owner detail. Institutional eligibility and award read, linked eligibility rules not fully reviewed."
-      }
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "20 records collected. All 20 links matched across 13 finder pages with 126 unique listings. Read selected notices and distinguished mandatory expressions of interest."
+      },
+      "feed": "https://www.ukri.org/opportunity/feed/"
     },
     {
       "id": "au-grantconnect",
@@ -362,9 +367,9 @@
       "cadenceDays": 7,
       "status": "active",
       "lastUsed": {
-        "on": "2026-12-07",
-        "runId": "monday-discovery-2026-12-07",
-        "result": "Directory says December 8 while Articulação owner page says closed with December 4 at 23:45 Brasília cutoff. Existing record already retains December 4; no extension inferred."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Directory says new selections are coming. No open call link to follow. Existing terms unchanged."
       }
     },
     {
@@ -402,9 +407,9 @@
       "cadenceDays": 14,
       "status": "active",
       "lastUsed": {
-        "on": "2026-11-24",
-        "runId": "monday-discovery-2026-11-23-retry",
-        "result": "Directory lists emergency fire-response 2026 call open. Call and CasaDigital form read; new program proposed under existing Casa identity."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "The public directory lists the fire response and other visible calls under Chamadas Encerradas. No new round identified."
       }
     },
     {
@@ -439,9 +444,9 @@
       "cadenceDays": 14,
       "status": "active",
       "lastUsed": {
-        "on": "2026-11-24",
-        "runId": "monday-discovery-2026-11-23-retry",
-        "result": "Directory read, PESP 7 post initially retrieved but reread timed out twice. No terms verified; held, no closure inferred."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Read PESP 7 and annual project calls. May 29 and March 13 deadlines have passed. No later project round verified."
       }
     },
     {
@@ -477,9 +482,9 @@
       "cadenceDays": 28,
       "status": "active",
       "lastUsed": {
-        "on": "2026-11-15",
-        "runId": "reverification-2026-11-15",
-        "result": "Restack second call verified."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Funding page returned no text. Dated news and the Restack and CodeSupply pages confirm January 3 at noon CET for both existing calls."
       }
     },
     {
@@ -515,9 +520,9 @@
       "cadenceDays": 28,
       "status": "active",
       "lastUsed": {
-        "on": "2026-11-22",
-        "runId": "dry-run-discovery-2026-11-22",
-        "result": "Programs page retrieved in a browser; four program areas described, no dated call on the page."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Read Fund, Resilience, Fellowship, Standards, Challenge and EU pilot pages. Fund is represented. No distinct new round fully verified."
       }
     },
     {
@@ -664,9 +669,9 @@
       "cadenceDays": 14,
       "status": "candidate",
       "lastUsed": {
-        "on": "2026-11-24",
-        "runId": "monday-discovery-2026-11-23-retry",
-        "result": "Web HTTP 502; Brave DNS ERR_NAME_NOT_RESOLVED. No rounds enumerated."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Explorer failed again. The Gitcoin programme page explains the process but did not establish the active and upcoming rounds."
       }
     },
     {
@@ -746,8 +751,8 @@
     },
     {
       "id": "karma-gap",
-      "name": "Karma GAP funding map",
-      "url": "https://www.karmahq.org/funding-map",
+      "name": "RFPSear.ch (formerly Karma funding map)",
+      "url": "https://rfpsear.ch/",
       "kind": "ecosystem-list",
       "role": "discovery-only",
       "covers": {
@@ -767,25 +772,26 @@
       },
       "access": {
         "cost": "free",
-        "terms": "Public pages."
+        "terms": "Public JSON and CC0 exports. Verify terms on each issuer’s site."
       },
-      "query": "Browse listed grant programs, hackathons and accelerators, then verify each at its operator. The older gap.karmahq.xyz address redirects here.",
+      "query": "Keep the existing source ID. Compare updatedAt and deadlines. Check each issuer and distinguish bounties from grants.",
       "reliability": {
         "level": "community",
         "note": "Community-maintained registry of web3 funding programs. End dates shown are the registry's, not evidence."
       },
-      "cadenceDays": 28,
+      "cadenceDays": 7,
       "status": "active",
       "lastUsed": {
-        "on": "2026-11-22",
-        "runId": "dry-run-discovery-2026-11-22",
-        "result": "Retrieved in a browser after a redirect to karmahq.org; program list readable without sign-in."
-      }
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "233 records collected. 121 open or upcoming. Seven candidate links included six represented programmes and one separate credit scheme. Gem verified from owner terms."
+      },
+      "feed": "https://api.rfpsear.ch/v1/opportunities"
     },
     {
       "id": "daostar-grants",
       "name": "DAOstar grant data (DAOIP-5)",
-      "url": "https://daostar.org/",
+      "url": "https://opengrants.daostar.org/about",
       "kind": "ecosystem-list",
       "role": "discovery-only",
       "covers": {
@@ -806,7 +812,7 @@
         "cost": "free",
         "terms": "Open standard and published grant-pool data."
       },
-      "query": "Find grant systems that publish DAOIP-5 grant pools; use them to find operators, then verify at the operator. First-use/retry note (2026-11-24): OpenGrants page describes DAOIP-5 integrations (Giveth, Octant, Stellar, Optimism, Arbitrum). Pool API not enumerated; not call evidence.",
+      "query": "Trace previously funded projects to sponsors. Check freshness by ecosystem. Never equate zero pools with no Web3 calls.",
       "reliability": {
         "level": "community",
         "note": "Structured data of past and current pools. First attempted in November 2026; individual call terms require owner verification."
@@ -1085,9 +1091,9 @@
       "cadenceDays": 7,
       "status": "active",
       "lastUsed": {
-        "on": "2026-12-07",
-        "runId": "monday-discovery-2026-12-07",
-        "result": "Read first energy/climate page and attempted all ten owner links. Some owners inaccessible or terms incomplete. Humboldt owner opens December 7 with an application cap, contrary to aggregator December 6 date."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Followed all ten energy and climate leads on page one. Nine owner pages returned content. Halcyon failed. No paid database used."
       }
     },
     {
@@ -1127,9 +1133,9 @@
       "cadenceDays": 28,
       "status": "blocked",
       "lastUsed": {
-        "on": "2026-11-22",
-        "runId": "dry-run-discovery-2026-11-22",
-        "result": "HTTP 403 behind a bot challenge in a browser. Not bypassed."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "One Brave visit reached a Cloudflare challenge. No listing was read."
       }
     },
     {
@@ -1165,9 +1171,9 @@
       "cadenceDays": 14,
       "status": "candidate",
       "lastUsed": {
-        "on": "2026-11-24",
-        "runId": "monday-discovery-2026-11-23-retry",
-        "result": "Redirected to produtos.prosas.com.br/editais; registration links and loading feed, no edital list. Enumeration incomplete."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Redirected to the public Central de Editais page. The listing stayed at Carregando feed. No account used."
       }
     },
     {
@@ -1208,9 +1214,9 @@
       "cadenceDays": 14,
       "status": "active",
       "lastUsed": {
-        "on": "2026-11-24",
-        "runId": "monday-discovery-2026-11-23-retry",
-        "result": "Latest fellowship listing led to Tor Community Fellowship at the owner's forum; linked application is a Nextcloud shell. Held for full application terms."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Grants category returned older posts. Checked recent fellowship listings and followed the Africa AiPreneur and racial equity leads. Terms incomplete."
       }
     },
     {
@@ -1363,9 +1369,9 @@
       "cadenceDays": 7,
       "status": "active",
       "lastUsed": {
-        "on": "2026-12-03",
-        "runId": "targeted-discovery-2026-12-03",
-        "result": "2027 scale-up round verified. Application portal requires an account."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "The grants page was blocked and ACT Connect gave a shell. The official 2027 application page confirms the December 20 close already recorded. No new Changemakers terms found."
       }
     },
     {
@@ -1401,9 +1407,9 @@
       "cadenceDays": 14,
       "status": "active",
       "lastUsed": {
-        "on": "2026-12-03",
-        "runId": "targeted-discovery-2026-12-03",
-        "result": "REA's dashboard shows no active application; DARES shows embedded forms. No distinct, confirmed new round established."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "REA Apply reports no current DARES intake. The separate programme description does not establish a new window. AMP link failed."
       }
     },
     {
@@ -1439,9 +1445,9 @@
       "cadenceDays": 14,
       "status": "active",
       "lastUsed": {
-        "on": "2026-12-03",
-        "runId": "targeted-discovery-2026-12-03",
-        "result": "2026 Changemaker Challenge deadline passed November 15. General programme material does not establish new public intake."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Homepage linked a Changemaker Challenge demo day. Its destination exposed no readable application terms."
       }
     },
     {
@@ -1478,9 +1484,9 @@
       "cadenceDays": 7,
       "status": "active",
       "lastUsed": {
-        "on": "2026-12-03",
-        "runId": "targeted-discovery-2026-12-03",
-        "result": "Cohort 5 public cutoff and results-based payments verified. Held pending confirmation of the funding agreement classification."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Funded Delivery Partner cohort 5 paid in stages per successful fellow. December 14 at 23:59 WAT has passed. No new funded intake verified."
       }
     },
     {
@@ -1516,9 +1522,9 @@
       "cadenceDays": 14,
       "status": "active",
       "lastUsed": {
-        "on": "2026-12-03",
-        "runId": "targeted-discovery-2026-12-03",
-        "result": "Both 2026 funding streams closed November 10; the Community Fund included event space."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Reviewed the annual and community fund notice. November 10 has passed. No new cycle confirmed."
       }
     },
     {
@@ -1554,9 +1560,9 @@
       "cadenceDays": 14,
       "status": "active",
       "lastUsed": {
-        "on": "2026-12-03",
-        "runId": "targeted-discovery-2026-12-03",
-        "result": "The 2026–27 cycle closed November 6. No later cycle date published."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "The grants page still advertises September opening. The application portal says applications are closed."
       }
     },
     {
@@ -1592,9 +1598,9 @@
       "cadenceDays": 14,
       "status": "active",
       "lastUsed": {
-        "on": "2026-12-03",
-        "runId": "targeted-discovery-2026-12-03",
-        "result": "The R2 Space stipend, workspace and year-round route verified."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "R2 residency matches the existing programme. The separate Young Contemporaries 2027 application form failed."
       }
     },
     {
@@ -1631,9 +1637,9 @@
       "cadenceDays": 14,
       "status": "active",
       "lastUsed": {
-        "on": "2026-12-03",
-        "runId": "targeted-discovery-2026-12-03",
-        "result": "Read the prior GEF Small Grants Programme call as evidence of the publishing channel. No new Nigeria GEF deadline verified."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Read the news centre and both Phase 8 calls. The April deadline passed. The October 2026 Part 2 notice gives a 2025 cutoff and needs clarification."
       }
     },
     {
@@ -1669,9 +1675,9 @@
       "cadenceDays": 14,
       "status": "active",
       "lastUsed": {
-        "on": "2026-12-07",
-        "runId": "monday-discovery-2026-12-07",
-        "result": "Official terms and application route reviewed; program proposed with explicit unknowns."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Annual funding moved to voting after the December 7 cutoff. No new quarterly application window established."
       }
     },
     {
@@ -1707,9 +1713,9 @@
       "cadenceDays": 14,
       "status": "active",
       "lastUsed": {
-        "on": "2026-12-07",
-        "runId": "monday-discovery-2026-12-07",
-        "result": "Official terms and application route reviewed; program proposed with explicit unknowns."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Read the flyer, guidelines and FAAST landing page. December 18 at 17:00 has passed. The 2027 NPS round is already retired."
       }
     },
     {
@@ -1745,10 +1751,1760 @@
       "cadenceDays": 14,
       "status": "active",
       "lastUsed": {
-        "on": "2026-12-07",
-        "runId": "monday-discovery-2026-12-07",
-        "result": "Official terms and application route reviewed; program proposed with explicit unknowns."
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Municipal labels still conflict with the prior binding identities. Both Apporte pages returned shells. Keep 005 held and 006 unchanged."
+      }
+    },
+    {
+      "id": "br-transferegov",
+      "name": "Transferegov.br",
+      "url": "https://api-publica.transferegov.gestao.gov.br/downloads",
+      "kind": "government-portal",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "climate-restoration",
+          "community-energy-digital-inclusion",
+          "culture-community-education",
+          "open-source-public-goods"
+        ],
+        "places": [
+          "BR"
+        ],
+        "formsOfCapital": [
+          "financial"
+        ],
+        "languages": [
+          "pt"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public daily program archive. The API portal lists ODbL. Keep source attribution and check redistribution conditions."
+      },
+      "query": "Filter Programas Disponibilizados for OSC and state. Join proposals by program ID. Check the edital and amendments for nonprofit access.",
+      "reliability": {
+        "level": "official",
+        "note": "Use only fields published by this owner. Check the binding document and all amendments."
+      },
+      "cadenceDays": 7,
+      "status": "active",
+      "lastUsed": {
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "21 records collected. 21 general windows. Reviewed legal forms and states separately. The ODbL archive also showed 216 unexpired program and earmark or special-beneficiary window pairs, 92 with OSC rows. No general access inferred."
+      },
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "December 15 export. 1,261,050 rows reduce to 53,180 distinct program IDs across years and statuses. Current intake needs checking.",
+        "reference": "https://api-publica.transferegov.gestao.gov.br/"
+      },
+      "feed": "https://api-publica.transferegov.gestao.gov.br/downloads/dadosgov/siconv_programa.zip"
+    },
+    {
+      "id": "br-fundo-brasil",
+      "name": "Fundo Brasil de Direitos Humanos",
+      "url": "https://www.fundobrasil.org.br/nosso-trabalho/apoio-a-sociedade-civil/editais-gerais-e-especificos/editais-especificos/",
+      "kind": "funder-directory",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "climate-restoration",
+          "culture-community-education"
+        ],
+        "places": [
+          "BR"
+        ],
+        "formsOfCapital": [
+          "financial"
+        ],
+        "languages": [
+          "pt"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
+      },
+      "query": "Filter Aberto. Read the edital and FAQ for fiscal partners, budget caps, track limits and Brasília time.",
+      "reliability": {
+        "level": "official",
+        "note": "Use only fields published by this owner. Check the binding document and all amendments."
+      },
+      "cadenceDays": 7,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "Two calls have February 2027 deadlines.",
+        "reference": "https://www.fundobrasil.org.br/edital/territorios-de-direitos-democracia-direitos-humanos-e-justica-climatica/"
+      }
+    },
+    {
+      "id": "br-rio-cultura",
+      "name": "Rio de Janeiro state culture notices",
+      "url": "https://cultura.rj.gov.br/editais-3/",
+      "kind": "government-portal",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "culture-community-education"
+        ],
+        "places": [
+          "BR-RJ"
+        ],
+        "formsOfCapital": [
+          "financial",
+          "cultural"
+        ],
+        "languages": [
+          "pt"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
+      },
+      "query": "Search edital, cultura comunitária and território. Separate selection results from new notices. Check proof of local residence.",
+      "reliability": {
+        "level": "official",
+        "note": "Use only fields published by this owner. Check the binding document and all amendments."
+      },
+      "cadenceDays": 14,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "2026 PNAB cycle 2 and state culture fund listed."
+      }
+    },
+    {
+      "id": "ca-environment",
+      "name": "Environment and Climate Change Canada",
+      "url": "https://www.canada.ca/en/environment-climate-change/services/environmental-funding.html",
+      "kind": "government-portal",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "climate-restoration",
+          "community-energy-digital-inclusion"
+        ],
+        "places": [
+          "CA"
+        ],
+        "formsOfCapital": [
+          "financial"
+        ],
+        "languages": [
+          "en",
+          "fr"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
+      },
+      "query": "Filter accepting applications. Search restoration, freshwater and youth. Verify eligible province and the required local partner.",
+      "reliability": {
+        "level": "official",
+        "note": "Use only fields published by this owner. Check the binding document and all amendments."
+      },
+      "cadenceDays": 14,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "Program pages distinguish intake status. The directory includes 2026 programs."
+      }
+    },
+    {
+      "id": "ca-otf",
+      "name": "Ontario Trillium Foundation",
+      "url": "https://otf.ca/our-grants/grant-application-deadlines",
+      "kind": "funder-directory",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "culture-community-education",
+          "climate-restoration",
+          "community-energy-digital-inclusion"
+        ],
+        "places": [
+          "CA-ON"
+        ],
+        "formsOfCapital": [
+          "financial"
+        ],
+        "languages": [
+          "en",
+          "fr"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public listing or overview found. Full access still needs a retrieval test."
+      },
+      "query": "Reopen deadlines in a browser. Check Seed, Grow and Capital separately for Ontario groups before using any date.",
+      "reliability": {
+        "level": "official",
+        "note": "Use only fields published by this owner. Check the binding document and all amendments."
+      },
+      "cadenceDays": 28,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "The indexed 2026 grant calendar was visible. A direct read failed."
+      }
+    },
+    {
+      "id": "co-minculturas",
+      "name": "Ministerio de las Culturas, Colombia",
+      "url": "https://sistemaconvocatorias.mincultura.gov.co/",
+      "kind": "government-portal",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "culture-community-education"
+        ],
+        "places": [
+          "CO"
+        ],
+        "formsOfCapital": [
+          "financial",
+          "experiential",
+          "cultural"
+        ],
+        "languages": [
+          "es"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public listing or overview found. Full access still needs a retrieval test."
+      },
+      "query": "Check portafolios for becas, residencias and estímulos. Read the resolution, territorial rules and any adendas.",
+      "reliability": {
+        "level": "official",
+        "note": "Use only fields published by this owner. Check the binding document and all amendments."
+      },
+      "cadenceDays": 14,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "Search showed current notices. Direct access failed."
+      }
+    },
+    {
+      "id": "co-bogota-idpc",
+      "name": "Bogotá heritage institute (IDPC)",
+      "url": "https://idpc.gov.co/convocatorias-de-fomento-y-estimulos/",
+      "kind": "government-portal",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "culture-community-education"
+        ],
+        "places": [
+          "CO-DC"
+        ],
+        "formsOfCapital": [
+          "financial"
+        ],
+        "languages": [
+          "es"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
+      },
+      "query": "Check Bogotá patrimonio, memoria barrial and colectivos. Read each award’s local work and residence requirements.",
+      "reliability": {
+        "level": "official",
+        "note": "Use only fields published by this owner. Check the binding document and all amendments."
+      },
+      "cadenceDays": 14,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "The institute links its 2026 calls and prior years."
+      }
+    },
+    {
+      "id": "co-fondo-accion",
+      "name": "Fondo Acción",
+      "url": "https://fondoaccion.org/convocatorias/",
+      "kind": "funder-directory",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "climate-restoration",
+          "culture-community-education"
+        ],
+        "places": [
+          "CO"
+        ],
+        "formsOfCapital": [
+          "financial"
+        ],
+        "languages": [
+          "es"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
+      },
+      "query": "Search organizaciones comunitarias and soluciones basadas en la naturaleza. Exclude recruitment and service contracts.",
+      "reliability": {
+        "level": "official",
+        "note": "Use only fields published by this owner. Check the binding document and all amendments."
+      },
+      "cadenceDays": 28,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "December notices mix conservation work and services. A procurement listing may have no funding for applicants."
+      }
+    },
+    {
+      "id": "cr-puntos-cultura",
+      "name": "Puntos de Cultura, Costa Rica",
+      "url": "https://www.dircultura.go.cr/servicios/puntos-cultura",
+      "kind": "government-portal",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "culture-community-education"
+        ],
+        "places": [
+          "CR"
+        ],
+        "formsOfCapital": [
+          "financial",
+          "cultural"
+        ],
+        "languages": [
+          "es"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
+      },
+      "query": "Look for convocatoria, bases and cultural participation. Keep an anticipated window separate from confirmed intake.",
+      "reliability": {
+        "level": "official",
+        "note": "Use only fields published by this owner. Check the binding document and all amendments."
+      },
+      "cadenceDays": 28,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "The owner expects a 2027–28 call in early 2027. Opening date unknown."
+      }
+    },
+    {
+      "id": "mx-cultura",
+      "name": "Secretaría de Cultura, México",
+      "url": "https://convocatorias.cultura.gob.mx/",
+      "kind": "government-portal",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "culture-community-education"
+        ],
+        "places": [
+          "MX"
+        ],
+        "formsOfCapital": [
+          "financial"
+        ],
+        "languages": [
+          "es"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
+      },
+      "query": "Filter community arts and heritage. Check PACMyC by state and distinguish convocatorias vencidas from current calls.",
+      "reliability": {
+        "level": "official",
+        "note": "Use only fields published by this owner. Check the binding document and all amendments."
+      },
+      "cadenceDays": 14,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "Vigentes returned a December 31, 2026 closing date."
+      }
+    },
+    {
+      "id": "gh-undp",
+      "name": "UNDP Ghana and GEF Small Grants",
+      "url": "https://www.undp.org/ghana/news-centre",
+      "kind": "funder-directory",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "climate-restoration",
+          "culture-community-education"
+        ],
+        "places": [
+          "GH"
+        ],
+        "formsOfCapital": [
+          "financial",
+          "living"
+        ],
+        "languages": [
+          "en"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
+      },
+      "query": "Search Ghana ICCA and small grants. Confirm each landscape, local lead and organization type. Separate monitoring contracts from grants.",
+      "reliability": {
+        "level": "official",
+        "note": "Use only fields published by this owner. Check the binding document and all amendments."
+      },
+      "cadenceDays": 14,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "Ghana published three conservation calls in 2026. Round two closed October 2.",
+        "reference": "https://www.undp.org/ghana/news/2nd-call-proposals-community-led-conservation-under-icca-gsi-phase-ii-2026"
+      }
+    },
+    {
+      "id": "gh-accra-small",
+      "name": "German Embassy Accra small projects",
+      "url": "https://accra.diplo.de/gh-en/2686182-2686182",
+      "kind": "government-portal",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "climate-restoration",
+          "community-energy-digital-inclusion",
+          "culture-community-education"
+        ],
+        "places": [
+          "GH"
+        ],
+        "formsOfCapital": [
+          "financial"
+        ],
+        "languages": [
+          "en"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
+      },
+      "query": "Search small scale projects for nonprofits. Check physical delivery, contribution and local procurement before inferring access.",
+      "reliability": {
+        "level": "official",
+        "note": "Use only fields published by this owner. Check the binding document and all amendments."
+      },
+      "cadenceDays": 28,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "The last displayed 2026 submission date passed on February 15."
+      }
+    },
+    {
+      "id": "west-africa-dap",
+      "name": "Australian High Commission Accra, Direct Aid Program",
+      "url": "https://ghana.embassy.gov.au/acra/ANCP.html",
+      "kind": "government-portal",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "climate-restoration",
+          "culture-community-education"
+        ],
+        "places": [
+          "GH",
+          "SN",
+          "CI",
+          "LR",
+          "ML",
+          "TG",
+          "GN",
+          "BF",
+          "SL"
+        ],
+        "formsOfCapital": [
+          "financial"
+        ],
+        "languages": [
+          "en"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
+      },
+      "query": "Check the current round and application portal for gender and climate action. Confirm lead location and partner status.",
+      "reliability": {
+        "level": "official",
+        "note": "Use only fields published by this owner. Check the binding document and all amendments."
+      },
+      "cadenceDays": 14,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "The 2026–27 page lists nine West African countries. No current cutoff confirmed."
+      }
+    },
+    {
+      "id": "sn-dakar-micro",
+      "name": "Ambassade d’Allemagne à Dakar, microprojets",
+      "url": "https://dakar.diplo.de/sn-fr/deutschland-und-senegal/weitere-themen/wz-fr-klp-1990908",
+      "kind": "government-portal",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "climate-restoration",
+          "community-energy-digital-inclusion",
+          "culture-community-education"
+        ],
+        "places": [
+          "SN"
+        ],
+        "formsOfCapital": [
+          "financial"
+        ],
+        "languages": [
+          "fr"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
+      },
+      "query": "Search microprojets environnement and agriculture. Check nonprofit registration, six-month limit and submission route.",
+      "reliability": {
+        "level": "official",
+        "note": "Use only fields published by this owner. Check the binding document and all amendments."
+      },
+      "cadenceDays": 28,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "July 2026 guidance includes application and budget forms. No live cutoff confirmed."
+      }
+    },
+    {
+      "id": "sn-culture",
+      "name": "Sénégal, Secrétariat d’État à la Culture",
+      "url": "https://www.culture.gouv.sn/index.php/category/ademarche/",
+      "kind": "government-portal",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "culture-community-education"
+        ],
+        "places": [
+          "SN"
+        ],
+        "formsOfCapital": [
+          "financial"
+        ],
+        "languages": [
+          "fr"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
+      },
+      "query": "Search appel à candidatures and cultures urbaines. Read the dated PDF and check the year before recording a round.",
+      "reliability": {
+        "level": "official",
+        "note": "Use only fields published by this owner. Check the binding document and all amendments."
+      },
+      "cadenceDays": 28,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "The archive lists FDCU calls. Verify the date of each PDF before treating it as current."
+      }
+    },
+    {
+      "id": "af-institut-francais",
+      "name": "Institut français, Connect & Create",
+      "url": "https://www.institutfrancais.com/fr/programme/aide-projet/connect-create-renforcer-liens-culturels-afrique-europe",
+      "kind": "funder-directory",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "culture-community-education"
+        ],
+        "places": [
+          "SN",
+          "GH",
+          "KE",
+          "ZA"
+        ],
+        "formsOfCapital": [
+          "financial",
+          "experiential"
+        ],
+        "languages": [
+          "fr",
+          "en"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
+      },
+      "query": "Search résidences and partenariats culturels. Separate individual mobility from funding for an organization. Check the published project window before following individual mobility links.",
+      "reliability": {
+        "level": "official",
+        "note": "Use only fields published by this owner. Check the binding document and all amendments."
+      },
+      "cadenceDays": 28,
+      "status": "active",
+      "lastUsed": {
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Public partnership call. The July 9 to October 13 window has passed. No later residency window verified."
+      },
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "The page names Dakar projects and a 2026 window ending October 13."
+      }
+    },
+    {
+      "id": "ng-anambra-sid",
+      "name": "Anambra Solution Innovation District",
+      "url": "https://innovation.anambrastate.gov.ng/page/innovation-support-programs/",
+      "kind": "government-portal",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "community-energy-digital-inclusion",
+          "open-source-public-goods"
+        ],
+        "places": [
+          "NG-AN"
+        ],
+        "formsOfCapital": [
+          "financial",
+          "material",
+          "experiential"
+        ],
+        "languages": [
+          "en"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
+      },
+      "query": "Check Awka incubation, coworking and grants. Tag investments and workspace separately from awards.",
+      "reliability": {
+        "level": "official",
+        "note": "Use only fields published by this owner. Check the binding document and all amendments."
+      },
+      "cadenceDays": 14,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "Programs include innovation challenges and grants. No dated open round established."
+      }
+    },
+    {
+      "id": "ng-lagos-innovates",
+      "name": "Lagos Innovates",
+      "url": "https://lagosinnovates.ng/",
+      "kind": "government-portal",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "community-energy-digital-inclusion",
+          "open-source-public-goods"
+        ],
+        "places": [
+          "NG-LA"
+        ],
+        "formsOfCapital": [
+          "financial",
+          "material",
+          "experiential"
+        ],
+        "languages": [
+          "en"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public listing or overview found. Full access still needs a retrieval test."
+      },
+      "query": "Read the current cohort rules and application link. Distinguish vouchers or training from financial support.",
+      "reliability": {
+        "level": "official",
+        "note": "Use only fields published by this owner. Check the binding document and all amendments."
+      },
+      "cadenceDays": 28,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "2026 talent program and workspace vouchers indexed. Direct page did not render."
+      }
+    },
+    {
+      "id": "za-cape-grants",
+      "name": "City of Cape Town, Grants-in-Aid",
+      "url": "https://www.capetown.gov.za/city-connect/find-grants-and-funding/social-enterprises/get-grants-in-aid-funding/",
+      "kind": "government-portal",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "culture-community-education"
+        ],
+        "places": [
+          "ZA-WC"
+        ],
+        "formsOfCapital": [
+          "financial"
+        ],
+        "languages": [
+          "en"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
+      },
+      "query": "Monitor department notices for community art, heritage and public space. Use the cutoff, not the fiscal year.",
+      "reliability": {
+        "level": "official",
+        "note": "Use only fields published by this owner. Check the binding document and all amendments."
+      },
+      "cadenceDays": 28,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "2027/28 and 2028/29 arts funding closed October 31, 2026."
+      }
+    },
+    {
+      "id": "za-wc-culture",
+      "name": "Western Cape arts and culture funding",
+      "url": "https://www.westerncape.gov.za/service/arts-and-culture-funding",
+      "kind": "government-portal",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "culture-community-education"
+        ],
+        "places": [
+          "ZA-WC"
+        ],
+        "formsOfCapital": [
+          "financial",
+          "cultural"
+        ],
+        "languages": [
+          "en"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
+      },
+      "query": "Search community arts, festivals and capacity building. Check the provincial form and the organization’s legal status.",
+      "reliability": {
+        "level": "official",
+        "note": "Use only fields published by this owner. Check the binding document and all amendments."
+      },
+      "cadenceDays": 28,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "2026/27 arts applications closed March 9, 2026."
+      }
+    },
+    {
+      "id": "za-innovation",
+      "name": "Innovation Bridge",
+      "url": "https://innovationbridge.info/ibportal/country/south-africa?page=0",
+      "kind": "aggregator",
+      "role": "discovery-only",
+      "covers": {
+        "themes": [
+          "open-source-public-goods",
+          "climate-restoration",
+          "community-energy-digital-inclusion"
+        ],
+        "places": [
+          "ZA",
+          "UG"
+        ],
+        "formsOfCapital": [
+          "financial"
+        ],
+        "languages": [
+          "en"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
+      },
+      "query": "Filter funding and innovation. Follow each entry to its issuer. A country tag may refer to the project or a partner.",
+      "reliability": {
+        "level": "curated",
+        "note": "Use the listing to find the owner. Confirm terms independently."
+      },
+      "cadenceDays": 14,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "The South Africa page includes 2027 listings and multinational opportunities."
+      }
+    },
+    {
+      "id": "ke-kcdf",
+      "name": "Kenya Community Development Foundation",
+      "url": "https://kcdf.or.ke/funding-and-grants/",
+      "kind": "funder-directory",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "climate-restoration",
+          "culture-community-education"
+        ],
+        "places": [
+          "KE"
+        ],
+        "formsOfCapital": [
+          "financial"
+        ],
+        "languages": [
+          "en"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
+      },
+      "query": "Check environment, community-led development and local fundraising. Confirm age limits, counties and matching contributions.",
+      "reliability": {
+        "level": "official",
+        "note": "Use only fields published by this owner. Check the binding document and all amendments."
+      },
+      "cadenceDays": 14,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "Young Innovators Challenge closed August 31, 2026.",
+        "reference": "https://kcdf.or.ke/our-focus-areas/community-led-development/environmentalist-innovative-challenge-yeic/"
+      }
+    },
+    {
+      "id": "ke-kcic",
+      "name": "Kenya Climate Innovation Center",
+      "url": "https://www.kenyacic.org/programmes/cleantech",
+      "kind": "funder-directory",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "climate-restoration",
+          "community-energy-digital-inclusion"
+        ],
+        "places": [
+          "KE"
+        ],
+        "formsOfCapital": [
+          "financial",
+          "experiential"
+        ],
+        "languages": [
+          "en"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
+      },
+      "query": "Look for clean energy and agrifood calls. Verify venture stage, cash award and coaching as distinct items.",
+      "reliability": {
+        "level": "official",
+        "note": "Use only fields published by this owner. Check the binding document and all amendments."
+      },
+      "cadenceDays": 28,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "The 2026 cleantech competition closed August 10."
+      }
+    },
+    {
+      "id": "ug-undp",
+      "name": "UNDP Uganda, community conservation",
+      "url": "https://www.undp.org/uganda/publications/call-proposals-national-catalytic-organisation-nco-uganda-icca-gsi-phase-ii",
+      "kind": "funder-directory",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "climate-restoration"
+        ],
+        "places": [
+          "UG"
+        ],
+        "formsOfCapital": [
+          "financial"
+        ],
+        "languages": [
+          "en"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
+      },
+      "query": "Search the publications archive for GEF SGP and community grants. Separate national intermediary roles from direct local awards.",
+      "reliability": {
+        "level": "official",
+        "note": "Use only fields published by this owner. Check the binding document and all amendments."
+      },
+      "cadenceDays": 28,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "The October 2026 national catalytic organization round closed October 30."
+      }
+    },
+    {
+      "id": "th-undp",
+      "name": "UNDP Thailand, Small Grants Programme",
+      "url": "https://www.undp.org/thailand/press-releases/call-regular-grant-proposals-local-community-initiatives-SGP",
+      "kind": "funder-directory",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "climate-restoration"
+        ],
+        "places": [
+          "TH"
+        ],
+        "formsOfCapital": [
+          "financial"
+        ],
+        "languages": [
+          "th",
+          "en"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
+      },
+      "query": "Search ทุนโครงการ and coastal waste. Confirm the actual province and water basin. Do not assume that all islands qualify.",
+      "reliability": {
+        "level": "official",
+        "note": "Use only fields published by this owner. Check the binding document and all amendments."
+      },
+      "cadenceDays": 28,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "The 2026 call closed July 31 and specified target landscapes."
+      }
+    },
+    {
+      "id": "asia-isif",
+      "name": "APNIC Foundation, ISIF Asia",
+      "url": "https://apnic.foundation/grants/isif-asia/",
+      "kind": "funder-directory",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "open-source-public-goods",
+          "community-energy-digital-inclusion"
+        ],
+        "places": [
+          "Asia-Pacific"
+        ],
+        "formsOfCapital": [
+          "financial",
+          "intellectual"
+        ],
+        "languages": [
+          "en"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
+      },
+      "query": "Look for community networks, inclusion and Internet infrastructure. Split concept note and full application milestones. Check whether concept notes are still accepted before considering the invitation stage.",
+      "reliability": {
+        "level": "official",
+        "note": "Use only fields published by this owner. Check the binding document and all amendments."
+      },
+      "cadenceDays": 28,
+      "status": "active",
+      "lastUsed": {
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Public programme page confirms the 2026 concept stage closed. An invitation to a full proposal would be a separate step."
+      },
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "The foundation marks its 2026 round closed."
+      }
+    },
+    {
+      "id": "tech-isoc",
+      "name": "Internet Society Foundation",
+      "url": "https://www.isocfoundation.org/faq/information-for-prospective-grantees/",
+      "kind": "funder-directory",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "community-energy-digital-inclusion",
+          "open-source-public-goods"
+        ],
+        "places": [
+          "global"
+        ],
+        "formsOfCapital": [
+          "financial"
+        ],
+        "languages": [
+          "en"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
+      },
+      "query": "Check Community-Centered Connectivity, Research and Common Good Cyber separately. Save each first required step.",
+      "reliability": {
+        "level": "official",
+        "note": "Use only fields published by this owner. Check the binding document and all amendments."
+      },
+      "cadenceDays": 14,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "Three programs will introduce letters of interest in 2027."
+      }
+    },
+    {
+      "id": "biofin-fire",
+      "name": "BIOFIN FIRE biodiversity finance directory",
+      "url": "https://fire.biofin.org/",
+      "kind": "aggregator",
+      "role": "discovery-only",
+      "covers": {
+        "themes": [
+          "climate-restoration"
+        ],
+        "places": [
+          "global"
+        ],
+        "formsOfCapital": [
+          "financial"
+        ],
+        "languages": [
+          "en"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
+      },
+      "query": "Search country and ecosystem for grants. Exclude guarantees and loans from grant results. Follow the issuer to a dated call.",
+      "reliability": {
+        "level": "curated",
+        "note": "Use the listing to find the owner. Confirm terms independently."
+      },
+      "cadenceDays": 14,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "Country, ecosystem and instrument filters are available. Listing age varies."
+      }
+    },
+    {
+      "id": "wri-terramatch",
+      "name": "TerraMatch",
+      "url": "https://www.wri.org/initiatives/terramatch",
+      "kind": "aggregator",
+      "role": "discovery-only",
+      "covers": {
+        "themes": [
+          "climate-restoration"
+        ],
+        "places": [
+          "global"
+        ],
+        "formsOfCapital": [
+          "financial",
+          "intellectual"
+        ],
+        "languages": [
+          "en"
+        ]
+      },
+      "access": {
+        "cost": "registration",
+        "terms": "Public overview. Expect registration or an API key for deeper access. Verify before collecting."
+      },
+      "query": "Search restoration cohorts and technical support. Check local partner, tenure, geography and the program owner.",
+      "reliability": {
+        "level": "curated",
+        "note": "Use the listing to find the owner. Confirm terms independently."
+      },
+      "cadenceDays": 28,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "WRI describes a restoration platform. The application interface needs a browser.",
+        "reference": "https://www.terramatch.org/"
+      }
+    },
+    {
+      "id": "cfli",
+      "name": "Canada Fund for Local Initiatives",
+      "url": "https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/index.aspx?lang=eng",
+      "kind": "government-portal",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "culture-community-education",
+          "climate-restoration",
+          "community-energy-digital-inclusion"
+        ],
+        "places": [
+          "global"
+        ],
+        "formsOfCapital": [
+          "financial"
+        ],
+        "languages": [
+          "en",
+          "fr"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
+      },
+      "query": "Filter by mission. Read the country call before relying on status. Distinguish country of work from applicant registration.",
+      "reliability": {
+        "level": "official",
+        "note": "Use only fields published by this owner. Check the binding document and all amendments."
+      },
+      "cadenceDays": 7,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "2026 country windows and time zones displayed. Some open labels outlasted cutoffs.",
+        "reference": "https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/ghana.aspx?lang=eng"
+      }
+    },
+    {
+      "id": "gac-international",
+      "name": "Global Affairs Canada, international assistance",
+      "url": "https://www.international.gc.ca/world-monde/funding-financement/open_calls-appels_ouverts.aspx?lang=eng",
+      "kind": "government-portal",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "climate-restoration",
+          "community-energy-digital-inclusion",
+          "culture-community-education"
+        ],
+        "places": [
+          "global"
+        ],
+        "formsOfCapital": [
+          "financial"
+        ],
+        "languages": [
+          "en",
+          "fr"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
+      },
+      "query": "Filter open processes and climate. Verify whether the lead must be Canadian and whether a local partner can apply directly.",
+      "reliability": {
+        "level": "official",
+        "note": "Use only fields published by this owner. Check the binding document and all amendments."
+      },
+      "cadenceDays": 14,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "2026 postings include Canadian Climate Partnerships."
+      }
+    },
+    {
+      "id": "afd-projets",
+      "name": "Agence française de développement",
+      "url": "https://www.afd.fr/fr/appels-a-projets/liste",
+      "kind": "funder-directory",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "climate-restoration",
+          "community-energy-digital-inclusion",
+          "culture-community-education"
+        ],
+        "places": [
+          "global"
+        ],
+        "formsOfCapital": [
+          "financial"
+        ],
+        "languages": [
+          "fr"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
+      },
+      "query": "Filter by pays, climat and OSC. Check which entity may lead. A project in Africa may require a European applicant. Open the dated opportunity and check the lead purchaser country separately from the project country.",
+      "reliability": {
+        "level": "official",
+        "note": "Use only fields published by this owner. Check the binding document and all amendments."
+      },
+      "cadenceDays": 14,
+      "status": "active",
+      "lastUsed": {
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Two public listings. The Africa supply-chain call requires European buyers and ends February 4. The Bolivia civil protection listing concerns a French offer. Check binding terms."
+      },
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "The December 14 listing has a February 4, 2027 end date."
+      }
+    },
+    {
+      "id": "un-partner",
+      "name": "UN Partner Portal",
+      "url": "https://www.unpartnerportal.org/landing/opportunities/",
+      "kind": "aggregator",
+      "role": "discovery-only",
+      "covers": {
+        "themes": [
+          "climate-restoration",
+          "community-energy-digital-inclusion",
+          "culture-community-education"
+        ],
+        "places": [
+          "global"
+        ],
+        "formsOfCapital": [
+          "financial"
+        ],
+        "languages": [
+          "en"
+        ]
+      },
+      "access": {
+        "cost": "registration",
+        "terms": "Public overview. Expect registration or an API key for deeper access. Verify before collecting."
+      },
+      "query": "Filter by agency and country. Download the expression of interest. Confirm the form of support and the first required deadline.",
+      "reliability": {
+        "level": "curated",
+        "note": "Use the listing to find the owner. Confirm terms independently."
+      },
+      "cadenceDays": 14,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "CSO guide updated December 14. Detailed access may require an account.",
+        "reference": "https://supportcso.unpartnerportal.org/hc/en-us/articles/360004232134-View-and-Apply-for-Calls-for-Expression-of-Interest"
+      }
+    },
+    {
+      "id": "unesco-ifcd",
+      "name": "UNESCO International Fund for Cultural Diversity",
+      "url": "https://www.unesco.org/creativity/en/ifcd/apply?hub=11",
+      "kind": "funder-directory",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "culture-community-education"
+        ],
+        "places": [
+          "global"
+        ],
+        "formsOfCapital": [
+          "financial"
+        ],
+        "languages": [
+          "en",
+          "fr",
+          "es"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
+      },
+      "query": "Check funding requests and country rules for cultural policy and institutions. Monitor the next published cycle.",
+      "reliability": {
+        "level": "official",
+        "note": "Use only fields published by this owner. Check the binding document and all amendments."
+      },
+      "cadenceDays": 28,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "UNESCO marks the 2026 call closed."
+      }
+    },
+    {
+      "id": "idb-calls",
+      "name": "Inter-American Development Bank",
+      "url": "https://www.iadb.org/en/how-we-can-work-together/calls-proposals",
+      "kind": "funder-directory",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "culture-community-education",
+          "open-source-public-goods",
+          "climate-restoration",
+          "community-energy-digital-inclusion"
+        ],
+        "places": [
+          "Latin-America",
+          "Caribbean"
+        ],
+        "formsOfCapital": [
+          "financial"
+        ],
+        "languages": [
+          "en",
+          "es"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
+      },
+      "query": "Check calls for proposals and research awards. Separate investments, competitions and procurement.",
+      "reliability": {
+        "level": "official",
+        "note": "Use only fields published by this owner. Check the binding document and all amendments."
+      },
+      "cadenceDays": 28,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "The index includes closed competitions. No open round inferred."
+      }
+    },
+    {
+      "id": "aides-territoires",
+      "name": "Aides-territoires",
+      "url": "https://www.data.gouv.fr/dataservices/api-aides-territoires",
+      "kind": "aggregator",
+      "role": "discovery-only",
+      "covers": {
+        "themes": [
+          "climate-restoration",
+          "community-energy-digital-inclusion",
+          "culture-community-education"
+        ],
+        "places": [
+          "FR"
+        ],
+        "formsOfCapital": [
+          "financial"
+        ],
+        "languages": [
+          "fr"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public directory and open API documentation. Access to filtered listings still needs confirmation."
+      },
+      "query": "Query by commune, bénéficiaire and transition écologique. Confirm application route with each provider. The public API documentation is at https://aides-territoires.beta.gouv.fr/api. Test actual listing access separately.",
+      "reliability": {
+        "level": "curated",
+        "note": "Use the listing to find the owner. Confirm terms independently."
+      },
+      "cadenceDays": 28,
+      "status": "active",
+      "lastUsed": {
+        "on": "2026-12-21",
+        "runId": "monday-discovery-2026-12-21",
+        "result": "Public data.gouv entry confirms open access. API documentation loaded. No commune-level award data obtained."
+      },
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "French government lists open API access. The endpoint could not be read."
+      }
+    },
+    {
+      "id": "pt-2030",
+      "name": "Portugal 2030",
+      "url": "https://portugal2030.pt/avisos/",
+      "kind": "government-portal",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "climate-restoration",
+          "community-energy-digital-inclusion",
+          "culture-community-education"
+        ],
+        "places": [
+          "PT"
+        ],
+        "formsOfCapital": [
+          "financial"
+        ],
+        "languages": [
+          "pt"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public listing or overview found. Full access still needs a retrieval test."
+      },
+      "query": "Filter avisos abertos by region and promotor. Read each aviso and its alterações before carrying any terms.",
+      "reliability": {
+        "level": "official",
+        "note": "Use only fields published by this owner. Check the binding document and all amendments."
+      },
+      "cadenceDays": 28,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "The notices page loaded. Individual deadlines need a rendered search."
+      }
+    },
+    {
+      "id": "vc4a-programs",
+      "name": "VC4A programs",
+      "url": "https://vc4a.com/programs/?lang=en",
+      "kind": "aggregator",
+      "role": "discovery-only",
+      "covers": {
+        "themes": [
+          "climate-restoration",
+          "community-energy-digital-inclusion",
+          "open-source-public-goods"
+        ],
+        "places": [
+          "Africa"
+        ],
+        "formsOfCapital": [
+          "financial",
+          "social",
+          "experiential"
+        ],
+        "languages": [
+          "en"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
+      },
+      "query": "Filter by geography and funding opportunity. Separate investor events and accelerators from cash grants.",
+      "reliability": {
+        "level": "curated",
+        "note": "Use the listing to find the owner. Confirm terms independently."
+      },
+      "cadenceDays": 14,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "The program directory includes a 2027 Nairobi investment showcase."
+      }
+    },
+    {
+      "id": "iati-datastore",
+      "name": "IATI Datastore",
+      "url": "https://reference.iatistandard.org/en/iati-tools-and-resources/iati-datastore/",
+      "kind": "aggregator",
+      "role": "discovery-only",
+      "covers": {
+        "themes": [
+          "culture-community-education",
+          "open-source-public-goods",
+          "climate-restoration",
+          "community-energy-digital-inclusion"
+        ],
+        "places": [
+          "global"
+        ],
+        "formsOfCapital": [
+          "financial"
+        ],
+        "languages": [
+          "en"
+        ]
+      },
+      "access": {
+        "cost": "registration",
+        "terms": "Public overview. Expect registration or an API key for deeper access. Verify before collecting."
+      },
+      "query": "Search recipient country, sector and local implementer. Follow funding organizations to their own calls. Distinguish commitments and transfers.",
+      "reliability": {
+        "level": "curated",
+        "note": "Use awards to find funders and partners. A prior award gives no evidence of a current application route."
+      },
+      "cadenceDays": 28,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "The publisher targets processing within 24 hours of publication. API key for programmatic use."
+      }
+    },
+    {
+      "id": "gcf-library",
+      "name": "Green Climate Fund Open Data Library",
+      "url": "https://data.greenclimate.fund/public",
+      "kind": "aggregator",
+      "role": "discovery-only",
+      "covers": {
+        "themes": [
+          "climate-restoration",
+          "community-energy-digital-inclusion"
+        ],
+        "places": [
+          "global"
+        ],
+        "formsOfCapital": [
+          "financial"
+        ],
+        "languages": [
+          "en"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
+      },
+      "query": "Filter by country and theme to find accredited entities and executing partners. Search for their small-grant programs.",
+      "reliability": {
+        "level": "curated",
+        "note": "Use awards to find funders and partners. A prior award gives no evidence of a current application route."
+      },
+      "cadenceDays": 28,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "The library separates approvals, disbursements and impact."
+      }
+    },
+    {
+      "id": "eu-cordis",
+      "name": "CORDIS",
+      "url": "https://cordis.europa.eu/projects",
+      "kind": "aggregator",
+      "role": "discovery-only",
+      "covers": {
+        "themes": [
+          "culture-community-education",
+          "open-source-public-goods",
+          "climate-restoration",
+          "community-energy-digital-inclusion"
+        ],
+        "places": [
+          "EU"
+        ],
+        "formsOfCapital": [
+          "financial"
+        ],
+        "languages": [
+          "en"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
+      },
+      "query": "Search funded projects for open calls, cascade funding and consortium leads. Confirm follow-on calls on the project site.",
+      "reliability": {
+        "level": "curated",
+        "note": "Use awards to find funders and partners. A prior award gives no evidence of a current application route."
+      },
+      "cadenceDays": 28,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "Project downloads cover Horizon Europe 2021–27 and earlier schemes."
+      }
+    },
+    {
+      "id": "us-spending",
+      "name": "USAspending",
+      "url": "https://api.usaspending.gov/docs/endpoints/api/search/spending_by_award/",
+      "kind": "aggregator",
+      "role": "discovery-only",
+      "covers": {
+        "themes": [
+          "culture-community-education",
+          "open-source-public-goods",
+          "climate-restoration",
+          "community-energy-digital-inclusion"
+        ],
+        "places": [
+          "US"
+        ],
+        "formsOfCapital": [
+          "financial"
+        ],
+        "languages": [
+          "en"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
+      },
+      "query": "Filter grants by place of performance, agency and keyword. Trace assistance listings back to current Grants.gov notices.",
+      "reliability": {
+        "level": "curated",
+        "note": "Use awards to find funders and partners. A prior award gives no evidence of a current application route."
+      },
+      "cadenceDays": 28,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "The public spending-by-award endpoint documents award searches."
+      }
+    },
+    {
+      "id": "gb-grants-data",
+      "name": "UK government grants statistics",
+      "url": "https://www.gov.uk/government/collections/government-grants-data-and-statistics",
+      "kind": "aggregator",
+      "role": "discovery-only",
+      "covers": {
+        "themes": [
+          "culture-community-education",
+          "open-source-public-goods",
+          "climate-restoration",
+          "community-energy-digital-inclusion"
+        ],
+        "places": [
+          "GB"
+        ],
+        "formsOfCapital": [
+          "financial"
+        ],
+        "languages": [
+          "en"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
+      },
+      "query": "Find recurring schemes and comparable recipients. Search Find a Grant for any current applicant route. Avoid double counting GrantNav awards.",
+      "reliability": {
+        "level": "curated",
+        "note": "Use awards to find funders and partners. A prior award gives no evidence of a current application route."
+      },
+      "cadenceDays": 84,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "The 2024–25 release was published in March 2026."
+      }
+    },
+    {
+      "id": "siemenpuu-calls",
+      "name": "Siemenpuu Foundation",
+      "url": "https://siemenpuu.org/en/our-work/calls-for-project-funding/",
+      "kind": "funder-directory",
+      "role": "official-call-directory",
+      "covers": {
+        "themes": [
+          "climate-restoration"
+        ],
+        "places": [
+          "LR",
+          "KE",
+          "MZ"
+        ],
+        "formsOfCapital": [
+          "financial",
+          "living"
+        ],
+        "languages": [
+          "en"
+        ]
+      },
+      "access": {
+        "cost": "free",
+        "terms": "Public reading. Verify rights and limits before automated collection or redistribution."
+      },
+      "query": "Track feminist agroecology, community forests and local civil society. Distinguish targeted invitations from open proposals.",
+      "reliability": {
+        "level": "official",
+        "note": "Use only fields published by this owner. Check the binding document and all amendments."
+      },
+      "cadenceDays": 28,
+      "status": "candidate",
+      "lastUsed": null,
+      "researchNote": {
+        "observedOn": "2026-12-16",
+        "finding": "The Liberia concept deadline passed October 30. Kenya and Mozambique were targeted calls."
       }
     }
-  ]
+  ],
+  "firstUsePerRun": 4
 }
