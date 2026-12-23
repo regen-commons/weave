@@ -1,7 +1,7 @@
 {
   "version": 1,
   "dataset": "fund-ranking-v1",
-  "rankedAt": "2026-12-22T05:03:38.465Z",
+  "rankedAt": "2026-12-23T06:45:26.554Z",
   "depth": 5,
   "collation": "en-US",
   "paths": {
@@ -41,7 +41,7 @@
         {"id":"local-engagement-global::bengo-private-traeger","name":"Engagement Global: Förderung entwicklungswichtiger Vorhaben privater deutscher Träger (BMZ)"},
         {"id":"local-stiftung-nord-sued-bruecken::snsb-ez-kleinprojektefonds","name":"Stiftung Nord-Süd-Brücken: EZ-Kleinprojektefonds (Stiftung Nord-Süd-Brücken)"},
         {"id":"local-schmitz-stiftungen::schmitz-ez-kleinprojektefonds","name":"Schmitz-Stiftungen: EZ-Kleinprojektefonds (W.P. Schmitz-Stiftung)"},
-        {"id":"local-cfh::cfh-project-grants","name":"Conservation, Food and Health Foundation: Conservation, Food and Health project grants"}
+        {"id":"local-pollination::pollination-seed","name":"The Pollination Project: Seed grants"}
       ],
       "funding": [
         {"id":"recS2Rk0zuF9VWK6K::conservation-partnerships","name":"Synchronicity Earth: Conservation partnerships"},
@@ -401,7 +401,7 @@
         {"id":"local-floss-fund::floss-fund","name":"FLOSS/fund: Open-source sustainability funding"},
         {"id":"local-futo::futo-microgrants","name":"FUTO: FUTO microgrants"},
         {"id":"local-gcc::gcc-digital-commons","name":"GCC: Digital Commons funding"},
-        {"id":"local-geode-labs::geode-labs","name":"Geode Labs: Ethereum community infrastructure grants"}
+        {"id":"local-gem-coop::gem-fellowship-2027","name":"gem.coop: Gem Fellowship: 2027"}
       ],
       "funding": [
         {"id":"local-btrust::local-btrust-starter","name":"Btrust: Open-Source Starter Grant"},

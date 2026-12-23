@@ -91,6 +91,25 @@ def rewind_revision(root, catalog, revision):
     (root / 'research/revisions' / (revision['id'] + '.json')).unlink()
 
 
+def rewind_discovery(root, catalog, day):
+    archive = read(root, f'research/maintenance-history/discovery-{day}/preservation.json')
+    for path, key, additions in (
+        ('research/supplemental-funders.json', 'funds', 'fundAdditions'),
+        ('research/program-conditions.json', 'conditions', 'conditionAdditions'),
+    ):
+        doc = read(root, path)
+        rows, expected = doc[key], archive[additions]
+        if rows[-len(expected):] != expected:
+            raise AssertionError(f'{day} additions differ from their archive')
+        del rows[-len(expected):]
+        (root / path).write_bytes(encoded(doc))
+    count = len(archive['newFundIds'])
+    if [row['id'] for row in catalog['funds'][-count:]] != archive['newFundIds']:
+        raise AssertionError(f'{day} catalog identities differ from their archive')
+    del catalog['funds'][-count:]
+    catalog.update(archive['priorTopLevel'])
+
+
 def rewind_batch(root, catalog, name):
     """Remove a large discovery batch, checking it against the counts and hashes in its archive."""
     archive = read(root, f'research/maintenance-history/{name}/preservation.json')
@@ -123,12 +142,18 @@ def rewind_journal(root):
     if not history:
         return
     catalog = read(root, 'dist/data/funders.json')
+    # Undo each addition after the revisions made on top of it, newest first. The journal's length says which
+    # those are: a later revision can carry an earlier review date, and two additions share December 21.
     batch = 'targeted-discovery-2026-12-21'
-    while len(history) > read(root, f'research/maintenance-history/{batch}/preservation.json')['journalLength']:
-        rewind_revision(root, catalog, history.pop())
-    rewind_batch(root, catalog, batch)
-    while history and history[-1]['reviewedOn'] > '2026-12-07':
-        rewind_revision(root, catalog, history.pop())
+    length = lambda name: read(root, f'research/maintenance-history/{name}/preservation.json')['journalLength']
+    for journal_length, rewind, name in (
+        (length('discovery-2026-12-21'), rewind_discovery, '2026-12-21'),
+        (length(batch), rewind_batch, batch),
+        (43, rewind_discovery, '2026-12-07'),
+    ):
+        while len(history) > journal_length:
+            rewind_revision(root, catalog, history.pop())
+        rewind(root, catalog, name)
     # CodeSupply was appended after the journaled state. Verify and undo that
     # append on this temporary copy before checking the archived input hashes.
     discovery = read(root, 'research/maintenance-history/discovery-2026-11-30/preservation.json')
@@ -137,17 +162,6 @@ def rewind_journal(root):
     conditions_path = 'research/program-conditions.json'
     manifest = read(root, manifest_path)
     conditions = read(root, conditions_path)
-    december7 = read(root, 'research/maintenance-history/discovery-2026-12-07/preservation.json')
-    for rows, expected in ((manifest['funds'], december7['fundAdditions']),
-                           (conditions['conditions'], december7['conditionAdditions'])):
-        if rows[-len(expected):] != expected:
-            raise AssertionError('December 7 additions differ from their archive')
-        del rows[-len(expected):]
-    count = len(december7['newFundIds'])
-    if [row['id'] for row in catalog['funds'][-count:]] != december7['newFundIds']:
-        raise AssertionError('December 7 catalog identities differ from their archive')
-    del catalog['funds'][-count:]
-    catalog.update(december7['priorTopLevel'])
     targeted = read(root, 'research/maintenance-history/discovery-2026-12-03/preservation.json')
     targeted_addition = targeted['addition']
     new_fund_count = len(targeted['newFundIds'])

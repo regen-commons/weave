@@ -1,22 +1,22 @@
 {
   "version": 1,
   "checkedOn": "2026-12-21",
-  "recordCount": 1040,
+  "recordCount": 1042,
   "baselineCount": 593,
   "researchCounts": {
     "not_a_funder": 18,
-    "program_reviewed": 999,
+    "program_reviewed": 1001,
     "source_reviewed": 14,
     "unresolved": 9
   },
   "fieldCoverage": {
-    "focus": 1028,
-    "eligibility": 941,
-    "numericAward": 433,
-    "currentNumericAward": 296,
-    "datedDeadline": 388,
-    "upcomingDatedDeadline": 154,
-    "applicationRoute": 898
+    "focus": 1030,
+    "eligibility": 943,
+    "numericAward": 435,
+    "currentNumericAward": 298,
+    "datedDeadline": 390,
+    "upcomingDatedDeadline": 155,
+    "applicationRoute": 900
   },
   "sourceWarningCount": 5,
   "records": [
@@ -21445,7 +21445,7 @@
         "numericAward": false,
         "currentNumericAward": false,
         "datedDeadline": true,
-        "upcomingDatedDeadline": true,
+        "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
@@ -31286,10 +31286,57 @@
         "https://www.nhcf.org/"
       ],
       "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-gem-coop",
+      "name": "gem.coop",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 4,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": true,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": true,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://gem.coop/fellowship/",
+        "https://docs.google.com/forms/d/e/1FAIpQLSck5jZlrnTMrsKsnmdPBRBNhGKn1-BB3rbi1p-dPcrrsjRlTA/viewform",
+        "https://gem.coop/policies/terms/",
+        "https://gem.coop/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-gnrf",
+      "name": "Ghana National Research Fund",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 3,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": true,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": true,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://cms.gnrf.gov.gh/sites/default/files/2026-12/GNRF_SGCI3_Call_AENR_FINAL_30Nov26.pdf",
+        "https://www.gnrf.gov.gh/funding-calls/gnrf-research-and-innovation-grant-2026-climate-resilient-agriculture-and-genomics-for-biodiversity-conservation-sustainable-use-and-genetic-improvement",
+        "https://grants.gnrf.gov.gh/login"
+      ],
+      "retrievals": []
     }
   ],
   "notes": "All original and supplemental records have a research disposition. Source overviews, program terms and failed/unresolved checks are distinct. Unknown terms remain unknown. Retrieval entries describe collection, not a claim that terms were verified. Original30 pilot reviews were retained from October14; expanded research was checked October15.",
-  "compiledAt": "2026-12-22T05:07:49.148844+00:00",
+  "compiledAt": "2026-12-23T06:45:26.554982+00:00",
   "fieldDefinitions": {
     "currentNumericAward": "A numeric amount in published program terms, even if that intake is closed; not a promise of current availability.",
     "datedDeadline": "At least one source closing date, including historical or closed calls.",
