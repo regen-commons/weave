@@ -1,0 +1,401 @@
+{
+  "version": 2,
+  "id": "2026-12-22-ekoenergy-climate-fund-2027-call",
+  "fundId": "local-ekoenergy",
+  "programId": "ekoenergy-climate-fund",
+  "reviewedOn": "2026-12-22",
+  "reason": "The funder announced its next open call and an invitation-only call before it.",
+  "changedFields": [
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.note",
+    "application.route",
+    "unknowns"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        "https://www.ekoenergy.org/our-results/climate-fund/climate-fund-funding-information/"
+      ]
+    },
+    {
+      "keys": [
+        "access"
+      ],
+      "before": "closed",
+      "after": "future"
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "No open call. A possible December 2026 call is explicitly unconfirmed; no future deadline assigned.",
+      "after": "No open call is running. The funder says the next open call will be launched in December 2027. A closed call from December 2026 to February 2027 is by invitation to a limited number of local nonprofits."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "No open call. A possible December 2026 call is explicitly unconfirmed; no future deadline assigned.",
+      "after": "No open call is running. The funder says the next open call will be launched in December 2027. A closed call from December 2026 to February 2027 is by invitation to a limited number of local nonprofits."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "route"
+      ],
+      "before": "closed",
+      "after": "future"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "No open call. A possible December 2026 call is explicitly unconfirmed; no future deadline assigned.",
+      "after": "No open call is running. The funder says the next open call will be launched in December 2027. A closed call from December 2026 to February 2027 is by invitation to a limited number of local nonprofits."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.ekoenergy.org/our-results/climate-fund/climate-fund-funding-information/",
+          "checkedOn": "2026-12-22",
+          "fields": [
+            "application",
+            "unknowns"
+          ],
+          "note": "The page says there are no open calls, describes the invitation-only call and announces the next open call for December 2027."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "unknowns"
+      ],
+      "at": 0,
+      "removed": [
+        "Next call confirmation"
+      ],
+      "added": [
+        "Opening day, closing date and terms of the December 2027 call"
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.ekoenergy.org/our-results/climate-fund/climate-fund-funding-information/",
+          "title": "Climate Fund: funding information | EKOenergy",
+          "checkedOn": "2026-12-22"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "ed2a404ac440f473a53a9ba686e2792c820d8692c37e1ba165c6e38df14688b0",
+  "sources": [
+    {
+      "url": "https://www.ekoenergy.org/our-results/climate-fund/climate-fund-funding-information/",
+      "title": "Climate Fund: funding information | EKOenergy",
+      "checkedOn": "2026-12-22"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        14,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "route"
+          ],
+          "before": "closed",
+          "after": "future"
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "No open call. A possible December 2026 call is explicitly unconfirmed; no future deadline assigned.",
+          "after": "No open call is running. The funder says the next open call will be launched in December 2027. A closed call from December 2026 to February 2027 is by invitation to a limited number of local nonprofits."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.ekoenergy.org/our-results/climate-fund/climate-fund-funding-information/",
+              "checkedOn": "2026-12-22",
+              "fields": [
+                "application",
+                "unknowns"
+              ],
+              "note": "The page says there are no open calls, describes the invitation-only call and announces the next open call for December 2027."
+            }
+          ]
+        },
+        {
+          "keys": [
+            "unknowns"
+          ],
+          "at": 0,
+          "removed": [
+            "Next call confirmation"
+          ],
+          "added": [
+            "Opening day, closing date and terms of the December 2027 call"
+          ]
+        }
+      ],
+      "beforeSha256": "98e85380df907e4556858126493c0eae9b9603ec399998091b3b70464ed9b210",
+      "afterSha256": "87394fc630f9fc9d2136c032eebcda6de928edb7f1bf58ccc03c8781cbd0f430"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        14,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.ekoenergy.org/our-results/climate-fund/climate-fund-funding-information/",
+              "title": "Climate Fund: funding information | EKOenergy",
+              "checkedOn": "2026-12-22"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "67b4a05102265fae051e34c667aadc2319c01a13710c28430e5e7151fcf8bf38",
+      "afterSha256": "9b311bcb2764afdef59d9e6f1748ab0fd0a2fc5dbd61ef9191ee684a9f513afd"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/supplemental-funders.json": "07a85b7159fd89d00e1dfc7f917f57135e8b873049aee5f14d6063ae437435cf"
+  },
+  "expectedFundSha256": "84a9f35ae1c926129adeb732ec3a2a64c92149ad32b6ebed1f05085efb785888",
+  "priorFundRecord": {
+    "id": "local-ekoenergy",
+    "name": "EKOenergy Climate Fund",
+    "displayName": "EKOenergy Climate Fund",
+    "program": "Climate Fund: first-partner small projects",
+    "description": "Community renewable-energy installations through nonprofit partners.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Energy access",
+      "Solar",
+      "Community participation"
+    ],
+    "regions": [],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://www.ekoenergy.org/our-results/climate-fund/climate-fund-funding-information/",
+    "evidenceUrl": "https://www.ekoenergy.org/our-results/climate-fund/climate-fund-funding-information/",
+    "additionalSources": [
+      "https://www.ekoenergy.org/wp-content/uploads/EKOenergy-Climate-Funt-project-selection-description-short-term-projects.pdf"
+    ],
+    "sourceUrl": "https://www.ekoenergy.org/our-results/climate-fund/climate-fund-funding-information/",
+    "access": "closed",
+    "accessDetail": "No open call. A possible December 2026 call is explicitly unconfirmed; no future deadline assigned.",
+    "amount": "Historical award terms: up to EUR 40,000. First-partner short-term projects generally up to EUR 40,000, often 6–18 months. Larger invited partnerships excluded.",
+    "timing": "No open call. A possible December 2026 call is explicitly unconfirmed; no future deadline assigned.",
+    "deadlineDate": null,
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-29",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "remaining-2026-10-29",
+      "candidateId": "ekoenergy-climate-fund",
+      "upstreamRecordId": null,
+      "aliases": [
+        "EKOenergy",
+        "Finnish Association for Nature Conservation"
+      ]
+    },
+    "enrichment": {
+      "sourceRecordId": "local-ekoenergy",
+      "researchedOn": "2026-10-29",
+      "name": "EKOenergy Climate Fund",
+      "summary": "Community renewable-energy installations through nonprofit partners.",
+      "themes": [
+        "Energy access",
+        "Solar",
+        "Community participation"
+      ],
+      "regions": [],
+      "programs": [
+        {
+          "id": "ekoenergy-climate-fund",
+          "name": "Climate Fund: first-partner small projects",
+          "instrument": "grant",
+          "focus": [
+            "Energy access",
+            "Solar",
+            "Community participation"
+          ],
+          "beneficiaries": [
+            "Energy-poor communities in eligible countries"
+          ],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Projects in low- and middle-income countries; applicant-base rules not established. Named countries are examples, not exhaustive eligibility lists. Work scope: Renewable-energy projects in low- and middle-income countries.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "NGOs",
+              "Other nonprofits"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Community participation and implementation record; most funding for new renewable-energy assets"
+            ],
+            "exclusions": [
+              "Individuals"
+            ]
+          },
+          "award": {
+            "currency": "EUR",
+            "min": null,
+            "max": 40000,
+            "durationMonths": null,
+            "basis": "historical",
+            "note": "Historical award terms: up to EUR 40,000. First-partner short-term projects generally up to EUR 40,000, often 6–18 months. Larger invited partnerships excluded."
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://www.ekoenergy.org/our-results/climate-fund/climate-fund-funding-information/",
+            "opensOn": null,
+            "closesOn": null,
+            "deadlineInstant": null,
+            "note": "No open call. A possible December 2026 call is explicitly unconfirmed; no future deadline assigned."
+          },
+          "costs": {
+            "supported": [
+              "Solar, wind, batteries and related installations"
+            ],
+            "excluded": [
+              "Carbon-offset projects",
+              "Research",
+              "General unrestricted cofunding"
+            ]
+          },
+          "evidence": [
+            {
+              "fields": [
+                "focus",
+                "beneficiaries",
+                "geography",
+                "applicants",
+                "application",
+                "award",
+                "costs"
+              ],
+              "url": "https://www.ekoenergy.org/our-results/climate-fund/climate-fund-funding-information/",
+              "note": "Official program overview; supports stated terms only, with missing terms and source conflicts retained below. Supplementary evidence narrows particular fields.",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "fields": [
+                "applicants",
+                "award",
+                "costs"
+              ],
+              "url": "https://www.ekoenergy.org/wp-content/uploads/EKOenergy-Climate-Funt-project-selection-description-short-term-projects.pdf",
+              "note": "Small-project selection conditions.",
+              "checkedOn": "2026-10-29"
+            }
+          ],
+          "unknowns": [
+            "Next call confirmation",
+            "Applicant-base and fiscal-sponsor rules"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ekoenergy.org/our-results/climate-fund/climate-fund-funding-information/",
+          "title": "Climate Fund — first-partner small projects",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://www.ekoenergy.org/wp-content/uploads/EKOenergy-Climate-Funt-project-selection-description-short-term-projects.pdf",
+          "title": "Short-term project selection",
+          "checkedOn": "2026-10-29"
+        }
+      ],
+      "researchNotes": "Official program information checked October 29, 2026. Missing legal, geographic, award and application terms remain unverified; program review does not establish eligibility or an open round.",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Energy access",
+        "Solar",
+        "Community participation"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://www.ekoenergy.org/our-results/climate-fund/climate-fund-funding-information/",
+          "note": "Official program overview; detailed terms may remain unresolved.",
+          "checkedOn": "2026-10-29"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "ekoenergy-climate-fund"
+  }
+}

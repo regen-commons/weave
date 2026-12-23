@@ -450,6 +450,111 @@
       "id": "2026-12-20-reconcile-lages",
       "path": "research/revisions/2026-12-20-reconcile-lages.json",
       "sha256": "e190b0a7e1e1aa24442bd3c4d43632d3473d774a7abb6c826773e8bb6e012c35"
+    },
+    {
+      "id": "2026-12-22-community-grants-spring-2027",
+      "path": "research/revisions/2026-12-22-community-grants-spring-2027.json",
+      "sha256": "7c10965f83fc31a8eaca3c3a33578bc197878d03ae00580ba76cfda1938f197b"
+    },
+    {
+      "id": "2026-12-22-keeling-curve-prize-2027",
+      "path": "research/revisions/2026-12-22-keeling-curve-prize-2027.json",
+      "sha256": "919a7b588dabd37498be354c6c35fd225937304d37aaa7b9a3b9ab3530fce798"
+    },
+    {
+      "id": "2026-12-22-ma-earth-round4-dates",
+      "path": "research/revisions/2026-12-22-ma-earth-round4-dates.json",
+      "sha256": "47822f9cb3ffd78ac056392073c98f66cff0155edca8384997c39e13610d28fd"
+    },
+    {
+      "id": "2026-12-22-ekoenergy-climate-fund-2027-call",
+      "path": "research/revisions/2026-12-22-ekoenergy-climate-fund-2027-call.json",
+      "sha256": "70ed7a3613d317ce2cfaf5133a2ee4d9836c34f2fa74ed085dd1c163d571c5df"
+    },
+    {
+      "id": "2026-12-22-awesome-conservation-climate-january-2027",
+      "path": "research/revisions/2026-12-22-awesome-conservation-climate-january-2027.json",
+      "sha256": "bd3d694e39bce48bba4edffa79460708f4cbab4b1ef63aac6cf565300f2d18a9"
+    },
+    {
+      "id": "2026-12-22-action-grants-intake-paused",
+      "path": "research/revisions/2026-12-22-action-grants-intake-paused.json",
+      "sha256": "aad590bb0a13c00dc4f0f2366c1bd497efe2b8f37eb7f9bcf3094109a2773d07"
+    },
+    {
+      "id": "2026-12-22-reflex-grants-intake-paused",
+      "path": "research/revisions/2026-12-22-reflex-grants-intake-paused.json",
+      "sha256": "c6f815a1c2d0e4567ba743dbcb4c7ef93ffebdc7cdc1f4c506c9cad072123496"
+    },
+    {
+      "id": "2026-12-22-nten-pizzigati-2027",
+      "path": "research/revisions/2026-12-22-nten-pizzigati-2027.json",
+      "sha256": "bf092f2f80c0fabe5bdac844e1313b88a5b7e67c15d66d01b9726acfc86ca037"
+    },
+    {
+      "id": "2026-12-22-isoc-research-institutional-2027",
+      "path": "research/revisions/2026-12-22-isoc-research-institutional-2027.json",
+      "sha256": "a29fd45b1424ca14e5251932d09ccc80403bb2ce1773a39899dcbde3b881fb34"
+    },
+    {
+      "id": "2026-12-22-giveth-winter-qf-nominations-closed",
+      "path": "research/revisions/2026-12-22-giveth-winter-qf-nominations-closed.json",
+      "sha256": "bae7f3df50cd801440d617144907103f58cf8bf3a91a6c82f19fcab49252a550"
+    },
+    {
+      "id": "2026-12-22-wikimedia-rapid-fund-cycle-4",
+      "path": "research/revisions/2026-12-22-wikimedia-rapid-fund-cycle-4.json",
+      "sha256": "acacddf78ff8ec9dae12748c2258bef2ac9b9238a991eb637a4ea88b62543258"
+    },
+    {
+      "id": "2026-12-22-jrf-scotland-2026-closed",
+      "path": "research/revisions/2026-12-22-jrf-scotland-2026-closed.json",
+      "sha256": "ec6efaab16f97becc7b667c9e98223b2e518668c206b23f62506d5ba484cc285"
+    },
+    {
+      "id": "2026-12-22-outdoor-learning-leader-2026-closed",
+      "path": "research/revisions/2026-12-22-outdoor-learning-leader-2026-closed.json",
+      "sha256": "f3bcfd99b28f6c264aae708ec1c46e18cba99ab28ba2b9c5c8432614e4191bc1"
+    },
+    {
+      "id": "2026-12-22-chesapeake-youth-education-round-2-track-1",
+      "path": "research/revisions/2026-12-22-chesapeake-youth-education-round-2-track-1.json",
+      "sha256": "54cc97f5bed2020220df9a2e9b2ac660ec42708a9f31072537ad3891f33e358a"
+    },
+    {
+      "id": "2026-12-22-chesapeake-youth-education-round-2-track-2",
+      "path": "research/revisions/2026-12-22-chesapeake-youth-education-round-2-track-2.json",
+      "sha256": "988921397f9807148f862774025d7169b54853553c6a7cb4d7e44569cc27da1c"
+    },
+    {
+      "id": "2026-12-22-chesapeake-youth-education-round-2-track-3",
+      "path": "research/revisions/2026-12-22-chesapeake-youth-education-round-2-track-3.json",
+      "sha256": "8d1c1da596bc17ae516fb85accc0fd4e979dca86954aba88c4f3e3a8b15eabe5"
+    },
+    {
+      "id": "2026-12-22-chesapeake-youth-education-round-2-track-4",
+      "path": "research/revisions/2026-12-22-chesapeake-youth-education-round-2-track-4.json",
+      "sha256": "0845778acd8b15b1c71270571378961d1f2d78535df530720f17260b6e2d1c41"
+    },
+    {
+      "id": "2026-12-22-otf-seed-2027-dates",
+      "path": "research/revisions/2026-12-22-otf-seed-2027-dates.json",
+      "sha256": "50920fbc49ae6100cd65a7984f6428513d23fcd229a76541c46f1773bdb0316b"
+    },
+    {
+      "id": "2026-12-22-honnold-2027-timeline",
+      "path": "research/revisions/2026-12-22-honnold-2027-timeline.json",
+      "sha256": "1588ade413c58f928b0de05bd0ae4b8a4964120e41e60b22f0be8403ac8cd863"
+    },
+    {
+      "id": "2026-12-22-wildseeds-2027-cycle",
+      "path": "research/revisions/2026-12-22-wildseeds-2027-cycle.json",
+      "sha256": "fb7249215cd973dbbf29dd75ae4c0b498ea697c5d562d7a90d9e949ff43a7b11"
+    },
+    {
+      "id": "2026-12-22-echoing-green-2027-entry",
+      "path": "research/revisions/2026-12-22-echoing-green-2027-entry.json",
+      "sha256": "e4b449fb85603fb294b7097ddeff250420c7027a57cc86555de8093fa0e8ede6"
     }
   ]
 }

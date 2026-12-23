@@ -42,7 +42,7 @@ test('overview-only funding offers are separated and demoted without losing them
 });
 
 test('a closed documented program is not confused with an unverified offer', () => {
-  const m = rank([fund('recOExYwWRXF9whgo')])[0];
+  const m = rank([fund('local-honnold')])[0]; // its only program is one past round
   assert.ok(m.program);
   assert.notEqual(m.group, 'unverified');
   assert.equal(m.readiness.status, 'closed');

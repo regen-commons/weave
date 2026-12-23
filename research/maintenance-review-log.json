@@ -37482,6 +37482,725 @@
       ],
       "nextReviewOn": "2026-12-28",
       "note": "Flyer confirms December 18 at 17:00 and points to FAAST."
+    },
+    {
+      "runId": "research-corrections-2026-12-22",
+      "recordKey": "recUpaIA3NSYYQY8w::community-grants",
+      "fundId": "recUpaIA3NSYYQY8w",
+      "programId": "community-grants",
+      "attemptedOn": "2026-12-22",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-22",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application"
+      ],
+      "sourceUrls": [
+        "https://www.wpgfdn.org/granting/community-grants/"
+      ],
+      "nextReviewOn": "2027-01-21",
+      "note": "The foundation publishes the spring 2027 window that follows the closed fall 2026 round. Revised in 2026-12-22-community-grants-spring-2027."
+    },
+    {
+      "runId": "research-corrections-2026-12-22",
+      "recordKey": "local-climate-curve::keeling-curve-prize",
+      "fundId": "local-climate-curve",
+      "programId": "keeling-curve-prize",
+      "attemptedOn": "2026-12-22",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-22",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "applicants",
+        "application",
+        "award"
+      ],
+      "sourceUrls": [
+        "https://kcp-conduit.org/apply/kcp/",
+        "https://www.climatecurve.org/faq",
+        "https://www.climatecurve.org/kcp"
+      ],
+      "nextReviewOn": "2026-12-29",
+      "note": "The official portal accepts applications for the 2027 prize. The older closed page has not been updated. Revised in 2026-12-22-keeling-curve-prize-2027."
+    },
+    {
+      "runId": "research-corrections-2026-12-22",
+      "recordKey": "local-ma-earth::ma-earth-round4",
+      "fundId": "local-ma-earth",
+      "programId": "ma-earth-round4",
+      "attemptedOn": "2026-12-22",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-22",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application"
+      ],
+      "sourceUrls": [
+        "https://maearth.com/fundraise"
+      ],
+      "nextReviewOn": "2027-01-21",
+      "note": "The funder now publishes the project application window for Round 4. Revised in 2026-12-22-ma-earth-round4-dates."
+    },
+    {
+      "runId": "research-corrections-2026-12-22",
+      "recordKey": "local-ekoenergy::ekoenergy-climate-fund",
+      "fundId": "local-ekoenergy",
+      "programId": "ekoenergy-climate-fund",
+      "attemptedOn": "2026-12-22",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-22",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application"
+      ],
+      "sourceUrls": [
+        "https://www.ekoenergy.org/our-results/climate-fund/climate-fund-funding-information/"
+      ],
+      "nextReviewOn": "2027-01-21",
+      "note": "The funder announced its next open call and an invitation-only call before it. Revised in 2026-12-22-ekoenergy-climate-fund-2027-call."
+    },
+    {
+      "runId": "research-corrections-2026-12-22",
+      "recordKey": "local-awesome::awesome-conservation-climate",
+      "fundId": "local-awesome",
+      "programId": "awesome-conservation-climate",
+      "attemptedOn": "2026-12-22",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-22",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application",
+        "award.basis"
+      ],
+      "sourceUrls": [
+        "https://www.awesomefoundation.org/en/chapters/conservationandclimate"
+      ],
+      "nextReviewOn": "2027-01-08",
+      "note": "The chapter accepts applications for its January 29, 2027 deadline. Revised in 2026-12-22-awesome-conservation-climate-january-2027."
+    },
+    {
+      "runId": "research-corrections-2026-12-22",
+      "recordKey": "recWEDUiWQLkmBLn7::action-grants",
+      "fundId": "recWEDUiWQLkmBLn7",
+      "programId": "action-grants",
+      "attemptedOn": "2026-12-22",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-22",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application",
+        "award.basis"
+      ],
+      "sourceUrls": [
+        "https://guerrillafoundation.org/apply-for-funding/"
+      ],
+      "nextReviewOn": "2027-01-21",
+      "note": "The foundation has stopped taking new webform submissions for the rest of 2026. Revised in 2026-12-22-action-grants-intake-paused."
+    },
+    {
+      "runId": "research-corrections-2026-12-22",
+      "recordKey": "recWEDUiWQLkmBLn7::reflex-grants",
+      "fundId": "recWEDUiWQLkmBLn7",
+      "programId": "reflex-grants",
+      "attemptedOn": "2026-12-22",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-22",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application",
+        "award.basis"
+      ],
+      "sourceUrls": [
+        "https://guerrillafoundation.org/apply-for-funding/"
+      ],
+      "nextReviewOn": "2027-01-21",
+      "note": "The foundation has stopped taking new webform submissions for the rest of 2026. Revised in 2026-12-22-reflex-grants-intake-paused."
+    },
+    {
+      "runId": "research-corrections-2026-12-22",
+      "recordKey": "local-nten::nten-pizzigati",
+      "fundId": "local-nten",
+      "programId": "nten-pizzigati",
+      "attemptedOn": "2026-12-22",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-22",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application",
+        "award.basis",
+        "award.note"
+      ],
+      "sourceUrls": [
+        "https://www.nten.org/change/pizzigati-prize"
+      ],
+      "nextReviewOn": "2027-01-18",
+      "note": "The 2027 prize opened on December 15, 2026. Revised in 2026-12-22-nten-pizzigati-2027."
+    },
+    {
+      "runId": "research-corrections-2026-12-22",
+      "recordKey": "recOExYwWRXF9whgo::research-grant-program-institutional-track",
+      "fundId": "recOExYwWRXF9whgo",
+      "programId": "research-grant-program-institutional-track",
+      "attemptedOn": "2026-12-22",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-22",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application"
+      ],
+      "sourceUrls": [
+        "https://www.isocfoundation.org/grant-programme/research-grant-programme/"
+      ],
+      "nextReviewOn": "2027-01-21",
+      "note": "The foundation announced its 2027 window and a new letter of interest stage. Revised in 2026-12-22-isoc-research-institutional-2027."
+    },
+    {
+      "runId": "research-corrections-2026-12-22",
+      "recordKey": "local-giveth::giveth-qf",
+      "fundId": "local-giveth",
+      "programId": "giveth-qf",
+      "attemptedOn": "2026-12-22",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-22",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application"
+      ],
+      "sourceUrls": [
+        "https://docs.giveth.io/what-is-giveth/the-giveconomy/winter-qf-round-guide",
+        "https://docs.giveth.io/what-is-giveth/the-giveconomy/winter-qf-round-guide/for-projects"
+      ],
+      "nextReviewOn": "2027-01-21",
+      "note": "Nominations for the Winter QF Round, the only way a project could join it, have ended. Revised in 2026-12-22-giveth-winter-qf-nominations-closed."
+    },
+    {
+      "runId": "research-corrections-2026-12-22",
+      "recordKey": "rece79DyyxR5xz6Ik::legacy-rapid-fund",
+      "fundId": "rece79DyyxR5xz6Ik",
+      "programId": "legacy-rapid-fund",
+      "attemptedOn": "2026-12-22",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-22",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application",
+        "award.basis"
+      ],
+      "sourceUrls": [
+        "https://meta.wikimedia.org/wiki/Grants:Project/Rapid"
+      ],
+      "nextReviewOn": "2027-01-11",
+      "note": "Cycle 4 is the next published deadline after the closed cycle 3. Revised in 2026-12-22-wikimedia-rapid-fund-cycle-4."
+    },
+    {
+      "runId": "research-corrections-2026-12-22",
+      "recordKey": "recxPzJLA9G0btOLd::reforming-local-government-funding-in-scotland2026",
+      "fundId": "recxPzJLA9G0btOLd",
+      "programId": "reforming-local-government-funding-in-scotland2026",
+      "attemptedOn": "2026-12-22",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-22",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note",
+        "application.route",
+        "award.basis"
+      ],
+      "sourceUrls": [
+        "https://www.jrf.org.uk/funding"
+      ],
+      "nextReviewOn": "2027-03-22",
+      "note": "The published November 6, 2026 cutoff has passed and the funder lists no extension. Revised in 2026-12-22-jrf-scotland-2026-closed. Earlier checks kept the call open while they looked for a source specific to this round. The published cutoff has passed, which the verification standard accepts as closure."
+    },
+    {
+      "runId": "research-corrections-2026-12-22",
+      "recordKey": "recAZhC8LmcCyhMB2::outdoor-learning-leader-grant",
+      "fundId": "recAZhC8LmcCyhMB2",
+      "programId": "outdoor-learning-leader-grant",
+      "attemptedOn": "2026-12-22",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-22",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note",
+        "application.route",
+        "application.url",
+        "award.basis"
+      ],
+      "sourceUrls": [
+        "https://ernestcooktrust.org.uk/wp-content/uploads/OLLGrant-10.2026.pdf"
+      ],
+      "nextReviewOn": "2027-03-22",
+      "note": "The October 30, 2026 cutoff for expressions of interest has passed. Revised in 2026-12-22-outdoor-learning-leader-2026-closed."
+    },
+    {
+      "runId": "research-corrections-2026-12-22",
+      "recordKey": "recW0qENgVtZUExIs::fy27-youth-environmental-education-track1",
+      "fundId": "recW0qENgVtZUExIs",
+      "programId": "fy27-youth-environmental-education-track1",
+      "attemptedOn": "2026-12-22",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-22",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application",
+        "award"
+      ],
+      "sourceUrls": [
+        "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf"
+      ],
+      "nextReviewOn": "2026-12-29",
+      "note": "The trust published the second FY27 round. Revised in 2026-12-22-chesapeake-youth-education-round-2-track-1."
+    },
+    {
+      "runId": "research-corrections-2026-12-22",
+      "recordKey": "recW0qENgVtZUExIs::fy27-youth-environmental-education-track2",
+      "fundId": "recW0qENgVtZUExIs",
+      "programId": "fy27-youth-environmental-education-track2",
+      "attemptedOn": "2026-12-22",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-22",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application",
+        "award"
+      ],
+      "sourceUrls": [
+        "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf"
+      ],
+      "nextReviewOn": "2026-12-29",
+      "note": "The trust published the second FY27 round. Revised in 2026-12-22-chesapeake-youth-education-round-2-track-2."
+    },
+    {
+      "runId": "research-corrections-2026-12-22",
+      "recordKey": "recW0qENgVtZUExIs::fy27-youth-environmental-education-track3",
+      "fundId": "recW0qENgVtZUExIs",
+      "programId": "fy27-youth-environmental-education-track3",
+      "attemptedOn": "2026-12-22",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-22",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application",
+        "award"
+      ],
+      "sourceUrls": [
+        "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf"
+      ],
+      "nextReviewOn": "2026-12-29",
+      "note": "The trust published the second FY27 round. Revised in 2026-12-22-chesapeake-youth-education-round-2-track-3."
+    },
+    {
+      "runId": "research-corrections-2026-12-22",
+      "recordKey": "recW0qENgVtZUExIs::fy27-youth-environmental-education-track4",
+      "fundId": "recW0qENgVtZUExIs",
+      "programId": "fy27-youth-environmental-education-track4",
+      "attemptedOn": "2026-12-22",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-22",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application",
+        "award"
+      ],
+      "sourceUrls": [
+        "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf"
+      ],
+      "nextReviewOn": "2026-12-29",
+      "note": "The trust published the second FY27 round. Revised in 2026-12-22-chesapeake-youth-education-round-2-track-4."
+    },
+    {
+      "runId": "research-corrections-2026-12-22",
+      "recordKey": "recLIjYdGZRCL2XgL::seed-grant-2026",
+      "fundId": "recLIjYdGZRCL2XgL",
+      "programId": "seed-grant-2026",
+      "attemptedOn": "2026-12-22",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-22",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://otf.ca/our-grants/grant-application-deadlines"
+      ],
+      "nextReviewOn": "2027-03-22",
+      "note": "The foundation published the dates of the 2027 Seed round. The 2026 round stays closed. Revised in 2026-12-22-otf-seed-2027-dates."
+    },
+    {
+      "runId": "research-corrections-2026-12-22",
+      "recordKey": "local-honnold::honnold-core-2026",
+      "fundId": "local-honnold",
+      "programId": "honnold-core-2026",
+      "attemptedOn": "2026-12-22",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-22",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://www.honnoldfoundation.org/become-a-partner"
+      ],
+      "nextReviewOn": "2027-01-21",
+      "note": "The funder says its usual January opening will change in 2027. The 2026 round stays closed. Revised in 2026-12-22-honnold-2027-timeline."
+    },
+    {
+      "runId": "research-corrections-2026-12-22",
+      "recordKey": "recgFyk9CDITiJ9sg::wildseeds-2026-one-year-grants",
+      "fundId": "recgFyk9CDITiJ9sg",
+      "programId": "wildseeds-2026-one-year-grants",
+      "attemptedOn": "2026-12-22",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-22",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://wildseedsfund.org/our-work/wildseeds-grants/"
+      ],
+      "nextReviewOn": "2027-01-21",
+      "note": "The funder expects its 2027 cycle to open in early 2027. The 2026 round stays closed. Revised in 2026-12-22-wildseeds-2027-cycle."
+    },
+    {
+      "runId": "research-corrections-2026-12-22",
+      "recordKey": "recf4a8tAnP66gO6C::2026-echoing-green-fellowship",
+      "fundId": "recf4a8tAnP66gO6C",
+      "programId": "2026-echoing-green-fellowship",
+      "attemptedOn": "2026-12-22",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-22",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://echoinggreen.org/fellowship/apply/"
+      ],
+      "nextReviewOn": "2027-01-21",
+      "note": "Entry to later fellowships now starts with a free talent platform. The 2026 round stays closed. Revised in 2026-12-22-echoing-green-2027-entry."
+    },
+    {
+      "runId": "research-corrections-2026-12-22",
+      "recordKey": "local-ardc::ardc-grants",
+      "fundId": "local-ardc",
+      "programId": "ardc-grants",
+      "attemptedOn": "2026-12-22",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-22",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route",
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://www.ardc.net/apply/",
+        "https://www.ardc.net/apply/grant-application-instructions/"
+      ],
+      "nextReviewOn": "2027-01-08",
+      "note": "The apply page lists 2027 deadlines, starting January 15. The instructions still accept applications at any time and describe four reviews a year. The rolling route stays."
+    },
+    {
+      "runId": "research-corrections-2026-12-22",
+      "recordKey": "recNRkQyG1uiWaBKN::national-grant-making-coordinating-organisation2026",
+      "fundId": "recNRkQyG1uiWaBKN",
+      "programId": "national-grant-making-coordinating-organisation2026",
+      "attemptedOn": "2026-12-22",
+      "verifiedOn": null,
+      "fieldVerifiedOn": null,
+      "retrieval": "retrieved",
+      "review": "reviewed-no-terms",
+      "result": "reviewed-no-terms",
+      "fields": [],
+      "sourceUrls": [
+        "https://kcdf.or.ke/funding-and-grants/"
+      ],
+      "nextReviewOn": "2027-03-22",
+      "note": "The funding page lists no call. The closed route stays."
+    },
+    {
+      "runId": "research-corrections-2026-12-22",
+      "recordKey": "rec9CMaxZrbqRucEc::cultural-survival-keepers-earth",
+      "fundId": "rec9CMaxZrbqRucEc",
+      "programId": "cultural-survival-keepers-earth",
+      "attemptedOn": "2026-12-22",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-22",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note",
+        "award.max"
+      ],
+      "sourceUrls": [
+        "https://www.culturalsurvival.org/programs/advocacy/koef"
+      ],
+      "nextReviewOn": "2027-01-21",
+      "note": "Up to USD 12,000. One public call is followed by two invitation years. The page does not say which kind 2027 is."
+    },
+    {
+      "runId": "research-corrections-2026-12-22",
+      "recordKey": "local-nlnet::nlnet-restack-call2-2027",
+      "fundId": "local-nlnet",
+      "programId": "nlnet-restack-call2-2027",
+      "attemptedOn": "2026-12-22",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-22",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route",
+        "application.closesOn",
+        "application.deadlineInstant"
+      ],
+      "sourceUrls": [
+        "https://nlnet.nl/propose/",
+        "https://nlnet.nl/restack/"
+      ],
+      "nextReviewOn": "2026-12-29",
+      "note": "Still open until January 3, 2027 at 12:00 CET, as recorded."
+    },
+    {
+      "runId": "research-corrections-2026-12-22",
+      "recordKey": "local-nlnet::nlnet-codesupply-call2-2027",
+      "fundId": "local-nlnet",
+      "programId": "nlnet-codesupply-call2-2027",
+      "attemptedOn": "2026-12-22",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-22",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route",
+        "application.closesOn",
+        "application.deadlineInstant"
+      ],
+      "sourceUrls": [
+        "https://nlnet.nl/propose/"
+      ],
+      "nextReviewOn": "2026-12-29",
+      "note": "Still open until January 3, 2027 at 12:00 CET, as recorded."
+    },
+    {
+      "runId": "research-corrections-2026-12-22",
+      "recordKey": "rectXjOx3IGNOAPEn::otf-internet-freedom",
+      "fundId": "rectXjOx3IGNOAPEn",
+      "programId": "otf-internet-freedom",
+      "attemptedOn": "2026-12-22",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-22",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route",
+        "award.min",
+        "award.max"
+      ],
+      "sourceUrls": [
+        "https://www.opentech.fund/funds/internet-freedom-fund/"
+      ],
+      "nextReviewOn": "2027-01-21",
+      "note": "Applications are still rolling. Awards run from USD 10,000 to 900,000 for up to 24 months."
+    },
+    {
+      "runId": "research-corrections-2026-12-22",
+      "recordKey": "recSHIAtVDlCMzDlJ::future-communities-fund",
+      "fundId": "recSHIAtVDlCMzDlJ",
+      "programId": "future-communities-fund",
+      "attemptedOn": "2026-12-22",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-22",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route",
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://www.coopfoundation.org.uk/funding/future-communities-fund/"
+      ],
+      "nextReviewOn": "2027-01-21",
+      "note": "The fund is not open. The next round is expected in 2028, as recorded."
+    },
+    {
+      "runId": "research-corrections-2026-12-22",
+      "recordKey": "recgDAwfqtJyo2MEx::rapid-response-organizing-grants",
+      "fundId": "recgDAwfqtJyo2MEx",
+      "programId": "rapid-response-organizing-grants",
+      "attemptedOn": "2026-12-22",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-22",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route",
+        "application.opensOn"
+      ],
+      "sourceUrls": [
+        "https://www.emergentfund.net/apply"
+      ],
+      "nextReviewOn": "2027-01-01",
+      "note": "Cycles resume January 1, 2027, as recorded."
+    },
+    {
+      "runId": "research-corrections-2026-12-22",
+      "recordKey": "recVUHrem8UorZVju::community-self-determination",
+      "fundId": "recVUHrem8UorZVju",
+      "programId": "community-self-determination",
+      "attemptedOn": "2026-12-22",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-22",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route",
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://ndncollective.org/community-self-determination-grant/"
+      ],
+      "nextReviewOn": "2027-01-21",
+      "note": "The page still mentions no open call in 2025 and an opening in 2026 without a date. The unconfirmed route stays."
+    },
+    {
+      "runId": "research-corrections-2026-12-22",
+      "recordKey": "local-ethereum-foundation::ethereum-esp",
+      "fundId": "local-ethereum-foundation",
+      "programId": "ethereum-esp",
+      "attemptedOn": "2026-12-22",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-22",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route",
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://esp.ethereum.foundation/applicants",
+        "https://esp.ethereum.foundation/applicants/open-rounds"
+      ],
+      "nextReviewOn": "2027-03-22",
+      "note": "The Wishlist and RFP routes remain. The separate open rounds page lists no active round."
+    },
+    {
+      "runId": "research-corrections-2026-12-22",
+      "recordKey": "local-sovereign-tech::sovereign-tech-fund",
+      "fundId": "local-sovereign-tech",
+      "programId": "sovereign-tech-fund",
+      "attemptedOn": "2026-12-22",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-22",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route",
+        "award.note"
+      ],
+      "sourceUrls": [
+        "https://www.sovereign.tech/programs/fund"
+      ],
+      "nextReviewOn": "2027-01-21",
+      "note": "Applications continue. The proposed work must cost more than EUR 50,000, and prototypes are not eligible."
+    },
+    {
+      "runId": "research-corrections-2026-12-22",
+      "recordKey": "local-floss-fund::floss-fund",
+      "fundId": "local-floss-fund",
+      "programId": "floss-fund",
+      "attemptedOn": "2026-12-22",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-22",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route",
+        "application.note",
+        "award.note"
+      ],
+      "sourceUrls": [
+        "https://floss.fund/",
+        "https://floss.fund/faq/"
+      ],
+      "nextReviewOn": "2027-01-21",
+      "note": "The apply link works. Applications are evaluated each quarter, up to $100,000 per project in a year."
+    },
+    {
+      "runId": "research-corrections-2026-12-22",
+      "recordKey": "rec2OpWFxRgw1iZWR::main-collaborative-grantmaking",
+      "fundId": "rec2OpWFxRgw1iZWR",
+      "programId": "main-collaborative-grantmaking",
+      "attemptedOn": "2026-12-22",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-22",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.route",
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://agroecologyfund.org/grantmaking/",
+        "https://agroecologyfund.org/wp-content/uploads/2026/04/RegionalFunds_WestEasternAfrica_Brochure_2026_updated_final.pdf"
+      ],
+      "nextReviewOn": "2027-03-22",
+      "note": "No open calls. Advisers, funders and partners nominate groups. The regional brochure addresses donors and gives no way to apply."
     }
   ],
   "runs": [
@@ -55785,6 +56504,308 @@
         "No new evidence reopened historical unresolved intake. No missed or partial review advanced a whole-record date."
       ],
       "result": "Two new grants and four non-cash resources. All five planned cells searched in every required language. Six existing fields rechecked without changes. No revisions."
+    },
+    {
+      "id": "research-corrections-2026-12-22",
+      "runType": "priority-review",
+      "localDate": "2026-12-22",
+      "researchDate": "2026-12-22",
+      "timeZone": "America/Los_Angeles",
+      "baselineCommit": "1a7df06ff0e93ddb8bf8809fad8c8b05b5be8a53",
+      "defaultBranchCommit": "1a7df06ff0e93ddb8bf8809fad8c8b05b5be8a53",
+      "openPullRequestsInspected": [
+        317,
+        336
+      ],
+      "sources": [
+        {
+          "url": "https://www2.fundsforngos.org/feed/",
+          "attemptedOn": "2026-12-22",
+          "sourceId": "fundsforngos",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "25 items. The site pages return 403."
+        },
+        {
+          "url": "https://gitcoin.co/apps",
+          "attemptedOn": "2026-12-22",
+          "sourceId": "gitcoin-explorer",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "29 apps and programs. The explorer name is not found on two public DNS servers."
+        },
+        {
+          "url": "https://www.unpartnerportal.org/api/public/projects/?page_size=100",
+          "attemptedOn": "2026-12-22",
+          "sourceId": "un-partner",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "45 open calls."
+        },
+        {
+          "url": "https://portugal2030.pt/avisos/",
+          "attemptedOn": "2026-12-22",
+          "sourceId": "pt-2030",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "172 notices through the site interface, 85 open."
+        },
+        {
+          "url": "https://www.grants.gov.au/public_data/rss/rss.xml",
+          "attemptedOn": "2026-12-22",
+          "sourceId": "au-grantconnect",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "127 opportunities. Holiday shutdown notice read on the home page."
+        },
+        {
+          "url": "https://d-portal.org/",
+          "attemptedOn": "2026-12-22",
+          "sourceId": "iati-datastore",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Country query answered. The datastore interface returns 401 without a key."
+        },
+        {
+          "url": "https://www.dsireusa.org/",
+          "attemptedOn": "2026-12-22",
+          "sourceId": "dsire",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "The offline notice from December 21 is gone. The program table stayed at Processing in Chrome, so no listing was read. Registry unchanged."
+        },
+        {
+          "url": "https://lagosinnovates.ng/",
+          "attemptedOn": "2026-12-22",
+          "sourceId": "ng-lagos-innovates",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Name resolves in public DNS. The connection was reset."
+        },
+        {
+          "url": "https://prosas.com.br/editais",
+          "attemptedOn": "2026-12-22",
+          "sourceId": "prosas",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Redirected to a page that did not load the list."
+        },
+        {
+          "url": "https://www.canada.ca/en/environment-climate-change/services/environmental-funding/programs.html",
+          "attemptedOn": "2026-12-22",
+          "sourceId": "ca-environment",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Ten programs in Chrome. Plain requests fail."
+        },
+        {
+          "url": "https://otf.ca/our-grants/grant-application-deadlines",
+          "attemptedOn": "2026-12-22",
+          "sourceId": "ca-otf",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "2027 windows read for Capital, Seed and Grow."
+        },
+        {
+          "url": "https://innovationbridge.info/ibportal/country/south-africa?page=0",
+          "attemptedOn": "2026-12-22",
+          "sourceId": "za-innovation",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Nine pages with closing dates."
+        },
+        {
+          "url": "https://www.fundobrasil.org.br/nosso-trabalho/apoio-a-sociedade-civil/editais-gerais-e-especificos/editais-especificos/",
+          "attemptedOn": "2026-12-22",
+          "sourceId": "br-fundo-brasil",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Two open calls, closing February 5 and 15, 2027."
+        },
+        {
+          "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/calls-for-proposals",
+          "attemptedOn": "2026-12-22",
+          "sourceId": "eu-funding-tenders",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "30 of the first 50 open or forthcoming results had a first deadline before December 22, 2026."
+        },
+        {
+          "url": "https://gapapi.karmahq.xyz/v2/program-registry/search?status=active",
+          "attemptedOn": "2026-12-22",
+          "sourceId": "karma-gap",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "82 active programs. The RFPSear.ch feed returned 239 records."
+        },
+        {
+          "url": "https://www.terravivagrants.org/tag/lac/feed/",
+          "attemptedOn": "2026-12-22",
+          "sourceId": "terra-viva",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Ten items, newest December 21, 2026."
+        },
+        {
+          "url": "https://www.opportunitiesforafricans.com/feed/",
+          "attemptedOn": "2026-12-22",
+          "sourceId": "opportunities-for-africans",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Ten items, newest December 22, 2026."
+        },
+        {
+          "url": "https://siemenpuu.org/en/our-work/calls-for-project-funding/",
+          "attemptedOn": "2026-12-22",
+          "sourceId": "siemenpuu-calls",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "No open call. Kenya and Mozambique are finished until 2029."
+        },
+        {
+          "url": "https://api.threesixtygiving.org/api/v1/org/",
+          "attemptedOn": "2026-12-22",
+          "sourceId": "grantnav-360giving",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Answers without a key."
+        },
+        {
+          "url": "https://www.undp.org/uganda/publications/call-proposals-national-catalytic-organisation-nco-uganda-icca-gsi-phase-ii",
+          "attemptedOn": "2026-12-22",
+          "sourceId": "ug-undp",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "403 to plain requests. Opened in Chrome. The round closed October 30, 2026."
+        },
+        {
+          "url": "https://www.undp.org/ghana/news-centre",
+          "attemptedOn": "2026-12-22",
+          "sourceId": "gh-undp",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "403 to plain requests."
+        },
+        {
+          "url": "https://www.undp.org/thailand/press-releases/call-regular-grant-proposals-local-community-initiatives-SGP",
+          "attemptedOn": "2026-12-22",
+          "sourceId": "th-undp",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "403 to plain requests."
+        },
+        {
+          "url": "https://www.iadb.org/en/how-we-can-work-together/calls-proposals",
+          "attemptedOn": "2026-12-22",
+          "sourceId": "idb-calls",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "403 to plain requests and a bot check in Chrome."
+        },
+        {
+          "url": "https://www.culture.gouv.sn/index.php/category/ademarche/",
+          "attemptedOn": "2026-12-22",
+          "sourceId": "sn-culture",
+          "retrieval": "failed",
+          "review": "failed",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Expired certificate."
+        },
+        {
+          "url": "https://candid.org/find-funding",
+          "attemptedOn": "2026-12-22",
+          "sourceId": "candid-fdo",
+          "retrieval": "retrieved",
+          "review": "reviewed-no-terms",
+          "verifiedOn": null,
+          "fields": [],
+          "finding": "Answers. The registry already says it is paid and not used. Registry unchanged."
+        }
+      ],
+      "searches": [],
+      "appliedRevisions": [
+        "2026-12-22-community-grants-spring-2027",
+        "2026-12-22-keeling-curve-prize-2027",
+        "2026-12-22-ma-earth-round4-dates",
+        "2026-12-22-ekoenergy-climate-fund-2027-call",
+        "2026-12-22-awesome-conservation-climate-january-2027",
+        "2026-12-22-action-grants-intake-paused",
+        "2026-12-22-reflex-grants-intake-paused",
+        "2026-12-22-nten-pizzigati-2027",
+        "2026-12-22-isoc-research-institutional-2027",
+        "2026-12-22-giveth-winter-qf-nominations-closed",
+        "2026-12-22-wikimedia-rapid-fund-cycle-4",
+        "2026-12-22-jrf-scotland-2026-closed",
+        "2026-12-22-outdoor-learning-leader-2026-closed",
+        "2026-12-22-chesapeake-youth-education-round-2-track-1",
+        "2026-12-22-chesapeake-youth-education-round-2-track-2",
+        "2026-12-22-chesapeake-youth-education-round-2-track-3",
+        "2026-12-22-chesapeake-youth-education-round-2-track-4",
+        "2026-12-22-otf-seed-2027-dates",
+        "2026-12-22-honnold-2027-timeline",
+        "2026-12-22-wildseeds-2027-cycle",
+        "2026-12-22-echoing-green-2027-entry"
+      ],
+      "outcomes": {
+        "partial": 33,
+        "reviewed-no-terms": 1
+      },
+      "wholeRecordVerifications": 0,
+      "result": "Rechecked the proposed corrections from the December 21 research on each funder page. Applied 21 revisions. Kept 13 other records unchanged. Updated the source registry where the address or access had changed.",
+      "coverageLimitations": [
+        "Each check covers only the fields it names. No whole-record date advanced.",
+        "Records that cover a recurring program moved to the current round. Records named for one round stayed closed, with a note on the next.",
+        "The proposed ARDC change was not applied. The funder still accepts applications at any time.",
+        "The DSIRE outage and the missing Lagos Innovates address were not confirmed. The Terra Viva agriculture feed was not checked.",
+        "Registry checks tested access. They were not sweeps, so sources with an earlier sweep keep that date and stay on schedule."
+      ]
     }
   ]
 }
