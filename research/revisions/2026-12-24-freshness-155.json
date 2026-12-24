@@ -1,0 +1,613 @@
+{
+  "version": 2,
+  "id": "2026-12-24-freshness-155",
+  "fundId": "local-scatec-south-africa",
+  "programId": "scatec-community-led-enabler",
+  "reviewedOn": "2026-12-24",
+  "reason": "The live listing gives December 30 but the call document explicitly rules out extensions to its earlier cutoff.",
+  "changedFields": [
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.note",
+    "unknowns"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 4,
+      "removed": [],
+      "added": [
+        "https://www.scatec.com/en/open-calls-for-proposals/",
+        "https://www.scatec.com/en/wp-content/uploads/sites/2/2026/10/Community_Led_Initiatives_Enabler_RFP.pdf"
+      ]
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Send it before December 30. The open calls page now gives December 30, while the older documents still say December 11 with no extensions. Ask the company to confirm the date.",
+      "after": "The listing gives December 30, 2026. The call document sets December 11 and says there will be no extensions. Confirm that submissions are still accepted before preparing a proposal. Unregistered groups need a fiscal sponsor letter and the sponsor’s compliance documents."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Send it before December 30. The open calls page now gives December 30, while the older documents still say December 11 with no extensions. Ask the company to confirm the date.",
+      "after": "The listing gives December 30, 2026. The call document sets December 11 and says there will be no extensions. Confirm that submissions are still accepted before preparing a proposal. Unregistered groups need a fiscal sponsor letter and the sponsor’s compliance documents."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Send it before December 30. The open calls page now gives December 30, while the older documents still say December 11 with no extensions. Ask the company to confirm the date.",
+      "after": "The listing gives December 30, 2026. The call document sets December 11 and says there will be no extensions. Confirm that submissions are still accepted before preparing a proposal. Unregistered groups need a fiscal sponsor letter and the sponsor’s compliance documents."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 3,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.scatec.com/en/open-calls-for-proposals/",
+          "fields": [
+            "application.note",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "The live listing gives December 30 but the call document explicitly rules out extensions to its earlier cutoff."
+        },
+        {
+          "url": "https://www.scatec.com/en/wp-content/uploads/sites/2/2026/10/Community_Led_Initiatives_Enabler_RFP.pdf",
+          "fields": [
+            "application.note",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "The live listing gives December 30 but the call document explicitly rules out extensions to its earlier cutoff."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "unknowns"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        "The two published dates conflict. No amendment resolving the December 11 cutoff was found and the submission form could not be checked."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 5,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.scatec.com/en/open-calls-for-proposals/",
+          "title": "Open calls for proposals",
+          "checkedOn": "2026-12-24"
+        },
+        {
+          "url": "https://www.scatec.com/en/wp-content/uploads/sites/2/2026/10/Community_Led_Initiatives_Enabler_RFP.pdf",
+          "title": "Community-Led Initiatives Enabler: request for proposals",
+          "checkedOn": "2026-12-24"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "b49c3236851722615b00d54618003d4b3f614abe1f0f0a09c8c45c2d1e13f10f",
+  "sources": [
+    {
+      "url": "https://www.scatec.com/en/open-calls-for-proposals/",
+      "title": "Open calls for proposals",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "url": "https://www.scatec.com/en/wp-content/uploads/sites/2/2026/10/Community_Led_Initiatives_Enabler_RFP.pdf",
+      "title": "Community-Led Initiatives Enabler: request for proposals",
+      "checkedOn": "2026-12-24"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        349,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Send it before December 30. The open calls page now gives December 30, while the older documents still say December 11 with no extensions. Ask the company to confirm the date.",
+          "after": "The listing gives December 30, 2026. The call document sets December 11 and says there will be no extensions. Confirm that submissions are still accepted before preparing a proposal. Unregistered groups need a fiscal sponsor letter and the sponsor’s compliance documents."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 3,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.scatec.com/en/open-calls-for-proposals/",
+              "fields": [
+                "application.note",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "The live listing gives December 30 but the call document explicitly rules out extensions to its earlier cutoff."
+            },
+            {
+              "url": "https://www.scatec.com/en/wp-content/uploads/sites/2/2026/10/Community_Led_Initiatives_Enabler_RFP.pdf",
+              "fields": [
+                "application.note",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "The live listing gives December 30 but the call document explicitly rules out extensions to its earlier cutoff."
+            }
+          ]
+        },
+        {
+          "keys": [
+            "unknowns"
+          ],
+          "at": 2,
+          "removed": [],
+          "added": [
+            "The two published dates conflict. No amendment resolving the December 11 cutoff was found and the submission form could not be checked."
+          ]
+        }
+      ],
+      "beforeSha256": "96af29b8e066229de491da6ebd2d03506f1f2946ae5829746b2adcf9ca28dd37",
+      "afterSha256": "05853297fce730d6f5a119865de5f7454b5650689fe3b97c5849c259575544ba"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        349,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 5,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.scatec.com/en/open-calls-for-proposals/",
+              "title": "Open calls for proposals",
+              "checkedOn": "2026-12-24"
+            },
+            {
+              "url": "https://www.scatec.com/en/wp-content/uploads/sites/2/2026/10/Community_Led_Initiatives_Enabler_RFP.pdf",
+              "title": "Community-Led Initiatives Enabler: request for proposals",
+              "checkedOn": "2026-12-24"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "d334af6879c31adfd4a522600e1b9a94e931c0ece80800a3261e4823150890a2",
+      "afterSha256": "5354a2563360e857a59bc9c60152399df9de7d3f9562b4662e3f64e3fc4ae2f9"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/supplemental-funders.json": "bab052dd3689604c5dbfe0aeb27209efd6a157e32a130ae00ed0f69d97c64aea"
+  },
+  "expectedFundSha256": "cc5db7061dda9e9b9dc5023d0d9e61f74091252b402a3df240aebc6123ec1e4e",
+  "priorFundRecord": {
+    "id": "local-scatec-south-africa",
+    "name": "Scatec community investment, South Africa",
+    "displayName": "Scatec community investment, South Africa",
+    "program": "Community-Led Initiatives Enabler",
+    "description": "Scatec, a renewable energy company, funds community projects in South Africa through a national trust and through its solar plants in the Northern Cape.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Community & economic development",
+      "Food & agriculture",
+      "Education & digital skills",
+      "Employment & livelihoods",
+      "Climate & environment"
+    ],
+    "regions": [
+      "Africa"
+    ],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://www.scatec.com/",
+    "evidenceUrl": "https://www.scatec.com/en/open-calls-for-proposals/",
+    "additionalSources": [
+      "https://www.scatec.com/en/wp-content/uploads/sites/2/2026/10/Community_Led_Initiatives_Enabler_RFP.pdf",
+      "https://www.scatec.com/en/wp-content/uploads/sites/2/2026/10/Community_Led_Initiatives_Enabler_FAQ.pdf",
+      "https://www.scatec.com/en/wp-content/uploads/sites/2/2026/10/Economic_Opportunity_Innovation_Challenge_RFP.pdf",
+      "https://www.scatec.com/en/wp-content/uploads/sites/2/2026/11/1.-RFP-Guidelines-and-Eligibility-Criteria.pdf"
+    ],
+    "sourceUrl": "https://www.scatec.com/en/open-calls-for-proposals/",
+    "access": "open",
+    "accessDetail": "Send it before December 30. The open calls page now gives December 30, while the older documents still say December 11 with no extensions. Ask the company to confirm the date.",
+    "amount": "Three tiers: R150,000 to R349,999, R350,000 to R749,999, and R750,000 to R1,200,000.",
+    "timing": "Send it before December 30. The open calls page now gives December 30, while the older documents still say December 11 with no extensions. Ask the company to confirm the date.",
+    "deadlineDate": "2026-12-30",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-12-21",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "targeted-discovery-2026-12-21",
+      "candidateId": "scatec-south-africa",
+      "upstreamRecordId": null,
+      "aliases": "Scatec Solutions Broad-Based Trust, Scatec Round 4 Project Companies"
+    },
+    "enrichment": {
+      "sourceRecordId": "local-scatec-south-africa",
+      "researchedOn": "2026-12-21",
+      "name": "Scatec community investment, South Africa",
+      "summary": "Scatec, a renewable energy company, funds community projects in South Africa through a national trust and through its solar plants in the Northern Cape.",
+      "themes": [
+        "Community & economic development",
+        "Food & agriculture",
+        "Education & digital skills",
+        "Employment & livelihoods",
+        "Climate & environment"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "programs": [
+        {
+          "id": "scatec-community-led-enabler",
+          "name": "Community-Led Initiatives Enabler",
+          "instrument": "grant",
+          "focus": [
+            "Food security and community care",
+            "Social enterprise and livelihoods",
+            "Digital inclusion",
+            "Capacity for community organisations"
+          ],
+          "beneficiaries": [
+            "Communities with evidenced needs"
+          ],
+          "geography": {
+            "workCountries": [
+              "ZA"
+            ],
+            "applicantCountries": [
+              "ZA"
+            ],
+            "scope": "National South African call.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Community organisations",
+              "Nonprofits and NGOs",
+              "Community associations",
+              "Qualifying social enterprises"
+            ],
+            "fiscalSponsorship": "accepted",
+            "requirements": [
+              "Show community need, public benefit, delivery ability and measurable results.",
+              "Registered applicants send a B-BBEE certificate or affidavit, registration certificate, governing document, bank letter, SARS tax status and latest accounts.",
+              "An unregistered group applies through a registered fiscal sponsor that can contract with the trust."
+            ],
+            "exclusions": [
+              "Party-political work"
+            ]
+          },
+          "award": {
+            "currency": "ZAR",
+            "min": 150000,
+            "max": 1200000,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "Three tiers: R150,000 to R349,999, R350,000 to R749,999, and R750,000 to R1,200,000."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://www.scatec.com/en/open-calls-for-proposals/",
+            "opensOn": null,
+            "closesOn": "2026-12-30",
+            "deadlineInstant": null,
+            "note": "Send it before December 30. The open calls page now gives December 30, while the older documents still say December 11 with no extensions. Ask the company to confirm the date."
+          },
+          "costs": {
+            "supported": [
+              "A defined project with measurable community benefit"
+            ],
+            "excluded": [
+              "Unrestricted funding, buildings and civil works, old debts and open-ended running costs"
+            ]
+          },
+          "evidence": [
+            {
+              "url": "https://www.scatec.com/en/open-calls-for-proposals/",
+              "fields": [
+                "application",
+                "name"
+              ],
+              "note": "Shows the current December 30 close.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "url": "https://www.scatec.com/en/wp-content/uploads/sites/2/2026/10/Community_Led_Initiatives_Enabler_RFP.pdf",
+              "fields": [
+                "application",
+                "applicants",
+                "geography",
+                "award",
+                "focus",
+                "costs"
+              ],
+              "note": "Sets the tiers, eligible groups, response areas, documents and limits.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "url": "https://www.scatec.com/en/wp-content/uploads/sites/2/2026/10/Community_Led_Initiatives_Enabler_FAQ.pdf",
+              "fields": [
+                "applicants",
+                "award"
+              ],
+              "note": "Confirms the fiscal sponsor route and the tiers.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "Closing time",
+            "Project length"
+          ]
+        },
+        {
+          "id": "scatec-economic-opportunity",
+          "name": "Economic Opportunity Innovation Challenge",
+          "instrument": "grant",
+          "focus": [
+            "Green jobs and just transition",
+            "Township and informal economies",
+            "Digital work"
+          ],
+          "beneficiaries": [
+            "Economically excluded South Africans",
+            "Young people out of work or school"
+          ],
+          "geography": {
+            "workCountries": [
+              "ZA"
+            ],
+            "applicantCountries": [
+              "ZA"
+            ],
+            "scope": "Work must operate in South Africa.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Legally constituted organisations with a proven model"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Show evidence of earlier delivery and results, and a real route to jobs or income."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "ZAR",
+            "min": 1000000,
+            "max": 4000000,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "Expand grants are R1 million to R2 million. Scale grants are R2 million to R4 million."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://www.scatec.com/en/open-calls-for-proposals/",
+            "opensOn": null,
+            "closesOn": "2026-12-30",
+            "deadlineInstant": null,
+            "note": "Send it before December 30. The open calls page gives December 30, while the older document says November 20."
+          },
+          "costs": {
+            "supported": [
+              "Expansion or replication of a proven model"
+            ],
+            "excluded": [
+              "Ideas without evidence, buildings, generic training, small community grants and unrestricted funding"
+            ]
+          },
+          "evidence": [
+            {
+              "url": "https://www.scatec.com/en/open-calls-for-proposals/",
+              "fields": [
+                "application",
+                "name"
+              ],
+              "note": "Shows the current December 30 close.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "url": "https://www.scatec.com/en/wp-content/uploads/sites/2/2026/10/Economic_Opportunity_Innovation_Challenge_RFP.pdf",
+              "fields": [
+                "application",
+                "applicants",
+                "geography",
+                "award",
+                "focus",
+                "costs"
+              ],
+              "note": "Sets the two funding windows, focus areas and limits.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "Closing time",
+            "Project length"
+          ]
+        },
+        {
+          "id": "scatec-round-4-northern-cape",
+          "name": "Round 4 Project Companies Community Investment: 2026",
+          "instrument": "grant",
+          "focus": [
+            "Access to jobs",
+            "Family support",
+            "Household finance"
+          ],
+          "beneficiaries": [
+            "Residents of 16 named communities"
+          ],
+          "geography": {
+            "workCountries": [
+              "ZA"
+            ],
+            "applicantCountries": [
+              "ZA"
+            ],
+            "scope": "Named communities in Kai !Garib and Dawid Kruiper municipalities, Northern Cape.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Legally constituted organisations, including nonprofits and trusts"
+            ],
+            "fiscalSponsorship": "accepted",
+            "requirements": [
+              "Show local presence or a real local delivery partner.",
+              "An unregistered community group can take part through an eligible lead.",
+              "Fit one of four advertised streams."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "ZAR",
+            "min": null,
+            "max": null,
+            "durationMonths": 24,
+            "basis": "current_offer",
+            "note": "Each stream has a maximum shown only in the online form. Stream 1 runs up to 24 months and the others up to 12."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://www.scatec.com/en/open-calls-for-proposals/",
+            "opensOn": "2026-11-25",
+            "closesOn": "2027-01-08",
+            "deadlineInstant": "2027-01-08T21:59:00Z",
+            "note": "Closes January 8, 2027 at 23:59 South African time."
+          },
+          "costs": {
+            "supported": [
+              "Ready-to-run community projects"
+            ],
+            "excluded": [
+              "Buildings, major equipment, cash transfers and core funding"
+            ]
+          },
+          "evidence": [
+            {
+              "url": "https://www.scatec.com/en/wp-content/uploads/sites/2/2026/11/1.-RFP-Guidelines-and-Eligibility-Criteria.pdf",
+              "fields": [
+                "application",
+                "applicants",
+                "geography",
+                "award",
+                "costs",
+                "focus"
+              ],
+              "note": "Lists the places, streams, rules and closing time.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "url": "https://www.scatec.com/en/open-calls-for-proposals/",
+              "fields": [
+                "application"
+              ],
+              "note": "Confirms January 8, 2027.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "Maximum request in each stream"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.scatec.com/en/open-calls-for-proposals/",
+          "title": "Open calls for proposals",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.scatec.com/en/wp-content/uploads/sites/2/2026/10/Community_Led_Initiatives_Enabler_RFP.pdf",
+          "title": "Community-Led Initiatives Enabler: request for proposals",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.scatec.com/en/wp-content/uploads/sites/2/2026/10/Community_Led_Initiatives_Enabler_FAQ.pdf",
+          "title": "Community-Led Initiatives Enabler: questions",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.scatec.com/en/wp-content/uploads/sites/2/2026/10/Economic_Opportunity_Innovation_Challenge_RFP.pdf",
+          "title": "Economic Opportunity Innovation Challenge: request for proposals",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.scatec.com/en/wp-content/uploads/sites/2/2026/11/1.-RFP-Guidelines-and-Eligibility-Criteria.pdf",
+          "title": "Round 4 guidelines",
+          "checkedOn": "2026-12-21"
+        }
+      ],
+      "researchNotes": "The national call names food security and digital inclusion, so a Cape Town garden can apply. Registered applicants upload a B-BBEE certificate or affidavit. A registered fiscal sponsor can apply for an unregistered group.",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Community resilience",
+        "Livelihoods",
+        "Food security",
+        "Digital inclusion"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "summary",
+            "focus"
+          ],
+          "url": "https://www.scatec.com/en/open-calls-for-proposals/",
+          "note": "Official source for the funder's identity and focus.",
+          "checkedOn": "2026-12-21"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "scatec-community-led-enabler"
+  }
+}

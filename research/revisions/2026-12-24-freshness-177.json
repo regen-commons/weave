@@ -1,0 +1,749 @@
+{
+  "version": 2,
+  "id": "2026-12-24-freshness-177",
+  "fundId": "local-stiftung-nord-sued-bruecken",
+  "programId": "snsb-sdg-fonds",
+  "reviewedOn": "2026-12-24",
+  "reason": "The program places exactly EUR 6,000 in both tiers. General rules support monthly handling up to that amount for third-party funds.",
+  "changedFields": [
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.note",
+    "unknowns"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 13,
+      "removed": [],
+      "added": [
+        "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/in-sdg/antrag-sdg.html",
+        "https://www.nord-sued-bruecken.de/foerderung/foerderrichtlinie.html"
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        1,
+        "application",
+        "note"
+      ],
+      "before": "Up to EUR 6,000: by the 20th of each month except December. Larger requests: next cutoff 4 January 2027, then 22 February, 19 April, 26 July, 20 September and 25 October 2027. Send by post and email.",
+      "after": "Send a complete application electronically and allow time for the signed paper copy to arrive. Below EUR 6,000 the monthly deadline is the 20th except December. Above EUR 6,000 the next deadlines are January 4 and February 22, 2027. At exactly EUR 6,000 plan for January 4 pending confirmation."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        1,
+        "evidence"
+      ],
+      "at": 3,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/in-sdg/antrag-sdg.html",
+          "fields": [
+            "application.note",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "The program places exactly EUR 6,000 in both tiers. General rules support monthly handling up to that amount for third-party funds."
+        },
+        {
+          "url": "https://www.nord-sued-bruecken.de/foerderung/foerderrichtlinie.html",
+          "fields": [
+            "application.note",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "The program places exactly EUR 6,000 in both tiers. General rules support monthly handling up to that amount for third-party funds."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        1,
+        "unknowns"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        "The program uses both “up to” and “from” EUR 6,000. General rules favor monthly handling at the boundary. Confirm the tier before relying on January 20."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 14,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/in-sdg/antrag-sdg.html",
+          "title": "SDG-Fonds: Antragstellung",
+          "checkedOn": "2026-12-24"
+        },
+        {
+          "url": "https://www.nord-sued-bruecken.de/foerderung/foerderrichtlinie.html",
+          "title": "SDG-Fonds: Entwicklungspolitische Bildungsarbeit im Inland (application instructions)",
+          "checkedOn": "2026-12-24"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "679f975c38624a05b23d0743fcadf955eca9334940f29eacb6a017df9c53465c",
+  "sources": [
+    {
+      "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/in-sdg/antrag-sdg.html",
+      "title": "SDG-Fonds: Antragstellung",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "url": "https://www.nord-sued-bruecken.de/foerderung/foerderrichtlinie.html",
+      "title": "SDG-Fonds: Entwicklungspolitische Bildungsarbeit im Inland (application instructions)",
+      "checkedOn": "2026-12-24"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        259,
+        "enrichment",
+        "programs",
+        1
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Up to EUR 6,000: by the 20th of each month except December. Larger requests: next cutoff 4 January 2027, then 22 February, 19 April, 26 July, 20 September and 25 October 2027. Send by post and email.",
+          "after": "Send a complete application electronically and allow time for the signed paper copy to arrive. Below EUR 6,000 the monthly deadline is the 20th except December. Above EUR 6,000 the next deadlines are January 4 and February 22, 2027. At exactly EUR 6,000 plan for January 4 pending confirmation."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 3,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/in-sdg/antrag-sdg.html",
+              "fields": [
+                "application.note",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "The program places exactly EUR 6,000 in both tiers. General rules support monthly handling up to that amount for third-party funds."
+            },
+            {
+              "url": "https://www.nord-sued-bruecken.de/foerderung/foerderrichtlinie.html",
+              "fields": [
+                "application.note",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "The program places exactly EUR 6,000 in both tiers. General rules support monthly handling up to that amount for third-party funds."
+            }
+          ]
+        },
+        {
+          "keys": [
+            "unknowns"
+          ],
+          "at": 1,
+          "removed": [],
+          "added": [
+            "The program uses both “up to” and “from” EUR 6,000. General rules favor monthly handling at the boundary. Confirm the tier before relying on January 20."
+          ]
+        }
+      ],
+      "beforeSha256": "059f4893504d0b63d6fb388d4237674cdd259063152ebe26e9c488be22e20c01",
+      "afterSha256": "7c878ffea2b63cc813659dbdb31c015a65fb79df7da332f787aa2570efa2e07d"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        259,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 14,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/in-sdg/antrag-sdg.html",
+              "title": "SDG-Fonds: Antragstellung",
+              "checkedOn": "2026-12-24"
+            },
+            {
+              "url": "https://www.nord-sued-bruecken.de/foerderung/foerderrichtlinie.html",
+              "title": "SDG-Fonds: Entwicklungspolitische Bildungsarbeit im Inland (application instructions)",
+              "checkedOn": "2026-12-24"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "e0469016166a6035bf79a0ef79848e433bdf1f16ac1e6aaaeef9cacd1b1fa976",
+      "afterSha256": "f1b6bb13a0c466b12bba80b2112aaa2decb83254021c51bb4b8142b6bb88dd7b"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/supplemental-funders.json": "033ba54ad212efcb3ed08c70909fdf7e7c209f7c25255ac8a40aad1c068da4d1"
+  },
+  "expectedFundSha256": "7810cd587788f3e5a9f30d51db81aed9e58898060e6e820bf936d4184a4804d0",
+  "priorFundRecord": {
+    "id": "local-stiftung-nord-sued-bruecken",
+    "name": "Stiftung Nord-Süd-Brücken",
+    "displayName": "Stiftung Nord-Süd-Brücken",
+    "program": "EZ-Kleinprojektefonds (Stiftung Nord-Süd-Brücken)",
+    "description": "Berlin foundation that passes federal, Berlin and Saxon money to small associations for projects with partners in the Global South and for development education at home.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Education & digital skills",
+      "Community & economic development",
+      "Food & agriculture",
+      "Education & childhood development",
+      "Climate & environment",
+      "Governance & civic engagement"
+    ],
+    "regions": [
+      "Europe",
+      "Africa",
+      "Latin America & Caribbean",
+      "Asia"
+    ],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://www.nord-sued-bruecken.de/",
+    "evidenceUrl": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf/",
+    "additionalSources": [
+      "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf/antrag-ez-bmz.html",
+      "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf/fv-ezf-bmz.html",
+      "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/in-sdg.html",
+      "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/in-sdg/antrag-sdg.html",
+      "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/in-sdg/foerdervoraussetzungen-sdg.html",
+      "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/lez/",
+      "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/lez/antragstellung-kleinfoerderung.html",
+      "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/lez/antragstellung-inland.html",
+      "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/lez/foerdervoraussetzungen-lez.html",
+      "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf-sachsen.html",
+      "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf-sachsen/antragstellung-ez-sac.html",
+      "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf-sachsen/foerdervoraussetzungen-ez-sac.html",
+      "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf/antrag-ez-bmz.html"
+    ],
+    "sourceUrl": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf/",
+    "access": "open",
+    "accessDetail": "First-time associations must complete the fund’s classification check before filing Parts B and C. Send the documents digitally and also mail the legally signed Form A. Requests over EUR 10,000 are due January 4, then February 22, 2027. Requests up to EUR 10,000 are due on the 20th of each month.",
+    "amount": "Up to EUR 10,000 (F10), EUR 25,000 (F25) or EUR 50,000 (F50), normally at most 75% of costs.",
+    "timing": "First-time associations must complete the fund’s classification check before filing Parts B and C. Send the documents digitally and also mail the legally signed Form A. Requests over EUR 10,000 are due January 4, then February 22, 2027. Requests up to EUR 10,000 are due on the 20th of each month.",
+    "deadlineDate": "2027-01-04",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-12-21",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "targeted-discovery-2026-12-21",
+      "candidateId": "stiftung-nord-sued-bruecken",
+      "upstreamRecordId": null,
+      "aliases": "SNSB"
+    },
+    "enrichment": {
+      "sourceRecordId": "local-stiftung-nord-sued-bruecken",
+      "researchedOn": "2026-12-21",
+      "name": "Stiftung Nord-Süd-Brücken",
+      "summary": "Berlin foundation that passes federal, Berlin and Saxon money to small associations for projects with partners in the Global South and for development education at home.",
+      "themes": [
+        "Education & digital skills",
+        "Community & economic development",
+        "Food & agriculture",
+        "Education & childhood development",
+        "Climate & environment",
+        "Governance & civic engagement"
+      ],
+      "regions": [
+        "Europe",
+        "Africa",
+        "Latin America & Caribbean",
+        "Asia"
+      ],
+      "programs": [
+        {
+          "id": "snsb-ez-kleinprojektefonds",
+          "name": "EZ-Kleinprojektefonds (Stiftung Nord-Süd-Brücken)",
+          "instrument": "grant",
+          "focus": [
+            "Small development projects",
+            "Local partner organisations"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [
+              "DE"
+            ],
+            "scope": "Funds work abroad: small projects by partner organisations in the Global South. The applicant must be an association seated in eastern Germany or Berlin.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Registered gemeinnützige associations (e.V.) in the five eastern states",
+              "Registered gemeinnützige associations (e.V.) in Berlin"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "The applicant must be a registered gemeinnütziger Verein with its first registration and current seat in Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt or Thüringen, or a Berlin association.",
+              "The three lines F10, F25 and F50 need growing experience: about one year with a local partner for F10, at least three years for F50.",
+              "Bring 25% own share.",
+              "The partner abroad must request the project in writing. The letter may be in an official EU language, including English, Portuguese, Spanish or French."
+            ],
+            "exclusions": [
+              "Individuals",
+              "Organisations abroad applying directly",
+              "Associations seated in western Germany"
+            ]
+          },
+          "award": {
+            "currency": "EUR",
+            "min": null,
+            "max": 50000,
+            "durationMonths": 12,
+            "basis": "current_offer",
+            "note": "Up to EUR 10,000 (F10), EUR 25,000 (F25) or EUR 50,000 (F50), normally at most 75% of costs."
+          },
+          "application": {
+            "route": "open",
+            "opensOn": null,
+            "closesOn": "2027-01-04",
+            "deadlineInstant": null,
+            "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf/antrag-ez-bmz.html",
+            "note": "First-time associations must complete the fund’s classification check before filing Parts B and C. Send the documents digitally and also mail the legally signed Form A. Requests over EUR 10,000 are due January 4, then February 22, 2027. Requests up to EUR 10,000 are due on the 20th of each month."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": [
+              "Emergency aid, purely cultural projects, institutional support and posting German staff"
+            ]
+          },
+          "evidence": [
+            {
+              "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf/antrag-ez-bmz.html",
+              "fields": [
+                "application",
+                "award"
+              ],
+              "note": "2027 cutoffs, the three lines and electronic submission.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf/",
+              "fields": [
+                "geography",
+                "award"
+              ],
+              "note": "Who the program serves and the EUR 50,000 ceiling.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf/fv-ezf-bmz.html",
+              "fields": [
+                "applicants",
+                "costs"
+              ],
+              "note": "Seat, legal form, experience and exclusions.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf/antrag-ez-bmz.html",
+              "fields": [
+                "application.note"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "The general email rule for project submissions has a separate first-time association check. Signed Form A also goes by post."
+            }
+          ],
+          "unknowns": [
+            "The overview page still gives the federal funding period as ending in June 2026 although 2027 cutoffs are published. Ask whether 2027 money is confirmed.",
+            "No priority countries are named."
+          ]
+        },
+        {
+          "id": "snsb-sdg-fonds",
+          "name": "SDG-Fonds: Entwicklungspolitische Bildungsarbeit im Inland",
+          "instrument": "grant",
+          "focus": [
+            "Development education",
+            "Sustainable Development Goals"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [
+              "DE"
+            ],
+            "applicantCountries": [
+              "DE"
+            ],
+            "scope": "Education work in Germany by associations from Brandenburg, Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt and Thüringen. Partners abroad can take part as paid online speakers.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Registered gemeinnützige associations (e.V.) in the five eastern states"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "The applicant must be a registered gemeinnütziger Verein seated in one of the five eastern states.",
+              "The applicant must not have received funding from the federal FEB program before.",
+              "Bring 25% of project costs in cash and reach at least 15 participants."
+            ],
+            "exclusions": [
+              "Berlin associations, from 2027",
+              "Other legal forms and individuals"
+            ]
+          },
+          "award": {
+            "currency": "EUR",
+            "min": null,
+            "max": 15000,
+            "durationMonths": 12,
+            "basis": "current_offer",
+            "note": "Up to EUR 15,000, or EUR 10,000 for a first application, at most 75% of costs."
+          },
+          "application": {
+            "route": "open",
+            "opensOn": null,
+            "closesOn": "2027-01-04",
+            "deadlineInstant": null,
+            "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/in-sdg/antrag-sdg.html",
+            "note": "Up to EUR 6,000: by the 20th of each month except December. Larger requests: next cutoff 4 January 2027, then 22 February, 19 April, 26 July, 20 September and 25 October 2027. Send by post and email."
+          },
+          "costs": {
+            "supported": [
+              "Administration up to 10%",
+              "Fees for online speakers from the Global South"
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/in-sdg/antrag-sdg.html",
+              "fields": [
+                "application",
+                "award"
+              ],
+              "note": "2027 cutoffs.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/in-sdg/foerdervoraussetzungen-sdg.html",
+              "fields": [
+                "applicants",
+                "award",
+                "costs"
+              ],
+              "note": "Eligibility, ceilings and own share.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/in-sdg.html",
+              "fields": [
+                "application",
+                "geography"
+              ],
+              "note": "Confirms 2027 projects can be submitted.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "The number of awards and the yearly budget were not found."
+          ]
+        },
+        {
+          "id": "berlin-lez-kleinfoerderung",
+          "name": "LEZ-Kleinförderung Berlin",
+          "instrument": "grant",
+          "focus": [
+            "Development education",
+            "Global partnerships"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [
+              "DE"
+            ],
+            "applicantCountries": [
+              "DE"
+            ],
+            "scope": "Development education by Berlin organisations. Work abroad is only possible when it is tied to information or education work in Berlin.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Berlin nonprofit organisations"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "The organisation must be based in Berlin and run the project itself.",
+              "Bring at least 10% of project costs as a rule.",
+              "At most two small applications per organisation each year."
+            ],
+            "exclusions": [
+              "Organisations outside Berlin"
+            ]
+          },
+          "award": {
+            "currency": "EUR",
+            "min": null,
+            "max": 4000,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "Up to EUR 4,000 per project. About EUR 25,000 is expected for all small grants in 2027."
+          },
+          "application": {
+            "route": "open",
+            "opensOn": null,
+            "closesOn": "2027-02-20",
+            "deadlineInstant": null,
+            "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/lez/antragstellung-kleinfoerderung.html",
+            "note": "Next cutoff 20 February 2027. Larger LEZ projects have a separate cutoff, 30 June 2027, for work starting from January 2028."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/lez/antragstellung-kleinfoerderung.html",
+              "fields": [
+                "award",
+                "application",
+                "applicants"
+              ],
+              "note": "Ceiling, expected 2027 budget and next cutoff.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/lez/foerdervoraussetzungen-lez.html",
+              "fields": [
+                "applicants",
+                "geography"
+              ],
+              "note": "Berlin seat, own share and limits on work abroad.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/lez/antragstellung-inland.html",
+              "fields": [
+                "application"
+              ],
+              "note": "Cutoff for larger projects.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "The 2027 budget is described as expected, not final.",
+            "The binding 2022 state guideline on legal forms was not read."
+          ]
+        },
+        {
+          "id": "snsb-ez-kleinprojektefonds-sachsen",
+          "name": "EZ-Kleinprojektefonds Sachsen",
+          "instrument": "grant",
+          "focus": [
+            "Small development projects",
+            "Uganda partnership"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [
+              "UG"
+            ],
+            "applicantCountries": [
+              "DE"
+            ],
+            "scope": "Funds work abroad by partners of Saxon associations. Uganda, Saxony's partner country, gets a higher funding rate.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Registered gemeinnützige associations (e.V.) in Sachsen"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "The applicant must be a registered gemeinnütziger Verein seated in Sachsen.",
+              "The association and the partner abroad each need their own organisational bank account.",
+              "Bring at least 25% of project costs, or 20% for projects in Uganda."
+            ],
+            "exclusions": [
+              "Associations outside Sachsen",
+              "Other legal forms and individuals"
+            ]
+          },
+          "award": {
+            "currency": "EUR",
+            "min": null,
+            "max": 25000,
+            "durationMonths": 12,
+            "basis": "current_offer",
+            "note": "Up to EUR 25,000 and at most 75% of project costs, or 80% in Uganda."
+          },
+          "application": {
+            "route": "inquiry",
+            "opensOn": null,
+            "closesOn": null,
+            "deadlineInstant": null,
+            "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf-sachsen.html",
+            "note": "The 2026 money is used up. The foundation asks groups interested in 2027 to get in touch. Its form page describes monthly cutoffs on the 20th for requests up to EUR 10,000."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf-sachsen.html",
+              "fields": [
+                "application"
+              ],
+              "note": "2026 budget spent, contact invited for 2027.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf-sachsen/antragstellung-ez-sac.html",
+              "fields": [
+                "application"
+              ],
+              "note": "Monthly cutoff for smaller requests.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf-sachsen/foerdervoraussetzungen-ez-sac.html",
+              "fields": [
+                "applicants",
+                "award",
+                "geography"
+              ],
+              "note": "Seat, ceiling, funding rates and bank account rule.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "No 2027 budget or cutoff for requests above EUR 10,000 is confirmed."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf/",
+          "title": "EZ-Kleinprojektefonds",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf/antrag-ez-bmz.html",
+          "title": "EZ-Kleinprojektefonds: Antragstellung",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf/fv-ezf-bmz.html",
+          "title": "EZ-Kleinprojektefonds: Fördervoraussetzungen",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/in-sdg.html",
+          "title": "SDG-Fonds",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/in-sdg/antrag-sdg.html",
+          "title": "SDG-Fonds: Antragstellung",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/in-sdg/foerdervoraussetzungen-sdg.html",
+          "title": "SDG-Fonds: Fördervoraussetzungen",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/lez/",
+          "title": "LEZ-Förderung",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/lez/antragstellung-kleinfoerderung.html",
+          "title": "LEZ-Kleinförderung",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/lez/antragstellung-inland.html",
+          "title": "LEZ Inland: Antragstellung",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/lez/foerdervoraussetzungen-lez.html",
+          "title": "LEZ: Fördervoraussetzungen",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf-sachsen.html",
+          "title": "EZ-Kleinprojektefonds Sachsen",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf-sachsen/antragstellung-ez-sac.html",
+          "title": "Sachsen: Antragstellung",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf-sachsen/foerdervoraussetzungen-ez-sac.html",
+          "title": "Sachsen: Fördervoraussetzungen",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf/antrag-ez-bmz.html",
+          "title": "EZ-Kleinprojektefonds: Antragstellung",
+          "checkedOn": "2026-12-24"
+        }
+      ],
+      "researchNotes": "The seat of the German association decides which program applies. A Berlin or eastern German association is needed; the Saxon fund favours Uganda. The WSD-Programm is fully committed for 2026 and 2027.",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Development cooperation",
+        "Development education"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "summary",
+            "focus"
+          ],
+          "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf/",
+          "note": "Official source for the funder's identity and focus.",
+          "checkedOn": "2026-12-21"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "snsb-ez-kleinprojektefonds"
+  }
+}

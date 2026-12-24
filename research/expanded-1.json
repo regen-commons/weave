@@ -21728,15 +21728,15 @@
           "max": null,
           "durationMonths": null,
           "basis": "not_stated",
-          "note": "No per-award amount or duration established."
+          "note": "The fund lists up to $5,000 for immediate use. The currency is not specified on the listing."
         },
         "application": {
-          "route": "unconfirmed",
-          "url": "https://www.uafanp.org/faq-rrg",
+          "route": "rolling",
+          "url": "https://apply.uafanp.org/apply-now",
           "opensOn": null,
           "closesOn": null,
           "deadlineInstant": null,
-          "note": "Use a ProtonMail account to register in the grant system and select the applicable grant. No current cycle dates established."
+          "note": "Apply through the rapid response form. Applications are open year-round. The team pauses processing December 19 to January 3 and resumes January 4, 2027. Applicants must use ProtonMail and Signal for communication."
         },
         "costs": {
           "supported": [],
@@ -21766,11 +21766,34 @@
             "url": "https://www.uafanp.org/grants-eligibility-assessment",
             "note": "Official detailed eligibility or cost guidance establishes these conditions.",
             "checkedOn": "2026-10-15"
+          },
+          {
+            "url": "https://www.uafanp.org/",
+            "fields": [
+              "application.note",
+              "application.route",
+              "application.url",
+              "award.note",
+              "unknowns"
+            ],
+            "checkedOn": "2026-12-24",
+            "note": "The fund lists Security and Well-being as open all year. Its application page distinguishes a processing pause from closure."
+          },
+          {
+            "url": "https://apply.uafanp.org/apply-now",
+            "fields": [
+              "application.note",
+              "application.route",
+              "application.url",
+              "award.note",
+              "unknowns"
+            ],
+            "checkedOn": "2026-12-24",
+            "note": "The fund lists Security and Well-being as open all year. Its application page distinguishes a processing pause from closure."
           }
         ],
         "unknowns": [
-          "Confirm current access, urgency, country coverage and amounts.",
-          "The Resourcing Resilience Grant is separate."
+          "Confirm the currency of the stated $5,000 limit and which urgent costs qualify. Resourcing Resilience is a separate grant."
         ]
       }
     ],
@@ -21789,6 +21812,16 @@
         "url": "https://www.uafanp.org/grants-eligibility-assessment",
         "title": "Urgent Action Fund A&P — eligibility assessment",
         "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://www.uafanp.org/",
+        "title": "Home Page | UAF A&P",
+        "checkedOn": "2026-12-24"
+      },
+      {
+        "url": "https://apply.uafanp.org/apply-now",
+        "title": "Security and Well-being Grant (application instructions)",
+        "checkedOn": "2026-12-24"
       }
     ],
     "evidence": [

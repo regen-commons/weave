@@ -1,0 +1,356 @@
+{
+  "version": 2,
+  "id": "2026-12-24-freshness-009",
+  "fundId": "local-tinker-foundation",
+  "programId": "tinker-institutional-2027",
+  "reviewedOn": "2026-12-24",
+  "reason": "Tinker distinguishes the initial eligibility quiz from the sponsor agreement required at the invited proposal stage.",
+  "changedFields": [
+    "application",
+    "evidence"
+  ],
+  "changedPaths": [
+    "application.note"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        "https://tinker.org/institutional-grants-apply-page/"
+      ]
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Letters of inquiry open January 6 and close January 19, 2027 at 23:59 Eastern Time. Full proposals, by invitation, are due March 25, 2027. Decisions come in July 2027. There is one cycle in 2027.",
+      "after": "Letters of inquiry open January 6 and close January 19, 2027 at 23:59 Eastern. New applicants take the eligibility quiz first. Name any fiscal sponsor or agent in the inquiry. Invited applicants must include the agreement if applicable by March 25 at 23:59 Eastern. Decisions are expected in July."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Letters of inquiry open January 6 and close January 19, 2027 at 23:59 Eastern Time. Full proposals, by invitation, are due March 25, 2027. Decisions come in July 2027. There is one cycle in 2027.",
+      "after": "Letters of inquiry open January 6 and close January 19, 2027 at 23:59 Eastern. New applicants take the eligibility quiz first. Name any fiscal sponsor or agent in the inquiry. Invited applicants must include the agreement if applicable by March 25 at 23:59 Eastern. Decisions are expected in July."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Letters of inquiry open January 6 and close January 19, 2027 at 23:59 Eastern Time. Full proposals, by invitation, are due March 25, 2027. Decisions come in July 2027. There is one cycle in 2027.",
+      "after": "Letters of inquiry open January 6 and close January 19, 2027 at 23:59 Eastern. New applicants take the eligibility quiz first. Name any fiscal sponsor or agent in the inquiry. Invited applicants must include the agreement if applicable by March 25 at 23:59 Eastern. Decisions are expected in July."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://tinker.org/institutional-grants-apply-page/",
+          "fields": [
+            "application.note"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "Tinker distinguishes the initial eligibility quiz from the sponsor agreement required at the invited proposal stage."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://tinker.org/institutional-grants-apply-page/",
+          "title": "Institutional Grants: how to apply",
+          "checkedOn": "2026-12-24"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "f697344c1d90be51e37e912c1f6786edc91f6bfec619c9f6fbf5a6e9a60052a1",
+  "sources": [
+    {
+      "url": "https://tinker.org/institutional-grants-apply-page/",
+      "title": "Institutional Grants: how to apply",
+      "checkedOn": "2026-12-24"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        202,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Letters of inquiry open January 6 and close January 19, 2027 at 23:59 Eastern Time. Full proposals, by invitation, are due March 25, 2027. Decisions come in July 2027. There is one cycle in 2027.",
+          "after": "Letters of inquiry open January 6 and close January 19, 2027 at 23:59 Eastern. New applicants take the eligibility quiz first. Name any fiscal sponsor or agent in the inquiry. Invited applicants must include the agreement if applicable by March 25 at 23:59 Eastern. Decisions are expected in July."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://tinker.org/institutional-grants-apply-page/",
+              "fields": [
+                "application.note"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "Tinker distinguishes the initial eligibility quiz from the sponsor agreement required at the invited proposal stage."
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "2771ba996a9c5bab4d2a48e6f025ac357b0ab353d4c15e6b6fa3a183af3f4e5f",
+      "afterSha256": "a9daf46d4f13b096c635f490adc0d7eebda183cf375db8d20d81dec888439f75"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        202,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://tinker.org/institutional-grants-apply-page/",
+              "title": "Institutional Grants: how to apply",
+              "checkedOn": "2026-12-24"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "28409a739d00ebec2ea5d7606c92588435d87be0c80389b0579733d1ad2fe52e",
+      "afterSha256": "cb6e1f407338b5fc7b55c95bee1136365c39f4c63b3d75166c09c8a16ae10757"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/supplemental-funders.json": "5bff60fb1dd0867487ea5b448034f2a5c955002bc1f5a0417ee0212c97f50622"
+  },
+  "expectedFundSha256": "764ba0a6f72ca87fc51ad0d8917c936bf6545aeaaefafa1f1b6c861add5befbe",
+  "priorFundRecord": {
+    "id": "local-tinker-foundation",
+    "name": "Tinker Foundation",
+    "displayName": "Tinker Foundation",
+    "program": "Institutional Grants: 2027 cycle",
+    "description": "US foundation that funds work on justice systems and basic education in Latin America, with an emphasis on organizations in the region.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Education & digital skills",
+      "Community & economic development",
+      "Governance & civic engagement",
+      "Education & childhood development"
+    ],
+    "regions": [
+      "Latin America & Caribbean"
+    ],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://tinker.org/",
+    "evidenceUrl": "https://tinker.org/institutional-grants-apply-page/",
+    "additionalSources": [
+      "https://tinker.org/institutional-grants/"
+    ],
+    "sourceUrl": "https://tinker.org/institutional-grants-apply-page/",
+    "access": "future",
+    "accessDetail": "Letters of inquiry open January 6 and close January 19, 2027 at 23:59 Eastern Time. Full proposals, by invitation, are due March 25, 2027. Decisions come in July 2027. There is one cycle in 2027.",
+    "amount": "Range is per year and is published for the Education area: USD 50,000 to 100,000 a year for up to three years, and up to USD 150,000 a year in extraordinary cases.",
+    "timing": "Letters of inquiry open January 6 and close January 19, 2027 at 23:59 Eastern Time. Full proposals, by invitation, are due March 25, 2027. Decisions come in July 2027. There is one cycle in 2027.",
+    "deadlineDate": "2027-01-19",
+    "deadlineInstant": "2027-01-20T04:59:00Z",
+    "verifiedOn": "2026-12-21",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "targeted-discovery-2026-12-21",
+      "candidateId": "tinker-foundation",
+      "upstreamRecordId": null,
+      "aliases": ""
+    },
+    "enrichment": {
+      "sourceRecordId": "local-tinker-foundation",
+      "researchedOn": "2026-12-21",
+      "name": "Tinker Foundation",
+      "summary": "US foundation that funds work on justice systems and basic education in Latin America, with an emphasis on organizations in the region.",
+      "themes": [
+        "Education & digital skills",
+        "Community & economic development",
+        "Governance & civic engagement",
+        "Education & childhood development"
+      ],
+      "regions": [
+        "Latin America & Caribbean"
+      ],
+      "programs": [
+        {
+          "id": "tinker-institutional-2027",
+          "name": "Institutional Grants: 2027 cycle",
+          "instrument": "grant",
+          "focus": [
+            "Democratic governance: justice systems and access to justice",
+            "Education: early literacy and numeracy"
+          ],
+          "beneficiaries": [
+            "People in Latin America who need better access to justice",
+            "Young school children"
+          ],
+          "geography": {
+            "workCountries": [
+              "AR",
+              "BO",
+              "BR",
+              "CL",
+              "CO",
+              "CR",
+              "CU",
+              "DO",
+              "EC",
+              "SV",
+              "GT",
+              "HN",
+              "MX",
+              "NI",
+              "PA",
+              "PY",
+              "PE",
+              "UY",
+              "VE"
+            ],
+            "applicantCountries": [],
+            "scope": "Projects must focus on Spanish- or Portuguese-speaking Latin America. Organizations based in the region do not need US charity status.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Charitable organizations with 501(c)(3) status or the local equivalent"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "A budget of at least USD 50,000 in 2024, 2025 or 2026."
+            ],
+            "exclusions": [
+              "Individuals"
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": 50000,
+            "max": 100000,
+            "durationMonths": 36,
+            "basis": "current_offer",
+            "note": "Range is per year and is published for the Education area: USD 50,000 to 100,000 a year for up to three years, and up to USD 150,000 a year in extraordinary cases."
+          },
+          "application": {
+            "route": "future",
+            "url": "https://tinker.org/institutional-grants-apply-page/",
+            "opensOn": "2027-01-06",
+            "closesOn": "2027-01-19",
+            "deadlineInstant": "2027-01-20T04:59:00Z",
+            "note": "Letters of inquiry open January 6 and close January 19, 2027 at 23:59 Eastern Time. Full proposals, by invitation, are due March 25, 2027. Decisions come in July 2027. There is one cycle in 2027."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": [
+              "Lobbying, fundraising appeals, scholarships, construction, film production, museum collections and endowments"
+            ]
+          },
+          "evidence": [
+            {
+              "fields": [
+                "name",
+                "application",
+                "applicants",
+                "geography",
+                "costs"
+              ],
+              "url": "https://tinker.org/institutional-grants-apply-page/",
+              "note": "The application page gives the 2027 dates, the eligibility rules, the country list and what is not funded.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "fields": [
+                "award",
+                "applicants"
+              ],
+              "url": "https://tinker.org/institutional-grants/",
+              "note": "The program area page gives the Education amounts and length, and the focus of each area.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "The page does not say whether the Education amounts also apply to Democratic Governance."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://tinker.org/institutional-grants-apply-page/",
+          "title": "Institutional Grants: how to apply",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://tinker.org/institutional-grants/",
+          "title": "Institutional Grants: program areas",
+          "checkedOn": "2026-12-21"
+        }
+      ],
+      "researchNotes": "",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Access to justice",
+        "Early literacy and numeracy"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "summary",
+            "focus"
+          ],
+          "url": "https://tinker.org/institutional-grants-apply-page/",
+          "note": "Official source for the funder's identity and focus.",
+          "checkedOn": "2026-12-21"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "tinker-institutional-2027"
+  }
+}

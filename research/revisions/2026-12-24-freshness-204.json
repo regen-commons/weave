@@ -1,0 +1,364 @@
+{
+  "version": 2,
+  "id": "2026-12-24-freshness-204",
+  "fundId": "local-michigan-mpsc",
+  "programId": "mpsc-renewable-energy-eied-2027",
+  "reviewedOn": "2026-12-24",
+  "reason": "The RFP requires registration in SIGMA and sets a receipt time rather than a send time.",
+  "changedFields": [
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.note",
+    "unknowns"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        "https://www.michigan.gov/mpsc/-/media/Project/Websites/mpsc/activity/REIED-Grant/Renewable-Energy-EIED-Grant-2027-RFP.pdf?hash=33FF67C132FEE5B16EFFE00EFFD7FE88&rev=3de42f54c14e47ae9a8e79c88b52f293"
+      ]
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Proposals go by email by January 13, 2027. All applications are published for a 45-day comment period, and changes are due March 22.",
+      "after": "Register as a vendor in SIGMA VSS before submitting. The commission must receive the proposal by email by January 13, 2027 at 5:00:00 p.m. No time zone was confirmed."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Proposals go by email by January 13, 2027. All applications are published for a 45-day comment period, and changes are due March 22.",
+      "after": "Register as a vendor in SIGMA VSS before submitting. The commission must receive the proposal by email by January 13, 2027 at 5:00:00 p.m. No time zone was confirmed."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Proposals go by email by January 13, 2027. All applications are published for a 45-day comment period, and changes are due March 22.",
+      "after": "Register as a vendor in SIGMA VSS before submitting. The commission must receive the proposal by email by January 13, 2027 at 5:00:00 p.m. No time zone was confirmed."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.michigan.gov/mpsc/-/media/Project/Websites/mpsc/activity/REIED-Grant/Renewable-Energy-EIED-Grant-2027-RFP.pdf?hash=33FF67C132FEE5B16EFFE00EFFD7FE88&rev=3de42f54c14e47ae9a8e79c88b52f293",
+          "fields": [
+            "application.note",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "The RFP requires registration in SIGMA and sets a receipt time rather than a send time."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "unknowns"
+      ],
+      "at": 0,
+      "removed": [
+        "No award range or closing time is on the page.",
+        "Fiscal sponsorship is not addressed."
+      ],
+      "added": [
+        "Confirm the time zone before relying on the cutoff. No individual award range or fiscal sponsorship rule was confirmed."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.michigan.gov/mpsc/-/media/Project/Websites/mpsc/activity/REIED-Grant/Renewable-Energy-EIED-Grant-2027-RFP.pdf?hash=33FF67C132FEE5B16EFFE00EFFD7FE88&rev=3de42f54c14e47ae9a8e79c88b52f293",
+          "title": "2027 Renewable Energy and Electrification Infrastructure Enhancement and Development Grant Program (application instructions)",
+          "checkedOn": "2026-12-24"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "129bf4f150d1e0d4327f41215568bceb7b003f2dfcc7aa065d7a346b4203f0b9",
+  "sources": [
+    {
+      "url": "https://www.michigan.gov/mpsc/-/media/Project/Websites/mpsc/activity/REIED-Grant/Renewable-Energy-EIED-Grant-2027-RFP.pdf?hash=33FF67C132FEE5B16EFFE00EFFD7FE88&rev=3de42f54c14e47ae9a8e79c88b52f293",
+      "title": "2027 Renewable Energy and Electrification Infrastructure Enhancement and Development Grant Program (application instructions)",
+      "checkedOn": "2026-12-24"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        432,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Proposals go by email by January 13, 2027. All applications are published for a 45-day comment period, and changes are due March 22.",
+          "after": "Register as a vendor in SIGMA VSS before submitting. The commission must receive the proposal by email by January 13, 2027 at 5:00:00 p.m. No time zone was confirmed."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 1,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.michigan.gov/mpsc/-/media/Project/Websites/mpsc/activity/REIED-Grant/Renewable-Energy-EIED-Grant-2027-RFP.pdf?hash=33FF67C132FEE5B16EFFE00EFFD7FE88&rev=3de42f54c14e47ae9a8e79c88b52f293",
+              "fields": [
+                "application.note",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "The RFP requires registration in SIGMA and sets a receipt time rather than a send time."
+            }
+          ]
+        },
+        {
+          "keys": [
+            "unknowns"
+          ],
+          "at": 0,
+          "removed": [
+            "No award range or closing time is on the page.",
+            "Fiscal sponsorship is not addressed."
+          ],
+          "added": [
+            "Confirm the time zone before relying on the cutoff. No individual award range or fiscal sponsorship rule was confirmed."
+          ]
+        }
+      ],
+      "beforeSha256": "a1889a3cfd94fc1ec15d03a104935e8e1b143e506cffc67e3f4cb809857c7309",
+      "afterSha256": "9d7b23639f64cc6456deebdba57e28f1846bddce9f38c80d2d2d35790428a577"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        432,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.michigan.gov/mpsc/-/media/Project/Websites/mpsc/activity/REIED-Grant/Renewable-Energy-EIED-Grant-2027-RFP.pdf?hash=33FF67C132FEE5B16EFFE00EFFD7FE88&rev=3de42f54c14e47ae9a8e79c88b52f293",
+              "title": "2027 Renewable Energy and Electrification Infrastructure Enhancement and Development Grant Program (application instructions)",
+              "checkedOn": "2026-12-24"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "6f03ad3b587de442c5af5e4756bf646590a62315942be051acbf9f386bc8431d",
+      "afterSha256": "87b91f037ca7bb15d5a762dc0a0b304501762e5ce7841815c7ca1805f53b588e"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/supplemental-funders.json": "331a3f23b4d3430c6ef6ea2ad69f8982a5273171bea2466197cc02af54c7d326"
+  },
+  "expectedFundSha256": "1499d357522c9c22c585a3482abeb16ee992ed6abd2d42ec90ef4a1e156381f8",
+  "priorFundRecord": {
+    "id": "local-michigan-mpsc",
+    "name": "Michigan Public Service Commission",
+    "displayName": "Michigan Public Service Commission",
+    "program": "2027 Renewable Energy and Electrification Infrastructure Enhancement and Development Grant Program",
+    "description": "Michigan utility regulator. State law tells it to run grants for renewable energy and electrification projects.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Clean energy access",
+      "Climate & environment",
+      "Infrastructure & transportation"
+    ],
+    "regions": [
+      "North America"
+    ],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://www.michigan.gov/mpsc",
+    "evidenceUrl": "https://www.michigan.gov/mpsc/commission/re-eied-grant",
+    "additionalSources": [
+      "https://www.michigan.gov/mpsc"
+    ],
+    "sourceUrl": "https://www.michigan.gov/mpsc/commission/re-eied-grant",
+    "access": "open",
+    "accessDetail": "Proposals go by email by January 13, 2027. All applications are published for a 45-day comment period, and changes are due March 22.",
+    "amount": "The total pool is $4,875,000. The Commission decides each award.",
+    "timing": "Proposals go by email by January 13, 2027. All applications are published for a 45-day comment period, and changes are due March 22.",
+    "deadlineDate": "2027-01-13",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-12-21",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "targeted-discovery-2026-12-21",
+      "candidateId": "michigan-mpsc",
+      "upstreamRecordId": null,
+      "aliases": ""
+    },
+    "enrichment": {
+      "sourceRecordId": "local-michigan-mpsc",
+      "researchedOn": "2026-12-21",
+      "name": "Michigan Public Service Commission",
+      "summary": "Michigan utility regulator. State law tells it to run grants for renewable energy and electrification projects.",
+      "themes": [
+        "Clean energy access",
+        "Climate & environment",
+        "Infrastructure & transportation"
+      ],
+      "regions": [
+        "North America"
+      ],
+      "programs": [
+        {
+          "id": "mpsc-renewable-energy-eied-2027",
+          "name": "2027 Renewable Energy and Electrification Infrastructure Enhancement and Development Grant Program",
+          "instrument": "grant",
+          "focus": [
+            "Renewable energy",
+            "Electric vehicle charging",
+            "Waste heat and biogas"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [
+              "US"
+            ],
+            "applicantCountries": [
+              "US"
+            ],
+            "scope": "Michigan",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Nonprofit organizations",
+              "Businesses",
+              "State and local government",
+              "Tribal governments"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Plan, develop, design, buy or build renewable energy or electrification infrastructure in Michigan."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "USD",
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "not_stated",
+            "note": "The total pool is $4,875,000. The Commission decides each award."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://www.michigan.gov/mpsc/commission/re-eied-grant",
+            "opensOn": null,
+            "closesOn": "2027-01-13",
+            "deadlineInstant": null,
+            "note": "Proposals go by email by January 13, 2027. All applications are published for a 45-day comment period, and changes are due March 22."
+          },
+          "costs": {
+            "supported": [
+              "Planning, design, purchase and construction, paid by reimbursement"
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "name",
+                "application",
+                "applicants",
+                "geography",
+                "award",
+                "costs",
+                "unknowns"
+              ],
+              "url": "https://www.michigan.gov/mpsc/commission/re-eied-grant",
+              "note": "Grant page gives eligible applicants, project types, dates, the total amount and the reimbursement rule.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "No award range or closing time is on the page.",
+            "Fiscal sponsorship is not addressed."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.michigan.gov/mpsc/commission/re-eied-grant",
+          "title": "2027 Renewable Energy and Electrification Infrastructure Enhancement and Development Grant Program",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.michigan.gov/mpsc",
+          "title": "Michigan Public Service Commission",
+          "checkedOn": "2026-12-21"
+        }
+      ],
+      "researchNotes": "Read the 2027 grant page. The request for proposals was not opened.",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Renewable energy",
+        "Electrification"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "summary",
+            "focus"
+          ],
+          "url": "https://www.michigan.gov/mpsc/commission/re-eied-grant",
+          "note": "Official source for the funder's identity and focus.",
+          "checkedOn": "2026-12-21"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "mpsc-renewable-energy-eied-2027"
+  }
+}

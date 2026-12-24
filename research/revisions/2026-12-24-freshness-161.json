@@ -1,0 +1,450 @@
+{
+  "version": 2,
+  "id": "2026-12-24-freshness-161",
+  "fundId": "local-fondo-repubblica-digitale",
+  "programId": "frd-cofinanziamento-2",
+  "reviewedOn": "2026-12-24",
+  "reason": "The rules require a discussion with staff before the formal project idea can be submitted.",
+  "changedFields": [
+    "application",
+    "evidence"
+  ],
+  "changedPaths": [
+    "application.note"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 3,
+      "removed": [],
+      "added": [
+        "https://www.fondorepubblicadigitale.it/iniziative-cofinanziamento/",
+        "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/03/Regolamento-iniziative-in-cofinanziamento_Seconda-edizione.pdf"
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        1,
+        "application",
+        "note"
+      ],
+      "before": "Email the first-contact form by 31 December 2026. The fund may close early if money runs out, or extend the date if money is left. A second phase follows.",
+      "after": "Send the initial contact form and discuss the project with staff first. Use the materials they provide to submit the formal idea by December 31, 2026. Funding can run out earlier. No cutoff hour or time zone was confirmed."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        1,
+        "evidence"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.fondorepubblicadigitale.it/iniziative-cofinanziamento/",
+          "fields": [
+            "application.note"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "The rules require a discussion with staff before the formal project idea can be submitted."
+        },
+        {
+          "url": "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/03/Regolamento-iniziative-in-cofinanziamento_Seconda-edizione.pdf",
+          "fields": [
+            "application.note"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "The rules require a discussion with staff before the formal project idea can be submitted."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 4,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.fondorepubblicadigitale.it/iniziative-cofinanziamento/",
+          "title": "Iniziative in cofinanziamento",
+          "checkedOn": "2026-12-24"
+        },
+        {
+          "url": "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/03/Regolamento-iniziative-in-cofinanziamento_Seconda-edizione.pdf",
+          "title": "Regolamento cofinanziamento, seconda edizione",
+          "checkedOn": "2026-12-24"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "7b2835037b965c5b2cffaa2f01dbc5f6e6cc600a030cb3a25af56e41a0f4f5f6",
+  "sources": [
+    {
+      "url": "https://www.fondorepubblicadigitale.it/iniziative-cofinanziamento/",
+      "title": "Iniziative in cofinanziamento",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "url": "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/03/Regolamento-iniziative-in-cofinanziamento_Seconda-edizione.pdf",
+      "title": "Regolamento cofinanziamento, seconda edizione",
+      "checkedOn": "2026-12-24"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        278,
+        "enrichment",
+        "programs",
+        1
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Email the first-contact form by 31 December 2026. The fund may close early if money runs out, or extend the date if money is left. A second phase follows.",
+          "after": "Send the initial contact form and discuss the project with staff first. Use the materials they provide to submit the formal idea by December 31, 2026. Funding can run out earlier. No cutoff hour or time zone was confirmed."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.fondorepubblicadigitale.it/iniziative-cofinanziamento/",
+              "fields": [
+                "application.note"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "The rules require a discussion with staff before the formal project idea can be submitted."
+            },
+            {
+              "url": "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/03/Regolamento-iniziative-in-cofinanziamento_Seconda-edizione.pdf",
+              "fields": [
+                "application.note"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "The rules require a discussion with staff before the formal project idea can be submitted."
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "f3f225a3f18b5f924a9985655d525235fec51f474bf9bc8762afd7c3ded3d17f",
+      "afterSha256": "9dd383c752745cfe26fa9b28445690709c0276ce749c844771790b958d974ad1"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        278,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 4,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.fondorepubblicadigitale.it/iniziative-cofinanziamento/",
+              "title": "Iniziative in cofinanziamento",
+              "checkedOn": "2026-12-24"
+            },
+            {
+              "url": "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/03/Regolamento-iniziative-in-cofinanziamento_Seconda-edizione.pdf",
+              "title": "Regolamento cofinanziamento, seconda edizione",
+              "checkedOn": "2026-12-24"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "153ac82c4fcc1bf2692bfdfb1f2b19a9bb786bb238a522b5df341a3d963cf782",
+      "afterSha256": "aec530c95d515826a365b471ae39abd395214186a9b76d832a3adc88ddd59cee"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/supplemental-funders.json": "89163d94be5fdc2a81bf7424d9abe6e58538b7f822277c0b39849a24fe0d35bc"
+  },
+  "expectedFundSha256": "e8dba65984a93deb03fa6466f984ffafebb0a813d8e0f315de599c31704b8ddc",
+  "priorFundRecord": {
+    "id": "local-fondo-repubblica-digitale",
+    "name": "Fondo per la Repubblica Digitale, Impresa Sociale",
+    "displayName": "Fondo per la Repubblica Digitale, Impresa Sociale",
+    "program": "Bando Polaris+",
+    "description": "National Italian fund that pays for digital, STEM and AI skills projects.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Education & digital skills",
+      "Public interest AI",
+      "Education & childhood development",
+      "Science & technology",
+      "Employment & livelihoods"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://www.fondorepubblicadigitale.it/",
+    "evidenceUrl": "https://www.fondorepubblicadigitale.it/bandi/bando-polaris-2/",
+    "additionalSources": [
+      "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/11/Polaris_Bando_rettifica-del-19-11-2026.pdf",
+      "https://www.fondorepubblicadigitale.it/iniziative-cofinanziamento/",
+      "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/03/Regolamento-iniziative-in-cofinanziamento_Seconda-edizione.pdf"
+    ],
+    "sourceUrl": "https://www.fondorepubblicadigitale.it/bandi/bando-polaris-2/",
+    "access": "open",
+    "accessDetail": "Submit on the Re@dy portal by 13:00 on 21 January 2027. No time zone is stated.",
+    "amount": "EUR 800,000 to EUR 3 million per project over 12 to 24 months. The call pool is EUR 25 million.",
+    "timing": "Submit on the Re@dy portal by 13:00 on 21 January 2027. No time zone is stated.",
+    "deadlineDate": "2027-01-21",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-12-21",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "targeted-discovery-2026-12-21",
+      "candidateId": "fondo-repubblica-digitale",
+      "upstreamRecordId": null,
+      "aliases": "FRD"
+    },
+    "enrichment": {
+      "sourceRecordId": "local-fondo-repubblica-digitale",
+      "researchedOn": "2026-12-21",
+      "name": "Fondo per la Repubblica Digitale, Impresa Sociale",
+      "summary": "National Italian fund that pays for digital, STEM and AI skills projects.",
+      "themes": [
+        "Education & digital skills",
+        "Public interest AI",
+        "Education & childhood development",
+        "Science & technology",
+        "Employment & livelihoods"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "programs": [
+        {
+          "id": "frd-polaris-plus",
+          "name": "Bando Polaris+",
+          "instrument": "grant",
+          "focus": [
+            "STEM, ICT and AI training"
+          ],
+          "beneficiaries": [
+            "Secondary school students"
+          ],
+          "geography": {
+            "workCountries": [
+              "IT"
+            ],
+            "applicantCountries": [
+              "IT"
+            ],
+            "scope": "Italy. EUR 14 million is set aside for the North and Centre, EUR 11 million for the South and islands.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Private nonprofit bodies as lead",
+              "Public or private nonprofit bodies with an Italian seat as partners"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Partnership of three to eight bodies plus at least three schools.",
+              "The lead must be at least two years old, have its legal seat in Italy and file only one proposal.",
+              "For-profit partners may manage at most 30% of the budget."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "EUR",
+            "min": 800000,
+            "max": 3000000,
+            "durationMonths": 24,
+            "basis": "current_offer",
+            "note": "EUR 800,000 to EUR 3 million per project over 12 to 24 months. The call pool is EUR 25 million."
+          },
+          "application": {
+            "route": "open",
+            "opensOn": null,
+            "closesOn": "2027-01-21",
+            "deadlineInstant": null,
+            "url": "https://www.fondorepubblicadigitale.it/bandi/bando-polaris-2/",
+            "note": "Submit on the Re@dy portal by 13:00 on 21 January 2027. No time zone is stated."
+          },
+          "costs": {
+            "supported": [
+              "Indirect costs at 8%"
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "url": "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/11/Polaris_Bando_rettifica-del-19-11-2026.pdf",
+              "fields": [
+                "name",
+                "geography",
+                "applicants",
+                "award",
+                "application",
+                "costs"
+              ],
+              "note": "Amended call sets deadline, project size, lead rules and territory split.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "url": "https://www.fondorepubblicadigitale.it/bandi/bando-polaris-2/",
+              "fields": [
+                "name",
+                "applicants"
+              ],
+              "note": "Call page gives partnership size.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "The opening date was not recorded."
+          ]
+        },
+        {
+          "id": "frd-cofinanziamento-2",
+          "name": "Iniziative in cofinanziamento: seconda edizione",
+          "instrument": "grant",
+          "focus": [
+            "Digital skills"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [
+              "IT"
+            ],
+            "applicantCountries": [
+              "IT"
+            ],
+            "scope": "Anywhere in Italy.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Private nonprofit bodies, alone or with up to six partners"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "The lead must be at least two years old with its legal seat in Italy.",
+              "One or more private grantmakers must cover at least half the cost. Own funds and public money do not count.",
+              "The project needs an impact evaluation."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "EUR",
+            "min": 100000,
+            "max": null,
+            "durationMonths": 24,
+            "basis": "current_offer",
+            "note": "The fund gives at least EUR 100,000 and covers at most 50% of the cost, over 12 to 24 months. The edition's pool is EUR 9,480,452."
+          },
+          "application": {
+            "route": "open",
+            "opensOn": null,
+            "closesOn": "2026-12-31",
+            "deadlineInstant": null,
+            "url": "https://www.fondorepubblicadigitale.it/iniziative-cofinanziamento/",
+            "note": "Email the first-contact form by 31 December 2026. The fund may close early if money runs out, or extend the date if money is left. A second phase follows."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "url": "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/03/Regolamento-iniziative-in-cofinanziamento_Seconda-edizione.pdf",
+              "fields": [
+                "name",
+                "geography",
+                "applicants",
+                "award",
+                "application"
+              ],
+              "note": "Rules set the minimum contribution, co-funder share, lead requirements and territory.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "url": "https://www.fondorepubblicadigitale.it/iniziative-cofinanziamento/",
+              "fields": [
+                "name",
+                "application"
+              ],
+              "note": "Page sets the 31 December closing date and offers the first-contact form.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "Whether money remains, and whether a third edition will follow, is not stated."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.fondorepubblicadigitale.it/bandi/bando-polaris-2/",
+          "title": "Bando Polaris+",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/11/Polaris_Bando_rettifica-del-19-11-2026.pdf",
+          "title": "Polaris+ bando, amended 19 November 2026",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.fondorepubblicadigitale.it/iniziative-cofinanziamento/",
+          "title": "Iniziative in cofinanziamento",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/03/Regolamento-iniziative-in-cofinanziamento_Seconda-edizione.pdf",
+          "title": "Regolamento cofinanziamento, seconda edizione",
+          "checkedOn": "2026-12-21"
+        }
+      ],
+      "researchNotes": "Amounts are large. A small group's realistic place is as a partner of an experienced Italian nonprofit.",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Digital skills",
+        "STEM education",
+        "AI skills"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "summary",
+            "focus"
+          ],
+          "url": "https://www.fondorepubblicadigitale.it/bandi/bando-polaris-2/",
+          "note": "Official source for the funder's identity and focus.",
+          "checkedOn": "2026-12-21"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "frd-polaris-plus"
+  }
+}

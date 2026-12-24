@@ -594,9 +594,9 @@
       "cadenceDays": 56,
       "status": "active",
       "lastUsed": {
-        "on": "2026-10-29",
-        "runId": "history-verification-2026-10-29",
-        "result": "Reviewed as a program directory (history-lead-008)."
+        "on": "2026-12-24",
+        "runId": "thursday-freshness-2026-12-24",
+        "result": "Checked gas sponsorship and security program listings only."
       }
     },
     {
@@ -933,9 +933,9 @@
       "cadenceDays": 84,
       "status": "active",
       "lastUsed": {
-        "on": "2026-10-15",
-        "runId": "policy-followup-2026-10-15",
-        "result": "Baseline source of the catalog; nine identities deferred."
+        "on": "2026-12-24",
+        "runId": "thursday-freshness-2026-12-24",
+        "result": "Four name-only records remain unresolved. No applicant terms assigned."
       }
     },
     {
@@ -1751,9 +1751,9 @@
       "cadenceDays": 14,
       "status": "active",
       "lastUsed": {
-        "on": "2026-12-21",
-        "runId": "monday-discovery-2026-12-21",
-        "result": "Municipal labels still conflict with the prior binding identities. Both Apporte pages returned shells. Keep 005 held and 006 unchanged."
+        "on": "2026-12-24",
+        "runId": "thursday-freshness-2026-12-24",
+        "result": "Checked the municipal listing against Edital 006 and its schedule. Do not transfer the time from Edital 005."
       }
     },
     {

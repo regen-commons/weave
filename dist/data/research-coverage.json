@@ -16,7 +16,7 @@
     "currentNumericAward": 311,
     "datedDeadline": 477,
     "upcomingDatedDeadline": 165,
-    "applicationRoute": 999
+    "applicationRoute": 1000
   },
   "sourceWarningCount": 5,
   "records": [
@@ -348,7 +348,16 @@
       "sources": [
         "https://www.ahrnfoundation.org/funds.php"
       ],
-      "retrievals": []
+      "retrievals": [
+        {
+          "url": "https://www.ahrnfoundation.org/funds.php",
+          "finalUrl": "https://www.ahrnfoundation.org/funds.php",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "ecef4d2af1286398a29feea406097ca0b45f4a5afbcd89bae5c3506548c395e8"
+        }
+      ]
     },
     {
       "sourceRecordId": "rec6Ud55viWnEOWo4",
@@ -1138,7 +1147,16 @@
       "sources": [
         "https://www.porticus.com/what-we-do/argidius/"
       ],
-      "retrievals": []
+      "retrievals": [
+        {
+          "url": "https://www.porticus.com/what-we-do/argidius/",
+          "finalUrl": "https://www.porticus.com/what-we-do/argidius/",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "985ba56b03cd6aa6ebeef054622d336567d374fa16b4e0fcd78388e0ba74169e"
+        }
+      ]
     },
     {
       "sourceRecordId": "recnlBhdPtv4HKAGv",
@@ -1161,7 +1179,16 @@
         "https://www.asfarifoundation.org.uk/performance-excellence-grants",
         "https://www.asfarifoundation.org.uk/organisational-development-grants"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://www.asfarifoundation.org.uk/performance-excellence-grants",
+          "finalUrl": "https://www.asfarifoundation.org.uk/performance-excellence-grants",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "2fea80febd082f2ac01f3cec386a0880f422f25e7734739f8fb30d3f908139cc"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recnlBhdPtv4HKAGv",
@@ -1206,7 +1233,16 @@
         "https://www.ashoka.org/en-us/program/ashoka-fellowship",
         "https://www.ashoka.org/en-gb/program/ashoka-venture-and-fellowship"
       ],
-      "retrievals": []
+      "retrievals": [
+        {
+          "url": "https://www.ashoka.org/en-gb/program/ashoka-venture-and-fellowship",
+          "finalUrl": "https://www.ashoka.org/en-gb/program/ashoka-venture-and-fellowship",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "554c88453398381eeffdfba6cbbda45474db1f57f73556a37b81750a30794e9d"
+        }
+      ]
     },
     {
       "sourceRecordId": "recHkD4BDnZUV7FSg",
@@ -1594,7 +1630,16 @@
         "https://www.barrfoundation.org/",
         "https://www.barrfoundation.org/grantmaking/"
       ],
-      "retrievals": []
+      "retrievals": [
+        {
+          "url": "https://www.barrfoundation.org/grantmaking/",
+          "finalUrl": "https://www.barrfoundation.org/grantmaking/",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "b6de33bc7682c51db6ff703761f20eee3bf6f5171d6f8460cc9ee00176e46d4e"
+        }
+      ]
     },
     {
       "sourceRecordId": "rectuYzEGH4GA6Nbb",
@@ -1660,7 +1705,14 @@
         "https://projects.propublica.org/nonprofits/organizations/137298842/202513119349100441/full",
         "https://projects.propublica.org/nonprofits/full_text/202513119349100441/IRS990PF"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://projects.propublica.org/nonprofits/full_text/202513119349100441/IRS990PF",
+          "checkedOn": "2026-12-24",
+          "status": 403,
+          "outcome": "http_error"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recq4bLMEKU9SmZpk",
@@ -1921,7 +1973,16 @@
         "https://www.bmw-foundation.org/respond/accelerator_energy",
         "https://www.bmw-foundation.org/about-us/our-funding-investments"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://www.bmw-foundation.org/respond/accelerator_energy",
+          "finalUrl": "https://www.bmw-foundation.org/",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "827c195a7573d234ce737d509d1eb09be43e8b18e64d5023cad79e03ff4154a7"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recZAbBpPxy0jZNtG",
@@ -2094,7 +2155,16 @@
       "sources": [
         "https://www.bridging-gaps.org/about"
       ],
-      "retrievals": []
+      "retrievals": [
+        {
+          "url": "https://www.bridging-gaps.org/about",
+          "finalUrl": "https://www.bridging-gaps.org/about",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "d13d88d3bf3283eb75911d616c6c57ba80ba4d3aed309d09d9233dba1a705684"
+        }
+      ]
     },
     {
       "sourceRecordId": "rec0tiMMVsByS59fU",
@@ -2117,7 +2187,16 @@
         "https://www.buildersvision.com/what-we-do",
         "https://www.buildersvision.com/what-we-do/"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://www.buildersvision.com/what-we-do/",
+          "finalUrl": "https://www.buildersvision.com/what-we-do/",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "8b6ebe378e544cd238f62fc2a1c69639b161338978749f30eebb34a68fc300d5"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "rec0tiMMVsByS59fU",
@@ -2229,7 +2308,16 @@
         "https://www.bushfoundation.org/",
         "https://www.bushfoundation.org/funding-for-your-organization/"
       ],
-      "retrievals": []
+      "retrievals": [
+        {
+          "url": "https://www.bushfoundation.org/funding-for-your-organization/",
+          "finalUrl": "https://www.bushfoundation.org/funding-for-your-organization/",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "efe22ff558bde66f71eed8f982c9ea7e254e3c817111e6ef767b3d8b03465e3d"
+        }
+      ]
     },
     {
       "sourceRecordId": "recQp7J6fWMKJu5Vu",
@@ -2734,7 +2822,15 @@
         "https://fondocentroamericano.org/",
         "https://fondocentroamericano.org/wp-content/uploads/2024/07/CONVOCATORIA-GENERAL-2024_FCAM.pdf"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://fondocentroamericano.org/wp-content/uploads/2024/07/CONVOCATORIA-GENERAL-2024_FCAM.pdf",
+          "finalUrl": "https://fondocentroamericano.org/wp-content/uploads/2024/07/CONVOCATORIA-GENERAL-2024_FCAM.pdf",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "non_html"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "rec8s51eDugwS5OMe",
@@ -2989,7 +3085,15 @@
         "https://cbtrust.org/grants/youth-environmental-education-grant-program/",
         "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf",
+          "finalUrl": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "non_html"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recW0qENgVtZUExIs",
@@ -3036,7 +3140,15 @@
         "https://chworldwide.org/get-involved/privacy/",
         "https://register-of-charities.charitycommission.gov.uk/en/charity-search?p_p_id=uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet&p_p_lifecycle=2&p_p_state=maximized&p_p_mode=view&p_p_resource_id=%2Faccounts-resource&p_p_cacheability=cacheLevelPage&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_objectiveId=A16583309&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_mvcRenderCommandName=%2Ffull-print&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_organisationNumber=5032910&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_organisationNumber=5032910"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://register-of-charities.charitycommission.gov.uk/en/charity-search?p_p_id=uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet&p_p_lifecycle=2&p_p_state=maximized&p_p_mode=view&p_p_resource_id=%2Faccounts-resource&p_p_cacheability=cacheLevelPage&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_objectiveId=A16583309&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_mvcRenderCommandName=%2Ffull-print&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_organisationNumber=5032910&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_organisationNumber=5032910",
+          "finalUrl": "https://register-of-charities.charitycommission.gov.uk/en/charity-search?p_p_id=uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet&p_p_lifecycle=2&p_p_state=maximized&p_p_mode=view&p_p_resource_id=%2Faccounts-resource&p_p_cacheability=cacheLevelPage&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_objectiveId=A16583309&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_mvcRenderCommandName=%2Ffull-print&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_organisationNumber=5032910&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_organisationNumber=5032910",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "non_html"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recdtH2oqZYE8SM0X",
@@ -3282,7 +3394,16 @@
         "https://clare.nz/giving/",
         "https://clare.nz/contact/"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://clare.nz/contact/",
+          "finalUrl": "https://clare.nz/contact/",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "1a2f777b23ab7200debddc9c424201533bdaaaefc2010a8018e132258b49180c"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "rectDVJJYBCxo3Ahs",
@@ -3641,7 +3762,16 @@
       "sources": [
         "https://www.climateemergencyfund.org/what-we-fund/seed-funding-for-new-movements"
       ],
-      "retrievals": []
+      "retrievals": [
+        {
+          "url": "https://www.climateemergencyfund.org/what-we-fund/seed-funding-for-new-movements",
+          "finalUrl": "https://www.climateemergencyfund.org/what-we-fund/seed-funding-for-new-movements",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "7a29c7dbe84dfe1019e5a27e61dfbe882ffe416135aa7c614b98dbd3eeeb1af4"
+        }
+      ]
     },
     {
       "sourceRecordId": "reck1OHlREmiXhDcS",
@@ -4168,7 +4298,16 @@
         "https://cf.org.sg/about/what-we-do/",
         "https://cf.org.sg/charities/apply-for-charity-grants/"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://cf.org.sg/charities/apply-for-charity-grants/",
+          "finalUrl": "https://cf.org.sg/charities/apply-for-charity-grants/",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "a6d20aa5040cf61f314039fbe0816ea98559e28ca19911579013096f779a10d1"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recdSrToNEtxTCGDg",
@@ -4370,7 +4509,15 @@
         "https://cmiconsortium.org/wp-content/uploads/16.04.2025-CMI-End-Term-Evaluation-TORs-Final.pdf",
         "https://aidstream.s3.us-west-2.amazonaws.com/documents/Annual-Report-2023-v2-with-four-annex-20240606030607.pdf"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://cmiconsortium.org/wp-content/uploads/16.04.2025-CMI-End-Term-Evaluation-TORs-Final.pdf",
+          "finalUrl": "https://cmiconsortium.org/wp-content/uploads/16.04.2025-CMI-End-Term-Evaluation-TORs-Final.pdf",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "non_html"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recdsbQZbg3HXlss5",
@@ -5161,7 +5308,16 @@
         "https://www.dka.at/",
         "https://www.dka.at/was-wir-tun/projektarbeit"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://www.dka.at/was-wir-tun/projektarbeit",
+          "finalUrl": "https://www.dka.at/was-wir-tun/projektarbeit",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "afe1f0c6ecbfbc392e829d80019bba2f454dc103c6795093bbae5c398d19e111"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recqgv7g7DVLiDTlF",
@@ -5331,7 +5487,16 @@
       "sources": [
         "https://www.drkfoundation.org/apply/faq/"
       ],
-      "retrievals": []
+      "retrievals": [
+        {
+          "url": "https://www.drkfoundation.org/apply/faq/",
+          "finalUrl": "https://www.drkfoundation.org/apply/faq/",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "c9cf9880c3b96878c87fa9a48947f158fff332593632335bfb0abf17bbeca77c"
+        }
+      ]
     },
     {
       "sourceRecordId": "recMf4BRZYJ2L40e1",
@@ -5435,7 +5600,16 @@
         "https://www.earlychildhoodfund.org/",
         "https://www.ecdnetworksfund.org/work"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://www.ecdnetworksfund.org/work",
+          "finalUrl": "https://www.ecdnetworksfund.org/work",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "4ad833660f1c35eaae47746aa55ac85ce364cd1d9b1f7ea829e90921c4d6283e"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recC5RM5NZBgkEyyl",
@@ -5781,7 +5955,16 @@
         "https://www.emergentfund.net/faqs",
         "https://www.emergentfund.net/"
       ],
-      "retrievals": []
+      "retrievals": [
+        {
+          "url": "https://www.emergentfund.net/apply",
+          "finalUrl": "https://www.emergentfund.net/apply",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "993dd07bb8dcdb211fdaba3cdff5f1e6716a97c067f3d5691837d5bf9b144086"
+        }
+      ]
     },
     {
       "sourceRecordId": "reckdTgbMBkux1CM2",
@@ -5920,7 +6103,16 @@
         "https://www.ukri.org/councils/epsrc/",
         "https://www.ukri.org/opportunity/epsrc-standard-research-grant-nov-2023-responsive-mode/"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://www.ukri.org/opportunity/epsrc-standard-research-grant-nov-2023-responsive-mode/",
+          "finalUrl": "https://www.ukri.org/opportunity/epsrc-standard-research-grant-nov-2023-responsive-mode/",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "36fdf3dca923b23e7a48fe01c3f5501ded276c7a79126cd436f0b4a509e3fbcf"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recZ7TWKoGKBHxQj9",
@@ -5957,7 +6149,13 @@
         "https://englishfoundation.org.au/",
         "https://englishfoundation.org.au/what-we-do-ignitor-fund/"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://englishfoundation.org.au/what-we-do-ignitor-fund/",
+          "checkedOn": "2026-12-24",
+          "outcome": "unreachable"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "rec0mEeC7MFmiXPBf",
@@ -6245,7 +6443,16 @@
         "https://esmeefairbairn.org.uk/our-support/grants/flexible-funder-open-trusting-grantmaking/",
         "https://esmeefairbairn.org.uk/apply-for-a-grant/"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://esmeefairbairn.org.uk/apply-for-a-grant/",
+          "finalUrl": "https://esmeefairbairn.org.uk/apply-for-a-grant/",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "781ec7d22423acefdd6475c204126401a071b213e153cb317bc5393a1017b131"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recpzyMJ7OnKydVWE",
@@ -6370,7 +6577,16 @@
         "https://democracyendowment.eu/about/about-eed",
         "https://democracyendowment.eu/support"
       ],
-      "retrievals": []
+      "retrievals": [
+        {
+          "url": "https://democracyendowment.eu/support",
+          "finalUrl": "https://democracyendowment.eu/support",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "aca440b53202b4e1a4d033f72682478f1677503c0a5ad7eaf1e66bd05cc28b96"
+        }
+      ]
     },
     {
       "sourceRecordId": "reca6VXdi20VYLHmc",
@@ -6602,7 +6818,16 @@
         "https://femfund.pl/",
         "https://femfund.pl/poznaj-nasze-granty/"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://femfund.pl/poznaj-nasze-granty/",
+          "finalUrl": "https://femfund.pl/poznaj-nasze-granty/",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "66b0b392c1aef395493c745aa441d5434e8e2c96b9bb1b80ca7ac46b2898b519"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recVwPnKWPji9B5EE",
@@ -6724,7 +6949,16 @@
         "https://www.firelightfoundation.org/",
         "https://www.firelightfoundation.org/faqs"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://www.firelightfoundation.org/faqs",
+          "finalUrl": "https://www.firelightfoundation.org/faqs",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "844aa0bc1cf1a0d60f9816801da974d25b11838649c378dcfbcba47cd09896f7"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recUTphsGtsWAHe0u",
@@ -6805,7 +7039,16 @@
         "https://www.firetreephilanthropy.org/",
         "https://www.firetreephilanthropy.org/what-where-we-fund"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://www.firetreephilanthropy.org/what-where-we-fund",
+          "finalUrl": "https://www.firetreephilanthropy.org/what-where-we-fund",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "3df57d4011e1b4cb22f201ee8cc0026757b73cc9e693ed08c547eecfe7e0afe1"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "reco6N5HxiNl9JxKa",
@@ -6957,7 +7200,14 @@
         "https://proposal.fondationchanel.org/en/faq/",
         "https://register-of-charities.charitycommission.gov.uk/en/charity-search?_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_objectiveId=A15844098&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_mvcRenderCommandName=%2Faccounts-and-annual-returns&_uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet_priv_r_p_organisationNumber=5174451&p_p_cacheability=cacheLevelPage&p_p_id=uk_gov_ccew_onereg_charitydetails_web_portlet_CharityDetailsPortlet&p_p_lifecycle=2&p_p_mode=view&p_p_resource_id=%2Faccounts-resource&p_p_state=maximized"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://www.fondationchanel.org/en/",
+          "checkedOn": "2026-12-24",
+          "status": 403,
+          "outcome": "http_error"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recseP4TxJPB55Q7Q",
@@ -7003,7 +7253,16 @@
         "https://fondationdaniellemitterrand.org/en/",
         "https://fondationdaniellemitterrand.org/proposer-un-partenariat/"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://fondationdaniellemitterrand.org/proposer-un-partenariat/",
+          "finalUrl": "https://fondationdaniellemitterrand.org/proposer-un-partenariat/",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "da4a913efd99f27f7f9dbd912a5f72c972dea56d11e554297d510cc5edb4ec5c"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "rec3apPRRGP4Fqkvw",
@@ -7069,7 +7328,16 @@
         "https://growfunding.be/fr/matchfunders/fondationmariusjacob",
         "https://stuut.info/Le-fonds-ACTIONS-URGENTES-de-Marius-Jacob-est-lance-644"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://stuut.info/Le-fonds-ACTIONS-URGENTES-de-Marius-Jacob-est-lance-644",
+          "finalUrl": "https://stuut.info/Le-fonds-ACTIONS-URGENTES-de-Marius-Jacob-est-lance-644",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "b936e344e51d3c66a2340e22c6156f92e8eaa1cb01043caed9a3561bcfacb284"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "rec2MVN4Je5LrrDAa",
@@ -7458,7 +7726,15 @@
         "https://www.fossil.com/en-us/fossil-foundation/",
         "https://apps.irs.gov/pub/epostcard/cor/461120769_202412_990PF_2025091923732084.pdf"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://apps.irs.gov/pub/epostcard/cor/461120769_202412_990PF_2025091923732084.pdf",
+          "finalUrl": "https://apps.irs.gov/pub/epostcard/cor/461120769_202412_990PF_2025091923732084.pdf",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "non_html"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recVJETVpwhMkTzXz",
@@ -7955,7 +8231,14 @@
         "https://www.avina.net/fondo-verde-clima/",
         "https://www.avina.net/wp-content/uploads/2023/07/Grants_Brochure_Esp.pdf"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://www.avina.net/wp-content/uploads/2023/07/Grants_Brochure_Esp.pdf",
+          "checkedOn": "2026-12-24",
+          "status": 502,
+          "outcome": "http_error"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recp91B5q30ehchTm",
@@ -8336,7 +8619,16 @@
         "https://girlsfirstfund.org/",
         "https://girlsfirstfund.org/faqs/"
       ],
-      "retrievals": []
+      "retrievals": [
+        {
+          "url": "https://girlsfirstfund.org/faqs/",
+          "finalUrl": "https://girlsfirstfund.org/faqs/",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "783635994d48df0c7ac722d23dc06f6644611e65dfb1fc82f6bf9160d05ec981"
+        }
+      ]
     },
     {
       "sourceRecordId": "recQAraMzcD8BmrVI",
@@ -8553,7 +8845,16 @@
         "https://globalfundcommunityfoundations.org/what-we-do/grants/who-can-apply/",
         "https://globalfundcommunityfoundations.org/what-we-do/grants/"
       ],
-      "retrievals": []
+      "retrievals": [
+        {
+          "url": "https://globalfundcommunityfoundations.org/what-we-do/grants/",
+          "finalUrl": "https://globalfundcommunityfoundations.org/what-we-do/grants/",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "c8a9e0ddd80163f88d91db456112cb23dfd9ee7e46c835d96fe617a01c518358"
+        }
+      ]
     },
     {
       "sourceRecordId": "recE0tOJKEQZFQ33x",
@@ -9066,7 +9367,16 @@
         "https://www.growaldclimatefund.org/our-focus",
         "https://www.growaldclimatefund.org/our-approach"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://www.growaldclimatefund.org/our-approach",
+          "finalUrl": "https://www.growaldclimatefund.org/our-approach",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "ecc064b7b29a337efabe8cb31713415dce45c7f67cc237f122d5a24de39fc601"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recArexI3efS8Oxcc",
@@ -9134,7 +9444,16 @@
         "https://urbanhealth.org.uk/wp-content/uploads/2025/12/Delivery-partner-black-maternal-and-mental-health-FAQs.pdf",
         "https://www.jrnyconsulting.com/reducinginequalities"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://urbanhealth.org.uk/partnerships/become-a-partner",
+          "finalUrl": "https://urbanhealth.org.uk/partnerships/become-a-partner",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "3ca2f6e808d4b674a8f202e0889ce64fc27c52dfb064ea705ff87c285ff3b67a"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "rec01JcunIGky0zBC",
@@ -9200,7 +9519,16 @@
         "https://gwoupkonbit.org/",
         "https://gwoupkonbit.org/blog-item/blog/simen-semans-konbit-un-accompagnement-solidaire-au-service-des-dynamiques-communautaires-en-haiti/3"
       ],
-      "retrievals": []
+      "retrievals": [
+        {
+          "url": "https://gwoupkonbit.org/blog-item/blog/simen-semans-konbit-un-accompagnement-solidaire-au-service-des-dynamiques-communautaires-en-haiti/3",
+          "finalUrl": "https://gwoupkonbit.org/blog-item/blog/simen-semans-konbit-un-accompagnement-solidaire-au-service-des-dynamiques-communautaires-en-haiti/3",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "9f77cbbb620fce8d37d2bcea1f105d83e83ddacc4cb29bcb74acb9a4139f4593"
+        }
+      ]
     },
     {
       "sourceRecordId": "recBDZAbSW1C0t0YS",
@@ -9539,7 +9867,16 @@
         "https://www.heinz.org/grants/community-partners-fund",
         "https://www.heinz.org/grants/"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://www.heinz.org/grants/",
+          "finalUrl": "https://www.heinz.org/grants/",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "beb8e10acf8c951ca7af16f3f2f2bd5b13c38d5e0d65c65510c00bc6973cfa5b"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recD5mfbCpYYLj6Cb",
@@ -9653,7 +9990,16 @@
         "https://hetactiefonds.nl/en/homepage/",
         "https://hetactiefonds.nl/en/cjg-apply-for-funding/"
       ],
-      "retrievals": []
+      "retrievals": [
+        {
+          "url": "https://hetactiefonds.nl/en/cjg-apply-for-funding/",
+          "finalUrl": "https://hetactiefonds.nl/en/cjg-apply-for-funding/",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "518d845173fad5c8f64408d7bdd5f2323380dbf71f938df1ae5e4d58981f398f"
+        }
+      ]
     },
     {
       "sourceRecordId": "recWk2bZm7WUrRgtE",
@@ -9675,7 +10021,16 @@
         "https://hipfunds.org/",
         "https://hipfunds.org/nopalito-verde-launch/"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://hipfunds.org/nopalito-verde-launch/",
+          "finalUrl": "https://hipfunds.org/nopalito-verde-launch/",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "943950367ce57d45e13da3009193925a1a1f3b01c8a39d1fa0d6b5a374d6fa91"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recWk2bZm7WUrRgtE",
@@ -9743,7 +10098,16 @@
         "https://hopelab.org/mission-vision-values",
         "https://hopelab.org/programs/ventures"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://hopelab.org/programs/ventures",
+          "finalUrl": "https://hopelab.org/programs/ventures",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "e517e6c8922ff7347739475367ff0e6dac2451157154309c3bf0e1118feec121"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recSkq2YJXXBTAVel",
@@ -9940,7 +10304,16 @@
         "https://projects.propublica.org/nonprofits/full_text/202523189349315662/IRS990ScheduleI",
         "https://projects.propublica.org/nonprofits/full_text/202523189349315662/IRS990ScheduleF"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://humanityunited.org/our-grantmaking-process/",
+          "finalUrl": "https://humanityunited.org/our-grantmaking-process/",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "40f8af75b9429d572120519f6454a2cfab2bc6ada3a1dd87ebbb0124aefa0763"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recOe21OyTPeJYd9y",
@@ -10135,7 +10508,16 @@
         "https://www.impaqtocapital.com/investment",
         "https://www.impaqtocapital.com/investment"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://www.impaqtocapital.com/investment",
+          "finalUrl": "https://www.impaqtocapital.com/investment",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "fb702617988b02a4a18f91c90b3ea0bca6238b3620a54751eda303c94d3904c3"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recdhJcjEZKkLavhw",
@@ -10230,7 +10612,15 @@
         "https://inclusiv.org/sites/default/files/2025-01/Inclusiv%20CCIA%20Framework.1.27.25.pdf",
         "https://inclusiv.org/news/update-ggrf-funding-freeze-extended-pending-epa-appeal-us-supreme-court"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://inclusiv.org/sites/default/files/2025-01/Inclusiv%20CCIA%20Framework.1.27.25.pdf",
+          "finalUrl": "https://inclusiv.org/sites/default/files/2025-01/Inclusiv%20CCIA%20Framework.1.27.25.pdf",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "non_html"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recUy4fdj34Ss8gGK",
@@ -10559,7 +10949,14 @@
         "https://humanitas360.org/aguapueblosindigenas/",
         "https://projects.propublica.org/nonprofits/full_text/202533229349101258/IRS990PF"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://projects.propublica.org/nonprofits/full_text/202533229349101258/IRS990PF",
+          "checkedOn": "2026-12-24",
+          "status": 403,
+          "outcome": "http_error"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "rectDLlkmWbjtTWPY",
@@ -10695,7 +11092,14 @@
         "https://assets.performance.gov/cx/equity-action-plans/2022/EO%2013985_IAF_Equity%20Action%20Plan_2022.pdf",
         "https://public-inspection.federalregister.gov/2023-05394.pdf?1678884324="
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://assets.performance.gov/cx/equity-action-plans/2022/EO%2013985_IAF_Equity%20Action%20Plan_2022.pdf",
+          "checkedOn": "2026-12-24",
+          "status": 403,
+          "outcome": "http_error"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "rec7HniiPMgAE26b4",
@@ -11103,7 +11507,16 @@
         "https://docs.google.com/forms/d/e/1FAIpQLSfhJDXJvdbFgVfkOllk22lHCeujQhe-i8lJRLuiSw-AHDr6Tw/viewform?usp=send_form",
         "https://jdf.org.in/StartupA-program"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSfhJDXJvdbFgVfkOllk22lHCeujQhe-i8lJRLuiSw-AHDr6Tw/viewform?usp=send_form",
+          "finalUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfhJDXJvdbFgVfkOllk22lHCeujQhe-i8lJRLuiSw-AHDr6Tw/viewform?usp=send_form",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "9757d1b15c9f528aed7b4155ebe2b5f0360ab6321a037fe60624d483ca8fbd8a"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recqnLGfTjw9rRHJu",
@@ -11154,7 +11567,16 @@
         "https://www.joachim-herz-stiftung.de/en",
         "https://www.joachim-herz-stiftung.de/en/funding/transatlantic-exchange/gate"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://www.joachim-herz-stiftung.de/en/funding/transatlantic-exchange/gate",
+          "finalUrl": "https://www.joachim-herz-stiftung.de/en/funding/transatlantic-exchange/gate",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "150360a44a9749454d85429da3db9d1322668505306be138bd7da7441586e2fc"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recNsdVZZQsMb1heO",
@@ -11288,23 +11710,33 @@
       "name": "Joyce Foundation",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 3,
+      "sourceCount": 4,
       "programCount": 1,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": false,
         "currentNumericAward": false,
-        "datedDeadline": true,
+        "datedDeadline": false,
         "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
         "https://www.joycefdn.org/about",
         "https://www.joycefdn.org/apply",
-        "https://www.joycefdn.org/apply/review-process"
+        "https://www.joycefdn.org/apply/review-process",
+        "https://www.joycefdn.org/apply"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://www.joycefdn.org/apply",
+          "finalUrl": "https://www.joycefdn.org/apply",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "e19d62cbc63abf202b38c5f7dba894bea74255cfdde74453315ca53d15048711"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "rect3g6oRKQywiExa",
@@ -11392,7 +11824,16 @@
         "https://justicefunders.org/funder-organizing-institute/",
         "https://justicefunders.org/jtic-fund/"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://justicefunders.org/jtic-fund/",
+          "finalUrl": "https://justicefunders.org/jtic-fund/",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "bfbd67c9497a4787aa9eb3c8ef1ecc308badcf5bf2da4501f7ad9f8d1f13f082"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recB4EfLh3AZGu6SD",
@@ -11438,7 +11879,16 @@
         "https://katapult.vc/",
         "https://www.katapultocean.com/"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://www.katapultocean.com/",
+          "finalUrl": "https://www.katapultocean.com/",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "73144e84c8900e7a37af4ce3d520ad63ffa732944e64bef8ef81fd702c34182a"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recngyJvK8E46evcP",
@@ -11714,7 +12164,16 @@
       "sources": [
         "https://www.kreitmanfoundation.org.uk/strategy"
       ],
-      "retrievals": []
+      "retrievals": [
+        {
+          "url": "https://www.kreitmanfoundation.org.uk/strategy",
+          "finalUrl": "https://www.kreitmanfoundation.org.uk/strategy",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "4b5426595369b4fdf88e35c0808ec3b21e644187716e1339b430e899c21ac3d6"
+        }
+      ]
     },
     {
       "sourceRecordId": "recDJ0b7Ie0Hih6hy",
@@ -12329,7 +12788,16 @@
       "sources": [
         "https://www.fryfoundation.org/apply/eligibility-for-funding"
       ],
-      "retrievals": []
+      "retrievals": [
+        {
+          "url": "https://www.fryfoundation.org/apply/eligibility-for-funding",
+          "finalUrl": "https://www.fryfoundation.org/apply/eligibility-for-funding",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "c3c5fd8d8df41fc4de6cce0fa73a80af7f13b1571fce8309206fc05a9967e721"
+        }
+      ]
     },
     {
       "sourceRecordId": "recjSgdM8PQPCz3uy",
@@ -12375,7 +12843,7 @@
       "name": "Lotterywest (Western Australian Lottery)",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -12388,9 +12856,19 @@
       },
       "sources": [
         "https://www.lotterywest.wa.gov.au/",
+        "https://www.lotterywest.wa.gov.au/grants/applying-for-a-grant",
         "https://www.lotterywest.wa.gov.au/grants/applying-for-a-grant"
       ],
-      "retrievals": []
+      "retrievals": [
+        {
+          "url": "https://www.lotterywest.wa.gov.au/grants/applying-for-a-grant",
+          "finalUrl": "https://www.lotterywest.wa.gov.au/grants/applying-for-a-grant",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "c58de6497ee65e5f394c1ffcd05c4bb3e1c4148c445bc9fbbdeeddb65d98270d"
+        }
+      ]
     },
     {
       "sourceRecordId": "rec6RvP0sBfiiu3a4",
@@ -12572,7 +13050,16 @@
         "https://www.magiccabinet.org/",
         "https://www.magiccabinet.org/grantmaking"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://www.magiccabinet.org/grantmaking",
+          "finalUrl": "https://www.magiccabinet.org/grantmaking",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "db84cc85886f0fd6ed23d14daf05527982d2fa48ef5c67b3cb36befefbb23102"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recweC8HP9Liu3MG2",
@@ -12612,7 +13099,16 @@
         "https://malala.org/",
         "https://malala.org/grantmaking?sc=header"
       ],
-      "retrievals": []
+      "retrievals": [
+        {
+          "url": "https://malala.org/grantmaking?sc=header",
+          "finalUrl": "https://malala.org/grantmaking?sc=header",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "6110cff98cfb30630ab5a4b60d16e4185910c014a641e3c2c92e52550f3c18eb"
+        }
+      ]
     },
     {
       "sourceRecordId": "recWA2RLqo5VBiPkc",
@@ -13134,7 +13630,14 @@
         "https://www.minderoo.org/",
         "https://grants.minderoo.org/about/vyqWqjde"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://grants.minderoo.org/about/vyqWqjde",
+          "checkedOn": "2026-12-24",
+          "status": 403,
+          "outcome": "http_error"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recc3mESQS78GnwWa",
@@ -13175,7 +13678,16 @@
         "https://mission44.org/",
         "https://mission44.org/our-grantmaking-approach"
       ],
-      "retrievals": []
+      "retrievals": [
+        {
+          "url": "https://mission44.org/our-grantmaking-approach",
+          "finalUrl": "https://mission44.org/our-grantmaking-approach",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "c88415d5c384ce6197b19346f21eab9443cbfead1c1d16223358ed62b903c257"
+        }
+      ]
     },
     {
       "sourceRecordId": "recu4Uz6BAlTZmsjv",
@@ -14154,7 +14666,16 @@
         "https://www.nebf.org/post/update-on-our-local-funding-program",
         "https://www.nebf.org/"
       ],
-      "retrievals": []
+      "retrievals": [
+        {
+          "url": "https://www.nebf.org/fundingpriorities",
+          "finalUrl": "https://www.nebf.org/fundingpriorities",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "8994cce6c30667ccf7cf98a4350fd7ab3d95ecf4e5288de7be75a56938471866"
+        }
+      ]
     },
     {
       "sourceRecordId": "reczkNiThsjFa5sYV",
@@ -14624,7 +15145,16 @@
         "https://www.opensocietyfoundations.org/grants",
         "https://www.opensocietyfoundations.org/grants/faq"
       ],
-      "retrievals": []
+      "retrievals": [
+        {
+          "url": "https://www.opensocietyfoundations.org/grants/faq",
+          "finalUrl": "https://www.opensocietyfoundations.org/grants/faq",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "9ae7acd08e6f3909c4feb4fe0b153bf6337b1b991bea3ee5ca50db984a85ed72"
+        }
+      ]
     },
     {
       "sourceRecordId": "recZuvOEtFb7i6rQX",
@@ -14648,7 +15178,15 @@
         "https://www.opensocietyactionfund.org/wp-content/uploads/2024/02/ospc-summary_of_lobbying_activities-2019-q3.pdf",
         "https://apps.irs.gov/pub/epostcard/cor/522028955_202412_990O_2026040324086341.pdf"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://apps.irs.gov/pub/epostcard/cor/522028955_202412_990O_2026040324086341.pdf",
+          "finalUrl": "https://apps.irs.gov/pub/epostcard/cor/522028955_202412_990O_2026040324086341.pdf",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "non_html"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recZuvOEtFb7i6rQX",
@@ -15050,7 +15588,16 @@
         "https://www.phf.org.uk/",
         "https://www.phf.org.uk/funding/india-fund"
       ],
-      "retrievals": []
+      "retrievals": [
+        {
+          "url": "https://www.phf.org.uk/funding/india-fund",
+          "finalUrl": "https://www.phf.org.uk/funding/india-fund",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "3789fe18f6b890fea122d81a2b12259bf0f26e1013437ad42ac542eb52f6b81c"
+        }
+      ]
     },
     {
       "sourceRecordId": "recoSJVoSlWHzCxIT",
@@ -15074,7 +15621,16 @@
         "https://www.paulramsayfoundation.org.au/contact",
         "https://www.paulramsayfoundation.org.au/how-we-invest"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://www.paulramsayfoundation.org.au/contact",
+          "finalUrl": "https://www.paulramsayfoundation.org.au/contact",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "ca77f94e994e847db301c9bffa45cafa227bc9418ca5ac95fb88a96738c363fc"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recoSJVoSlWHzCxIT",
@@ -15199,7 +15755,14 @@
         "https://www.peoplessupportfoundation.org/",
         "https://projects.propublica.org/nonprofits/full_text/202503149349103280/IRS990PF"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://projects.propublica.org/nonprofits/full_text/202503149349103280/IRS990PF",
+          "checkedOn": "2026-12-24",
+          "status": 403,
+          "outcome": "http_error"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recbjZ6tq5NKxHXgX",
@@ -15637,7 +16200,15 @@
         "https://fundacionprolongar.org/wp-content/uploads/2018/04/Informe-de-gesti%C3%B3n_DirectoraEjecutivaWeb.docx.pdf",
         "https://fundacionprolongar.org/wp-content/uploads/2022/04/INFORME-DE-GESTIO%CC%81N_2021.pdf"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://fundacionprolongar.org/wp-content/uploads/2022/04/INFORME-DE-GESTIO%CC%81N_2021.pdf",
+          "finalUrl": "https://fundacionprolongar.org/wp-content/uploads/2022/04/INFORME-DE-GESTIO%CC%81N_2021.pdf",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "non_html"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recpw4qdfUAaI8McW",
@@ -16181,7 +16752,14 @@
         "https://rippel.org/financing-workbook/",
         "https://projects.propublica.org/nonprofits/full_text/202543029349101219/IRS990PF"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://projects.propublica.org/nonprofits/full_text/202543029349101219/IRS990PF",
+          "checkedOn": "2026-12-24",
+          "status": 403,
+          "outcome": "http_error"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recpXeZbCDN9XFMid",
@@ -16410,7 +16988,16 @@
       "sources": [
         "https://www.rbf.org/grants/for-grant-seekers"
       ],
-      "retrievals": []
+      "retrievals": [
+        {
+          "url": "https://www.rbf.org/grants/for-grant-seekers",
+          "finalUrl": "https://www.rbf.org/grants/for-grant-seekers",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "ed3a13cf6eb5a53397c121d50e253014367ceca7cb46cca415bb494ed5d69efe"
+        }
+      ]
     },
     {
       "sourceRecordId": "rec8ka2RyFoREhy3N",
@@ -16538,7 +17125,16 @@
         "https://rohininilekaniphilanthropies.org/grantees/",
         "https://rohininilekaniphilanthropies.org/resources/devx-in-conversation-with-natasha-joshi-rnpf/"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://rohininilekaniphilanthropies.org/resources/devx-in-conversation-with-natasha-joshi-rnpf/",
+          "finalUrl": "https://rohininilekaniphilanthropies.org/resources/devx-in-conversation-with-natasha-joshi-rnpf/",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "82adb5405be2eaf1998b632d9cb1aca1d4cbb50f66d4397bbbfe5eb9a649814a"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recNYsAkMkHyROPWg",
@@ -16688,7 +17284,16 @@
       "sources": [
         "https://www.sagefundrights.org/for-grant-seekers-1"
       ],
-      "retrievals": []
+      "retrievals": [
+        {
+          "url": "https://www.sagefundrights.org/for-grant-seekers-1",
+          "finalUrl": "https://www.sagefundrights.org/for-grant-seekers-1",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "00d24e1f0bc60500549fb7d78f5c48ade82ded3a17d08dbbea1f95f2741d3edd"
+        }
+      ]
     },
     {
       "sourceRecordId": "reckq9YI0Vpjvidtt",
@@ -17104,7 +17709,16 @@
         "https://shellfoundation.org/press-release/shell-foundation-and-accion-open-applications-for-climafii-alliance-second-cohort/",
         "https://bfaglobal.com/climafii/insights/climafii-alliance-announces-second-cohort-deploying-productive-use-energy-and-electric-mobility-solutions-for-microenterprises-in-africa/"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://shellfoundation.org/partner-with-us/",
+          "finalUrl": "https://shellfoundation.org/partner-with-us/",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "0079aee0979e3c3f166eec9197401b63fef5e43bcbcd9ad4aa3877a00a42f5e0"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "reccZG8TtBrCwLG7R",
@@ -17289,7 +17903,16 @@
         "https://www.skipfoundation.org/",
         "https://study.anu.edu.au/scholarships/find-scholarship/kim-jackson-scholarship"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://study.anu.edu.au/scholarships/find-scholarship/kim-jackson-scholarship",
+          "finalUrl": "https://study.anu.edu.au/scholarships/find-scholarship/kim-jackson-scholarship",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "3f9c68f7b11d3f0324c8ab5f1c072fdc661357bc6232978e2844e37fb387876e"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "rec0YgrcdqtENIIeS",
@@ -17339,7 +17962,16 @@
         "https://www.womensfund.sk/en/what-we-do/types-of-grants/",
         "https://www.womensfund.sk/en/what-we-do/funding-criteria/"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://www.womensfund.sk/en/what-we-do/funding-criteria/",
+          "finalUrl": "https://www.womensfund.sk/en/what-we-do/funding-criteria/",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "4cc22846ced154ac2b8df88aaee2e31ee48547f7b3885934b19585151561c2fb"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recy74ZMFivOZaRvW",
@@ -17603,7 +18235,13 @@
         "https://www.sawfindia.org/grants-and-fellowships",
         "https://www.sawfindia.org/what-we-do"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://www.sawfindia.org/grants-and-fellowships",
+          "checkedOn": "2026-12-24",
+          "outcome": "unreachable"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recSlbaqghWUBNbD9",
@@ -17694,7 +18332,16 @@
         "https://www.sparkmicrogrants.org/",
         "https://www.sparkmicrogrants.org/what-we-do"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://www.sparkmicrogrants.org/what-we-do",
+          "finalUrl": "https://www.sparkmicrogrants.org/what-we-do",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "6dd47450539b2eca23bf645f898c2514b66d3fa0c9bf7a9c43bb41f977b719d9"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "rec2mFQYhMJvTUSbT",
@@ -17986,7 +18633,16 @@
         "https://rewildingeurope.com/rewilding-land-facility/",
         "https://rewildingeurope.com/news/the-rewilding-land-facility-boosting-land-access-to-drive-nature-recovery/"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://rewildingeurope.com/rewilding-land-facility/",
+          "finalUrl": "https://rewildingeurope.com/rewilding-land-facility/",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "cda684aab57528b2c0317dff4d026f7fd0e1df5c826fe9c2d808d88c6dd320ce"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recpqvD8c272JI57d",
@@ -18389,7 +19045,15 @@
         "https://www.thapar.edu/upload/files/SCHOLARSHIP%20POLICY%20%282026-27%29.pdf",
         "https://www.thapar.edu/index.php/students/pages/scholarships"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://www.thapar.edu/upload/files/SCHOLARSHIP%20POLICY%20%282026-27%29.pdf",
+          "finalUrl": "https://www.thapar.edu/upload/files/SCHOLARSHIP%20POLICY%20%282026-27%29.pdf",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "non_html"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recOjeVNMLIO5hBT4",
@@ -18610,7 +19274,16 @@
         "https://ernestcooktrust.org.uk/wp-content/uploads/Communities-Grant-06.2026-1.pdf",
         "https://ernestcooktrust.org.uk/wp-content/uploads/OLLGrant-10.2026.pdf"
       ],
-      "retrievals": []
+      "retrievals": [
+        {
+          "url": "https://ernestcooktrust.org.uk/grants/",
+          "finalUrl": "https://ernestcooktrust.org.uk/grants/",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "9e16b701a0dec453d3d8be290a20b2229404f4849f88ad8028027eb5cfa54640"
+        }
+      ]
     },
     {
       "sourceRecordId": "recDfLjDVxoILuVSh",
@@ -18629,7 +19302,16 @@
         "applicationRoute": false
       },
       "sources": [],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://www.fito.network/funders-database",
+          "finalUrl": "https://www.fito.network/funders-database",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "5ff281f46b838b2e1f274c0ac15db8b33e0e8fe69f53790969a5e8ef83b092fb"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recDfLjDVxoILuVSh",
@@ -18730,7 +19412,7 @@
       "name": "The John J. and Frank Sparacio Foundation",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -18743,9 +19425,17 @@
       },
       "sources": [
         "https://www.jsparaciofdn.org/",
-        "https://www.jsparaciofdn.org/how-to-partner-with-us"
+        "https://www.jsparaciofdn.org/how-to-partner-with-us",
+        "https://www.jsparaciofdn.org/how-to-partner"
       ],
-      "retrievals": []
+      "retrievals": [
+        {
+          "url": "https://www.jsparaciofdn.org/how-to-partner-with-us",
+          "checkedOn": "2026-12-24",
+          "status": 404,
+          "outcome": "http_error"
+        }
+      ]
     },
     {
       "sourceRecordId": "rec4pxI2Jl4b6906u",
@@ -18966,7 +19656,7 @@
       "name": "The Seabury Foundation",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 2,
+      "sourceCount": 4,
       "programCount": 3,
       "fields": {
         "focus": true,
@@ -18979,9 +19669,20 @@
       },
       "sources": [
         "https://seaburyfoundation.org/",
-        "https://seaburyfoundation.org/applying-for-a-grant/"
+        "https://seaburyfoundation.org/applying-for-a-grant/",
+        "https://seaburyfoundation.org/applying-for-a-grant/",
+        "https://seaburyfoundation.org/an-update-on-our-chicago-community-grant-program-2027-letter-of-inquiry-process/"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://seaburyfoundation.org/applying-for-a-grant/",
+          "finalUrl": "https://seaburyfoundation.org/applying-for-a-grant/",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "10cdb5266228b2ad0f49a8d2b2e7953174bb109035fb33cf2469389421c11781"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recqd3f6mBVBdH2ID",
@@ -19172,7 +19873,16 @@
         "https://tiltcollective.org/get-in-touch/",
         "https://tiltcollective.org/resources-events/"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://tiltcollective.org/get-in-touch/",
+          "finalUrl": "https://tiltcollective.org/get-in-touch/",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "5e188fec7565ef018857b5a66fb9b7dee2379c80acaeeee31b2dc0e4c344f54d"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recPltSfBuofl8aqD",
@@ -19684,7 +20394,16 @@
         "https://www.uusc.org/about/",
         "https://www.uusc.org/what-we-do/partner-support/"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://www.uusc.org/what-we-do/partner-support/",
+          "finalUrl": "https://www.uusc.org/what-we-do/partner-support/",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "a3925298d23d9e8ab1923cd63ab3d0c3241014a6779d8c271efdbb756e7c7ada"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recAvdiiKReP1w4cp",
@@ -19710,7 +20429,7 @@
       "name": "Urgent Action Fund Asia & Pacific",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 3,
+      "sourceCount": 5,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -19719,21 +20438,30 @@
         "currentNumericAward": false,
         "datedDeadline": false,
         "upcomingDatedDeadline": false,
-        "applicationRoute": false
+        "applicationRoute": true
       },
       "sources": [
         "https://www.uafanp.org/",
         "https://www.uafanp.org/faq-rrg",
-        "https://www.uafanp.org/grants-eligibility-assessment"
+        "https://www.uafanp.org/grants-eligibility-assessment",
+        "https://www.uafanp.org/",
+        "https://apply.uafanp.org/apply-now"
       ],
-      "retrievals": []
+      "retrievals": [
+        {
+          "url": "https://www.uafanp.org/faq-rrg",
+          "checkedOn": "2026-12-24",
+          "status": 404,
+          "outcome": "http_error"
+        }
+      ]
     },
     {
       "sourceRecordId": "recp3Jnme6XxSq268",
       "name": "Urgent Action Fund for Feminist Activism",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-16",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 2,
       "fields": {
         "focus": true,
@@ -19746,9 +20474,19 @@
       },
       "sources": [
         "https://urgentactionfund.org/our-grants/",
+        "https://urgentactionfund.org/our-grants/opportunity-grant/",
         "https://urgentactionfund.org/our-grants/opportunity-grant/"
       ],
-      "retrievals": []
+      "retrievals": [
+        {
+          "url": "https://urgentactionfund.org/our-grants/",
+          "finalUrl": "https://urgentactionfund.org/our-grants/",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "0417b794da117a5281a36869d8df508d27d02ef6076d91e2766fd419fa3475c2"
+        }
+      ]
     },
     {
       "sourceRecordId": "recLOzkrqFSKKa1bh",
@@ -19994,7 +20732,16 @@
         "https://veddis.org/",
         "https://veddis.org/who-we-are/"
       ],
-      "retrievals": []
+      "retrievals": [
+        {
+          "url": "https://veddis.org/who-we-are/",
+          "finalUrl": "https://veddis.org/who-we-are/",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "60fc5adbfd6ef15e0327a528fd16fa9ff0c97bd58392d1d04ec9a07dc92f8090"
+        }
+      ]
     },
     {
       "sourceRecordId": "recUN8nEtimhdGZeE",
@@ -20105,7 +20852,14 @@
         "https://www.vivofdn.org/",
         "https://projects.propublica.org/nonprofits/full_text/202513219349103746/IRS990PF"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://projects.propublica.org/nonprofits/full_text/202513219349103746/IRS990PF",
+          "checkedOn": "2026-12-24",
+          "status": 403,
+          "outcome": "http_error"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recDvpyWIZWZdJx7u",
@@ -20247,7 +21001,16 @@
         "https://www.wkkf.org/",
         "https://www.wkkf.org/grantseekers/"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://www.wkkf.org/grantseekers/",
+          "finalUrl": "https://www.wkkf.org/grantseekers/",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "74ddbba276b830eae613cdcbd4c4650b358120f06e2abd1796b6659b40b9d245"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recrC1R2OMdg61MvQ",
@@ -20287,7 +21050,16 @@
         "https://wfound.org/",
         "https://wfound.org/grantmaking/"
       ],
-      "retrievals": []
+      "retrievals": [
+        {
+          "url": "https://wfound.org/grantmaking/",
+          "finalUrl": "https://wfound.org/grantmaking/",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "bf3b3f60034ea3f80cd2561db82456c94cab7f39682524bbe3d6486a5023dfd7"
+        }
+      ]
     },
     {
       "sourceRecordId": "recEnC6bLATboOA5d",
@@ -20589,7 +21361,16 @@
         "https://www.wrfoundation.org/",
         "https://www.wrfoundation.org/grantapplication"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://www.wrfoundation.org/grantapplication",
+          "finalUrl": "https://www.wrfoundation.org/grantapplication",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "77e27a260ddb50b0f8405319e4c366e78bfafeae1467d022c1e7ad49cc0cefc8"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recbd68qoyoEdTvNH",
@@ -20922,7 +21703,14 @@
         "https://prospera-inwf.org/es/board/",
         "https://www.rfsu.se/globalassets/pdf/rapporter/booklet_all_studies_240215.pdf"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://www.rfsu.se/globalassets/pdf/rapporter/booklet_all_studies_240215.pdf",
+          "checkedOn": "2026-12-24",
+          "status": 404,
+          "outcome": "http_error"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "rec6kmJhaMxKVs8FI",
@@ -20967,7 +21755,13 @@
       "sources": [
         "https://wft.or.tz/grants/"
       ],
-      "retrievals": []
+      "retrievals": [
+        {
+          "url": "https://wft.or.tz/grants/",
+          "checkedOn": "2026-12-24",
+          "outcome": "unreachable"
+        }
+      ]
     },
     {
       "sourceRecordId": "recaBlDqbooyGb0cE",
@@ -21152,7 +21946,16 @@
         "https://www.morningsicknessclinic.com/the-hg-relief-project",
         "https://form.jotform.com/243455671347159"
       ],
-      "retrievals": [],
+      "retrievals": [
+        {
+          "url": "https://form.jotform.com/243455671347159",
+          "finalUrl": "https://form.jotform.com/243455671347159",
+          "checkedOn": "2026-12-24",
+          "status": 200,
+          "outcome": "retrieved",
+          "sha256": "1ae5f2676fbf4febcef44c103292dada4d627d6dc771a61f2f48c3d9a92ec74a"
+        }
+      ],
       "followUp": {
         "checkedOn": "2026-10-15",
         "sourceRecordId": "recnfO3RkjQc3ZSCN",
@@ -21447,7 +22250,7 @@
       "name": "Conservation, Food and Health Foundation",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 5,
+      "sourceCount": 6,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -21463,7 +22266,8 @@
         "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
         "https://cfhfoundation.grantsmanagement08.com/",
         "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
-        "https://cfhfoundation.grantsmanagement08.com/?page_id=7"
+        "https://cfhfoundation.grantsmanagement08.com/?page_id=7",
+        "https://cfhfoundation.grantsmanagement08.com/?page_id=6"
       ],
       "retrievals": []
     },
@@ -21618,18 +22422,20 @@
       "name": "The Pollination Project",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 2,
+      "sourceCount": 4,
       "programCount": 1,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": false,
         "currentNumericAward": false,
-        "datedDeadline": false,
+        "datedDeadline": true,
         "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
+        "https://thepollinationproject.org/apply/",
+        "https://thepollinationproject.smapply.us/prog/daily_grants_program/",
         "https://thepollinationproject.org/apply/",
         "https://thepollinationproject.smapply.us/prog/daily_grants_program/"
       ],
@@ -22210,7 +23016,7 @@
       "name": "Prezenti",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 5,
+      "sourceCount": 6,
       "programCount": 3,
       "fields": {
         "focus": true,
@@ -22226,6 +23032,7 @@
         "https://anchor.prezenti.xyz/",
         "https://www.prezenti.xyz/grants",
         "https://frontier.prezenti.xyz/",
+        "https://www.prezenti.xyz/grants",
         "https://www.prezenti.xyz/grants"
       ],
       "retrievals": []
@@ -23990,7 +24797,7 @@
       "name": "Neoenergia: energy efficiency call",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -24003,7 +24810,8 @@
       },
       "sources": [
         "https://www.neoenergia.com/documents/d/guest/edital-chamada-publica-neoenergia-rev-01",
-        "https://www.neoenergia.com/web/bahia/w/chamada-publica-eficiência-coelba"
+        "https://www.neoenergia.com/web/bahia/w/chamada-publica-eficiência-coelba",
+        "https://www.neoenergia.com/documents/d/guest/edital-chamada-publica-neoenergia-rev-01"
       ],
       "retrievals": []
     },
@@ -24431,7 +25239,7 @@
       "name": "Real Estate Foundation of BC",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 1,
+      "sourceCount": 2,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -24443,7 +25251,8 @@
         "applicationRoute": true
       },
       "sources": [
-        "https://www.refbc.com/grants"
+        "https://www.refbc.com/grants",
+        "https://refbc.ca/general-grants/"
       ],
       "retrievals": []
     },
@@ -25218,7 +26027,7 @@
       "name": "Uitvoering Van Beleid SZW for the Ministry of the Interior and Kingdom Relations (SUMS-C)",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 4,
+      "sourceCount": 6,
       "programCount": 3,
       "fields": {
         "focus": true,
@@ -25233,7 +26042,9 @@
         "https://www.uitvoeringvanbeleidszw.nl/subsidies-en-regelingen/algemene-informatie/subsidieregeling-maatschappelijke-initiatieven-trans-atlantisch-slavernijverleden-voor-het-caribisch-deel-van-het-koninkrijk/english-version",
         "https://www.uitvoeringvanbeleidszw.nl/subsidies-en-regelingen/algemene-informatie/subsidieregeling-maatschappelijke-initiatieven-trans-atlantisch-slavernijverleden-voor-het-caribisch-deel-van-het-koninkrijk/english-version/about-the-subsidy-scheme-social-initiatives-transatlantic-slavery-past-for-the-caribbean-part-of-the-kingdom",
         "https://zoek.officielebekendmakingen.nl/stcrt-2025-22437.pdf",
-        "https://zoek.officielebekendmakingen.nl/stcrt-2025-37169.pdf"
+        "https://zoek.officielebekendmakingen.nl/stcrt-2025-37169.pdf",
+        "https://zoek.officielebekendmakingen.nl/stcrt-2025-22437.pdf",
+        "https://www.uitvoeringvanbeleidszw.nl/site/binaries/site-content/collections/documents/subsidies/subsidieregeling-maatschappelijke-initiatieven-trans-atlantisch-slavernijverleden-voor-het-caribisch-deel-van-het-koninkrijk/uitvoeren-en-verantwoorden/handleiding-project-administratie-hpa/hpa-sums-c-1-0.pdf"
       ],
       "retrievals": []
     },
@@ -25850,7 +26661,7 @@
       "name": "Tinker Foundation",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -25863,7 +26674,8 @@
       },
       "sources": [
         "https://tinker.org/institutional-grants-apply-page/",
-        "https://tinker.org/institutional-grants/"
+        "https://tinker.org/institutional-grants/",
+        "https://tinker.org/institutional-grants-apply-page/"
       ],
       "retrievals": []
     },
@@ -25978,7 +26790,7 @@
       "name": "International Press Institute",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 1,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -25990,7 +26802,9 @@
         "applicationRoute": true
       },
       "sources": [
-        "https://ipi.media/innovation/global-ai-accelerator-for-media/"
+        "https://ipi.media/innovation/global-ai-accelerator-for-media/",
+        "https://ipi.media/innovation/global-ai-accelerator-for-media/",
+        "https://form.jotform.com/263293744332358"
       ],
       "retrievals": []
     },
@@ -26041,7 +26855,7 @@
       "name": "SENA: Fondo Emprender",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 4,
+      "sourceCount": 5,
       "programCount": 2,
       "fields": {
         "focus": true,
@@ -26056,7 +26870,8 @@
         "https://www.fondoemprender.com/SitePages/FondoEmprenderConv1682026.aspx",
         "https://www.fondoemprender.com/DocsConvocatoriasNacionales/2026/Octubre/CONVOCATORIA%20No.%20168%20VOLVER%20A%20CRECER_M.pdf",
         "https://historico.sena.edu.co/es-co/trabajo/FONDOEMPRENDER1/2026/MARZO/Convocatoria%20No%20162_Ind%C3%ADgenas%20.pdf",
-        "https://www.fondoemprender.com/SitePages/FondoEmprenderConvocatoriasVigentes.aspx"
+        "https://www.fondoemprender.com/SitePages/FondoEmprenderConvocatoriasVigentes.aspx",
+        "https://www.fondoemprender.com/DocsConvocatoriasNacionales/2026/Octubre/CONVOCATORIA%20No.%20168%20VOLVER%20A%20CRECER_M.pdf"
       ],
       "retrievals": []
     },
@@ -26438,7 +27253,7 @@
       "name": "International Visegrad Fund",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 4,
+      "sourceCount": 10,
       "programCount": 4,
       "fields": {
         "focus": true,
@@ -26453,7 +27268,13 @@
         "https://www.visegradfund.org/visegrad-grants-apply",
         "https://www.visegradfund.org/visegrad-plus-grants-apply",
         "https://www.visegradfund.org/strategic-grants-apply",
-        "https://www.visegradfund.org/v4-gen-apply"
+        "https://www.visegradfund.org/v4-gen-apply",
+        "https://www.visegradfund.org/visegrad-grants-apply",
+        "https://www.visegradfund.org/api/download?name=Grant+Guidelines_2027_FINAL.pdf&url=https%3A%2F%2Fdata.eu.cntmbr.com%2Fvisegrad%2Fvisegrad%2F120d0425-1e9c-48b4-a6bb-0c67bb421768.pdf",
+        "https://www.visegradfund.org/visegrad-plus-grants-apply",
+        "https://www.visegradfund.org/api/download?name=Grant+Guidelines_2027_FINAL.pdf&url=https%3A%2F%2Fdata.eu.cntmbr.com%2Fvisegrad%2Fvisegrad%2F120d0425-1e9c-48b4-a6bb-0c67bb421768.pdf",
+        "https://www.visegradfund.org/strategic-grants-apply",
+        "https://www.visegradfund.org/api/download?name=Grant+Guidelines_2027_FINAL.pdf&url=https%3A%2F%2Fdata.eu.cntmbr.com%2Fvisegrad%2Fvisegrad%2F120d0425-1e9c-48b4-a6bb-0c67bb421768.pdf"
       ],
       "retrievals": []
     },
@@ -27107,7 +27928,7 @@
       "name": "Stiftung Nord-Süd-Brücken",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 13,
+      "sourceCount": 16,
       "programCount": 4,
       "fields": {
         "focus": true,
@@ -27131,7 +27952,10 @@
         "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/lez/foerdervoraussetzungen-lez.html",
         "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf-sachsen.html",
         "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf-sachsen/antragstellung-ez-sac.html",
-        "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf-sachsen/foerdervoraussetzungen-ez-sac.html"
+        "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf-sachsen/foerdervoraussetzungen-ez-sac.html",
+        "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf/antrag-ez-bmz.html",
+        "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/in-sdg/antrag-sdg.html",
+        "https://www.nord-sued-bruecken.de/foerderung/foerderrichtlinie.html"
       ],
       "retrievals": []
     },
@@ -27260,7 +28084,7 @@
       "name": "BINGO!-Projektförderung Schleswig-Holstein",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 4,
+      "sourceCount": 6,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -27275,7 +28099,9 @@
         "https://www.projektfoerderung.de/aktuelles/termine",
         "https://www.projektfoerderung.de/antragstellung-1/foerderrichtlinie",
         "https://www.projektfoerderung.de/antragstellung-1/foerderantrag-stellen-1",
-        "https://www.projektfoerderung.de/antragstellung-1/von-der-projektidee-zum-antrag"
+        "https://www.projektfoerderung.de/antragstellung-1/von-der-projektidee-zum-antrag",
+        "https://www.projektfoerderung.de/aktuelles/termine",
+        "https://www.projektfoerderung.de/antragstellung-1/foerderantrag-stellen-1"
       ],
       "retrievals": []
     },
@@ -27549,7 +28375,7 @@
       "name": "Fondo per la Repubblica Digitale, Impresa Sociale",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 4,
+      "sourceCount": 6,
       "programCount": 2,
       "fields": {
         "focus": true,
@@ -27563,6 +28389,8 @@
       "sources": [
         "https://www.fondorepubblicadigitale.it/bandi/bando-polaris-2/",
         "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/11/Polaris_Bando_rettifica-del-19-11-2026.pdf",
+        "https://www.fondorepubblicadigitale.it/iniziative-cofinanziamento/",
+        "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/03/Regolamento-iniziative-in-cofinanziamento_Seconda-edizione.pdf",
         "https://www.fondorepubblicadigitale.it/iniziative-cofinanziamento/",
         "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/03/Regolamento-iniziative-in-cofinanziamento_Seconda-edizione.pdf"
       ],
@@ -27706,7 +28534,7 @@
       "name": "Fondazione di Modena",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 1,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -27718,7 +28546,9 @@
         "applicationRoute": true
       },
       "sources": [
-        "https://www.fondazionedimodena.it/bandi/bando-attivatori-di-comunita-2/"
+        "https://www.fondazionedimodena.it/bandi/bando-attivatori-di-comunita-2/",
+        "https://www.fondazionedimodena.it/bandi/bando-attivatori-di-comunita-2/",
+        "https://www.fondazionedimodena.it/wp-content/uploads/2026/10/Bando-Attivatori-di-Comunita_2026_vers4.pdf"
       ],
       "retrievals": []
     },
@@ -27986,7 +28816,7 @@
       "name": "the^delta",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 1,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -27998,7 +28828,9 @@
         "applicationRoute": true
       },
       "sources": [
-        "https://thedelta.org.in/pragati/"
+        "https://thedelta.org.in/pragati/",
+        "https://thedelta.org.in/pragati/",
+        "https://forms.thedelta.org.in/thedelta1/form/PT2/formperma/vA6IsJvWkbtNbt4mu3j2xflbS1qIaOc0XQtlrLaJry8"
       ],
       "retrievals": []
     },
@@ -28468,7 +29300,7 @@
       "name": "National Indigenous Australians Agency",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 9,
+      "sourceCount": 12,
       "programCount": 5,
       "fields": {
         "focus": true,
@@ -28488,7 +29320,10 @@
         "https://www.niaa.gov.au/sites/default/files/documents/2026-11/RJED-Checklist-for-Employers.pdf",
         "https://www.niaa.gov.au/sites/default/files/documents/2026-11/What-is-the-Community-Jobs-and-Business-Fund-%28CJBF%29.pdf",
         "https://www.grants.gov.au/Go/Show?GoUuid=118f5ebd-72ce-4b49-8cbc-80d47cd6487d",
-        "https://www.grants.gov.au/Go/Show?GoUuid=af51f2f8-e3e3-4628-9a9d-ab0607ca11e8"
+        "https://www.grants.gov.au/Go/Show?GoUuid=af51f2f8-e3e3-4628-9a9d-ab0607ca11e8",
+        "https://www.niaa.gov.au/news-and-media/2027-naidoc-local-grants-opportunity",
+        "https://www.niaa.gov.au/sites/default/files/documents/2026-12/2027-NAIDOC-Grants-Large-Scale-Grants-Grant-Opportunity-Guidelines.pdf",
+        "https://www.niaa.gov.au/sites/default/files/documents/2026-12/2027-NAIDOC-Grants-Small-Scale-Grant-Opportunity-Guidelines.pdf"
       ],
       "retrievals": []
     },
@@ -28497,7 +29332,7 @@
       "name": "Department of Foreign Affairs and Trade (Australia)",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 6,
+      "sourceCount": 8,
       "programCount": 2,
       "fields": {
         "focus": true,
@@ -28514,7 +29349,9 @@
         "https://www.grants.gov.au/Go/Show?GoUuid=b4afb4e5-58e9-43f5-bd2a-4a1e2ade9c3f",
         "https://www.dfat.gov.au/people-to-people/foundations-councils-institutes/caar/grants/grants-guidelines",
         "https://www.dfat.gov.au/people-to-people/foundations-councils-institutes/caar/grants/frequently-asked-questions",
-        "https://www.grants.gov.au/Go/Show?GoUuid=4f3c1dd7-7f26-4890-aed7-44f4f9e02da4"
+        "https://www.grants.gov.au/Go/Show?GoUuid=4f3c1dd7-7f26-4890-aed7-44f4f9e02da4",
+        "https://www.dfat.gov.au/sites/default/files/caar-grant-guidelines-2026-27.pdf",
+        "https://dfat.smartygrants.com.au/caar2026-27"
       ],
       "retrievals": []
     },
@@ -29059,7 +29896,7 @@
       "name": "Kenya Catalytic Jobs Fund (KCJF)",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 3,
+      "sourceCount": 5,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -29073,7 +29910,9 @@
       "sources": [
         "https://circleinnovation.co/kcjf/",
         "https://acdivoca.org/wp-content/uploads/2026/11/KenyaCatalyticJobsFund_RFP_Nov2026.pdf",
-        "https://apply.think.ke/"
+        "https://apply.think.ke/",
+        "https://circleinnovation.co/kcjf/",
+        "https://acdivoca.org/wp-content/uploads/2026/11/KenyaCatalyticJobsFund_RFP_Nov2026.pdf"
       ],
       "retrievals": []
     },
@@ -29148,7 +29987,7 @@
       "name": "Scatec community investment, South Africa",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 5,
+      "sourceCount": 8,
       "programCount": 3,
       "fields": {
         "focus": true,
@@ -29164,7 +30003,10 @@
         "https://www.scatec.com/en/wp-content/uploads/sites/2/2026/10/Community_Led_Initiatives_Enabler_RFP.pdf",
         "https://www.scatec.com/en/wp-content/uploads/sites/2/2026/10/Community_Led_Initiatives_Enabler_FAQ.pdf",
         "https://www.scatec.com/en/wp-content/uploads/sites/2/2026/10/Economic_Opportunity_Innovation_Challenge_RFP.pdf",
-        "https://www.scatec.com/en/wp-content/uploads/sites/2/2026/11/1.-RFP-Guidelines-and-Eligibility-Criteria.pdf"
+        "https://www.scatec.com/en/wp-content/uploads/sites/2/2026/11/1.-RFP-Guidelines-and-Eligibility-Criteria.pdf",
+        "https://www.scatec.com/en/open-calls-for-proposals/",
+        "https://www.scatec.com/en/wp-content/uploads/sites/2/2026/10/Community_Led_Initiatives_Enabler_RFP.pdf",
+        "https://www.scatec.com/en/wp-content/uploads/sites/2/2026/10/Economic_Opportunity_Innovation_Challenge_RFP.pdf"
       ],
       "retrievals": []
     },
@@ -29238,7 +30080,7 @@
       "name": "Africa Enterprise Challenge Fund",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 4,
+      "sourceCount": 7,
       "programCount": 3,
       "fields": {
         "focus": true,
@@ -29253,7 +30095,10 @@
         "https://www.aecfafrica.org/wp-content/uploads/2026/11/Term-sheet_ETCF-Window-3.1-1.pdf",
         "https://aecf.submittable.com/submit",
         "https://www.aecfafrica.org/wp-content/uploads/2025/11/ETCF_-Household-Energy-Termsheet.pdf",
-        "https://www.aecfafrica.org/wp-content/uploads/2025/11/ETCF_Commercial-and-Industrial-Termsheet.pdf"
+        "https://www.aecfafrica.org/wp-content/uploads/2025/11/ETCF_Commercial-and-Industrial-Termsheet.pdf",
+        "https://www.aecfafrica.org/wp-content/uploads/2026/11/Term-sheet_ETCF-Window-3.1-1.pdf",
+        "https://aecf.submittable.com/submit/4c03e5a9-f38f-463d-a96a-bd808c2b8eab/energy-transition-challenge-fund-etcf-nigeria-window-3-1",
+        "https://www.aecfafrica.org/approach/our-programmes/renewable-energy/the-energy-transition-challenge-fund-etcf/etcf-window-3-1-skills-development-for-energy/"
       ],
       "retrievals": []
     },
@@ -29262,7 +30107,7 @@
       "name": "Digital Cooperation Organization",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -29275,6 +30120,7 @@
       },
       "sources": [
         "https://dpa.dco.org/",
+        "https://dpa.dco.org/participate",
         "https://dpa.dco.org/participate"
       ],
       "retrievals": []
@@ -30666,7 +31512,7 @@
       "name": "KidsGardening",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -30679,7 +31525,8 @@
       },
       "sources": [
         "https://kidsgardening.org/grants/grant-opportunities/gromoregood-grassroots-grant/",
-        "https://kidsgardening.org/"
+        "https://kidsgardening.org/",
+        "https://kidsgardening.org/grants/grant-opportunities/gromoregood-grassroots-grant/"
       ],
       "retrievals": []
     },
@@ -30979,7 +31826,7 @@
       "name": "Michigan Public Service Commission",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -30992,7 +31839,8 @@
       },
       "sources": [
         "https://www.michigan.gov/mpsc/commission/re-eied-grant",
-        "https://www.michigan.gov/mpsc"
+        "https://www.michigan.gov/mpsc",
+        "https://www.michigan.gov/mpsc/-/media/Project/Websites/mpsc/activity/REIED-Grant/Renewable-Energy-EIED-Grant-2027-RFP.pdf?hash=33FF67C132FEE5B16EFFE00EFFD7FE88&rev=3de42f54c14e47ae9a8e79c88b52f293"
       ],
       "retrievals": []
     },
@@ -31245,7 +32093,7 @@
       "name": "USDA Rural Development",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 3,
+      "sourceCount": 4,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -31259,7 +32107,8 @@
       "sources": [
         "https://www.rd.usda.gov/programs-services/water-environmental-programs/solid-waste-management-grants",
         "https://www.grants.gov/search-results-detail/364018",
-        "https://www.rd.usda.gov/"
+        "https://www.rd.usda.gov/",
+        "https://files.simpler.grants.gov/opportunities/f1c7907e-1cba-461c-83a8-b3ce3f4fae16/attachments/c42775e9-6816-4603-b76e-fd4dace42bee/FY27_SWMG_NOFO.pdf"
       ],
       "retrievals": []
     },
@@ -31312,7 +32161,7 @@
       "name": "gem.coop",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 4,
+      "sourceCount": 6,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -31327,7 +32176,9 @@
         "https://gem.coop/fellowship/",
         "https://docs.google.com/forms/d/e/1FAIpQLSck5jZlrnTMrsKsnmdPBRBNhGKn1-BB3rbi1p-dPcrrsjRlTA/viewform",
         "https://gem.coop/policies/terms/",
-        "https://gem.coop/"
+        "https://gem.coop/",
+        "https://docs.google.com/forms/d/e/1FAIpQLSck5jZlrnTMrsKsnmdPBRBNhGKn1-BB3rbi1p-dPcrrsjRlTA/viewform",
+        "https://gem.coop/fellowship/"
       ],
       "retrievals": []
     },
@@ -33759,7 +34610,7 @@
     }
   ],
   "notes": "All original and supplemental records have a research disposition. Source overviews, program terms and failed/unresolved checks are distinct. Unknown terms remain unknown. Retrieval entries describe collection, not a claim that terms were verified. Original30 pilot reviews were retained from October14; expanded research was checked October15.",
-  "compiledAt": "2026-12-23T09:13:01.744883+00:00",
+  "compiledAt": "2026-12-24T17:16:38.030267+00:00",
   "fieldDefinitions": {
     "currentNumericAward": "A numeric amount in published program terms, even if that intake is closed; not a promise of current availability.",
     "datedDeadline": "At least one source closing date, including historical or closed calls.",

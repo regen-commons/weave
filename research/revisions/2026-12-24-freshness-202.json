@@ -1,0 +1,392 @@
+{
+  "version": 2,
+  "id": "2026-12-24-freshness-202",
+  "fundId": "local-bingo-projektfoerderung-schleswig-holstein",
+  "programId": "schleswig-holstein-bingo-projektfoerderung",
+  "reviewedOn": "2026-12-24",
+  "reason": "The 2027 calendar distinguishes receipt deadlines from meeting dates.",
+  "changedFields": [
+    "application",
+    "evidence"
+  ],
+  "changedPaths": [
+    "application.note"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 3,
+      "removed": [],
+      "added": [
+        "https://www.projektfoerderung.de/aktuelles/termine",
+        "https://www.projektfoerderung.de/antragstellung-1/foerderantrag-stellen-1"
+      ]
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Next cutoff 12 January 2027 for the 2 March decision. Later decisions are planned for 8 April, 8 July and 7 October 2027. Send the full application by email.",
+      "after": "Send the complete application by email. It must arrive by January 12 for the March 2 meeting. The next deadlines are April 8 for June 1, July 8 for August 31 and October 7 for November 30, 2027."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Next cutoff 12 January 2027 for the 2 March decision. Later decisions are planned for 8 April, 8 July and 7 October 2027. Send the full application by email.",
+      "after": "Send the complete application by email. It must arrive by January 12 for the March 2 meeting. The next deadlines are April 8 for June 1, July 8 for August 31 and October 7 for November 30, 2027."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Next cutoff 12 January 2027 for the 2 March decision. Later decisions are planned for 8 April, 8 July and 7 October 2027. Send the full application by email.",
+      "after": "Send the complete application by email. It must arrive by January 12 for the March 2 meeting. The next deadlines are April 8 for June 1, July 8 for August 31 and October 7 for November 30, 2027."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 4,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.projektfoerderung.de/aktuelles/termine",
+          "fields": [
+            "application.note"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "The 2027 calendar distinguishes receipt deadlines from meeting dates."
+        },
+        {
+          "url": "https://www.projektfoerderung.de/antragstellung-1/foerderantrag-stellen-1",
+          "fields": [
+            "application.note"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "The 2027 calendar distinguishes receipt deadlines from meeting dates."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 4,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.projektfoerderung.de/aktuelles/termine",
+          "title": "Termine",
+          "checkedOn": "2026-12-24"
+        },
+        {
+          "url": "https://www.projektfoerderung.de/antragstellung-1/foerderantrag-stellen-1",
+          "title": "Förderantrag stellen",
+          "checkedOn": "2026-12-24"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "57a30e64b828a35c93166f46144ad020a81fedbe114587590d53ef34af65c826",
+  "sources": [
+    {
+      "url": "https://www.projektfoerderung.de/aktuelles/termine",
+      "title": "Termine",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "url": "https://www.projektfoerderung.de/antragstellung-1/foerderantrag-stellen-1",
+      "title": "Förderantrag stellen",
+      "checkedOn": "2026-12-24"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        265,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Next cutoff 12 January 2027 for the 2 March decision. Later decisions are planned for 8 April, 8 July and 7 October 2027. Send the full application by email.",
+          "after": "Send the complete application by email. It must arrive by January 12 for the March 2 meeting. The next deadlines are April 8 for June 1, July 8 for August 31 and October 7 for November 30, 2027."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 4,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.projektfoerderung.de/aktuelles/termine",
+              "fields": [
+                "application.note"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "The 2027 calendar distinguishes receipt deadlines from meeting dates."
+            },
+            {
+              "url": "https://www.projektfoerderung.de/antragstellung-1/foerderantrag-stellen-1",
+              "fields": [
+                "application.note"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "The 2027 calendar distinguishes receipt deadlines from meeting dates."
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "87ec852d18d0ee708334426033f130d3ed9a125e9cab1413b0e14aeb56e8df74",
+      "afterSha256": "216e3b32d2b680dd9b3f259f2e263257dfb25cb55700136970c6a423595d9ba9"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        265,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 4,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.projektfoerderung.de/aktuelles/termine",
+              "title": "Termine",
+              "checkedOn": "2026-12-24"
+            },
+            {
+              "url": "https://www.projektfoerderung.de/antragstellung-1/foerderantrag-stellen-1",
+              "title": "Förderantrag stellen",
+              "checkedOn": "2026-12-24"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "ed419d6313bf595d179d86d19dbd70a65033f62db6d1ec1b719d08e25830ad5a",
+      "afterSha256": "d78dbeb1d83e6b54ff1fdc8612705f4d0395f9c01727be1e30b280212028eb74"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/supplemental-funders.json": "e0d57afa385c071ed594a896234c9cfd1d5e0b651f0e4a3d128ccda74f356d97"
+  },
+  "expectedFundSha256": "816e529c687599690f647a3d69ceb2bf8ffb269fff298e33023dc6e7066cba34",
+  "priorFundRecord": {
+    "id": "local-bingo-projektfoerderung-schleswig-holstein",
+    "name": "BINGO!-Projektförderung Schleswig-Holstein",
+    "displayName": "BINGO!-Projektförderung Schleswig-Holstein",
+    "program": "BINGO!-Projektförderung Schleswig-Holstein",
+    "description": "Lottery money for environment and development projects linked to Schleswig-Holstein.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Climate & environment",
+      "Education & digital skills",
+      "Education & childhood development"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://www.projektfoerderung.de/",
+    "evidenceUrl": "https://www.projektfoerderung.de/aktuelles/termine",
+    "additionalSources": [
+      "https://www.projektfoerderung.de/antragstellung-1/foerderrichtlinie",
+      "https://www.projektfoerderung.de/antragstellung-1/foerderantrag-stellen-1",
+      "https://www.projektfoerderung.de/antragstellung-1/von-der-projektidee-zum-antrag"
+    ],
+    "sourceUrl": "https://www.projektfoerderung.de/aktuelles/termine",
+    "access": "open",
+    "accessDetail": "Next cutoff 12 January 2027 for the 2 March decision. Later decisions are planned for 8 April, 8 July and 7 October 2027. Send the full application by email.",
+    "amount": "Usually a fixed amount. No ceiling is published.",
+    "timing": "Next cutoff 12 January 2027 for the 2 March decision. Later decisions are planned for 8 April, 8 July and 7 October 2027. Send the full application by email.",
+    "deadlineDate": "2027-01-12",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-12-21",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "targeted-discovery-2026-12-21",
+      "candidateId": "bingo-projektfoerderung-schleswig-holstein",
+      "upstreamRecordId": null,
+      "aliases": "BINGO! Die Umweltlotterie Schleswig-Holstein"
+    },
+    "enrichment": {
+      "sourceRecordId": "local-bingo-projektfoerderung-schleswig-holstein",
+      "researchedOn": "2026-12-21",
+      "name": "BINGO!-Projektförderung Schleswig-Holstein",
+      "summary": "Lottery money for environment and development projects linked to Schleswig-Holstein.",
+      "themes": [
+        "Climate & environment",
+        "Education & digital skills",
+        "Education & childhood development"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "programs": [
+        {
+          "id": "schleswig-holstein-bingo-projektfoerderung",
+          "name": "BINGO!-Projektförderung Schleswig-Holstein",
+          "instrument": "grant",
+          "focus": [
+            "Environment and nature",
+            "Education for sustainable development",
+            "Development cooperation"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [
+              "DE"
+            ],
+            "applicantCountries": [
+              "DE"
+            ],
+            "scope": "Environment and development projects tied to Schleswig-Holstein. Funds work abroad too, if the project is started and guided from the state; up to 20% of the money may go to projects outside it.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Associations",
+              "Informal initiatives",
+              "Civil-law partnerships"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "The project must have a clear link to Schleswig-Holstein. Work abroad must be initiated, accompanied or supervised from there.",
+              "Bring at least 15% of eligible costs."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "EUR",
+            "min": null,
+            "max": null,
+            "durationMonths": 24,
+            "basis": "not_stated",
+            "note": "Usually a fixed amount. No ceiling is published."
+          },
+          "application": {
+            "route": "open",
+            "opensOn": null,
+            "closesOn": "2027-01-12",
+            "deadlineInstant": null,
+            "url": "https://www.projektfoerderung.de/aktuelles/termine",
+            "note": "Next cutoff 12 January 2027 for the 2 March decision. Later decisions are planned for 8 April, 8 July and 7 October 2027. Send the full application by email."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "url": "https://www.projektfoerderung.de/aktuelles/termine",
+              "fields": [
+                "application"
+              ],
+              "note": "2027 decisions and cutoffs.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "url": "https://www.projektfoerderung.de/antragstellung-1/foerderrichtlinie",
+              "fields": [
+                "applicants",
+                "award",
+                "geography"
+              ],
+              "note": "Funding guideline.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "url": "https://www.projektfoerderung.de/antragstellung-1/foerderantrag-stellen-1",
+              "fields": [
+                "application"
+              ],
+              "note": "Submission by email.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "url": "https://www.projektfoerderung.de/antragstellung-1/von-der-projektidee-zum-antrag",
+              "fields": [
+                "geography"
+              ],
+              "note": "Explains when work abroad counts as linked to the state.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "No award ceiling is published. Ask before sizing a request."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.projektfoerderung.de/aktuelles/termine",
+          "title": "Termine",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.projektfoerderung.de/antragstellung-1/foerderrichtlinie",
+          "title": "Förderrichtlinie",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.projektfoerderung.de/antragstellung-1/foerderantrag-stellen-1",
+          "title": "Förderantrag stellen",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.projektfoerderung.de/antragstellung-1/von-der-projektidee-zum-antrag",
+          "title": "Von der Projektidee zum Antrag",
+          "checkedOn": "2026-12-21"
+        }
+      ],
+      "researchNotes": "One of the few German state lottery funds that accepts informal initiatives.",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Environment",
+        "Development cooperation"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "summary",
+            "focus"
+          ],
+          "url": "https://www.projektfoerderung.de/aktuelles/termine",
+          "note": "Official source for the funder's identity and focus.",
+          "checkedOn": "2026-12-21"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "schleswig-holstein-bingo-projektfoerderung"
+  }
+}

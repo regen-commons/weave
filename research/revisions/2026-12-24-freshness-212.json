@@ -1,0 +1,366 @@
+{
+  "version": 2,
+  "id": "2026-12-24-freshness-212",
+  "fundId": "local-neoenergia-eficiencia",
+  "programId": "neoenergia-eficiencia-energetica-2026",
+  "reviewedOn": "2026-12-24",
+  "reason": "Section 3.1 of revision 01 defines Brasília time. The first stage is the energy pre-diagnosis.",
+  "changedFields": [
+    "application",
+    "evidence"
+  ],
+  "changedPaths": [
+    "application.deadlineInstant",
+    "application.note"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        "https://www.neoenergia.com/documents/d/guest/edital-chamada-publica-neoenergia-rev-01"
+      ]
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Closes at 23:59:59. The time zone is not named.",
+      "after": "Submit questions by January 7 and upload the energy pre-diagnosis by January 14, 2027, both at 23:59:59 Brasília time. Include the customer’s constitutive documents, Annex 3 signed by both parties’ legal representatives, proof of authority and technical capacity records."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Closes at 23:59:59. The time zone is not named.",
+      "after": "Submit questions by January 7 and upload the energy pre-diagnosis by January 14, 2027, both at 23:59:59 Brasília time. Include the customer’s constitutive documents, Annex 3 signed by both parties’ legal representatives, proof of authority and technical capacity records."
+    },
+    {
+      "keys": [
+        "deadlineInstant"
+      ],
+      "before": null,
+      "after": "2027-01-15T02:59:59Z"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "deadlineInstant"
+      ],
+      "before": null,
+      "after": "2027-01-15T02:59:59Z"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Closes at 23:59:59. The time zone is not named.",
+      "after": "Submit questions by January 7 and upload the energy pre-diagnosis by January 14, 2027, both at 23:59:59 Brasília time. Include the customer’s constitutive documents, Annex 3 signed by both parties’ legal representatives, proof of authority and technical capacity records."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.neoenergia.com/documents/d/guest/edital-chamada-publica-neoenergia-rev-01",
+          "fields": [
+            "application.note",
+            "application.deadlineInstant"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "Section 3.1 of revision 01 defines Brasília time. The first stage is the energy pre-diagnosis."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.neoenergia.com/documents/d/guest/edital-chamada-publica-neoenergia-rev-01",
+          "title": "Neoenergia public call GEE 001/2026",
+          "checkedOn": "2026-12-24"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "735aef1b2611cb62499ef650a6da5ec580c7718add38d0dd49f5535845954b4f",
+  "sources": [
+    {
+      "url": "https://www.neoenergia.com/documents/d/guest/edital-chamada-publica-neoenergia-rev-01",
+      "title": "Neoenergia public call GEE 001/2026",
+      "checkedOn": "2026-12-24"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        119,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "deadlineInstant"
+          ],
+          "before": null,
+          "after": "2027-01-15T02:59:59Z"
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Closes at 23:59:59. The time zone is not named.",
+          "after": "Submit questions by January 7 and upload the energy pre-diagnosis by January 14, 2027, both at 23:59:59 Brasília time. Include the customer’s constitutive documents, Annex 3 signed by both parties’ legal representatives, proof of authority and technical capacity records."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.neoenergia.com/documents/d/guest/edital-chamada-publica-neoenergia-rev-01",
+              "fields": [
+                "application.note",
+                "application.deadlineInstant"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "Section 3.1 of revision 01 defines Brasília time. The first stage is the energy pre-diagnosis."
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "5d269e495e7ab872dd48f122225cb3763af45503117e6dc4037eca2e2fdfea1b",
+      "afterSha256": "36bf4ac4e44ebbfe85b15e7aa7801a8b9c72e5227fa6e48775705a5cd2956db5"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        119,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.neoenergia.com/documents/d/guest/edital-chamada-publica-neoenergia-rev-01",
+              "title": "Neoenergia public call GEE 001/2026",
+              "checkedOn": "2026-12-24"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "8979c203f029b414c3382bf70535ed682e02cca6b147249a7fa90deddd707de8",
+      "afterSha256": "6255790dddb32e224a926a86cab3875bac5e2a0efd65d3a00f3fbba634f4b3d3"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/supplemental-funders.json": "141a927a2365f6e387699e45ac3b63c9466d10d5d772f989194c3c6bfcc88066"
+  },
+  "expectedFundSha256": "8af241d7bb517f0ede78f46ae9cbdfbe06e29a9e692092658ace55e2134b68d3",
+  "priorFundRecord": {
+    "id": "local-neoenergia-eficiencia",
+    "name": "Neoenergia: energy efficiency call",
+    "displayName": "Neoenergia: energy efficiency call",
+    "program": "Public call for energy efficiency projects, GEE 001/2026",
+    "description": "Neoenergia is a Brazilian electricity group whose distributors must fund energy efficiency for their customers, sometimes including solar.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Clean energy access",
+      "Infrastructure & transportation",
+      "Climate & environment"
+    ],
+    "regions": [
+      "Latin America & Caribbean"
+    ],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://www.neoenergia.com/",
+    "evidenceUrl": "https://www.neoenergia.com/documents/d/guest/edital-chamada-publica-neoenergia-rev-01",
+    "additionalSources": [
+      "https://www.neoenergia.com/web/bahia/w/chamada-publica-eficiência-coelba"
+    ],
+    "sourceUrl": "https://www.neoenergia.com/documents/d/guest/edital-chamada-publica-neoenergia-rev-01",
+    "access": "open",
+    "accessDetail": "Closes at 23:59:59. The time zone is not named.",
+    "amount": "R$600,000 to R$3,000,000 for most projects. Public-sector projects start at R$500,000, and industrial ones can reach R$5,500,000.",
+    "timing": "Closes at 23:59:59. The time zone is not named.",
+    "deadlineDate": "2027-01-14",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-12-21",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "targeted-discovery-2026-12-21",
+      "candidateId": "neoenergia-eficiencia",
+      "upstreamRecordId": null,
+      "aliases": ""
+    },
+    "enrichment": {
+      "sourceRecordId": "local-neoenergia-eficiencia",
+      "researchedOn": "2026-12-21",
+      "name": "Neoenergia: energy efficiency call",
+      "summary": "Neoenergia is a Brazilian electricity group whose distributors must fund energy efficiency for their customers, sometimes including solar.",
+      "themes": [
+        "Clean energy access",
+        "Infrastructure & transportation",
+        "Climate & environment"
+      ],
+      "regions": [
+        "Latin America & Caribbean"
+      ],
+      "programs": [
+        {
+          "id": "neoenergia-eficiencia-energetica-2026",
+          "name": "Public call for energy efficiency projects, GEE 001/2026",
+          "instrument": "mixed",
+          "focus": [
+            "Energy efficiency",
+            "Solar generation"
+          ],
+          "beneficiaries": [
+            "Electricity customers"
+          ],
+          "geography": {
+            "workCountries": [
+              "BR"
+            ],
+            "applicantCountries": [
+              "BR"
+            ],
+            "scope": "Areas served by Coelba, Pernambuco, Cosern, Elektro and Brasília, for their own customers.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Philanthropic nonprofits",
+              "Public bodies",
+              "Companies and other customers on repayable terms"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Legal form: nonprofits need a valid CEBAS charity certificate to avoid repayment.",
+              "Other private applicants repay through a performance contract.",
+              "Be a customer of one of the group's distributors."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "BRL",
+            "min": 600000,
+            "max": 3000000,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "R$600,000 to R$3,000,000 for most projects. Public-sector projects start at R$500,000, and industrial ones can reach R$5,500,000."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://www.neoenergia.com/documents/d/guest/edital-chamada-publica-neoenergia-rev-01",
+            "opensOn": "2026-10-29",
+            "closesOn": "2027-01-14",
+            "deadlineInstant": null,
+            "note": "Closes at 23:59:59. The time zone is not named."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "url": "https://www.neoenergia.com/documents/d/guest/edital-chamada-publica-neoenergia-rev-01",
+              "fields": [
+                "name",
+                "application",
+                "applicants",
+                "geography",
+                "award",
+                "focus"
+              ],
+              "note": "The call gives the dates, the amounts, the CEBAS rule and the performance contract for other applicants.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "url": "https://www.neoenergia.com/web/bahia/w/chamada-publica-eficiência-coelba",
+              "fields": [
+                "application"
+              ],
+              "note": "The Coelba page confirms the closing date.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "The pool for each distributor except Coelba."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.neoenergia.com/documents/d/guest/edital-chamada-publica-neoenergia-rev-01",
+          "title": "Neoenergia public call GEE 001/2026",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.neoenergia.com/web/bahia/w/chamada-publica-eficiência-coelba",
+          "title": "Neoenergia Coelba announcement",
+          "checkedOn": "2026-12-21"
+        }
+      ],
+      "researchNotes": "The projects are large, so this suits hospitals, schools and other certified charities more than small groups.",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Energy efficiency",
+        "Solar"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "summary",
+            "focus"
+          ],
+          "url": "https://www.neoenergia.com/documents/d/guest/edital-chamada-publica-neoenergia-rev-01",
+          "note": "Official source for the funder's identity and focus.",
+          "checkedOn": "2026-12-21"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "neoenergia-eficiencia-energetica-2026"
+  }
+}

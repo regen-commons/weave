@@ -1,0 +1,706 @@
+{
+  "version": 2,
+  "id": "2026-12-24-freshness-203",
+  "fundId": "local-sums-c-uvb",
+  "programId": "sums-c-category-1-2026-2027",
+  "reviewedOn": "2026-12-24",
+  "reason": "Page 6 of the Caribbean administration manual identifies the scheme to register for in the portal.",
+  "changedFields": [
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.note",
+    "unknowns"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 3,
+      "removed": [],
+      "added": [
+        "https://zoek.officielebekendmakingen.nl/stcrt-2025-22437.pdf",
+        "https://www.uitvoeringvanbeleidszw.nl/site/binaries/site-content/collections/documents/subsidies/subsidieregeling-maatschappelijke-initiatieven-trans-atlantisch-slavernijverleden-voor-het-caribisch-deel-van-het-koninkrijk/uitvoeren-en-verantwoorden/handleiding-project-administratie-hpa/hpa-sums-c-1-0.pdf"
+      ]
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Open from November 2, 2026 at 09:00 CET to January 12, 2027 at 17:00 CET. The office warns that periods can change. If demand exceeds the ceiling, a lottery decides.",
+      "after": "Register for SUMS-C under My schemes. Category 1 runs November 2, 2026 at 09:00 CET to January 12, 2027 at 17:00 CET. If demand exceeds the ceiling, a lottery determines processing order."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Open from November 2, 2026 at 09:00 CET to January 12, 2027 at 17:00 CET. The office warns that periods can change. If demand exceeds the ceiling, a lottery decides.",
+      "after": "Register for SUMS-C under My schemes. Category 1 runs November 2, 2026 at 09:00 CET to January 12, 2027 at 17:00 CET. If demand exceeds the ceiling, a lottery determines processing order."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Open from November 2, 2026 at 09:00 CET to January 12, 2027 at 17:00 CET. The office warns that periods can change. If demand exceeds the ceiling, a lottery decides.",
+      "after": "Register for SUMS-C under My schemes. Category 1 runs November 2, 2026 at 09:00 CET to January 12, 2027 at 17:00 CET. If demand exceeds the ceiling, a lottery determines processing order."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 4,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://zoek.officielebekendmakingen.nl/stcrt-2025-22437.pdf",
+          "fields": [
+            "application.note",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "Page 6 of the Caribbean administration manual identifies the scheme to register for in the portal."
+        },
+        {
+          "url": "https://www.uitvoeringvanbeleidszw.nl/site/binaries/site-content/collections/documents/subsidies/subsidieregeling-maatschappelijke-initiatieven-trans-atlantisch-slavernijverleden-voor-het-caribisch-deel-van-het-koninkrijk/uitvoeren-en-verantwoorden/handleiding-project-administratie-hpa/hpa-sums-c-1-0.pdf",
+          "fields": [
+            "application.note",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "Page 6 of the Caribbean administration manual identifies the scheme to register for in the portal."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "unknowns"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        "Check that the portal shows the Caribbean scheme before starting. The Dutch manual specifies SUMS-C. The English directions previously referred to SUMS-NL."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 4,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://zoek.officielebekendmakingen.nl/stcrt-2025-22437.pdf",
+          "title": "Staatscourant 2025, 22437: regulation",
+          "checkedOn": "2026-12-24"
+        },
+        {
+          "url": "https://www.uitvoeringvanbeleidszw.nl/site/binaries/site-content/collections/documents/subsidies/subsidieregeling-maatschappelijke-initiatieven-trans-atlantisch-slavernijverleden-voor-het-caribisch-deel-van-het-koninkrijk/uitvoeren-en-verantwoorden/handleiding-project-administratie-hpa/hpa-sums-c-1-0.pdf",
+          "title": "Subsidy scheme Social Initiatives Transatlantic Slavery Past, Caribbean part of the Kingdom: Category 1 professionalisation, window 2026-2027 (application instructions)",
+          "checkedOn": "2026-12-24"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "37bfb0afe7b3a0431ed8b8e21755fea2b431ea5b3c23d9f6df00e07abbfd0ebb",
+  "sources": [
+    {
+      "url": "https://zoek.officielebekendmakingen.nl/stcrt-2025-22437.pdf",
+      "title": "Staatscourant 2025, 22437: regulation",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "url": "https://www.uitvoeringvanbeleidszw.nl/site/binaries/site-content/collections/documents/subsidies/subsidieregeling-maatschappelijke-initiatieven-trans-atlantisch-slavernijverleden-voor-het-caribisch-deel-van-het-koninkrijk/uitvoeren-en-verantwoorden/handleiding-project-administratie-hpa/hpa-sums-c-1-0.pdf",
+      "title": "Subsidy scheme Social Initiatives Transatlantic Slavery Past, Caribbean part of the Kingdom: Category 1 professionalisation, window 2026-2027 (application instructions)",
+      "checkedOn": "2026-12-24"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        173,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Open from November 2, 2026 at 09:00 CET to January 12, 2027 at 17:00 CET. The office warns that periods can change. If demand exceeds the ceiling, a lottery decides.",
+          "after": "Register for SUMS-C under My schemes. Category 1 runs November 2, 2026 at 09:00 CET to January 12, 2027 at 17:00 CET. If demand exceeds the ceiling, a lottery determines processing order."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 4,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://zoek.officielebekendmakingen.nl/stcrt-2025-22437.pdf",
+              "fields": [
+                "application.note",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "Page 6 of the Caribbean administration manual identifies the scheme to register for in the portal."
+            },
+            {
+              "url": "https://www.uitvoeringvanbeleidszw.nl/site/binaries/site-content/collections/documents/subsidies/subsidieregeling-maatschappelijke-initiatieven-trans-atlantisch-slavernijverleden-voor-het-caribisch-deel-van-het-koninkrijk/uitvoeren-en-verantwoorden/handleiding-project-administratie-hpa/hpa-sums-c-1-0.pdf",
+              "fields": [
+                "application.note",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "Page 6 of the Caribbean administration manual identifies the scheme to register for in the portal."
+            }
+          ]
+        },
+        {
+          "keys": [
+            "unknowns"
+          ],
+          "at": 1,
+          "removed": [],
+          "added": [
+            "Check that the portal shows the Caribbean scheme before starting. The Dutch manual specifies SUMS-C. The English directions previously referred to SUMS-NL."
+          ]
+        }
+      ],
+      "beforeSha256": "028d668f9826278d7c95cdeee107f315a31835ad64c8bf852fad42561da56d3d",
+      "afterSha256": "12c099e7857ad260c81d1262065157d0da99a7d8531e1109f4370b1078101e0a"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        173,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 4,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://zoek.officielebekendmakingen.nl/stcrt-2025-22437.pdf",
+              "title": "Staatscourant 2025, 22437: regulation",
+              "checkedOn": "2026-12-24"
+            },
+            {
+              "url": "https://www.uitvoeringvanbeleidszw.nl/site/binaries/site-content/collections/documents/subsidies/subsidieregeling-maatschappelijke-initiatieven-trans-atlantisch-slavernijverleden-voor-het-caribisch-deel-van-het-koninkrijk/uitvoeren-en-verantwoorden/handleiding-project-administratie-hpa/hpa-sums-c-1-0.pdf",
+              "title": "Subsidy scheme Social Initiatives Transatlantic Slavery Past, Caribbean part of the Kingdom: Category 1 professionalisation, window 2026-2027 (application instructions)",
+              "checkedOn": "2026-12-24"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "10484ea8905d245cc3ea8e77d84663e9908d4497c8b017065a95b4cdfd0aaebb",
+      "afterSha256": "a50b09792df6487c0909d0f3a6b7ecd7cfd68859fafdf5a1039f751cc5e8f06a"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/supplemental-funders.json": "02834c9bee9719d608ae346991fcae78c65ef3c468baf8c6515ada8cf149adbe"
+  },
+  "expectedFundSha256": "a97e36def9023961a861873880a28561cbbfb5950bbdf9480f389298ff896710",
+  "priorFundRecord": {
+    "id": "local-sums-c-uvb",
+    "name": "Uitvoering Van Beleid SZW for the Ministry of the Interior and Kingdom Relations (SUMS-C)",
+    "displayName": "Uitvoering Van Beleid SZW for the Ministry of the Interior and Kingdom Relations (SUMS-C)",
+    "program": "Subsidy scheme Social Initiatives Transatlantic Slavery Past, Caribbean part of the Kingdom: Category 1 professionalisation, window 2026-2027",
+    "description": "The Dutch government's implementation office. It runs the subsidy scheme for social initiatives on the transatlantic slavery past in the Dutch Caribbean on behalf of the Ministry of the Interior and Kingdom Relations.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Community & economic development",
+      "Arts & culture",
+      "Gender & racial equity",
+      "Education & childhood development"
+    ],
+    "regions": [
+      "Latin America & Caribbean"
+    ],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://www.uitvoeringvanbeleidszw.nl/",
+    "evidenceUrl": "https://www.uitvoeringvanbeleidszw.nl/subsidies-en-regelingen/algemene-informatie/subsidieregeling-maatschappelijke-initiatieven-trans-atlantisch-slavernijverleden-voor-het-caribisch-deel-van-het-koninkrijk/english-version",
+    "additionalSources": [
+      "https://www.uitvoeringvanbeleidszw.nl/subsidies-en-regelingen/algemene-informatie/subsidieregeling-maatschappelijke-initiatieven-trans-atlantisch-slavernijverleden-voor-het-caribisch-deel-van-het-koninkrijk/english-version/about-the-subsidy-scheme-social-initiatives-transatlantic-slavery-past-for-the-caribbean-part-of-the-kingdom",
+      "https://zoek.officielebekendmakingen.nl/stcrt-2025-22437.pdf",
+      "https://zoek.officielebekendmakingen.nl/stcrt-2025-37169.pdf"
+    ],
+    "sourceUrl": "https://www.uitvoeringvanbeleidszw.nl/subsidies-en-regelingen/algemene-informatie/subsidieregeling-maatschappelijke-initiatieven-trans-atlantisch-slavernijverleden-voor-het-caribisch-deel-van-het-koninkrijk/english-version",
+    "access": "open",
+    "accessDetail": "Open from November 2, 2026 at 09:00 CET to January 12, 2027 at 17:00 CET. The office warns that periods can change. If demand exceeds the ceiling, a lottery decides.",
+    "amount": "A fixed USD 10,000 per application. The ceiling for this window is a pool of EUR 900,000, or EUR 150,000 per island.",
+    "timing": "Open from November 2, 2026 at 09:00 CET to January 12, 2027 at 17:00 CET. The office warns that periods can change. If demand exceeds the ceiling, a lottery decides.",
+    "deadlineDate": "2027-01-12",
+    "deadlineInstant": "2027-01-12T16:00:00Z",
+    "verifiedOn": "2026-12-21",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "targeted-discovery-2026-12-21",
+      "candidateId": "sums-c-uvb",
+      "upstreamRecordId": null,
+      "aliases": "SUMS-C, UVB"
+    },
+    "enrichment": {
+      "sourceRecordId": "local-sums-c-uvb",
+      "researchedOn": "2026-12-21",
+      "name": "Uitvoering Van Beleid SZW for the Ministry of the Interior and Kingdom Relations (SUMS-C)",
+      "summary": "The Dutch government's implementation office. It runs the subsidy scheme for social initiatives on the transatlantic slavery past in the Dutch Caribbean on behalf of the Ministry of the Interior and Kingdom Relations.",
+      "themes": [
+        "Community & economic development",
+        "Arts & culture",
+        "Gender & racial equity",
+        "Education & childhood development"
+      ],
+      "regions": [
+        "Latin America & Caribbean"
+      ],
+      "programs": [
+        {
+          "id": "sums-c-category-1-2026-2027",
+          "name": "Subsidy scheme Social Initiatives Transatlantic Slavery Past, Caribbean part of the Kingdom: Category 1 professionalisation, window 2026-2027",
+          "instrument": "grant",
+          "focus": [
+            "Board and staff training",
+            "Better administration",
+            "Website development"
+          ],
+          "beneficiaries": [
+            "Descendants of enslaved people",
+            "Island communities"
+          ],
+          "geography": {
+            "workCountries": [
+              "AW",
+              "CW",
+              "SX",
+              "BQ"
+            ],
+            "applicantCountries": [
+              "AW",
+              "CW",
+              "SX",
+              "BQ"
+            ],
+            "scope": "Aruba, Curaçao, Sint Maarten, Bonaire, Saba and Sint Eustatius. The applicant must be established there and the activities must take place there.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Not-for-profit legal entities"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "One application per applicant in a window.",
+              "Work must serve at least one of the scheme's objectives on the slavery past.",
+              "Show, through the articles of association or otherwise, that the organisation works on the scheme's objectives.",
+              "This category can be awarded only once to an applicant."
+            ],
+            "exclusions": [
+              "Natural persons",
+              "Entities established in the European Netherlands"
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": 10000,
+            "max": 10000,
+            "durationMonths": 12,
+            "basis": "current_offer",
+            "note": "A fixed USD 10,000 per application. The ceiling for this window is a pool of EUR 900,000, or EUR 150,000 per island."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://www.mijnuitvoeringvanbeleidszw.nl/",
+            "opensOn": "2026-11-02",
+            "closesOn": "2027-01-12",
+            "deadlineInstant": "2027-01-12T16:00:00Z",
+            "note": "Open from November 2, 2026 at 09:00 CET to January 12, 2027 at 17:00 CET. The office warns that periods can change. If demand exceeds the ceiling, a lottery decides."
+          },
+          "costs": {
+            "supported": [
+              "Courses and training for administrative tasks",
+              "Improving the administrative organisation",
+              "Building or improving the applicant's website"
+            ],
+            "excluded": [
+              "Reparations",
+              "Leasing, durable goods and depreciation",
+              "Licences",
+              "Individual therapy",
+              "General scientific research",
+              "Purchase of real estate or art"
+            ]
+          },
+          "evidence": [
+            {
+              "fields": [
+                "name",
+                "instrument",
+                "focus",
+                "geography",
+                "applicants",
+                "award",
+                "application"
+              ],
+              "url": "https://www.uitvoeringvanbeleidszw.nl/subsidies-en-regelingen/algemene-informatie/subsidieregeling-maatschappelijke-initiatieven-trans-atlantisch-slavernijverleden-voor-het-caribisch-deel-van-het-koninkrijk/english-version/about-the-subsidy-scheme-social-initiatives-transatlantic-slavery-past-for-the-caribbean-part-of-the-kingdom",
+              "note": "Lists eligible applicants, the four categories with amounts and duration, and the application periods.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "fields": [
+                "application",
+                "application.url"
+              ],
+              "url": "https://www.uitvoeringvanbeleidszw.nl/subsidies-en-regelingen/algemene-informatie/subsidieregeling-maatschappelijke-initiatieven-trans-atlantisch-slavernijverleden-voor-het-caribisch-deel-van-het-koninkrijk/english-version",
+              "note": "States the current window and that applications go through the Subsidy Portal.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "fields": [
+                "applicants",
+                "award",
+                "costs"
+              ],
+              "url": "https://zoek.officielebekendmakingen.nl/stcrt-2025-22437.pdf",
+              "note": "The regulation sets the limits per applicant, the ceilings per island, the lottery and the cost rules.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "fields": [
+                "application",
+                "award"
+              ],
+              "url": "https://zoek.officielebekendmakingen.nl/stcrt-2025-37169.pdf",
+              "note": "The amendment to the regulation, with revised periods and ceilings.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "The rules do not say whether a fiscal sponsor may apply for an informal group."
+          ]
+        },
+        {
+          "id": "sums-c-category-4-2027",
+          "name": "Subsidy scheme Social Initiatives Transatlantic Slavery Past, Caribbean part of the Kingdom: Category 4 large-scale initiatives, 2027 window",
+          "instrument": "grant",
+          "focus": [
+            "History and remembrance",
+            "Education",
+            "Exhibitions and performances",
+            "Long-term community impact"
+          ],
+          "beneficiaries": [
+            "Descendants of enslaved people",
+            "Island communities"
+          ],
+          "geography": {
+            "workCountries": [
+              "AW",
+              "CW",
+              "SX",
+              "BQ"
+            ],
+            "applicantCountries": [
+              "AW",
+              "CW",
+              "SX",
+              "BQ"
+            ],
+            "scope": "Aruba, Curaçao, Sint Maarten, Bonaire, Saba and Sint Eustatius. The applicant must be established there and the activities must take place there.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Not-for-profit legal entities"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "One application per applicant in a window.",
+              "Work must serve at least one of the scheme's objectives on the slavery past.",
+              "Projects must benefit descendants of enslaved people.",
+              "Only projects with a lasting effect or a wide reach qualify."
+            ],
+            "exclusions": [
+              "Natural persons",
+              "Entities established in the European Netherlands"
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": 125000,
+            "max": 500000,
+            "durationMonths": 48,
+            "basis": "current_offer",
+            "note": "USD 125,000 to 500,000 per application. The ceiling is a pool of EUR 6.6 million, or EUR 1.1 million per island."
+          },
+          "application": {
+            "route": "future",
+            "url": "https://www.mijnuitvoeringvanbeleidszw.nl/",
+            "opensOn": "2027-04-01",
+            "closesOn": "2027-06-07",
+            "deadlineInstant": null,
+            "note": "Announced window from April 1, 2027 at 09:00 to June 7, 2027 at 17:00, Netherlands time. The scheme page gives the 2027 times in CEST while the regulation says CET, so no exact instant is recorded. The office warns that periods can change."
+          },
+          "costs": {
+            "supported": [
+              "Staff and volunteer time at fixed rates",
+              "External costs",
+              "Auditor costs"
+            ],
+            "excluded": [
+              "Reparations",
+              "Leasing, durable goods and depreciation",
+              "Licences",
+              "Individual therapy",
+              "General scientific research",
+              "Purchase of real estate or art",
+              "Training costs"
+            ]
+          },
+          "evidence": [
+            {
+              "fields": [
+                "name",
+                "instrument",
+                "focus",
+                "geography",
+                "applicants",
+                "award",
+                "application"
+              ],
+              "url": "https://www.uitvoeringvanbeleidszw.nl/subsidies-en-regelingen/algemene-informatie/subsidieregeling-maatschappelijke-initiatieven-trans-atlantisch-slavernijverleden-voor-het-caribisch-deel-van-het-koninkrijk/english-version/about-the-subsidy-scheme-social-initiatives-transatlantic-slavery-past-for-the-caribbean-part-of-the-kingdom",
+              "note": "Lists eligible applicants, the four categories with amounts and duration, and the application periods.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "fields": [
+                "application",
+                "application.url"
+              ],
+              "url": "https://www.uitvoeringvanbeleidszw.nl/subsidies-en-regelingen/algemene-informatie/subsidieregeling-maatschappelijke-initiatieven-trans-atlantisch-slavernijverleden-voor-het-caribisch-deel-van-het-koninkrijk/english-version",
+              "note": "States the current window and that applications go through the Subsidy Portal.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "fields": [
+                "applicants",
+                "award",
+                "costs"
+              ],
+              "url": "https://zoek.officielebekendmakingen.nl/stcrt-2025-22437.pdf",
+              "note": "The regulation sets the limits per applicant, the ceilings per island, the lottery and the cost rules.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "fields": [
+                "application",
+                "award"
+              ],
+              "url": "https://zoek.officielebekendmakingen.nl/stcrt-2025-37169.pdf",
+              "note": "The amendment to the regulation, with revised periods and ceilings.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "Official sources disagree on the timezone of the 2027 window."
+          ]
+        },
+        {
+          "id": "sums-c-category-3-2027",
+          "name": "Subsidy scheme Social Initiatives Transatlantic Slavery Past, Caribbean part of the Kingdom: Category 3 medium-sized initiatives, 2027 window",
+          "instrument": "grant",
+          "focus": [
+            "History and remembrance",
+            "Education",
+            "Exhibitions and performances",
+            "Events and dialogue"
+          ],
+          "beneficiaries": [
+            "Descendants of enslaved people",
+            "Island communities"
+          ],
+          "geography": {
+            "workCountries": [
+              "AW",
+              "CW",
+              "SX",
+              "BQ"
+            ],
+            "applicantCountries": [
+              "AW",
+              "CW",
+              "SX",
+              "BQ"
+            ],
+            "scope": "Aruba, Curaçao, Sint Maarten, Bonaire, Saba and Sint Eustatius. The applicant must be established there and the activities must take place there.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Not-for-profit legal entities"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "One application per applicant in a window.",
+              "Work must serve at least one of the scheme's objectives on the slavery past.",
+              "Projects must benefit descendants of enslaved people."
+            ],
+            "exclusions": [
+              "Natural persons",
+              "Entities established in the European Netherlands"
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": 25000,
+            "max": 125000,
+            "durationMonths": 48,
+            "basis": "current_offer",
+            "note": "USD 25,000 to 125,000 per application. The ceiling is a pool of EUR 3.6 million, or EUR 600,000 per island."
+          },
+          "application": {
+            "route": "future",
+            "url": "https://www.mijnuitvoeringvanbeleidszw.nl/",
+            "opensOn": "2027-06-01",
+            "closesOn": "2027-07-29",
+            "deadlineInstant": null,
+            "note": "Announced window from June 1, 2027 at 09:00 to July 29, 2027 at 17:00, Netherlands time. The scheme page gives the 2027 times in CEST while the regulation says CET, so no exact instant is recorded. The office warns that periods can change."
+          },
+          "costs": {
+            "supported": [
+              "Staff and volunteer time at fixed rates",
+              "External costs"
+            ],
+            "excluded": [
+              "Reparations",
+              "Leasing, durable goods and depreciation",
+              "Licences",
+              "Individual therapy",
+              "General scientific research",
+              "Purchase of real estate or art",
+              "Training costs"
+            ]
+          },
+          "evidence": [
+            {
+              "fields": [
+                "name",
+                "instrument",
+                "focus",
+                "geography",
+                "applicants",
+                "award",
+                "application"
+              ],
+              "url": "https://www.uitvoeringvanbeleidszw.nl/subsidies-en-regelingen/algemene-informatie/subsidieregeling-maatschappelijke-initiatieven-trans-atlantisch-slavernijverleden-voor-het-caribisch-deel-van-het-koninkrijk/english-version/about-the-subsidy-scheme-social-initiatives-transatlantic-slavery-past-for-the-caribbean-part-of-the-kingdom",
+              "note": "Lists eligible applicants, the four categories with amounts and duration, and the application periods.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "fields": [
+                "application",
+                "application.url"
+              ],
+              "url": "https://www.uitvoeringvanbeleidszw.nl/subsidies-en-regelingen/algemene-informatie/subsidieregeling-maatschappelijke-initiatieven-trans-atlantisch-slavernijverleden-voor-het-caribisch-deel-van-het-koninkrijk/english-version",
+              "note": "States the current window and that applications go through the Subsidy Portal.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "fields": [
+                "applicants",
+                "award",
+                "costs"
+              ],
+              "url": "https://zoek.officielebekendmakingen.nl/stcrt-2025-22437.pdf",
+              "note": "The regulation sets the limits per applicant, the ceilings per island, the lottery and the cost rules.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "fields": [
+                "application",
+                "award"
+              ],
+              "url": "https://zoek.officielebekendmakingen.nl/stcrt-2025-37169.pdf",
+              "note": "The amendment to the regulation, with revised periods and ceilings.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "Official sources disagree on the timezone of the 2027 window."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.uitvoeringvanbeleidszw.nl/subsidies-en-regelingen/algemene-informatie/subsidieregeling-maatschappelijke-initiatieven-trans-atlantisch-slavernijverleden-voor-het-caribisch-deel-van-het-koninkrijk/english-version",
+          "title": "SUMS-C, English version",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.uitvoeringvanbeleidszw.nl/subsidies-en-regelingen/algemene-informatie/subsidieregeling-maatschappelijke-initiatieven-trans-atlantisch-slavernijverleden-voor-het-caribisch-deel-van-het-koninkrijk/english-version/about-the-subsidy-scheme-social-initiatives-transatlantic-slavery-past-for-the-caribbean-part-of-the-kingdom",
+          "title": "About the subsidy scheme SUMS-C",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://zoek.officielebekendmakingen.nl/stcrt-2025-22437.pdf",
+          "title": "Staatscourant 2025, 22437: regulation",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://zoek.officielebekendmakingen.nl/stcrt-2025-37169.pdf",
+          "title": "Staatscourant 2025, 37169: amendment",
+          "checkedOn": "2026-12-21"
+        }
+      ],
+      "researchNotes": "Read the English overview and scheme pages, the regulation and its amendment. Category 2 next opens in January 2028, outside the search period, so it is not recorded.",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Slavery past",
+        "Community history",
+        "Organisational capacity",
+        "Education and arts"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "summary",
+            "focus"
+          ],
+          "url": "https://www.uitvoeringvanbeleidszw.nl/subsidies-en-regelingen/algemene-informatie/subsidieregeling-maatschappelijke-initiatieven-trans-atlantisch-slavernijverleden-voor-het-caribisch-deel-van-het-koninkrijk/english-version",
+          "note": "Official source for the funder's identity and focus.",
+          "checkedOn": "2026-12-21"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "sums-c-category-1-2026-2027"
+  }
+}

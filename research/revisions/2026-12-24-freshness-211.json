@@ -1,0 +1,815 @@
+{
+  "version": 2,
+  "id": "2026-12-24-freshness-211",
+  "fundId": "local-national-indigenous-australians-agency",
+  "programId": "naidoc-local-grants-small-2027",
+  "reviewedOn": "2026-12-24",
+  "reason": "NIAA publishes the grant guidelines outside GrantConnect and warns of an outage from December 24 to January 3.",
+  "changedFields": [
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.note",
+    "unknowns"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 10,
+      "removed": [],
+      "added": [
+        "https://www.niaa.gov.au/sites/default/files/documents/2026-12/2027-NAIDOC-Grants-Small-Scale-Grant-Opportunity-Guidelines.pdf"
+      ]
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Apply through GrantConnect by 3:00 pm Canberra time on 14 January 2027. GrantConnect is offline from 24 December 2026 to 3 January 2027.",
+      "after": "Use the small-scale form. GrantConnect is offline from 5 p.m. December 24 to 5 p.m. January 3. Send questions by January 8. Apply by January 14, 2027 at 3 p.m. AEDT. For joint or auspiced applications, include a signed and dated support letter on each partner’s letterhead."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Apply through GrantConnect by 3:00 pm Canberra time on 14 January 2027. GrantConnect is offline from 24 December 2026 to 3 January 2027.",
+      "after": "Use the small-scale form. GrantConnect is offline from 5 p.m. December 24 to 5 p.m. January 3. Send questions by January 8. Apply by January 14, 2027 at 3 p.m. AEDT. For joint or auspiced applications, include a signed and dated support letter on each partner’s letterhead."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Apply through GrantConnect by 3:00 pm Canberra time on 14 January 2027. GrantConnect is offline from 24 December 2026 to 3 January 2027.",
+      "after": "Use the small-scale form. GrantConnect is offline from 5 p.m. December 24 to 5 p.m. January 3. Send questions by January 8. Apply by January 14, 2027 at 3 p.m. AEDT. For joint or auspiced applications, include a signed and dated support letter on each partner’s letterhead."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.niaa.gov.au/news-and-media/2027-naidoc-local-grants-opportunity",
+          "fields": [
+            "application.note",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "NIAA publishes the grant guidelines outside GrantConnect and warns of an outage from December 24 to January 3."
+        },
+        {
+          "url": "https://www.niaa.gov.au/sites/default/files/documents/2026-12/2027-NAIDOC-Grants-Small-Scale-Grant-Opportunity-Guidelines.pdf",
+          "fields": [
+            "application.note",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "NIAA publishes the grant guidelines outside GrantConnect and warns of an outage from December 24 to January 3."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "unknowns"
+      ],
+      "at": 0,
+      "removed": [
+        "The guideline documents on GrantConnect need a free login, so they were not read. Check them for full eligibility and costs."
+      ],
+      "added": [
+        "The outage notice gives no time zone for service restoration. Check the form when the portal reopens."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 11,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.niaa.gov.au/sites/default/files/documents/2026-12/2027-NAIDOC-Grants-Small-Scale-Grant-Opportunity-Guidelines.pdf",
+          "title": "NAIDOC Local Grants: small-scale, 2027 (guidelines)",
+          "checkedOn": "2026-12-24"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "1f0463914bd99b2908bb66bead9d5e364dc66ec23030f5e1bbd8fd647ae62356",
+  "sources": [
+    {
+      "url": "https://www.niaa.gov.au/news-and-media/2027-naidoc-local-grants-opportunity",
+      "title": "NAIDOC Local Grants: small-scale, 2027",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "url": "https://www.niaa.gov.au/sites/default/files/documents/2026-12/2027-NAIDOC-Grants-Small-Scale-Grant-Opportunity-Guidelines.pdf",
+      "title": "NAIDOC Local Grants: small-scale, 2027 (guidelines)",
+      "checkedOn": "2026-12-24"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        319,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Apply through GrantConnect by 3:00 pm Canberra time on 14 January 2027. GrantConnect is offline from 24 December 2026 to 3 January 2027.",
+          "after": "Use the small-scale form. GrantConnect is offline from 5 p.m. December 24 to 5 p.m. January 3. Send questions by January 8. Apply by January 14, 2027 at 3 p.m. AEDT. For joint or auspiced applications, include a signed and dated support letter on each partner’s letterhead."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.niaa.gov.au/news-and-media/2027-naidoc-local-grants-opportunity",
+              "fields": [
+                "application.note",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "NIAA publishes the grant guidelines outside GrantConnect and warns of an outage from December 24 to January 3."
+            },
+            {
+              "url": "https://www.niaa.gov.au/sites/default/files/documents/2026-12/2027-NAIDOC-Grants-Small-Scale-Grant-Opportunity-Guidelines.pdf",
+              "fields": [
+                "application.note",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "NIAA publishes the grant guidelines outside GrantConnect and warns of an outage from December 24 to January 3."
+            }
+          ]
+        },
+        {
+          "keys": [
+            "unknowns"
+          ],
+          "at": 0,
+          "removed": [
+            "The guideline documents on GrantConnect need a free login, so they were not read. Check them for full eligibility and costs."
+          ],
+          "added": [
+            "The outage notice gives no time zone for service restoration. Check the form when the portal reopens."
+          ]
+        }
+      ],
+      "beforeSha256": "05d1f1a21e14a056a7445a37a344ae18fa523ac32e910fcfc8b682c79f7d42d1",
+      "afterSha256": "85ffb6cd89b04cc7de60af6a4f5b1dec8e6e7693e70c6c8b888778627b5a01f2"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        319,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 11,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.niaa.gov.au/sites/default/files/documents/2026-12/2027-NAIDOC-Grants-Small-Scale-Grant-Opportunity-Guidelines.pdf",
+              "title": "NAIDOC Local Grants: small-scale, 2027 (guidelines)",
+              "checkedOn": "2026-12-24"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "eea354b51fb19d57e2ecc1ec4059a4e13cba2501f2e801bb1fa630e0a19ea93c",
+      "afterSha256": "b03b755b1ea928162e0eadfc3d4ec64775e8e3d5e6bbaaba224ad16154e12ff5"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/supplemental-funders.json": "c40404709e884a150dcc378fe1a1b91254d379c142a2b49bd704f7d1bac2dc94"
+  },
+  "expectedFundSha256": "272e879182499cab6d53903ee18fccf9fd6b5a734bb31bfcb2108fc80560290b",
+  "priorFundRecord": {
+    "id": "local-national-indigenous-australians-agency",
+    "name": "National Indigenous Australians Agency",
+    "displayName": "National Indigenous Australians Agency",
+    "program": "NAIDOC Local Grants: small-scale, 2027",
+    "description": "Australian Government agency for Aboriginal and Torres Strait Islander affairs. It funds community events, jobs in remote places, native title bodies and proposals brought by communities.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Community & economic development",
+      "Indigenous rights",
+      "Employment & livelihoods",
+      "Arts & culture"
+    ],
+    "regions": [
+      "Oceania"
+    ],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://www.niaa.gov.au/",
+    "evidenceUrl": "https://www.grants.gov.au/Go/Show?GoUuid=793841ee-1e10-4eeb-a221-d7c007e104c9",
+    "additionalSources": [
+      "https://www.niaa.gov.au/news-and-media/2027-naidoc-local-grants-opportunity",
+      "https://www.grants.gov.au/Go/Show?GoUuid=cadb5ecd-3685-4165-b282-027853b38c96",
+      "https://www.grants.gov.au/Go/Show?GoUuid=850431c9-f526-4a87-8284-b048bad08644",
+      "https://www.niaa.gov.au/our-work/employment-and-economic-development/remote-jobs",
+      "https://www.niaa.gov.au/sites/default/files/documents/2026-11/RJED-Checklist-for-Employers.pdf",
+      "https://www.niaa.gov.au/sites/default/files/documents/2026-11/What-is-the-Community-Jobs-and-Business-Fund-%28CJBF%29.pdf",
+      "https://www.grants.gov.au/Go/Show?GoUuid=118f5ebd-72ce-4b49-8cbc-80d47cd6487d",
+      "https://www.grants.gov.au/Go/Show?GoUuid=af51f2f8-e3e3-4628-9a9d-ab0607ca11e8",
+      "https://www.niaa.gov.au/news-and-media/2027-naidoc-local-grants-opportunity",
+      "https://www.niaa.gov.au/sites/default/files/documents/2026-12/2027-NAIDOC-Grants-Large-Scale-Grants-Grant-Opportunity-Guidelines.pdf"
+    ],
+    "sourceUrl": "https://www.grants.gov.au/Go/Show?GoUuid=793841ee-1e10-4eeb-a221-d7c007e104c9",
+    "access": "open",
+    "accessDetail": "Apply through GrantConnect by 3:00 pm Canberra time on 14 January 2027. GrantConnect is offline from 24 December 2026 to 3 January 2027.",
+    "amount": "Stream One gives educational institutions $1,000 to $1,500. Stream Two gives other applicants up to $10,000. The $3.5 million pool also covers the large-scale stream. Grants are a contribution, not full event costs.",
+    "timing": "Apply through GrantConnect by 3:00 pm Canberra time on 14 January 2027. GrantConnect is offline from 24 December 2026 to 3 January 2027.",
+    "deadlineDate": "2027-01-14",
+    "deadlineInstant": "2027-01-14T04:00:00Z",
+    "verifiedOn": "2026-12-21",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "targeted-discovery-2026-12-21",
+      "candidateId": "national-indigenous-australians-agency",
+      "upstreamRecordId": null,
+      "aliases": ""
+    },
+    "enrichment": {
+      "sourceRecordId": "local-national-indigenous-australians-agency",
+      "researchedOn": "2026-12-21",
+      "name": "National Indigenous Australians Agency",
+      "summary": "Australian Government agency for Aboriginal and Torres Strait Islander affairs. It funds community events, jobs in remote places, native title bodies and proposals brought by communities.",
+      "themes": [
+        "Community & economic development",
+        "Indigenous rights",
+        "Employment & livelihoods",
+        "Arts & culture"
+      ],
+      "regions": [
+        "Oceania"
+      ],
+      "programs": [
+        {
+          "id": "naidoc-local-grants-small-2027",
+          "name": "NAIDOC Local Grants: small-scale, 2027",
+          "instrument": "grant",
+          "focus": [
+            "First Nations culture",
+            "Community events"
+          ],
+          "beneficiaries": [
+            "Aboriginal and Torres Strait Islander communities"
+          ],
+          "geography": {
+            "workCountries": [
+              "AU"
+            ],
+            "applicantCountries": [
+              "AU"
+            ],
+            "scope": "Activities in any Australian state or territory.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Aboriginal and Torres Strait Islander corporations",
+              "Incorporated associations",
+              "Cooperatives",
+              "Companies",
+              "Local governments",
+              "Partnerships and sole traders",
+              "Schools and other educational institutions"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Hold an Australian Business Number (exemptions may apply) and an account with an Australian financial institution.",
+              "Run an activity that celebrates First Nations histories and cultures around NAIDOC Week, 4 to 11 July 2027.",
+              "Non-Indigenous organisations must have support from their local First Nations community. A letter of support is strongly encouraged.",
+              "Partnerships and sole traders must provide a letter of support."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "AUD",
+            "min": 1000,
+            "max": 10000,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "Stream One gives educational institutions $1,000 to $1,500. Stream Two gives other applicants up to $10,000. The $3.5 million pool also covers the large-scale stream. Grants are a contribution, not full event costs."
+          },
+          "application": {
+            "route": "open",
+            "opensOn": "2026-11-30",
+            "closesOn": "2027-01-14",
+            "deadlineInstant": "2027-01-14T04:00:00Z",
+            "url": "https://www.grants.gov.au/Go/Show?GoUuid=793841ee-1e10-4eeb-a221-d7c007e104c9",
+            "note": "Apply through GrantConnect by 3:00 pm Canberra time on 14 January 2027. GrantConnect is offline from 24 December 2026 to 3 January 2027."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "url": "https://www.grants.gov.au/Go/Show?GoUuid=793841ee-1e10-4eeb-a221-d7c007e104c9",
+              "fields": [
+                "name",
+                "instrument",
+                "focus",
+                "geography",
+                "applicants",
+                "award",
+                "application"
+              ],
+              "note": "Listing GO8756 gives the streams, amounts, eligible entity types, preference for Indigenous organisations and the closing time.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "url": "https://www.niaa.gov.au/news-and-media/2027-naidoc-local-grants-opportunity",
+              "fields": [
+                "application",
+                "award"
+              ],
+              "note": "The agency's news page announces the 2027 round and links to both opportunities.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "The guideline documents on GrantConnect need a free login, so they were not read. Check them for full eligibility and costs."
+          ]
+        },
+        {
+          "id": "naidoc-local-grants-large-2027",
+          "name": "NAIDOC Local Grants: large-scale, 2027",
+          "instrument": "grant",
+          "focus": [
+            "First Nations culture",
+            "Regional events"
+          ],
+          "beneficiaries": [
+            "Aboriginal and Torres Strait Islander communities"
+          ],
+          "geography": {
+            "workCountries": [
+              "AU"
+            ],
+            "applicantCountries": [
+              "AU"
+            ],
+            "scope": "Activities in any Australian state or territory.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Aboriginal and Torres Strait Islander corporations",
+              "Incorporated associations",
+              "Cooperatives",
+              "Companies",
+              "Local governments",
+              "Partnerships and sole traders"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Hold an Australian Business Number (exemptions may apply) and an account with an Australian financial institution.",
+              "Run an activity that celebrates First Nations histories and cultures around NAIDOC Week, 4 to 11 July 2027.",
+              "Non-Indigenous organisations must have support from their local First Nations community. A letter of support is strongly encouraged.",
+              "Partnerships and sole traders must provide a letter of support."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "AUD",
+            "min": 10000,
+            "max": null,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "$10,000 or more. Up to $500,000 in total is set aside for a small number of grants above $25,000, so most awards will be smaller."
+          },
+          "application": {
+            "route": "open",
+            "opensOn": "2026-11-30",
+            "closesOn": "2027-01-14",
+            "deadlineInstant": "2027-01-14T04:00:00Z",
+            "url": "https://www.grants.gov.au/Go/Show?GoUuid=cadb5ecd-3685-4165-b282-027853b38c96",
+            "note": "Use the large-scale form. GrantConnect is offline from 5 p.m. December 24 to 5 p.m. January 3. Send questions by January 8. Apply by January 14, 2027 at 3 p.m. AEDT. For joint or auspiced applications, include a signed and dated support letter on each partner’s letterhead. Applicants without an existing NIAA grant agreement must attach recent financial statements."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "url": "https://www.grants.gov.au/Go/Show?GoUuid=cadb5ecd-3685-4165-b282-027853b38c96",
+              "fields": [
+                "name",
+                "instrument",
+                "focus",
+                "geography",
+                "applicants",
+                "award",
+                "application"
+              ],
+              "note": "Listing GO8757 describes Stream Three, the eligible entity types, the limited money for grants above $25,000 and the closing time.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "url": "https://www.niaa.gov.au/news-and-media/2027-naidoc-local-grants-opportunity",
+              "fields": [
+                "application"
+              ],
+              "note": "The agency's news page announces the 2027 round.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "url": "https://www.niaa.gov.au/news-and-media/2027-naidoc-local-grants-opportunity",
+              "fields": [
+                "application.note",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "NIAA publishes the grant guidelines outside GrantConnect and warns of an outage from December 24 to January 3."
+            },
+            {
+              "url": "https://www.niaa.gov.au/sites/default/files/documents/2026-12/2027-NAIDOC-Grants-Large-Scale-Grants-Grant-Opportunity-Guidelines.pdf",
+              "fields": [
+                "application.note",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "NIAA publishes the grant guidelines outside GrantConnect and warns of an outage from December 24 to January 3."
+            }
+          ],
+          "unknowns": [
+            "The outage notice gives no time zone for service restoration. Check the form when the portal reopens.",
+            "No fixed maximum for a single large grant was confirmed."
+          ]
+        },
+        {
+          "id": "remote-jobs-economic-development-round-4",
+          "name": "Remote Jobs and Economic Development Program: Round 4",
+          "instrument": "grant",
+          "focus": [
+            "Remote employment",
+            "Community enterprise"
+          ],
+          "beneficiaries": [
+            "Job seekers in remote Australia"
+          ],
+          "geography": {
+            "workCountries": [
+              "AU"
+            ],
+            "applicantCountries": [
+              "AU"
+            ],
+            "scope": "Jobs in remote parts of New South Wales, South Australia, Western Australia, Queensland and the Northern Territory.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Employers in remote communities",
+              "Community organisations"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Create new entry-level jobs for people in or eligible for Remote Australia Employment Services.",
+              "Show that the community was consulted and supports the jobs.",
+              "Submit a separate application for each agency region.",
+              "The Community Jobs and Business Fund stream can only be requested together with Job Creation."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "AUD",
+            "min": null,
+            "max": null,
+            "durationMonths": 36,
+            "basis": "not_stated",
+            "note": "No amount per grant is shown. The pool is $56 million over three years."
+          },
+          "application": {
+            "route": "open",
+            "opensOn": "2026-10-28",
+            "closesOn": "2027-03-17",
+            "deadlineInstant": "2027-03-17T04:00:00Z",
+            "url": "https://www.grants.gov.au/Go/Show?GoUuid=850431c9-f526-4a87-8284-b048bad08644",
+            "note": "Apply through GrantConnect by 3:00 pm Canberra time on 17 March 2027. Employers with up to 50 staff may ask for grant writing support."
+          },
+          "costs": {
+            "supported": [
+              "Wages, superannuation and leave",
+              "Equipment, infrastructure, training, on-costs and overheads tied to the new jobs"
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "url": "https://www.grants.gov.au/Go/Show?GoUuid=850431c9-f526-4a87-8284-b048bad08644",
+              "fields": [
+                "name",
+                "instrument",
+                "geography",
+                "award",
+                "application",
+                "applicants"
+              ],
+              "note": "Listing GO8693 gives the two streams, the states covered, the $56 million pool, the three-year period and the closing time.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "url": "https://www.niaa.gov.au/our-work/employment-and-economic-development/remote-jobs",
+              "fields": [
+                "application"
+              ],
+              "note": "The program page confirms the round closes on 17 March 2027.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "url": "https://www.niaa.gov.au/sites/default/files/documents/2026-11/RJED-Checklist-for-Employers.pdf",
+              "fields": [
+                "applicants",
+                "application"
+              ],
+              "note": "The employer checklist sets out community engagement evidence, the timeline and grant writing support.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "url": "https://www.niaa.gov.au/sites/default/files/documents/2026-11/What-is-the-Community-Jobs-and-Business-Fund-%28CJBF%29.pdf",
+              "fields": [
+                "costs",
+                "award"
+              ],
+              "note": "The fact sheet lists what the Community Jobs and Business Fund covers.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "The guideline documents on GrantConnect need a free login, so they were not read. Check them for full eligibility and costs.",
+            "The full list of eligible organisation types and any limit per job sits in the guidelines."
+          ]
+        },
+        {
+          "id": "pbc-strategic-projects",
+          "name": "Prescribed Body Corporate (PBC) Strategic Projects",
+          "instrument": "grant",
+          "focus": [
+            "Native title",
+            "Land use decisions",
+            "Economic development"
+          ],
+          "beneficiaries": [
+            "Native title holders"
+          ],
+          "geography": {
+            "workCountries": [
+              "AU"
+            ],
+            "applicantCountries": [
+              "AU"
+            ],
+            "scope": "Australia-wide.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Prescribed Bodies Corporate",
+              "Traditional Owner Group Entities",
+              "Traditional Owner Corporations",
+              "Other eligible organisations"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Discuss the proposed activity with the local agency regional office before applying."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "AUD",
+            "min": 50000,
+            "max": 750000,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "$50,000 to $750,000 per grant, from a pool of $79.77 million."
+          },
+          "application": {
+            "route": "open",
+            "opensOn": "2026-07-30",
+            "closesOn": "2029-06-30",
+            "deadlineInstant": "2029-06-30T13:30:00Z",
+            "url": "https://www.grants.gov.au/Go/Show?GoUuid=118f5ebd-72ce-4b49-8cbc-80d47cd6487d",
+            "note": "Open, non-competitive. Talk to the regional office first, then apply through GrantConnect. Closes 11:30 pm Canberra time on 30 June 2029."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "url": "https://www.grants.gov.au/Go/Show?GoUuid=118f5ebd-72ce-4b49-8cbc-80d47cd6487d",
+              "fields": [
+                "name",
+                "instrument",
+                "focus",
+                "geography",
+                "applicants",
+                "award",
+                "application"
+              ],
+              "note": "Listing GO8542 gives the purpose, eligible bodies, grant range, pool and the required regional office discussion.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "The guideline documents on GrantConnect need a free login, so they were not read. Check them for full eligibility and costs."
+          ]
+        },
+        {
+          "id": "agency-collaborates-community-initiated",
+          "name": "Agency Collaborates: Community Initiated",
+          "instrument": "grant",
+          "focus": [
+            "Community-led proposals",
+            "First Nations development"
+          ],
+          "beneficiaries": [
+            "Aboriginal and Torres Strait Islander people"
+          ],
+          "geography": {
+            "workCountries": [
+              "AU"
+            ],
+            "applicantCountries": [
+              "AU"
+            ],
+            "scope": "Australia-wide.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Organisations invited after a discussion with the agency"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Discuss the proposal with the local regional office first.",
+              "Be invited to apply and receive a grant opportunity number.",
+              "Develop the proposal with the people it is meant to help, for a need with no other current funding."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "not_stated",
+            "note": ""
+          },
+          "application": {
+            "route": "inquiry",
+            "opensOn": null,
+            "closesOn": "2028-06-30",
+            "deadlineInstant": null,
+            "url": "https://www.grants.gov.au/Go/Show?GoUuid=af51f2f8-e3e3-4628-9a9d-ab0607ca11e8",
+            "note": "Raise an idea at any time with a regional office. Applications are by invitation. The opportunity runs to 30 June 2028."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "url": "https://www.grants.gov.au/Go/Show?GoUuid=af51f2f8-e3e3-4628-9a9d-ab0607ca11e8",
+              "fields": [
+                "name",
+                "instrument",
+                "focus",
+                "geography",
+                "applicants",
+                "award",
+                "application"
+              ],
+              "note": "Listing GO4984 says proposals can be discussed at any time and that the agency may then invite an application. It shows no amount.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "The guideline documents on GrantConnect need a free login, so they were not read. Check them for full eligibility and costs.",
+            "No grant size is published on the listing."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.grants.gov.au/Go/Show?GoUuid=793841ee-1e10-4eeb-a221-d7c007e104c9",
+          "title": "NAIDOC Local Grants: small-scale, 2027",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.niaa.gov.au/news-and-media/2027-naidoc-local-grants-opportunity",
+          "title": "NAIDOC Local Grants: small-scale, 2027",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.grants.gov.au/Go/Show?GoUuid=cadb5ecd-3685-4165-b282-027853b38c96",
+          "title": "NAIDOC Local Grants: large-scale, 2027",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.grants.gov.au/Go/Show?GoUuid=850431c9-f526-4a87-8284-b048bad08644",
+          "title": "Remote Jobs and Economic Development Program: Round 4",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.niaa.gov.au/our-work/employment-and-economic-development/remote-jobs",
+          "title": "Remote Jobs and Economic Development Program: Round 4",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.niaa.gov.au/sites/default/files/documents/2026-11/RJED-Checklist-for-Employers.pdf",
+          "title": "Remote Jobs and Economic Development Program: Round 4",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.niaa.gov.au/sites/default/files/documents/2026-11/What-is-the-Community-Jobs-and-Business-Fund-%28CJBF%29.pdf",
+          "title": "Remote Jobs and Economic Development Program: Round 4",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.grants.gov.au/Go/Show?GoUuid=118f5ebd-72ce-4b49-8cbc-80d47cd6487d",
+          "title": "Prescribed Body Corporate (PBC) Strategic Projects",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.grants.gov.au/Go/Show?GoUuid=af51f2f8-e3e3-4628-9a9d-ab0607ca11e8",
+          "title": "Agency Collaborates: Community Initiated",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.niaa.gov.au/news-and-media/2027-naidoc-local-grants-opportunity",
+          "title": "NAIDOC Local Grants: small-scale, 2027",
+          "checkedOn": "2026-12-24"
+        },
+        {
+          "url": "https://www.niaa.gov.au/sites/default/files/documents/2026-12/2027-NAIDOC-Grants-Large-Scale-Grants-Grant-Opportunity-Guidelines.pdf",
+          "title": "NAIDOC Local Grants: large-scale, 2027 (guidelines)",
+          "checkedOn": "2026-12-24"
+        }
+      ],
+      "researchNotes": "Read each GrantConnect listing and the agency's own pages on 21 December 2026. Guidelines behind the GrantConnect login were not opened.",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "First Nations communities",
+        "Remote employment",
+        "Native title",
+        "Cultural events"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "summary",
+            "focus"
+          ],
+          "url": "https://www.grants.gov.au/Go/Show?GoUuid=793841ee-1e10-4eeb-a221-d7c007e104c9",
+          "note": "Official source for the funder's identity and focus.",
+          "checkedOn": "2026-12-21"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "naidoc-local-grants-small-2027"
+  }
+}

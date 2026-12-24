@@ -1892,16 +1892,16 @@
               "min": null,
               "max": null,
               "durationMonths": null,
-              "basis": "current_offer",
+              "basis": "historical",
               "note": "No formal minimum or maximum. USD 25,000–50,000 per year is anticipated size, not eligibility bounds; usually one or two years."
             },
             "application": {
-              "route": "open",
+              "route": "closed",
               "url": "https://cfhfoundation.grantsmanagement08.com/",
               "opensOn": "2026-10-15",
               "closesOn": "2026-12-22",
               "deadlineInstant": null,
-              "note": "Use a GMA account and the access code in the instructions. Submit a concept October 15 to December 22 or May 1 to June 15. Weekend and US holiday deadlines move to the next business day. Full proposals are by invitation. No cutoff hour or time zone is stated."
+              "note": "The October 15 to December 22 concept window has closed. Only invited applicants may submit a full proposal. Check the published calendar before starting a new concept. The cutoff hour and time zone were not specified."
             },
             "costs": {
               "supported": [],
@@ -1962,11 +1962,23 @@
                 ],
                 "checkedOn": "2026-12-17",
                 "note": "Sponsors should lead when used. The FAQ gives a 12-month interval between concepts and a country income test."
+              },
+              {
+                "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
+                "fields": [
+                  "application.note",
+                  "application.route",
+                  "award.basis",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The foundation’s published December 22 cutoff for concepts has passed. Full proposals require an invitation."
               }
             ],
             "unknowns": [
               "The overview allows one concept per grant cycle. The FAQ says one every 12 months. Confirm before reapplying sooner.",
-              "The deadline hour and time zone are unknown. Confirm country eligibility and sponsor arrangements."
+              "The deadline hour and time zone are unknown. Confirm country eligibility and sponsor arrangements.",
+              "Before applying in another cycle, check the current sponsor, budget and repeat application rules."
             ]
           }
         ],
@@ -1995,6 +2007,11 @@
             "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=7",
             "title": "Foundation frequently asked questions",
             "checkedOn": "2026-12-17"
+          },
+          {
+            "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
+            "title": "Foundation application instructions",
+            "checkedOn": "2026-12-24"
           }
         ],
         "researchNotes": "Official program terms checked October 29, 2026. Eligibility requires applicant-level review; closed and conditional future rounds remain labeled. Exact deadline time is not established unless stated in the program terms. Date basis: 2026 occurrence inferred from published annual schedule.",
@@ -3575,12 +3592,12 @@
               "note": "Current official public page did not establish an award amount. Do not import the commonly repeated $500 figure without verification."
             },
             "application": {
-              "route": "rolling",
+              "route": "future",
               "url": "https://thepollinationproject.org/apply/",
-              "opensOn": null,
-              "closesOn": null,
-              "deadlineInstant": null,
-              "note": "Rolling review with a brief year-end closure; allow roughly 6–12 weeks."
+              "opensOn": "2027-01-01",
+              "closesOn": "2027-06-30",
+              "deadlineInstant": "2027-07-01T06:59:00Z",
+              "note": "Daily Grant applications are closed until January 1, 2027 at 12:01 a.m. PST. The portal lists June 30, 2027 at 11:59 p.m. PDT as the deadline."
             },
             "costs": {
               "supported": [],
@@ -3611,6 +3628,30 @@
                 "url": "https://thepollinationproject.smapply.us/prog/daily_grants_program/",
                 "note": "Official intake route.",
                 "checkedOn": "2026-10-29"
+              },
+              {
+                "url": "https://thepollinationproject.org/apply/",
+                "fields": [
+                  "application.note",
+                  "application.route",
+                  "application.opensOn",
+                  "application.closesOn",
+                  "application.deadlineInstant"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The owner announces a January 1 reopening and its application portal publishes a June 30 deadline."
+              },
+              {
+                "url": "https://thepollinationproject.smapply.us/prog/daily_grants_program/",
+                "fields": [
+                  "application.note",
+                  "application.route",
+                  "application.opensOn",
+                  "application.closesOn",
+                  "application.deadlineInstant"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The owner announces a January 1 reopening and its application portal publishes a June 30 deadline."
               }
             ],
             "unknowns": [
@@ -3629,6 +3670,16 @@
             "url": "https://thepollinationproject.smapply.us/prog/daily_grants_program/",
             "title": "Pollination application portal",
             "checkedOn": "2026-10-29"
+          },
+          {
+            "url": "https://thepollinationproject.org/apply/",
+            "title": "Seed grants",
+            "checkedOn": "2026-12-24"
+          },
+          {
+            "url": "https://thepollinationproject.smapply.us/prog/daily_grants_program/",
+            "title": "Pollination application portal",
+            "checkedOn": "2026-12-24"
           }
         ],
         "researchNotes": "Official program information checked October 29, 2026. Missing legal, geographic, award and application terms remain unverified; program review does not establish eligibility or an open round.",
@@ -8549,7 +8600,7 @@
               "opensOn": "2026-08-12",
               "closesOn": "2026-12-29",
               "deadlineInstant": null,
-              "note": "2026 intake; date-only cutoff. Open-source work preferred."
+              "note": "The published round runs from August 12 to December 29, 2026, subject to available funds. Check the Frontier form before preparing an application. No cutoff hour or time zone is stated."
             },
             "costs": {
               "supported": [],
@@ -8582,11 +8633,21 @@
                 ],
                 "checkedOn": "2026-12-17",
                 "note": "The grant terms limit ERC-8004 registration to agent projects."
+              },
+              {
+                "url": "https://www.prezenti.xyz/grants",
+                "fields": [
+                  "application.note",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The dated grants page lists December 29 and warns that funds can run out. An undated message also says applications are closed."
               }
             ],
             "unknowns": [
               "Final award and cutoff timezone",
-              "Fiscal sponsorship not established"
+              "Fiscal sponsorship not established",
+              "The grants page also has an undated closure message referring to Season 3. Confirm that the current pool still has funds."
             ]
           }
         ],
@@ -8615,6 +8676,11 @@
             "url": "https://www.prezenti.xyz/grants",
             "title": "Prezenti Frontier grant requirements",
             "checkedOn": "2026-12-17"
+          },
+          {
+            "url": "https://www.prezenti.xyz/grants",
+            "title": "Prezenti Frontier grant requirements",
+            "checkedOn": "2026-12-24"
           }
         ],
         "researchNotes": "Public official-source review of historical leads. This records the named programs only; closed rounds and unresolved terms remain explicit.",
@@ -22827,8 +22893,8 @@
               "url": "https://www.neoenergia.com/documents/d/guest/edital-chamada-publica-neoenergia-rev-01",
               "opensOn": "2026-10-29",
               "closesOn": "2027-01-14",
-              "deadlineInstant": null,
-              "note": "Closes at 23:59:59. The time zone is not named."
+              "deadlineInstant": "2027-01-15T02:59:59Z",
+              "note": "Submit questions by January 7 and upload the energy pre-diagnosis by January 14, 2027, both at 23:59:59 Brasília time. Include the customer’s constitutive documents, Annex 3 signed by both parties’ legal representatives, proof of authority and technical capacity records."
             },
             "costs": {
               "supported": [],
@@ -22855,6 +22921,15 @@
                 ],
                 "note": "The Coelba page confirms the closing date.",
                 "checkedOn": "2026-12-21"
+              },
+              {
+                "url": "https://www.neoenergia.com/documents/d/guest/edital-chamada-publica-neoenergia-rev-01",
+                "fields": [
+                  "application.note",
+                  "application.deadlineInstant"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "Section 3.1 of revision 01 defines Brasília time. The first stage is the energy pre-diagnosis."
               }
             ],
             "unknowns": [
@@ -22872,6 +22947,11 @@
             "url": "https://www.neoenergia.com/web/bahia/w/chamada-publica-eficiência-coelba",
             "title": "Neoenergia Coelba announcement",
             "checkedOn": "2026-12-21"
+          },
+          {
+            "url": "https://www.neoenergia.com/documents/d/guest/edital-chamada-publica-neoenergia-rev-01",
+            "title": "Neoenergia public call GEE 001/2026",
+            "checkedOn": "2026-12-24"
           }
         ],
         "researchNotes": "The projects are large, so this suits hospitals, schools and other certified charities more than small groups.",
@@ -27719,8 +27799,8 @@
               "url": "https://www.refbc.com/grants",
               "opensOn": "2027-01-05",
               "closesOn": "2027-02-02",
-              "deadlineInstant": null,
-              "note": "Opens January 5 and closes February 2, 2027."
+              "deadlineInstant": "2027-02-03T01:00:00Z",
+              "note": "Applications open January 5 and close February 2, 2027 at 5 p.m. Pacific. The January 12 and 14 webinars are recommended."
             },
             "costs": {
               "supported": [
@@ -27749,10 +27829,19 @@
                 ],
                 "note": "Gives dates, applicant types, grant ranges and cost rules.",
                 "checkedOn": "2026-12-21"
+              },
+              {
+                "url": "https://refbc.ca/general-grants/",
+                "fields": [
+                  "application.note",
+                  "application.deadlineInstant",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The foundation’s intake announcement specifies 5 p.m. Pacific for the February 2 deadline."
               }
             ],
             "unknowns": [
-              "The closing hour was not recorded.",
               "No sponsorship rule was found."
             ]
           }
@@ -27762,6 +27851,11 @@
             "url": "https://www.refbc.com/grants",
             "title": "Grants",
             "checkedOn": "2026-12-21"
+          },
+          {
+            "url": "https://refbc.ca/general-grants/",
+            "title": "General Grants: 2027 (application instructions)",
+            "checkedOn": "2026-12-24"
           }
         ],
         "researchNotes": "",
@@ -35467,7 +35561,7 @@
               "opensOn": "2026-11-02",
               "closesOn": "2027-01-12",
               "deadlineInstant": "2027-01-12T16:00:00Z",
-              "note": "Open from November 2, 2026 at 09:00 CET to January 12, 2027 at 17:00 CET. The office warns that periods can change. If demand exceeds the ceiling, a lottery decides."
+              "note": "Register for SUMS-C under My schemes. Category 1 runs November 2, 2026 at 09:00 CET to January 12, 2027 at 17:00 CET. If demand exceeds the ceiling, a lottery determines processing order."
             },
             "costs": {
               "supported": [
@@ -35526,10 +35620,29 @@
                 "url": "https://zoek.officielebekendmakingen.nl/stcrt-2025-37169.pdf",
                 "note": "The amendment to the regulation, with revised periods and ceilings.",
                 "checkedOn": "2026-12-21"
+              },
+              {
+                "url": "https://zoek.officielebekendmakingen.nl/stcrt-2025-22437.pdf",
+                "fields": [
+                  "application.note",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "Page 6 of the Caribbean administration manual identifies the scheme to register for in the portal."
+              },
+              {
+                "url": "https://www.uitvoeringvanbeleidszw.nl/site/binaries/site-content/collections/documents/subsidies/subsidieregeling-maatschappelijke-initiatieven-trans-atlantisch-slavernijverleden-voor-het-caribisch-deel-van-het-koninkrijk/uitvoeren-en-verantwoorden/handleiding-project-administratie-hpa/hpa-sums-c-1-0.pdf",
+                "fields": [
+                  "application.note",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "Page 6 of the Caribbean administration manual identifies the scheme to register for in the portal."
               }
             ],
             "unknowns": [
-              "The rules do not say whether a fiscal sponsor may apply for an informal group."
+              "The rules do not say whether a fiscal sponsor may apply for an informal group.",
+              "Check that the portal shows the Caribbean scheme before starting. The Dutch manual specifies SUMS-C. The English directions previously referred to SUMS-NL."
             ]
           },
           {
@@ -35803,6 +35916,16 @@
             "url": "https://zoek.officielebekendmakingen.nl/stcrt-2025-37169.pdf",
             "title": "Staatscourant 2025, 37169: amendment",
             "checkedOn": "2026-12-21"
+          },
+          {
+            "url": "https://zoek.officielebekendmakingen.nl/stcrt-2025-22437.pdf",
+            "title": "Staatscourant 2025, 22437: regulation",
+            "checkedOn": "2026-12-24"
+          },
+          {
+            "url": "https://www.uitvoeringvanbeleidszw.nl/site/binaries/site-content/collections/documents/subsidies/subsidieregeling-maatschappelijke-initiatieven-trans-atlantisch-slavernijverleden-voor-het-caribisch-deel-van-het-koninkrijk/uitvoeren-en-verantwoorden/handleiding-project-administratie-hpa/hpa-sums-c-1-0.pdf",
+            "title": "Subsidy scheme Social Initiatives Transatlantic Slavery Past, Caribbean part of the Kingdom: Category 1 professionalisation, window 2026-2027 (application instructions)",
+            "checkedOn": "2026-12-24"
           }
         ],
         "researchNotes": "Read the English overview and scheme pages, the regulation and its amendment. Category 2 next opens in January 2028, outside the search period, so it is not recorded.",
@@ -41151,7 +41274,7 @@
               "opensOn": "2027-01-06",
               "closesOn": "2027-01-19",
               "deadlineInstant": "2027-01-20T04:59:00Z",
-              "note": "Letters of inquiry open January 6 and close January 19, 2027 at 23:59 Eastern Time. Full proposals, by invitation, are due March 25, 2027. Decisions come in July 2027. There is one cycle in 2027."
+              "note": "Letters of inquiry open January 6 and close January 19, 2027 at 23:59 Eastern. New applicants take the eligibility quiz first. Name any fiscal sponsor or agent in the inquiry. Invited applicants must include the agreement if applicable by March 25 at 23:59 Eastern. Decisions are expected in July."
             },
             "costs": {
               "supported": [],
@@ -41180,6 +41303,14 @@
                 "url": "https://tinker.org/institutional-grants/",
                 "note": "The program area page gives the Education amounts and length, and the focus of each area.",
                 "checkedOn": "2026-12-21"
+              },
+              {
+                "url": "https://tinker.org/institutional-grants-apply-page/",
+                "fields": [
+                  "application.note"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "Tinker distinguishes the initial eligibility quiz from the sponsor agreement required at the invited proposal stage."
               }
             ],
             "unknowns": [
@@ -41197,6 +41328,11 @@
             "url": "https://tinker.org/institutional-grants/",
             "title": "Institutional Grants: program areas",
             "checkedOn": "2026-12-21"
+          },
+          {
+            "url": "https://tinker.org/institutional-grants-apply-page/",
+            "title": "Institutional Grants: how to apply",
+            "checkedOn": "2026-12-24"
           }
         ],
         "researchNotes": "",
@@ -42192,7 +42328,7 @@
               "opensOn": null,
               "closesOn": "2027-01-10",
               "deadlineInstant": "2027-01-10T22:59:00Z",
-              "note": "Closes January 10, 2027 at 23:59 Central European Time. The program starts on February 16, 2027."
+              "note": "Submit by January 10, 2027 at 23:59 CET. The saved form link lists 23:59 CEST for returning to a draft. Finish at least an hour early to avoid losing access. The program starts February 16."
             },
             "costs": {
               "supported": [],
@@ -42211,10 +42347,29 @@
                 "url": "https://ipi.media/innovation/global-ai-accelerator-for-media/",
                 "note": "The program page gives the deadline, amount, regions and eligibility rules.",
                 "checkedOn": "2026-12-21"
+              },
+              {
+                "url": "https://ipi.media/innovation/global-ai-accelerator-for-media/",
+                "fields": [
+                  "application.note",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The call gives different time zones for resuming a saved form and for final submission."
+              },
+              {
+                "url": "https://form.jotform.com/263293744332358",
+                "fields": [
+                  "application.note",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The call gives different time zones for resuming a saved form and for final submission."
               }
             ],
             "unknowns": [
-              "The page gives the end of the work period as both late September and late October 2027."
+              "The page gives the end of the work period as both late September and late October 2027.",
+              "The return link may expire an hour before the submission deadline. The call and form agree on CET for final submission."
             ]
           }
         ],
@@ -42223,6 +42378,16 @@
             "url": "https://ipi.media/innovation/global-ai-accelerator-for-media/",
             "title": "Global AI Accelerator for Media",
             "checkedOn": "2026-12-21"
+          },
+          {
+            "url": "https://ipi.media/innovation/global-ai-accelerator-for-media/",
+            "title": "Global AI Accelerator for Media",
+            "checkedOn": "2026-12-24"
+          },
+          {
+            "url": "https://form.jotform.com/263293744332358",
+            "title": "Global AI Accelerator for Media: 2027 cohort (application instructions)",
+            "checkedOn": "2026-12-24"
           }
         ],
         "researchNotes": "",
@@ -42642,8 +42807,8 @@
               "url": "https://www.fondoemprender.com/SitePages/FondoEmprenderConv1682026.aspx",
               "opensOn": "2026-10-27",
               "closesOn": "2026-12-30",
-              "deadlineInstant": "2026-12-30T23:00:00Z",
-              "note": "Closes December 30, 2026 at 18:00 Colombian time. Apply on the Fondo Emprender platform. SENA may open another closing date if money is left."
+              "deadlineInstant": null,
+              "note": "Complete the Ruta Emprendedora before applying. Register, attend SENA orientation and complete the diagnosis and plans with the local centre. Submit through Fondo Emprender by December 30, 2026 at 18:00. No time zone is stated."
             },
             "costs": {
               "supported": [
@@ -42675,10 +42840,21 @@
                 "url": "https://www.fondoemprender.com/DocsConvocatoriasNacionales/2026/Octubre/CONVOCATORIA%20No.%20168%20VOLVER%20A%20CRECER_M.pdf",
                 "note": "The terms give award bands, eligible costs and the timetable.",
                 "checkedOn": "2026-12-21"
+              },
+              {
+                "url": "https://www.fondoemprender.com/DocsConvocatoriasNacionales/2026/Octubre/CONVOCATORIA%20No.%20168%20VOLVER%20A%20CRECER_M.pdf",
+                "fields": [
+                  "application.note",
+                  "application.deadlineInstant",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "Section 2.8 makes completion of the SENA route mandatory before filing. The call gives 6 p.m. without an explicit zone."
               }
             ],
             "unknowns": [
-              "The peso value of one award depends on the minimum wage named in the terms."
+              "The peso value of one award depends on the minimum wage named in the terms.",
+              "No second deadline is guaranteed. Confirm the cutoff time zone with the program."
             ]
           },
           {
@@ -42773,6 +42949,11 @@
             "url": "https://www.fondoemprender.com/SitePages/FondoEmprenderConvocatoriasVigentes.aspx",
             "title": "Convocatorias vigentes",
             "checkedOn": "2026-12-21"
+          },
+          {
+            "url": "https://www.fondoemprender.com/DocsConvocatoriasNacionales/2026/Octubre/CONVOCATORIA%20No.%20168%20VOLVER%20A%20CRECER_M.pdf",
+            "title": "Convocatoria 168: términos de referencia",
+            "checkedOn": "2026-12-24"
           }
         ],
         "researchNotes": "",
@@ -46211,8 +46392,8 @@
               "url": "https://www.visegradfund.org/visegrad-grants-apply",
               "opensOn": "2027-01-01",
               "closesOn": "2027-02-01",
-              "deadlineInstant": null,
-              "note": "Opens January 1, 2027 at noon and closes February 1, 2027 at noon. The timezone is not stated. Results are due April 30. Later rounds close on June 1 and October 1."
+              "deadlineInstant": "2027-02-01T11:00:00Z",
+              "note": "The call lists January 1, 2027 at noon for opening and February 1 at noon CET for submission. Register each application with a valid email address in My Visegrad. Consultations end 14 days before the deadline. Results are scheduled for April 30. Later rounds close June 1 and October 1."
             },
             "costs": {
               "supported": [],
@@ -46230,10 +46411,31 @@
                 "url": "https://www.visegradfund.org/visegrad-grants-apply",
                 "note": "The page gives the opening, deadline, partner rule and cost coverage.",
                 "checkedOn": "2026-12-21"
+              },
+              {
+                "url": "https://www.visegradfund.org/visegrad-grants-apply",
+                "fields": [
+                  "application.note",
+                  "application.deadlineInstant",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The fund’s 2027 guidelines set noon CET for submission. The dated call and the general registration rule differ by a day."
+              },
+              {
+                "url": "https://www.visegradfund.org/api/download?name=Grant+Guidelines_2027_FINAL.pdf&url=https%3A%2F%2Fdata.eu.cntmbr.com%2Fvisegrad%2Fvisegrad%2F120d0425-1e9c-48b4-a6bb-0c67bb421768.pdf",
+                "fields": [
+                  "application.note",
+                  "application.deadlineInstant",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The fund’s 2027 guidelines set noon CET for submission. The dated call and the general registration rule differ by a day."
               }
             ],
             "unknowns": [
-              "No maximum grant is stated on the page. The 2027 guideline PDF was not read."
+              "The January 1 opening has no time zone. The guidelines say registration starts 30 days before the deadline. Check the portal if it is unavailable on January 1.",
+              "No maximum grant was confirmed."
             ]
           },
           {
@@ -46290,8 +46492,8 @@
               "url": "https://www.visegradfund.org/visegrad-plus-grants-apply",
               "opensOn": "2027-01-01",
               "closesOn": "2027-02-01",
-              "deadlineInstant": null,
-              "note": "Opens January 1, 2027 at noon and closes February 1, 2027 at noon. The timezone is not stated. Results are due April 30."
+              "deadlineInstant": "2027-02-01T11:00:00Z",
+              "note": "The call lists January 1, 2027 at noon for opening and February 1 at noon CET for submission. Register each application with a valid email address in My Visegrad. Consultations end 14 days before the deadline. Results are scheduled for April 30."
             },
             "costs": {
               "supported": [],
@@ -46309,10 +46511,31 @@
                 "url": "https://www.visegradfund.org/visegrad-plus-grants-apply",
                 "note": "The page gives countries, partner formats, duration and dates.",
                 "checkedOn": "2026-12-21"
+              },
+              {
+                "url": "https://www.visegradfund.org/visegrad-plus-grants-apply",
+                "fields": [
+                  "application.note",
+                  "application.deadlineInstant",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The fund’s 2027 guidelines set noon CET for submission. The dated call and the general registration rule differ by a day."
+              },
+              {
+                "url": "https://www.visegradfund.org/api/download?name=Grant+Guidelines_2027_FINAL.pdf&url=https%3A%2F%2Fdata.eu.cntmbr.com%2Fvisegrad%2Fvisegrad%2F120d0425-1e9c-48b4-a6bb-0c67bb421768.pdf",
+                "fields": [
+                  "application.note",
+                  "application.deadlineInstant",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The fund’s 2027 guidelines set noon CET for submission. The dated call and the general registration rule differ by a day."
               }
             ],
             "unknowns": [
-              "No maximum grant is stated on the page. The 2027 guideline PDF was not read."
+              "The January 1 opening has no time zone. The guidelines say registration starts 30 days before the deadline. Check the portal if it is unavailable on January 1.",
+              "No maximum grant was confirmed."
             ]
           },
           {
@@ -46362,8 +46585,8 @@
               "url": "https://www.visegradfund.org/strategic-grants-apply",
               "opensOn": "2027-01-01",
               "closesOn": "2027-02-01",
-              "deadlineInstant": null,
-              "note": "Opens January 1, 2027 at noon and closes February 1, 2027 at noon. The timezone is not stated. Results are due April 30."
+              "deadlineInstant": "2027-02-01T11:00:00Z",
+              "note": "The call lists January 1, 2027 at noon for opening and February 1 at noon CET for submission. Register each application with a valid email address in My Visegrad. Consultations end 14 days before the deadline. Results are scheduled for April 30."
             },
             "costs": {
               "supported": [],
@@ -46381,10 +46604,31 @@
                 "url": "https://www.visegradfund.org/strategic-grants-apply",
                 "note": "The page gives priorities, partner rule, duration and dates.",
                 "checkedOn": "2026-12-21"
+              },
+              {
+                "url": "https://www.visegradfund.org/strategic-grants-apply",
+                "fields": [
+                  "application.note",
+                  "application.deadlineInstant",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The fund’s 2027 guidelines set noon CET for submission. The dated call and the general registration rule differ by a day."
+              },
+              {
+                "url": "https://www.visegradfund.org/api/download?name=Grant+Guidelines_2027_FINAL.pdf&url=https%3A%2F%2Fdata.eu.cntmbr.com%2Fvisegrad%2Fvisegrad%2F120d0425-1e9c-48b4-a6bb-0c67bb421768.pdf",
+                "fields": [
+                  "application.note",
+                  "application.deadlineInstant",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The fund’s 2027 guidelines set noon CET for submission. The dated call and the general registration rule differ by a day."
               }
             ],
             "unknowns": [
-              "No maximum grant is stated on the page. The 2027 guideline PDF was not read."
+              "The January 1 opening has no time zone. The guidelines say registration starts 30 days before the deadline. Check the portal if it is unavailable on January 1.",
+              "No maximum grant was confirmed."
             ]
           },
           {
@@ -46486,6 +46730,36 @@
             "url": "https://www.visegradfund.org/v4-gen-apply",
             "title": "V4 Gen Mini-Grants",
             "checkedOn": "2026-12-21"
+          },
+          {
+            "url": "https://www.visegradfund.org/visegrad-grants-apply",
+            "title": "Visegrad Grants",
+            "checkedOn": "2026-12-24"
+          },
+          {
+            "url": "https://www.visegradfund.org/api/download?name=Grant+Guidelines_2027_FINAL.pdf&url=https%3A%2F%2Fdata.eu.cntmbr.com%2Fvisegrad%2Fvisegrad%2F120d0425-1e9c-48b4-a6bb-0c67bb421768.pdf",
+            "title": "Visegrad Grants: February 2027 deadline (guidelines)",
+            "checkedOn": "2026-12-24"
+          },
+          {
+            "url": "https://www.visegradfund.org/visegrad-plus-grants-apply",
+            "title": "Visegrad+ Grants",
+            "checkedOn": "2026-12-24"
+          },
+          {
+            "url": "https://www.visegradfund.org/api/download?name=Grant+Guidelines_2027_FINAL.pdf&url=https%3A%2F%2Fdata.eu.cntmbr.com%2Fvisegrad%2Fvisegrad%2F120d0425-1e9c-48b4-a6bb-0c67bb421768.pdf",
+            "title": "Visegrad+ Grants: February 2027 deadline (guidelines)",
+            "checkedOn": "2026-12-24"
+          },
+          {
+            "url": "https://www.visegradfund.org/strategic-grants-apply",
+            "title": "Strategic Grants",
+            "checkedOn": "2026-12-24"
+          },
+          {
+            "url": "https://www.visegradfund.org/api/download?name=Grant+Guidelines_2027_FINAL.pdf&url=https%3A%2F%2Fdata.eu.cntmbr.com%2Fvisegrad%2Fvisegrad%2F120d0425-1e9c-48b4-a6bb-0c67bb421768.pdf",
+            "title": "Strategic Grants: February 2027 deadline (guidelines)",
+            "checkedOn": "2026-12-24"
           }
         ],
         "researchNotes": "",
@@ -52606,7 +52880,7 @@
               "closesOn": "2027-01-04",
               "deadlineInstant": null,
               "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf/antrag-ez-bmz.html",
-              "note": "Requests up to EUR 10,000: by the 20th of each month, next 20 January 2027. Larger requests: 4 January 2027 for a start in February to April, then 22 February 2027 for April to June. Send everything by email."
+              "note": "First-time associations must complete the fund’s classification check before filing Parts B and C. Send the documents digitally and also mail the legally signed Form A. Requests over EUR 10,000 are due January 4, then February 22, 2027. Requests up to EUR 10,000 are due on the 20th of each month."
             },
             "costs": {
               "supported": [],
@@ -52641,6 +52915,14 @@
                 ],
                 "note": "Seat, legal form, experience and exclusions.",
                 "checkedOn": "2026-12-21"
+              },
+              {
+                "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf/antrag-ez-bmz.html",
+                "fields": [
+                  "application.note"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The general email rule for project submissions has a separate first-time association check. Signed Form A also goes by post."
               }
             ],
             "unknowns": [
@@ -52696,7 +52978,7 @@
               "closesOn": "2027-01-04",
               "deadlineInstant": null,
               "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/in-sdg/antrag-sdg.html",
-              "note": "Up to EUR 6,000: by the 20th of each month except December. Larger requests: next cutoff 4 January 2027, then 22 February, 19 April, 26 July, 20 September and 25 October 2027. Send by post and email."
+              "note": "Send a complete application electronically and allow time for the signed paper copy to arrive. Below EUR 6,000 the monthly deadline is the 20th except December. Above EUR 6,000 the next deadlines are January 4 and February 22, 2027. At exactly EUR 6,000 plan for January 4 pending confirmation."
             },
             "costs": {
               "supported": [
@@ -52733,10 +53015,29 @@
                 ],
                 "note": "Confirms 2027 projects can be submitted.",
                 "checkedOn": "2026-12-21"
+              },
+              {
+                "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/in-sdg/antrag-sdg.html",
+                "fields": [
+                  "application.note",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The program places exactly EUR 6,000 in both tiers. General rules support monthly handling up to that amount for third-party funds."
+              },
+              {
+                "url": "https://www.nord-sued-bruecken.de/foerderung/foerderrichtlinie.html",
+                "fields": [
+                  "application.note",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The program places exactly EUR 6,000 in both tiers. General rules support monthly handling up to that amount for third-party funds."
               }
             ],
             "unknowns": [
-              "The number of awards and the yearly budget were not found."
+              "The number of awards and the yearly budget were not found.",
+              "The program uses both “up to” and “from” EUR 6,000. General rules favor monthly handling at the boundary. Confirm the tier before relying on January 20."
             ]
           },
           {
@@ -52978,6 +53279,21 @@
             "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf-sachsen/foerdervoraussetzungen-ez-sac.html",
             "title": "Sachsen: Fördervoraussetzungen",
             "checkedOn": "2026-12-21"
+          },
+          {
+            "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf/antrag-ez-bmz.html",
+            "title": "EZ-Kleinprojektefonds: Antragstellung",
+            "checkedOn": "2026-12-24"
+          },
+          {
+            "url": "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/in-sdg/antrag-sdg.html",
+            "title": "SDG-Fonds: Antragstellung",
+            "checkedOn": "2026-12-24"
+          },
+          {
+            "url": "https://www.nord-sued-bruecken.de/foerderung/foerderrichtlinie.html",
+            "title": "SDG-Fonds: Entwicklungspolitische Bildungsarbeit im Inland (application instructions)",
+            "checkedOn": "2026-12-24"
           }
         ],
         "researchNotes": "The seat of the German association decides which program applies. A Berlin or eastern German association is needed; the Saxon fund favours Uganda. The WSD-Programm is fully committed for 2026 and 2027.",
@@ -54390,7 +54706,7 @@
               "closesOn": "2027-01-12",
               "deadlineInstant": null,
               "url": "https://www.projektfoerderung.de/aktuelles/termine",
-              "note": "Next cutoff 12 January 2027 for the 2 March decision. Later decisions are planned for 8 April, 8 July and 7 October 2027. Send the full application by email."
+              "note": "Send the complete application by email. It must arrive by January 12 for the March 2 meeting. The next deadlines are April 8 for June 1, July 8 for August 31 and October 7 for November 30, 2027."
             },
             "costs": {
               "supported": [],
@@ -54430,6 +54746,22 @@
                 ],
                 "note": "Explains when work abroad counts as linked to the state.",
                 "checkedOn": "2026-12-21"
+              },
+              {
+                "url": "https://www.projektfoerderung.de/aktuelles/termine",
+                "fields": [
+                  "application.note"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The 2027 calendar distinguishes receipt deadlines from meeting dates."
+              },
+              {
+                "url": "https://www.projektfoerderung.de/antragstellung-1/foerderantrag-stellen-1",
+                "fields": [
+                  "application.note"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The 2027 calendar distinguishes receipt deadlines from meeting dates."
               }
             ],
             "unknowns": [
@@ -54457,6 +54789,16 @@
             "url": "https://www.projektfoerderung.de/antragstellung-1/von-der-projektidee-zum-antrag",
             "title": "Von der Projektidee zum Antrag",
             "checkedOn": "2026-12-21"
+          },
+          {
+            "url": "https://www.projektfoerderung.de/aktuelles/termine",
+            "title": "Termine",
+            "checkedOn": "2026-12-24"
+          },
+          {
+            "url": "https://www.projektfoerderung.de/antragstellung-1/foerderantrag-stellen-1",
+            "title": "Förderantrag stellen",
+            "checkedOn": "2026-12-24"
           }
         ],
         "researchNotes": "One of the few German state lottery funds that accepts informal initiatives.",
@@ -56946,7 +57288,7 @@
               "closesOn": "2026-12-31",
               "deadlineInstant": null,
               "url": "https://www.fondorepubblicadigitale.it/iniziative-cofinanziamento/",
-              "note": "Email the first-contact form by 31 December 2026. The fund may close early if money runs out, or extend the date if money is left. A second phase follows."
+              "note": "Send the initial contact form and discuss the project with staff first. Use the materials they provide to submit the formal idea by December 31, 2026. Funding can run out earlier. No cutoff hour or time zone was confirmed."
             },
             "costs": {
               "supported": [],
@@ -56973,6 +57315,22 @@
                 ],
                 "note": "Page sets the 31 December closing date and offers the first-contact form.",
                 "checkedOn": "2026-12-21"
+              },
+              {
+                "url": "https://www.fondorepubblicadigitale.it/iniziative-cofinanziamento/",
+                "fields": [
+                  "application.note"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The rules require a discussion with staff before the formal project idea can be submitted."
+              },
+              {
+                "url": "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/03/Regolamento-iniziative-in-cofinanziamento_Seconda-edizione.pdf",
+                "fields": [
+                  "application.note"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The rules require a discussion with staff before the formal project idea can be submitted."
               }
             ],
             "unknowns": [
@@ -57000,6 +57358,16 @@
             "url": "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/03/Regolamento-iniziative-in-cofinanziamento_Seconda-edizione.pdf",
             "title": "Regolamento cofinanziamento, seconda edizione",
             "checkedOn": "2026-12-21"
+          },
+          {
+            "url": "https://www.fondorepubblicadigitale.it/iniziative-cofinanziamento/",
+            "title": "Iniziative in cofinanziamento",
+            "checkedOn": "2026-12-24"
+          },
+          {
+            "url": "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/03/Regolamento-iniziative-in-cofinanziamento_Seconda-edizione.pdf",
+            "title": "Regolamento cofinanziamento, seconda edizione",
+            "checkedOn": "2026-12-24"
           }
         ],
         "researchNotes": "Amounts are large. A small group's realistic place is as a partner of an experienced Italian nonprofit.",
@@ -58250,7 +58618,7 @@
               "closesOn": "2027-01-14",
               "deadlineInstant": null,
               "url": "https://www.fondazionedimodena.it/bandi/bando-attivatori-di-comunita-2/",
-              "note": "Apply on the online portal by 13:00 on 14 January 2027. New applicants must register first. No time zone is stated."
+              "note": "Register on ROL before submitting by 13:00 on January 14, 2027. For an informal group, the legal representative of its RUNTS-listed supporting body must file. December 15 was the preferred date for requesting help to find a supporter."
             },
             "costs": {
               "supported": [],
@@ -58268,10 +58636,28 @@
                 ],
                 "note": "Page sets deadline, cap, youth rule, supporting-body route and municipalities.",
                 "checkedOn": "2026-12-21"
+              },
+              {
+                "url": "https://www.fondazionedimodena.it/bandi/bando-attivatori-di-comunita-2/",
+                "fields": [
+                  "application.note",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The full call requires the supporting body to file on behalf of an informal group."
+              },
+              {
+                "url": "https://www.fondazionedimodena.it/wp-content/uploads/2026/10/Bando-Attivatori-di-Comunita_2026_vers4.pdf",
+                "fields": [
+                  "application.note",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The full call requires the supporting body to file on behalf of an informal group."
               }
             ],
             "unknowns": [
-              "The full call text was not opened, so cost rules are unconfirmed."
+              "The time zone was not specified. Confirm eligible costs and allow time for accreditation."
             ]
           }
         ],
@@ -58280,6 +58666,16 @@
             "url": "https://www.fondazionedimodena.it/bandi/bando-attivatori-di-comunita-2/",
             "title": "Bando Attivatori di Comunità 2026",
             "checkedOn": "2026-12-21"
+          },
+          {
+            "url": "https://www.fondazionedimodena.it/bandi/bando-attivatori-di-comunita-2/",
+            "title": "Bando Attivatori di Comunità 2026",
+            "checkedOn": "2026-12-24"
+          },
+          {
+            "url": "https://www.fondazionedimodena.it/wp-content/uploads/2026/10/Bando-Attivatori-di-Comunita_2026_vers4.pdf",
+            "title": "Bando Attivatori di Comunità: 2026 (guidelines)",
+            "checkedOn": "2026-12-24"
           }
         ],
         "researchNotes": "Own-territory funder, notable for accepting informal youth groups through a registered supporting body.",
@@ -61171,12 +61567,12 @@
               ],
               "fiscalSponsorship": "unknown",
               "requirements": [
-                "Be 1 to 10 years old with an annual budget of at least INR 1 crore.",
-                "Have an AI component integral to operations, or show clear capacity to integrate AI.",
-                "Have a working prototype, pilot or proof of concept.",
-                "Provide 12A and 80G certificates valid to at least FY28 or a renewal application, PAN, and a CSR-1 registration certificate.",
-                "Provide FY26 audited financial statements and the FY26 annual report.",
-                "Submit a pitch deck, grant proposal, theory of change diagram and a demo video of at most 30 seconds."
+                "Be a registered Indian nonprofit with at least one full-time founder.",
+                "Work directly with the people the program serves.",
+                "Show an existing AI solution or a prototype demonstrating how AI is central to the work.",
+                "Provide 12A and 80G registrations valid through March 31, 2028. Check the form for evidence required if renewal is pending.",
+                "Provide PAN, CSR-1 registration, FY26 audited accounts and the FY26 annual report.",
+                "Prepare a pitch deck, detailed 17-page proposal, theory of change diagram and demo video of at most 30 seconds."
               ],
               "exclusions": [
                 "Models that only build the capacity of nonprofits without working directly with end participants",
@@ -61197,7 +61593,7 @@
               "closesOn": "2026-12-28",
               "deadlineInstant": null,
               "url": "https://thedelta.org.in/pragati/",
-              "note": "Last date is 28 December 2026. No closing time or timezone is given. Interviews run January to February 2027 and disbursement starts February to March 2027."
+              "note": "Apply by December 28, 2026. Prepare 11 documents, including a 17-page proposal. The form requires a full-time founder. Check the certificate and renewal instructions before submitting. No cutoff time or zone is stated."
             },
             "costs": {
               "supported": [
@@ -61221,13 +61617,32 @@
                 ],
                 "note": "Gives the last date, seed and scale amounts, eligibility rules, document list, interview rounds and cohort timeline. It also says scale and evangelise cohorts are by invitation.",
                 "checkedOn": "2026-12-21"
+              },
+              {
+                "url": "https://thedelta.org.in/pragati/",
+                "fields": [
+                  "application.note",
+                  "applicants.requirements",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The application separates required documents and a full-time founder from preferences for age and budget. The overview describes the latter as requirements."
+              },
+              {
+                "url": "https://forms.thedelta.org.in/thedelta1/form/PT2/formperma/vA6IsJvWkbtNbt4mu3j2xflbS1qIaOc0XQtlrLaJry8",
+                "fields": [
+                  "application.note",
+                  "applicants.requirements",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The application separates required documents and a full-time founder from preferences for age and budget. The overview describes the latter as requirements."
               }
             ],
             "unknowns": [
-              "Closing time is not stated.",
-              "FCRA and NGO Darpan requirements are not stated.",
-              "Eligible and ineligible cost lines are not published.",
-              "Whether another seed cohort will follow is not stated."
+              "The overview treats age and budget as requirements. The form lists age under ten years and a budget of at least INR 1 crore as preferences. Confirm borderline cases.",
+              "The form asks for valid registrations but also mentions delays and an 80G renewal application. Confirm whether pending registration qualifies.",
+              "Closing time, time zone, FCRA and NGO Darpan rules, and eligible costs were not established."
             ]
           }
         ],
@@ -61236,6 +61651,16 @@
             "url": "https://thedelta.org.in/pragati/",
             "title": "Pragati: AI for Impact, seed cohort (April 2027 to March 2028)",
             "checkedOn": "2026-12-21"
+          },
+          {
+            "url": "https://thedelta.org.in/pragati/",
+            "title": "Pragati: AI for Impact, seed cohort (April 2027 to March 2028)",
+            "checkedOn": "2026-12-24"
+          },
+          {
+            "url": "https://forms.thedelta.org.in/thedelta1/form/PT2/formperma/vA6IsJvWkbtNbt4mu3j2xflbS1qIaOc0XQtlrLaJry8",
+            "title": "Pragati: AI for Impact, seed cohort (April 2027 to March 2028) (application instructions)",
+            "checkedOn": "2026-12-24"
           }
         ],
         "researchNotes": "New to the catalog. The INR 1 crore minimum annual budget rules out very small groups. An older page on the same site describes an earlier, closed round. The application page prefers open or open-source approaches.",
@@ -65402,7 +65827,7 @@
               "closesOn": "2027-01-14",
               "deadlineInstant": "2027-01-14T04:00:00Z",
               "url": "https://www.grants.gov.au/Go/Show?GoUuid=793841ee-1e10-4eeb-a221-d7c007e104c9",
-              "note": "Apply through GrantConnect by 3:00 pm Canberra time on 14 January 2027. GrantConnect is offline from 24 December 2026 to 3 January 2027."
+              "note": "Use the small-scale form. GrantConnect is offline from 5 p.m. December 24 to 5 p.m. January 3. Send questions by January 8. Apply by January 14, 2027 at 3 p.m. AEDT. For joint or auspiced applications, include a signed and dated support letter on each partner’s letterhead."
             },
             "costs": {
               "supported": [],
@@ -65431,10 +65856,28 @@
                 ],
                 "note": "The agency's news page announces the 2027 round and links to both opportunities.",
                 "checkedOn": "2026-12-21"
+              },
+              {
+                "url": "https://www.niaa.gov.au/news-and-media/2027-naidoc-local-grants-opportunity",
+                "fields": [
+                  "application.note",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "NIAA publishes the grant guidelines outside GrantConnect and warns of an outage from December 24 to January 3."
+              },
+              {
+                "url": "https://www.niaa.gov.au/sites/default/files/documents/2026-12/2027-NAIDOC-Grants-Small-Scale-Grant-Opportunity-Guidelines.pdf",
+                "fields": [
+                  "application.note",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "NIAA publishes the grant guidelines outside GrantConnect and warns of an outage from December 24 to January 3."
               }
             ],
             "unknowns": [
-              "The guideline documents on GrantConnect need a free login, so they were not read. Check them for full eligibility and costs."
+              "The outage notice gives no time zone for service restoration. Check the form when the portal reopens."
             ]
           },
           {
@@ -65490,7 +65933,7 @@
               "closesOn": "2027-01-14",
               "deadlineInstant": "2027-01-14T04:00:00Z",
               "url": "https://www.grants.gov.au/Go/Show?GoUuid=cadb5ecd-3685-4165-b282-027853b38c96",
-              "note": "Apply through GrantConnect by 3:00 pm Canberra time on 14 January 2027. This uses a separate form from the small-scale stream."
+              "note": "Use the large-scale form. GrantConnect is offline from 5 p.m. December 24 to 5 p.m. January 3. Send questions by January 8. Apply by January 14, 2027 at 3 p.m. AEDT. For joint or auspiced applications, include a signed and dated support letter on each partner’s letterhead. Applicants without an existing NIAA grant agreement must attach recent financial statements."
             },
             "costs": {
               "supported": [],
@@ -65518,11 +65961,29 @@
                 ],
                 "note": "The agency's news page announces the 2027 round.",
                 "checkedOn": "2026-12-21"
+              },
+              {
+                "url": "https://www.niaa.gov.au/news-and-media/2027-naidoc-local-grants-opportunity",
+                "fields": [
+                  "application.note",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "NIAA publishes the grant guidelines outside GrantConnect and warns of an outage from December 24 to January 3."
+              },
+              {
+                "url": "https://www.niaa.gov.au/sites/default/files/documents/2026-12/2027-NAIDOC-Grants-Large-Scale-Grants-Grant-Opportunity-Guidelines.pdf",
+                "fields": [
+                  "application.note",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "NIAA publishes the grant guidelines outside GrantConnect and warns of an outage from December 24 to January 3."
               }
             ],
             "unknowns": [
-              "The guideline documents on GrantConnect need a free login, so they were not read. Check them for full eligibility and costs.",
-              "The page gives no maximum for a single large grant."
+              "The outage notice gives no time zone for service restoration. Check the form when the portal reopens.",
+              "No fixed maximum for a single large grant was confirmed."
             ]
           },
           {
@@ -65824,6 +66285,21 @@
             "url": "https://www.grants.gov.au/Go/Show?GoUuid=af51f2f8-e3e3-4628-9a9d-ab0607ca11e8",
             "title": "Agency Collaborates: Community Initiated",
             "checkedOn": "2026-12-21"
+          },
+          {
+            "url": "https://www.niaa.gov.au/news-and-media/2027-naidoc-local-grants-opportunity",
+            "title": "NAIDOC Local Grants: small-scale, 2027",
+            "checkedOn": "2026-12-24"
+          },
+          {
+            "url": "https://www.niaa.gov.au/sites/default/files/documents/2026-12/2027-NAIDOC-Grants-Large-Scale-Grants-Grant-Opportunity-Guidelines.pdf",
+            "title": "NAIDOC Local Grants: large-scale, 2027 (guidelines)",
+            "checkedOn": "2026-12-24"
+          },
+          {
+            "url": "https://www.niaa.gov.au/sites/default/files/documents/2026-12/2027-NAIDOC-Grants-Small-Scale-Grant-Opportunity-Guidelines.pdf",
+            "title": "NAIDOC Local Grants: small-scale, 2027 (guidelines)",
+            "checkedOn": "2026-12-24"
           }
         ],
         "researchNotes": "Read each GrantConnect listing and the agency's own pages on 21 December 2026. Guidelines behind the GrantConnect login were not opened.",
@@ -66065,10 +66541,10 @@
             "application": {
               "route": "open",
               "opensOn": "2026-11-26",
-              "closesOn": "2027-01-06",
-              "deadlineInstant": "2027-01-06T12:00:00Z",
-              "url": "https://www.dfat.gov.au/people-to-people/foundations-councils-institutes/caar/grants/grants-guidelines",
-              "note": "Apply on the department's SmartyGrants portal by 11:00 pm AEDT on 6 January 2027. GrantConnect shows 17 January in its header, but its text and the department's pages say 6 January."
+              "closesOn": "2027-01-17",
+              "deadlineInstant": "2027-01-17T12:00:00Z",
+              "url": "https://dfat.smartygrants.com.au/caar2026-27",
+              "note": "Submit through SmartyGrants by January 17, 2027 at 11 p.m. AEDT. Include a business case of up to two pages with budget and milestones, a risk plan, board or CEO support and funding evidence where relevant. Consortia need a lead and letters from each partner."
             },
             "costs": {
               "supported": [],
@@ -66103,10 +66579,34 @@
                 ],
                 "note": "Listing GO8753 gives the grant range and pool.",
                 "checkedOn": "2026-12-21"
+              },
+              {
+                "url": "https://www.dfat.gov.au/sites/default/files/caar-grant-guidelines-2026-27.pdf",
+                "fields": [
+                  "application.note",
+                  "application.closesOn",
+                  "application.deadlineInstant",
+                  "application.url",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The current CAAR guidelines and SmartyGrants agree on January 17 at 11 p.m. AEDT, replacing the January 6 date."
+              },
+              {
+                "url": "https://dfat.smartygrants.com.au/caar2026-27",
+                "fields": [
+                  "application.note",
+                  "application.closesOn",
+                  "application.deadlineInstant",
+                  "application.url",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The current CAAR guidelines and SmartyGrants agree on January 17 at 11 p.m. AEDT, replacing the January 6 date."
               }
             ],
             "unknowns": [
-              "The full guidelines were not read beyond the cover page."
+              "Earlier materials gave January 6. The current guideline and submission portal agree on January 17. Check for any further amendments on GrantConnect."
             ]
           }
         ],
@@ -66140,6 +66640,16 @@
             "url": "https://www.grants.gov.au/Go/Show?GoUuid=4f3c1dd7-7f26-4890-aed7-44f4f9e02da4",
             "title": "Council for Australian-Arab Relations (CAAR) grants: 2026-27",
             "checkedOn": "2026-12-21"
+          },
+          {
+            "url": "https://www.dfat.gov.au/sites/default/files/caar-grant-guidelines-2026-27.pdf",
+            "title": "Council for Australian-Arab Relations (CAAR) grants: 2026-27 (application instructions)",
+            "checkedOn": "2026-12-24"
+          },
+          {
+            "url": "https://dfat.smartygrants.com.au/caar2026-27",
+            "title": "Council for Australian-Arab Relations (CAAR) grants: 2026-27 (application instructions)",
+            "checkedOn": "2026-12-24"
           }
         ],
         "researchNotes": "Read the department's program pages and guideline sections in a browser because they refuse plain requests, plus the GrantConnect listings. The workCountries list for CAAR names Australia only; the scope covers the partner countries.",
@@ -71526,7 +72036,7 @@
               "opensOn": "2026-11-19",
               "closesOn": "2026-12-31",
               "deadlineInstant": "2026-12-31T20:59:00Z",
-              "note": "The call page sets the deadline at 11:59 pm East Africa Time on December 31, 2026. Applications are reviewed as they arrive. Use the form for one of the four tracks."
+              "note": "Submit one proposal to one workstream only. The call lists December 31, 2026 at 11:59 p.m. East Africa Time. Check that submissions are still accepted before preparing a proposal."
             },
             "costs": {
               "supported": [
@@ -71571,11 +72081,30 @@
                 "url": "https://apply.think.ke/",
                 "note": "A separate KCJF intake run by THiNK says its window closed on December 2, 2026.",
                 "checkedOn": "2026-12-21"
+              },
+              {
+                "url": "https://circleinnovation.co/kcjf/",
+                "fields": [
+                  "application.note",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The call restricts each applicant to one workstream. Its December 31 date conflicts with two earlier dates in the RFP."
+              },
+              {
+                "url": "https://acdivoca.org/wp-content/uploads/2026/11/KenyaCatalyticJobsFund_RFP_Nov2026.pdf",
+                "fields": [
+                  "application.note",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The call restricts each applicant to one workstream. Its December 31 date conflicts with two earlier dates in the RFP."
               }
             ],
             "unknowns": [
               "The request for proposals still says December 18, 2026. The later date appears only on the call page, so confirm it before applying.",
-              "A separate KCJF intake on the THiNK site has closed. How the two intakes relate is not explained."
+              "A separate KCJF intake on the THiNK site has closed. How the two intakes relate is not explained.",
+              "The RFP shows both December 2 and December 18. No amendment resolving the discrepancy with the live call was found."
             ]
           }
         ],
@@ -71594,6 +72123,16 @@
             "url": "https://apply.think.ke/",
             "title": "THiNK application page",
             "checkedOn": "2026-12-21"
+          },
+          {
+            "url": "https://circleinnovation.co/kcjf/",
+            "title": "KCJF call for applications, Circle Innovation",
+            "checkedOn": "2026-12-24"
+          },
+          {
+            "url": "https://acdivoca.org/wp-content/uploads/2026/11/KenyaCatalyticJobsFund_RFP_Nov2026.pdf",
+            "title": "Request for proposals KCJF-26-001",
+            "checkedOn": "2026-12-24"
           }
         ],
         "researchNotes": "The only open Kenyan AI funding found that names civil society. It wants a product with users and a route to market, so awareness or training projects will not qualify.",
@@ -72323,7 +72862,7 @@
               "opensOn": null,
               "closesOn": "2026-12-30",
               "deadlineInstant": null,
-              "note": "Send it before December 30. The open calls page now gives December 30, while the older documents still say December 11 with no extensions. Ask the company to confirm the date."
+              "note": "The listing gives December 30, 2026. The call document sets December 11 and says there will be no extensions. Confirm that submissions are still accepted before preparing a proposal. Unregistered groups need a fiscal sponsor letter and the sponsor’s compliance documents."
             },
             "costs": {
               "supported": [
@@ -72364,11 +72903,30 @@
                 ],
                 "note": "Confirms the fiscal sponsor route and the tiers.",
                 "checkedOn": "2026-12-21"
+              },
+              {
+                "url": "https://www.scatec.com/en/open-calls-for-proposals/",
+                "fields": [
+                  "application.note",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The live listing gives December 30 but the call document explicitly rules out extensions to its earlier cutoff."
+              },
+              {
+                "url": "https://www.scatec.com/en/wp-content/uploads/sites/2/2026/10/Community_Led_Initiatives_Enabler_RFP.pdf",
+                "fields": [
+                  "application.note",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The live listing gives December 30 but the call document explicitly rules out extensions to its earlier cutoff."
               }
             ],
             "unknowns": [
               "Closing time",
-              "Project length"
+              "Project length",
+              "The two published dates conflict. No amendment resolving the December 11 cutoff was found and the submission form could not be checked."
             ]
           },
           {
@@ -72418,7 +72976,7 @@
               "opensOn": null,
               "closesOn": "2026-12-30",
               "deadlineInstant": null,
-              "note": "Send it before December 30. The open calls page gives December 30, while the older document says November 20."
+              "note": "The listing gives December 30, 2026. The call document sets November 20 and says there will be no extensions. Confirm that submissions are still accepted before preparing a proposal."
             },
             "costs": {
               "supported": [
@@ -72450,11 +73008,30 @@
                 ],
                 "note": "Sets the two funding windows, focus areas and limits.",
                 "checkedOn": "2026-12-21"
+              },
+              {
+                "url": "https://www.scatec.com/en/open-calls-for-proposals/",
+                "fields": [
+                  "application.note",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The live listing gives December 30 but the call document explicitly rules out extensions to its earlier cutoff."
+              },
+              {
+                "url": "https://www.scatec.com/en/wp-content/uploads/sites/2/2026/10/Economic_Opportunity_Innovation_Challenge_RFP.pdf",
+                "fields": [
+                  "application.note",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The live listing gives December 30 but the call document explicitly rules out extensions to its earlier cutoff."
               }
             ],
             "unknowns": [
               "Closing time",
-              "Project length"
+              "Project length",
+              "The two published dates conflict. No amendment resolving the November 20 cutoff was found and the submission form could not be checked."
             ]
           },
           {
@@ -72568,6 +73145,21 @@
             "url": "https://www.scatec.com/en/wp-content/uploads/sites/2/2026/11/1.-RFP-Guidelines-and-Eligibility-Criteria.pdf",
             "title": "Round 4 guidelines",
             "checkedOn": "2026-12-21"
+          },
+          {
+            "url": "https://www.scatec.com/en/open-calls-for-proposals/",
+            "title": "Open calls for proposals",
+            "checkedOn": "2026-12-24"
+          },
+          {
+            "url": "https://www.scatec.com/en/wp-content/uploads/sites/2/2026/10/Community_Led_Initiatives_Enabler_RFP.pdf",
+            "title": "Community-Led Initiatives Enabler: request for proposals",
+            "checkedOn": "2026-12-24"
+          },
+          {
+            "url": "https://www.scatec.com/en/wp-content/uploads/sites/2/2026/10/Economic_Opportunity_Innovation_Challenge_RFP.pdf",
+            "title": "Economic Opportunity Innovation Challenge: request for proposals",
+            "checkedOn": "2026-12-24"
           }
         ],
         "researchNotes": "The national call names food security and digital inclusion, so a Cape Town garden can apply. Registered applicants upload a B-BBEE certificate or affidavit. A registered fiscal sponsor can apply for an unregistered group.",
@@ -73201,13 +73793,13 @@
             },
             "applicants": {
               "types": [
-                "Public and private training institutions accredited in the COREN Training Partner Network"
+                "Accredited public or private training institutions"
               ],
               "fiscalSponsorship": "not_accepted",
               "requirements": [
-                "Be accredited in the COREN network by the closing date.",
-                "Be registered in Nigeria with at least two full accounting years.",
-                "Cover at least 30% of the project budget."
+                "Have confirmed training partner accreditation by the application deadline. Verify the network with the fund.",
+                "Have operated for two full accounting years when applying and be registered and physically established in Nigeria as a training institution by signing.",
+                "Provide a 30% match."
               ],
               "exclusions": [
                 "NGOs and new training companies outside the network"
@@ -73227,7 +73819,7 @@
               "opensOn": null,
               "closesOn": "2027-01-11",
               "deadlineInstant": "2027-01-11T21:00:00Z",
-              "note": "Closes January 11, 2027 at 21:00 UTC, which is 22:00 in Nigeria. A hub outside the network needs an accredited partner to apply."
+              "note": "The applicant itself must have confirmed accreditation by the close. A partnership alone does not establish eligibility."
             },
             "costs": {
               "supported": [
@@ -73259,10 +73851,44 @@
                 ],
                 "note": "Shows the closing date. The page code gives 21:00 UTC.",
                 "checkedOn": "2026-12-21"
+              },
+              {
+                "url": "https://www.aecfafrica.org/wp-content/uploads/2026/11/Term-sheet_ETCF-Window-3.1-1.pdf",
+                "fields": [
+                  "application.note",
+                  "applicants.requirements",
+                  "applicants.types",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The fund and term sheet require accreditation by the deadline. The agency uses NESP and the term sheet uses COREN. The portal mentions both."
+              },
+              {
+                "url": "https://aecf.submittable.com/submit/4c03e5a9-f38f-463d-a96a-bd808c2b8eab/energy-transition-challenge-fund-etcf-nigeria-window-3-1",
+                "fields": [
+                  "application.note",
+                  "applicants.requirements",
+                  "applicants.types",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The fund and term sheet require accreditation by the deadline. The agency uses NESP and the term sheet uses COREN. The portal mentions both."
+              },
+              {
+                "url": "https://www.aecfafrica.org/approach/our-programmes/renewable-energy/the-energy-transition-challenge-fund-etcf/etcf-window-3-1-skills-development-for-energy/",
+                "fields": [
+                  "application.note",
+                  "applicants.requirements",
+                  "applicants.types",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The fund and term sheet require accreditation by the deadline. The agency uses NESP and the term sheet uses COREN. The portal mentions both."
               }
             ],
             "unknowns": [
-              "Reporting duties were not recorded."
+              "Reporting duties were not recorded.",
+              "The AECF program page names NESP. The term sheet names COREN and the application portal uses both. Check which proof is required before applying."
             ]
           },
           {
@@ -73457,6 +74083,21 @@
             "url": "https://www.aecfafrica.org/wp-content/uploads/2025/11/ETCF_Commercial-and-Industrial-Termsheet.pdf",
             "title": "Commercial window term sheet",
             "checkedOn": "2026-12-21"
+          },
+          {
+            "url": "https://www.aecfafrica.org/wp-content/uploads/2026/11/Term-sheet_ETCF-Window-3.1-1.pdf",
+            "title": "Window 3.1 term sheet",
+            "checkedOn": "2026-12-24"
+          },
+          {
+            "url": "https://aecf.submittable.com/submit/4c03e5a9-f38f-463d-a96a-bd808c2b8eab/energy-transition-challenge-fund-etcf-nigeria-window-3-1",
+            "title": "Energy Transition Challenge Fund Nigeria: Window 3.1 skills (application instructions)",
+            "checkedOn": "2026-12-24"
+          },
+          {
+            "url": "https://www.aecfafrica.org/approach/our-programmes/renewable-energy/the-energy-transition-challenge-fund-etcf/etcf-window-3-1-skills-development-for-energy/",
+            "title": "Energy Transition Challenge Fund Nigeria: Window 3.1 skills (application instructions)",
+            "checkedOn": "2026-12-24"
           }
         ],
         "researchNotes": "Window 3.1 pays for solar training equipment, which fits a campus hub, but only through an accredited training partner. COREN says it has 21 accredited training institutions;",
@@ -73591,7 +74232,7 @@
               "opensOn": null,
               "closesOn": "2027-01-04",
               "deadlineInstant": null,
-              "note": "Submit by January 3. The countdown on the site ends January 4, 2027, but the page does not print the date or timezone."
+              "note": "Register and submit through the awards platform by January 4, 2027. The FAQ does not specify a cutoff hour or time zone. Allow time to submit before the final day."
             },
             "costs": {
               "supported": [
@@ -73621,6 +74262,14 @@
                 ],
                 "note": "Explains who can apply and the international stream.",
                 "checkedOn": "2026-12-21"
+              },
+              {
+                "url": "https://dpa.dco.org/participate",
+                "fields": [
+                  "application.note"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The awards FAQ explicitly gives January 4 for submissions."
               }
             ],
             "unknowns": [
@@ -73640,6 +74289,11 @@
             "url": "https://dpa.dco.org/participate",
             "title": "How to take part",
             "checkedOn": "2026-12-21"
+          },
+          {
+            "url": "https://dpa.dco.org/participate",
+            "title": "How to take part",
+            "checkedOn": "2026-12-24"
           }
         ],
         "researchNotes": "Nonprofits outside member states can use an international stream. It suits a live tool with proof of results, not a new hub.",
@@ -85688,18 +86342,18 @@
             "award": {
               "currency": "USD",
               "min": 750,
-              "max": null,
+              "max": 1500,
               "durationMonths": null,
               "basis": "current_offer",
-              "note": "120 programs get $750 each. Specialty awards add more from a total of $100,000."
+              "note": "120 programs receive USD 750 each. Of those, 15 receive an extra USD 750, bringing their individual total to USD 1,500."
             },
             "application": {
               "route": "future",
               "url": "https://kidsgardening.org/grants/grant-opportunities/gromoregood-grassroots-grant/",
               "opensOn": "2027-01-06",
               "closesOn": "2027-02-05",
-              "deadlineInstant": null,
-              "note": "Opens January 6, 2027 and closes February 5, 2027. Results come in March. Spanish applications are accepted."
+              "deadlineInstant": "2027-02-06T07:59:00Z",
+              "note": "Applications open January 6 and close February 5, 2027 at 11:59 p.m. Pacific. Include tax-exempt verification and current garden photos. Spanish applications are accepted. Results are due in March."
             },
             "costs": {
               "supported": [],
@@ -85719,11 +86373,22 @@
                 "url": "https://kidsgardening.org/grants/grant-opportunities/gromoregood-grassroots-grant/",
                 "note": "Grant page gives dates, eligibility, the number of awards and priorities.",
                 "checkedOn": "2026-12-21"
+              },
+              {
+                "url": "https://kidsgardening.org/grants/grant-opportunities/gromoregood-grassroots-grant/",
+                "fields": [
+                  "application.note",
+                  "application.deadlineInstant",
+                  "award.max",
+                  "award.note",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The 2027 call gives the Pacific cutoff, required attachments and the total award for each of the 15 specialty recipients."
               }
             ],
             "unknowns": [
-              "Specialty award sizes were not recorded.",
-              "Fiscal sponsorship is not addressed on the part read."
+              "The page does not explain how the stated USD 100,000 pool covers all listed awards. Check fiscal sponsorship and required documentation with the program."
             ]
           }
         ],
@@ -85737,6 +86402,11 @@
             "url": "https://kidsgardening.org/",
             "title": "KidsGardening",
             "checkedOn": "2026-12-21"
+          },
+          {
+            "url": "https://kidsgardening.org/grants/grant-opportunities/gromoregood-grassroots-grant/",
+            "title": "GroMoreGood Grassroots Grant 2027",
+            "checkedOn": "2026-12-24"
           }
         ],
         "researchNotes": "Read the 2027 GroMoreGood page. Two other 2027 KidsGardening grants closed in December 2026.",
@@ -88268,7 +88938,7 @@
               "opensOn": null,
               "closesOn": "2027-01-13",
               "deadlineInstant": null,
-              "note": "Proposals go by email by January 13, 2027. All applications are published for a 45-day comment period, and changes are due March 22."
+              "note": "Register as a vendor in SIGMA VSS before submitting. The commission must receive the proposal by email by January 13, 2027 at 5:00:00 p.m. No time zone was confirmed."
             },
             "costs": {
               "supported": [
@@ -88290,11 +88960,19 @@
                 "url": "https://www.michigan.gov/mpsc/commission/re-eied-grant",
                 "note": "Grant page gives eligible applicants, project types, dates, the total amount and the reimbursement rule.",
                 "checkedOn": "2026-12-21"
+              },
+              {
+                "url": "https://www.michigan.gov/mpsc/-/media/Project/Websites/mpsc/activity/REIED-Grant/Renewable-Energy-EIED-Grant-2027-RFP.pdf?hash=33FF67C132FEE5B16EFFE00EFFD7FE88&rev=3de42f54c14e47ae9a8e79c88b52f293",
+                "fields": [
+                  "application.note",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The RFP requires registration in SIGMA and sets a receipt time rather than a send time."
               }
             ],
             "unknowns": [
-              "No award range or closing time is on the page.",
-              "Fiscal sponsorship is not addressed."
+              "Confirm the time zone before relying on the cutoff. No individual award range or fiscal sponsorship rule was confirmed."
             ]
           }
         ],
@@ -88308,6 +88986,11 @@
             "url": "https://www.michigan.gov/mpsc",
             "title": "Michigan Public Service Commission",
             "checkedOn": "2026-12-21"
+          },
+          {
+            "url": "https://www.michigan.gov/mpsc/-/media/Project/Websites/mpsc/activity/REIED-Grant/Renewable-Energy-EIED-Grant-2027-RFP.pdf?hash=33FF67C132FEE5B16EFFE00EFFD7FE88&rev=3de42f54c14e47ae9a8e79c88b52f293",
+            "title": "2027 Renewable Energy and Electrification Infrastructure Enhancement and Development Grant Program (application instructions)",
+            "checkedOn": "2026-12-24"
           }
         ],
         "researchNotes": "Read the 2027 grant page. The request for proposals was not opened.",
@@ -90307,8 +90990,8 @@
               "url": "https://www.rd.usda.gov/programs-services/water-environmental-programs/solid-waste-management-grants",
               "opensOn": "2026-10-01",
               "closesOn": "2026-12-31",
-              "deadlineInstant": null,
-              "note": "Applications go through Grants.gov from October 1 to December 31 every year."
+              "deadlineInstant": "2027-01-01T04:59:00Z",
+              "note": "Get a Unique Entity ID and maintain active SAM registration. Grants.gov must receive the complete application by December 31, 2026 at 11:59 p.m. Eastern."
             },
             "costs": {
               "supported": [
@@ -90344,11 +91027,20 @@
                 "url": "https://www.grants.gov/search-results-detail/364018",
                 "note": "Federal listing SWMFY27 gives the closing date, $1 million ceiling and about 40 awards.",
                 "checkedOn": "2026-12-21"
+              },
+              {
+                "url": "https://files.simpler.grants.gov/opportunities/f1c7907e-1cba-461c-83a8-b3ce3f4fae16/attachments/c42775e9-6816-4603-b76e-fd4dace42bee/FY27_SWMG_NOFO.pdf",
+                "fields": [
+                  "application.note",
+                  "application.deadlineInstant",
+                  "unknowns"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The FY2027 notice gives an exact Eastern receipt time and requires active SAM registration."
               }
             ],
             "unknowns": [
-              "Only ten days remained when checked. The next yearly window should open October 1, 2027, if funded.",
-              "Fiscal sponsorship is not addressed."
+              "Fiscal sponsorship and the dates for any later round are unconfirmed."
             ]
           }
         ],
@@ -90367,6 +91059,11 @@
             "url": "https://www.rd.usda.gov/",
             "title": "USDA Rural Development",
             "checkedOn": "2026-12-21"
+          },
+          {
+            "url": "https://files.simpler.grants.gov/opportunities/f1c7907e-1cba-461c-83a8-b3ce3f4fae16/attachments/c42775e9-6816-4603-b76e-fd4dace42bee/FY27_SWMG_NOFO.pdf",
+            "title": "Solid Waste Management Grant Program: FY 2027 (guidelines)",
+            "checkedOn": "2026-12-24"
           }
         ],
         "researchNotes": "Read the program page in the browser and the federal listing.",
@@ -90808,7 +91505,7 @@
               "closesOn": "2026-12-31",
               "deadlineInstant": null,
               "url": "https://docs.google.com/forms/d/e/1FAIpQLSck5jZlrnTMrsKsnmdPBRBNhGKn1-BB3rbi1p-dPcrrsjRlTA/viewform",
-              "note": "Apply in December 2026 by December 31. The call gives no exact opening day, cutoff time or time zone. Decisions follow in January 2027."
+              "note": "Apply by December 31, 2026 and disclose any use of AI in the form. Sponsoring a fellowship is a separate process. No closing hour or time zone is stated."
             },
             "costs": {
               "supported": [
@@ -90845,6 +91542,22 @@
                 ],
                 "note": "The application asks for deliverables and payment details, excludes vibecoded projects and requires AI disclosure and tax acknowledgement.",
                 "checkedOn": "2026-12-21"
+              },
+              {
+                "url": "https://docs.google.com/forms/d/e/1FAIpQLSck5jZlrnTMrsKsnmdPBRBNhGKn1-BB3rbi1p-dPcrrsjRlTA/viewform",
+                "fields": [
+                  "application.note"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The application form requires disclosure of AI use."
+              },
+              {
+                "url": "https://gem.coop/fellowship/",
+                "fields": [
+                  "application.note"
+                ],
+                "checkedOn": "2026-12-24",
+                "note": "The application form requires disclosure of AI use."
               }
             ],
             "unknowns": [
@@ -90873,6 +91586,16 @@
             "url": "https://gem.coop/",
             "title": "Ruby package repository and fellowship link",
             "checkedOn": "2026-12-21"
+          },
+          {
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSck5jZlrnTMrsKsnmdPBRBNhGKn1-BB3rbi1p-dPcrrsjRlTA/viewform",
+            "title": "2027 Gem Fellowship application and terms",
+            "checkedOn": "2026-12-24"
+          },
+          {
+            "url": "https://gem.coop/fellowship/",
+            "title": "Gem Fellowship call and FAQ",
+            "checkedOn": "2026-12-24"
           }
         ],
         "researchNotes": "The terms identify gem.coop as a project of Spinel Cooperative Corporation in California. The fellowship page identifies Contributed Systems as its grant partner.",

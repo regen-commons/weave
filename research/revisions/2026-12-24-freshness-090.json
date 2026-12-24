@@ -1,0 +1,610 @@
+{
+  "version": 2,
+  "id": "2026-12-24-freshness-090",
+  "fundId": "recp3Jnme6XxSq268",
+  "programId": "opportunity-grants",
+  "reviewedOn": "2026-12-24",
+  "reason": "The Opportunity Grant application specifies a USD 8,000 maximum and a six-month reporting period.",
+  "changedFields": [
+    "award",
+    "application",
+    "evidence"
+  ],
+  "changedPaths": [
+    "application.note",
+    "award.basis",
+    "award.currency",
+    "award.max",
+    "award.note"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        "https://urgentactionfund.org/our-grants/opportunity-grant/"
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        1,
+        "award",
+        "currency"
+      ],
+      "before": null,
+      "after": "USD"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        1,
+        "award",
+        "max"
+      ],
+      "before": null,
+      "after": 8000
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        1,
+        "award",
+        "basis"
+      ],
+      "before": "not_stated",
+      "after": "current_offer"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        1,
+        "award",
+        "note"
+      ],
+      "before": "Six-month grant period stated; numeric award not verified.",
+      "after": "Up to USD 8,000. The six months from receipt include implementation and reporting."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        1,
+        "application",
+        "note"
+      ],
+      "before": "Online and alternative application methods listed; no fixed closing date stated.",
+      "after": "Use the online form or download the application for email submission. Applications are accepted in any language. The fund aims to decide within 15 business days. No fixed closing date is stated."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        1,
+        "evidence"
+      ],
+      "at": 4,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://urgentactionfund.org/our-grants/opportunity-grant/",
+          "fields": [
+            "application.note",
+            "award.currency",
+            "award.max",
+            "award.basis",
+            "award.note"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "The Opportunity Grant application specifies a USD 8,000 maximum and a six-month reporting period."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://urgentactionfund.org/our-grants/opportunity-grant/",
+          "title": "Official programme eligibility and selection criteria",
+          "checkedOn": "2026-12-24"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "103f20d8d415b27312a479f173928aa17bbb31647e494e042dac69353946df82",
+  "sources": [
+    {
+      "url": "https://urgentactionfund.org/our-grants/opportunity-grant/",
+      "title": "Official programme eligibility and selection criteria",
+      "checkedOn": "2026-12-24"
+    }
+  ],
+  "screening": {
+    "conditions": [
+      {
+        "fundId": "recp3Jnme6XxSq268",
+        "programId": "opportunity-grants",
+        "id": "uaf-opportunity-primary-decision-makers",
+        "category": "leadership",
+        "requirement": "Women, trans or non-binary people are the primary decision makers.",
+        "sourceUrl": "https://urgentactionfund.org/our-grants/opportunity-grant/",
+        "checkedOn": "2026-12-24",
+        "kind": "prerequisite"
+      },
+      {
+        "fundId": "recp3Jnme6XxSq268",
+        "programId": "opportunity-grants",
+        "id": "uaf-opportunity-rights-benefit",
+        "category": "mission",
+        "requirement": "Proposed action benefits women, trans and non-binary people through feminist rights work.",
+        "sourceUrl": "https://urgentactionfund.org/our-grants/opportunity-grant/",
+        "checkedOn": "2026-12-24",
+        "kind": "prerequisite"
+      },
+      {
+        "fundId": "recp3Jnme6XxSq268",
+        "programId": "opportunity-grants",
+        "id": "uaf-opportunity-unanticipated-urgent-action",
+        "category": "stage",
+        "requirement": "Action responds to an urgent, unanticipated situation and can be implemented within six months.",
+        "sourceUrl": "https://urgentactionfund.org/our-grants/opportunity-grant/",
+        "checkedOn": "2026-12-24",
+        "kind": "prerequisite"
+      }
+    ],
+    "rules": []
+  },
+  "edits": [
+    {
+      "path": "research/expanded-2.json",
+      "keys": [
+        172,
+        "programs",
+        1
+      ],
+      "changes": [
+        {
+          "keys": [
+            "award",
+            "currency"
+          ],
+          "before": null,
+          "after": "USD"
+        },
+        {
+          "keys": [
+            "award",
+            "max"
+          ],
+          "before": null,
+          "after": 8000
+        },
+        {
+          "keys": [
+            "award",
+            "basis"
+          ],
+          "before": "not_stated",
+          "after": "current_offer"
+        },
+        {
+          "keys": [
+            "award",
+            "note"
+          ],
+          "before": "Six-month grant period stated; numeric award not verified.",
+          "after": "Up to USD 8,000. The six months from receipt include implementation and reporting."
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Online and alternative application methods listed; no fixed closing date stated.",
+          "after": "Use the online form or download the application for email submission. Applications are accepted in any language. The fund aims to decide within 15 business days. No fixed closing date is stated."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 4,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://urgentactionfund.org/our-grants/opportunity-grant/",
+              "fields": [
+                "application.note",
+                "award.currency",
+                "award.max",
+                "award.basis",
+                "award.note"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "The Opportunity Grant application specifies a USD 8,000 maximum and a six-month reporting period."
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "e6f7909c8eac4bd6f7d80d5d31dc2efe4a7b79662e516fdb6fb55daaddf2e532",
+      "afterSha256": "11940554f84b773e867eb6188eb86013bb98983caa5f6b26d56362fc04892547"
+    },
+    {
+      "path": "research/expanded-2.json",
+      "keys": [
+        172,
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://urgentactionfund.org/our-grants/opportunity-grant/",
+              "title": "Official programme eligibility and selection criteria",
+              "checkedOn": "2026-12-24"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "8af250d412ea6f6b61c38317e909b9fc3ccd630eecc919183527ba7b1d257d06",
+      "afterSha256": "bbf5d65eda75dc87c25be9ef69a64c9ac05ccca38ccf814047b44eb67a0f9468"
+    },
+    {
+      "path": "research/program-conditions.json",
+      "keys": [
+        "conditions"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 9,
+          "removed": [
+            {
+              "fundId": "recp3Jnme6XxSq268",
+              "programId": "opportunity-grants",
+              "id": "uaf-opportunity-primary-decision-makers",
+              "category": "leadership",
+              "requirement": "Women, trans or non-binary people are the primary decision makers.",
+              "sourceUrl": "https://urgentactionfund.org/our-grants/opportunity-grant/",
+              "checkedOn": "2026-10-16",
+              "kind": "prerequisite"
+            },
+            {
+              "fundId": "recp3Jnme6XxSq268",
+              "programId": "opportunity-grants",
+              "id": "uaf-opportunity-rights-benefit",
+              "category": "mission",
+              "requirement": "Proposed action benefits women, trans and non-binary people through feminist rights work.",
+              "sourceUrl": "https://urgentactionfund.org/our-grants/opportunity-grant/",
+              "checkedOn": "2026-10-16",
+              "kind": "prerequisite"
+            },
+            {
+              "fundId": "recp3Jnme6XxSq268",
+              "programId": "opportunity-grants",
+              "id": "uaf-opportunity-unanticipated-urgent-action",
+              "category": "stage",
+              "requirement": "Action responds to an urgent, unanticipated situation and can be implemented within six months.",
+              "sourceUrl": "https://urgentactionfund.org/our-grants/opportunity-grant/",
+              "checkedOn": "2026-10-16",
+              "kind": "prerequisite"
+            }
+          ],
+          "added": []
+        },
+        {
+          "keys": [],
+          "at": 1560,
+          "removed": [],
+          "added": [
+            {
+              "fundId": "recp3Jnme6XxSq268",
+              "programId": "opportunity-grants",
+              "id": "uaf-opportunity-primary-decision-makers",
+              "category": "leadership",
+              "requirement": "Women, trans or non-binary people are the primary decision makers.",
+              "sourceUrl": "https://urgentactionfund.org/our-grants/opportunity-grant/",
+              "checkedOn": "2026-12-24",
+              "kind": "prerequisite"
+            },
+            {
+              "fundId": "recp3Jnme6XxSq268",
+              "programId": "opportunity-grants",
+              "id": "uaf-opportunity-rights-benefit",
+              "category": "mission",
+              "requirement": "Proposed action benefits women, trans and non-binary people through feminist rights work.",
+              "sourceUrl": "https://urgentactionfund.org/our-grants/opportunity-grant/",
+              "checkedOn": "2026-12-24",
+              "kind": "prerequisite"
+            },
+            {
+              "fundId": "recp3Jnme6XxSq268",
+              "programId": "opportunity-grants",
+              "id": "uaf-opportunity-unanticipated-urgent-action",
+              "category": "stage",
+              "requirement": "Action responds to an urgent, unanticipated situation and can be implemented within six months.",
+              "sourceUrl": "https://urgentactionfund.org/our-grants/opportunity-grant/",
+              "checkedOn": "2026-12-24",
+              "kind": "prerequisite"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "75b1c426bcccaf7863d6901999e5f47fc7a419ee2c44dcf1e8cd1f1d95dfb831",
+      "afterSha256": "0886a19a67954dedd9c24ac02f89a865fbc32c03d9d45644f4a97783f3b77d6f"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/expanded-2.json": "3a0dbe98c291dfe782dc1d528278239dc104d904f181300e6819f76ec6a29f97",
+    "research/program-conditions.json": "33cb7664a6848ad201d8a956795f4153164047efff5deb155a2b5923f4770008"
+  },
+  "expectedFundSha256": "505a8105659f959cdf6e4e69efd563c8a03f3c54493ada7244c61945903f0eda",
+  "priorFundRecord": {
+    "id": "recp3Jnme6XxSq268",
+    "name": "Urgent Action Fund for Feminist Activism",
+    "displayName": "Urgent Action Fund for Feminist Activism",
+    "program": "Security Grants",
+    "description": "Urgent Action Fund for Feminist Activism provides rapid, flexible support to women, trans and nonbinary frontline activists facing threats or urgent advocacy opportunities.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Gender & racial equity",
+      "Governance & civic engagement",
+      "Peace & safety"
+    ],
+    "regions": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "North America",
+      "Latin America & Caribbean",
+      "Middle East",
+      "Oceania"
+    ],
+    "approaches": [
+      "Equity",
+      "Enabling conditions",
+      "Movements",
+      "Wellbeing",
+      "Frontline defenders"
+    ],
+    "grantBands": [
+      "Small"
+    ],
+    "website": "https://urgentactionfund.org/",
+    "evidenceUrl": "https://urgentactionfund.org/our-grants/",
+    "additionalSources": [
+      "https://urgentactionfund.org/our-grants/opportunity-grant/"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "rolling",
+    "accessDetail": "Online, emailed form and alternative secure contact routes; applications accepted in any language.",
+    "amount": "Up to USD 8,000 for a three-month security grant; no minimum stated.",
+    "timing": "Online, emailed form and alternative secure contact routes; applications accepted in any language.",
+    "deadlineDate": null,
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-16",
+    "qualityFlags": [],
+    "fieldsFilled": 12,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "recp3Jnme6XxSq268",
+      "researchedOn": "2026-10-16",
+      "name": "Urgent Action Fund for Feminist Activism",
+      "summary": "Urgent Action Fund for Feminist Activism provides rapid, flexible support to women, trans and nonbinary frontline activists facing threats or urgent advocacy opportunities.",
+      "themes": [],
+      "regions": [],
+      "focus": [
+        "Feminist activism",
+        "Security",
+        "Collective care",
+        "Advocacy"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "security-grants",
+          "name": "Security Grants",
+          "instrument": "grant",
+          "focus": [
+            "Activist safety",
+            "Security"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Canada, United States, Europe, Southwest Asia, Central Asia, Balkans and Caucasus; check country map and relevant sister fund.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Individual feminist activists",
+              "Organizations",
+              "Movements"
+            ],
+            "fiscalSponsorship": "accepted",
+            "requirements": [
+              "Activist safety or security at risk.",
+              "Two references required; sponsor or wire recipient identified if no official bank account."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "USD",
+            "min": null,
+            "max": 8000,
+            "durationMonths": 3,
+            "basis": "current_offer",
+            "note": "Up to USD 8,000 for a three-month security grant; no minimum stated."
+          },
+          "application": {
+            "route": "rolling",
+            "url": "https://urgentactionfund.org/our-grants/",
+            "opensOn": null,
+            "closesOn": null,
+            "deadlineInstant": null,
+            "note": "Online, emailed form and alternative secure contact routes; applications accepted in any language."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.focus",
+                "programs.0.beneficiaries",
+                "programs.0.geography",
+                "programs.0.applicants",
+                "programs.0.award",
+                "programs.0.application",
+                "programs.0.costs"
+              ],
+              "url": "https://urgentactionfund.org/our-grants/",
+              "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "Full eligibility and fiscal sponsorship must be confirmed with the funder."
+          ]
+        },
+        {
+          "id": "opportunity-grants",
+          "name": "Opportunity Grants",
+          "instrument": "grant",
+          "focus": [
+            "Advocacy",
+            "Policy influence",
+            "Awareness",
+            "Public discourse"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Same UAF regional remit; sister funds cover other regions.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Individual feminist activists",
+              "Organizations",
+              "Movements"
+            ],
+            "fiscalSponsorship": "accepted",
+            "requirements": [
+              "Unexpected opportunity for feminist movement change.",
+              "Two references and payment-receipt arrangement where needed."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": 6,
+            "basis": "not_stated",
+            "note": "Six-month grant period stated; numeric award not verified."
+          },
+          "application": {
+            "route": "rolling",
+            "url": "https://urgentactionfund.org/our-grants/",
+            "opensOn": null,
+            "closesOn": null,
+            "deadlineInstant": null,
+            "note": "Online and alternative application methods listed; no fixed closing date stated."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.1.focus",
+                "programs.1.beneficiaries",
+                "programs.1.geography",
+                "programs.1.applicants",
+                "programs.1.award",
+                "programs.1.application",
+                "programs.1.costs"
+              ],
+              "url": "https://urgentactionfund.org/our-grants/",
+              "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "fields": [
+                "programs.1.applicants"
+              ],
+              "url": "https://urgentactionfund.org/our-grants/opportunity-grant/",
+              "note": "Women, trans or non-binary people are the primary decision makers.",
+              "checkedOn": "2026-10-16"
+            },
+            {
+              "fields": [
+                "programs.1.applicants"
+              ],
+              "url": "https://urgentactionfund.org/our-grants/opportunity-grant/",
+              "note": "Proposed action benefits women, trans and non-binary people through feminist rights work.",
+              "checkedOn": "2026-10-16"
+            },
+            {
+              "fields": [
+                "programs.1.applicants"
+              ],
+              "url": "https://urgentactionfund.org/our-grants/opportunity-grant/",
+              "note": "Action responds to an urgent, unanticipated situation and can be implemented within six months.",
+              "checkedOn": "2026-10-16"
+            }
+          ],
+          "unknowns": [
+            "Full eligibility and fiscal sponsorship must be confirmed with the funder."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://urgentactionfund.org/our-grants/",
+          "title": "Urgent Action Fund for Feminist Activism — official source",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://urgentactionfund.org/our-grants/opportunity-grant/",
+          "title": "Official programme eligibility and selection criteria",
+          "checkedOn": "2026-10-16"
+        }
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus"
+          ],
+          "url": "https://urgentactionfund.org/our-grants/",
+          "note": "Urgent Action Fund for Feminist Activism provides rapid, flexible support to women, trans and nonbinary frontline activists facing threats or urgent advocacy opportunities.",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "This UAF funds specified regions; Africa, Asia/Pacific and Latin America/Caribbean sister funds are independent and have their own terms. Opportunity Grant amount not inferred from the Security Grant cap."
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "security-grants"
+  }
+}

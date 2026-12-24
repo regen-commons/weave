@@ -1,0 +1,414 @@
+{
+  "version": 2,
+  "id": "2026-12-24-freshness-170",
+  "fundId": "local-usda-rural-development",
+  "programId": "usda-solid-waste-management-fy2027",
+  "reviewedOn": "2026-12-24",
+  "reason": "The FY2027 notice gives an exact Eastern receipt time and requires active SAM registration.",
+  "changedFields": [
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.deadlineInstant",
+    "application.note",
+    "unknowns"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        "https://files.simpler.grants.gov/opportunities/f1c7907e-1cba-461c-83a8-b3ce3f4fae16/attachments/c42775e9-6816-4603-b76e-fd4dace42bee/FY27_SWMG_NOFO.pdf"
+      ]
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Applications go through Grants.gov from October 1 to December 31 every year.",
+      "after": "Get a Unique Entity ID and maintain active SAM registration. Grants.gov must receive the complete application by December 31, 2026 at 11:59 p.m. Eastern."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Applications go through Grants.gov from October 1 to December 31 every year.",
+      "after": "Get a Unique Entity ID and maintain active SAM registration. Grants.gov must receive the complete application by December 31, 2026 at 11:59 p.m. Eastern."
+    },
+    {
+      "keys": [
+        "deadlineInstant"
+      ],
+      "before": null,
+      "after": "2027-01-01T04:59:00Z"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "deadlineInstant"
+      ],
+      "before": null,
+      "after": "2027-01-01T04:59:00Z"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Applications go through Grants.gov from October 1 to December 31 every year.",
+      "after": "Get a Unique Entity ID and maintain active SAM registration. Grants.gov must receive the complete application by December 31, 2026 at 11:59 p.m. Eastern."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://files.simpler.grants.gov/opportunities/f1c7907e-1cba-461c-83a8-b3ce3f4fae16/attachments/c42775e9-6816-4603-b76e-fd4dace42bee/FY27_SWMG_NOFO.pdf",
+          "fields": [
+            "application.note",
+            "application.deadlineInstant",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "The FY2027 notice gives an exact Eastern receipt time and requires active SAM registration."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "unknowns"
+      ],
+      "at": 0,
+      "removed": [
+        "Only ten days remained when checked. The next yearly window should open October 1, 2027, if funded.",
+        "Fiscal sponsorship is not addressed."
+      ],
+      "added": [
+        "Fiscal sponsorship and the dates for any later round are unconfirmed."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 3,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://files.simpler.grants.gov/opportunities/f1c7907e-1cba-461c-83a8-b3ce3f4fae16/attachments/c42775e9-6816-4603-b76e-fd4dace42bee/FY27_SWMG_NOFO.pdf",
+          "title": "Solid Waste Management Grant Program: FY 2027 (guidelines)",
+          "checkedOn": "2026-12-24"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "9e330f75afde407813a062e1a26c31d4da082430a7e80313411d3e96f02b8f23",
+  "sources": [
+    {
+      "url": "https://files.simpler.grants.gov/opportunities/f1c7907e-1cba-461c-83a8-b3ce3f4fae16/attachments/c42775e9-6816-4603-b76e-fd4dace42bee/FY27_SWMG_NOFO.pdf",
+      "title": "Solid Waste Management Grant Program: FY 2027 (guidelines)",
+      "checkedOn": "2026-12-24"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        444,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "deadlineInstant"
+          ],
+          "before": null,
+          "after": "2027-01-01T04:59:00Z"
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Applications go through Grants.gov from October 1 to December 31 every year.",
+          "after": "Get a Unique Entity ID and maintain active SAM registration. Grants.gov must receive the complete application by December 31, 2026 at 11:59 p.m. Eastern."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://files.simpler.grants.gov/opportunities/f1c7907e-1cba-461c-83a8-b3ce3f4fae16/attachments/c42775e9-6816-4603-b76e-fd4dace42bee/FY27_SWMG_NOFO.pdf",
+              "fields": [
+                "application.note",
+                "application.deadlineInstant",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "The FY2027 notice gives an exact Eastern receipt time and requires active SAM registration."
+            }
+          ]
+        },
+        {
+          "keys": [
+            "unknowns"
+          ],
+          "at": 0,
+          "removed": [
+            "Only ten days remained when checked. The next yearly window should open October 1, 2027, if funded.",
+            "Fiscal sponsorship is not addressed."
+          ],
+          "added": [
+            "Fiscal sponsorship and the dates for any later round are unconfirmed."
+          ]
+        }
+      ],
+      "beforeSha256": "a6090b4b327f67bb2248ab51b07d1aaa68bfd582ef7b633199f414c66e9dd92e",
+      "afterSha256": "ef1da4e75ae29a7d464d1ae779bc705915ef0776358038ed4ecdd5d2a0f5b4f3"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        444,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 3,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://files.simpler.grants.gov/opportunities/f1c7907e-1cba-461c-83a8-b3ce3f4fae16/attachments/c42775e9-6816-4603-b76e-fd4dace42bee/FY27_SWMG_NOFO.pdf",
+              "title": "Solid Waste Management Grant Program: FY 2027 (guidelines)",
+              "checkedOn": "2026-12-24"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "950736aac0f560bf5ba62fb55fb1b16a5088a3423bf8a800f2343e4526ea1db0",
+      "afterSha256": "042c560563df09e7b8d69c8b87e8643da694fa37b1aab7cb3ac18f7aa09a1630"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/supplemental-funders.json": "a0b520c82b3a968b93b28c2e64402038126f990d52aa3d798cdcab94a81778e3"
+  },
+  "expectedFundSha256": "a47cbd9511d4727d282db0eac424f91a927fe343bbb7d6eefb95e0b813d9c112",
+  "priorFundRecord": {
+    "id": "local-usda-rural-development",
+    "name": "USDA Rural Development",
+    "displayName": "USDA Rural Development",
+    "program": "Solid Waste Management Grant Program: FY 2027",
+    "description": "Federal agency for rural housing, business, cooperatives and utilities.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Climate & environment",
+      "Community & economic development",
+      "Water & sanitation"
+    ],
+    "regions": [
+      "North America"
+    ],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://www.rd.usda.gov/",
+    "evidenceUrl": "https://www.rd.usda.gov/programs-services/water-environmental-programs/solid-waste-management-grants",
+    "additionalSources": [
+      "https://www.grants.gov/search-results-detail/364018",
+      "https://www.rd.usda.gov/"
+    ],
+    "sourceUrl": "https://www.rd.usda.gov/programs-services/water-environmental-programs/solid-waste-management-grants",
+    "access": "open",
+    "accessDetail": "Applications go through Grants.gov from October 1 to December 31 every year.",
+    "amount": "Up to $1,000,000, about 40 awards from $4 million. No match is needed.",
+    "timing": "Applications go through Grants.gov from October 1 to December 31 every year.",
+    "deadlineDate": "2026-12-31",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-12-21",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "targeted-discovery-2026-12-21",
+      "candidateId": "usda-rural-development",
+      "upstreamRecordId": null,
+      "aliases": ""
+    },
+    "enrichment": {
+      "sourceRecordId": "local-usda-rural-development",
+      "researchedOn": "2026-12-21",
+      "name": "USDA Rural Development",
+      "summary": "Federal agency for rural housing, business, cooperatives and utilities.",
+      "themes": [
+        "Climate & environment",
+        "Community & economic development",
+        "Water & sanitation"
+      ],
+      "regions": [
+        "North America"
+      ],
+      "programs": [
+        {
+          "id": "usda-solid-waste-management-fy2027",
+          "name": "Solid Waste Management Grant Program: FY 2027",
+          "instrument": "grant",
+          "focus": [
+            "Waste reduction training",
+            "Landfill technical help",
+            "Water protection"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [
+              "US"
+            ],
+            "applicantCountries": [
+              "US"
+            ],
+            "scope": "Rural areas and towns of 10,000 people or fewer",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Tax-exempt nonprofits, including cooperatives",
+              "Public bodies",
+              "Federal or state recognized tribes",
+              "Academic institutions"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Have experience with similar technical help or training.",
+              "Serve rural towns of 10,000 people or fewer."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "USD",
+            "min": null,
+            "max": 1000000,
+            "durationMonths": 12,
+            "basis": "current_offer",
+            "note": "Up to $1,000,000, about 40 awards from $4 million. No match is needed."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://www.rd.usda.gov/programs-services/water-environmental-programs/solid-waste-management-grants",
+            "opensOn": "2026-10-01",
+            "closesOn": "2026-12-31",
+            "deadlineInstant": null,
+            "note": "Applications go through Grants.gov from October 1 to December 31 every year."
+          },
+          "costs": {
+            "supported": [
+              "Technical assistance",
+              "Training"
+            ],
+            "excluded": [
+              "Equipment, real estate and vehicles",
+              "Construction and operation"
+            ]
+          },
+          "evidence": [
+            {
+              "fields": [
+                "name",
+                "application",
+                "applicants",
+                "geography",
+                "award",
+                "costs",
+                "unknowns"
+              ],
+              "url": "https://www.rd.usda.gov/programs-services/water-environmental-programs/solid-waste-management-grants",
+              "note": "Program page shows the window as open, who may apply, uses, limits and no match.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "fields": [
+                "award",
+                "applicants",
+                "application"
+              ],
+              "url": "https://www.grants.gov/search-results-detail/364018",
+              "note": "Federal listing SWMFY27 gives the closing date, $1 million ceiling and about 40 awards.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "Only ten days remained when checked. The next yearly window should open October 1, 2027, if funded.",
+            "Fiscal sponsorship is not addressed."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.rd.usda.gov/programs-services/water-environmental-programs/solid-waste-management-grants",
+          "title": "Solid Waste Management Grant Program: FY 2027",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.grants.gov/search-results-detail/364018",
+          "title": "Grants.gov listing SWMFY27",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.rd.usda.gov/",
+          "title": "USDA Rural Development",
+          "checkedOn": "2026-12-21"
+        }
+      ],
+      "researchNotes": "Read the program page in the browser and the federal listing.",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Rural communities",
+        "Water protection"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "summary",
+            "focus"
+          ],
+          "url": "https://www.rd.usda.gov/programs-services/water-environmental-programs/solid-waste-management-grants",
+          "note": "Official source for the funder's identity and focus.",
+          "checkedOn": "2026-12-21"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "usda-solid-waste-management-fy2027"
+  }
+}

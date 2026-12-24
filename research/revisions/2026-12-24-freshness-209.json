@@ -1,0 +1,393 @@
+{
+  "version": 2,
+  "id": "2026-12-24-freshness-209",
+  "fundId": "local-fondazione-di-modena",
+  "programId": "modena-attivatori-comunita-2026",
+  "reviewedOn": "2026-12-24",
+  "reason": "The full call requires the supporting body to file on behalf of an informal group.",
+  "changedFields": [
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.note",
+    "unknowns"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 0,
+      "removed": [],
+      "added": [
+        "https://www.fondazionedimodena.it/bandi/bando-attivatori-di-comunita-2/",
+        "https://www.fondazionedimodena.it/wp-content/uploads/2026/10/Bando-Attivatori-di-Comunita_2026_vers4.pdf"
+      ]
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Apply on the online portal by 13:00 on 14 January 2027. New applicants must register first. No time zone is stated.",
+      "after": "Register on ROL before submitting by 13:00 on January 14, 2027. For an informal group, the legal representative of its RUNTS-listed supporting body must file. December 15 was the preferred date for requesting help to find a supporter."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Apply on the online portal by 13:00 on 14 January 2027. New applicants must register first. No time zone is stated.",
+      "after": "Register on ROL before submitting by 13:00 on January 14, 2027. For an informal group, the legal representative of its RUNTS-listed supporting body must file. December 15 was the preferred date for requesting help to find a supporter."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Apply on the online portal by 13:00 on 14 January 2027. New applicants must register first. No time zone is stated.",
+      "after": "Register on ROL before submitting by 13:00 on January 14, 2027. For an informal group, the legal representative of its RUNTS-listed supporting body must file. December 15 was the preferred date for requesting help to find a supporter."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.fondazionedimodena.it/bandi/bando-attivatori-di-comunita-2/",
+          "fields": [
+            "application.note",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "The full call requires the supporting body to file on behalf of an informal group."
+        },
+        {
+          "url": "https://www.fondazionedimodena.it/wp-content/uploads/2026/10/Bando-Attivatori-di-Comunita_2026_vers4.pdf",
+          "fields": [
+            "application.note",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "The full call requires the supporting body to file on behalf of an informal group."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "unknowns"
+      ],
+      "at": 0,
+      "removed": [
+        "The full call text was not opened, so cost rules are unconfirmed."
+      ],
+      "added": [
+        "The time zone was not specified. Confirm eligible costs and allow time for accreditation."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.fondazionedimodena.it/bandi/bando-attivatori-di-comunita-2/",
+          "title": "Bando Attivatori di Comunità 2026",
+          "checkedOn": "2026-12-24"
+        },
+        {
+          "url": "https://www.fondazionedimodena.it/wp-content/uploads/2026/10/Bando-Attivatori-di-Comunita_2026_vers4.pdf",
+          "title": "Bando Attivatori di Comunità: 2026 (guidelines)",
+          "checkedOn": "2026-12-24"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "384963b6e081ef288b32f17b1d4ad3d54f8e37ec938bc4a28b764427b276ee24",
+  "sources": [
+    {
+      "url": "https://www.fondazionedimodena.it/bandi/bando-attivatori-di-comunita-2/",
+      "title": "Bando Attivatori di Comunità 2026",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "url": "https://www.fondazionedimodena.it/wp-content/uploads/2026/10/Bando-Attivatori-di-Comunita_2026_vers4.pdf",
+      "title": "Bando Attivatori di Comunità: 2026 (guidelines)",
+      "checkedOn": "2026-12-24"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        285,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Apply on the online portal by 13:00 on 14 January 2027. New applicants must register first. No time zone is stated.",
+          "after": "Register on ROL before submitting by 13:00 on January 14, 2027. For an informal group, the legal representative of its RUNTS-listed supporting body must file. December 15 was the preferred date for requesting help to find a supporter."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 1,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.fondazionedimodena.it/bandi/bando-attivatori-di-comunita-2/",
+              "fields": [
+                "application.note",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "The full call requires the supporting body to file on behalf of an informal group."
+            },
+            {
+              "url": "https://www.fondazionedimodena.it/wp-content/uploads/2026/10/Bando-Attivatori-di-Comunita_2026_vers4.pdf",
+              "fields": [
+                "application.note",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "The full call requires the supporting body to file on behalf of an informal group."
+            }
+          ]
+        },
+        {
+          "keys": [
+            "unknowns"
+          ],
+          "at": 0,
+          "removed": [
+            "The full call text was not opened, so cost rules are unconfirmed."
+          ],
+          "added": [
+            "The time zone was not specified. Confirm eligible costs and allow time for accreditation."
+          ]
+        }
+      ],
+      "beforeSha256": "5d5e5af4f479b0482041769b9931374a35adf5fb46b5a163e465b8a59bee2503",
+      "afterSha256": "77ca63087f16b43101df8edf78006bbc5d4f0adfe3e33bc23a7223fef2d12db8"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        285,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 1,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.fondazionedimodena.it/bandi/bando-attivatori-di-comunita-2/",
+              "title": "Bando Attivatori di Comunità 2026",
+              "checkedOn": "2026-12-24"
+            },
+            {
+              "url": "https://www.fondazionedimodena.it/wp-content/uploads/2026/10/Bando-Attivatori-di-Comunita_2026_vers4.pdf",
+              "title": "Bando Attivatori di Comunità: 2026 (guidelines)",
+              "checkedOn": "2026-12-24"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "3ac92bdeda19aa5bf6f825d51ef686e12110bd27973dba8e2b95b84ec40835ed",
+      "afterSha256": "ca6148d929953f9099ecc8a4132a3f00a3fb728e44e9de2142ccbbdecdc4bd42"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/supplemental-funders.json": "21c202a9fe627871d39923742d30220a48803315c71613271a9db83dd920870d"
+  },
+  "expectedFundSha256": "2316d4b64173fd526534083c4a265887e9dece8fd81e71d98eea7ca8541267d9",
+  "priorFundRecord": {
+    "id": "local-fondazione-di-modena",
+    "name": "Fondazione di Modena",
+    "displayName": "Fondazione di Modena",
+    "program": "Bando Attivatori di Comunità: 2026",
+    "description": "Italian foundation for the Modena area. TERRITORY ONLY.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Community & economic development",
+      "Climate & environment",
+      "Children & youth",
+      "Governance & civic engagement"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://www.fondazionedimodena.it/",
+    "evidenceUrl": "https://www.fondazionedimodena.it/bandi/bando-attivatori-di-comunita-2/",
+    "additionalSources": [],
+    "sourceUrl": "https://www.fondazionedimodena.it/bandi/bando-attivatori-di-comunita-2/",
+    "access": "open",
+    "accessDetail": "Apply on the online portal by 13:00 on 14 January 2027. New applicants must register first. No time zone is stated.",
+    "amount": "Up to EUR 10,000 per project. The pool is EUR 80,000, paid by UniCredit's Carta Etica fund.",
+    "timing": "Apply on the online portal by 13:00 on 14 January 2027. New applicants must register first. No time zone is stated.",
+    "deadlineDate": "2027-01-14",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-12-21",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "targeted-discovery-2026-12-21",
+      "candidateId": "fondazione-di-modena",
+      "upstreamRecordId": null,
+      "aliases": ""
+    },
+    "enrichment": {
+      "sourceRecordId": "local-fondazione-di-modena",
+      "researchedOn": "2026-12-21",
+      "name": "Fondazione di Modena",
+      "summary": "Italian foundation for the Modena area. TERRITORY ONLY.",
+      "themes": [
+        "Community & economic development",
+        "Climate & environment",
+        "Children & youth",
+        "Governance & civic engagement"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "programs": [
+        {
+          "id": "modena-attivatori-comunita-2026",
+          "name": "Bando Attivatori di Comunità: 2026",
+          "instrument": "grant",
+          "focus": [
+            "Youth-led projects",
+            "Sustainable development",
+            "Culture",
+            "Community services"
+          ],
+          "beneficiaries": [
+            "Young people aged 18 to 35"
+          ],
+          "geography": {
+            "workCountries": [
+              "IT"
+            ],
+            "applicantCountries": [
+              "IT"
+            ],
+            "scope": "Own territory only: projects mainly in the foundation's municipalities in the Modena area.",
+            "exclusions": [
+              "Projects mainly outside the listed municipalities"
+            ]
+          },
+          "applicants": {
+            "types": [
+              "Third-sector bodies listed in RUNTS and led by young people",
+              "Informal groups with a youth majority"
+            ],
+            "fiscalSponsorship": "accepted",
+            "requirements": [
+              "At least 51% of the board or group must be aged 18 to 35.",
+              "Bodies need a legal or operating seat in the territory. The young majority of an informal group must live there.",
+              "Informal groups need a RUNTS-listed supporting body, which receives and reports the money."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "EUR",
+            "min": null,
+            "max": 10000,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "Up to EUR 10,000 per project. The pool is EUR 80,000, paid by UniCredit's Carta Etica fund."
+          },
+          "application": {
+            "route": "open",
+            "opensOn": null,
+            "closesOn": "2027-01-14",
+            "deadlineInstant": null,
+            "url": "https://www.fondazionedimodena.it/bandi/bando-attivatori-di-comunita-2/",
+            "note": "Apply on the online portal by 13:00 on 14 January 2027. New applicants must register first. No time zone is stated."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "url": "https://www.fondazionedimodena.it/bandi/bando-attivatori-di-comunita-2/",
+              "fields": [
+                "name",
+                "geography",
+                "applicants",
+                "award",
+                "application"
+              ],
+              "note": "Page sets deadline, cap, youth rule, supporting-body route and municipalities.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "The full call text was not opened, so cost rules are unconfirmed."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.fondazionedimodena.it/bandi/bando-attivatori-di-comunita-2/",
+          "title": "Bando Attivatori di Comunità 2026",
+          "checkedOn": "2026-12-21"
+        }
+      ],
+      "researchNotes": "Own-territory funder, notable for accepting informal youth groups through a registered supporting body.",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Youth",
+        "Community projects",
+        "Environment",
+        "Culture"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "summary",
+            "focus"
+          ],
+          "url": "https://www.fondazionedimodena.it/bandi/bando-attivatori-di-comunita-2/",
+          "note": "Official source for the funder's identity and focus.",
+          "checkedOn": "2026-12-21"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "modena-attivatori-comunita-2026"
+  }
+}

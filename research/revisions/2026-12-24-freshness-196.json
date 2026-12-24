@@ -1,0 +1,384 @@
+{
+  "version": 2,
+  "id": "2026-12-24-freshness-196",
+  "fundId": "local-international-press-institute",
+  "programId": "ipi-ai-accelerator-2027",
+  "reviewedOn": "2026-12-24",
+  "reason": "The call gives different time zones for resuming a saved form and for final submission.",
+  "changedFields": [
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.note",
+    "unknowns"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 0,
+      "removed": [],
+      "added": [
+        "https://ipi.media/innovation/global-ai-accelerator-for-media/",
+        "https://form.jotform.com/263293744332358"
+      ]
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Closes January 10, 2027 at 23:59 Central European Time. The program starts on February 16, 2027.",
+      "after": "Submit by January 10, 2027 at 23:59 CET. The saved form link lists 23:59 CEST for returning to a draft. Finish at least an hour early to avoid losing access. The program starts February 16."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Closes January 10, 2027 at 23:59 Central European Time. The program starts on February 16, 2027.",
+      "after": "Submit by January 10, 2027 at 23:59 CET. The saved form link lists 23:59 CEST for returning to a draft. Finish at least an hour early to avoid losing access. The program starts February 16."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Closes January 10, 2027 at 23:59 Central European Time. The program starts on February 16, 2027.",
+      "after": "Submit by January 10, 2027 at 23:59 CET. The saved form link lists 23:59 CEST for returning to a draft. Finish at least an hour early to avoid losing access. The program starts February 16."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://ipi.media/innovation/global-ai-accelerator-for-media/",
+          "fields": [
+            "application.note",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "The call gives different time zones for resuming a saved form and for final submission."
+        },
+        {
+          "url": "https://form.jotform.com/263293744332358",
+          "fields": [
+            "application.note",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "The call gives different time zones for resuming a saved form and for final submission."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "unknowns"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        "The return link may expire an hour before the submission deadline. The call and form agree on CET for final submission."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://ipi.media/innovation/global-ai-accelerator-for-media/",
+          "title": "Global AI Accelerator for Media",
+          "checkedOn": "2026-12-24"
+        },
+        {
+          "url": "https://form.jotform.com/263293744332358",
+          "title": "Global AI Accelerator for Media: 2027 cohort (application instructions)",
+          "checkedOn": "2026-12-24"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "0e50cbf8f23745f5ab68ecbdbed10a889a12a37ef4cc1d00177751416f999e9d",
+  "sources": [
+    {
+      "url": "https://ipi.media/innovation/global-ai-accelerator-for-media/",
+      "title": "Global AI Accelerator for Media",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "url": "https://form.jotform.com/263293744332358",
+      "title": "Global AI Accelerator for Media: 2027 cohort (application instructions)",
+      "checkedOn": "2026-12-24"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        208,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Closes January 10, 2027 at 23:59 Central European Time. The program starts on February 16, 2027.",
+          "after": "Submit by January 10, 2027 at 23:59 CET. The saved form link lists 23:59 CEST for returning to a draft. Finish at least an hour early to avoid losing access. The program starts February 16."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 1,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://ipi.media/innovation/global-ai-accelerator-for-media/",
+              "fields": [
+                "application.note",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "The call gives different time zones for resuming a saved form and for final submission."
+            },
+            {
+              "url": "https://form.jotform.com/263293744332358",
+              "fields": [
+                "application.note",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "The call gives different time zones for resuming a saved form and for final submission."
+            }
+          ]
+        },
+        {
+          "keys": [
+            "unknowns"
+          ],
+          "at": 1,
+          "removed": [],
+          "added": [
+            "The return link may expire an hour before the submission deadline. The call and form agree on CET for final submission."
+          ]
+        }
+      ],
+      "beforeSha256": "28098b27f1486eb9b1e26e59703f55ca199e56a6bd1321fdd3e60dd14ce123cd",
+      "afterSha256": "b799169e27d488316324edba767d8d5f66a7e21e79107d6db86f83a20cf9afe9"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        208,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 1,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://ipi.media/innovation/global-ai-accelerator-for-media/",
+              "title": "Global AI Accelerator for Media",
+              "checkedOn": "2026-12-24"
+            },
+            {
+              "url": "https://form.jotform.com/263293744332358",
+              "title": "Global AI Accelerator for Media: 2027 cohort (application instructions)",
+              "checkedOn": "2026-12-24"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "8a85081c9818de877253fe33a70b8e736c5c94a4adb8024061a2979890b083b0",
+      "afterSha256": "418a5963ca379afd1c27a769f2773061d8ac3af5d9696ae437053c4fe21d8b41"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/supplemental-funders.json": "aad1c85994d9410f800f7a0d4b846ee2c6bcd95f59e7bcee2941be617fae59d2"
+  },
+  "expectedFundSha256": "5176be8c3a1817a0ff6227c6c9480e5e18281717553145363e138400316934a1",
+  "priorFundRecord": {
+    "id": "local-international-press-institute",
+    "name": "International Press Institute",
+    "displayName": "International Press Institute",
+    "program": "Global AI Accelerator for Media: 2027 cohort",
+    "description": "Global network of editors and journalists that defends press freedom. It funds and trains small independent newsrooms.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Public interest AI",
+      "Governance & civic engagement",
+      "Science & technology"
+    ],
+    "regions": [
+      "Africa",
+      "Asia",
+      "Middle East",
+      "Latin America & Caribbean"
+    ],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://ipi.media/",
+    "evidenceUrl": "https://ipi.media/innovation/global-ai-accelerator-for-media/",
+    "additionalSources": [],
+    "sourceUrl": "https://ipi.media/innovation/global-ai-accelerator-for-media/",
+    "access": "open",
+    "accessDetail": "Closes January 10, 2027 at 23:59 Central European Time. The program starts on February 16, 2027.",
+    "amount": "Up to USD 14,000 over eight months, with training and coaching.",
+    "timing": "Closes January 10, 2027 at 23:59 Central European Time. The program starts on February 16, 2027.",
+    "deadlineDate": "2027-01-10",
+    "deadlineInstant": "2027-01-10T22:59:00Z",
+    "verifiedOn": "2026-12-21",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "targeted-discovery-2026-12-21",
+      "candidateId": "international-press-institute",
+      "upstreamRecordId": null,
+      "aliases": "IPI"
+    },
+    "enrichment": {
+      "sourceRecordId": "local-international-press-institute",
+      "researchedOn": "2026-12-21",
+      "name": "International Press Institute",
+      "summary": "Global network of editors and journalists that defends press freedom. It funds and trains small independent newsrooms.",
+      "themes": [
+        "Public interest AI",
+        "Governance & civic engagement",
+        "Science & technology"
+      ],
+      "regions": [
+        "Africa",
+        "Asia",
+        "Middle East",
+        "Latin America & Caribbean"
+      ],
+      "programs": [
+        {
+          "id": "ipi-ai-accelerator-2027",
+          "name": "Global AI Accelerator for Media: 2027 cohort",
+          "instrument": "mixed",
+          "focus": [
+            "AI tools and rules for newsrooms",
+            "Media sustainability"
+          ],
+          "beneficiaries": [
+            "Readers of independent news outlets"
+          ],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Newsrooms from Global Majority countries based in Africa, Asia, Latin America or the Middle East.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Independent news organizations with 3 to 50 staff"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Have run for at least three years before the call.",
+              "Already be testing AI tools or writing rules for them.",
+              "Have one person with technical skills on the project, or a plan to deliver without one.",
+              "Apply in English."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "USD",
+            "min": null,
+            "max": 14000,
+            "durationMonths": 8,
+            "basis": "current_offer",
+            "note": "Up to USD 14,000 over eight months, with training and coaching."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://ipi.media/innovation/global-ai-accelerator-for-media/",
+            "opensOn": null,
+            "closesOn": "2027-01-10",
+            "deadlineInstant": "2027-01-10T22:59:00Z",
+            "note": "Closes January 10, 2027 at 23:59 Central European Time. The program starts on February 16, 2027."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "name",
+                "application",
+                "applicants",
+                "geography",
+                "award",
+                "costs"
+              ],
+              "url": "https://ipi.media/innovation/global-ai-accelerator-for-media/",
+              "note": "The program page gives the deadline, amount, regions and eligibility rules.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "The page gives the end of the work period as both late September and late October 2027."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ipi.media/innovation/global-ai-accelerator-for-media/",
+          "title": "Global AI Accelerator for Media",
+          "checkedOn": "2026-12-21"
+        }
+      ],
+      "researchNotes": "",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Independent media",
+        "Responsible AI in newsrooms"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "summary",
+            "focus"
+          ],
+          "url": "https://ipi.media/innovation/global-ai-accelerator-for-media/",
+          "note": "Official source for the funder's identity and focus.",
+          "checkedOn": "2026-12-21"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "ipi-ai-accelerator-2027"
+  }
+}
