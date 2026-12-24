@@ -51,12 +51,12 @@ test("with keywords, a level is a count of shared topics: three or more, two, on
 
 test("the fit order puts the strongest first, unassessed fit after, no result last, and keeps priority on a tie", () => {
   const places = [
-    { name: "unassessed", place: { score: null, priority: 0 } },
-    { name: "two topics, later priority", place: { score: 50, priority: 7 } },
+    { name: "unassessed", place: { score: null, closed: false, priority: 0 } },
+    { name: "two topics, later priority", place: { score: 50, closed: false, priority: 7 } },
     { name: "missing", place: undefined },
-    { name: "strong", place: { score: 65, priority: 9 } },
-    { name: "two topics, earlier priority", place: { score: 50, priority: 2 } },
-    { name: "none", place: { score: 0, priority: 1 } },
+    { name: "strong", place: { score: 65, closed: false, priority: 9 } },
+    { name: "two topics, earlier priority", place: { score: 50, closed: false, priority: 2 } },
+    { name: "none", place: { score: 0, closed: false, priority: 1 } },
   ];
   assert.deepEqual(
     [...places].sort((a, b) => compareFit(a.place, b.place)).map(({ name }) => name),
@@ -64,21 +64,64 @@ test("the fit order puts the strongest first, unassessed fit after, no result la
   );
 });
 
-test("Funding ordered by fit runs from the strongest fit to the weakest for the initiative compared", () => {
+test("a closed call comes after the others at its level of fit, and never below a weaker level (DL-163)", () => {
+  const places = [
+    { name: "strong, closed, best score", place: { score: 100, closed: true, priority: 0 } },
+    { name: "good, closed", place: { score: 59, closed: true, priority: 1 } },
+    { name: "strong, lowest score", place: { score: 60, closed: false, priority: 5 } },
+    { name: "possible", place: { score: 39, closed: false, priority: 2 } },
+    { name: "strong, closed, lower score", place: { score: 80, closed: true, priority: 3 } },
+    { name: "good, lowest score", place: { score: 40, closed: false, priority: 4 } },
+  ];
+  assert.deepEqual(
+    [...places].sort((a, b) => compareFit(a.place, b.place)).map(({ name }) => name),
+    ["strong, lowest score", "strong, closed, best score", "strong, closed, lower score", "good, lowest score", "good, closed", "possible"],
+  );
+});
+
+test("a call moves behind the others at its level on the day after it closes, and not before", () => {
+  const description = "Free solar-powered hubs in Nigeria where students get steady power, internet and a place to learn";
+  const results = evaluateCatalog(bundle, project(description), at);
+  const placeOn = (id: string, now: Date) =>
+    filterFunding(entries, { ...emptyFundingFilters, sort: "fit" }, results, now).findIndex((entry) => entry.id === id);
+  const score = new Map(results.map((result) => [result.documentId, result.thematicFit.score]));
+  // The strongest fit that states a closing day still to come, and the day it closes.
+  const [call] = filterFunding(entries, { ...emptyFundingFilters, sort: "fit" }, results, at)
+    .filter(({ program }) => program?.application.route === "open" && program.application.closesOn && !program.application.deadlineInstant);
+  const day = call!.program!.application.closesOn!;
+  assert.equal(fundingFit(score.get(call!.id)!), "strong");
+  const lastDay = placeOn(call!.id, new Date(`${day}T23:00:00Z`));
+  const dayAfter = placeOn(call!.id, new Date(Date.parse(`${day}T00:00:00Z`) + 86_400_000));
+  assert.ok(dayAfter > lastDay, `place ${lastDay} on its last day, ${dayAfter} the day after`);
+});
+
+test("Funding ordered by fit runs from the strongest level of fit to the weakest for the initiative compared", () => {
   const description =
     "Regenerative agriculture and agroecology training for smallholder farmers, soil health, seed saving and food sovereignty";
   const results = evaluateCatalog(bundle, project(description), at);
   const byId = new Map(results.map((result, priority) => [result.documentId, { result, priority }]));
   const listed = filterFunding(entries, { ...emptyFundingFilters, sort: "fit" }, results, at);
   assert.equal(listed.length, entries.length, "ordering hides nothing");
-  const scores = listed.map((entry) => byId.get(entry.id)!.result.thematicFit.score ?? -1);
-  for (let i = 1; i < scores.length; i++) assert.ok(scores[i - 1]! >= scores[i]!, `card ${i} is not stronger than the one before`);
+  const order = ["strong", "good", "possible", "low", null];
+  const signs = listed.map((entry) => {
+    const { result } = byId.get(entry.id)!;
+    return { level: order.indexOf(fundingFit(result.thematicFit.score)), closed: result.access === "closed", score: result.thematicFit.score ?? -1 };
+  });
+  for (let i = 1; i < signs.length; i++) {
+    const before = signs[i - 1]!, after = signs[i]!;
+    assert.ok(before.level <= after.level, `card ${i} is at a stronger level than the one before`);
+    if (before.level !== after.level) continue;
+    assert.ok(!before.closed || after.closed, `card ${i} is not closed and comes after a closed call at its level`);
+    if (before.closed === after.closed) assert.ok(before.score >= after.score, `card ${i} is a stronger fit than the one before`);
+  }
+  assert.ok(signs.some(({ level, closed }) => level === 0 && closed), "the sample holds a strong fit that has closed");
   const levels = new Set(listed.map((entry) => fundingFit(byId.get(entry.id)!.result.thematicFit.score)));
   assert.ok(levels.has("strong") && levels.has("good") && levels.has("possible") && levels.has("low"), "the sample reaches every level");
-  // Within one score, research priority keeps its order.
+  // Within one score, research priority keeps its order, among closed calls and among the rest.
   for (let i = 1; i < listed.length; i++) {
     const before = byId.get(listed[i - 1]!.id)!, after = byId.get(listed[i]!.id)!;
-    if (before.result.thematicFit.score === after.result.thematicFit.score) assert.ok(before.priority < after.priority);
+    if (before.result.thematicFit.score === after.result.thematicFit.score && (before.result.access === "closed") === (after.result.access === "closed"))
+      assert.ok(before.priority < after.priority);
   }
   // Filters still narrow an ordered list, and keep its order.
   const grants = filterFunding(entries, { ...emptyFundingFilters, sort: "fit", kind: ["grant"] }, results, at);

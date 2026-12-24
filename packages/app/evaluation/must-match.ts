@@ -147,11 +147,17 @@ function rubricResults(data: MustMatchData, card: Project): Evaluation[] {
   return z.array(EvaluationSchema).parse(results);
 }
 
-/** Funding's own order for one card: Strongest fit, as the page opens. */
+/** Every program by fit alone, whether its call is open or closed, as Funding listed them before DL-163. Results come in priority order, which settles ties. */
+const fitOrder = (results: readonly Evaluation[]): string[] =>
+  [...results].sort((a, b) => (b.thematicFit.score ?? -1) - (a.thematicFit.score ?? -1)).map(({ documentId }) => documentId);
+
+/** Funding's own order for one card, Strongest fit as the page opens, and the same programs by fit alone. */
 function fundingOrder(data: MustMatchData, card: Project, engine: Engine) {
   const results = engine === "current" ? evaluateCatalog(data.ranking.bundle, card, data.ranking.now) : rubricResults(data, card);
-  const order = filterFunding(catalogEntries(data.ranking.bundle), { ...emptyFundingFilters, sort: "fit" }, results, data.ranking.now);
-  return { results: new Map(results.map((result) => [result.documentId, result])), order: order.map(({ id }) => id) };
+  const byFit = fitOrder(results);
+  const order = engine === "before" ? byFit
+    : filterFunding(catalogEntries(data.ranking.bundle), { ...emptyFundingFilters, sort: "fit" }, results, data.ranking.now).map(({ id }) => id);
+  return { results: new Map(results.map((result) => [result.documentId, result])), order, byFit };
 }
 
 /** The partner queries for one suite initiative, each carrying its initiative as Partners for you does. */
@@ -175,19 +181,24 @@ export function runMustMatch(data: MustMatchData, engine: Engine = "current"): C
     return found;
   };
   for (const pair of data.suite.funds) {
-    const { order, results } = orderOf(pair.initiative);
-    const place = (program: string) => order.indexOf(program) + 1;
-    const describe = (program: string) => {
+    const { order, byFit, results } = orderOf(pair.initiative);
+    // A pair judges fit, and a call that closes still fits (DL-163): a closed program that must rank is
+    // placed by fit alone. One that must not rank is held to the order people see.
+    const placeIn = (list: readonly string[]) => (program: string) => list.indexOf(program) + 1;
+    const place = placeIn(order);
+    const mustPlace = (program: string) => (results.get(program)?.access === "closed" ? placeIn(byFit) : place)(program);
+    const describe = (program: string, placed = place) => {
       const fit = results.get(program)?.thematicFit;
-      return `${name(program)} #${place(program) || "none"} (fit ${fit?.score ?? "not assessed"}: ${fit?.evidenceTerms.join(", ") || "nothing shared"})`;
+      const listed = placed(program) !== place(program) ? ` by fit, closed and listed #${place(program)}` : "";
+      return `${name(program)} #${placed(program) || "none"}${listed} (fit ${fit?.score ?? "not assessed"}: ${fit?.evidenceTerms.join(", ") || "nothing shared"})`;
     };
-    const missing = (pair.must ?? []).filter((program) => !(place(program) > 0 && place(program) <= pair.within));
+    const missing = (pair.must ?? []).filter((program) => !(mustPlace(program) > 0 && mustPlace(program) <= pair.within));
     const present = (pair.mustNot ?? []).filter((program) => place(program) > 0 && place(program) <= pair.within);
     out.push({
       id: pair.id, kind: "fund", persona: pair.persona, status: pair.status, reason: pair.reason,
       pass: !missing.length && !present.length,
       detail: [
-        ...(pair.must ?? []).map((program) => `must: ${describe(program)}`),
+        ...(pair.must ?? []).map((program) => `must: ${describe(program, mustPlace)}`),
         ...(pair.mustNot ?? []).map((program) => `must not: ${describe(program)}`),
       ].join("; "),
     });
