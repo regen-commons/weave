@@ -37,7 +37,7 @@ export const FUNDING_KINDS: Readonly<Record<string, string>> = {
 const SORTS = ["closing", "name", "recent", "fit"];
 
 /**
- * The list's own order, where no other is chosen: strongest fit first while an initiative is
+ * The list's own order, where no other is chosen: strongest fit first (`compareFit`) while an initiative is
  * compared with the catalog, otherwise the soonest closing. Fit means nothing without one.
  */
 export function fundingOrder(sort: string, compared: boolean): string {
@@ -174,6 +174,7 @@ function searchText(entry: Entry): string {
 /**
  * Any of the chosen values within one filter, and every filter at once. Filtering never computes a
  * fit. `results` come in research priority's order, which breaks ties when the list is ordered by fit.
+ * In that order a closed call comes after the others at its level of fit (DL-163), read as of `now`.
  */
 export function filterFunding(
   entries: Entry[],
@@ -182,10 +183,6 @@ export function filterFunding(
   now = new Date(),
 ): Entry[] {
   const ranks = new Map(results?.map((result, index) => [result.documentId, { result, index }]));
-  const place = (entry: Entry) => {
-    const rank = ranks.get(entry.id);
-    return rank && { score: rank.result.thematicFit.score, priority: rank.index };
-  };
   const query = filters.search
     .normalize("NFD")
     .replace(/\p{M}/gu, "")
@@ -221,8 +218,24 @@ export function filterFunding(
         })
       : [],
   );
+  const byFit = filters.sort === "fit" && results !== null;
+  const places = new Map(
+    byFit
+      ? selected.map((entry) => {
+          const rank = ranks.get(entry.id);
+          return [
+            entry.id,
+            rank && {
+              score: rank.result.thematicFit.score,
+              closed: effectiveAccess(entryFund(entry.fund, entry.program), now) === "closed",
+              priority: rank.index,
+            },
+          ];
+        })
+      : [],
+  );
   return selected.sort((a, b) => {
-    const rank = filters.sort === "fit" && results ? compareFit(place(a), place(b)) : 0;
+    const rank = byFit ? compareFit(places.get(a.id), places.get(b.id)) : 0;
     const closing =
       filters.sort === "closing" ? (deadlines.get(a.id) ?? "9999").localeCompare(deadlines.get(b.id) ?? "9999") : 0;
     const recent =

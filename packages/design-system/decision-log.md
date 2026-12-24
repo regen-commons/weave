@@ -1414,3 +1414,24 @@ The initiative compared is picked in the app's own menu, as on Funding (DL-100, 
 A sheet's main action is View Full Details, which shows the same address as a page. Back returns to the sheet over its list, and the page's back link goes to the list. The publisher's links move into the sheet's text, and the page still leads with the first one. The page opens with a few lines and Read more, as a sheet does, so the needs come into view sooner. Its banner leads The Work, which holds the pictures, and no longer comes before the text.
 
 The side panel keeps a little room inside its edges, so a focused control's ring is never cut off there.
+
+## DL-163: Closed calls come after the others at their level of fit
+
+**Status:** user decision, 24 December 2026 ("Change the order"), from three orders measured on the catalog. Amends DL-129, DL-141 and DL-143 where they had Funding order by the score alone.
+
+Funding sorted by fit, and whether a call was open only settled ties between equal scores. As closed calls joined the catalog they took more of the first places. With 1,337 programs, of which 436 had closed by 24 December, closed calls held 23 of the 110 first-five places for the 20 initiatives in the fund-ranking set, Green Goods and Tech and Sun, and three of Tech and Sun's five. Before that day's import it was 19 of 110.
+
+With an initiative compared, the order is now the level of fit (Strong, Good, Possible, Low), then calls not known to be closed, then the score, then research priority. A program whose fit could not be assessed still comes after every assessed one.
+
+| Order | Closed in the first five | Strong fits in the first five |
+|---|---|---|
+| By score alone, as before | 23 of 110 | 78 |
+| Closed after the others at their level | 6 of 110 | 78 |
+| Closed after every other fit | 0 of 110 | 73 |
+
+- **A closed call stays in the list, and above weaker fits.** DL-141 began showing closed calls because hiding them left some cards with no fund at all, and a call that fits may open again. Its card still says it has closed. The third order put weaker fits ahead of closed Strong ones, so it was not chosen.
+- **Only a closed call moves.** One that has not opened yet, takes invitations or is not confirmed keeps its place: a person can still plan for it or ask. A call moves on the day after its closing day, by the same reading its card uses (`effectiveAccess`).
+- **One rule, three places.** Funding, Funding That Fits and the MCP tool `find_funds_for_initiative` sort with one function (`@weave/api/fund-order`), so the weekly pulse, which reads that tool, follows. The score, the levels, the words on a card and the filters are unchanged. Funding Commons keeps its own order, which already puts closed calls low.
+- **The must-match suite judges fit.** A closed program that must rank is now placed by fit alone, so a pair does not fail because a call closed. This changed one pair's result: F-10's AYNI small grants are 8th by fit and 19th in the list.
+
+Not measured: whether people find the new order better. The owner's grades for Green Goods and Tech and Sun are still blank, so no metric gates it.

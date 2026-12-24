@@ -11,7 +11,7 @@ import { OpportunityCard } from "./OpportunityCard.tsx";
 import { ButtonLink } from "./ButtonLink.tsx";
 
 /**
- * Funding That Fits on an initiative's own page: the two strongest fits in Funding's own order, each
+ * Funding That Fits on an initiative's own page: the first two fits in Funding's own order, each
  * with its fit line and what it still needs checking, and how many more may fit (DL-141). It reads
  * the ranking Funding sorts with (`fundingFits`), so the two never disagree.
  */

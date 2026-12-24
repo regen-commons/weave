@@ -6,8 +6,8 @@
   "collation": "en-US",
   "paths": {
     "keyword": "Live site, keyword order: the shared rubric with keywords only and one result per fund, the order funding-commons shows unless a person turns on its optional model.",
-    "funding": "Weave Funding, Strongest fit: the order Funding opens in for an initiative. Thematic fit first, ties in the rubric's order, one result per program.",
-    "mcp": "MCP find_funds_for_initiative: strongest fit first, ties in the rubric's order, programs with no shared topic left out."
+    "funding": "Weave Funding, Strongest fit: the order Funding opens in for an initiative. Strongest level of fit first, closed calls after the others at their level, then the higher fit, ties in the rubric's order, one result per program.",
+    "mcp": "MCP find_funds_for_initiative: Funding's order, programs with no shared topic left out."
   },
   "initiatives": {
     "fr-01": {
@@ -21,17 +21,17 @@
       ],
       "funding": [
         {"id":"local-ma-earth::ma-earth-round4","name":"Ma Earth: Ma Earth Round 4"},
-        {"id":"recu4Uz6BAlTZmsjv::2027-global-climate-challenge","name":"MIT Solve: 2027 Global Climate Challenge"},
         {"id":"recDQ6DABaJ4Ig8ar::blossom-nominated-regenerative-hubs","name":"Regenerosity: Blossom: nominated regenerative hubs"},
         {"id":"recyGk337WJJYzJTe::community-organization-directory","name":"Global Fund for Children: Community organization directory"},
-        {"id":"local-undp-gef::undp-nigeria-icca-regular","name":"UNDP / GEF Small Grants Programme Nigeria: ICCA-GSI Phase 2: regular local grants"}
+        {"id":"local-undp-gef::undp-nigeria-icca-regular","name":"UNDP / GEF Small Grants Programme Nigeria: ICCA-GSI Phase 2: regular local grants"},
+        {"id":"recu4Uz6BAlTZmsjv::2027-global-climate-challenge","name":"MIT Solve: 2027 Global Climate Challenge"}
       ],
       "mcp": [
         {"id":"local-ma-earth::ma-earth-round4","name":"Ma Earth: Ma Earth Round 4"},
-        {"id":"recu4Uz6BAlTZmsjv::2027-global-climate-challenge","name":"MIT Solve: 2027 Global Climate Challenge"},
         {"id":"recDQ6DABaJ4Ig8ar::blossom-nominated-regenerative-hubs","name":"Regenerosity: Blossom: nominated regenerative hubs"},
         {"id":"recyGk337WJJYzJTe::community-organization-directory","name":"Global Fund for Children: Community organization directory"},
-        {"id":"local-undp-gef::undp-nigeria-icca-regular","name":"UNDP / GEF Small Grants Programme Nigeria: ICCA-GSI Phase 2: regular local grants"}
+        {"id":"local-undp-gef::undp-nigeria-icca-regular","name":"UNDP / GEF Small Grants Programme Nigeria: ICCA-GSI Phase 2: regular local grants"},
+        {"id":"recu4Uz6BAlTZmsjv::2027-global-climate-challenge","name":"MIT Solve: 2027 Global Climate Challenge"}
       ]
     },
     "fr-02": {
@@ -69,17 +69,17 @@
       ],
       "funding": [
         {"id":"local-fao-kenya-uganda::fao-gef-sgp-kenya","name":"FAO grants in Kenya and Uganda: GEF Small Grants Program, Kenya (FAO)"},
-        {"id":"recu4Uz6BAlTZmsjv::2027-global-climate-challenge","name":"MIT Solve: 2027 Global Climate Challenge"},
-        {"id":"local-p4g::p4g-partnerships","name":"P4G: P4G Partnerships"},
         {"id":"recS2Rk0zuF9VWK6K::conservation-partnerships","name":"Synchronicity Earth: Conservation partnerships"},
-        {"id":"recngyJvK8E46evcP::katapult-ocean-seed-to-series-b-impact-investment","name":"Katapult: Katapult Ocean: seed to Series B impact investment"}
+        {"id":"recngyJvK8E46evcP::katapult-ocean-seed-to-series-b-impact-investment","name":"Katapult: Katapult Ocean: seed to Series B impact investment"},
+        {"id":"local-japan-ggp-kenya::ggp-kenya","name":"Embassy of Japan in Kenya: Grant Assistance for Grassroots Human Security Projects, Kenya: 2026/27 window"},
+        {"id":"local-brot-fuer-die-welt::brot-kleine-infrastruktur-globaler-sueden","name":"Brot für die Welt: Kirchliche Partnerschaften: Kleine Infrastrukturmaßnahmen im Globalen Süden"}
       ],
       "mcp": [
         {"id":"local-fao-kenya-uganda::fao-gef-sgp-kenya","name":"FAO grants in Kenya and Uganda: GEF Small Grants Program, Kenya (FAO)"},
-        {"id":"recu4Uz6BAlTZmsjv::2027-global-climate-challenge","name":"MIT Solve: 2027 Global Climate Challenge"},
-        {"id":"local-p4g::p4g-partnerships","name":"P4G: P4G Partnerships"},
         {"id":"recS2Rk0zuF9VWK6K::conservation-partnerships","name":"Synchronicity Earth: Conservation partnerships"},
-        {"id":"recngyJvK8E46evcP::katapult-ocean-seed-to-series-b-impact-investment","name":"Katapult: Katapult Ocean: seed to Series B impact investment"}
+        {"id":"recngyJvK8E46evcP::katapult-ocean-seed-to-series-b-impact-investment","name":"Katapult: Katapult Ocean: seed to Series B impact investment"},
+        {"id":"local-japan-ggp-kenya::ggp-kenya","name":"Embassy of Japan in Kenya: Grant Assistance for Grassroots Human Security Projects, Kenya: 2026/27 window"},
+        {"id":"local-brot-fuer-die-welt::brot-kleine-infrastruktur-globaler-sueden","name":"Brot für die Welt: Kirchliche Partnerschaften: Kleine Infrastrukturmaßnahmen im Globalen Süden"}
       ]
     },
     "fr-04": {
@@ -93,17 +93,17 @@
       ],
       "funding": [
         {"id":"local-us-reclamation::watersmart-cooperative-watershed-r26as00349","name":"US Bureau of Reclamation: WaterSMART Cooperative Watershed Management Program: R26AS00349"},
-        {"id":"local-california-state-water-board::california-nps-2027","name":"California State Water Resources Control Board: Nonpoint Source Grant Program: 2027"},
         {"id":"local-us-forest-service::usfs-landscape-scale-restoration-tribes-2026","name":"USDA Forest Service: Landscape Scale Restoration Grant Program for Tribes and Tribal Lands: USDA-FS-2026-LSR-TRIBAL"},
         {"id":"local-nfwf::nfwf-five-star-community-agriculture-2027","name":"National Fish and Wildlife Foundation: Five Star Grant Program: Community Agriculture 2027"},
-        {"id":"local-california-dwr::ca-urban-streams-2026","name":"California Department of Water Resources: Urban Streams Restoration Program: 2026 solicitation"}
+        {"id":"local-california-dwr::ca-urban-streams-2026","name":"California Department of Water Resources: Urban Streams Restoration Program: 2026 solicitation"},
+        {"id":"local-california-state-water-board::california-nps-2027","name":"California State Water Resources Control Board: Nonpoint Source Grant Program: 2027"}
       ],
       "mcp": [
         {"id":"local-us-reclamation::watersmart-cooperative-watershed-r26as00349","name":"US Bureau of Reclamation: WaterSMART Cooperative Watershed Management Program: R26AS00349"},
-        {"id":"local-california-state-water-board::california-nps-2027","name":"California State Water Resources Control Board: Nonpoint Source Grant Program: 2027"},
         {"id":"local-us-forest-service::usfs-landscape-scale-restoration-tribes-2026","name":"USDA Forest Service: Landscape Scale Restoration Grant Program for Tribes and Tribal Lands: USDA-FS-2026-LSR-TRIBAL"},
         {"id":"local-nfwf::nfwf-five-star-community-agriculture-2027","name":"National Fish and Wildlife Foundation: Five Star Grant Program: Community Agriculture 2027"},
-        {"id":"local-california-dwr::ca-urban-streams-2026","name":"California Department of Water Resources: Urban Streams Restoration Program: 2026 solicitation"}
+        {"id":"local-california-dwr::ca-urban-streams-2026","name":"California Department of Water Resources: Urban Streams Restoration Program: 2026 solicitation"},
+        {"id":"local-california-state-water-board::california-nps-2027","name":"California State Water Resources Control Board: Nonpoint Source Grant Program: 2027"}
       ]
     },
     "fr-05": {
@@ -189,17 +189,17 @@
       ],
       "funding": [
         {"id":"local-fao-kenya-uganda::fao-gef-sgp-kenya","name":"FAO grants in Kenya and Uganda: GEF Small Grants Program, Kenya (FAO)"},
-        {"id":"recfqabAS9CmB81bA::grant-application-availability","name":"The Carmack Collective: Grant application availability"},
         {"id":"local-terraformation::terraformation-seed-to-forest","name":"Terraformation: Seed to Forest Accelerator"},
-        {"id":"recJz756lSH51oLOG::protecting-thesacred-historical2018-call","name":"Seeds of Wisdom: Protecting the Sacred: historical 2018 call"},
-        {"id":"rec4YwL5PQtz6WusR::community-led-indigenous-partnership-grants","name":"Pawanka Fund: Community-led Indigenous partnership grants"}
+        {"id":"recfqabAS9CmB81bA::grant-application-availability","name":"The Carmack Collective: Grant application availability"},
+        {"id":"rec4YwL5PQtz6WusR::community-led-indigenous-partnership-grants","name":"Pawanka Fund: Community-led Indigenous partnership grants"},
+        {"id":"local-unccd::unccd-land-heroes-2027-2028","name":"United Nations Convention to Combat Desertification: Land Heroes: 2027–2028"}
       ],
       "mcp": [
         {"id":"local-fao-kenya-uganda::fao-gef-sgp-kenya","name":"FAO grants in Kenya and Uganda: GEF Small Grants Program, Kenya (FAO)"},
-        {"id":"recfqabAS9CmB81bA::grant-application-availability","name":"The Carmack Collective: Grant application availability"},
         {"id":"local-terraformation::terraformation-seed-to-forest","name":"Terraformation: Seed to Forest Accelerator"},
-        {"id":"recJz756lSH51oLOG::protecting-thesacred-historical2018-call","name":"Seeds of Wisdom: Protecting the Sacred: historical 2018 call"},
-        {"id":"rec4YwL5PQtz6WusR::community-led-indigenous-partnership-grants","name":"Pawanka Fund: Community-led Indigenous partnership grants"}
+        {"id":"recfqabAS9CmB81bA::grant-application-availability","name":"The Carmack Collective: Grant application availability"},
+        {"id":"rec4YwL5PQtz6WusR::community-led-indigenous-partnership-grants","name":"Pawanka Fund: Community-led Indigenous partnership grants"},
+        {"id":"local-unccd::unccd-land-heroes-2027-2028","name":"United Nations Convention to Combat Desertification: Land Heroes: 2027–2028"}
       ]
     },
     "fr-09": {
@@ -238,16 +238,16 @@
       "funding": [
         {"id":"reczjKmhjVgCxT18y::co-impact-grantmaking","name":"Co-Impact: Co-Impact grantmaking"},
         {"id":"recdtH2oqZYE8SM0X::chw-partner-project-grants-fy2024-reported-policy","name":"Children’s Helpers Worldwide (CHW): CHW partner-project grants: FY2024 reported policy"},
-        {"id":"local-edp-a2e::edp-a2e-fund-8","name":"EDP: A2E Fund: eighth edition"},
         {"id":"recWsbMPObEoeQ6Ed::cartier-philanthropy-partnerships","name":"Cartier Philanthropy: Cartier philanthropy partnerships"},
-        {"id":"local-ibercultura-viva::ibercultura-banco-saberes-2026","name":"IberCultura Viva: Banco de Saberes Culturales y Comunitarios: 2026 edition"}
+        {"id":"local-ibercultura-viva::ibercultura-banco-saberes-2026","name":"IberCultura Viva: Banco de Saberes Culturales y Comunitarios: 2026 edition"},
+        {"id":"rec9F3bWX5p1qmEJz::pathy-flexible-partnership-grantmaking","name":"Pathy Family Foundation: Pathy flexible partnership grantmaking"}
       ],
       "mcp": [
         {"id":"reczjKmhjVgCxT18y::co-impact-grantmaking","name":"Co-Impact: Co-Impact grantmaking"},
         {"id":"recdtH2oqZYE8SM0X::chw-partner-project-grants-fy2024-reported-policy","name":"Children’s Helpers Worldwide (CHW): CHW partner-project grants: FY2024 reported policy"},
-        {"id":"local-edp-a2e::edp-a2e-fund-8","name":"EDP: A2E Fund: eighth edition"},
         {"id":"recWsbMPObEoeQ6Ed::cartier-philanthropy-partnerships","name":"Cartier Philanthropy: Cartier philanthropy partnerships"},
-        {"id":"local-ibercultura-viva::ibercultura-banco-saberes-2026","name":"IberCultura Viva: Banco de Saberes Culturales y Comunitarios: 2026 edition"}
+        {"id":"local-ibercultura-viva::ibercultura-banco-saberes-2026","name":"IberCultura Viva: Banco de Saberes Culturales y Comunitarios: 2026 edition"},
+        {"id":"rec9F3bWX5p1qmEJz::pathy-flexible-partnership-grantmaking","name":"Pathy Family Foundation: Pathy flexible partnership grantmaking"}
       ]
     },
     "fr-11": {
@@ -262,16 +262,16 @@
       "funding": [
         {"id":"local-iris-project::iris-prize-2027","name":"The Iris Project: Iris Prize: 2027"},
         {"id":"recS2Rk0zuF9VWK6K::conservation-partnerships","name":"Synchronicity Earth: Conservation partnerships"},
-        {"id":"recu4Uz6BAlTZmsjv::2027-global-climate-challenge","name":"MIT Solve: 2027 Global Climate Challenge"},
         {"id":"local-eoca::eoca-grants-2027","name":"European Outdoor Conservation Association: Conservation grants: 2027"},
-        {"id":"local-jrs-biodiversity::jrs-funding-inquiry","name":"JRS Biodiversity Foundation: Biodiversity funding inquiries"}
+        {"id":"local-jrs-biodiversity::jrs-funding-inquiry","name":"JRS Biodiversity Foundation: Biodiversity funding inquiries"},
+        {"id":"recXGvyBoEq7aWuGe::clua-alliance-grantmaking","name":"Climate and Land Use Alliance (CLUA): CLUA alliance grantmaking"}
       ],
       "mcp": [
         {"id":"local-iris-project::iris-prize-2027","name":"The Iris Project: Iris Prize: 2027"},
         {"id":"recS2Rk0zuF9VWK6K::conservation-partnerships","name":"Synchronicity Earth: Conservation partnerships"},
-        {"id":"recu4Uz6BAlTZmsjv::2027-global-climate-challenge","name":"MIT Solve: 2027 Global Climate Challenge"},
         {"id":"local-eoca::eoca-grants-2027","name":"European Outdoor Conservation Association: Conservation grants: 2027"},
-        {"id":"local-jrs-biodiversity::jrs-funding-inquiry","name":"JRS Biodiversity Foundation: Biodiversity funding inquiries"}
+        {"id":"local-jrs-biodiversity::jrs-funding-inquiry","name":"JRS Biodiversity Foundation: Biodiversity funding inquiries"},
+        {"id":"recXGvyBoEq7aWuGe::clua-alliance-grantmaking","name":"Climate and Land Use Alliance (CLUA): CLUA alliance grantmaking"}
       ]
     },
     "fr-12": {
@@ -286,15 +286,15 @@
       "funding": [
         {"id":"local-seedmoney::seedmoney-challenge-2027","name":"SeedMoney: SeedMoney Challenge: 2027"},
         {"id":"recKwMngX9BIYzaPl::global-movements-partner-travel-support-2023","name":"WhyHunger: Global Movements partner travel support: published 2023 policy"},
-        {"id":"local-western-sare::western-sare-professional-producer","name":"Western SARE: Professional + Producer"},
         {"id":"local-oei::oei-premio-innovacion-educativa-v","name":"Organización de Estados Iberoamericanos (OEI): Premio Iberoamericano de Innovación Educativa: V edición"},
+        {"id":"local-western-sare::western-sare-professional-producer","name":"Western SARE: Professional + Producer"},
         {"id":"local-caritas-italiana::caritas-microprogetti","name":"Caritas Italiana: MicroProgetti di sviluppo"}
       ],
       "mcp": [
         {"id":"local-seedmoney::seedmoney-challenge-2027","name":"SeedMoney: SeedMoney Challenge: 2027"},
         {"id":"recKwMngX9BIYzaPl::global-movements-partner-travel-support-2023","name":"WhyHunger: Global Movements partner travel support: published 2023 policy"},
-        {"id":"local-western-sare::western-sare-professional-producer","name":"Western SARE: Professional + Producer"},
         {"id":"local-oei::oei-premio-innovacion-educativa-v","name":"Organización de Estados Iberoamericanos (OEI): Premio Iberoamericano de Innovación Educativa: V edición"},
+        {"id":"local-western-sare::western-sare-professional-producer","name":"Western SARE: Professional + Producer"},
         {"id":"local-caritas-italiana::caritas-microprogetti","name":"Caritas Italiana: MicroProgetti di sviluppo"}
       ]
     },
@@ -308,18 +308,18 @@
         {"id":"local-awesome::awesome-conservation-climate","name":"The Awesome Foundation: Conservation and Climate chapter microgrants"}
       ],
       "funding": [
-        {"id":"local-keidanren-nature::kncf-grants-fy2027","name":"Keidanren Nature Conservation Fund: Grant Program: fiscal year 2027"},
         {"id":"recpw4qdfUAaI8McW::prolongar-garabatos-resource-access-2021","name":"Prolongar Foundation: Garabatos: free learning-resource access (2021)"},
         {"id":"recAZhC8LmcCyhMB2::communities-grant","name":"The Ernest Cook Trust: Communities Grant"},
         {"id":"local-climaclic::climaclic-klimaschutzprojekte","name":"ClimaClic gGmbH: Förderung von Klimaschutzprojekten"},
-        {"id":"rec6CaoLQP7toDdP1::ingfoundation-organizational-grantmaking","name":"Ing Foundation: Ing Foundation organizational grantmaking"}
+        {"id":"rec6CaoLQP7toDdP1::ingfoundation-organizational-grantmaking","name":"Ing Foundation: Ing Foundation organizational grantmaking"},
+        {"id":"local-celebrate-urban-birds::celebrate-urban-birds-2027","name":"Cornell Lab of Ornithology: Celebrate Urban Birds: Celebrate Urban Birds mini-grants: 2027"}
       ],
       "mcp": [
-        {"id":"local-keidanren-nature::kncf-grants-fy2027","name":"Keidanren Nature Conservation Fund: Grant Program: fiscal year 2027"},
         {"id":"recpw4qdfUAaI8McW::prolongar-garabatos-resource-access-2021","name":"Prolongar Foundation: Garabatos: free learning-resource access (2021)"},
         {"id":"recAZhC8LmcCyhMB2::communities-grant","name":"The Ernest Cook Trust: Communities Grant"},
         {"id":"local-climaclic::climaclic-klimaschutzprojekte","name":"ClimaClic gGmbH: Förderung von Klimaschutzprojekten"},
-        {"id":"rec6CaoLQP7toDdP1::ingfoundation-organizational-grantmaking","name":"Ing Foundation: Ing Foundation organizational grantmaking"}
+        {"id":"rec6CaoLQP7toDdP1::ingfoundation-organizational-grantmaking","name":"Ing Foundation: Ing Foundation organizational grantmaking"},
+        {"id":"local-celebrate-urban-birds::celebrate-urban-birds-2027","name":"Cornell Lab of Ornithology: Celebrate Urban Birds: Celebrate Urban Birds mini-grants: 2027"}
       ]
     },
     "fr-14": {
@@ -332,18 +332,18 @@
         {"id":"local-ibercultura-viva::ibercultura-banco-saberes-2026","name":"IberCultura Viva: Banco de Saberes Culturales y Comunitarios: 2026 edition"}
       ],
       "funding": [
-        {"id":"recjbh1I6Fav4CHcG::oilwatch-ggf-small-grants-programme-2026","name":"Global Greengrants Fund: Oilwatch–GGF Small Grants Programme 2026"},
         {"id":"recXGvyBoEq7aWuGe::clua-alliance-grantmaking","name":"Climate and Land Use Alliance (CLUA): CLUA alliance grantmaking"},
-        {"id":"recfqabAS9CmB81bA::grant-application-availability","name":"The Carmack Collective: Grant application availability"},
-        {"id":"recT0VNULTuF3v1vV::drf-2026-loi","name":"Disability Rights Fund: 2026 Letters of Interest"},
-        {"id":"rec3apPRRGP4Fqkvw::community-led-systemic-change-partnership-support","name":"Fondation Danielle Mitterrand: Community-led systemic-change partnership support"}
+        {"id":"rec3apPRRGP4Fqkvw::community-led-systemic-change-partnership-support","name":"Fondation Danielle Mitterrand: Community-led systemic-change partnership support"},
+        {"id":"recKkrUEyYu4JTxvZ::general-project-grants-year-round-letter-of-intent","name":"Instituto Clima e Sociedade (iCS): General project grants: year-round letter of intent"},
+        {"id":"local-iki::iki-small-grants-2027","name":"International Climate Initiative / GIZ: IKI Small Grants: eighth call 2027"},
+        {"id":"local-awesome::awesome-conservation-climate","name":"The Awesome Foundation: Conservation and Climate chapter microgrants"}
       ],
       "mcp": [
-        {"id":"recjbh1I6Fav4CHcG::oilwatch-ggf-small-grants-programme-2026","name":"Global Greengrants Fund: Oilwatch–GGF Small Grants Programme 2026"},
         {"id":"recXGvyBoEq7aWuGe::clua-alliance-grantmaking","name":"Climate and Land Use Alliance (CLUA): CLUA alliance grantmaking"},
-        {"id":"recfqabAS9CmB81bA::grant-application-availability","name":"The Carmack Collective: Grant application availability"},
-        {"id":"recT0VNULTuF3v1vV::drf-2026-loi","name":"Disability Rights Fund: 2026 Letters of Interest"},
-        {"id":"rec3apPRRGP4Fqkvw::community-led-systemic-change-partnership-support","name":"Fondation Danielle Mitterrand: Community-led systemic-change partnership support"}
+        {"id":"rec3apPRRGP4Fqkvw::community-led-systemic-change-partnership-support","name":"Fondation Danielle Mitterrand: Community-led systemic-change partnership support"},
+        {"id":"recKkrUEyYu4JTxvZ::general-project-grants-year-round-letter-of-intent","name":"Instituto Clima e Sociedade (iCS): General project grants: year-round letter of intent"},
+        {"id":"local-iki::iki-small-grants-2027","name":"International Climate Initiative / GIZ: IKI Small Grants: eighth call 2027"},
+        {"id":"local-awesome::awesome-conservation-climate","name":"The Awesome Foundation: Conservation and Climate chapter microgrants"}
       ]
     },
     "fr-15": {
@@ -428,18 +428,18 @@
         {"id":"local-educational-opportunity-foundation::eof-main-fund-international","name":"Educational Opportunity Foundation: Main Fund: international projects"}
       ],
       "funding": [
-        {"id":"recJz756lSH51oLOG::protecting-thesacred-historical2018-call","name":"Seeds of Wisdom: Protecting the Sacred: historical 2018 call"},
-        {"id":"recpMJ4xRLSrngCvL::new-agents-2026-cohort","name":"Mophradat: New Agents: 2026 cohort"},
         {"id":"recaoWDJ9bgmtXQAM::international-conservation-grants","name":"New England Biolabs Foundation: International conservation grants"},
         {"id":"local-fondazione-terzo-pilastro::terzo-pilastro-sportello","name":"Fondazione Terzo Pilastro Internazionale: Sportello della Solidarietà"},
-        {"id":"recpw4qdfUAaI8McW::prolongar-garabatos-resource-access-2021","name":"Prolongar Foundation: Garabatos: free learning-resource access (2021)"}
+        {"id":"recpw4qdfUAaI8McW::prolongar-garabatos-resource-access-2021","name":"Prolongar Foundation: Garabatos: free learning-resource access (2021)"},
+        {"id":"recVimSoGan26gnuE::wagner-foundation-grantmaking","name":"Wagner Foundation: Wagner Foundation grantmaking"},
+        {"id":"recwS28LGlQaHDFd8::lambent-partner-selection-policy","name":"Lambent Foundation: Lambent partner selection policy"}
       ],
       "mcp": [
-        {"id":"recJz756lSH51oLOG::protecting-thesacred-historical2018-call","name":"Seeds of Wisdom: Protecting the Sacred: historical 2018 call"},
-        {"id":"recpMJ4xRLSrngCvL::new-agents-2026-cohort","name":"Mophradat: New Agents: 2026 cohort"},
         {"id":"recaoWDJ9bgmtXQAM::international-conservation-grants","name":"New England Biolabs Foundation: International conservation grants"},
         {"id":"local-fondazione-terzo-pilastro::terzo-pilastro-sportello","name":"Fondazione Terzo Pilastro Internazionale: Sportello della Solidarietà"},
-        {"id":"recpw4qdfUAaI8McW::prolongar-garabatos-resource-access-2021","name":"Prolongar Foundation: Garabatos: free learning-resource access (2021)"}
+        {"id":"recpw4qdfUAaI8McW::prolongar-garabatos-resource-access-2021","name":"Prolongar Foundation: Garabatos: free learning-resource access (2021)"},
+        {"id":"recVimSoGan26gnuE::wagner-foundation-grantmaking","name":"Wagner Foundation: Wagner Foundation grantmaking"},
+        {"id":"recwS28LGlQaHDFd8::lambent-partner-selection-policy","name":"Lambent Foundation: Lambent partner selection policy"}
       ]
     },
     "fr-19": {
@@ -454,16 +454,16 @@
       "funding": [
         {"id":"rec7yMQ7RvWJ8GG0k::grassroots-movement-partnership-grants","name":"Thousand Currents: Grassroots Movement Partnership Grants"},
         {"id":"recXNHmlhUKTGcUpJ::marigold-grantmaking","name":"Marigold Fund: Marigold grantmaking"},
-        {"id":"recKkrUEyYu4JTxvZ::climate-and-economy-applied-research-2026-call-closed","name":"Instituto Clima e Sociedade (iCS): Climate and economy applied research: 2026 call"},
-        {"id":"recu4Uz6BAlTZmsjv::2027-global-climate-challenge","name":"MIT Solve: 2027 Global Climate Challenge"},
-        {"id":"recg4hjcfF8JGHSxi::enteric-fermentation-rd-accelerator","name":"Global Methane Hub (GMH): Enteric Fermentation R&D Accelerator"}
+        {"id":"recg4hjcfF8JGHSxi::enteric-fermentation-rd-accelerator","name":"Global Methane Hub (GMH): Enteric Fermentation R&D Accelerator"},
+        {"id":"recdWhe081YvXsPiM::clima-collaboration-grassroots-international-relationship-funding","name":"Grassroots International: CLIMA collaboration: Grassroots International relationship funding"},
+        {"id":"recbWTbUooe5gXTVO::solutions-project-grassroots-grantmaking","name":"Solutions Project / ONE100: Solutions Project grassroots grantmaking"}
       ],
       "mcp": [
         {"id":"rec7yMQ7RvWJ8GG0k::grassroots-movement-partnership-grants","name":"Thousand Currents: Grassroots Movement Partnership Grants"},
         {"id":"recXNHmlhUKTGcUpJ::marigold-grantmaking","name":"Marigold Fund: Marigold grantmaking"},
-        {"id":"recKkrUEyYu4JTxvZ::climate-and-economy-applied-research-2026-call-closed","name":"Instituto Clima e Sociedade (iCS): Climate and economy applied research: 2026 call"},
-        {"id":"recu4Uz6BAlTZmsjv::2027-global-climate-challenge","name":"MIT Solve: 2027 Global Climate Challenge"},
-        {"id":"recg4hjcfF8JGHSxi::enteric-fermentation-rd-accelerator","name":"Global Methane Hub (GMH): Enteric Fermentation R&D Accelerator"}
+        {"id":"recg4hjcfF8JGHSxi::enteric-fermentation-rd-accelerator","name":"Global Methane Hub (GMH): Enteric Fermentation R&D Accelerator"},
+        {"id":"recdWhe081YvXsPiM::clima-collaboration-grassroots-international-relationship-funding","name":"Grassroots International: CLIMA collaboration: Grassroots International relationship funding"},
+        {"id":"recbWTbUooe5gXTVO::solutions-project-grassroots-grantmaking","name":"Solutions Project / ONE100: Solutions Project grassroots grantmaking"}
       ]
     },
     "fr-20": {
@@ -476,18 +476,18 @@
         {"id":"local-eu-delegation-uganda::eu-breaking-barriers-uganda","name":"European Union Delegation to Uganda: Breaking Barriers, Building Futures: 2026 call"}
       ],
       "funding": [
-        {"id":"local-undp-uganda::undp-uganda-buvuma-2026","name":"UNDP Uganda: Buvuma fishing communities low value grants: 2026"},
         {"id":"rec7yMQ7RvWJ8GG0k::grassroots-movement-partnership-grants","name":"Thousand Currents: Grassroots Movement Partnership Grants"},
         {"id":"recDQ6DABaJ4Ig8ar::blossom-nominated-regenerative-hubs","name":"Regenerosity: Blossom: nominated regenerative hubs"},
-        {"id":"local-undp-uganda::undp-uganda-pes-pilot-2026","name":"UNDP Uganda: Payment for ecosystem services pilot, Rwenzori: 2026"},
-        {"id":"recE0tOJKEQZFQ33x::grassroots-feminist-partner-funding","name":"Global Fund for Women: Grassroots feminist partner funding"}
+        {"id":"local-undp-uganda::undp-uganda-buvuma-2026","name":"UNDP Uganda: Buvuma fishing communities low value grants: 2026"},
+        {"id":"recE0tOJKEQZFQ33x::grassroots-feminist-partner-funding","name":"Global Fund for Women: Grassroots feminist partner funding"},
+        {"id":"recOseNXEwti0k0XY::global-resilience-fund-activist-network-grantmaking","name":"Global Resilience Fund: Global Resilience Fund activist-network grantmaking"}
       ],
       "mcp": [
-        {"id":"local-undp-uganda::undp-uganda-buvuma-2026","name":"UNDP Uganda: Buvuma fishing communities low value grants: 2026"},
         {"id":"rec7yMQ7RvWJ8GG0k::grassroots-movement-partnership-grants","name":"Thousand Currents: Grassroots Movement Partnership Grants"},
         {"id":"recDQ6DABaJ4Ig8ar::blossom-nominated-regenerative-hubs","name":"Regenerosity: Blossom: nominated regenerative hubs"},
-        {"id":"local-undp-uganda::undp-uganda-pes-pilot-2026","name":"UNDP Uganda: Payment for ecosystem services pilot, Rwenzori: 2026"},
-        {"id":"recE0tOJKEQZFQ33x::grassroots-feminist-partner-funding","name":"Global Fund for Women: Grassroots feminist partner funding"}
+        {"id":"local-undp-uganda::undp-uganda-buvuma-2026","name":"UNDP Uganda: Buvuma fishing communities low value grants: 2026"},
+        {"id":"recE0tOJKEQZFQ33x::grassroots-feminist-partner-funding","name":"Global Fund for Women: Grassroots feminist partner funding"},
+        {"id":"recOseNXEwti0k0XY::global-resilience-fund-activist-network-grantmaking","name":"Global Resilience Fund: Global Resilience Fund activist-network grantmaking"}
       ]
     }
   }

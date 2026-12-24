@@ -134,7 +134,8 @@ export function applyFundingFacet(
 
 /**
  * The orders Funding offers. With an initiative to compare, the strongest fit comes first: fit is
- * about shared topics, never eligibility, and research priority settles ties (DL-129).
+ * about shared topics, never eligibility. Within one level of fit closed calls come last (DL-163),
+ * and research priority settles ties (DL-129).
  */
 export function fundingSorts(compared: boolean): FacetOption[] {
   return [
