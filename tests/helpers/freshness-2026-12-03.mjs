@@ -13,10 +13,15 @@ const december21Discovery=JSON.parse(fs.readFileSync(
 const december21Batch=JSON.parse(fs.readFileSync(
   new URL('research/maintenance-history/targeted-discovery-2026-12-21/preservation.json',root)
 ));
+const december23Batch=JSON.parse(fs.readFileSync(
+  new URL('research/maintenance-history/targeted-discovery-2026-12-23/preservation.json',root)
+));
 export const freshnessRevisions=loadRevisions(root).filter(r=>r.id.startsWith('2026-12-03-freshness-'));
-// Two additions carry the date December 21: the batch, then the Monday discovery on top of it. The journal's
-// length at each tells which revisions came after it. Dates cannot: a later one can carry an earlier review date.
-const afterDiscovery=loadRevisions(root).slice(december21Discovery.journalLength).reverse();
+// Two additions carry the date December 21: the batch, then the Monday discovery on top of it. The second batch
+// followed on December 23. The journal's length at each tells which revisions came after it. Dates cannot: a later
+// one can carry an earlier review date.
+const afterSecondBatch=loadRevisions(root).slice(december23Batch.journalLength).reverse();
+const afterDiscovery=loadRevisions(root).slice(december21Discovery.journalLength,december23Batch.journalLength).reverse();
 const afterBatch=loadRevisions(root).slice(december21Batch.journalLength,december21Discovery.journalLength).reverse();
 const laterRevisions=loadRevisions(root).slice(0,december21Batch.journalLength).filter(r=>r.reviewedOn>'2026-12-07').reverse();
 export const latestDiscoveryArchive=JSON.parse(fs.readFileSync(new URL('research/maintenance-history/discovery-2026-11-30/preservation.json',root)));
@@ -31,7 +36,7 @@ function undo(document,edit,message) {
   undoEdit(document,edit);
 }
 
-// The December 21 batch is too large to archive twice, so its archive holds counts and hashes.
+// The two large batches are too big to archive twice, so their archives hold counts and hashes.
 function removeBatch(rows,count,sha256) {
   const removed=rows.splice(-count);
   assert.equal(removed.length,count);
@@ -57,6 +62,14 @@ function undoInputRevisions(restored,path,revisions) {
   }
 }
 
+function undoInputBatch(restored,path,archive) {
+  if(path==='research/supplemental-funders.json') {
+    removeBatch(restored.funds,archive.newFundIds.length,archive.fundAdditionsSha256);
+  } else if(path.endsWith('/program-conditions.json')) {
+    removeBatch(restored.conditions,archive.conditionAdditions,archive.conditionAdditionsSha256);
+  }
+}
+
 function undoInputAdditions(restored,path,archive) {
   if(path==='research/supplemental-funders.json') {
     assert.deepEqual(restored.funds.splice(-archive.fundAdditions.length),archive.fundAdditions);
@@ -70,6 +83,8 @@ function undoInputAdditions(restored,path,archive) {
 // Undo new revisions before undoing the discoveries they may have changed.
 export function december7Catalog(data) {
   const restored=structuredClone(data);
+  undoCatalogRevisions(restored,afterSecondBatch);
+  undoCatalogAdditions(restored,december23Batch);
   undoCatalogRevisions(restored,afterDiscovery);
   undoCatalogAdditions(restored,december21Discovery);
   undoCatalogRevisions(restored,afterBatch);
@@ -94,14 +109,12 @@ function catalogBeforeTargetedDiscovery(data) {
 function inputBeforeTargetedDiscovery(path,value) {
   const restored=structuredClone(value);
   // Some revisions hash the whole list, so each addition goes before the revisions that preceded it.
+  undoInputRevisions(restored,path,afterSecondBatch);
+  undoInputBatch(restored,path,december23Batch);
   undoInputRevisions(restored,path,afterDiscovery);
   undoInputAdditions(restored,path,december21Discovery);
   undoInputRevisions(restored,path,afterBatch);
-  if(path==='research/supplemental-funders.json') {
-    removeBatch(restored.funds,december21Batch.newFundIds.length,december21Batch.fundAdditionsSha256);
-  } else if(path.endsWith('/program-conditions.json')) {
-    removeBatch(restored.conditions,december21Batch.conditionAdditions,december21Batch.conditionAdditionsSha256);
-  }
+  undoInputBatch(restored,path,december21Batch);
   undoInputRevisions(restored,path,laterRevisions);
   undoInputAdditions(restored,path,december7Discovery);
   const {addition,newFundIds,intakeAdditions,conditionAdditions}=targetedDiscoveryArchive;

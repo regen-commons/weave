@@ -1,22 +1,22 @@
 {
   "version": 1,
   "checkedOn": "2026-12-21",
-  "recordCount": 1042,
+  "recordCount": 1151,
   "baselineCount": 593,
   "researchCounts": {
     "not_a_funder": 18,
-    "program_reviewed": 1001,
+    "program_reviewed": 1110,
     "source_reviewed": 14,
     "unresolved": 9
   },
   "fieldCoverage": {
-    "focus": 1030,
-    "eligibility": 943,
-    "numericAward": 435,
-    "currentNumericAward": 299,
-    "datedDeadline": 393,
-    "upcomingDatedDeadline": 160,
-    "applicationRoute": 901
+    "focus": 1139,
+    "eligibility": 1052,
+    "numericAward": 518,
+    "currentNumericAward": 311,
+    "datedDeadline": 477,
+    "upcomingDatedDeadline": 165,
+    "applicationRoute": 999
   },
   "sourceWarningCount": 5,
   "records": [
@@ -31353,10 +31353,2413 @@
         "https://grants.gnrf.gov.gh/login"
       ],
       "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-fundo-ecos-ispn",
+      "name": "Fundo Ecos (ISPN)",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 5,
+      "programCount": 3,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": true,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": true,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://fundoecos.org.br/edital-53o-7o-2026/",
+        "https://fundoecos.org.br/wp-content/uploads/2026/12/Edital-53o-Terras-Indigenas-Xerente-e-Funil_v3.pdf",
+        "https://fundoecos.org.br/edital-54o-8o-2026/",
+        "https://fundoecos.org.br/wp-content/uploads/2026/12/Edital-54o-Terra-Indigena-Urubu-Branco_v3.pdf",
+        "https://fundoecos.org.br/edital/edital-50o-4o-2026-paisagens-prioritarias/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-floresta-mais-amazonia",
+      "name": "Projeto Floresta+ Amazônia (MMA and UNDP)",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 2,
+      "programCount": 2,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": true,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": true,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.florestamaisamazonia.org.br/editais/edital-de-psa-para-conservacao-da-vegetacao-nativa-em-territorios-coletivos/",
+        "https://www.florestamaisamazonia.org.br/editais/resultado4-chamada-publica-n2-2026/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-floresta-viva-fbds",
+      "name": "Floresta Viva 2025 (BNDES and FBDS)",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": false,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://floresta-viva.fbds.org.br/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-fundo-flora",
+      "name": "Fundo Flora (WRI Brasil)",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": false,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://fundoflora.com.br/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-banco-da-amazonia-amabio",
+      "name": "Banco da Amazônia: Amabio",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.bancoamazonia.com.br/programa-amabio"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-car-bahia",
+      "name": "CAR, Government of Bahia",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 2,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.ba.gov.br/car/sites/site-car/files/2026-07/Edital%20CAR%20Projeto%20BPA%20n%C2%BA%20008%202026%20-%20Raizes%20da%20Bahia%20%28SEM%20MARCAS%29.pdf",
+        "https://www.ba.gov.br/sdr/editais/11572/edital-car-no-008-2026-raizes-da-bahia"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-fundesis-aiba",
+      "name": "FUNDESIS (AIBA)",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://aiba.org.br/fundesis/editais-e-documentos/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-aderes-es",
+      "name": "Aderes, Government of Espírito Santo",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://aderes.es.gov.br/Media/aderes/EDITAIS2026/101/EDITAL_DE_CHAMAMENTO_P%C3%9ABLICO_N%C2%BA_101-2026.pdf"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-fld-pequenos-projetos",
+      "name": "Fundação Luterana de Diaconia (FLD)",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 2,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://fld.com.br/editaisprojetos",
+        "https://fld.com.br/wp-content/uploads/2026/02/Edital-FLDI-2026.pdf"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-fundo-ambiental-portugal",
+      "name": "Fundo Ambiental",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 2,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.fundoambiental.pt/apoios-2026/conservacao-da-natureza/aviso-de-abertura-de-concurso-n-042026-programa-floresta-azul-restauro-ecologico-de-pradarias-marinhas.aspx",
+        "https://www.fundoambiental.pt/ficheiros/20261/aac-n-04_2026_1a-republic-0206261.aspx"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-eea-civil-society-fund-portugal",
+      "name": "EEA Civil Society Fund Portugal",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 7,
+      "programCount": 3,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://eeagrants.org/pt/eea-civil-society-fund-portugal",
+        "https://cdn.gulbenkian.pt/civilsocietyfund/wp-content/uploads/sites/59/2026/07/Aviso-de-Concurso-01.pdf",
+        "https://eeagrants.org/pt/eea-civil-society-fund-portugal/calls/call-applications-01-large-projects",
+        "https://cdn.gulbenkian.pt/civilsocietyfund/wp-content/uploads/sites/59/2026/07/Aviso-de-Concurso-02.pdf",
+        "https://eeagrants.org/pt/eea-civil-society-fund-portugal/calls/call-applications-02-large-projects",
+        "https://cdn.gulbenkian.pt/civilsocietyfund/wp-content/uploads/sites/59/2026/07/Aviso-de-Concurso-03.pdf",
+        "https://eeagrants.org/pt/eea-civil-society-fund-portugal/calls/call-applications-03-small-projects"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-fundacao-santander-portugal",
+      "name": "Fundação Santander Portugal",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 2,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://premioinovacaosocial.pt/",
+        "https://premioinovacaosocial.pt/wp-content/uploads/2026/11/Regulamento_Premio_Inovacao_Social_2026_Atualizacao-19Nov.docx-1.pdf"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-ren-agir",
+      "name": "REN: Prémio AGIR",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.ren.pt/media/lispv0ch/regulamento-agir-2026.pdf"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-credito-agricola-dia-ca",
+      "name": "Crédito Agrícola: Dia CA Mais Sustentável",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 2,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.diacamaissustentavel.pt/",
+        "https://www.diacamaissustentavel.pt/regulamento.html"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-incm-solidaria",
+      "name": "Imprensa Nacional-Casa da Moeda: INCM+Solidária",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://incm.pt/site/wp-content/uploads/2026/07/Regulamento-INCM_Solidaria-2026.pdf"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-fundacao-moeve",
+      "name": "Fundação Moeve",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": false,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://fundacion.moeveglobal.com/stfls/fundacion/Ficheros_Fundacion/bases-legales-fundacion-moeve-2026-pt.pdf"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-city-of-toronto",
+      "name": "City of Toronto",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.toronto.ca/services-payments/water-environment/environmental-grants-incentives/neighbourhood-climate-action-grants/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-nwt-on-the-land",
+      "name": "NWT On The Land Collaborative",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 3,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.nwtontheland.ca/",
+        "https://www.nwtontheland.ca/how-to-apply.html",
+        "https://www.nwtontheland.ca/eligibility.html"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-oecs-commission",
+      "name": "OECS Commission",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 3,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://pressroom.oecs.int/oecs-commission-invites-blue-economy-msmes-to-second-virtual-information-session-on-final-matching-grants-opportunity",
+        "https://oecs.int/en/unleashing-the-blue-economy/mgp/call-for-proposals",
+        "https://pressroom.oecs.int/regional-msme-matching-grants-programme-extends-window-2-application-deadline-to-july-24-2026"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-sandals-foundation",
+      "name": "Sandals Foundation",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://sandalsfoundation.org/news/sandals-foundation-2027-project-guidelines-and-selection-criteria"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-belize-fund",
+      "name": "Belize Fund for a Sustainable Future",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 3,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://belizefund.bz/5th-call-for-proposals/",
+        "https://belizefund.bz/how-to-apply/",
+        "https://belizefund.bz/how-to-apply/call-for-proposals/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-cabric",
+      "name": "CABRIC: Caribbean Community Climate Change Centre",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 3,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": true,
+        "datedDeadline": false,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": false
+      },
+      "sources": [
+        "https://opm.gov.bs/cabric-programme-to-offer-climate-resilience-grants-for-bahamian-organizations/",
+        "https://belizefund.bz/public-disclosure-cabric/",
+        "https://businessdevelopmentcentre.gd/climate-actions-for-building-resilience-in-coastal-communities-cabric/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-bahamas-protected-areas-fund",
+      "name": "Bahamas Protected Areas Fund",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 2,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://bahamasprotected.com/cfp-debt-conversion-marine-conservation-program-third-call/",
+        "https://bahamasprotectedareasfund.submittable.com/submit"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-saint-lucia-national-conservation-fund",
+      "name": "Saint Lucia National Conservation Fund",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 2,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.sluncf.org/fullproposals",
+        "https://www.sluncf.org/_files/ugd/f95386_dd89da677cc144589d30001941310851.docx?dn=RBEC%202nd%20CALL%20FOR%20CONCEPT%20NOTES..docx"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-caribbean-development-bank",
+      "name": "Caribbean Development Bank",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 2,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": true,
+        "datedDeadline": false,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": false
+      },
+      "sources": [
+        "https://www.caribank.org/our-work/programmes/cultural-and-creative-industries-innovation-fund",
+        "https://www.caribank.org/sites/default/files/SheTrades%20Go%20and%20Grow/Guidelines%20and%20Procedures%20for%20the%20SheTrades%20Caribbean%20Grow%20and%20Go%20Grant%20Facility.pdf"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-digicel-foundation",
+      "name": "Digicel Foundation: Trinidad and Tobago and Jamaica",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 4,
+      "programCount": 2,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.digicelfoundation.org/tt/en/apply-for-a-grant/epic-grant",
+        "https://www.digicelfoundation.org/tt/en/news/100k-for-community-organisations",
+        "https://www.digicelfoundation.org/jm/en/apply-for-a-grant/build-jamaica-grants",
+        "https://www.digicelfoundation.org/jm/en/apply-for-a-grant/mek-a-muckle"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-arin",
+      "name": "American Registry for Internet Numbers",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 2,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.arin.net/about/grants/community_grants/",
+        "https://www.arin.net/about/welcome/region/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-chase-fund-jamaica",
+      "name": "CHASE Fund Jamaica",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 3,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": false,
+        "currentNumericAward": false,
+        "datedDeadline": false,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": false
+      },
+      "sources": [
+        "https://chase.org.jm/how-to-apply-to-chase/",
+        "https://chase.org.jm/wp-content/uploads/2018/03/ArtsandCultureGuidelines.pdf",
+        "https://chase.org.jm//wp-content/uploads/2018/03/EarlyChildhoodGuidelines.pdf"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-digicel-foundation-haiti",
+      "name": "Digicel Foundation Haiti",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 3,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.digicelfoundation.org/ht/en/news/gagnez-jusqua-10-millions-de-gourdes-avec-la-10e-edition-de-konbit-pou-chanjman",
+        "https://www.digicelfoundation.org/ht/en/portfolio/grants",
+        "https://www.digicelfoundation.org/ht/en/apply-for-a-grant"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-fokal",
+      "name": "Fondasyon Konesans Ak Libète",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 5,
+      "programCount": 2,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://fokal.org/wp-content/uploads/2026/09/Tutoriel_APPEL_4_REVIV_Lignes_Directrices-2.pdf",
+        "https://fokal.org/wp-content/uploads/2026/10/FAQ-Appel-4-REVIV-.pdf",
+        "https://fokal.org/index.php/subventions/",
+        "https://fokal.org/index.php/subvention/",
+        "https://fokal.org/wp-content/uploads/2025/06/2022fr_Tutoriel_Autres_subventions_v2.pdf"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-new-jersey-puerto-rico-commission",
+      "name": "New Jersey Puerto Rico Commission",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 2,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.nj.gov/state/puertoricocommission.shtml",
+        "https://www.nj.gov/state/assets/pdf/puerto%20rico/fy26-grant-guidelines-english-rubric.pdf"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-klein-projecten-fonds-vnacs",
+      "name": "Vertegenwoordiging van Nederland in Aruba, Curaçao en Sint Maarten: Klein Projecten Fonds",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": true,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": false
+      },
+      "sources": [
+        "https://zoek.officielebekendmakingen.nl/stcrt-2025-35084.pdf"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-vicctf",
+      "name": "Virgin Islands Climate Change Trust Fund",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 3,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": false,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.vicctf.org/",
+        "https://www.vicctf.org/call-for-proposal-1",
+        "https://www.vicctf.org/cpa01-q-and-a"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-bestlife2030",
+      "name": "BESTLIFE2030",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 3,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://bestlife2030.org/wp-content/uploads/BESTLIFE2030_3rd_Call_Guidelines_Applicants_EN.pdf",
+        "https://bestlife2030.org/applicants/",
+        "https://ofb.gouv.fr/sites/ofb-gouv-fr/files/2026-11/cp-3eme-aap-bestlife2030_vf.pdf"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-collectivite-territoriale-guyane",
+      "name": "Collectivité Territoriale de Guyane",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 5,
+      "programCount": 3,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": true,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.ctguyane.fr/www/wp-content/uploads/2026/03/cahier-des-charges-aap-ess-2026-1.pdf",
+        "https://www.ctguyane.fr/appel-a-projets-2027-le-grand-mayouri-des-financeurs-soutien-aux-initiatives-associatives-a-caractere-social-medico-social-et-deducation-a-la-sante/",
+        "https://demarche.numerique.gouv.fr/commencer/appel-a-projets-commun-2027-le-grand-mayouri-des-f",
+        "https://www.ctguyane.fr/campagne-de-demande-de-subvention-2027-ouverture-des-depots-pour-les-secteurs-jeunesse-vie-associative-et-citoyennete/",
+        "https://plateforme-vie-associative.vercel.app/subventions"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-edp-a2e",
+      "name": "EDP",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 3,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": false,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://edp.com/en/responsible-action/social-impact/yes-program/our-initiatives/a2e-fund",
+        "https://edp.com/en/media/news/edp-turns-energy-opportunity-nine-new-projects-africa-and-brazil",
+        "https://edp.com/en/europe/portugal/media/news/edp-opens-calls-funding-renewable-energy-access-projects-five-african"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-set-award",
+      "name": "German Energy Agency (dena): Start Up Energy Transition",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.startup-energy-transition.com/set-award/set-award-2027/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-bgfa",
+      "name": "Beyond the Grid Fund for Africa (Nefco)",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://beyondthegrid.africa/funding-rounds/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-p4g",
+      "name": "P4G",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": false,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://p4gpartnerships.org/p4g-call-partnership-applications"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-keidanren-nature",
+      "name": "Keidanren Nature Conservation Fund",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 3,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.keidanren.net/kncf/en/fund/program",
+        "https://www.keidanren.net/kncf/pdf/en/project2027/3_Guideline.pdf",
+        "https://www.keidanren.net/kncf/pdf/en/project2027/1_Outline_and_Framework_of_Grant_Categories.pdf"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-generation-climate-europe",
+      "name": "Generation Climate Europe",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 2,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://gceurope.org/funding-fairer-futures/youth-climate-changemakers-fund-for-informal-groups/",
+        "https://gceurope.org/wp-content/uploads/Copy-of-CfP-Micro-Grants-3.pdf"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-australia-dap-colombia",
+      "name": "Embajada de Australia en Colombia",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": true,
+        "datedDeadline": false,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": false
+      },
+      "sources": [
+        "https://colombia.embassy.gov.au/bcol/DAP.html"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-gobernacion-antioquia",
+      "name": "Gobernación de Antioquia: Participación Ciudadana",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.antioquia.gov.co/images/PDF2/ParticipacionCiudadana/2026/estimulos/convocatoria-estimulos-e-iniciativas-antioquia-2026.pdf"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-minambiente-colombia",
+      "name": "Ministerio de Ambiente y Desarrollo Sostenible de Colombia",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 2,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.minambiente.gov.co/participa/alertapormiambiente/",
+        "https://www.minambiente.gov.co/wp-content/uploads/2026/04/Terminos-convocatoria2026_Quindio.pdf"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-fondo-lunaria",
+      "name": "Fondo Lunaria Mujer",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": false,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://fondolunaria.org/convocatorias/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-ci-mujeres-indigenas-amazonia",
+      "name": "Conservation International: Programa de Mujeres Indígenas de la Amazonía",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 2,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.conservation.org.co/media/Instrucciones%20Convocatoria%202026_ES_CL.pdf",
+        "https://www.conservation.org/es/about/fellowships/programa-de-mujeres-indigenas-de-la-amazonia/convocatoria-2026"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-banco-proyectos-comunitarios-rurales",
+      "name": "Banco de Proyectos Comunitarios Rurales",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": true,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": true,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.bancodeproyectos.org.ar/node/149"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-conabip",
+      "name": "Comisión Nacional de Bibliotecas Populares",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": false,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.argentina.gob.ar/cultura/convocatorias/16684"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-fundacion-alimentaris",
+      "name": "Fundación Alimentaris",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 2,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://agroecologia.alimentaris.org.ar",
+        "https://alimentaris.org.ar/2026/05/lanzamiento-de-una-convocatoria-para-fortalecer-la-agroecologia-en-la-patagonia/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-fundacion-holcim-argentina",
+      "name": "Fundación Holcim Argentina",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 2,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": false,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.fundacionholcim.org.ar/concurso-aliarse",
+        "https://www.holcim.com.ar/sites/argentina/files/docs/bases-y-condiciones-aliarse-edicion-2026.pdf"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-fondo-iniciativas-locales-argentina",
+      "name": "Fondo para Iniciativas Locales (embassies of Australia, Canada and New Zealand)",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 2,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": false,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://raci.org.ar/sistema/fondo-para-iniciativas-locales-2026-27/",
+        "https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/argentina-argentine.aspx?lang=spa"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-fundacion-williams",
+      "name": "Fundación Williams",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 2,
+      "programCount": 2,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://fundacionwilliams.org.ar/convocatoria-abierta-ensayar-museos-2026/",
+        "https://iniciativadearchivos.org/wp-content/uploads/2026/05/Bases-y-Condiciones_Desempolvando-archivos_2026.pdf"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-mda-buenos-aires",
+      "name": "Ministerio de Desarrollo Agrario de la Provincia de Buenos Aires",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 3,
+      "programCount": 3,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.gba.gob.ar/desarrollo_agrario/dica/agregado_de_valor_cooperativo",
+        "https://www.gba.gob.ar/desarrollo_agrario/agricultura_familiar_en_marcha",
+        "https://www.gba.gob.ar/desarrollo_agrario/programas/ab"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-ciencia-buenos-aires",
+      "name": "Subsecretaría de Ciencia, Tecnología e Innovación de la Provincia de Buenos Aires",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.gba.gob.ar/ciencia/convocatoriafitba"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-buenos-aires-ciudad-cultura",
+      "name": "Ministerio de Cultura de la Ciudad de Buenos Aires",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 3,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": false,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://buenosaires.gob.ar/cultura/impulso-cultural/mecenazgo",
+        "https://static.buenosaires.gob.ar/sites/default/files/2026-02/Reglamento%20general%20Mecenazgo%202026.pdf",
+        "https://buenosaires.gob.ar/cultura/impulso-cultural/mecenazgo/como-participo"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-ai-safety-argentina",
+      "name": "AI Safety Argentina",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 2,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": false,
+        "currentNumericAward": false,
+        "datedDeadline": false,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://scholarship.aisafety.ar/en/program/",
+        "https://scholarship.aisafety.ar/en/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-bbva-argentina-raci",
+      "name": "BBVA Argentina y RACI",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.bbva.com/es/ar/sostenibilidad/bbva-y-raci-lanzan-la-quinta-edicion-del-premio-a-la-inclusion-para-impulsar-iniciativas-con-impacto/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-cooperativas-san-luis",
+      "name": "Dirección de Cooperativas y Mutuales de San Luis",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://agenciasanluis.com/2026/10/01/1215953-abren-una-nueva-convocatoria-a-cooperativas-para-acceder-a-aportes-no-reintegrables/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-basf-argentina",
+      "name": "BASF Argentina",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 2,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.basf.com/ar/es/who-we-are/sustentabilidad-basf/compromiso-social/proyectos-conectar-para-transformar",
+        "https://www.basf.com/dam/jcr:6fb58bde-f98a-4bcc-96c5-99089a9d3f52/basf/www/ar/documents/sustentabilidad/Bases-y-condiciones-Conectar-para-Transformar---2026.docx.pdf?vid=5JeADP7tsRHmop3js_2ObZ6b_5lGhrDH"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-fondation-orange",
+      "name": "Fondation Orange",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 4,
+      "programCount": 3,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": true,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": true,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.fondationorange.com/en/call-projects-schedule",
+        "https://www.fondationorange.com/en/newsroom/news/2026/international-call-projects-learning-differently-2026",
+        "https://www.fondationorange.com/en/newsroom/news/2026/calls-projects-education-2026-2027",
+        "https://www.fondationorange.com/en/newsroom/news/2025/call-projects-imaginemakers-challenge-2026-2027"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-fund-international-cooperative-development",
+      "name": "Fund for International Co-operative Development",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 2,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": false,
+        "currentNumericAward": false,
+        "datedDeadline": false,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://fund.coop/",
+        "https://fund.coop/frequently-asked-questions"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-global-changemakers",
+      "name": "Global Changemakers",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": true,
+        "datedDeadline": false,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.global-changemakers.net/grants"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-lush-spring-prize",
+      "name": "Lush Spring Prize",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": false,
+        "currentNumericAward": false,
+        "datedDeadline": false,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://springprize.org/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-tools-competition",
+      "name": "Tools Competition",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://tools-competition.org/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-fondation-coallia-stephane-hessel",
+      "name": "Fondation Coallia Stéphane Hessel",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://fondations.institutdefrance.fr/appel-a-projets-solidarite-internationale-2026-fondation-coallia-stephane-hessel?view=programme"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-toyota-foundation",
+      "name": "The Toyota Foundation",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.toyotafound.or.jp/english/grant/international/index.html"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-naturstrom-stiftung",
+      "name": "Naturstrom-Stiftung",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 2,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": true,
+        "datedDeadline": false,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": false
+      },
+      "sources": [
+        "https://www.naturstrom-stiftung.de/foerderkriterien-2/",
+        "https://www.naturstrom-stiftung.de/foerderantrag/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-stiftung-trias",
+      "name": "Stiftung trias",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": true,
+        "datedDeadline": false,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": false
+      },
+      "sources": [
+        "https://www.stiftung-trias.de/foerderung/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-intesa-fondo-beneficenza",
+      "name": "Intesa Sanpaolo, Fondo di Beneficenza",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 3,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": false,
+        "currentNumericAward": false,
+        "datedDeadline": false,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": false
+      },
+      "sources": [
+        "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza",
+        "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/come-richiedere-un-contributo",
+        "https://group.intesasanpaolo.com/content/dam/portalgroup/repository-documenti/sociale/fondo-di-beneficenza/Linee%20Guida%202025-2026.pdf"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-tw-fanca",
+      "name": "Forestry and Nature Conservation Agency (Taiwan)",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 2,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://pingtung.forest.gov.tw/file/199140",
+        "https://yilan.forest.gov.tw/0000870/0079339"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-tw-moda",
+      "name": "Ministry of Digital Affairs (Taiwan)",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 4,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": false,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://moda.gov.tw/press/bulletin/21286",
+        "https://moda.gov.tw/press/bulletin/18282",
+        "https://www-api.moda.gov.tw/File/Get/moda/zh-tw/UrTSYDAPqRytAv7",
+        "https://law.moda.gov.tw/LawContent.aspx?id=GL000027"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-tw-twnic",
+      "name": "Taiwan Network Information Center",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 3,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://twgrants.tw/announcement.html",
+        "https://twgrants.tw/introduction.html",
+        "https://twgrants.tw/application.html"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-undp-uganda",
+      "name": "UNDP Uganda",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 3,
+      "programCount": 3,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.undp.org/uganda/publications/call-proposals-community-driven-environmental-and-sustainable-development-initiatives",
+        "https://www.undp.org/uganda/publications/call-proposals-low-value-grants-advance-economic-labour-and-social-rights-fishing-communities-buvuma-district",
+        "https://www.undp.org/uganda/publications/call-proposals-community-led-biodiversity-conservation-and-payment-ecosystem-services-pes-pilot-mechanism"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-ucusaf-uganda",
+      "name": "Uganda Communications Commission (UCUSAF)",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 7,
+      "programCount": 6,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": false,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.ucc.co.ug/ucusaf/",
+        "https://www.ucc.co.ug/wp-content/uploads/2026/08/CALL-FOR-PROPOSALS-FOR-THE-UCC-UCUSAF-GRANT-FOR-DIGITAL-LITERACY-AND-SKILLING-OF-RURAL-UNSERVED-AND-UNDERSERVED-COMMUNITIES.pdf",
+        "https://www.ucc.co.ug/wp-content/uploads/2026/08/CALL-FOR-PROPOSALS-FOR-THE-GRANT-FOR-SKILLING-YOUTH-GROUPS-IN-INFORMATION-AND-COMMUNICATION-TECHNOLOGY-ICT-AND-MULTIMEDIA-2026-2027.pdf",
+        "https://www.ucc.co.ug/wp-content/uploads/2026/08/CALL-FOR-PROPOSALS-FOR-THE-UCC-UCUSAF-DIGITAL-SKILLING-FOR-MICRO-SMALL-AND-MEDIUM-ENTERPRISES-MSMES-IN-KYOTERA-MUTUKULA-MOYO-MASINDI-AND-NTUNGAMO-DISTRICTS-FY-2026-2027.pdf",
+        "https://www.ucc.co.ug/wp-content/uploads/2026/09/CALL-FOR-PROPOSALS-FOR-THE-UGANDA-COMMUNICATIONS-COMMISSION-GRANT-FOR-ESTABLISHING-ICT-CLUBS-IN-SECONDARY-SCHOOLS.pdf",
+        "https://www.ucc.co.ug/wp-content/uploads/2026/09/CALL-FOR-PROPOSALS-FOR-THE-UCC-UCUSAF-GRANT-FOR-COMMUNITY-BASIC-DIGITAL-SKILLING-FOR-WOMEN-IN-UNSERVED-AND-UNDERSERVED-COMMUNITIES-IN-UGANDA.pdf",
+        "https://www.ucc.co.ug/wp-content/uploads/2026/09/CALL-FOR-PROJECT-PROPOSALS-FOR-IMPLEMENTATION-OF-PHASE-III-OF-THE-NATIONAL-E-BOOSTER-PROGRAMME.pdf"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-ueccc-uganda",
+      "name": "Uganda Energy Credit Capitalisation Company (UECCC)",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 2,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": false,
+        "currentNumericAward": false,
+        "datedDeadline": false,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": false
+      },
+      "sources": [
+        "https://www.ueccc.or.ug/result-based-financing-facility/",
+        "https://www.ueccc.or.ug/download/rbf-revised-pom-clean-july-2026-final/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-bhc-kampala",
+      "name": "British High Commission Kampala",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": false,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.gov.uk/international-development-funding/uganda-refugee-support-empowerment-and-transformation-reset-project-call-for-proposals"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-undp-kenya",
+      "name": "UNDP Kenya / GEF Small Grants Programme",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.undp.org/kenya/call-proposals-gef-small-grants-programme-sgp-0"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-fao-kenya-uganda",
+      "name": "FAO grants in Kenya and Uganda",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 3,
+      "programCount": 3,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.fao.org/kenya/news/newsdetails/call-for-applications--sme-grant-facility---place-programme/en",
+        "https://www.fao.org/small-grants-program/where-we-are/kenya/en",
+        "https://www.fao.org/small-grants-program/where-we-are/SGP-uganda/en"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-kwca-conservancies-fund",
+      "name": "Kenya Wildlife Conservancies Association (KWCA)",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 2,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://kwcakenya.com/our-work/kenya-conservancies-fund/",
+        "https://kwcakenya.com/our-work/kenya-conservancies-fund/call-for-concepts/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-iucn-kenya-twende",
+      "name": "IUCN Kenya: TWENDE Community Resilience Facility",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://iucn.org/sites/default/files/2025-10/rfa-crf-sub-grantees-15.10.2025.pdf"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-netfund-kenya",
+      "name": "National Environment Trust Fund (NETFUND)",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": false,
+        "currentNumericAward": false,
+        "datedDeadline": false,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://netfund.go.ke/grants"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-safaricom-foundation",
+      "name": "Safaricom Foundation",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 4,
+      "programCount": 2,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": false,
+        "currentNumericAward": false,
+        "datedDeadline": false,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": false
+      },
+      "sources": [
+        "https://www.safaricomfoundation.org/partner-with-us/",
+        "https://www.safaricomfoundation.org/wp-content/uploads/2021/12/Safaricom-Foundation-Form.pdf",
+        "https://www.safaricomfoundation.org/ndotozetu/",
+        "https://www.kenyanews.go.ke/safaricom-foundation-kicks-off-ndoto-zetu-phase-8-in-nairobi/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-australia-dap-nairobi",
+      "name": "Australian High Commission, Nairobi",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 2,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": false,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://kenya.highcommission.gov.au/nair/dap.html",
+        "https://dap.smartygrants.com.au/NairobiDAPRoundFY2026-27/393270/download.pdf"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-unep-mountains-adapt",
+      "name": "UNEP: Mountains ADAPT",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.unep.org/en/events/award/2026-call-proposals-mountains-adapt-small-grants"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-cipesa-adrf",
+      "name": "CIPESA / Africa Digital Rights Fund",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://cipesa.org/2025/10/applications-are-open-for-a-new-round-of-africa-digital-rights-funding/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-nature-connect",
+      "name": "Nature Connect",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.natureconnect.earth/2026/09/28/call-for-nature-connect-small-grant-funding-applications-2027/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-jet-funding-platform",
+      "name": "JET Funding Platform, South Africa",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 2,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://jetfundingplatform.org.za/Window4AgricultureCircularEconomy.pdf",
+        "https://jetfundingplatform.org.za/login"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-city-of-cape-town",
+      "name": "City of Cape Town",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": false,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.capetown.gov.za/city-connect/find-grants-and-funding/social-enterprises/get-grants-in-aid-funding/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-gef-sgp-south-africa",
+      "name": "UNDP / GEF Small Grants Programme South Africa",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.undp.org/south-africa/blog/gef-small-grants-programme-opens-call-community-led-conservation-projects-northern-cape"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-tia-south-africa",
+      "name": "Technology Innovation Agency, South Africa",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.tia.org.za/call-for-proposals-living-labs-programme-ehlanzeni-district-municipality-mpumalanga/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-sab-foundation",
+      "name": "SAB Foundation",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": false,
+        "currentNumericAward": false,
+        "datedDeadline": false,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.sabfoundation.co.za/social-innovation-awards"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-agriseta",
+      "name": "AgriSETA",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": false,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.agriseta.co.za/wp-content/uploads/2026/08/0.1.-Advert-for-DG-Window-2027-2028-final.pdf"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-japan-embassy-nigeria",
+      "name": "Embassy of Japan in Nigeria",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.ng.emb-japan.go.jp/itpr_ja/11_000001_00609.html"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-ieee-humanitarian-technologies",
+      "name": "IEEE Humanitarian Technologies",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 2,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://ieeeht.org/get-involved/funding-opportunities/tech4good/",
+        "https://ieeeht.org/programs/tech4good/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-sparkplug-foundation",
+      "name": "Sparkplug Foundation",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 3,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": false,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.sparkplugfoundation.org/",
+        "https://www.sparkplugfoundation.org/information/",
+        "https://www.sparkplugfoundation.org/apply/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-weave-aspen-institute",
+      "name": "Weave: The Social Fabric Project",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 2,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": false,
+        "currentNumericAward": false,
+        "datedDeadline": false,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://awards.weavers.org/",
+        "https://www.centralbaltimore.org/weaverawards"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-nigeria-student-venture-capital-grant",
+      "name": "Nigeria Federal Ministry of Education",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": true,
+        "datedDeadline": false,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": false
+      },
+      "sources": [
+        "https://svcg.education.gov.ng/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-be-the-earth",
+      "name": "Be The Earth Foundation",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": false,
+        "currentNumericAward": false,
+        "datedDeadline": false,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://betheearth.foundation/partnerships"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-australia-dap-nigeria",
+      "name": "Australian High Commission Nigeria",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": false,
+        "currentNumericAward": false,
+        "datedDeadline": false,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://nigeria.embassy.gov.au/aaja/Development_cooperat.html"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-ebsco-solar",
+      "name": "EBSCO Information Services",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 2,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": false,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://about.ebsco.com/solar/faqs",
+        "https://about.ebsco.com/news-center/press-releases/ebsco-information-services-announces-recipients-2026-ebsco-solar-grant"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-foresight-institute",
+      "name": "Foresight Institute",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://foresight.org/grants/ai-science-safety-nodes-rfp/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-uk-aisi",
+      "name": "UK AI Security Institute",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 2,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": false,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.aisi.gov.uk/grants",
+        "https://alignmentproject.aisi.gov.uk/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-cosmos-institute",
+      "name": "Cosmos Institute",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.cosmos-institute.org/grants"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-great-british-energy",
+      "name": "Great British Energy",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.gbe.gov.uk/funding/gbe-community-fund"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-energy-redress-scheme",
+      "name": "Energy Redress Scheme",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 3,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://energyredress.org.uk/funding/key-dates/",
+        "https://energyredress.org.uk/funding/eligibility/",
+        "https://energyredress.org.uk/funding/our-funding/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-wcva",
+      "name": "Wales Council for Voluntary Action",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 1,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://wcva.cymru/funding/wales-and-africa/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-institute-research-software",
+      "name": "Institute for Research Software",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 3,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.software.ac.uk/apply",
+        "https://www.software.ac.uk/sites/default/files/2026-08/2027_EligibilityCriteria.pdf",
+        "https://www.software.ac.uk/programmes/fellowship-programme"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-rose-foundation",
+      "name": "Rose Foundation for Communities and the Environment",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 2,
+      "programCount": 1,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://rosefdn.org/environmental-grants/california-environmental-grassroots-fund/",
+        "https://rosefdn.org/"
+      ],
+      "retrievals": []
+    },
+    {
+      "sourceRecordId": "local-cfli",
+      "name": "Canada Fund for Local Initiatives",
+      "reviewStatus": "program_reviewed",
+      "checkedOn": "2026-12-21",
+      "sourceCount": 9,
+      "programCount": 8,
+      "fields": {
+        "focus": true,
+        "eligibility": true,
+        "numericAward": true,
+        "currentNumericAward": false,
+        "datedDeadline": true,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": true
+      },
+      "sources": [
+        "https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/brazil-bresil.aspx?lang=por",
+        "https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/index.aspx?lang=eng",
+        "https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/jamaica-jamaique.aspx?lang=eng",
+        "https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/haiti.aspx?lang=eng",
+        "https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/guyana-suriname.aspx?lang=eng",
+        "https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/guatemala-belize.aspx?lang=eng",
+        "https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/dominica-grenada-saint-lucia-st-vincent-grenadines.aspx?lang=eng",
+        "https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/colombia-colombie.aspx?lang=eng",
+        "https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/south-africa-afrique-du-sud.aspx?lang=eng"
+      ],
+      "retrievals": []
     }
   ],
   "notes": "All original and supplemental records have a research disposition. Source overviews, program terms and failed/unresolved checks are distinct. Unknown terms remain unknown. Retrieval entries describe collection, not a claim that terms were verified. Original30 pilot reviews were retained from October14; expanded research was checked October15.",
-  "compiledAt": "2026-12-23T08:01:20.892684+00:00",
+  "compiledAt": "2026-12-23T09:13:01.744883+00:00",
   "fieldDefinitions": {
     "currentNumericAward": "A numeric amount in published program terms, even if that intake is closed; not a promise of current availability.",
     "datedDeadline": "At least one source closing date, including historical or closed calls.",

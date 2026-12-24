@@ -63,7 +63,7 @@ export function validateSchema(value, schema, path = "$") {
 // It is not part of validateResearch or validateSnapshot, because those also check
 // archived and rewound records that keep the names they had.
 const WORD_INTO_YEAR = /\p{L}(?:19|20)\d\d/u;
-const WRITTEN_AS_ONE = /\bFY(?:19|20)\d\d|\bLA2050\b/g;
+const WRITTEN_AS_ONE = /\bFY(?:19|20)\d\d|\bLA2050\b|\bBESTLIFE2030\b/g;
 export function nameProblems(name) {
   const problems = [];
   if (name.includes("\u2014")) problems.push("has an em dash");

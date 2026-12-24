@@ -1,0 +1,435 @@
+{
+  "runId": "targeted-discovery-2026-12-23",
+  "baseCommit": "d7c119a5bfce0ea97beca901e30b97580eb42892",
+  "journalLength": 111,
+  "newFundIds": [
+    "local-fundo-ecos-ispn",
+    "local-floresta-mais-amazonia",
+    "local-floresta-viva-fbds",
+    "local-fundo-flora",
+    "local-banco-da-amazonia-amabio",
+    "local-car-bahia",
+    "local-fundesis-aiba",
+    "local-aderes-es",
+    "local-fld-pequenos-projetos",
+    "local-fundo-ambiental-portugal",
+    "local-eea-civil-society-fund-portugal",
+    "local-fundacao-santander-portugal",
+    "local-ren-agir",
+    "local-credito-agricola-dia-ca",
+    "local-incm-solidaria",
+    "local-fundacao-moeve",
+    "local-city-of-toronto",
+    "local-nwt-on-the-land",
+    "local-oecs-commission",
+    "local-sandals-foundation",
+    "local-belize-fund",
+    "local-cabric",
+    "local-bahamas-protected-areas-fund",
+    "local-saint-lucia-national-conservation-fund",
+    "local-caribbean-development-bank",
+    "local-digicel-foundation",
+    "local-arin",
+    "local-chase-fund-jamaica",
+    "local-digicel-foundation-haiti",
+    "local-fokal",
+    "local-new-jersey-puerto-rico-commission",
+    "local-klein-projecten-fonds-vnacs",
+    "local-vicctf",
+    "local-bestlife2030",
+    "local-collectivite-territoriale-guyane",
+    "local-edp-a2e",
+    "local-set-award",
+    "local-bgfa",
+    "local-p4g",
+    "local-keidanren-nature",
+    "local-generation-climate-europe",
+    "local-australia-dap-colombia",
+    "local-gobernacion-antioquia",
+    "local-minambiente-colombia",
+    "local-fondo-lunaria",
+    "local-ci-mujeres-indigenas-amazonia",
+    "local-banco-proyectos-comunitarios-rurales",
+    "local-conabip",
+    "local-fundacion-alimentaris",
+    "local-fundacion-holcim-argentina",
+    "local-fondo-iniciativas-locales-argentina",
+    "local-fundacion-williams",
+    "local-mda-buenos-aires",
+    "local-ciencia-buenos-aires",
+    "local-buenos-aires-ciudad-cultura",
+    "local-ai-safety-argentina",
+    "local-bbva-argentina-raci",
+    "local-cooperativas-san-luis",
+    "local-basf-argentina",
+    "local-fondation-orange",
+    "local-fund-international-cooperative-development",
+    "local-global-changemakers",
+    "local-lush-spring-prize",
+    "local-tools-competition",
+    "local-fondation-coallia-stephane-hessel",
+    "local-toyota-foundation",
+    "local-naturstrom-stiftung",
+    "local-stiftung-trias",
+    "local-intesa-fondo-beneficenza",
+    "local-tw-fanca",
+    "local-tw-moda",
+    "local-tw-twnic",
+    "local-undp-uganda",
+    "local-ucusaf-uganda",
+    "local-ueccc-uganda",
+    "local-bhc-kampala",
+    "local-undp-kenya",
+    "local-fao-kenya-uganda",
+    "local-kwca-conservancies-fund",
+    "local-iucn-kenya-twende",
+    "local-netfund-kenya",
+    "local-safaricom-foundation",
+    "local-australia-dap-nairobi",
+    "local-unep-mountains-adapt",
+    "local-cipesa-adrf",
+    "local-nature-connect",
+    "local-jet-funding-platform",
+    "local-city-of-cape-town",
+    "local-gef-sgp-south-africa",
+    "local-tia-south-africa",
+    "local-sab-foundation",
+    "local-agriseta",
+    "local-japan-embassy-nigeria",
+    "local-ieee-humanitarian-technologies",
+    "local-sparkplug-foundation",
+    "local-weave-aspen-institute",
+    "local-nigeria-student-venture-capital-grant",
+    "local-be-the-earth",
+    "local-australia-dap-nigeria",
+    "local-ebsco-solar",
+    "local-foresight-institute",
+    "local-uk-aisi",
+    "local-cosmos-institute",
+    "local-great-british-energy",
+    "local-energy-redress-scheme",
+    "local-wcva",
+    "local-institute-research-software",
+    "local-rose-foundation",
+    "local-cfli"
+  ],
+  "fundAdditionsSha256": "c1f32efb8f7207801f849a4056cf36269f7f8448b0f34c88feba35a31cdf603e",
+  "conditionAdditions": 249,
+  "conditionAdditionsSha256": "2dd6f0fcb9155a19720b73f6d5cad551bf7d0a14862b6f430ce642f851b7b709",
+  "priorTopLevel": {
+    "schemaVersion": 2,
+    "indexedOn": "2026-10-14",
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "reviewedCount": 1033,
+    "recordCount": 1042,
+    "pilotCount": 30,
+    "baselineCount": 593,
+    "supplementalCount": 449,
+    "enrichedCount": 1042,
+    "researchCounts": {
+      "not_a_funder": 18,
+      "program_reviewed": 1001,
+      "source_reviewed": 14,
+      "unresolved": 9
+    },
+    "fieldCoverage": {
+      "focus": 1030,
+      "eligibility": 943,
+      "numericAward": 435,
+      "currentNumericAward": 299,
+      "datedDeadline": 393,
+      "upcomingDatedDeadline": 160,
+      "applicationRoute": 901
+    },
+    "enrichmentSchema": "./enrichment.schema.json",
+    "researchCheckedOn": "2026-12-21",
+    "sourceWarningCount": 5,
+    "compiledAt": "2026-12-23T08:01:20.892684+00:00",
+    "followUpHistory": [
+      {
+        "passId": "policy-followup-2026-10-15",
+        "checkedOn": "2026-10-15",
+        "targetCount": 349,
+        "previousResearchCounts": {
+          "not_a_funder": 15,
+          "program_reviewed": 229,
+          "source_reviewed": 322,
+          "unresolved": 15,
+          "unreachable": 12
+        },
+        "previousFieldCoverage": {
+          "focus": 564,
+          "eligibility": 198,
+          "numericAward": 61,
+          "currentNumericAward": 35,
+          "datedDeadline": 50,
+          "applicationRoute": 205
+        },
+        "programReviewsAdded": 193,
+        "sourcesRecovered": 12,
+        "outcomes": {
+          "overview_only": 138,
+          "program_terms_added": 193,
+          "identity_unresolved": 14,
+          "source_unavailable": 2,
+          "other_resource": 2
+        },
+        "reportUrl": "./data/research-followup-round-1.json"
+      },
+      {
+        "passId": "policy-followup-2-2026-10-15",
+        "checkedOn": "2026-10-15",
+        "targetCount": 154,
+        "previousResearchCounts": {
+          "not_a_funder": 17,
+          "program_reviewed": 422,
+          "source_reviewed": 138,
+          "unresolved": 14,
+          "unreachable": 2
+        },
+        "previousFieldCoverage": {
+          "focus": 574,
+          "eligibility": 367,
+          "numericAward": 118,
+          "currentNumericAward": 60,
+          "datedDeadline": 110,
+          "upcomingDatedDeadline": 24,
+          "applicationRoute": 373
+        },
+        "programReviewsAdded": 73,
+        "sourcesRecovered": 6,
+        "outcomes": {
+          "overview_only": 70,
+          "identity_unresolved": 9,
+          "program_terms_added": 73,
+          "source_unavailable": 1,
+          "other_resource": 1
+        },
+        "reportUrl": "./data/research-followup-round-2.json"
+      },
+      {
+        "passId": "policy-followup-3-2026-10-15",
+        "checkedOn": "2026-10-15",
+        "targetCount": 80,
+        "previousResearchCounts": {
+          "not_a_funder": 18,
+          "program_reviewed": 495,
+          "source_reviewed": 70,
+          "unresolved": 9,
+          "unreachable": 1
+        },
+        "previousFieldCoverage": {
+          "focus": 580,
+          "eligibility": 437,
+          "numericAward": 137,
+          "currentNumericAward": 64,
+          "datedDeadline": 131,
+          "upcomingDatedDeadline": 28,
+          "applicationRoute": 433
+        },
+        "programReviewsAdded": 29,
+        "sourcesRecovered": 1,
+        "outcomes": {
+          "overview_only": 42,
+          "identity_unresolved": 9,
+          "program_terms_added": 29
+        },
+        "reportUrl": "./data/research-followup-round-3.json"
+      },
+      {
+        "passId": "policy-followup-4-2026-10-15",
+        "checkedOn": "2026-10-15",
+        "targetCount": 51,
+        "previousResearchCounts": {
+          "not_a_funder": 18,
+          "program_reviewed": 524,
+          "source_reviewed": 42,
+          "unresolved": 9
+        },
+        "previousFieldCoverage": {
+          "focus": 581,
+          "eligibility": 466,
+          "numericAward": 144,
+          "currentNumericAward": 65,
+          "datedDeadline": 137,
+          "upcomingDatedDeadline": 28,
+          "applicationRoute": 447
+        },
+        "programReviewsAdded": 11,
+        "sourcesRecovered": 0,
+        "outcomes": {
+          "overview_only": 31,
+          "identity_unresolved": 9,
+          "program_terms_added": 11
+        },
+        "reportUrl": "./data/research-followup-round-4.json"
+      },
+      {
+        "passId": "policy-followup-5-2026-10-15",
+        "checkedOn": "2026-10-15",
+        "targetCount": 40,
+        "previousResearchCounts": {
+          "not_a_funder": 18,
+          "program_reviewed": 535,
+          "source_reviewed": 31,
+          "unresolved": 9
+        },
+        "previousFieldCoverage": {
+          "focus": 581,
+          "eligibility": 476,
+          "numericAward": 144,
+          "currentNumericAward": 65,
+          "datedDeadline": 138,
+          "upcomingDatedDeadline": 26,
+          "applicationRoute": 451
+        },
+        "programReviewsAdded": 5,
+        "sourcesRecovered": 0,
+        "outcomes": {
+          "overview_only": 26,
+          "identity_unresolved": 9,
+          "program_terms_added": 5
+        },
+        "reportUrl": "./data/research-followup-round-5.json"
+      },
+      {
+        "passId": "policy-followup-6-2026-10-15",
+        "checkedOn": "2026-10-15",
+        "targetCount": 35,
+        "previousResearchCounts": {
+          "not_a_funder": 18,
+          "program_reviewed": 540,
+          "source_reviewed": 26,
+          "unresolved": 9
+        },
+        "previousFieldCoverage": {
+          "focus": 581,
+          "eligibility": 481,
+          "numericAward": 144,
+          "currentNumericAward": 65,
+          "datedDeadline": 138,
+          "upcomingDatedDeadline": 26,
+          "applicationRoute": 453
+        },
+        "programReviewsAdded": 2,
+        "sourcesRecovered": 0,
+        "outcomes": {
+          "overview_only": 24,
+          "identity_unresolved": 9,
+          "program_terms_added": 2
+        },
+        "reportUrl": "./data/research-followup-round-6.json"
+      },
+      {
+        "passId": "policy-followup-7-2026-10-15",
+        "checkedOn": "2026-10-15",
+        "targetCount": 33,
+        "previousResearchCounts": {
+          "not_a_funder": 18,
+          "program_reviewed": 542,
+          "source_reviewed": 24,
+          "unresolved": 9
+        },
+        "previousFieldCoverage": {
+          "focus": 581,
+          "eligibility": 483,
+          "numericAward": 144,
+          "currentNumericAward": 65,
+          "datedDeadline": 138,
+          "upcomingDatedDeadline": 26,
+          "applicationRoute": 453
+        },
+        "programReviewsAdded": 4,
+        "sourcesRecovered": 0,
+        "outcomes": {
+          "overview_only": 20,
+          "identity_unresolved": 9,
+          "program_terms_added": 4
+        },
+        "reportUrl": "./data/research-followup-round-7.json"
+      },
+      {
+        "passId": "policy-followup-8-2026-10-15",
+        "checkedOn": "2026-10-15",
+        "targetCount": 29,
+        "previousResearchCounts": {
+          "not_a_funder": 18,
+          "program_reviewed": 546,
+          "source_reviewed": 20,
+          "unresolved": 9
+        },
+        "previousFieldCoverage": {
+          "focus": 581,
+          "eligibility": 487,
+          "numericAward": 144,
+          "currentNumericAward": 65,
+          "datedDeadline": 138,
+          "upcomingDatedDeadline": 26,
+          "applicationRoute": 454
+        },
+        "programReviewsAdded": 5,
+        "sourcesRecovered": 0,
+        "outcomes": {
+          "overview_only": 15,
+          "identity_unresolved": 9,
+          "program_terms_added": 5
+        },
+        "reportUrl": "./data/research-followup-round-8.json"
+      },
+      {
+        "passId": "policy-followup-9-2026-10-15",
+        "checkedOn": "2026-10-15",
+        "targetCount": 24,
+        "previousResearchCounts": {
+          "not_a_funder": 18,
+          "program_reviewed": 551,
+          "source_reviewed": 15,
+          "unresolved": 9
+        },
+        "previousFieldCoverage": {
+          "focus": 581,
+          "eligibility": 492,
+          "numericAward": 144,
+          "currentNumericAward": 65,
+          "datedDeadline": 139,
+          "upcomingDatedDeadline": 26,
+          "applicationRoute": 455
+        },
+        "programReviewsAdded": 1,
+        "sourcesRecovered": 0,
+        "outcomes": {
+          "overview_only": 14,
+          "identity_unresolved": 9,
+          "program_terms_added": 1
+        },
+        "reportUrl": "./data/research-followup-round-9.json"
+      }
+    ],
+    "followUpSummary": {
+      "passId": "policy-followup-10-2026-10-15",
+      "checkedOn": "2026-10-15",
+      "targetCount": 23,
+      "previousResearchCounts": {
+        "not_a_funder": 18,
+        "program_reviewed": 552,
+        "source_reviewed": 14,
+        "unresolved": 9
+      },
+      "previousFieldCoverage": {
+        "focus": 581,
+        "eligibility": 493,
+        "numericAward": 144,
+        "currentNumericAward": 65,
+        "datedDeadline": 140,
+        "upcomingDatedDeadline": 26,
+        "applicationRoute": 456
+      },
+      "programReviewsAdded": 0,
+      "sourcesRecovered": 0,
+      "outcomes": {
+        "overview_only": 14,
+        "identity_unresolved": 9
+      }
+    }
+  }
+}

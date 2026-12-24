@@ -311,6 +311,7 @@ test('the naming rule flags dashes and years run into words, and leaves fiscal y
   assert.deepEqual(nameProblems('Sustaining Grants 2026\u201327'), []);
   assert.deepEqual(nameProblems('Preselected charitable grants: FY2024 filed policy'), []);
   assert.deepEqual(nameProblems('LA2050 Grants Challenge: 2026'), []);
+  assert.deepEqual(nameProblems('BESTLIFE2030: third call'), []);
   assert.deepEqual(nameProblems('Sustaining Grants2026\u201327'), ['has no space before a year']);
   assert.deepEqual(nameProblems('Restack \u2014 first call 2026'), ['has an em dash']);
 });

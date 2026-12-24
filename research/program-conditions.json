@@ -13142,6 +13142,2496 @@
       "sourceUrl": "https://cbtrust.org/wp-content/uploads/Youth-EE-RFP-FY27_Round-2.pdf",
       "checkedOn": "2026-12-22",
       "kind": "prerequisite"
+    },
+    {
+      "id": "fundo-ecos-edital-50-paisagens-2026-requirement-1",
+      "fundId": "local-fundo-ecos-ispn",
+      "programId": "fundo-ecos-edital-50-paisagens-2026",
+      "category": "manual",
+      "requirement": "Legal form: nonprofit association, union or cooperative, formed at least 2 years ago.",
+      "sourceUrl": "https://fundoecos.org.br/edital/edital-50o-4o-2026-paisagens-prioritarias/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "fundo-ecos-edital-50-paisagens-2026-requirement-2",
+      "fundId": "local-fundo-ecos-ispn",
+      "programId": "fundo-ecos-edital-50-paisagens-2026",
+      "category": "manual",
+      "requirement": "Informal groups can take part through a registered applicant that is legally responsible for the project.",
+      "sourceUrl": "https://fundoecos.org.br/edital/edital-50o-4o-2026-paisagens-prioritarias/",
+      "checkedOn": "2026-12-21",
+      "kind": "priority"
+    },
+    {
+      "id": "fundo-ecos-edital-53-requirement-1",
+      "fundId": "local-fundo-ecos-ispn",
+      "programId": "fundo-ecos-edital-53",
+      "category": "manual",
+      "requirement": "Legal form: a registered indigenous association with an active CNPJ, formed at least 1 year ago.",
+      "sourceUrl": "https://fundoecos.org.br/wp-content/uploads/2026/12/Edital-53o-Terras-Indigenas-Xerente-e-Funil_v3.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "fundo-ecos-edital-53-requirement-2",
+      "fundId": "local-fundo-ecos-ispn",
+      "programId": "fundo-ecos-edital-53",
+      "category": "manual",
+      "requirement": "Send the founding minutes, bylaws, current board minutes and CNPJ record.",
+      "sourceUrl": "https://fundoecos.org.br/wp-content/uploads/2026/12/Edital-53o-Terras-Indigenas-Xerente-e-Funil_v3.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "fundo-ecos-edital-54-requirement-1",
+      "fundId": "local-fundo-ecos-ispn",
+      "programId": "fundo-ecos-edital-54",
+      "category": "manual",
+      "requirement": "Legal form: a registered indigenous association with an active CNPJ, formed at least 1 year ago.",
+      "sourceUrl": "https://fundoecos.org.br/wp-content/uploads/2026/12/Edital-54o-Terra-Indigena-Urubu-Branco_v3.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "fundo-ecos-edital-54-requirement-2",
+      "fundId": "local-fundo-ecos-ispn",
+      "programId": "fundo-ecos-edital-54",
+      "category": "manual",
+      "requirement": "Send the founding minutes, bylaws, current board minutes and CNPJ record.",
+      "sourceUrl": "https://fundoecos.org.br/wp-content/uploads/2026/12/Edital-54o-Terra-Indigena-Urubu-Branco_v3.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "floresta-mais-psa-territorios-coletivos-2026-requirement-1",
+      "fundId": "local-floresta-mais-amazonia",
+      "programId": "floresta-mais-psa-territorios-coletivos-2026",
+      "category": "manual",
+      "requirement": "Legal form: families enroll as individuals under a CPF. No organization is needed.",
+      "sourceUrl": "https://www.florestamaisamazonia.org.br/editais/edital-de-psa-para-conservacao-da-vegetacao-nativa-em-territorios-coletivos/",
+      "checkedOn": "2026-12-21",
+      "kind": "priority"
+    },
+    {
+      "id": "floresta-mais-psa-territorios-coletivos-2026-requirement-2",
+      "fundId": "local-floresta-mais-amazonia",
+      "programId": "floresta-mais-psa-territorios-coletivos-2026",
+      "category": "manual",
+      "requirement": "Live in a territory the call lists as eligible.",
+      "sourceUrl": "https://www.florestamaisamazonia.org.br/editais/edital-de-psa-para-conservacao-da-vegetacao-nativa-em-territorios-coletivos/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "floresta-mais-psa-resex-2026-requirement-1",
+      "fundId": "local-floresta-mais-amazonia",
+      "programId": "floresta-mais-psa-resex-2026",
+      "category": "manual",
+      "requirement": "Legal form: families enroll as individuals under a CPF. No organization is needed.",
+      "sourceUrl": "https://www.florestamaisamazonia.org.br/editais/resultado4-chamada-publica-n2-2026/",
+      "checkedOn": "2026-12-21",
+      "kind": "priority"
+    },
+    {
+      "id": "floresta-mais-psa-resex-2026-requirement-2",
+      "fundId": "local-floresta-mais-amazonia",
+      "programId": "floresta-mais-psa-resex-2026",
+      "category": "manual",
+      "requirement": "Live in a territory the call lists as eligible.",
+      "sourceUrl": "https://www.florestamaisamazonia.org.br/editais/resultado4-chamada-publica-n2-2026/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "floresta-viva-recaatingar-2026-requirement-1",
+      "fundId": "local-floresta-viva-fbds",
+      "programId": "floresta-viva-recaatingar-2026",
+      "category": "manual",
+      "requirement": "Legal form: nonprofits, foundations and cooperatives formed in Brazil at least 2 years ago.",
+      "sourceUrl": "https://floresta-viva.fbds.org.br/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "floresta-viva-recaatingar-2026-requirement-2",
+      "fundId": "local-floresta-viva-fbds",
+      "programId": "floresta-viva-recaatingar-2026",
+      "category": "manual",
+      "requirement": "Recover between 50 and 100 hectares.",
+      "sourceUrl": "https://floresta-viva.fbds.org.br/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "amabio-edital-002-2026-requirement-1",
+      "fundId": "local-banco-da-amazonia-amabio",
+      "programId": "amabio-edital-002-2026",
+      "category": "manual",
+      "requirement": "Legal form: active CNPJ, with the head office in the Legal Amazon, formed by December 31, 2025.",
+      "sourceUrl": "https://www.bancoamazonia.com.br/programa-amabio",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "amabio-edital-002-2026-requirement-2",
+      "fundId": "local-banco-da-amazonia-amabio",
+      "programId": "amabio-edital-002-2026",
+      "category": "manual",
+      "requirement": "Gross revenue of up to R$4.8 million in 2025.",
+      "sourceUrl": "https://www.bancoamazonia.com.br/programa-amabio",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "amabio-edital-002-2026-requirement-3",
+      "fundId": "local-banco-da-amazonia-amabio",
+      "programId": "amabio-edital-002-2026",
+      "category": "manual",
+      "requirement": "Revenue above R$100,000 or more than R$200,000 raised in 2025.",
+      "sourceUrl": "https://www.bancoamazonia.com.br/programa-amabio",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "amabio-edital-002-2026-requirement-4",
+      "fundId": "local-banco-da-amazonia-amabio",
+      "programId": "amabio-edital-002-2026",
+      "category": "manual",
+      "requirement": "Enough cash to advance R$50,000 at the end of the project.",
+      "sourceUrl": "https://www.bancoamazonia.com.br/programa-amabio",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "bahia-car-raizes-2026-requirement-1",
+      "fundId": "local-car-bahia",
+      "programId": "bahia-car-raizes-2026",
+      "category": "manual",
+      "requirement": "Legal form: an association, cooperative or cooperative union of family farmers.",
+      "sourceUrl": "https://www.ba.gov.br/car/sites/site-car/files/2026-07/Edital%20CAR%20Projeto%20BPA%20n%C2%BA%20008%202026%20-%20Raizes%20da%20Bahia%20%28SEM%20MARCAS%29.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "bahia-car-raizes-2026-requirement-2",
+      "fundId": "local-car-bahia",
+      "programId": "bahia-car-raizes-2026",
+      "category": "manual",
+      "requirement": "Matching contribution required.",
+      "sourceUrl": "https://www.ba.gov.br/car/sites/site-car/files/2026-07/Edital%20CAR%20Projeto%20BPA%20n%C2%BA%20008%202026%20-%20Raizes%20da%20Bahia%20%28SEM%20MARCAS%29.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "fundesis-edital-01-2027-requirement-1",
+      "fundId": "local-fundesis-aiba",
+      "programId": "fundesis-edital-01-2027",
+      "category": "manual",
+      "requirement": "Legal form: a nonprofit civil society organization (OSC).",
+      "sourceUrl": "https://aiba.org.br/fundesis/editais-e-documentos/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "fundesis-edital-01-2027-requirement-2",
+      "fundId": "local-fundesis-aiba",
+      "programId": "fundesis-edital-01-2027",
+      "category": "manual",
+      "requirement": "Match at least 20% of the project.",
+      "sourceUrl": "https://aiba.org.br/fundesis/editais-e-documentos/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "aderes-bancos-comunitarios-2026-requirement-1",
+      "fundId": "local-aderes-es",
+      "programId": "aderes-bancos-comunitarios-2026",
+      "category": "manual",
+      "requirement": "Legal form: a private nonprofit civil society organization (OSC) with a CNPJ and past experience.",
+      "sourceUrl": "https://aderes.es.gov.br/Media/aderes/EDITAIS2026/101/EDITAL_DE_CHAMAMENTO_P%C3%9ABLICO_N%C2%BA_101-2026.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "fld-pequenos-projetos-pampa-2026-requirement-1",
+      "fundId": "local-fld-pequenos-projetos",
+      "programId": "fld-pequenos-projetos-pampa-2026",
+      "category": "manual",
+      "requirement": "Legal form: a CNPJ is needed to receive the money. A group without one applies with a partner that has a CNPJ.",
+      "sourceUrl": "https://fld.com.br/wp-content/uploads/2026/02/Edital-FLDI-2026.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "fundo-ambiental-floresta-azul-2026-requirement-1",
+      "fundId": "local-fundo-ambiental-portugal",
+      "programId": "fundo-ambiental-floresta-azul-2026",
+      "category": "manual",
+      "requirement": "Legal form: higher education and research bodies, or other nonprofits with recognized technical, scientific or community merit.",
+      "sourceUrl": "https://www.fundoambiental.pt/ficheiros/20261/aac-n-04_2026_1a-republic-0206261.aspx",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "eea-csf-pt-call-1-2026-requirement-1",
+      "fundId": "local-eea-civil-society-fund-portugal",
+      "programId": "eea-csf-pt-call-1-2026",
+      "category": "manual",
+      "requirement": "Legal form: a private, voluntary nonprofit organization, whatever its legal type, legally formed in Portugal.",
+      "sourceUrl": "https://eeagrants.org/pt/eea-civil-society-fund-portugal/calls/call-applications-01-large-projects",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "eea-csf-pt-call-1-2026-requirement-2",
+      "fundId": "local-eea-civil-society-fund-portugal",
+      "programId": "eea-csf-pt-call-1-2026",
+      "category": "manual",
+      "requirement": "Average yearly turnover of at least EUR 20,000.",
+      "sourceUrl": "https://eeagrants.org/pt/eea-civil-society-fund-portugal/calls/call-applications-01-large-projects",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "eea-csf-pt-call-2-2026-requirement-1",
+      "fundId": "local-eea-civil-society-fund-portugal",
+      "programId": "eea-csf-pt-call-2-2026",
+      "category": "manual",
+      "requirement": "Legal form: a private, voluntary nonprofit organization, whatever its legal type, legally formed in Portugal.",
+      "sourceUrl": "https://eeagrants.org/pt/eea-civil-society-fund-portugal/calls/call-applications-02-large-projects",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "eea-csf-pt-call-2-2026-requirement-2",
+      "fundId": "local-eea-civil-society-fund-portugal",
+      "programId": "eea-csf-pt-call-2-2026",
+      "category": "manual",
+      "requirement": "Average yearly turnover of at least EUR 20,000.",
+      "sourceUrl": "https://eeagrants.org/pt/eea-civil-society-fund-portugal/calls/call-applications-02-large-projects",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "eea-csf-pt-call-3-2026-requirement-1",
+      "fundId": "local-eea-civil-society-fund-portugal",
+      "programId": "eea-csf-pt-call-3-2026",
+      "category": "manual",
+      "requirement": "Legal form: a private, voluntary nonprofit organization, whatever its legal type, legally formed in Portugal.",
+      "sourceUrl": "https://eeagrants.org/pt/eea-civil-society-fund-portugal/calls/call-applications-03-small-projects",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "santander-inovacao-social-2026-requirement-1",
+      "fundId": "local-fundacao-santander-portugal",
+      "programId": "santander-inovacao-social-2026",
+      "category": "manual",
+      "requirement": "Legal form: a registered association, cooperative, IPSS or other social economy body, active for at least 12 months.",
+      "sourceUrl": "https://premioinovacaosocial.pt/wp-content/uploads/2026/11/Regulamento_Premio_Inovacao_Social_2026_Atualizacao-19Nov.docx-1.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "ren-agir-2026-requirement-1",
+      "fundId": "local-ren-agir",
+      "programId": "ren-agir-2026",
+      "category": "manual",
+      "requirement": "Legal form: a registered Portuguese nonprofit, including associations and cooperatives.",
+      "sourceUrl": "https://www.ren.pt/media/lispv0ch/regulamento-agir-2026.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "dia-ca-mais-sustentavel-2026-requirement-1",
+      "fundId": "local-credito-agricola-dia-ca",
+      "programId": "dia-ca-mais-sustentavel-2026",
+      "category": "manual",
+      "requirement": "Legal form: a registered social economy entity operating in Portugal.",
+      "sourceUrl": "https://www.diacamaissustentavel.pt/regulamento.html",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "dia-ca-mais-sustentavel-2026-requirement-2",
+      "fundId": "local-credito-agricola-dia-ca",
+      "programId": "dia-ca-mais-sustentavel-2026",
+      "category": "manual",
+      "requirement": "Be a customer of a Crédito Agrícola bank.",
+      "sourceUrl": "https://www.diacamaissustentavel.pt/regulamento.html",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "incm-solidaria-2026-requirement-1",
+      "fundId": "local-incm-solidaria",
+      "programId": "incm-solidaria-2026",
+      "category": "manual",
+      "requirement": "Legal form: a private nonprofit in the social economy, such as an association, foundation, cooperative or IPSS.",
+      "sourceUrl": "https://incm.pt/site/wp-content/uploads/2026/07/Regulamento-INCM_Solidaria-2026.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "incm-solidaria-2026-requirement-2",
+      "fundId": "local-incm-solidaria",
+      "programId": "incm-solidaria-2026",
+      "category": "manual",
+      "requirement": "Active in Portugal for at least 2 years.",
+      "sourceUrl": "https://incm.pt/site/wp-content/uploads/2026/07/Regulamento-INCM_Solidaria-2026.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "fundacao-moeve-premios-2026-requirement-1",
+      "fundId": "local-fundacao-moeve",
+      "programId": "fundacao-moeve-premios-2026",
+      "category": "manual",
+      "requirement": "Legal form: a person or a legally formed small or medium entity based and active in Spain or Portugal.",
+      "sourceUrl": "https://fundacion.moeveglobal.com/stfls/fundacion/Ficheros_Fundacion/bases-legales-fundacion-moeve-2026-pt.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "toronto-neighbourhood-climate-action-2026-requirement-1",
+      "fundId": "local-city-of-toronto",
+      "programId": "toronto-neighbourhood-climate-action-2026",
+      "category": "manual",
+      "requirement": "The city matches each group with a local organization that acts as trustee.",
+      "sourceUrl": "https://www.toronto.ca/services-payments/water-environment/environmental-grants-incentives/neighbourhood-climate-action-grants/",
+      "checkedOn": "2026-12-21",
+      "kind": "priority"
+    },
+    {
+      "id": "toronto-neighbourhood-climate-action-2026-requirement-2",
+      "fundId": "local-city-of-toronto",
+      "programId": "toronto-neighbourhood-climate-action-2026",
+      "category": "manual",
+      "requirement": "Projects run from January to December 2027.",
+      "sourceUrl": "https://www.toronto.ca/services-payments/water-environment/environmental-grants-incentives/neighbourhood-climate-action-grants/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "nwt-on-the-land-2027-requirement-1",
+      "fundId": "local-nwt-on-the-land",
+      "programId": "nwt-on-the-land-2027",
+      "category": "manual",
+      "requirement": "Individuals should have a support letter from an organization that can host the grant.",
+      "sourceUrl": "https://www.nwtontheland.ca/eligibility.html",
+      "checkedOn": "2026-12-21",
+      "kind": "priority"
+    },
+    {
+      "id": "nwt-on-the-land-2027-applicant-place",
+      "fundId": "local-nwt-on-the-land",
+      "programId": "nwt-on-the-land-2027",
+      "category": "geography",
+      "requirement": "The applicant must be based in the Northwest Territories.",
+      "sourceUrl": "https://www.nwtontheland.ca/eligibility.html",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "oecs-msme-matching-grants-window-1-call-3-requirement-1",
+      "fundId": "local-oecs-commission",
+      "programId": "oecs-msme-matching-grants-window-1-call-3",
+      "category": "manual",
+      "requirement": "Two years of operation",
+      "sourceUrl": "https://pressroom.oecs.int/oecs-commission-invites-blue-economy-msmes-to-second-virtual-information-session-on-final-matching-grants-opportunity",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "oecs-msme-matching-grants-window-1-call-3-requirement-2",
+      "fundId": "local-oecs-commission",
+      "programId": "oecs-msme-matching-grants-window-1-call-3",
+      "category": "manual",
+      "requirement": "A business bank account",
+      "sourceUrl": "https://pressroom.oecs.int/oecs-commission-invites-blue-economy-msmes-to-second-virtual-information-session-on-final-matching-grants-opportunity",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "oecs-msme-matching-grants-window-1-call-3-requirement-3",
+      "fundId": "local-oecs-commission",
+      "programId": "oecs-msme-matching-grants-window-1-call-3",
+      "category": "manual",
+      "requirement": "No more than 50 staff",
+      "sourceUrl": "https://pressroom.oecs.int/oecs-commission-invites-blue-economy-msmes-to-second-virtual-information-session-on-final-matching-grants-opportunity",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "oecs-msme-matching-grants-window-1-call-3-requirement-4",
+      "fundId": "local-oecs-commission",
+      "programId": "oecs-msme-matching-grants-window-1-call-3",
+      "category": "manual",
+      "requirement": "Annual revenue of no more than XCD 1 million",
+      "sourceUrl": "https://pressroom.oecs.int/oecs-commission-invites-blue-economy-msmes-to-second-virtual-information-session-on-final-matching-grants-opportunity",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "belize-fund-5th-call-requirement-1",
+      "fundId": "local-belize-fund",
+      "programId": "belize-fund-5th-call",
+      "category": "manual",
+      "requirement": "Community grants: registered, active for a year and based in a coastal community",
+      "sourceUrl": "https://belizefund.bz/how-to-apply/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "belize-fund-5th-call-requirement-2",
+      "fundId": "local-belize-fund",
+      "programId": "belize-fund-5th-call",
+      "category": "manual",
+      "requirement": "Large grants: one year in operation",
+      "sourceUrl": "https://belizefund.bz/how-to-apply/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "belize-fund-5th-call-requirement-3",
+      "fundId": "local-belize-fund",
+      "programId": "belize-fund-5th-call",
+      "category": "manual",
+      "requirement": "Match of 10% to 25%, depending on size",
+      "sourceUrl": "https://belizefund.bz/how-to-apply/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "bpaf-marine-conservation-third-call-requirement-1",
+      "fundId": "local-bahamas-protected-areas-fund",
+      "programId": "bpaf-marine-conservation-third-call",
+      "category": "manual",
+      "requirement": "NGOs registered for at least one year before September 2026",
+      "sourceUrl": "https://bahamasprotected.com/cfp-debt-conversion-marine-conservation-program-third-call/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "digicel-epic-trinidad-tobago-2026-27-requirement-1",
+      "fundId": "local-digicel-foundation",
+      "programId": "digicel-epic-trinidad-tobago-2026-27",
+      "category": "manual",
+      "requirement": "Proof of registration",
+      "sourceUrl": "https://www.digicelfoundation.org/tt/en/apply-for-a-grant/epic-grant",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "digicel-epic-trinidad-tobago-2026-27-requirement-2",
+      "fundId": "local-digicel-foundation",
+      "programId": "digicel-epic-trinidad-tobago-2026-27",
+      "category": "manual",
+      "requirement": "Latest annual return",
+      "sourceUrl": "https://www.digicelfoundation.org/tt/en/apply-for-a-grant/epic-grant",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "digicel-epic-trinidad-tobago-2026-27-requirement-3",
+      "fundId": "local-digicel-foundation",
+      "programId": "digicel-epic-trinidad-tobago-2026-27",
+      "category": "manual",
+      "requirement": "A bank account in the group's name",
+      "sourceUrl": "https://www.digicelfoundation.org/tt/en/apply-for-a-grant/epic-grant",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "arin-community-grants-2026-requirement-1",
+      "fundId": "local-arin",
+      "programId": "arin-community-grants-2026",
+      "category": "manual",
+      "requirement": "Noncommercial project",
+      "sourceUrl": "https://www.arin.net/about/grants/community_grants/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "arin-community-grants-2026-requirement-2",
+      "fundId": "local-arin",
+      "programId": "arin-community-grants-2026",
+      "category": "manual",
+      "requirement": "One application per organization each year",
+      "sourceUrl": "https://www.arin.net/about/grants/community_grants/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "chase-fund-project-applications-requirement-1",
+      "fundId": "local-chase-fund-jamaica",
+      "programId": "chase-fund-project-applications",
+      "category": "manual",
+      "requirement": "Tax registration number",
+      "sourceUrl": "https://chase.org.jm/wp-content/uploads/2018/03/ArtsandCultureGuidelines.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "chase-fund-project-applications-requirement-2",
+      "fundId": "local-chase-fund-jamaica",
+      "programId": "chase-fund-project-applications",
+      "category": "manual",
+      "requirement": "Project budget and schedule",
+      "sourceUrl": "https://chase.org.jm/wp-content/uploads/2018/03/ArtsandCultureGuidelines.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "digicel-konbit-pou-chanjman-10-requirement-1",
+      "fundId": "local-digicel-foundation-haiti",
+      "programId": "digicel-konbit-pou-chanjman-10",
+      "category": "manual",
+      "requirement": "Up-to-date administrative documents.",
+      "sourceUrl": "https://www.digicelfoundation.org/ht/en/news/gagnez-jusqua-10-millions-de-gourdes-avec-la-10e-edition-de-konbit-pou-chanjman",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "digicel-konbit-pou-chanjman-10-requirement-2",
+      "fundId": "local-digicel-foundation-haiti",
+      "programId": "digicel-konbit-pou-chanjman-10",
+      "category": "manual",
+      "requirement": "At least three years of existence for the US$12,000 grant.",
+      "sourceUrl": "https://www.digicelfoundation.org/ht/en/news/gagnez-jusqua-10-millions-de-gourdes-avec-la-10e-edition-de-konbit-pou-chanjman",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "digicel-konbit-pou-chanjman-10-requirement-3",
+      "fundId": "local-digicel-foundation-haiti",
+      "programId": "digicel-konbit-pou-chanjman-10",
+      "category": "manual",
+      "requirement": "For the HTG 10,000,000 grant: five years of existence, a past project worth at least US$25,000 and two references.",
+      "sourceUrl": "https://www.digicelfoundation.org/ht/en/news/gagnez-jusqua-10-millions-de-gourdes-avec-la-10e-edition-de-konbit-pou-chanjman",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "digicel-konbit-pou-chanjman-10-requirement-4",
+      "fundId": "local-digicel-foundation-haiti",
+      "programId": "digicel-konbit-pou-chanjman-10",
+      "category": "manual",
+      "requirement": "No more than two projects, in different categories.",
+      "sourceUrl": "https://www.digicelfoundation.org/ht/en/news/gagnez-jusqua-10-millions-de-gourdes-avec-la-10e-edition-de-konbit-pou-chanjman",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "fokal-autres-subventions-requirement-1",
+      "fundId": "local-fokal",
+      "programId": "fokal-autres-subventions",
+      "category": "manual",
+      "requirement": "The project must be nonprofit.",
+      "sourceUrl": "https://fokal.org/wp-content/uploads/2025/06/2022fr_Tutoriel_Autres_subventions_v2.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "fokal-autres-subventions-requirement-2",
+      "fundId": "local-fokal",
+      "programId": "fokal-autres-subventions",
+      "category": "manual",
+      "requirement": "Apply through the online form on the FOKAL site. Paper and email requests are not accepted.",
+      "sourceUrl": "https://fokal.org/wp-content/uploads/2025/06/2022fr_Tutoriel_Autres_subventions_v2.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "fokal-autres-subventions-requirement-3",
+      "fundId": "local-fokal",
+      "programId": "fokal-autres-subventions",
+      "category": "manual",
+      "requirement": "A group with no registration or bank account names itself under the option for other applicants.",
+      "sourceUrl": "https://fokal.org/wp-content/uploads/2025/06/2022fr_Tutoriel_Autres_subventions_v2.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "priority"
+    },
+    {
+      "id": "fokal-reviv-appel-4-requirement-1",
+      "fundId": "local-fokal",
+      "programId": "fokal-reviv-appel-4",
+      "category": "manual",
+      "requirement": "Organizations need legal existence, two years of experience and financial management capacity.",
+      "sourceUrl": "https://fokal.org/wp-content/uploads/2026/09/Tutoriel_APPEL_4_REVIV_Lignes_Directrices-2.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "fokal-reviv-appel-4-requirement-2",
+      "fundId": "local-fokal",
+      "programId": "fokal-reviv-appel-4",
+      "category": "manual",
+      "requirement": "Artists need a recent portfolio and two years of experience.",
+      "sourceUrl": "https://fokal.org/wp-content/uploads/2026/09/Tutoriel_APPEL_4_REVIV_Lignes_Directrices-2.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "fokal-reviv-appel-4-requirement-3",
+      "fundId": "local-fokal",
+      "programId": "fokal-reviv-appel-4",
+      "category": "manual",
+      "requirement": "Provide bank account details.",
+      "sourceUrl": "https://fokal.org/wp-content/uploads/2026/09/Tutoriel_APPEL_4_REVIV_Lignes_Directrices-2.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "fokal-reviv-appel-4-requirement-4",
+      "fundId": "local-fokal",
+      "programId": "fokal-reviv-appel-4",
+      "category": "manual",
+      "requirement": "Budgets above US$10,000 need proof of co-financing.",
+      "sourceUrl": "https://fokal.org/wp-content/uploads/2026/09/Tutoriel_APPEL_4_REVIV_Lignes_Directrices-2.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "njprc-grants-2026-requirement-1",
+      "fundId": "local-new-jersey-puerto-rico-commission",
+      "programId": "njprc-grants-2026",
+      "category": "manual",
+      "requirement": "Have run public programs or services for at least 3 years.",
+      "sourceUrl": "https://www.nj.gov/state/puertoricocommission.shtml",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "njprc-grants-2026-requirement-2",
+      "fundId": "local-new-jersey-puerto-rico-commission",
+      "programId": "njprc-grants-2026",
+      "category": "manual",
+      "requirement": "Puerto Rico nonprofits need PR 1103.03 certification and an IRS determination letter.",
+      "sourceUrl": "https://www.nj.gov/state/puertoricocommission.shtml",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "njprc-grants-2026-requirement-3",
+      "fundId": "local-new-jersey-puerto-rico-commission",
+      "programId": "njprc-grants-2026",
+      "category": "manual",
+      "requirement": "For energy projects, get permits before installation.",
+      "sourceUrl": "https://www.nj.gov/state/puertoricocommission.shtml",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "njprc-grants-2026-requirement-4",
+      "fundId": "local-new-jersey-puerto-rico-commission",
+      "programId": "njprc-grants-2026",
+      "category": "manual",
+      "requirement": "Attach incorporation papers, a board resolution and an audit.",
+      "sourceUrl": "https://www.nj.gov/state/puertoricocommission.shtml",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "njprc-grants-2026-applicant-place",
+      "fundId": "local-new-jersey-puerto-rico-commission",
+      "programId": "njprc-grants-2026",
+      "category": "geography",
+      "requirement": "The applicant must be located in Puerto Rico or New Jersey.",
+      "sourceUrl": "https://www.nj.gov/state/puertoricocommission.shtml",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "klein-projecten-fonds-2027-requirement-1",
+      "fundId": "local-klein-projecten-fonds-vnacs",
+      "programId": "klein-projecten-fonds-2027",
+      "category": "manual",
+      "requirement": "Give the chamber of commerce registration number.",
+      "sourceUrl": "https://zoek.officielebekendmakingen.nl/stcrt-2025-35084.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "klein-projecten-fonds-2027-requirement-2",
+      "fundId": "local-klein-projecten-fonds-vnacs",
+      "programId": "klein-projecten-fonds-2027",
+      "category": "manual",
+      "requirement": "Use the form from the representation office.",
+      "sourceUrl": "https://zoek.officielebekendmakingen.nl/stcrt-2025-35084.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "klein-projecten-fonds-2027-requirement-3",
+      "fundId": "local-klein-projecten-fonds-vnacs",
+      "programId": "klein-projecten-fonds-2027",
+      "category": "manual",
+      "requirement": "Apply in writing before December 1 of the year concerned.",
+      "sourceUrl": "https://zoek.officielebekendmakingen.nl/stcrt-2025-35084.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "vicctf-community-resilience-cfp-1-requirement-1",
+      "fundId": "local-vicctf",
+      "programId": "vicctf-community-resilience-cfp-1",
+      "category": "manual",
+      "requirement": "Complete Partnership Registration and Tier Rating first; the tier caps the request.",
+      "sourceUrl": "https://www.vicctf.org/call-for-proposal-1",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "vicctf-community-resilience-cfp-1-requirement-2",
+      "fundId": "local-vicctf",
+      "programId": "vicctf-community-resilience-cfp-1",
+      "category": "manual",
+      "requirement": "One application per entity in this call.",
+      "sourceUrl": "https://www.vicctf.org/call-for-proposal-1",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "bestlife2030-third-call-requirement-1",
+      "fundId": "local-bestlife2030",
+      "programId": "bestlife2030-third-call",
+      "category": "manual",
+      "requirement": "The lead must be a legal entity registered in an eligible territory.",
+      "sourceUrl": "https://bestlife2030.org/wp-content/uploads/BESTLIFE2030_3rd_Call_Guidelines_Applicants_EN.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "bestlife2030-third-call-requirement-2",
+      "fundId": "local-bestlife2030",
+      "programId": "bestlife2030-third-call",
+      "category": "manual",
+      "requirement": "Hold a bank account in the organisation's name.",
+      "sourceUrl": "https://bestlife2030.org/wp-content/uploads/BESTLIFE2030_3rd_Call_Guidelines_Applicants_EN.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "bestlife2030-third-call-requirement-3",
+      "fundId": "local-bestlife2030",
+      "programId": "bestlife2030-third-call",
+      "category": "manual",
+      "requirement": "Cover at least 5% from co-funding.",
+      "sourceUrl": "https://bestlife2030.org/wp-content/uploads/BESTLIFE2030_3rd_Call_Guidelines_Applicants_EN.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "ctg-soutien-ess-guyane-2026-requirement-1",
+      "fundId": "local-collectivite-territoriale-guyane",
+      "programId": "ctg-soutien-ess-guyane-2026",
+      "category": "manual",
+      "requirement": "Find at least 20% of eligible costs elsewhere.",
+      "sourceUrl": "https://www.ctguyane.fr/www/wp-content/uploads/2026/03/cahier-des-charges-aap-ess-2026-1.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "ctg-soutien-ess-guyane-2026-requirement-2",
+      "fundId": "local-collectivite-territoriale-guyane",
+      "programId": "ctg-soutien-ess-guyane-2026",
+      "category": "manual",
+      "requirement": "For the state's share, the total project cost must be at least EUR 50,000.",
+      "sourceUrl": "https://www.ctguyane.fr/www/wp-content/uploads/2026/03/cahier-des-charges-aap-ess-2026-1.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "ctg-jeunesse-vie-associative-citoyennete-2027-requirement-1",
+      "fundId": "local-collectivite-territoriale-guyane",
+      "programId": "ctg-jeunesse-vie-associative-citoyennete-2027",
+      "category": "manual",
+      "requirement": "The association's seat must be in French Guiana.",
+      "sourceUrl": "https://plateforme-vie-associative.vercel.app/subventions",
+      "checkedOn": "2026-12-23",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "ctg-jeunesse-vie-associative-citoyennete-2027-requirement-2",
+      "fundId": "local-collectivite-territoriale-guyane",
+      "programId": "ctg-jeunesse-vie-associative-citoyennete-2027",
+      "category": "manual",
+      "requirement": "For Animation Jeunesse, have an annual budget of EUR 250,000 or less.",
+      "sourceUrl": "https://plateforme-vie-associative.vercel.app/subventions",
+      "checkedOn": "2026-12-23",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "ctg-jeunesse-vie-associative-citoyennete-2027-requirement-3",
+      "fundId": "local-collectivite-territoriale-guyane",
+      "programId": "ctg-jeunesse-vie-associative-citoyennete-2027",
+      "category": "manual",
+      "requirement": "For jobs and work space, be at least three years old, with no more than two employees and an annual budget of EUR 150,000 or less.",
+      "sourceUrl": "https://plateforme-vie-associative.vercel.app/subventions",
+      "checkedOn": "2026-12-23",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "ctg-jeunesse-vie-associative-citoyennete-2027-requirement-4",
+      "fundId": "local-collectivite-territoriale-guyane",
+      "programId": "ctg-jeunesse-vie-associative-citoyennete-2027",
+      "category": "manual",
+      "requirement": "For citizenship projects, the association must have been declared for at least one year.",
+      "sourceUrl": "https://plateforme-vie-associative.vercel.app/subventions",
+      "checkedOn": "2026-12-23",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "edp-a2e-fund-8-requirement-1",
+      "fundId": "local-edp-a2e",
+      "programId": "edp-a2e-fund-8",
+      "category": "manual",
+      "requirement": "The sixth edition took organizations from any country with a renewable energy project in an eligible country.",
+      "sourceUrl": "https://edp.com/en/europe/portugal/media/news/edp-opens-calls-funding-renewable-energy-access-projects-five-african",
+      "checkedOn": "2026-12-21",
+      "kind": "priority"
+    },
+    {
+      "id": "bgfa-results-based-rounds-requirement-1",
+      "fundId": "local-bgfa",
+      "programId": "bgfa-results-based-rounds",
+      "category": "manual",
+      "requirement": "Have a record of serving customers with sustainable energy.",
+      "sourceUrl": "https://beyondthegrid.africa/funding-rounds/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "p4g-partnerships-requirement-1",
+      "fundId": "local-p4g",
+      "programId": "p4g-partnerships",
+      "category": "manual",
+      "requirement": "Include at least one early-stage business and one nonprofit administrator.",
+      "sourceUrl": "https://p4gpartnerships.org/p4g-call-partnership-applications",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "p4g-partnerships-requirement-2",
+      "fundId": "local-p4g",
+      "programId": "p4g-partnerships",
+      "category": "manual",
+      "requirement": "Be at seed or post-seed stage with a business plan.",
+      "sourceUrl": "https://p4gpartnerships.org/p4g-call-partnership-applications",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "p4g-partnerships-requirement-3",
+      "fundId": "local-p4g",
+      "programId": "p4g-partnerships",
+      "category": "manual",
+      "requirement": "Cover at least 30% of the budget in cash, not in kind.",
+      "sourceUrl": "https://p4gpartnerships.org/p4g-call-partnership-applications",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "kncf-grants-fy2027-requirement-1",
+      "fundId": "local-keidanren-nature",
+      "programId": "kncf-grants-fy2027",
+      "category": "manual",
+      "requirement": "Standard and collaboration grants need three years of nature conservation work and three years of accounts.",
+      "sourceUrl": "https://www.keidanren.net/kncf/pdf/en/project2027/3_Guideline.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "kncf-grants-fy2027-requirement-2",
+      "fundId": "local-keidanren-nature",
+      "programId": "kncf-grants-fy2027",
+      "category": "manual",
+      "requirement": "A collaboration grant needs at least two NGOs.",
+      "sourceUrl": "https://www.keidanren.net/kncf/pdf/en/project2027/3_Guideline.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "gce-informal-groups-2026-requirement-1",
+      "fundId": "local-generation-climate-europe",
+      "programId": "gce-informal-groups-2026",
+      "category": "manual",
+      "requirement": "Be led by people under 30.",
+      "sourceUrl": "https://gceurope.org/funding-fairer-futures/youth-climate-changemakers-fund-for-informal-groups/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "gce-informal-groups-2026-requirement-2",
+      "fundId": "local-generation-climate-europe",
+      "programId": "gce-informal-groups-2026",
+      "category": "manual",
+      "requirement": "Run a project of 6 to 12 months that starts within six months.",
+      "sourceUrl": "https://gceurope.org/funding-fairer-futures/youth-climate-changemakers-fund-for-informal-groups/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "gce-informal-groups-2026-requirement-3",
+      "fundId": "local-generation-climate-europe",
+      "programId": "gce-informal-groups-2026",
+      "category": "manual",
+      "requirement": "Show that you can manage money and record spending.",
+      "sourceUrl": "https://gceurope.org/funding-fairer-futures/youth-climate-changemakers-fund-for-informal-groups/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "gce-informal-groups-2026-applicant-place",
+      "fundId": "local-generation-climate-europe",
+      "programId": "gce-informal-groups-2026",
+      "category": "geography",
+      "requirement": "The group's contact person must be a citizen or resident of an EU country.",
+      "sourceUrl": "https://gceurope.org/funding-fairer-futures/youth-climate-changemakers-fund-for-informal-groups/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "australia-dap-colombia-requirement-1",
+      "fundId": "local-australia-dap-colombia",
+      "programId": "australia-dap-colombia",
+      "category": "manual",
+      "requirement": "Have legal personality in Colombia and a bank account in the organization's name.",
+      "sourceUrl": "https://colombia.embassy.gov.au/bcol/DAP.html",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "australia-dap-colombia-requirement-2",
+      "fundId": "local-australia-dap-colombia",
+      "programId": "australia-dap-colombia",
+      "category": "manual",
+      "requirement": "Contribute part of the cost. The embassy does not pay 100%.",
+      "sourceUrl": "https://colombia.embassy.gov.au/bcol/DAP.html",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "australia-dap-colombia-requirement-3",
+      "fundId": "local-australia-dap-colombia",
+      "programId": "australia-dap-colombia",
+      "category": "manual",
+      "requirement": "Apply no more than once a year.",
+      "sourceUrl": "https://colombia.embassy.gov.au/bcol/DAP.html",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "antioquia-estimulos-2026-requirement-1",
+      "fundId": "local-gobernacion-antioquia",
+      "programId": "antioquia-estimulos-2026",
+      "category": "manual",
+      "requirement": "Nonprofits must be legally registered and at least one year old.",
+      "sourceUrl": "https://www.antioquia.gov.co/images/PDF2/ParticipacionCiudadana/2026/estimulos/convocatoria-estimulos-e-iniciativas-antioquia-2026.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "antioquia-estimulos-2026-requirement-2",
+      "fundId": "local-gobernacion-antioquia",
+      "programId": "antioquia-estimulos-2026",
+      "category": "manual",
+      "requirement": "The project must be finished within 2026.",
+      "sourceUrl": "https://www.antioquia.gov.co/images/PDF2/ParticipacionCiudadana/2026/estimulos/convocatoria-estimulos-e-iniciativas-antioquia-2026.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "alerta-por-mi-ambiente-2026-requirement-1",
+      "fundId": "local-minambiente-colombia",
+      "programId": "alerta-por-mi-ambiente-2026",
+      "category": "manual",
+      "requirement": "No legal registration is needed.",
+      "sourceUrl": "https://www.minambiente.gov.co/participa/alertapormiambiente/",
+      "checkedOn": "2026-12-21",
+      "kind": "priority"
+    },
+    {
+      "id": "alerta-por-mi-ambiente-2026-requirement-2",
+      "fundId": "local-minambiente-colombia",
+      "programId": "alerta-por-mi-ambiente-2026",
+      "category": "manual",
+      "requirement": "The group must stay in its territory and keep the same members.",
+      "sourceUrl": "https://www.minambiente.gov.co/participa/alertapormiambiente/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "fondo-lunaria-2026-requirement-1",
+      "fundId": "local-fondo-lunaria",
+      "programId": "fondo-lunaria-2026",
+      "category": "manual",
+      "requirement": "Be led by women or trans people aged 18 to 29.",
+      "sourceUrl": "https://fondolunaria.org/convocatorias/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "fondo-lunaria-2026-requirement-2",
+      "fundId": "local-fondo-lunaria",
+      "programId": "fondo-lunaria-2026",
+      "category": "manual",
+      "requirement": "Legal registration is not needed.",
+      "sourceUrl": "https://fondolunaria.org/convocatorias/",
+      "checkedOn": "2026-12-21",
+      "kind": "priority"
+    },
+    {
+      "id": "ci-mujeres-indigenas-2026-requirement-1",
+      "fundId": "local-ci-mujeres-indigenas-amazonia",
+      "programId": "ci-mujeres-indigenas-2026",
+      "category": "manual",
+      "requirement": "The organization must be legally registered and have a bank account in its name.",
+      "sourceUrl": "https://www.conservation.org.co/media/Instrucciones%20Convocatoria%202026_ES_CL.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "ci-mujeres-indigenas-2026-requirement-2",
+      "fundId": "local-ci-mujeres-indigenas-amazonia",
+      "programId": "ci-mujeres-indigenas-2026",
+      "category": "manual",
+      "requirement": "Lead a bioeconomy enterprise that is already under way.",
+      "sourceUrl": "https://www.conservation.org.co/media/Instrucciones%20Convocatoria%202026_ES_CL.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "bpcr-convocatoria-5-requirement-1",
+      "fundId": "local-banco-proyectos-comunitarios-rurales",
+      "programId": "bpcr-convocatoria-5",
+      "category": "manual",
+      "requirement": "Be registered with the project bank by December 16, 2026.",
+      "sourceUrl": "https://www.bancodeproyectos.org.ar/node/149",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "bpcr-convocatoria-5-requirement-2",
+      "fundId": "local-banco-proyectos-comunitarios-rurales",
+      "programId": "bpcr-convocatoria-5",
+      "category": "manual",
+      "requirement": "Hold the required legal documents in Argentina.",
+      "sourceUrl": "https://www.bancodeproyectos.org.ar/node/149",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "bpcr-convocatoria-5-requirement-3",
+      "fundId": "local-banco-proyectos-comunitarios-rurales",
+      "programId": "bpcr-convocatoria-5",
+      "category": "manual",
+      "requirement": "Contribute at least 25% as a counterpart.",
+      "sourceUrl": "https://www.bancodeproyectos.org.ar/node/149",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "bpcr-convocatoria-5-requirement-4",
+      "fundId": "local-banco-proyectos-comunitarios-rurales",
+      "programId": "bpcr-convocatoria-5",
+      "category": "manual",
+      "requirement": "State whether AI tools were used to write the proposal.",
+      "sourceUrl": "https://www.bancodeproyectos.org.ar/node/149",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "conabip-gestion-2026-requirement-1",
+      "fundId": "local-conabip",
+      "programId": "conabip-gestion-2026",
+      "category": "manual",
+      "requirement": "Have applied for the 2025 funds.",
+      "sourceUrl": "https://www.argentina.gob.ar/cultura/convocatorias/16684",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "conabip-gestion-2026-requirement-2",
+      "fundId": "local-conabip",
+      "programId": "conabip-gestion-2026",
+      "category": "manual",
+      "requirement": "Be in good standing, with the 2025 spending report approved and no overdue reports.",
+      "sourceUrl": "https://www.argentina.gob.ar/cultura/convocatorias/16684",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "alimentaris-agroecologia-2026-requirement-1",
+      "fundId": "local-fundacion-alimentaris",
+      "programId": "alimentaris-agroecologia-2026",
+      "category": "manual",
+      "requirement": "At least two years of experience in the field.",
+      "sourceUrl": "https://agroecologia.alimentaris.org.ar",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "alimentaris-agroecologia-2026-requirement-2",
+      "fundId": "local-fundacion-alimentaris",
+      "programId": "alimentaris-agroecologia-2026",
+      "category": "manual",
+      "requirement": "Current legal registration.",
+      "sourceUrl": "https://agroecologia.alimentaris.org.ar",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "alimentaris-agroecologia-2026-requirement-3",
+      "fundId": "local-fundacion-alimentaris",
+      "programId": "alimentaris-agroecologia-2026",
+      "category": "manual",
+      "requirement": "Work in partnership or in a network.",
+      "sourceUrl": "https://agroecologia.alimentaris.org.ar",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "holcim-aliarse-2026-requirement-1",
+      "fundId": "local-fundacion-holcim-argentina",
+      "programId": "holcim-aliarse-2026",
+      "category": "manual",
+      "requirement": "At least one year of activity.",
+      "sourceUrl": "https://www.fundacionholcim.org.ar/concurso-aliarse",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "holcim-aliarse-2026-requirement-2",
+      "fundId": "local-fundacion-holcim-argentina",
+      "programId": "holcim-aliarse-2026",
+      "category": "manual",
+      "requirement": "Current legal registration.",
+      "sourceUrl": "https://www.fundacionholcim.org.ar/concurso-aliarse",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "holcim-aliarse-2026-requirement-3",
+      "fundId": "local-fundacion-holcim-argentina",
+      "programId": "holcim-aliarse-2026",
+      "category": "manual",
+      "requirement": "Lawful use of the building or land.",
+      "sourceUrl": "https://www.fundacionholcim.org.ar/concurso-aliarse",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "fil-argentina-2026-2027-requirement-1",
+      "fundId": "local-fondo-iniciativas-locales-argentina",
+      "programId": "fil-argentina-2026-2027",
+      "category": "manual",
+      "requirement": "Fit at least one priority theme.",
+      "sourceUrl": "https://raci.org.ar/sistema/fondo-para-iniciativas-locales-2026-27/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "fil-argentina-2026-2027-requirement-2",
+      "fundId": "local-fondo-iniciativas-locales-argentina",
+      "programId": "fil-argentina-2026-2027",
+      "category": "manual",
+      "requirement": "Groups in Argentina apply on the online platform. Groups in Paraguay ask for the form by email.",
+      "sourceUrl": "https://raci.org.ar/sistema/fondo-para-iniciativas-locales-2026-27/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "desempolvando-archivos-2026-requirement-1",
+      "fundId": "local-fundacion-williams",
+      "programId": "desempolvando-archivos-2026",
+      "category": "manual",
+      "requirement": "Hold an archive collection for public access and publish an online description after the project.",
+      "sourceUrl": "https://iniciativadearchivos.org/wp-content/uploads/2026/05/Bases-y-Condiciones_Desempolvando-archivos_2026.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "desempolvando-archivos-2026-requirement-2",
+      "fundId": "local-fundacion-williams",
+      "programId": "desempolvando-archivos-2026",
+      "category": "manual",
+      "requirement": "Win no more than one project per organization.",
+      "sourceUrl": "https://iniciativadearchivos.org/wp-content/uploads/2026/05/Bases-y-Condiciones_Desempolvando-archivos_2026.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "pba-agregado-valor-cooperativo-7-requirement-1",
+      "fundId": "local-mda-buenos-aires",
+      "programId": "pba-agregado-valor-cooperativo-7",
+      "category": "manual",
+      "requirement": "Current legal registration.",
+      "sourceUrl": "https://www.gba.gob.ar/desarrollo_agrario/dica/agregado_de_valor_cooperativo",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "pba-agricultura-familiar-2026-requirement-1",
+      "fundId": "local-mda-buenos-aires",
+      "programId": "pba-agricultura-familiar-2026",
+      "category": "manual",
+      "requirement": "Meet the program manual.",
+      "sourceUrl": "https://www.gba.gob.ar/desarrollo_agrario/agricultura_familiar_en_marcha",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "pba-mercados-bonaerenses-2026-requirement-1",
+      "fundId": "local-mda-buenos-aires",
+      "programId": "pba-mercados-bonaerenses-2026",
+      "category": "manual",
+      "requirement": "Take part in Mercados Bonaerenses.",
+      "sourceUrl": "https://www.gba.gob.ar/desarrollo_agrario/programas/ab",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "pba-mercados-bonaerenses-2026-requirement-2",
+      "fundId": "local-mda-buenos-aires",
+      "programId": "pba-mercados-bonaerenses-2026",
+      "category": "manual",
+      "requirement": "Civil organizations need REPOC registration.",
+      "sourceUrl": "https://www.gba.gob.ar/desarrollo_agrario/programas/ab",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "fitba-5-requirement-1",
+      "fundId": "local-ciencia-buenos-aires",
+      "programId": "fitba-5",
+      "category": "manual",
+      "requirement": "Contribute at least 20% in cash or in kind.",
+      "sourceUrl": "https://www.gba.gob.ar/ciencia/convocatoriafitba",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "fitba-5-requirement-2",
+      "fundId": "local-ciencia-buenos-aires",
+      "programId": "fitba-5",
+      "category": "manual",
+      "requirement": "The science institution and the adopting partner apply together.",
+      "sourceUrl": "https://www.gba.gob.ar/ciencia/convocatoriafitba",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "fitba-5-applicant-place",
+      "fundId": "local-ciencia-buenos-aires",
+      "programId": "fitba-5",
+      "category": "geography",
+      "requirement": "Both partners must be based in Buenos Aires Province.",
+      "sourceUrl": "https://www.gba.gob.ar/ciencia/convocatoriafitba",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "caba-mecenazgo-2026-requirement-1",
+      "fundId": "local-buenos-aires-ciudad-cultura",
+      "programId": "caba-mecenazgo-2026",
+      "category": "manual",
+      "requirement": "Apply through the city's online procedures system (TAD).",
+      "sourceUrl": "https://buenosaires.gob.ar/cultura/impulso-cultural/mecenazgo",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "caba-mecenazgo-2026-applicant-place",
+      "fundId": "local-buenos-aires-ciudad-cultura",
+      "programId": "caba-mecenazgo-2026",
+      "category": "geography",
+      "requirement": "The applicant must have an address in Buenos Aires City.",
+      "sourceUrl": "https://buenosaires.gob.ar/cultura/impulso-cultural/mecenazgo",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "aisar-becas-2026-requirement-1",
+      "fundId": "local-ai-safety-argentina",
+      "programId": "aisar-becas-2026",
+      "category": "manual",
+      "requirement": "Read academic papers in English.",
+      "sourceUrl": "https://scholarship.aisafety.ar/en/program/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "aisar-becas-2026-requirement-2",
+      "fundId": "local-ai-safety-argentina",
+      "programId": "aisar-becas-2026",
+      "category": "manual",
+      "requirement": "Commit about 20 or 40 hours a week for six months.",
+      "sourceUrl": "https://scholarship.aisafety.ar/en/program/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "aisar-becas-2026-requirement-3",
+      "fundId": "local-ai-safety-argentina",
+      "programId": "aisar-becas-2026",
+      "category": "manual",
+      "requirement": "Pass Python and paper-reading tests and an interview.",
+      "sourceUrl": "https://scholarship.aisafety.ar/en/program/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "bbva-raci-inclusion-2026-requirement-1",
+      "fundId": "local-bbva-argentina-raci",
+      "programId": "bbva-raci-inclusion-2026",
+      "category": "manual",
+      "requirement": "Enter work carried out between January and December 2025 that shows results.",
+      "sourceUrl": "https://www.bbva.com/es/ar/sostenibilidad/bbva-y-raci-lanzan-la-quinta-edicion-del-premio-a-la-inclusion-para-impulsar-iniciativas-con-impacto/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "bbva-raci-inclusion-2026-requirement-2",
+      "fundId": "local-bbva-argentina-raci",
+      "programId": "bbva-raci-inclusion-2026",
+      "category": "manual",
+      "requirement": "Reinvest the prize in the winning work.",
+      "sourceUrl": "https://www.bbva.com/es/ar/sostenibilidad/bbva-y-raci-lanzan-la-quinta-edicion-del-premio-a-la-inclusion-para-impulsar-iniciativas-con-impacto/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "san-luis-cooperativas-2026-3-requirement-1",
+      "fundId": "local-cooperativas-san-luis",
+      "programId": "san-luis-cooperativas-2026-3",
+      "category": "manual",
+      "requirement": "Be in good standing and submit a viable project.",
+      "sourceUrl": "https://agenciasanluis.com/2026/10/01/1215953-abren-una-nueva-convocatoria-a-cooperativas-para-acceder-a-aportes-no-reintegrables/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "san-luis-cooperativas-2026-3-requirement-2",
+      "fundId": "local-cooperativas-san-luis",
+      "programId": "san-luis-cooperativas-2026-3",
+      "category": "manual",
+      "requirement": "Board members and auditors must complete training.",
+      "sourceUrl": "https://agenciasanluis.com/2026/10/01/1215953-abren-una-nueva-convocatoria-a-cooperativas-para-acceder-a-aportes-no-reintegrables/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "basf-conectar-transformar-2026-requirement-1",
+      "fundId": "local-basf-argentina",
+      "programId": "basf-conectar-transformar-2026",
+      "category": "manual",
+      "requirement": "Show legal existence and at least three years of activity.",
+      "sourceUrl": "https://www.basf.com/dam/jcr:6fb58bde-f98a-4bcc-96c5-99089a9d3f52/basf/www/ar/documents/sustentabilidad/Bases-y-condiciones-Conectar-para-Transformar---2026.docx.pdf?vid=5JeADP7tsRHmop3js_2ObZ6b_5lGhrDH",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "basf-conectar-transformar-2026-requirement-2",
+      "fundId": "local-basf-argentina",
+      "programId": "basf-conectar-transformar-2026",
+      "category": "manual",
+      "requirement": "Carry out the project between April 2026 and March 2027.",
+      "sourceUrl": "https://www.basf.com/dam/jcr:6fb58bde-f98a-4bcc-96c5-99089a9d3f52/basf/www/ar/documents/sustentabilidad/Bases-y-condiciones-Conectar-para-Transformar---2026.docx.pdf?vid=5JeADP7tsRHmop3js_2ObZ6b_5lGhrDH",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "orange-learning-differently-2026-requirement-1",
+      "fundId": "local-fondation-orange",
+      "programId": "orange-learning-differently-2026",
+      "category": "manual",
+      "requirement": "Run a group project of at least 35 hours that solves a local need.",
+      "sourceUrl": "https://www.fondationorange.com/en/newsroom/news/2026/international-call-projects-learning-differently-2026",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "orange-learning-differently-2026-requirement-2",
+      "fundId": "local-fondation-orange",
+      "programId": "orange-learning-differently-2026",
+      "category": "manual",
+      "requirement": "Have a FabLab or a FabLab partner, and use digital tools.",
+      "sourceUrl": "https://www.fondationorange.com/en/newsroom/news/2026/international-call-projects-learning-differently-2026",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "orange-learning-differently-2026-requirement-3",
+      "fundId": "local-fondation-orange",
+      "programId": "orange-learning-differently-2026",
+      "category": "manual",
+      "requirement": "Work with an organisation that directly supports the young people.",
+      "sourceUrl": "https://www.fondationorange.com/en/newsroom/news/2026/international-call-projects-learning-differently-2026",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "orange-education-plus-2026-2027-requirement-1",
+      "fundId": "local-fondation-orange",
+      "programId": "orange-education-plus-2026-2027",
+      "category": "manual",
+      "requirement": "Content must be free to use, copyright-free and work offline.",
+      "sourceUrl": "https://www.fondationorange.com/en/newsroom/news/2026/calls-projects-education-2026-2027",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "orange-education-plus-2026-2027-requirement-2",
+      "fundId": "local-fondation-orange",
+      "programId": "orange-education-plus-2026-2027",
+      "category": "manual",
+      "requirement": "Send your statutes, budget and latest audit report.",
+      "sourceUrl": "https://www.fondationorange.com/en/newsroom/news/2026/calls-projects-education-2026-2027",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "orange-imaginemakers-2026-2027-requirement-1",
+      "fundId": "local-fondation-orange",
+      "programId": "orange-imaginemakers-2026-2027",
+      "category": "manual",
+      "requirement": "You must have received Orange Foundation support before.",
+      "sourceUrl": "https://www.fondationorange.com/en/newsroom/news/2025/call-projects-imaginemakers-challenge-2026-2027",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "ficd-solidarity-funding-first-round-requirement-1",
+      "fundId": "local-fund-international-cooperative-development",
+      "programId": "ficd-solidarity-funding-first-round",
+      "category": "manual",
+      "requirement": "Money goes from cooperatives to cooperatives, not to charities or intermediaries.",
+      "sourceUrl": "https://fund.coop/frequently-asked-questions",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "global-changemakers-community-action-grants-requirement-1",
+      "fundId": "local-global-changemakers",
+      "programId": "global-changemakers-community-action-grants",
+      "category": "manual",
+      "requirement": "Attend a Global Changemakers summit or finish its online project management course first.",
+      "sourceUrl": "https://www.global-changemakers.net/grants",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "lush-spring-prize-2025-requirement-1",
+      "fundId": "local-lush-spring-prize",
+      "programId": "lush-spring-prize-2025",
+      "category": "manual",
+      "requirement": "Awards cover new, young and established projects, and projects that influence others.",
+      "sourceUrl": "https://springprize.org/",
+      "checkedOn": "2026-12-21",
+      "kind": "priority"
+    },
+    {
+      "id": "tools-competition-2027-requirement-1",
+      "fundId": "local-tools-competition",
+      "programId": "tools-competition-2027",
+      "category": "manual",
+      "requirement": "Build a digital tool that supports learners and can produce data for research.",
+      "sourceUrl": "https://tools-competition.org/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "coallia-solidarite-internationale-2026-requirement-1",
+      "fundId": "local-fondation-coallia-stephane-hessel",
+      "programId": "coallia-solidarite-internationale-2026",
+      "category": "manual",
+      "requirement": "Be at least one full year old.",
+      "sourceUrl": "https://fondations.institutdefrance.fr/appel-a-projets-solidarite-internationale-2026-fondation-coallia-stephane-hessel?view=programme",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "coallia-solidarite-internationale-2026-requirement-2",
+      "fundId": "local-fondation-coallia-stephane-hessel",
+      "programId": "coallia-solidarite-internationale-2026",
+      "category": "manual",
+      "requirement": "The grant can cover no more than 50% of the project.",
+      "sourceUrl": "https://fondations.institutdefrance.fr/appel-a-projets-solidarite-internationale-2026-fondation-coallia-stephane-hessel?view=programme",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "coallia-solidarite-internationale-2026-applicant-place",
+      "fundId": "local-fondation-coallia-stephane-hessel",
+      "programId": "coallia-solidarite-internationale-2026",
+      "category": "geography",
+      "requirement": "The applicant must be a French association.",
+      "sourceUrl": "https://fondations.institutdefrance.fr/appel-a-projets-solidarite-internationale-2026-fondation-coallia-stephane-hessel?view=programme",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "toyota-foundation-international-2026-requirement-1",
+      "fundId": "local-toyota-foundation",
+      "programId": "toyota-foundation-international-2026",
+      "category": "manual",
+      "requirement": "Base the team in several target countries.",
+      "sourceUrl": "https://www.toyotafound.or.jp/english/grant/international/index.html",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "toyota-foundation-international-2026-requirement-2",
+      "fundId": "local-toyota-foundation",
+      "programId": "toyota-foundation-international-2026",
+      "category": "manual",
+      "requirement": "Review the issue in each country and produce outputs for the public.",
+      "sourceUrl": "https://www.toyotafound.or.jp/english/grant/international/index.html",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "naturstrom-kleinstprojekte-requirement-1",
+      "fundId": "local-naturstrom-stiftung",
+      "programId": "naturstrom-kleinstprojekte",
+      "category": "manual",
+      "requirement": "Must be recognised as gemeinnützig (tax-exempt public benefit) in Germany and send a valid Freistellungsbescheid.",
+      "sourceUrl": "https://www.naturstrom-stiftung.de/foerderkriterien-2/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "naturstrom-kleinstprojekte-requirement-2",
+      "fundId": "local-naturstrom-stiftung",
+      "programId": "naturstrom-kleinstprojekte",
+      "category": "manual",
+      "requirement": "A foreign organisation must prove Gemeinnützigkeit as German law defines it.",
+      "sourceUrl": "https://www.naturstrom-stiftung.de/foerderkriterien-2/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "trias-foerderung-requirement-1",
+      "fundId": "local-stiftung-trias",
+      "programId": "trias-foerderung",
+      "category": "manual",
+      "requirement": "Applicants must be gemeinnützig or a public body and share at least one public-benefit purpose with the foundation.",
+      "sourceUrl": "https://www.stiftung-trias.de/foerderung/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "trias-foerderung-requirement-2",
+      "fundId": "local-stiftung-trias",
+      "programId": "trias-foerderung",
+      "category": "manual",
+      "requirement": "Ecology projects should also relate to community housing.",
+      "sourceUrl": "https://www.stiftung-trias.de/foerderung/",
+      "checkedOn": "2026-12-21",
+      "kind": "priority"
+    },
+    {
+      "id": "intesa-fondo-beneficenza-liberalita-requirement-1",
+      "fundId": "local-intesa-fondo-beneficenza",
+      "programId": "intesa-fondo-beneficenza-liberalita",
+      "category": "manual",
+      "requirement": "At least two years old with two sets of accounts. Cooperatives and social enterprises can be exempt with strong co-funding.",
+      "sourceUrl": "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/come-richiedere-un-contributo",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "intesa-fondo-beneficenza-liberalita-requirement-2",
+      "fundId": "local-intesa-fondo-beneficenza",
+      "programId": "intesa-fondo-beneficenza-liberalita",
+      "category": "manual",
+      "requirement": "For work abroad, have a seat in both countries or a local operating partner.",
+      "sourceUrl": "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/come-richiedere-un-contributo",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "intesa-fondo-beneficenza-liberalita-requirement-3",
+      "fundId": "local-intesa-fondo-beneficenza",
+      "programId": "intesa-fondo-beneficenza-liberalita",
+      "category": "manual",
+      "requirement": "Larger requests generally need 10% co-funding. Requests of EUR 70,000 or more need outside evaluation.",
+      "sourceUrl": "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/come-richiedere-un-contributo",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "intesa-fondo-beneficenza-liberalita-applicant-place",
+      "fundId": "local-intesa-fondo-beneficenza",
+      "programId": "intesa-fondo-beneficenza-liberalita",
+      "category": "geography",
+      "requirement": "The applicant must have its seat in Italy and be listed in a public register.",
+      "sourceUrl": "https://group.intesasanpaolo.com/it/sociale/fondo-di-beneficenza/come-richiedere-un-contributo",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "tw-fanca-community-forestry-2027-requirement-1",
+      "fundId": "local-tw-fanca",
+      "programId": "tw-fanca-community-forestry-2027",
+      "category": "manual",
+      "requirement": "Apply through the community forestry website to your local forest work station.",
+      "sourceUrl": "https://pingtung.forest.gov.tw/file/199140",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "tw-fanca-community-forestry-2027-requirement-2",
+      "fundId": "local-tw-fanca",
+      "programId": "tw-fanca-community-forestry-2027",
+      "category": "manual",
+      "requirement": "Choose one or more themes: forest protection, forest recreation, ecological conservation, or trees and daily life.",
+      "sourceUrl": "https://pingtung.forest.gov.tw/file/199140",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "tw-fanca-community-forestry-2027-requirement-3",
+      "fundId": "local-tw-fanca",
+      "programId": "tw-fanca-community-forestry-2027",
+      "category": "manual",
+      "requirement": "Close out the previous year's project before a new one can be approved.",
+      "sourceUrl": "https://pingtung.forest.gov.tw/file/199140",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "tw-moda-digital-cooperation-2026-2-requirement-1",
+      "fundId": "local-tw-moda",
+      "programId": "tw-moda-digital-cooperation-2026-2",
+      "category": "manual",
+      "requirement": "Overseas applicants work with Taiwan's digital industry, academia or research, help plan international digital resources, or otherwise support Taiwan's digital development.",
+      "sourceUrl": "https://moda.gov.tw/press/bulletin/21286",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "tw-moda-digital-cooperation-2026-2-requirement-2",
+      "fundId": "local-tw-moda",
+      "programId": "tw-moda-digital-cooperation-2026-2",
+      "category": "manual",
+      "requirement": "Taiwanese research applicants need a capable team, a fixed place of research, and finance, accounting and audit systems.",
+      "sourceUrl": "https://moda.gov.tw/press/bulletin/21286",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "tw-moda-digital-cooperation-2026-2-requirement-3",
+      "fundId": "local-tw-moda",
+      "programId": "tw-moda-digital-cooperation-2026-2",
+      "category": "manual",
+      "requirement": "Provide at least half the project cost from elsewhere.",
+      "sourceUrl": "https://moda.gov.tw/press/bulletin/21286",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "tw-twnic-community-grants-2026-requirement-1",
+      "fundId": "local-tw-twnic",
+      "programId": "tw-twnic-community-grants-2026",
+      "category": "manual",
+      "requirement": "Choose internet policy, internet technology, or digital equality and opportunity.",
+      "sourceUrl": "https://twgrants.tw/announcement.html",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "tw-twnic-community-grants-2026-requirement-2",
+      "fundId": "local-tw-twnic",
+      "programId": "tw-twnic-community-grants-2026",
+      "category": "manual",
+      "requirement": "Submit one proposal per organization.",
+      "sourceUrl": "https://twgrants.tw/announcement.html",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "tw-twnic-community-grants-2026-requirement-3",
+      "fundId": "local-tw-twnic",
+      "programId": "tw-twnic-community-grants-2026",
+      "category": "manual",
+      "requirement": "Provide proof of registration and three years of accounts, or explain what is missing.",
+      "sourceUrl": "https://twgrants.tw/announcement.html",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "tw-twnic-community-grants-2026-requirement-4",
+      "fundId": "local-tw-twnic",
+      "programId": "tw-twnic-community-grants-2026",
+      "category": "manual",
+      "requirement": "Agree not to use the results commercially for one year, and to publish them.",
+      "sourceUrl": "https://twgrants.tw/announcement.html",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "undp-uganda-buvuma-2026-requirement-1",
+      "fundId": "local-undp-uganda",
+      "programId": "undp-uganda-buvuma-2026",
+      "category": "manual",
+      "requirement": "Lot 1: be registered, with at least three years of relevant experience.",
+      "sourceUrl": "https://www.undp.org/uganda/publications/call-proposals-low-value-grants-advance-economic-labour-and-social-rights-fishing-communities-buvuma-district",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "undp-uganda-buvuma-2026-requirement-2",
+      "fundId": "local-undp-uganda",
+      "programId": "undp-uganda-buvuma-2026",
+      "category": "manual",
+      "requirement": "Lot 2: be registered and active in Buvuma for at least a year, with 70 percent women members or members aged 18 to 35.",
+      "sourceUrl": "https://www.undp.org/uganda/publications/call-proposals-low-value-grants-advance-economic-labour-and-social-rights-fishing-communities-buvuma-district",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "undp-uganda-pes-pilot-2026-requirement-1",
+      "fundId": "local-undp-uganda",
+      "programId": "undp-uganda-pes-pilot-2026",
+      "category": "manual",
+      "requirement": "Show experience in biodiversity finance, community development and natural resource management.",
+      "sourceUrl": "https://www.undp.org/uganda/publications/call-proposals-community-led-biodiversity-conservation-and-payment-ecosystem-services-pes-pilot-mechanism",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "ucusaf-rural-digital-literacy-requirement-1",
+      "fundId": "local-ucusaf-uganda",
+      "programId": "ucusaf-rural-digital-literacy",
+      "category": "manual",
+      "requirement": "The lead is a nonprofit registered in Uganda.",
+      "sourceUrl": "https://www.ucc.co.ug/wp-content/uploads/2026/08/CALL-FOR-PROPOSALS-FOR-THE-UCC-UCUSAF-GRANT-FOR-DIGITAL-LITERACY-AND-SKILLING-OF-RURAL-UNSERVED-AND-UNDERSERVED-COMMUNITIES.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "ucusaf-rural-digital-literacy-requirement-2",
+      "fundId": "local-ucusaf-uganda",
+      "programId": "ucusaf-rural-digital-literacy",
+      "category": "manual",
+      "requirement": "Show two years of digital literacy training experience.",
+      "sourceUrl": "https://www.ucc.co.ug/wp-content/uploads/2026/08/CALL-FOR-PROPOSALS-FOR-THE-UCC-UCUSAF-GRANT-FOR-DIGITAL-LITERACY-AND-SKILLING-OF-RURAL-UNSERVED-AND-UNDERSERVED-COMMUNITIES.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "ucusaf-rural-digital-literacy-requirement-3",
+      "fundId": "local-ucusaf-uganda",
+      "programId": "ucusaf-rural-digital-literacy",
+      "category": "manual",
+      "requirement": "Apply for one lot only, covering no more than 15 districts.",
+      "sourceUrl": "https://www.ucc.co.ug/wp-content/uploads/2026/08/CALL-FOR-PROPOSALS-FOR-THE-UCC-UCUSAF-GRANT-FOR-DIGITAL-LITERACY-AND-SKILLING-OF-RURAL-UNSERVED-AND-UNDERSERVED-COMMUNITIES.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "ucusaf-youth-ict-multimedia-requirement-1",
+      "fundId": "local-ucusaf-uganda",
+      "programId": "ucusaf-youth-ict-multimedia",
+      "category": "manual",
+      "requirement": "Be a registered nonprofit operating in Uganda, or a consortium led by one.",
+      "sourceUrl": "https://www.ucc.co.ug/wp-content/uploads/2026/08/CALL-FOR-PROPOSALS-FOR-THE-GRANT-FOR-SKILLING-YOUTH-GROUPS-IN-INFORMATION-AND-COMMUNICATION-TECHNOLOGY-ICT-AND-MULTIMEDIA-2026-2027.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "ucusaf-youth-ict-multimedia-requirement-2",
+      "fundId": "local-ucusaf-uganda",
+      "programId": "ucusaf-youth-ict-multimedia",
+      "category": "manual",
+      "requirement": "Have two years of experience.",
+      "sourceUrl": "https://www.ucc.co.ug/wp-content/uploads/2026/08/CALL-FOR-PROPOSALS-FOR-THE-GRANT-FOR-SKILLING-YOUTH-GROUPS-IN-INFORMATION-AND-COMMUNICATION-TECHNOLOGY-ICT-AND-MULTIMEDIA-2026-2027.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "ucusaf-msme-digital-skills-requirement-1",
+      "fundId": "local-ucusaf-uganda",
+      "programId": "ucusaf-msme-digital-skills",
+      "category": "manual",
+      "requirement": "The lead is a nonprofit with two years of experience.",
+      "sourceUrl": "https://www.ucc.co.ug/wp-content/uploads/2026/08/CALL-FOR-PROPOSALS-FOR-THE-UCC-UCUSAF-DIGITAL-SKILLING-FOR-MICRO-SMALL-AND-MEDIUM-ENTERPRISES-MSMES-IN-KYOTERA-MUTUKULA-MOYO-MASINDI-AND-NTUNGAMO-DISTRICTS-FY-2026-2027.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "ucusaf-school-ict-clubs-requirement-1",
+      "fundId": "local-ucusaf-uganda",
+      "programId": "ucusaf-school-ict-clubs",
+      "category": "manual",
+      "requirement": "The lead is a nonprofit with more than three years of experience.",
+      "sourceUrl": "https://www.ucc.co.ug/wp-content/uploads/2026/09/CALL-FOR-PROPOSALS-FOR-THE-UGANDA-COMMUNICATIONS-COMMISSION-GRANT-FOR-ESTABLISHING-ICT-CLUBS-IN-SECONDARY-SCHOOLS.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "ucusaf-women-digital-skills-requirement-1",
+      "fundId": "local-ucusaf-uganda",
+      "programId": "ucusaf-women-digital-skills",
+      "category": "manual",
+      "requirement": "The lead is a nonprofit with three years of experience.",
+      "sourceUrl": "https://www.ucc.co.ug/wp-content/uploads/2026/09/CALL-FOR-PROPOSALS-FOR-THE-UCC-UCUSAF-GRANT-FOR-COMMUNITY-BASIC-DIGITAL-SKILLING-FOR-WOMEN-IN-UNSERVED-AND-UNDERSERVED-COMMUNITIES-IN-UGANDA.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "ucusaf-women-digital-skills-requirement-2",
+      "fundId": "local-ucusaf-uganda",
+      "programId": "ucusaf-women-digital-skills",
+      "category": "manual",
+      "requirement": "Provide a registration certificate and audited accounts for the last two years.",
+      "sourceUrl": "https://www.ucc.co.ug/wp-content/uploads/2026/09/CALL-FOR-PROPOSALS-FOR-THE-UCC-UCUSAF-GRANT-FOR-COMMUNITY-BASIC-DIGITAL-SKILLING-FOR-WOMEN-IN-UNSERVED-AND-UNDERSERVED-COMMUNITIES-IN-UGANDA.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "ucusaf-e-booster-phase-iii-requirement-1",
+      "fundId": "local-ucusaf-uganda",
+      "programId": "ucusaf-e-booster-phase-iii",
+      "category": "manual",
+      "requirement": "A nonprofit with two years of experience must lead the consortium.",
+      "sourceUrl": "https://www.ucc.co.ug/wp-content/uploads/2026/09/CALL-FOR-PROJECT-PROPOSALS-FOR-IMPLEMENTATION-OF-PHASE-III-OF-THE-NATIONAL-E-BOOSTER-PROGRAMME.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "ueccc-easp-rbf-requirement-1",
+      "fundId": "local-ueccc-uganda",
+      "programId": "ueccc-easp-rbf",
+      "category": "manual",
+      "requirement": "Hold a Ugandan company registration and tax number.",
+      "sourceUrl": "https://www.ueccc.or.ug/download/rbf-revised-pom-clean-july-2026-final/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "ueccc-easp-rbf-requirement-2",
+      "fundId": "local-ueccc-uganda",
+      "programId": "ueccc-easp-rbf",
+      "category": "manual",
+      "requirement": "Provide audited accounts for the past two years, or one year for a younger company.",
+      "sourceUrl": "https://www.ueccc.or.ug/download/rbf-revised-pom-clean-july-2026-final/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "ueccc-easp-rbf-requirement-3",
+      "fundId": "local-ueccc-uganda",
+      "programId": "ueccc-easp-rbf",
+      "category": "manual",
+      "requirement": "Offer warranties, after-sales service and trained agents.",
+      "sourceUrl": "https://www.ueccc.or.ug/download/rbf-revised-pom-clean-july-2026-final/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "ueccc-easp-rbf-requirement-4",
+      "fundId": "local-ueccc-uganda",
+      "programId": "ueccc-easp-rbf",
+      "category": "manual",
+      "requirement": "Use a separate application for each of the three schemes.",
+      "sourceUrl": "https://www.ueccc.or.ug/download/rbf-revised-pom-clean-july-2026-final/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "reset-uganda-2026-requirement-1",
+      "fundId": "local-bhc-kampala",
+      "programId": "reset-uganda-2026",
+      "category": "manual",
+      "requirement": "Hold a valid registration with the Uganda NGO Bureau.",
+      "sourceUrl": "https://www.gov.uk/international-development-funding/uganda-refugee-support-empowerment-and-transformation-reset-project-call-for-proposals",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "reset-uganda-2026-requirement-2",
+      "fundId": "local-bhc-kampala",
+      "programId": "reset-uganda-2026",
+      "category": "manual",
+      "requirement": "Submit a concept note of seven pages.",
+      "sourceUrl": "https://www.gov.uk/international-development-funding/uganda-refugee-support-empowerment-and-transformation-reset-project-call-for-proposals",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "undp-kenya-icca-gsi-2-requirement-1",
+      "fundId": "local-undp-kenya",
+      "programId": "undp-kenya-icca-gsi-2",
+      "category": "manual",
+      "requirement": "Be registered in Kenya.",
+      "sourceUrl": "https://www.undp.org/kenya/call-proposals-gef-small-grants-programme-sgp-0",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "undp-kenya-icca-gsi-2-requirement-2",
+      "fundId": "local-undp-kenya",
+      "programId": "undp-kenya-icca-gsi-2",
+      "category": "manual",
+      "requirement": "Bring co-financing in cash and in kind.",
+      "sourceUrl": "https://www.undp.org/kenya/call-proposals-gef-small-grants-programme-sgp-0",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "undp-kenya-icca-gsi-2-requirement-3",
+      "fundId": "local-undp-kenya",
+      "programId": "undp-kenya-icca-gsi-2",
+      "category": "manual",
+      "requirement": "Provide a support letter from a government office or development partner.",
+      "sourceUrl": "https://www.undp.org/kenya/call-proposals-gef-small-grants-programme-sgp-0",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "undp-kenya-icca-gsi-2-requirement-4",
+      "fundId": "local-undp-kenya",
+      "programId": "undp-kenya-icca-gsi-2",
+      "category": "manual",
+      "requirement": "Submit one application per organization.",
+      "sourceUrl": "https://www.undp.org/kenya/call-proposals-gef-small-grants-programme-sgp-0",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "fao-place-sme-kenya-2026-requirement-1",
+      "fundId": "local-fao-kenya-uganda",
+      "programId": "fao-place-sme-kenya-2026",
+      "category": "manual",
+      "requirement": "Be legally registered in Kenya and serve one of the five counties.",
+      "sourceUrl": "https://www.fao.org/kenya/news/newsdetails/call-for-applications--sme-grant-facility---place-programme/en",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "fao-place-sme-kenya-2026-requirement-2",
+      "fundId": "local-fao-kenya-uganda",
+      "programId": "fao-place-sme-kenya-2026",
+      "category": "manual",
+      "requirement": "Have fewer than 20 full-time staff and turnover under USD 100,000.",
+      "sourceUrl": "https://www.fao.org/kenya/news/newsdetails/call-for-applications--sme-grant-facility---place-programme/en",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "fao-place-sme-kenya-2026-requirement-3",
+      "fundId": "local-fao-kenya-uganda",
+      "programId": "fao-place-sme-kenya-2026",
+      "category": "manual",
+      "requirement": "Pay at least 25 percent of the cost in cash.",
+      "sourceUrl": "https://www.fao.org/kenya/news/newsdetails/call-for-applications--sme-grant-facility---place-programme/en",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "kcf-call-for-concepts-2025-requirement-1",
+      "fundId": "local-kwca-conservancies-fund",
+      "programId": "kcf-call-for-concepts-2025",
+      "category": "manual",
+      "requirement": "Be a legally registered conservancy with clear land tenure and an active board.",
+      "sourceUrl": "https://kwcakenya.com/our-work/kenya-conservancies-fund/call-for-concepts/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "kcf-call-for-concepts-2025-requirement-2",
+      "fundId": "local-kwca-conservancies-fund",
+      "programId": "kcf-call-for-concepts-2025",
+      "category": "manual",
+      "requirement": "For the wider fund, be a KWCA member recognized in a landscape association.",
+      "sourceUrl": "https://kwcakenya.com/our-work/kenya-conservancies-fund/call-for-concepts/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "twende-crf-phase-1-requirement-1",
+      "fundId": "local-iucn-kenya-twende",
+      "programId": "twende-crf-phase-1",
+      "category": "manual",
+      "requirement": "Already work with the TWENDE project and have recent training from it.",
+      "sourceUrl": "https://iucn.org/sites/default/files/2025-10/rfa-crf-sub-grantees-15.10.2025.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "twende-crf-phase-1-requirement-2",
+      "fundId": "local-iucn-kenya-twende",
+      "programId": "twende-crf-phase-1",
+      "category": "manual",
+      "requirement": "Provide a constitution, 12 months of financial records, a member list and a local endorsement.",
+      "sourceUrl": "https://iucn.org/sites/default/files/2025-10/rfa-crf-sub-grantees-15.10.2025.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "netfund-grants-requirement-1",
+      "fundId": "local-netfund-kenya",
+      "programId": "netfund-grants",
+      "category": "manual",
+      "requirement": "Submit the form with a budget, logical framework and organization documents.",
+      "sourceUrl": "https://netfund.go.ke/grants",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "safaricom-foundation-general-requirement-1",
+      "fundId": "local-safaricom-foundation",
+      "programId": "safaricom-foundation-general",
+      "category": "manual",
+      "requirement": "Give the organization's registration number on the form.",
+      "sourceUrl": "https://www.safaricomfoundation.org/wp-content/uploads/2021/12/Safaricom-Foundation-Form.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "dap-nairobi-2026-27-requirement-1",
+      "fundId": "local-australia-dap-nairobi",
+      "programId": "dap-nairobi-2026-27",
+      "category": "manual",
+      "requirement": "Provide a registration certificate and a policy on preventing sexual exploitation and abuse.",
+      "sourceUrl": "https://kenya.highcommission.gov.au/nair/dap.html",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "dap-nairobi-2026-27-requirement-2",
+      "fundId": "local-australia-dap-nairobi",
+      "programId": "dap-nairobi-2026-27",
+      "category": "manual",
+      "requirement": "Provide a child protection policy if children are involved.",
+      "sourceUrl": "https://kenya.highcommission.gov.au/nair/dap.html",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "mountains-adapt-first-call-requirement-1",
+      "fundId": "local-unep-mountains-adapt",
+      "programId": "mountains-adapt-first-call",
+      "category": "manual",
+      "requirement": "Be a locally based, registered organization working in a mountain region of a listed country.",
+      "sourceUrl": "https://www.unep.org/en/events/award/2026-call-proposals-mountains-adapt-small-grants",
+      "checkedOn": "2026-12-23",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "mountains-adapt-first-call-requirement-2",
+      "fundId": "local-unep-mountains-adapt",
+      "programId": "mountains-adapt-first-call",
+      "category": "manual",
+      "requirement": "Have worked directly with mountain communities before.",
+      "sourceUrl": "https://www.unep.org/en/events/award/2026-call-proposals-mountains-adapt-small-grants",
+      "checkedOn": "2026-12-23",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "mountains-adapt-first-call-requirement-3",
+      "fundId": "local-unep-mountains-adapt",
+      "programId": "mountains-adapt-first-call",
+      "category": "manual",
+      "requirement": "Have a bank account in the organization's name if selected.",
+      "sourceUrl": "https://www.unep.org/en/events/award/2026-call-proposals-mountains-adapt-small-grants",
+      "checkedOn": "2026-12-23",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "adrf-round-10-requirement-1",
+      "fundId": "local-cipesa-adrf",
+      "programId": "adrf-round-10",
+      "category": "manual",
+      "requirement": "Be based or active in Africa.",
+      "sourceUrl": "https://cipesa.org/2025/10/applications-are-open-for-a-new-round-of-africa-digital-rights-funding/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "adrf-round-10-requirement-2",
+      "fundId": "local-cipesa-adrf",
+      "programId": "adrf-round-10",
+      "category": "manual",
+      "requirement": "Prefer formal registration in an African country. An unregistered group must show it is active in one.",
+      "sourceUrl": "https://cipesa.org/2025/10/applications-are-open-for-a-new-round-of-africa-digital-rights-funding/",
+      "checkedOn": "2026-12-21",
+      "kind": "priority"
+    },
+    {
+      "id": "nature-connect-small-grants-requirement-1",
+      "fundId": "local-nature-connect",
+      "programId": "nature-connect-small-grants",
+      "category": "manual",
+      "requirement": "Link community participation with a clear nature outcome.",
+      "sourceUrl": "https://www.natureconnect.earth/2026/09/28/call-for-nature-connect-small-grant-funding-applications-2027/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "nature-connect-small-grants-requirement-2",
+      "fundId": "local-nature-connect",
+      "programId": "nature-connect-small-grants",
+      "category": "manual",
+      "requirement": "Send one application per organisation. First-time grantees are preferred.",
+      "sourceUrl": "https://www.natureconnect.earth/2026/09/28/call-for-nature-connect-small-grant-funding-applications-2027/",
+      "checkedOn": "2026-12-21",
+      "kind": "priority"
+    },
+    {
+      "id": "jet-window-4-requirement-1",
+      "fundId": "local-jet-funding-platform",
+      "programId": "jet-window-4",
+      "category": "manual",
+      "requirement": "Be registered and have valid SARS tax status. This is checked first.",
+      "sourceUrl": "https://jetfundingplatform.org.za/Window4AgricultureCircularEconomy.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "cape-town-arts-grants-in-aid-requirement-1",
+      "fundId": "local-city-of-cape-town",
+      "programId": "cape-town-arts-grants-in-aid",
+      "category": "manual",
+      "requirement": "Register as a City supplier and on the national Central Supplier Database.",
+      "sourceUrl": "https://www.capetown.gov.za/city-connect/find-grants-and-funding/social-enterprises/get-grants-in-aid-funding/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "cape-town-arts-grants-in-aid-requirement-2",
+      "fundId": "local-city-of-cape-town",
+      "programId": "cape-town-arts-grants-in-aid",
+      "category": "manual",
+      "requirement": "Send the NPO or PBO certificate, tax clearance, a paid municipal account and AGM minutes.",
+      "sourceUrl": "https://www.capetown.gov.za/city-connect/find-grants-and-funding/social-enterprises/get-grants-in-aid-funding/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "cape-town-arts-grants-in-aid-requirement-3",
+      "fundId": "local-city-of-cape-town",
+      "programId": "cape-town-arts-grants-in-aid",
+      "category": "manual",
+      "requirement": "Accounts depend on size: income statement under R50,000, independent review to R100,000, audit above that.",
+      "sourceUrl": "https://www.capetown.gov.za/city-connect/find-grants-and-funding/social-enterprises/get-grants-in-aid-funding/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "gef-sgp-za-northern-cape-requirement-1",
+      "fundId": "local-gef-sgp-south-africa",
+      "programId": "gef-sgp-za-northern-cape",
+      "category": "manual",
+      "requirement": "Be registered.",
+      "sourceUrl": "https://www.undp.org/south-africa/blog/gef-small-grants-programme-opens-call-community-led-conservation-projects-northern-cape",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "tia-living-labs-ehlanzeni-requirement-1",
+      "fundId": "local-tia-south-africa",
+      "programId": "tia-living-labs-ehlanzeni",
+      "category": "manual",
+      "requirement": "Be registered and tax compliant, and send a Central Supplier Database report.",
+      "sourceUrl": "https://www.tia.org.za/call-for-proposals-living-labs-programme-ehlanzeni-district-municipality-mpumalanga/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "tia-living-labs-ehlanzeni-requirement-2",
+      "fundId": "local-tia-south-africa",
+      "programId": "tia-living-labs-ehlanzeni",
+      "category": "manual",
+      "requirement": "Have a presence in the province.",
+      "sourceUrl": "https://www.tia.org.za/call-for-proposals-living-labs-programme-ehlanzeni-district-municipality-mpumalanga/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "sab-social-innovation-awards-requirement-1",
+      "fundId": "local-sab-foundation",
+      "programId": "sab-social-innovation-awards",
+      "category": "manual",
+      "requirement": "Tackle a barrier faced by women, young people, rural residents or people with disabilities.",
+      "sourceUrl": "https://www.sabfoundation.co.za/social-innovation-awards",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "agriseta-discretionary-2027-28-requirement-1",
+      "fundId": "local-agriseta",
+      "programId": "agriseta-discretionary-2027-28",
+      "category": "manual",
+      "requirement": "Send a valid SARS tax clearance or status PIN.",
+      "sourceUrl": "https://www.agriseta.co.za/wp-content/uploads/2026/08/0.1.-Advert-for-DG-Window-2027-2028-final.pdf",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "japan-ggp-nigeria-2025-requirement-1",
+      "fundId": "local-japan-embassy-nigeria",
+      "programId": "japan-ggp-nigeria-2025",
+      "category": "manual",
+      "requirement": "Complete the application form, certification form and document checklist.",
+      "sourceUrl": "https://www.ng.emb-japan.go.jp/itpr_ja/11_000001_00609.html",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "ieee-tech4good-2026-requirement-1",
+      "fundId": "local-ieee-humanitarian-technologies",
+      "programId": "ieee-tech4good-2026",
+      "category": "manual",
+      "requirement": "The lead applicant must be an IEEE Professional member or higher. Students can be secondary applicants.",
+      "sourceUrl": "https://ieeeht.org/get-involved/funding-opportunities/tech4good/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "ieee-tech4good-2026-requirement-2",
+      "fundId": "local-ieee-humanitarian-technologies",
+      "programId": "ieee-tech4good-2026",
+      "category": "manual",
+      "requirement": "Have an existing relationship with a local nonprofit, school, university, company or government.",
+      "sourceUrl": "https://ieeeht.org/get-involved/funding-opportunities/tech4good/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "ieee-tech4good-2026-requirement-3",
+      "fundId": "local-ieee-humanitarian-technologies",
+      "programId": "ieee-tech4good-2026",
+      "category": "manual",
+      "requirement": "Provide a signed support letter from the partner at the full application stage.",
+      "sourceUrl": "https://ieeeht.org/get-involved/funding-opportunities/tech4good/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "sparkplug-fall-2026-requirement-1",
+      "fundId": "local-sparkplug-foundation",
+      "programId": "sparkplug-fall-2026",
+      "category": "manual",
+      "requirement": "Annual budget under $1 million.",
+      "sourceUrl": "https://www.sparkplugfoundation.org/information/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "sparkplug-fall-2026-requirement-2",
+      "fundId": "local-sparkplug-foundation",
+      "programId": "sparkplug-fall-2026",
+      "category": "manual",
+      "requirement": "The project must be new, or the organization at an early stage.",
+      "sourceUrl": "https://www.sparkplugfoundation.org/information/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "sparkplug-fall-2026-requirement-3",
+      "fundId": "local-sparkplug-foundation",
+      "programId": "sparkplug-fall-2026",
+      "category": "manual",
+      "requirement": "Finish the work within a year.",
+      "sourceUrl": "https://www.sparkplugfoundation.org/information/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "weaver-awards-2026-requirement-1",
+      "fundId": "local-weave-aspen-institute",
+      "programId": "weaver-awards-2026",
+      "category": "manual",
+      "requirement": "Live or work in an area served by a local host.",
+      "sourceUrl": "https://awards.weavers.org/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "nigeria-svcg-requirement-1",
+      "fundId": "local-nigeria-student-venture-capital-grant",
+      "programId": "nigeria-svcg",
+      "category": "manual",
+      "requirement": "Upload business details, a pitch video and a funding request.",
+      "sourceUrl": "https://svcg.education.gov.ng/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "nigeria-svcg-requirement-2",
+      "fundId": "local-nigeria-student-venture-capital-grant",
+      "programId": "nigeria-svcg",
+      "category": "manual",
+      "requirement": "Pass several review rounds and a validation stage.",
+      "sourceUrl": "https://svcg.education.gov.ng/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "be-the-earth-partnerships-requirement-1",
+      "fundId": "local-be-the-earth",
+      "programId": "be-the-earth-partnerships",
+      "category": "manual",
+      "requirement": "Build a relationship first. No application form is offered.",
+      "sourceUrl": "https://betheearth.foundation/partnerships",
+      "checkedOn": "2026-12-21",
+      "kind": "priority"
+    },
+    {
+      "id": "australia-dap-nigeria-requirement-1",
+      "fundId": "local-australia-dap-nigeria",
+      "programId": "australia-dap-nigeria",
+      "category": "manual",
+      "requirement": "Receive an invitation to apply.",
+      "sourceUrl": "https://nigeria.embassy.gov.au/aaja/Development_cooperat.html",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "ebsco-solar-2026-requirement-1",
+      "fundId": "local-ebsco-solar",
+      "programId": "ebsco-solar-2026",
+      "category": "manual",
+      "requirement": "Be a current EBSCO customer.",
+      "sourceUrl": "https://about.ebsco.com/solar/faqs",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "gbe-community-fund-2026-requirement-1",
+      "fundId": "local-great-british-energy",
+      "programId": "gbe-community-fund-2026",
+      "category": "manual",
+      "requirement": "Incorporated community organisation set up to run energy projects for local benefit",
+      "sourceUrl": "https://www.gbe.gov.uk/funding/gbe-community-fund",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "gbe-community-fund-2026-requirement-2",
+      "fundId": "local-great-british-energy",
+      "programId": "gbe-community-fund-2026",
+      "category": "manual",
+      "requirement": "Project at least 50% community owned once running",
+      "sourceUrl": "https://www.gbe.gov.uk/funding/gbe-community-fund",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "energy-redress-phase-3-round-3-requirement-1",
+      "fundId": "local-energy-redress-scheme",
+      "programId": "energy-redress-phase-3-round-3",
+      "category": "manual",
+      "requirement": "Register at least two weeks before the deadline",
+      "sourceUrl": "https://energyredress.org.uk/funding/eligibility/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "wales-and-africa-round-3-2026-requirement-1",
+      "fundId": "local-wcva",
+      "programId": "wales-and-africa-round-3-2026",
+      "category": "manual",
+      "requirement": "Lead applicant based in Wales",
+      "sourceUrl": "https://wcva.cymru/funding/wales-and-africa/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "wales-and-africa-round-3-2026-requirement-2",
+      "fundId": "local-wcva",
+      "programId": "wales-and-africa-round-3-2026",
+      "category": "manual",
+      "requirement": "A partner in Sub-Saharan Africa",
+      "sourceUrl": "https://wcva.cymru/funding/wales-and-africa/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "wales-and-africa-round-3-2026-requirement-3",
+      "fundId": "local-wcva",
+      "programId": "wales-and-africa-round-3-2026",
+      "category": "manual",
+      "requirement": "A benefit to Wales",
+      "sourceUrl": "https://wcva.cymru/funding/wales-and-africa/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "rose-california-environmental-grassroots-2026-requirement-1",
+      "fundId": "local-rose-foundation",
+      "programId": "rose-california-environmental-grassroots-2026",
+      "category": "manual",
+      "requirement": "Have yearly income or expenses of $150,000 or less.",
+      "sourceUrl": "https://rosefdn.org/environmental-grants/california-environmental-grassroots-fund/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "rose-california-environmental-grassroots-2026-requirement-2",
+      "fundId": "local-rose-foundation",
+      "programId": "rose-california-environmental-grassroots-2026",
+      "category": "manual",
+      "requirement": "Work in California with community organizing or advocacy.",
+      "sourceUrl": "https://rosefdn.org/environmental-grants/california-environmental-grassroots-fund/",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "cfli-brazil-2026-2027-requirement-1",
+      "fundId": "local-cfli",
+      "programId": "cfli-brazil-2026-2027",
+      "category": "manual",
+      "requirement": "Match at least one of the year's themes.",
+      "sourceUrl": "https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/brazil-bresil.aspx?lang=por",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "cfli-brazil-2026-2027-requirement-2",
+      "fundId": "local-cfli",
+      "programId": "cfli-brazil-2026-2027",
+      "category": "manual",
+      "requirement": "Keep project overhead at or below 15 percent.",
+      "sourceUrl": "https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/brazil-bresil.aspx?lang=por",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "cfli-colombia-2026-requirement-1",
+      "fundId": "local-cfli",
+      "programId": "cfli-colombia-2026",
+      "category": "manual",
+      "requirement": "Projects must fit one of the two themes and end by February 28, 2027.",
+      "sourceUrl": "https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/colombia-colombie.aspx?lang=eng",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "cfli-colombia-2026-requirement-2",
+      "fundId": "local-cfli",
+      "programId": "cfli-colombia-2026",
+      "category": "manual",
+      "requirement": "Write in English, French or Spanish.",
+      "sourceUrl": "https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/colombia-colombie.aspx?lang=eng",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "cfli-south-africa-2026-requirement-1",
+      "fundId": "local-cfli",
+      "programId": "cfli-south-africa-2026",
+      "category": "manual",
+      "requirement": "Fit one of the listed priorities.",
+      "sourceUrl": "https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/south-africa-afrique-du-sud.aspx?lang=eng",
+      "checkedOn": "2026-12-21",
+      "kind": "prerequisite"
     }
   ]
 }
