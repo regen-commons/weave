@@ -1,5 +1,5 @@
 ---
-name: ship
+name: ship-change
 description: Validate and commit Funding Commons or Weave changes, or push, open a pull request and carry it to merged in develop when asked. Use for explicit commit, publication or readiness requests; ordinary coding does not authorize Git publication.
 ---
 
