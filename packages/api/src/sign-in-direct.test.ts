@@ -1,5 +1,9 @@
 import assert from "node:assert/strict";
-import { test } from "node:test";
+import { once } from "node:events";
+import { createServer, type RequestListener } from "node:http";
+import type { AddressInfo, Socket } from "node:net";
+import { test, type TestContext } from "node:test";
+import { setImmediate as nextTurn } from "node:timers/promises";
 import { supabaseDirect, supabaseWarmer, SUPABASE_DIRECT_FAILURES_TO_PAUSE, SUPABASE_DIRECT_PAUSE_MS, SUPABASE_DIRECT_TIMEOUT_MS,
   SUPABASE_WARM_EVERY_MS, SUPABASE_WARM_TIMEOUT_MS } from "./sign-in-direct.ts";
 import { createSignInHandlers } from "./sign-in.ts";
@@ -294,6 +298,38 @@ test("a failed or slow health check never rejects the warm-up", async () => {
   const started = performance.now();
   await assert.doesNotReject(supabaseWarmer("https://project.example.test", "k", hanging, Date.now, 30)());
   assert.ok(performance.now() - started < 500);
+});
+
+/** A real HTTP server on this machine. How a connection is kept or closed cannot be seen through a fake `fetch`. */
+async function localServer(t: TestContext, listener: RequestListener) {
+  const server = createServer(listener).listen(0, "127.0.0.1");
+  t.after(() => { server.closeAllConnections(); server.close(); });
+  await once(server, "listening");
+  return `http://127.0.0.1:${(server.address() as AddressInfo).port}`;
+}
+
+test("the connection a warm-up opens is the one the next request uses, when the answer's body follows its headers", async t => {
+  const sockets: Socket[] = [];
+  const address = await localServer(t, (request, response) => {
+    sockets.push(request.socket);
+    response.writeHead(200, { "Content-Type": "application/json" });
+    response.flushHeaders();
+    setTimeout(() => response.end(JSON.stringify({ name: "GoTrue" })), 20);
+  });
+  await supabaseWarmer(address, "sb_publishable_synthetic")();
+  // Node offers a finished connection again one turn later. A start is always a later request than its warm-up.
+  await nextTurn();
+  await (await fetch(`${address}/auth/v1/authorize`)).arrayBuffer();
+  assert.equal(sockets.length, 2);
+  assert.ok(sockets[0] === sockets[1], "the next request opened a connection of its own");
+});
+
+test("a health check whose body never ends is given up on at the limit", async t => {
+  const address = await localServer(t, (_request, response) => { response.writeHead(200); response.write("{"); });
+  const started = performance.now();
+  await assert.doesNotReject(supabaseWarmer(address, "k", fetch, Date.now, 100)());
+  const waited = performance.now() - started;
+  assert.ok(waited >= 90 && waited < SUPABASE_WARM_TIMEOUT_MS, `gave up after ${Math.round(waited)} ms`);
 });
 
 test("a warm request opens Supabase's connection but starts no flow, sets no cookie and answers the same whatever Supabase does", async () => {

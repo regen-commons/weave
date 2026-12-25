@@ -80,7 +80,7 @@ export function supabaseDirect(bridge: string | undefined, request: typeof fetch
   };
 }
 
-/** How long the warm-up waits for Supabase's health check. Its answer is never read, so this only bounds it. */
+/** How long the warm-up waits for Supabase's health check, its body included. */
 export const SUPABASE_WARM_TIMEOUT_MS = 2_000;
 /**
  * One function instance asks Supabase at most once in this long, however many pages warm it. Node keeps an
@@ -91,8 +91,9 @@ export const SUPABASE_WARM_EVERY_MS = 3_000;
 /**
  * Opens this instance's connection to Supabase before a start needs it, so a direct start's first call does
  * not pay for it. It asks `GET /auth/v1/health` with the publishable key and nothing else: no cookie, no
- * body, nothing of any person's, and no sign-in flow. The answer is not read, its status does not matter
- * and nothing it does, or fails to do, changes a sign-in. It never rejects.
+ * body, nothing of any person's, and no sign-in flow. The answer's small body is read to its end and dropped,
+ * because cancelling one that is still arriving closes the connection this exists to open. Its content and
+ * status do not matter and nothing it does, or fails to do, changes a sign-in. It never rejects.
  *
  * Node keeps an idle connection for a few seconds, so this helps most when Sign In is warmed by a pointer
  * or keyboard reaching it, a moment before the press.
@@ -110,7 +111,7 @@ export function supabaseWarmer(supabase: string, key: string, request: typeof fe
           method: "GET", redirect: "error", credentials: "omit", cache: "no-store",
           headers: { apikey: key, Accept: "application/json" }, signal: AbortSignal.timeout(timeoutMs),
         });
-        void response.body?.cancel().catch(() => {});
+        await response.arrayBuffer();
       } catch { /* A start opens its own connection, as it always has. */ }
     })().finally(() => { pending = undefined; });
   };
