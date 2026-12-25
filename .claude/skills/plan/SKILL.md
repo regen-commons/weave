@@ -63,5 +63,5 @@ Select proof from the [check ladder](../../../AGENTS.md#checks).
 Record what changed, the checks actually run, remaining dependencies and the next
 action. Keep implementation, commit, pull request, merge, deployment and live
 verification separate; finishing one does not establish the others. Route
-authorized commits and pull requests through [ship](../ship/SKILL.md). External
+authorized commits and pull requests through [ship-change](../ship-change/SKILL.md). External
 messages and issue updates follow the user's authorization, not the plan's existence.
