@@ -546,7 +546,7 @@
               "opensOn": "2026-11-03",
               "closesOn": "2027-01-03",
               "deadlineInstant": "2027-01-03T11:00:00Z",
-              "note": "Second call closes at noon CET. Select CodeSupply in the form and validate an email address before submission. Later calls depend on remaining budget."
+              "note": "Second call closes at noon CET. Select CodeSupply in the form and validate an email address before submission. Later calls depend on remaining budget. If you need AI assistance for accessibility, keep your prompts and interactions and submit the logs with the form. Disclose any significant AI-generated code already in the codebase you build on, or expected during the project from outside the grant."
             },
             "costs": {
               "supported": [
@@ -615,6 +615,22 @@
                   "application"
                 ],
                 "note": "Application form and cutoff read; nothing entered or submitted."
+              },
+              {
+                "url": "https://nlnet.nl/propose/",
+                "fields": [
+                  "application.note"
+                ],
+                "checkedOn": "2026-12-25",
+                "note": "The form asks applicants who need AI assistance for accessibility to keep their prompts and interactions and submit the logs. It also asks about AI-generated code in the existing codebase. Nothing was entered or submitted."
+              },
+              {
+                "url": "https://nlnet.nl/foundation/policies/generativeAI/2.0/",
+                "fields": [
+                  "application.note"
+                ],
+                "checkedOn": "2026-12-25",
+                "note": "Applicants must disclose a significant amount of AI-generated code already in the codebase, or expected during the project in other ways than through the grant."
               }
             ],
             "unknowns": [
@@ -733,6 +749,16 @@
             "url": "https://nlnet.nl/propose/",
             "title": "NLnet proposal form",
             "checkedOn": "2026-12-17"
+          },
+          {
+            "url": "https://nlnet.nl/propose/",
+            "title": "NLnet proposal form",
+            "checkedOn": "2026-12-25"
+          },
+          {
+            "url": "https://nlnet.nl/foundation/policies/generativeAI/2.0/",
+            "title": "NLnet generative AI policy 2.0",
+            "checkedOn": "2026-12-25"
           }
         ],
         "researchNotes": "Official program terms checked October 29, 2026. Eligibility requires applicant-level review; closed and conditional future rounds remain labeled. Deadline timezone: CET (UTC+1). ",
@@ -39151,7 +39177,7 @@
               "opensOn": "2027-01-04",
               "closesOn": "2027-01-31",
               "deadlineInstant": null,
-              "note": "The next window runs January 4 to 31, 2027, on GMT. Later windows: May 1 to 31 and September 15 to October 15, 2027. Apply online only, in English."
+              "note": "The next window runs January 4 to 31, 2027. The deadline is based on GMT, but the pages checked give no closing hour. Later windows: May 1 to 31 and September 15 to October 15, 2027. Apply online only, in English. Cite a website or publication for the species' conservation status. For continuation funding, the earlier project must be complete and the Fund must have all required reports by the submission deadline."
             },
             "costs": {
               "supported": [],
@@ -39182,6 +39208,22 @@
                 ],
                 "note": "Sets the $25,000 cap, the species criteria and what is not funded.",
                 "checkedOn": "2026-12-21"
+              },
+              {
+                "url": "https://www.speciesconservation.org/biodiversity-nature-people/conservation-philanthropy/grants/",
+                "fields": [
+                  "application.note"
+                ],
+                "checkedOn": "2026-12-25",
+                "note": "The page lists the three 2027 windows and bases the deadline time on GMT. It gives no closing hour."
+              },
+              {
+                "url": "https://www.speciesconservation.org/biodiversity-nature-people/conservation-philanthropy/grants/application-criteria/",
+                "fields": [
+                  "application.note"
+                ],
+                "checkedOn": "2026-12-25",
+                "note": "The criteria require an English application through the online system and a website or publication for the conservation status. Continuation support needs a completed project and all required reports by the submission deadline."
               }
             ],
             "unknowns": [
@@ -39199,6 +39241,16 @@
             "url": "https://www.speciesconservation.org/biodiversity-nature-people/conservation-philanthropy/grants/application-criteria/",
             "title": "Application Criteria",
             "checkedOn": "2026-12-21"
+          },
+          {
+            "url": "https://www.speciesconservation.org/biodiversity-nature-people/conservation-philanthropy/grants/",
+            "title": "Grants",
+            "checkedOn": "2026-12-25"
+          },
+          {
+            "url": "https://www.speciesconservation.org/biodiversity-nature-people/conservation-philanthropy/grants/application-criteria/",
+            "title": "Application Criteria",
+            "checkedOn": "2026-12-25"
           }
         ],
         "researchNotes": "Three windows a year, always small grants. A community restoration project fits only if it is built around a named threatened species.",
@@ -88617,7 +88669,7 @@
               "opensOn": null,
               "closesOn": "2027-01-13",
               "deadlineInstant": "2027-01-14T01:00:00Z",
-              "note": "Proposals are due January 13, 2027 at 5:00 PM PST through a Google form. Projects run May 1, 2027 to April 30, 2028."
+              "note": "Proposals are due January 13, 2027 at 5:00 PM PST through a Google form. Projects run May 1, 2027 to April 30, 2028. Google sign-in is required. Submit the cover page form first, then the main application (Part 2), using the same email address on both. Upload the supporting documents as one PDF and the budget form as a separate Excel file. Submitted applications cannot be changed."
             },
             "costs": {
               "supported": [
@@ -88641,6 +88693,22 @@
                 "url": "https://ucanr.edu/program/sarep/small-grants-rfp-2027-2028",
                 "note": "The request gives the deadline, applicants, limits, tracks and reimbursement terms.",
                 "checkedOn": "2026-12-21"
+              },
+              {
+                "url": "https://ucanr.edu/program/sarep/small-grants-rfp-2027-2028",
+                "fields": [
+                  "application.note"
+                ],
+                "checkedOn": "2026-12-25",
+                "note": "The request requires Google sign-in, the supporting documents as one PDF and the budget form as a separate Excel file. It says submitted applications cannot be changed."
+              },
+              {
+                "url": "https://forms.gle/vDdNj1TMVczSvP8J8",
+                "fields": [
+                  "application.note"
+                ],
+                "checkedOn": "2026-12-25",
+                "note": "The cover page form links to the main application (Part 2) once it is submitted and asks for the same email address on both parts. Nothing was entered or submitted."
               }
             ],
             "unknowns": [
@@ -88658,6 +88726,16 @@
             "url": "https://ucanr.edu/",
             "title": "UC Agriculture and Natural Resources",
             "checkedOn": "2026-12-21"
+          },
+          {
+            "url": "https://ucanr.edu/program/sarep/small-grants-rfp-2027-2028",
+            "title": "UC SAREP Small Grants Program: 2027-2028",
+            "checkedOn": "2026-12-25"
+          },
+          {
+            "url": "https://forms.gle/vDdNj1TMVczSvP8J8",
+            "title": "UC SAREP Small Grant Program Application 2027-2028: cover sheet",
+            "checkedOn": "2026-12-25"
           }
         ],
         "researchNotes": "Read the full 2027-2028 request for proposals in the browser.",

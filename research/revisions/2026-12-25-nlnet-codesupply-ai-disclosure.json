@@ -1,0 +1,957 @@
+{
+  "version": 2,
+  "id": "2026-12-25-nlnet-codesupply-ai-disclosure",
+  "fundId": "local-nlnet",
+  "programId": "nlnet-codesupply-call2-2027",
+  "reviewedOn": "2026-12-25",
+  "reason": "The proposal form and AI policy 2.0 set out which AI logs and disclosures an application needs.",
+  "changedFields": [
+    "application",
+    "evidence"
+  ],
+  "changedPaths": [
+    "application.note"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 21,
+      "removed": [],
+      "added": [
+        "https://nlnet.nl/propose/",
+        "https://nlnet.nl/foundation/policies/generativeAI/2.0/"
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        5,
+        "application",
+        "note"
+      ],
+      "before": "Second call closes at noon CET. Select CodeSupply in the form and validate an email address before submission. Later calls depend on remaining budget.",
+      "after": "Second call closes at noon CET. Select CodeSupply in the form and validate an email address before submission. Later calls depend on remaining budget. If you need AI assistance for accessibility, keep your prompts and interactions and submit the logs with the form. Disclose any significant AI-generated code already in the codebase you build on, or expected during the project from outside the grant."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        5,
+        "evidence"
+      ],
+      "at": 6,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://nlnet.nl/propose/",
+          "fields": [
+            "application.note"
+          ],
+          "checkedOn": "2026-12-25",
+          "note": "The form asks applicants who need AI assistance for accessibility to keep their prompts and interactions and submit the logs. It also asks about AI-generated code in the existing codebase. Nothing was entered or submitted."
+        },
+        {
+          "url": "https://nlnet.nl/foundation/policies/generativeAI/2.0/",
+          "fields": [
+            "application.note"
+          ],
+          "checkedOn": "2026-12-25",
+          "note": "Applicants must disclose a significant amount of AI-generated code already in the codebase, or expected during the project in other ways than through the grant."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 22,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://nlnet.nl/propose/",
+          "title": "NLnet proposal form",
+          "checkedOn": "2026-12-25"
+        },
+        {
+          "url": "https://nlnet.nl/foundation/policies/generativeAI/2.0/",
+          "title": "NLnet generative AI policy 2.0",
+          "checkedOn": "2026-12-25"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "02d5f8a0777f026f7fb6d2764b65915f1084bb835acca44f6527bb32df0275ec",
+  "sources": [
+    {
+      "url": "https://nlnet.nl/propose/",
+      "title": "NLnet proposal form",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "url": "https://nlnet.nl/foundation/policies/generativeAI/2.0/",
+      "title": "NLnet generative AI policy 2.0",
+      "checkedOn": "2026-12-25"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        0,
+        "enrichment",
+        "programs",
+        5
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Second call closes at noon CET. Select CodeSupply in the form and validate an email address before submission. Later calls depend on remaining budget.",
+          "after": "Second call closes at noon CET. Select CodeSupply in the form and validate an email address before submission. Later calls depend on remaining budget. If you need AI assistance for accessibility, keep your prompts and interactions and submit the logs with the form. Disclose any significant AI-generated code already in the codebase you build on, or expected during the project from outside the grant."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 6,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://nlnet.nl/propose/",
+              "fields": [
+                "application.note"
+              ],
+              "checkedOn": "2026-12-25",
+              "note": "The form asks applicants who need AI assistance for accessibility to keep their prompts and interactions and submit the logs. It also asks about AI-generated code in the existing codebase. Nothing was entered or submitted."
+            },
+            {
+              "url": "https://nlnet.nl/foundation/policies/generativeAI/2.0/",
+              "fields": [
+                "application.note"
+              ],
+              "checkedOn": "2026-12-25",
+              "note": "Applicants must disclose a significant amount of AI-generated code already in the codebase, or expected during the project in other ways than through the grant."
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "84fc8b950c5757cc67238ad379e5657b222530cad60bed6554b2ebe22f8f55ca",
+      "afterSha256": "5e8e62c3be60628f23b01559c8d48047fb8291f50d6cf501888c36a466557723"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        0,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 22,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://nlnet.nl/propose/",
+              "title": "NLnet proposal form",
+              "checkedOn": "2026-12-25"
+            },
+            {
+              "url": "https://nlnet.nl/foundation/policies/generativeAI/2.0/",
+              "title": "NLnet generative AI policy 2.0",
+              "checkedOn": "2026-12-25"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "d2f66f0d94c2028e9322cd606ccfb3913ccc20f6ecddcee83a8b13e397631d6d",
+      "afterSha256": "f691297e1d126a7755091e9f4652ac125c4a4e2b0247c1755979724c6c9ba349"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/supplemental-funders.json": "3487846bd6a6dddb4ec378ab53b4985fa48886fbf1cc3de88965678ee36b4952"
+  },
+  "expectedFundSha256": "efab0c476df17b0603d840945e733c5f13daf777c62ed56822c3d5558e61aeef",
+  "priorFundRecord": {
+    "id": "local-nlnet",
+    "name": "NLnet Foundation",
+    "displayName": "NLnet Foundation",
+    "program": "Restack: second call, January 2027",
+    "description": "Open internet infrastructure development with open outputs and a European dimension.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Open source",
+      "Digital public infrastructure"
+    ],
+    "regions": [],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://nlnet.nl/restack/",
+    "evidenceUrl": "https://nlnet.nl/restack/",
+    "additionalSources": [
+      "https://nlnet.nl/restack/eligibility/",
+      "https://nlnet.nl/news/2026/20261020-AI-policy.html",
+      "https://nlnet.nl/fediversity/",
+      "https://nlnet.nl/taler/",
+      "https://nlnet.nl/taler/faq/index.html",
+      "https://nlnet.nl/commonsfund/",
+      "https://nlnet.nl/news/2026/20261103-call.html",
+      "https://nlnet.nl/restack/guideforapplicants/",
+      "https://nlnet.nl/foundation/policies/generativeAI/2.0/",
+      "https://nlnet.nl/restack/faq/",
+      "https://nlnet.nl/news/2026/20260903-call.html",
+      "https://nlnet.nl/restack/",
+      "https://nlnet.nl/codesupply/",
+      "https://nlnet.nl/codesupply/guideforapplicants/",
+      "https://nlnet.nl/codesupply/eligibility/",
+      "https://nlnet.nl/codesupply/faq/",
+      "https://nlnet.nl/foundation/policies/generativeAI/2.0/",
+      "https://nlnet.nl/foundation/",
+      "https://nlnet.nl/propose/",
+      "https://nlnet.nl/restack/",
+      "https://nlnet.nl/propose/"
+    ],
+    "sourceUrl": "https://nlnet.nl/restack/",
+    "access": "open",
+    "accessDetail": "Choose Restack in the NLnet proposal form and validate your email with a token before submitting. The second call closes January 3, 2027 at noon CET.",
+    "amount": "First proposals: EUR 5,000 to EUR 50,000. After successfully concluded projects, a proposal may request up to EUR 150,000; the lifetime cap is EUR 500,000 per person or organisation. EUR 7 million is the programme pool, not an award.",
+    "timing": "Choose Restack in the NLnet proposal form and validate your email with a token before submitting. The second call closes January 3, 2027 at noon CET.",
+    "deadlineDate": "2027-01-03",
+    "deadlineInstant": "2027-01-03T11:00:00Z",
+    "verifiedOn": "2026-10-29",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "priority-2026-10-29",
+      "candidateId": "nlnet-restack",
+      "upstreamRecordId": null,
+      "aliases": "NLnet, NGI Zero"
+    },
+    "enrichment": {
+      "sourceRecordId": "local-nlnet",
+      "researchedOn": "2026-10-29",
+      "name": "NLnet Foundation",
+      "summary": "Open internet infrastructure development with open outputs and a European dimension.",
+      "themes": [
+        "Open source",
+        "Digital public infrastructure"
+      ],
+      "regions": [],
+      "programs": [
+        {
+          "id": "nlnet-restack",
+          "name": "Restack: first call 2026",
+          "instrument": "grant",
+          "focus": [
+            "Open source",
+            "Digital public infrastructure"
+          ],
+          "beneficiaries": [
+            "Users and developers of open internet infrastructure"
+          ],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "European dimension required; exceptional quality plus unique expertise can justify proposals outside eligible countries. Named countries are verified examples, not exhaustive eligibility lists.  Applicant scope: Any person category, subject to a strong European dimension and stated funding-share/exception rules. Work scope: Open internet infrastructure with a European dimension; no exhaustive work-country list captured.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Individuals",
+              "Organizations"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Open outputs; strong European dimension. Standard route: Horizon Europe-eligible team members receive at least 60% of funds.",
+              "October 20 AI policy: no generative-AI proposal writing except accessibility support; project-development LLM/diffusion use limited to read-only."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "EUR",
+            "min": 5000,
+            "max": 50000,
+            "durationMonths": null,
+            "basis": "historical",
+            "note": "Per proposal; EUR 7 million is the programme pool, not an award."
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://nlnet.nl/restack/",
+            "opensOn": "2026-09-03",
+            "closesOn": "2026-11-03",
+            "deadlineInstant": "2026-11-03T11:00:00Z",
+            "note": "Official first-call announcement gives November 3, 2026 at noon CET. That cutoff has passed; the distinct January 2027 second call already exists in the catalog and is retained."
+          },
+          "costs": {
+            "supported": [
+              "Development, testing, security, documentation, accessibility and essential infrastructure"
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "focus",
+                "beneficiaries",
+                "geography",
+                "applicants",
+                "application",
+                "award",
+                "costs"
+              ],
+              "url": "https://nlnet.nl/restack/",
+              "note": "Official program overview; supports stated terms only, with missing terms and source conflicts retained below. Supplementary evidence narrows particular fields.",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "fields": [
+                "applicants",
+                "geography",
+                "costs"
+              ],
+              "url": "https://nlnet.nl/restack/eligibility/",
+              "note": "Geographic conditions and eligible work.",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "fields": [
+                "applicants"
+              ],
+              "url": "https://nlnet.nl/news/2026/20261020-AI-policy.html",
+              "note": "Read current AI and code-provenance conditions before applying.",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "url": "https://nlnet.nl/news/2026/20260903-call.html",
+              "checkedOn": "2026-12-03",
+              "fields": [
+                "application",
+                "unknowns",
+                "award.basis"
+              ],
+              "note": "Official first-call announcement gives November 3, 2026 at noon CET. That cutoff has passed; the distinct January 2027 second call already exists in the catalog and is retained."
+            },
+            {
+              "url": "https://nlnet.nl/restack/",
+              "checkedOn": "2026-12-03",
+              "fields": [
+                "application",
+                "unknowns",
+                "award.basis"
+              ],
+              "note": "Official first-call announcement gives November 3, 2026 at noon CET. That cutoff has passed; the distinct January 2027 second call already exists in the catalog and is retained."
+            }
+          ],
+          "unknowns": [
+            "Fiscal sponsorship terms",
+            "Project-specific geographic exception",
+            "This application period is closed. Published eligibility and award terms are historical; any later round needs its own review."
+          ]
+        },
+        {
+          "id": "nlnet-fediversity-final",
+          "name": "NGI Fediversity: final call",
+          "instrument": "grant",
+          "focus": [
+            "Reproducible hosting",
+            "Fediverse"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "No exhaustive applicant or work-country eligibility list established.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Open-source results advancing the Fediversity hosting stack"
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "EUR",
+            "min": 5000,
+            "max": 50000,
+            "durationMonths": null,
+            "basis": "historical",
+            "note": ""
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://nlnet.nl/fediversity/",
+            "opensOn": null,
+            "closesOn": "2026-08-01",
+            "deadlineInstant": null,
+            "note": "Final call closed August 1, 2026; project delivery continuing into 2027 does not mean applications remain open."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "focus",
+                "application",
+                "applicants",
+                "award"
+              ],
+              "url": "https://nlnet.nl/fediversity/",
+              "note": "Official program evidence for the stated terms; limits and source conflicts remain in application notes and unknowns.",
+              "checkedOn": "2026-10-29"
+            }
+          ],
+          "unknowns": [
+            "Any successor intake and applicant-specific geographic restrictions",
+            "Fiscal sponsorship not established"
+          ]
+        },
+        {
+          "id": "nlnet-taler-final",
+          "name": "NGI TALER: final call",
+          "instrument": "grant",
+          "focus": [
+            "Privacy-preserving payments",
+            "GNU Taler"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "No exhaustive applicant or work-country eligibility list established.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Free and open-source results advancing GNU Taler; cumulative applicant ceiling EUR 60,000"
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "EUR",
+            "min": 5000,
+            "max": 50000,
+            "durationMonths": null,
+            "basis": "historical",
+            "note": ""
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://nlnet.nl/taler/",
+            "opensOn": null,
+            "closesOn": "2026-08-01",
+            "deadlineInstant": null,
+            "note": "Final call closed August 1, 2026. Delivery schedule extension is not an intake extension."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "focus",
+                "application",
+                "applicants",
+                "award"
+              ],
+              "url": "https://nlnet.nl/taler/",
+              "note": "Official program evidence for the stated terms; limits and source conflicts remain in application notes and unknowns.",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "fields": [
+                "application"
+              ],
+              "url": "https://nlnet.nl/taler/faq/index.html",
+              "note": "Supplementary official context; see application notes for the source comparison.",
+              "checkedOn": "2026-10-29"
+            }
+          ],
+          "unknowns": [
+            "Successor intake and applicant-specific geographic restrictions",
+            "Fiscal sponsorship not established"
+          ]
+        },
+        {
+          "id": "nlnet-commons-final",
+          "name": "NGI Zero Commons Fund: final call",
+          "instrument": "grant",
+          "focus": [
+            "Open internet",
+            "Digital commons"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "No exhaustive applicant or work-country eligibility list established.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [],
+            "fiscalSponsorship": "unknown",
+            "requirements": [],
+            "exclusions": []
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "historical",
+            "note": ""
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://nlnet.nl/commonsfund/",
+            "opensOn": null,
+            "closesOn": "2026-06-01",
+            "deadlineInstant": null,
+            "note": "Thirteenth and final call closed June 1, 2026. Existing Restack record is a different program."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "focus",
+                "application"
+              ],
+              "url": "https://nlnet.nl/commonsfund/",
+              "note": "Official program evidence for the stated terms; limits and source conflicts remain in application notes and unknowns.",
+              "checkedOn": "2026-10-29"
+            }
+          ],
+          "unknowns": [
+            "Historical award and applicant restrictions not re-established in this pass",
+            "Fiscal sponsorship not established"
+          ]
+        },
+        {
+          "id": "nlnet-restack-call2-2027",
+          "name": "Restack: second call, January 2027",
+          "instrument": "grant",
+          "focus": [
+            "Open source",
+            "Digital public infrastructure"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Strong European dimension required. The usual route is for team members from Horizon Europe-eligible countries to receive at least 60% of the funds; a project of exceptional quality whose proposer holds unique technical expertise can qualify otherwise. No exhaustive work-country list is published.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Individuals",
+              "Organizations"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Research and development as the primary objective, with open-access scientific outcomes and software or hardware published in its entirety under a recognised open source licence. Proposals are written in English.",
+              "Strong European dimension under the published funding-share or exceptional-expertise rules.",
+              "First proposals range from EUR 5,000 to EUR 50,000. Requests above EUR 50,000, up to EUR 150,000, must follow successfully concluded Restack or equivalent projects.",
+              "Generative AI policy 2.0: no generative AI in writing proposals except where needed for accessibility, which must be disclosed; project development may use generative AI only read-only."
+            ],
+            "exclusions": [
+              "Generative AI projects are out of scope unless already used by over one million active human users and directly relevant to the stack.",
+              "Consortium partners and their staff, companies NLnet has invested in, and review committee members with their employers, co-workers and relatives cannot apply."
+            ]
+          },
+          "award": {
+            "currency": "EUR",
+            "min": 5000,
+            "max": 50000,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "First proposals: EUR 5,000 to EUR 50,000. After successfully concluded projects, a proposal may request up to EUR 150,000; the lifetime cap is EUR 500,000 per person or organisation. EUR 7 million is the programme pool, not an award."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://nlnet.nl/restack/",
+            "opensOn": "2026-11-03",
+            "closesOn": "2027-01-03",
+            "deadlineInstant": "2027-01-03T11:00:00Z",
+            "note": "Choose Restack in the NLnet proposal form and validate your email with a token before submitting. The second call closes January 3, 2027 at noon CET."
+          },
+          "costs": {
+            "supported": [
+              "Open source software and open hardware design and development, testing and continuous integration, security proofs and audits, documentation, usability and inclusive design, standardisation, project management, and out-of-pocket costs for essential infrastructure, when cost-effective and clearly linked to the project."
+            ],
+            "excluded": [
+              "Costs of AI usage are not reimbursed.",
+              "Facilities and administrative costs are generally ineligible; where allowed, they are capped at 25%."
+            ]
+          },
+          "evidence": [
+            {
+              "url": "https://nlnet.nl/restack/",
+              "fields": [
+                "focus",
+                "application",
+                "award",
+                "applicants"
+              ],
+              "note": "Second call opened November 3, 2026 and is listed as open; standard award range, programme pool and generative AI project scope.",
+              "checkedOn": "2026-11-15"
+            },
+            {
+              "url": "https://nlnet.nl/news/2026/20261103-call.html",
+              "fields": [
+                "application"
+              ],
+              "note": "Dated call announcement: deadline January 3, 2027 at 12:00 (noon) CET.",
+              "checkedOn": "2026-11-15"
+            },
+            {
+              "url": "https://nlnet.nl/restack/eligibility/",
+              "fields": [
+                "geography",
+                "applicants",
+                "costs"
+              ],
+              "note": "European dimension, the 60% funding-share route, the exceptional-expertise route and eligible activities.",
+              "checkedOn": "2026-11-15"
+            },
+            {
+              "url": "https://nlnet.nl/restack/guideforapplicants/",
+              "fields": [
+                "applicants",
+                "award"
+              ],
+              "note": "English proposals, research and development objective, open outputs, follow-on award conditions, per-proposal and lifetime caps, and excluded parties.",
+              "checkedOn": "2026-11-15"
+            },
+            {
+              "url": "https://nlnet.nl/foundation/policies/generativeAI/2.0/",
+              "fields": [
+                "applicants",
+                "costs"
+              ],
+              "note": "Generative AI policy 2.0: proposal writing, read-only use in development and ineligible AI costs.",
+              "checkedOn": "2026-11-15"
+            },
+            {
+              "url": "https://nlnet.nl/news/2026/20261020-AI-policy.html",
+              "fields": [
+                "applicants"
+              ],
+              "note": "Policy announcement: applies to calls whose deadline falls after October 20, 2026.",
+              "checkedOn": "2026-11-15"
+            },
+            {
+              "url": "https://nlnet.nl/restack/faq/",
+              "fields": [
+                "application",
+                "award",
+                "costs"
+              ],
+              "note": "First-proposal range, no deadline postponement, and the cap on facilities and administrative costs.",
+              "checkedOn": "2026-11-15"
+            },
+            {
+              "url": "https://nlnet.nl/restack/",
+              "fields": [
+                "application.note",
+                "application.closesOn",
+                "application.deadlineInstant"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "The second call closes at noon CET on January 3."
+            },
+            {
+              "url": "https://nlnet.nl/propose/",
+              "fields": [
+                "application.note"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "Email validation is required before submission."
+            }
+          ],
+          "unknowns": [
+            "Fiscal sponsorship terms.",
+            "Project duration is set per proposal; the FAQ's default expectation of completion within 12 months is not a fixed term.",
+            "How the exceptional-expertise route on the eligibility page and the FAQ's unique-contribution test apply to a specific project.",
+            "The FAQ's advice on disclosing AI-assisted proposal text is looser than policy 2.0; the policy is the stricter source."
+          ]
+        },
+        {
+          "id": "nlnet-codesupply-call2-2027",
+          "name": "CodeSupply: second call, January 2027",
+          "instrument": "grant",
+          "focus": [
+            "Open source",
+            "Software supply chain security",
+            "Software packaging metadata"
+          ],
+          "beneficiaries": [
+            "Users and maintainers of open internet infrastructure"
+          ],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Strong European dimension required. The usual route allocates at least 60% of funding to team members from Horizon Europe-eligible countries. Exceptional quality and unique technical expertise can support an exception. No exhaustive work-country list is stated.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Individuals",
+              "Formal and informal organizations"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "English proposal for research and development advancing CodeSupply; scientific results open access and all software and hardware under recognized open source licenses.",
+              "Meet the European-dimension rule. Minors need guardian consent before further negotiations.",
+              "Generative AI cannot write proposals or evaluation answers, except disclosed accessibility assistance. Funded work permits only transparent read-only GenAI use; disclose significant pre-existing AI-generated code."
+            ],
+            "exclusions": [
+              "Consortium partners and staff, NLnet-invested companies, and review committee members, employers, coworkers and relatives are excluded under the conflict rules."
+            ]
+          },
+          "award": {
+            "currency": "EUR",
+            "min": 5000,
+            "max": 50000,
+            "durationMonths": 12,
+            "basis": "current_offer",
+            "note": "First-proposal range. Above EUR 50,000 requires successfully completed earlier work; EUR 60,000 maximum per proposal and per recipient across CodeSupply. EUR 400,000 is the programme pool. Milestone payments follow delivery, with no advance; twelve months is the default, with exceptions."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://nlnet.nl/propose/",
+            "opensOn": "2026-11-03",
+            "closesOn": "2027-01-03",
+            "deadlineInstant": "2027-01-03T11:00:00Z",
+            "note": "Second call closes at noon CET. Select CodeSupply in the form and validate an email address before submission. Later calls depend on remaining budget."
+          },
+          "costs": {
+            "supported": [
+              "Cost-effective R&D, open software/hardware, testing, security audits, documentation, accessibility, standards, relevant events, project management and essential infrastructure."
+            ],
+            "excluded": [
+              "AI usage costs; work completed before the grant; facilities and administration except approved exceptions capped at 25%."
+            ]
+          },
+          "evidence": [
+            {
+              "url": "https://nlnet.nl/codesupply/",
+              "checkedOn": "2026-11-30",
+              "fields": [
+                "name",
+                "focus",
+                "beneficiaries",
+                "application",
+                "award"
+              ],
+              "note": "Second call dates, scope and first-proposal range."
+            },
+            {
+              "url": "https://nlnet.nl/codesupply/guideforapplicants/",
+              "checkedOn": "2026-11-30",
+              "fields": [
+                "applicants",
+                "award"
+              ],
+              "note": "Binding application guide: open outputs, review, award caps and conflicts."
+            },
+            {
+              "url": "https://nlnet.nl/codesupply/eligibility/",
+              "checkedOn": "2026-11-30",
+              "fields": [
+                "geography",
+                "applicants",
+                "costs"
+              ],
+              "note": "Eligible work, European dimension, exception and minors."
+            },
+            {
+              "url": "https://nlnet.nl/codesupply/faq/",
+              "checkedOn": "2026-11-30",
+              "fields": [
+                "applicants",
+                "award",
+                "costs",
+                "unknowns"
+              ],
+              "note": "Individuals and informal groups, milestone payments, duration and cost exclusions. Fiscal sponsorship not specified."
+            },
+            {
+              "url": "https://nlnet.nl/foundation/policies/generativeAI/2.0/",
+              "checkedOn": "2026-11-30",
+              "fields": [
+                "applicants",
+                "costs"
+              ],
+              "note": "Version 2.0 applies to proposals and funded work."
+            },
+            {
+              "url": "https://nlnet.nl/propose/",
+              "checkedOn": "2026-11-30",
+              "fields": [
+                "application"
+              ],
+              "note": "Application form and cutoff read; nothing entered or submitted."
+            }
+          ],
+          "unknowns": [
+            "Fiscal sponsorship terms are not specified. Geographic exceptions, actual award and final delivery dates need individual review. Remaining budget is unknown.",
+            "The FAQ requests disclosure when AI writes proposal text, while the dated GenAI policy prohibits it except for accessibility. This record follows policy version 2.0; disclosure alone is not permission."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://nlnet.nl/restack/",
+          "title": "Restack — first call 2026",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://nlnet.nl/restack/eligibility/",
+          "title": "Restack eligibility",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://nlnet.nl/news/2026/20261020-AI-policy.html",
+          "title": "NLnet generative AI policy update",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://nlnet.nl/fediversity/",
+          "title": "NGI Fediversity — final call closed",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://nlnet.nl/taler/",
+          "title": "NGI TALER — final call closed",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://nlnet.nl/taler/faq/index.html",
+          "title": "NGI TALER — final call closed — supplementary official evidence",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://nlnet.nl/commonsfund/",
+          "title": "NGI Zero Commons Fund — final call closed",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://nlnet.nl/news/2026/20261103-call.html",
+          "title": "Restack second call announcement, November 3, 2026",
+          "checkedOn": "2026-11-15"
+        },
+        {
+          "url": "https://nlnet.nl/restack/guideforapplicants/",
+          "title": "Restack guide for applicants",
+          "checkedOn": "2026-11-15"
+        },
+        {
+          "url": "https://nlnet.nl/foundation/policies/generativeAI/2.0/",
+          "title": "NLnet generative AI policy 2.0",
+          "checkedOn": "2026-11-15"
+        },
+        {
+          "url": "https://nlnet.nl/restack/faq/",
+          "title": "Restack frequently asked questions",
+          "checkedOn": "2026-11-15"
+        },
+        {
+          "url": "https://nlnet.nl/news/2026/20260903-call.html",
+          "title": "Restack: first call 2026: freshness review",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://nlnet.nl/restack/",
+          "title": "Restack: first call 2026: freshness review",
+          "checkedOn": "2026-12-03"
+        },
+        {
+          "url": "https://nlnet.nl/codesupply/",
+          "title": "NLnet CodeSupply: call",
+          "checkedOn": "2026-11-30"
+        },
+        {
+          "url": "https://nlnet.nl/codesupply/guideforapplicants/",
+          "title": "NLnet CodeSupply: guide",
+          "checkedOn": "2026-11-30"
+        },
+        {
+          "url": "https://nlnet.nl/codesupply/eligibility/",
+          "title": "NLnet CodeSupply: eligibility",
+          "checkedOn": "2026-11-30"
+        },
+        {
+          "url": "https://nlnet.nl/codesupply/faq/",
+          "title": "NLnet CodeSupply: faq",
+          "checkedOn": "2026-11-30"
+        },
+        {
+          "url": "https://nlnet.nl/foundation/policies/generativeAI/2.0/",
+          "title": "NLnet CodeSupply: ai",
+          "checkedOn": "2026-11-30"
+        },
+        {
+          "url": "https://nlnet.nl/foundation/",
+          "title": "NLnet CodeSupply: identity",
+          "checkedOn": "2026-11-30"
+        },
+        {
+          "url": "https://nlnet.nl/propose/",
+          "title": "NLnet CodeSupply: apply",
+          "checkedOn": "2026-11-30"
+        },
+        {
+          "url": "https://nlnet.nl/restack/",
+          "title": "NLnet Restack, second call",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://nlnet.nl/propose/",
+          "title": "NLnet proposal form",
+          "checkedOn": "2026-12-17"
+        }
+      ],
+      "researchNotes": "Official program terms checked October 29, 2026. Eligibility requires applicant-level review; closed and conditional future rounds remain labeled. Deadline timezone: CET (UTC+1). ",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Open source",
+        "Digital public infrastructure"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://nlnet.nl/restack/",
+          "note": "Official program focus.",
+          "checkedOn": "2026-10-29"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "nlnet-restack-call2-2027"
+  }
+}

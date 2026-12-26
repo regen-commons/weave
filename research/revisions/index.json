@@ -555,6 +555,21 @@
       "id": "2026-12-22-echoing-green-2027-entry",
       "path": "research/revisions/2026-12-22-echoing-green-2027-entry.json",
       "sha256": "e4b449fb85603fb294b7097ddeff250420c7027a57cc86555de8093fa0e8ede6"
+    },
+    {
+      "id": "2026-12-25-uc-sarep-application-steps",
+      "path": "research/revisions/2026-12-25-uc-sarep-application-steps.json",
+      "sha256": "7f593d60dc0b16e0462515e22c9179633e2e38533c4b094ba4970e0bc5e69d1b"
+    },
+    {
+      "id": "2026-12-25-nlnet-codesupply-ai-disclosure",
+      "path": "research/revisions/2026-12-25-nlnet-codesupply-ai-disclosure.json",
+      "sha256": "970a92d753fb14e4bbca8811e03a1b452247b864161d33e0f5a5c73dbf7be508"
+    },
+    {
+      "id": "2026-12-25-mbz-species-january-2027-requirements",
+      "path": "research/revisions/2026-12-25-mbz-species-january-2027-requirements.json",
+      "sha256": "9e659317f6517514ed6818383505cacbe1688f9cfb50fb472a9ae4cd249b10c3"
     }
   ]
 }
