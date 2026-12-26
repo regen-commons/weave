@@ -1,0 +1,672 @@
+{
+  "version": 2,
+  "id": "2026-12-24-freshness-015",
+  "fundId": "local-international-visegrad-fund",
+  "programId": "visegrad-grants-february-2027",
+  "reviewedOn": "2026-12-24",
+  "reason": "The fund’s 2027 guidelines set noon CET for submission. The dated call and the general registration rule differ by a day.",
+  "changedFields": [
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.deadlineInstant",
+    "application.note",
+    "unknowns"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 3,
+      "removed": [],
+      "added": [
+        "https://www.visegradfund.org/visegrad-grants-apply",
+        "https://www.visegradfund.org/api/download?name=Grant+Guidelines_2027_FINAL.pdf&url=https%3A%2F%2Fdata.eu.cntmbr.com%2Fvisegrad%2Fvisegrad%2F120d0425-1e9c-48b4-a6bb-0c67bb421768.pdf"
+      ]
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Opens January 1, 2027 at noon and closes February 1, 2027 at noon. The timezone is not stated. Results are due April 30. Later rounds close on June 1 and October 1.",
+      "after": "The call lists January 1, 2027 at noon for opening and February 1 at noon CET for submission. Register each application with a valid email address in My Visegrad. Consultations end 14 days before the deadline. Results are scheduled for April 30. Later rounds close June 1 and October 1."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Opens January 1, 2027 at noon and closes February 1, 2027 at noon. The timezone is not stated. Results are due April 30. Later rounds close on June 1 and October 1.",
+      "after": "The call lists January 1, 2027 at noon for opening and February 1 at noon CET for submission. Register each application with a valid email address in My Visegrad. Consultations end 14 days before the deadline. Results are scheduled for April 30. Later rounds close June 1 and October 1."
+    },
+    {
+      "keys": [
+        "deadlineInstant"
+      ],
+      "before": null,
+      "after": "2027-02-01T11:00:00Z"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "deadlineInstant"
+      ],
+      "before": null,
+      "after": "2027-02-01T11:00:00Z"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Opens January 1, 2027 at noon and closes February 1, 2027 at noon. The timezone is not stated. Results are due April 30. Later rounds close on June 1 and October 1.",
+      "after": "The call lists January 1, 2027 at noon for opening and February 1 at noon CET for submission. Register each application with a valid email address in My Visegrad. Consultations end 14 days before the deadline. Results are scheduled for April 30. Later rounds close June 1 and October 1."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.visegradfund.org/visegrad-grants-apply",
+          "fields": [
+            "application.note",
+            "application.deadlineInstant",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "The fund’s 2027 guidelines set noon CET for submission. The dated call and the general registration rule differ by a day."
+        },
+        {
+          "url": "https://www.visegradfund.org/api/download?name=Grant+Guidelines_2027_FINAL.pdf&url=https%3A%2F%2Fdata.eu.cntmbr.com%2Fvisegrad%2Fvisegrad%2F120d0425-1e9c-48b4-a6bb-0c67bb421768.pdf",
+          "fields": [
+            "application.note",
+            "application.deadlineInstant",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "The fund’s 2027 guidelines set noon CET for submission. The dated call and the general registration rule differ by a day."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "unknowns"
+      ],
+      "at": 0,
+      "removed": [
+        "No maximum grant is stated on the page. The 2027 guideline PDF was not read."
+      ],
+      "added": [
+        "The January 1 opening has no time zone. The guidelines say registration starts 30 days before the deadline. Check the portal if it is unavailable on January 1.",
+        "No maximum grant was confirmed."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 4,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.visegradfund.org/visegrad-grants-apply",
+          "title": "Visegrad Grants",
+          "checkedOn": "2026-12-24"
+        },
+        {
+          "url": "https://www.visegradfund.org/api/download?name=Grant+Guidelines_2027_FINAL.pdf&url=https%3A%2F%2Fdata.eu.cntmbr.com%2Fvisegrad%2Fvisegrad%2F120d0425-1e9c-48b4-a6bb-0c67bb421768.pdf",
+          "title": "Visegrad Grants: February 2027 deadline (guidelines)",
+          "checkedOn": "2026-12-24"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "608435199a45d82e31cf6eb025315032d797271d7da88d1d6b8da1050722668f",
+  "sources": [
+    {
+      "url": "https://www.visegradfund.org/visegrad-grants-apply",
+      "title": "Visegrad Grants",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "url": "https://www.visegradfund.org/api/download?name=Grant+Guidelines_2027_FINAL.pdf&url=https%3A%2F%2Fdata.eu.cntmbr.com%2Fvisegrad%2Fvisegrad%2F120d0425-1e9c-48b4-a6bb-0c67bb421768.pdf",
+      "title": "Visegrad Grants: February 2027 deadline (guidelines)",
+      "checkedOn": "2026-12-24"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        229,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "deadlineInstant"
+          ],
+          "before": null,
+          "after": "2027-02-01T11:00:00Z"
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Opens January 1, 2027 at noon and closes February 1, 2027 at noon. The timezone is not stated. Results are due April 30. Later rounds close on June 1 and October 1.",
+          "after": "The call lists January 1, 2027 at noon for opening and February 1 at noon CET for submission. Register each application with a valid email address in My Visegrad. Consultations end 14 days before the deadline. Results are scheduled for April 30. Later rounds close June 1 and October 1."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 1,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.visegradfund.org/visegrad-grants-apply",
+              "fields": [
+                "application.note",
+                "application.deadlineInstant",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "The fund’s 2027 guidelines set noon CET for submission. The dated call and the general registration rule differ by a day."
+            },
+            {
+              "url": "https://www.visegradfund.org/api/download?name=Grant+Guidelines_2027_FINAL.pdf&url=https%3A%2F%2Fdata.eu.cntmbr.com%2Fvisegrad%2Fvisegrad%2F120d0425-1e9c-48b4-a6bb-0c67bb421768.pdf",
+              "fields": [
+                "application.note",
+                "application.deadlineInstant",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "The fund’s 2027 guidelines set noon CET for submission. The dated call and the general registration rule differ by a day."
+            }
+          ]
+        },
+        {
+          "keys": [
+            "unknowns"
+          ],
+          "at": 0,
+          "removed": [
+            "No maximum grant is stated on the page. The 2027 guideline PDF was not read."
+          ],
+          "added": [
+            "The January 1 opening has no time zone. The guidelines say registration starts 30 days before the deadline. Check the portal if it is unavailable on January 1.",
+            "No maximum grant was confirmed."
+          ]
+        }
+      ],
+      "beforeSha256": "ee0ba6f2127f14174011b1042c9b7bb49a7822b68ef04d43641b102a7ae893a3",
+      "afterSha256": "90cf54df8953c2f39bfd6e4bcca50b4f5b6b2e9f63d9e6edfb5408aaede7809c"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        229,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 4,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.visegradfund.org/visegrad-grants-apply",
+              "title": "Visegrad Grants",
+              "checkedOn": "2026-12-24"
+            },
+            {
+              "url": "https://www.visegradfund.org/api/download?name=Grant+Guidelines_2027_FINAL.pdf&url=https%3A%2F%2Fdata.eu.cntmbr.com%2Fvisegrad%2Fvisegrad%2F120d0425-1e9c-48b4-a6bb-0c67bb421768.pdf",
+              "title": "Visegrad Grants: February 2027 deadline (guidelines)",
+              "checkedOn": "2026-12-24"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "d8ed0499c1e25048ca9d408ff57953ddfa43d775459ddaf4e5e4577ce0d7778a",
+      "afterSha256": "106913948d2dbd55606c99b74bc85aee4848f219b8cbb70a896f024b2bfb62d8"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/supplemental-funders.json": "95c53f5bf0a62ea69122e8d653ffe07345a266e0b5fc164ced0b4e9b969905c5"
+  },
+  "expectedFundSha256": "d789a13ddbcf85be4b1508526577ffb572f77f1bd315012ae03275a2a713dec6",
+  "priorFundRecord": {
+    "id": "local-international-visegrad-fund",
+    "name": "International Visegrad Fund",
+    "displayName": "International Visegrad Fund",
+    "program": "Visegrad Grants: February 2027 deadline",
+    "description": "Fund of the Czech, Hungarian, Polish and Slovak governments. It supports cross-border projects by organisations in Central Europe and its eastern and southern neighbours.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Community & economic development",
+      "Education & digital skills",
+      "Education & childhood development",
+      "Governance & civic engagement",
+      "Arts & culture",
+      "Climate & environment"
+    ],
+    "regions": [
+      "Europe"
+    ],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://www.visegradfund.org/",
+    "evidenceUrl": "https://www.visegradfund.org/visegrad-grants-apply",
+    "additionalSources": [
+      "https://www.visegradfund.org/visegrad-plus-grants-apply",
+      "https://www.visegradfund.org/strategic-grants-apply",
+      "https://www.visegradfund.org/v4-gen-apply"
+    ],
+    "sourceUrl": "https://www.visegradfund.org/visegrad-grants-apply",
+    "access": "future",
+    "accessDetail": "Opens January 1, 2027 at noon and closes February 1, 2027 at noon. The timezone is not stated. Results are due April 30. Later rounds close on June 1 and October 1.",
+    "amount": "Covers up to 100% of costs, including 15% for overheads, for up to 18 months.",
+    "timing": "Opens January 1, 2027 at noon and closes February 1, 2027 at noon. The timezone is not stated. Results are due April 30. Later rounds close on June 1 and October 1.",
+    "deadlineDate": "2027-02-01",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-12-21",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "targeted-discovery-2026-12-21",
+      "candidateId": "international-visegrad-fund",
+      "upstreamRecordId": null,
+      "aliases": ""
+    },
+    "enrichment": {
+      "sourceRecordId": "local-international-visegrad-fund",
+      "researchedOn": "2026-12-21",
+      "name": "International Visegrad Fund",
+      "summary": "Fund of the Czech, Hungarian, Polish and Slovak governments. It supports cross-border projects by organisations in Central Europe and its eastern and southern neighbours.",
+      "themes": [
+        "Community & economic development",
+        "Education & digital skills",
+        "Education & childhood development",
+        "Governance & civic engagement",
+        "Arts & culture",
+        "Climate & environment"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "programs": [
+        {
+          "id": "visegrad-grants-february-2027",
+          "name": "Visegrad Grants: February 2027 deadline",
+          "instrument": "grant",
+          "focus": [
+            "Education",
+            "Regional development",
+            "Environment"
+          ],
+          "beneficiaries": [
+            "Communities in Central Europe"
+          ],
+          "geography": {
+            "workCountries": [
+              "CZ",
+              "HU",
+              "PL",
+              "SK"
+            ],
+            "applicantCountries": [],
+            "scope": "Cross-border projects in the Visegrad countries.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Organisations"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Work with partners from at least three Visegrad countries. Two neighbouring countries are enough for projects within 40 km of their border."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": 18,
+            "basis": "not_stated",
+            "note": "Covers up to 100% of costs, including 15% for overheads, for up to 18 months."
+          },
+          "application": {
+            "route": "future",
+            "url": "https://www.visegradfund.org/visegrad-grants-apply",
+            "opensOn": "2027-01-01",
+            "closesOn": "2027-02-01",
+            "deadlineInstant": null,
+            "note": "Opens January 1, 2027 at noon and closes February 1, 2027 at noon. The timezone is not stated. Results are due April 30. Later rounds close on June 1 and October 1."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "name",
+                "application",
+                "applicants",
+                "geography",
+                "award"
+              ],
+              "url": "https://www.visegradfund.org/visegrad-grants-apply",
+              "note": "The page gives the opening, deadline, partner rule and cost coverage.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "No maximum grant is stated on the page. The 2027 guideline PDF was not read."
+          ]
+        },
+        {
+          "id": "visegrad-plus-grants-february-2027",
+          "name": "Visegrad+ Grants: February 2027 deadline",
+          "instrument": "grant",
+          "focus": [
+            "Democratic transition",
+            "Regional cooperation"
+          ],
+          "beneficiaries": [
+            "Communities in the Western Balkans and Eastern Partnership"
+          ],
+          "geography": {
+            "workCountries": [
+              "AL",
+              "BA",
+              "XK",
+              "ME",
+              "MK",
+              "RS",
+              "AM",
+              "AZ",
+              "BY",
+              "GE",
+              "MD",
+              "UA"
+            ],
+            "applicantCountries": [],
+            "scope": "Projects carried out in, or strongly affecting, the Western Balkans or Eastern Partnership countries.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Organisations"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Partner with three Visegrad countries and one target country. Applicants from a target country can use two of each.",
+              "Applicants from Ukraine need only two partners from different Visegrad countries."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": 18,
+            "basis": "not_stated",
+            "note": "Projects can last up to 18 months."
+          },
+          "application": {
+            "route": "future",
+            "url": "https://www.visegradfund.org/visegrad-plus-grants-apply",
+            "opensOn": "2027-01-01",
+            "closesOn": "2027-02-01",
+            "deadlineInstant": null,
+            "note": "Opens January 1, 2027 at noon and closes February 1, 2027 at noon. The timezone is not stated. Results are due April 30."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "name",
+                "application",
+                "applicants",
+                "geography",
+                "award"
+              ],
+              "url": "https://www.visegradfund.org/visegrad-plus-grants-apply",
+              "note": "The page gives countries, partner formats, duration and dates.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "No maximum grant is stated on the page. The 2027 guideline PDF was not read."
+          ]
+        },
+        {
+          "id": "visegrad-strategic-grants-2027",
+          "name": "Strategic Grants: February 2027 deadline",
+          "instrument": "grant",
+          "focus": [
+            "Artificial intelligence",
+            "European youth",
+            "EU enlargement"
+          ],
+          "beneficiaries": [
+            "Communities in Central Europe"
+          ],
+          "geography": {
+            "workCountries": [
+              "CZ",
+              "HU",
+              "PL",
+              "SK"
+            ],
+            "applicantCountries": [],
+            "scope": "All four Visegrad countries.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Organisations"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Involve active partners from all four Visegrad countries.",
+              "Address one of the yearly strategic priorities."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": 36,
+            "basis": "not_stated",
+            "note": "Projects last 12 to 36 months."
+          },
+          "application": {
+            "route": "future",
+            "url": "https://www.visegradfund.org/strategic-grants-apply",
+            "opensOn": "2027-01-01",
+            "closesOn": "2027-02-01",
+            "deadlineInstant": null,
+            "note": "Opens January 1, 2027 at noon and closes February 1, 2027 at noon. The timezone is not stated. Results are due April 30."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "name",
+                "application",
+                "applicants",
+                "geography",
+                "award"
+              ],
+              "url": "https://www.visegradfund.org/strategic-grants-apply",
+              "note": "The page gives priorities, partner rule, duration and dates.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "No maximum grant is stated on the page. The 2027 guideline PDF was not read."
+          ]
+        },
+        {
+          "id": "v4-gen-mini-grants-april-2027",
+          "name": "V4 Gen Mini-Grants: April 2027 deadline",
+          "instrument": "grant",
+          "focus": [
+            "Youth exchange",
+            "Civic participation"
+          ],
+          "beneficiaries": [
+            "Young people aged 12 to 30"
+          ],
+          "geography": {
+            "workCountries": [
+              "CZ",
+              "HU",
+              "PL",
+              "SK",
+              "UA"
+            ],
+            "applicantCountries": [
+              "CZ",
+              "HU",
+              "PL",
+              "SK",
+              "UA"
+            ],
+            "scope": "Short youth exchanges in the Visegrad countries and Ukraine.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Any legal entity registered in Czechia, Hungary, Poland, Slovakia or Ukraine"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Involve at least two organisations from two eligible countries.",
+              "Hold at least one joint event and one public presentation."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "EUR",
+            "min": null,
+            "max": 10000,
+            "durationMonths": 7,
+            "basis": "current_offer",
+            "note": "Budget up to EUR 10,000 for projects of up to seven months."
+          },
+          "application": {
+            "route": "future",
+            "url": "https://www.visegradfund.org/v4-gen-apply",
+            "opensOn": "2027-03-01",
+            "closesOn": "2027-04-15",
+            "deadlineInstant": null,
+            "note": "Opens March 1, 2027. Send a draft by April 1 and the final application by April 15 at noon. The timezone is not stated."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "name",
+                "application",
+                "applicants",
+                "geography",
+                "award"
+              ],
+              "url": "https://www.visegradfund.org/v4-gen-apply",
+              "note": "The page gives dates, age range, partner rule and budget cap.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "The timezone of the cutoff is not stated."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.visegradfund.org/visegrad-grants-apply",
+          "title": "Visegrad Grants",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.visegradfund.org/visegrad-plus-grants-apply",
+          "title": "Visegrad+ Grants",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.visegradfund.org/strategic-grants-apply",
+          "title": "Strategic Grants",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.visegradfund.org/v4-gen-apply",
+          "title": "V4 Gen Mini-Grants",
+          "checkedOn": "2026-12-21"
+        }
+      ],
+      "researchNotes": "",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Regional cooperation",
+        "Education",
+        "Regional development"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "summary",
+            "focus"
+          ],
+          "url": "https://www.visegradfund.org/visegrad-grants-apply",
+          "note": "Official source for the funder's identity and focus.",
+          "checkedOn": "2026-12-21"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "visegrad-grants-february-2027"
+  }
+}

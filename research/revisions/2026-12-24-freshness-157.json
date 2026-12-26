@@ -1,0 +1,483 @@
+{
+  "version": 2,
+  "id": "2026-12-24-freshness-157",
+  "fundId": "local-sena-fondo-emprender",
+  "programId": "fondo-emprender-168",
+  "reviewedOn": "2026-12-24",
+  "reason": "Section 2.8 makes completion of the SENA route mandatory before filing. The call gives 6 p.m. without an explicit zone.",
+  "changedFields": [
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.deadlineInstant",
+    "application.note",
+    "unknowns"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 3,
+      "removed": [],
+      "added": [
+        "https://www.fondoemprender.com/DocsConvocatoriasNacionales/2026/Octubre/CONVOCATORIA%20No.%20168%20VOLVER%20A%20CRECER_M.pdf"
+      ]
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Closes December 30, 2026 at 18:00 Colombian time. Apply on the Fondo Emprender platform. SENA may open another closing date if money is left.",
+      "after": "Complete the Ruta Emprendedora before applying. Register, attend SENA orientation and complete the diagnosis and plans with the local centre. Submit through Fondo Emprender by December 30, 2026 at 18:00. No time zone is stated."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Closes December 30, 2026 at 18:00 Colombian time. Apply on the Fondo Emprender platform. SENA may open another closing date if money is left.",
+      "after": "Complete the Ruta Emprendedora before applying. Register, attend SENA orientation and complete the diagnosis and plans with the local centre. Submit through Fondo Emprender by December 30, 2026 at 18:00. No time zone is stated."
+    },
+    {
+      "keys": [
+        "deadlineInstant"
+      ],
+      "before": "2026-12-30T23:00:00Z",
+      "after": null
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "deadlineInstant"
+      ],
+      "before": "2026-12-30T23:00:00Z",
+      "after": null
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Closes December 30, 2026 at 18:00 Colombian time. Apply on the Fondo Emprender platform. SENA may open another closing date if money is left.",
+      "after": "Complete the Ruta Emprendedora before applying. Register, attend SENA orientation and complete the diagnosis and plans with the local centre. Submit through Fondo Emprender by December 30, 2026 at 18:00. No time zone is stated."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.fondoemprender.com/DocsConvocatoriasNacionales/2026/Octubre/CONVOCATORIA%20No.%20168%20VOLVER%20A%20CRECER_M.pdf",
+          "fields": [
+            "application.note",
+            "application.deadlineInstant",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "Section 2.8 makes completion of the SENA route mandatory before filing. The call gives 6 p.m. without an explicit zone."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "unknowns"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        "No second deadline is guaranteed. Confirm the cutoff time zone with the program."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 4,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.fondoemprender.com/DocsConvocatoriasNacionales/2026/Octubre/CONVOCATORIA%20No.%20168%20VOLVER%20A%20CRECER_M.pdf",
+          "title": "Convocatoria 168: términos de referencia",
+          "checkedOn": "2026-12-24"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "84a78490d90813e101d16020f2da81dcb642aadffa4d1bd76de6ed901afa1f32",
+  "sources": [
+    {
+      "url": "https://www.fondoemprender.com/DocsConvocatoriasNacionales/2026/Octubre/CONVOCATORIA%20No.%20168%20VOLVER%20A%20CRECER_M.pdf",
+      "title": "Convocatoria 168: términos de referencia",
+      "checkedOn": "2026-12-24"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        211,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "deadlineInstant"
+          ],
+          "before": "2026-12-30T23:00:00Z",
+          "after": null
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Closes December 30, 2026 at 18:00 Colombian time. Apply on the Fondo Emprender platform. SENA may open another closing date if money is left.",
+          "after": "Complete the Ruta Emprendedora before applying. Register, attend SENA orientation and complete the diagnosis and plans with the local centre. Submit through Fondo Emprender by December 30, 2026 at 18:00. No time zone is stated."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.fondoemprender.com/DocsConvocatoriasNacionales/2026/Octubre/CONVOCATORIA%20No.%20168%20VOLVER%20A%20CRECER_M.pdf",
+              "fields": [
+                "application.note",
+                "application.deadlineInstant",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "Section 2.8 makes completion of the SENA route mandatory before filing. The call gives 6 p.m. without an explicit zone."
+            }
+          ]
+        },
+        {
+          "keys": [
+            "unknowns"
+          ],
+          "at": 1,
+          "removed": [],
+          "added": [
+            "No second deadline is guaranteed. Confirm the cutoff time zone with the program."
+          ]
+        }
+      ],
+      "beforeSha256": "9f076b5a999e9189eff2ba18100e396a47b5090cdb389ba66f0c21972a3b90c2",
+      "afterSha256": "cd7a72b87cac1471a1baa5c947f780420aa13bdd0c2ad33af18def078712631b"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        211,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 4,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.fondoemprender.com/DocsConvocatoriasNacionales/2026/Octubre/CONVOCATORIA%20No.%20168%20VOLVER%20A%20CRECER_M.pdf",
+              "title": "Convocatoria 168: términos de referencia",
+              "checkedOn": "2026-12-24"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "6fc2b76e058551bad34b312103f3308c7922f14d5e0441cfbd496fd3cf451465",
+      "afterSha256": "bc5dacecbaab11768ac9df8ffc770a85664c78d58bad9f26f03073a788b6d1e9"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/supplemental-funders.json": "444e301139ffa57c87bd385972b26fefbf5efacb08ecd157cd50417e84762380"
+  },
+  "expectedFundSha256": "17e537a6731838bb17db13487d09d8ebb6232be4d466f77879ab79d6ad646062",
+  "priorFundRecord": {
+    "id": "local-sena-fondo-emprender",
+    "name": "SENA: Fondo Emprender",
+    "displayName": "SENA: Fondo Emprender",
+    "program": "Convocatoria Nacional No. 168: Volver a Crecer",
+    "description": "Colombian state fund, run by the national training service SENA, that gives start-up and growth capital to small businesses and producer groups.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Community & economic development",
+      "Food & agriculture",
+      "Business & entrepreneurship",
+      "Employment & livelihoods"
+    ],
+    "regions": [
+      "Latin America & Caribbean"
+    ],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://www.fondoemprender.com/",
+    "evidenceUrl": "https://www.fondoemprender.com/SitePages/FondoEmprenderConv1682026.aspx",
+    "additionalSources": [
+      "https://www.fondoemprender.com/DocsConvocatoriasNacionales/2026/Octubre/CONVOCATORIA%20No.%20168%20VOLVER%20A%20CRECER_M.pdf",
+      "https://historico.sena.edu.co/es-co/trabajo/FONDOEMPRENDER1/2026/MARZO/Convocatoria%20No%20162_Ind%C3%ADgenas%20.pdf",
+      "https://www.fondoemprender.com/SitePages/FondoEmprenderConvocatoriasVigentes.aspx"
+    ],
+    "sourceUrl": "https://www.fondoemprender.com/SitePages/FondoEmprenderConv1682026.aspx",
+    "access": "open",
+    "accessDetail": "Closes December 30, 2026 at 18:00 Colombian time. Apply on the Fondo Emprender platform. SENA may open another closing date if money is left.",
+    "amount": "Set in monthly minimum wages (SMMLV): 42 for one person, 200 to 499 for groups of five or more, and 500 to 1,100 for campesino groups and cooperatives of 20 or more. The money must be repaid if the plan's targets are not met. The whole call has COP 34,140,799,482.",
+    "timing": "Closes December 30, 2026 at 18:00 Colombian time. Apply on the Fondo Emprender platform. SENA may open another closing date if money is left.",
+    "deadlineDate": "2026-12-30",
+    "deadlineInstant": "2026-12-30T23:00:00Z",
+    "verifiedOn": "2026-12-21",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "targeted-discovery-2026-12-21",
+      "candidateId": "sena-fondo-emprender",
+      "upstreamRecordId": null,
+      "aliases": ""
+    },
+    "enrichment": {
+      "sourceRecordId": "local-sena-fondo-emprender",
+      "researchedOn": "2026-12-21",
+      "name": "SENA: Fondo Emprender",
+      "summary": "Colombian state fund, run by the national training service SENA, that gives start-up and growth capital to small businesses and producer groups.",
+      "themes": [
+        "Community & economic development",
+        "Food & agriculture",
+        "Business & entrepreneurship",
+        "Employment & livelihoods"
+      ],
+      "regions": [
+        "Latin America & Caribbean"
+      ],
+      "programs": [
+        {
+          "id": "fondo-emprender-168",
+          "name": "Convocatoria Nacional No. 168: Volver a Crecer",
+          "instrument": "grant",
+          "focus": [
+            "Business recovery after disasters",
+            "Producer groups and cooperatives"
+          ],
+          "beneficiaries": [
+            "Producers and small businesses hurt by the August 2026 earthquake or by forest fires"
+          ],
+          "geography": {
+            "workCountries": [
+              "CO"
+            ],
+            "applicantCountries": [
+              "CO"
+            ],
+            "scope": "Only the departments of Caldas, Chocó, Quindío, Risaralda, Valle del Cauca and Tolima.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Individuals with a formal business",
+              "Associations and cooperatives of the popular economy",
+              "Campesino associations and cooperatives"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Prove damage from the August 10, 2026 earthquake or from forest fires.",
+              "The business or productive unit must already be formally set up."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "COP",
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "Set in monthly minimum wages (SMMLV): 42 for one person, 200 to 499 for groups of five or more, and 500 to 1,100 for campesino groups and cooperatives of 20 or more. The money must be repaid if the plan's targets are not met. The whole call has COP 34,140,799,482."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://www.fondoemprender.com/SitePages/FondoEmprenderConv1682026.aspx",
+            "opensOn": "2026-10-27",
+            "closesOn": "2026-12-30",
+            "deadlineInstant": "2026-12-30T23:00:00Z",
+            "note": "Closes December 30, 2026 at 18:00 Colombian time. Apply on the Fondo Emprender platform. SENA may open another closing date if money is left."
+          },
+          "costs": {
+            "supported": [
+              "Wages and fees",
+              "Production inputs",
+              "Rent"
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "name",
+                "application",
+                "applicants",
+                "geography"
+              ],
+              "url": "https://www.fondoemprender.com/SitePages/FondoEmprenderConv1682026.aspx",
+              "note": "The call page gives dates, total funds, departments and who can apply.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "fields": [
+                "award",
+                "application",
+                "applicants",
+                "costs"
+              ],
+              "url": "https://www.fondoemprender.com/DocsConvocatoriasNacionales/2026/Octubre/CONVOCATORIA%20No.%20168%20VOLVER%20A%20CRECER_M.pdf",
+              "note": "The terms give award bands, eligible costs and the timetable.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "The peso value of one award depends on the minimum wage named in the terms."
+          ]
+        },
+        {
+          "id": "fondo-emprender-162-indigenas",
+          "name": "Convocatoria Nacional No. 162: Indígenas (2026)",
+          "instrument": "grant",
+          "focus": [
+            "Indigenous enterprises"
+          ],
+          "beneficiaries": [
+            "Indigenous people and communities"
+          ],
+          "geography": {
+            "workCountries": [
+              "CO"
+            ],
+            "applicantCountries": [
+              "CO"
+            ],
+            "scope": "National call for Indigenous peoples of Colombia.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Indigenous people applying alone",
+              "Indigenous associations and cooperatives"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Present a productive initiative or business plan alone or as a group."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "COP",
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "historical",
+            "note": "Set in monthly minimum wages (SMMLV): up to 42 for one person, 200 to 500 for groups of five or more and 400 to 1,100 for the larger group line."
+          },
+          "application": {
+            "route": "closed",
+            "url": "https://www.fondoemprender.com/SitePages/FondoEmprenderConvocatoriasVigentes.aspx",
+            "opensOn": "2026-03-02",
+            "closesOn": "2026-04-30",
+            "deadlineInstant": null,
+            "note": "Closed April 30, 2026. No 2027 edition was announced on the pages checked. A sister call, No. 163, was published for Black, Afro-Colombian, Raizal and Palenquero communities."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "name",
+                "application",
+                "applicants",
+                "geography",
+                "award",
+                "costs"
+              ],
+              "url": "https://historico.sena.edu.co/es-co/trabajo/FONDOEMPRENDER1/2026/MARZO/Convocatoria%20No%20162_Ind%C3%ADgenas%20.pdf",
+              "note": "The terms give the timetable, applicants and award bands.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "Whether a 2027 edition will open is not stated.",
+            "The terms may have later addenda that change dates."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.fondoemprender.com/SitePages/FondoEmprenderConv1682026.aspx",
+          "title": "Convocatoria 168: Volver a Crecer",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.fondoemprender.com/DocsConvocatoriasNacionales/2026/Octubre/CONVOCATORIA%20No.%20168%20VOLVER%20A%20CRECER_M.pdf",
+          "title": "Convocatoria 168: términos de referencia",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://historico.sena.edu.co/es-co/trabajo/FONDOEMPRENDER1/2026/MARZO/Convocatoria%20No%20162_Ind%C3%ADgenas%20.pdf",
+          "title": "Convocatoria 162: Indígenas, términos de referencia",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.fondoemprender.com/SitePages/FondoEmprenderConvocatoriasVigentes.aspx",
+          "title": "Convocatorias vigentes",
+          "checkedOn": "2026-12-21"
+        }
+      ],
+      "researchNotes": "",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Small business",
+        "Rural producers",
+        "Popular economy"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "summary",
+            "focus"
+          ],
+          "url": "https://www.fondoemprender.com/SitePages/FondoEmprenderConv1682026.aspx",
+          "note": "Official source for the funder's identity and focus.",
+          "checkedOn": "2026-12-21"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "fondo-emprender-168"
+  }
+}

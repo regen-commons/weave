@@ -1,0 +1,387 @@
+{
+  "version": 2,
+  "id": "2026-12-24-freshness-162",
+  "fundId": "local-gem-coop",
+  "programId": "gem-fellowship-2027",
+  "reviewedOn": "2026-12-24",
+  "reason": "The application form requires disclosure of AI use.",
+  "changedFields": [
+    "application",
+    "evidence"
+  ],
+  "changedPaths": [
+    "application.note"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 3,
+      "removed": [],
+      "added": [
+        "https://docs.google.com/forms/d/e/1FAIpQLSck5jZlrnTMrsKsnmdPBRBNhGKn1-BB3rbi1p-dPcrrsjRlTA/viewform",
+        "https://gem.coop/fellowship/"
+      ]
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Apply in December 2026 by December 31. The call gives no exact opening day, cutoff time or time zone. Decisions follow in January 2027.",
+      "after": "Apply by December 31, 2026 and disclose any use of AI in the form. Sponsoring a fellowship is a separate process. No closing hour or time zone is stated."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Apply in December 2026 by December 31. The call gives no exact opening day, cutoff time or time zone. Decisions follow in January 2027.",
+      "after": "Apply by December 31, 2026 and disclose any use of AI in the form. Sponsoring a fellowship is a separate process. No closing hour or time zone is stated."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Apply in December 2026 by December 31. The call gives no exact opening day, cutoff time or time zone. Decisions follow in January 2027.",
+      "after": "Apply by December 31, 2026 and disclose any use of AI in the form. Sponsoring a fellowship is a separate process. No closing hour or time zone is stated."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSck5jZlrnTMrsKsnmdPBRBNhGKn1-BB3rbi1p-dPcrrsjRlTA/viewform",
+          "fields": [
+            "application.note"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "The application form requires disclosure of AI use."
+        },
+        {
+          "url": "https://gem.coop/fellowship/",
+          "fields": [
+            "application.note"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "The application form requires disclosure of AI use."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 4,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSck5jZlrnTMrsKsnmdPBRBNhGKn1-BB3rbi1p-dPcrrsjRlTA/viewform",
+          "title": "2027 Gem Fellowship application and terms",
+          "checkedOn": "2026-12-24"
+        },
+        {
+          "url": "https://gem.coop/fellowship/",
+          "title": "Gem Fellowship call and FAQ",
+          "checkedOn": "2026-12-24"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "7d00528773341a2c64dd83a4078e05c35e08a1863add06c190d248f42304bb65",
+  "sources": [
+    {
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSck5jZlrnTMrsKsnmdPBRBNhGKn1-BB3rbi1p-dPcrrsjRlTA/viewform",
+      "title": "2027 Gem Fellowship application and terms",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "url": "https://gem.coop/fellowship/",
+      "title": "Gem Fellowship call and FAQ",
+      "checkedOn": "2026-12-24"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        447,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Apply in December 2026 by December 31. The call gives no exact opening day, cutoff time or time zone. Decisions follow in January 2027.",
+          "after": "Apply by December 31, 2026 and disclose any use of AI in the form. Sponsoring a fellowship is a separate process. No closing hour or time zone is stated."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSck5jZlrnTMrsKsnmdPBRBNhGKn1-BB3rbi1p-dPcrrsjRlTA/viewform",
+              "fields": [
+                "application.note"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "The application form requires disclosure of AI use."
+            },
+            {
+              "url": "https://gem.coop/fellowship/",
+              "fields": [
+                "application.note"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "The application form requires disclosure of AI use."
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "6c3423e022f8e7abfde3e0ceff415d0c45c77a2d630bea0d9c058fa9d8397cf9",
+      "afterSha256": "f336a1ed02808907e2d34d9f63fdc3b860050be4631c7c2e93b1e59db2e2ac89"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        447,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 4,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSck5jZlrnTMrsKsnmdPBRBNhGKn1-BB3rbi1p-dPcrrsjRlTA/viewform",
+              "title": "2027 Gem Fellowship application and terms",
+              "checkedOn": "2026-12-24"
+            },
+            {
+              "url": "https://gem.coop/fellowship/",
+              "title": "Gem Fellowship call and FAQ",
+              "checkedOn": "2026-12-24"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "8dc34b8dba9889fac63316a68f3aa7994eeb6a3859220edfa98f44109d0f351e",
+      "afterSha256": "901947aec7554b7ba47ea9dee5a5f6e9048709d6d0e5b6293cf6f1b113ad250e"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/supplemental-funders.json": "e53fe6728ac954d6afbf806e47cfe9d4853f322cbcf8f327dc06dc1209c6dc71"
+  },
+  "expectedFundSha256": "b85343467d49c05f16dfdaba522132da33f8731314040a6a1b6f15a078c33196",
+  "priorFundRecord": {
+    "id": "local-gem-coop",
+    "name": "gem.coop",
+    "displayName": "gem.coop",
+    "program": "Gem Fellowship: 2027",
+    "description": "A California cooperative project that funds Ruby open-source work with Contributed Systems.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Open source",
+      "Technology"
+    ],
+    "regions": [],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://gem.coop/",
+    "evidenceUrl": "https://gem.coop/fellowship/",
+    "additionalSources": [
+      "https://docs.google.com/forms/d/e/1FAIpQLSck5jZlrnTMrsKsnmdPBRBNhGKn1-BB3rbi1p-dPcrrsjRlTA/viewform",
+      "https://gem.coop/policies/terms/",
+      "https://gem.coop/"
+    ],
+    "sourceUrl": "https://gem.coop/fellowship/",
+    "access": "open",
+    "accessDetail": "Apply in December 2026 by December 31. The call gives no exact opening day, cutoff time or time zone. Decisions follow in January 2027.",
+    "amount": "One grant of USD 2,500 to 20,000 per selected project in USD 2,500 steps. Payment follows substantial completion, publication and a final summary.",
+    "timing": "Apply in December 2026 by December 31. The call gives no exact opening day, cutoff time or time zone. Decisions follow in January 2027.",
+    "deadlineDate": "2026-12-31",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-12-21",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "monday-discovery-2026-12-21",
+      "candidateId": "gem-coop",
+      "upstreamRecordId": null,
+      "aliases": "gem.coop, a project of Spinel Cooperative Corporation"
+    },
+    "enrichment": {
+      "sourceRecordId": "local-gem-coop",
+      "researchedOn": "2026-12-21",
+      "name": "gem.coop",
+      "summary": "A California cooperative project that funds Ruby open-source work with Contributed Systems.",
+      "themes": [
+        "Open source",
+        "Technology"
+      ],
+      "regions": [],
+      "programs": [
+        {
+          "id": "gem-fellowship-2027",
+          "name": "Gem Fellowship: 2027",
+          "instrument": "grant",
+          "focus": [
+            "Ruby open-source maintenance",
+            "New features for existing Ruby projects"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Individuals outside the US may apply if payment is possible. The call sets no separate location for the work.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Individual Ruby developers"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Propose work on an existing Ruby-related open-source project. If you do not own it, document the project’s interest in mentoring you or accepting your work.",
+              "Provide the project URL, work plan and requested amount. Disclose any AI use. The form excludes projects it calls “vibecoded”.",
+              "Confirm how you can receive payment and accept responsibility for local taxes. Payment follows verification of completed work."
+            ],
+            "exclusions": [
+              "Seed funding for new projects"
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": 2500,
+            "max": 20000,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "One grant of USD 2,500 to 20,000 per selected project in USD 2,500 steps. Payment follows substantial completion, publication and a final summary."
+          },
+          "application": {
+            "route": "open",
+            "opensOn": null,
+            "closesOn": "2026-12-31",
+            "deadlineInstant": null,
+            "url": "https://docs.google.com/forms/d/e/1FAIpQLSck5jZlrnTMrsKsnmdPBRBNhGKn1-BB3rbi1p-dPcrrsjRlTA/viewform",
+            "note": "Apply in December 2026 by December 31. The call gives no exact opening day, cutoff time or time zone. Decisions follow in January 2027."
+          },
+          "costs": {
+            "supported": [
+              "Maintaining or improving existing Ruby open-source projects"
+            ],
+            "excluded": [
+              "Creating a new project"
+            ]
+          },
+          "evidence": [
+            {
+              "url": "https://gem.coop/fellowship/",
+              "fields": [
+                "name",
+                "instrument",
+                "focus",
+                "geography",
+                "applicants",
+                "award",
+                "application",
+                "costs",
+                "unknowns"
+              ],
+              "note": "The call and FAQ cover award steps, applicants outside the US, payment after delivery and the December deadline.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "url": "https://docs.google.com/forms/d/e/1FAIpQLSck5jZlrnTMrsKsnmdPBRBNhGKn1-BB3rbi1p-dPcrrsjRlTA/viewform",
+              "fields": [
+                "application.url",
+                "applicants",
+                "award.max",
+                "costs"
+              ],
+              "note": "The application asks for deliverables and payment details, excludes vibecoded projects and requires AI disclosure and tax acknowledgement.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "The cutoff hour and time zone are unspecified.",
+            "Fiscal sponsorship, payment availability by country and detailed cost rules are unspecified."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://gem.coop/fellowship/",
+          "title": "Gem Fellowship call and FAQ",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSck5jZlrnTMrsKsnmdPBRBNhGKn1-BB3rbi1p-dPcrrsjRlTA/viewform",
+          "title": "2027 Gem Fellowship application and terms",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://gem.coop/policies/terms/",
+          "title": "gem.coop terms of service",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://gem.coop/",
+          "title": "Ruby package repository and fellowship link",
+          "checkedOn": "2026-12-21"
+        }
+      ],
+      "researchNotes": "The terms identify gem.coop as a project of Spinel Cooperative Corporation in California. The fellowship page identifies Contributed Systems as its grant partner.",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Ruby open-source maintenance",
+        "New features for existing Ruby projects"
+      ],
+      "evidence": [
+        {
+          "url": "https://gem.coop/policies/terms/",
+          "fields": [
+            "name"
+          ],
+          "note": "The terms identify gem.coop as a project of Spinel Cooperative Corporation in California. The fellowship page identifies Contributed Systems as its grant partner.",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://gem.coop/fellowship/",
+          "fields": [
+            "summary",
+            "focus"
+          ],
+          "note": "The fellowship supports open-source Ruby work in partnership with Contributed Systems.",
+          "checkedOn": "2026-12-21"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "gem-fellowship-2027"
+  }
+}

@@ -1,0 +1,441 @@
+{
+  "version": 2,
+  "id": "2026-12-24-freshness-164",
+  "fundId": "local-kenya-catalytic-jobs-fund",
+  "programId": "kcjf-26-001",
+  "reviewedOn": "2026-12-24",
+  "reason": "The call restricts each applicant to one workstream. Its December 31 date conflicts with two earlier dates in the RFP.",
+  "changedFields": [
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.note",
+    "unknowns"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        "https://circleinnovation.co/kcjf/",
+        "https://acdivoca.org/wp-content/uploads/2026/11/KenyaCatalyticJobsFund_RFP_Nov2026.pdf"
+      ]
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "The call page sets the deadline at 11:59 pm East Africa Time on December 31, 2026. Applications are reviewed as they arrive. Use the form for one of the four tracks.",
+      "after": "Submit one proposal to one workstream only. The call lists December 31, 2026 at 11:59 p.m. East Africa Time. Check that submissions are still accepted before preparing a proposal."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "The call page sets the deadline at 11:59 pm East Africa Time on December 31, 2026. Applications are reviewed as they arrive. Use the form for one of the four tracks.",
+      "after": "Submit one proposal to one workstream only. The call lists December 31, 2026 at 11:59 p.m. East Africa Time. Check that submissions are still accepted before preparing a proposal."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "The call page sets the deadline at 11:59 pm East Africa Time on December 31, 2026. Applications are reviewed as they arrive. Use the form for one of the four tracks.",
+      "after": "Submit one proposal to one workstream only. The call lists December 31, 2026 at 11:59 p.m. East Africa Time. Check that submissions are still accepted before preparing a proposal."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 3,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://circleinnovation.co/kcjf/",
+          "fields": [
+            "application.note",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "The call restricts each applicant to one workstream. Its December 31 date conflicts with two earlier dates in the RFP."
+        },
+        {
+          "url": "https://acdivoca.org/wp-content/uploads/2026/11/KenyaCatalyticJobsFund_RFP_Nov2026.pdf",
+          "fields": [
+            "application.note",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "The call restricts each applicant to one workstream. Its December 31 date conflicts with two earlier dates in the RFP."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "unknowns"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        "The RFP shows both December 2 and December 18. No amendment resolving the discrepancy with the live call was found."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 3,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://circleinnovation.co/kcjf/",
+          "title": "KCJF call for applications, Circle Innovation",
+          "checkedOn": "2026-12-24"
+        },
+        {
+          "url": "https://acdivoca.org/wp-content/uploads/2026/11/KenyaCatalyticJobsFund_RFP_Nov2026.pdf",
+          "title": "Request for proposals KCJF-26-001",
+          "checkedOn": "2026-12-24"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "bc80e62ae74f4f665eb33bdc72d844bf397a9a35daa9e004bb53abb476b8a0b0",
+  "sources": [
+    {
+      "url": "https://circleinnovation.co/kcjf/",
+      "title": "KCJF call for applications, Circle Innovation",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "url": "https://acdivoca.org/wp-content/uploads/2026/11/KenyaCatalyticJobsFund_RFP_Nov2026.pdf",
+      "title": "Request for proposals KCJF-26-001",
+      "checkedOn": "2026-12-24"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        345,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "The call page sets the deadline at 11:59 pm East Africa Time on December 31, 2026. Applications are reviewed as they arrive. Use the form for one of the four tracks.",
+          "after": "Submit one proposal to one workstream only. The call lists December 31, 2026 at 11:59 p.m. East Africa Time. Check that submissions are still accepted before preparing a proposal."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 3,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://circleinnovation.co/kcjf/",
+              "fields": [
+                "application.note",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "The call restricts each applicant to one workstream. Its December 31 date conflicts with two earlier dates in the RFP."
+            },
+            {
+              "url": "https://acdivoca.org/wp-content/uploads/2026/11/KenyaCatalyticJobsFund_RFP_Nov2026.pdf",
+              "fields": [
+                "application.note",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "The call restricts each applicant to one workstream. Its December 31 date conflicts with two earlier dates in the RFP."
+            }
+          ]
+        },
+        {
+          "keys": [
+            "unknowns"
+          ],
+          "at": 2,
+          "removed": [],
+          "added": [
+            "The RFP shows both December 2 and December 18. No amendment resolving the discrepancy with the live call was found."
+          ]
+        }
+      ],
+      "beforeSha256": "44fdea7fcbb830d45afaa65ddcc7a3a739bef85f210fd54adeb8a05ea785c3e4",
+      "afterSha256": "f8eed3f9cd2b80771e45bd0f8d3dc43ff31dcd6e76f2ede80a05d100dbe333ce"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        345,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 3,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://circleinnovation.co/kcjf/",
+              "title": "KCJF call for applications, Circle Innovation",
+              "checkedOn": "2026-12-24"
+            },
+            {
+              "url": "https://acdivoca.org/wp-content/uploads/2026/11/KenyaCatalyticJobsFund_RFP_Nov2026.pdf",
+              "title": "Request for proposals KCJF-26-001",
+              "checkedOn": "2026-12-24"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "ddde68fcdcec6bb7e933d0cede98d6cbf0e993c760f7d55a23c1681bfc98cd33",
+      "afterSha256": "797bfcb68cb9584d1f167b9325764d9569034b3df2729ac3f3135b7776beff53"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/supplemental-funders.json": "4ffb2ec792ea765ac314c900770318b127178b5aef0fba50a2e7983c6a15222f"
+  },
+  "expectedFundSha256": "728b5c076e2759bcc116154db7788f2375994cfc24d191b61645a676268cd707",
+  "priorFundRecord": {
+    "id": "local-kenya-catalytic-jobs-fund",
+    "name": "Kenya Catalytic Jobs Fund (KCJF)",
+    "displayName": "Kenya Catalytic Jobs Fund (KCJF)",
+    "program": "KCJF innovation call KCJF-26-001: 2026",
+    "description": "A UK-funded program that gives Kenyan innovators grants and technical help to test, adopt and scale new products. Its AI track is open to civil society organizations.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Public interest AI",
+      "Climate & environment",
+      "Community & economic development",
+      "Science & technology",
+      "Business & entrepreneurship",
+      "Employment & livelihoods",
+      "Gender & racial equity"
+    ],
+    "regions": [
+      "Africa"
+    ],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://circleinnovation.co/kcjf/",
+    "evidenceUrl": "https://circleinnovation.co/kcjf/",
+    "additionalSources": [
+      "https://acdivoca.org/wp-content/uploads/2026/11/KenyaCatalyticJobsFund_RFP_Nov2026.pdf",
+      "https://apply.think.ke/"
+    ],
+    "sourceUrl": "https://circleinnovation.co/kcjf/",
+    "access": "open",
+    "accessDetail": "The call page sets the deadline at 11:59 pm East Africa Time on December 31, 2026. Applications are reviewed as they arrive. Use the form for one of the four tracks.",
+    "amount": "At least 24 of 64 supported enterprises will receive a grant, from a GBP 287,000 pool. The others receive technical help. The request for proposals gives GBP 3,600 as the low end, while the call page says GBP 5,000.",
+    "timing": "The call page sets the deadline at 11:59 pm East Africa Time on December 31, 2026. Applications are reviewed as they arrive. Use the form for one of the four tracks.",
+    "deadlineDate": "2026-12-31",
+    "deadlineInstant": "2026-12-31T20:59:00Z",
+    "verifiedOn": "2026-12-21",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "targeted-discovery-2026-12-21",
+      "candidateId": "kenya-catalytic-jobs-fund",
+      "upstreamRecordId": null,
+      "aliases": "KCJF"
+    },
+    "enrichment": {
+      "sourceRecordId": "local-kenya-catalytic-jobs-fund",
+      "researchedOn": "2026-12-21",
+      "name": "Kenya Catalytic Jobs Fund (KCJF)",
+      "summary": "A UK-funded program that gives Kenyan innovators grants and technical help to test, adopt and scale new products. Its AI track is open to civil society organizations.",
+      "themes": [
+        "Public interest AI",
+        "Climate & environment",
+        "Community & economic development",
+        "Science & technology",
+        "Business & entrepreneurship",
+        "Employment & livelihoods",
+        "Gender & racial equity"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "programs": [
+        {
+          "id": "kcjf-26-001",
+          "name": "KCJF innovation call KCJF-26-001: 2026",
+          "instrument": "mixed",
+          "focus": [
+            "AI solutions",
+            "Climate-related digital startups",
+            "Bioscience",
+            "Women-led science and technology"
+          ],
+          "beneficiaries": [
+            "Young people",
+            "Women",
+            "Small businesses"
+          ],
+          "geography": {
+            "workCountries": [
+              "KE"
+            ],
+            "applicantCountries": [
+              "KE"
+            ],
+            "scope": "Kenya.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Startups and small businesses",
+              "Civil society organizations (AI track)",
+              "Research institutions",
+              "Registered individuals"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Be legally registered in Kenya. Individuals are not exempt.",
+              "Apply to one track only.",
+              "Send a technical application, a budget and proof of registration."
+            ],
+            "exclusions": [
+              "Groups without Kenyan legal status",
+              "People tied to the program's partners"
+            ]
+          },
+          "award": {
+            "currency": "GBP",
+            "min": 5000,
+            "max": 25000,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "At least 24 of 64 supported enterprises will receive a grant, from a GBP 287,000 pool. The others receive technical help. The request for proposals gives GBP 3,600 as the low end, while the call page says GBP 5,000."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://circleinnovation.co/kcjf/",
+            "opensOn": "2026-11-19",
+            "closesOn": "2026-12-31",
+            "deadlineInstant": "2026-12-31T20:59:00Z",
+            "note": "The call page sets the deadline at 11:59 pm East Africa Time on December 31, 2026. Applications are reviewed as they arrive. Use the form for one of the four tracks."
+          },
+          "costs": {
+            "supported": [
+              "Product development",
+              "Testing and validation",
+              "Market research",
+              "Project staff"
+            ],
+            "excluded": [
+              "AI awareness campaigns",
+              "General AI training",
+              "Routine use of off-the-shelf AI tools"
+            ]
+          },
+          "evidence": [
+            {
+              "fields": [
+                "application",
+                "applicants",
+                "geography",
+                "award"
+              ],
+              "url": "https://circleinnovation.co/kcjf/",
+              "note": "Current call page with the December 31 deadline, tracks, registration rule and grant range.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "fields": [
+                "applicants",
+                "award",
+                "costs",
+                "geography"
+              ],
+              "url": "https://acdivoca.org/wp-content/uploads/2026/11/KenyaCatalyticJobsFund_RFP_Nov2026.pdf",
+              "note": "Request for proposals with the grant pool, eligible applicants for the AI track, costs and an earlier December 18 closing date.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "fields": [
+                "application"
+              ],
+              "url": "https://apply.think.ke/",
+              "note": "A separate KCJF intake run by THiNK says its window closed on December 2, 2026.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "The request for proposals still says December 18, 2026. The later date appears only on the call page, so confirm it before applying.",
+            "A separate KCJF intake on the THiNK site has closed. How the two intakes relate is not explained."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://circleinnovation.co/kcjf/",
+          "title": "KCJF call for applications, Circle Innovation",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://acdivoca.org/wp-content/uploads/2026/11/KenyaCatalyticJobsFund_RFP_Nov2026.pdf",
+          "title": "Request for proposals KCJF-26-001",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://apply.think.ke/",
+          "title": "THiNK application page",
+          "checkedOn": "2026-12-21"
+        }
+      ],
+      "researchNotes": "The only open Kenyan AI funding found that names civil society. It wants a product with users and a route to market, so awareness or training projects will not qualify.",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Applied AI",
+        "Climate technology",
+        "Bioscience",
+        "Women in science"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "summary",
+            "focus"
+          ],
+          "url": "https://circleinnovation.co/kcjf/",
+          "note": "Official source for the funder's identity and focus.",
+          "checkedOn": "2026-12-21"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "kcjf-26-001"
+  }
+}

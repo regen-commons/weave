@@ -1,0 +1,536 @@
+{
+  "version": 2,
+  "id": "2026-12-24-freshness-019",
+  "fundId": "local-kidsgardening",
+  "programId": "kidsgardening-gromoregood-2027",
+  "reviewedOn": "2026-12-24",
+  "reason": "The 2027 call gives the Pacific cutoff, required attachments and the total award for each of the 15 specialty recipients.",
+  "changedFields": [
+    "award",
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.deadlineInstant",
+    "application.note",
+    "award.max",
+    "award.note",
+    "unknowns"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        "https://kidsgardening.org/grants/grant-opportunities/gromoregood-grassroots-grant/"
+      ]
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Opens January 6, 2027 and closes February 5, 2027. Results come in March. Spanish applications are accepted.",
+      "after": "Applications open January 6 and close February 5, 2027 at 11:59 p.m. Pacific. Include tax-exempt verification and current garden photos. Spanish applications are accepted. Results are due in March."
+    },
+    {
+      "keys": [
+        "amount"
+      ],
+      "before": "120 programs get $750 each. Specialty awards add more from a total of $100,000.",
+      "after": "120 programs receive USD 750 each. Of those, 15 receive an extra USD 750, bringing their individual total to USD 1,500."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Opens January 6, 2027 and closes February 5, 2027. Results come in March. Spanish applications are accepted.",
+      "after": "Applications open January 6 and close February 5, 2027 at 11:59 p.m. Pacific. Include tax-exempt verification and current garden photos. Spanish applications are accepted. Results are due in March."
+    },
+    {
+      "keys": [
+        "deadlineInstant"
+      ],
+      "before": null,
+      "after": "2027-02-06T07:59:00Z"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "award",
+        "max"
+      ],
+      "before": null,
+      "after": 1500
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "award",
+        "note"
+      ],
+      "before": "120 programs get $750 each. Specialty awards add more from a total of $100,000.",
+      "after": "120 programs receive USD 750 each. Of those, 15 receive an extra USD 750, bringing their individual total to USD 1,500."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "deadlineInstant"
+      ],
+      "before": null,
+      "after": "2027-02-06T07:59:00Z"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Opens January 6, 2027 and closes February 5, 2027. Results come in March. Spanish applications are accepted.",
+      "after": "Applications open January 6 and close February 5, 2027 at 11:59 p.m. Pacific. Include tax-exempt verification and current garden photos. Spanish applications are accepted. Results are due in March."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://kidsgardening.org/grants/grant-opportunities/gromoregood-grassroots-grant/",
+          "fields": [
+            "application.note",
+            "application.deadlineInstant",
+            "award.max",
+            "award.note",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "The 2027 call gives the Pacific cutoff, required attachments and the total award for each of the 15 specialty recipients."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "unknowns"
+      ],
+      "at": 0,
+      "removed": [
+        "Specialty award sizes were not recorded.",
+        "Fiscal sponsorship is not addressed on the part read."
+      ],
+      "added": [
+        "The page does not explain how the stated USD 100,000 pool covers all listed awards. Check fiscal sponsorship and required documentation with the program."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://kidsgardening.org/grants/grant-opportunities/gromoregood-grassroots-grant/",
+          "title": "GroMoreGood Grassroots Grant 2027",
+          "checkedOn": "2026-12-24"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "17546213da6e02ddc915f443b24868c1e3d12c2e82432fdd8bb2445b770aa8a9",
+  "sources": [
+    {
+      "url": "https://kidsgardening.org/grants/grant-opportunities/gromoregood-grassroots-grant/",
+      "title": "GroMoreGood Grassroots Grant 2027",
+      "checkedOn": "2026-12-24"
+    }
+  ],
+  "screening": {
+    "conditions": [
+      {
+        "id": "kidsgardening-gromoregood-2027-requirement-1",
+        "fundId": "local-kidsgardening",
+        "programId": "kidsgardening-gromoregood-2027",
+        "category": "manual",
+        "requirement": "Serve at least 15 young people in an under-resourced community.",
+        "sourceUrl": "https://kidsgardening.org/grants/grant-opportunities/gromoregood-grassroots-grant/",
+        "checkedOn": "2026-12-24",
+        "kind": "prerequisite"
+      },
+      {
+        "id": "kidsgardening-gromoregood-2027-requirement-2",
+        "fundId": "local-kidsgardening",
+        "programId": "kidsgardening-gromoregood-2027",
+        "category": "manual",
+        "requirement": "Have received less than $5,000 in grants for the garden in 2026.",
+        "sourceUrl": "https://kidsgardening.org/grants/grant-opportunities/gromoregood-grassroots-grant/",
+        "checkedOn": "2026-12-24",
+        "kind": "prerequisite"
+      }
+    ],
+    "rules": []
+  },
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        418,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "award",
+            "max"
+          ],
+          "before": null,
+          "after": 1500
+        },
+        {
+          "keys": [
+            "award",
+            "note"
+          ],
+          "before": "120 programs get $750 each. Specialty awards add more from a total of $100,000.",
+          "after": "120 programs receive USD 750 each. Of those, 15 receive an extra USD 750, bringing their individual total to USD 1,500."
+        },
+        {
+          "keys": [
+            "application",
+            "deadlineInstant"
+          ],
+          "before": null,
+          "after": "2027-02-06T07:59:00Z"
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Opens January 6, 2027 and closes February 5, 2027. Results come in March. Spanish applications are accepted.",
+          "after": "Applications open January 6 and close February 5, 2027 at 11:59 p.m. Pacific. Include tax-exempt verification and current garden photos. Spanish applications are accepted. Results are due in March."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 1,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://kidsgardening.org/grants/grant-opportunities/gromoregood-grassroots-grant/",
+              "fields": [
+                "application.note",
+                "application.deadlineInstant",
+                "award.max",
+                "award.note",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "The 2027 call gives the Pacific cutoff, required attachments and the total award for each of the 15 specialty recipients."
+            }
+          ]
+        },
+        {
+          "keys": [
+            "unknowns"
+          ],
+          "at": 0,
+          "removed": [
+            "Specialty award sizes were not recorded.",
+            "Fiscal sponsorship is not addressed on the part read."
+          ],
+          "added": [
+            "The page does not explain how the stated USD 100,000 pool covers all listed awards. Check fiscal sponsorship and required documentation with the program."
+          ]
+        }
+      ],
+      "beforeSha256": "d7412a9118619cc9920540d73d26b43795af13f448e130cbebd78baeb455ea4f",
+      "afterSha256": "1e67052fc0489ba04ed254b2695d9638e456c2e6d974a68818ef2e9a71eb69e2"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        418,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://kidsgardening.org/grants/grant-opportunities/gromoregood-grassroots-grant/",
+              "title": "GroMoreGood Grassroots Grant 2027",
+              "checkedOn": "2026-12-24"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "d9bb6097a8ce835fd288d86ea9e9a7500263e65cc1b64f4ac61418313c4a5eed",
+      "afterSha256": "2ccccadb7af634a5954d89f287b0bfb97c8b6a140b4edc4bfffa4ddadf504931"
+    },
+    {
+      "path": "research/program-conditions.json",
+      "keys": [
+        "conditions"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 1234,
+          "removed": [
+            {
+              "id": "kidsgardening-gromoregood-2027-requirement-1",
+              "fundId": "local-kidsgardening",
+              "programId": "kidsgardening-gromoregood-2027",
+              "category": "manual",
+              "requirement": "Serve at least 15 young people in an under-resourced community.",
+              "sourceUrl": "https://kidsgardening.org/grants/grant-opportunities/gromoregood-grassroots-grant/",
+              "checkedOn": "2026-12-21",
+              "kind": "prerequisite"
+            },
+            {
+              "id": "kidsgardening-gromoregood-2027-requirement-2",
+              "fundId": "local-kidsgardening",
+              "programId": "kidsgardening-gromoregood-2027",
+              "category": "manual",
+              "requirement": "Have received less than $5,000 in grants for the garden in 2026.",
+              "sourceUrl": "https://kidsgardening.org/grants/grant-opportunities/gromoregood-grassroots-grant/",
+              "checkedOn": "2026-12-21",
+              "kind": "prerequisite"
+            }
+          ],
+          "added": []
+        },
+        {
+          "keys": [],
+          "at": 1561,
+          "removed": [],
+          "added": [
+            {
+              "id": "kidsgardening-gromoregood-2027-requirement-1",
+              "fundId": "local-kidsgardening",
+              "programId": "kidsgardening-gromoregood-2027",
+              "category": "manual",
+              "requirement": "Serve at least 15 young people in an under-resourced community.",
+              "sourceUrl": "https://kidsgardening.org/grants/grant-opportunities/gromoregood-grassroots-grant/",
+              "checkedOn": "2026-12-24",
+              "kind": "prerequisite"
+            },
+            {
+              "id": "kidsgardening-gromoregood-2027-requirement-2",
+              "fundId": "local-kidsgardening",
+              "programId": "kidsgardening-gromoregood-2027",
+              "category": "manual",
+              "requirement": "Have received less than $5,000 in grants for the garden in 2026.",
+              "sourceUrl": "https://kidsgardening.org/grants/grant-opportunities/gromoregood-grassroots-grant/",
+              "checkedOn": "2026-12-24",
+              "kind": "prerequisite"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "993ef37a007139c3fa3ebd6a4738e25f42a5cf351223dda37512e25749bcb59f",
+      "afterSha256": "a5e86fb582d461eeb2084458ee29a70d112e5fa8dd61383b958c94a6198821bd"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/program-conditions.json": "0b0d831b18822a5d48f5e75e3b47980d0dcc92a156370dcd1b72de650a1e62c6",
+    "research/supplemental-funders.json": "2ce16fe2bafc6f3152843ad3f0c771ceb8156278fc4057663facad5eb97e81d1"
+  },
+  "expectedFundSha256": "8802df642bd52e5ff47b525ca5ed1bbcc7c9d44bd7e52552439d46eb65c3f308",
+  "priorFundRecord": {
+    "id": "local-kidsgardening",
+    "name": "KidsGardening",
+    "displayName": "KidsGardening",
+    "program": "GroMoreGood Grassroots Grant 2027",
+    "description": "A US nonprofit that gives small grants to youth garden programs, usually with a company sponsor.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Food & agriculture",
+      "Education & digital skills",
+      "Children & youth"
+    ],
+    "regions": [
+      "North America"
+    ],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://kidsgardening.org/",
+    "evidenceUrl": "https://kidsgardening.org/grants/grant-opportunities/gromoregood-grassroots-grant/",
+    "additionalSources": [
+      "https://kidsgardening.org/"
+    ],
+    "sourceUrl": "https://kidsgardening.org/grants/grant-opportunities/gromoregood-grassroots-grant/",
+    "access": "future",
+    "accessDetail": "Opens January 6, 2027 and closes February 5, 2027. Results come in March. Spanish applications are accepted.",
+    "amount": "120 programs get $750 each. Specialty awards add more from a total of $100,000.",
+    "timing": "Opens January 6, 2027 and closes February 5, 2027. Results come in March. Spanish applications are accepted.",
+    "deadlineDate": "2027-02-05",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-12-21",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "targeted-discovery-2026-12-21",
+      "candidateId": "kidsgardening",
+      "upstreamRecordId": null,
+      "aliases": ""
+    },
+    "enrichment": {
+      "sourceRecordId": "local-kidsgardening",
+      "researchedOn": "2026-12-21",
+      "name": "KidsGardening",
+      "summary": "A US nonprofit that gives small grants to youth garden programs, usually with a company sponsor.",
+      "themes": [
+        "Food & agriculture",
+        "Education & digital skills",
+        "Children & youth"
+      ],
+      "regions": [
+        "North America"
+      ],
+      "programs": [
+        {
+          "id": "kidsgardening-gromoregood-2027",
+          "name": "GroMoreGood Grassroots Grant 2027",
+          "instrument": "grant",
+          "focus": [
+            "Youth gardens",
+            "Greenspace"
+          ],
+          "beneficiaries": [
+            "Children and young people"
+          ],
+          "geography": {
+            "workCountries": [
+              "US"
+            ],
+            "applicantCountries": [
+              "US"
+            ],
+            "scope": "United States and US territories",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Nonprofits",
+              "Schools, universities and districts",
+              "Government entities",
+              "Tax-exempt groups, religious groups and tribal governments"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Serve at least 15 young people in an under-resourced community.",
+              "Have received less than $5,000 in grants for the garden in 2026."
+            ],
+            "exclusions": [
+              "Grantees of KidsGardening programs in 2025 or 2026"
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": 750,
+            "max": null,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "120 programs get $750 each. Specialty awards add more from a total of $100,000."
+          },
+          "application": {
+            "route": "future",
+            "url": "https://kidsgardening.org/grants/grant-opportunities/gromoregood-grassroots-grant/",
+            "opensOn": "2027-01-06",
+            "closesOn": "2027-02-05",
+            "deadlineInstant": null,
+            "note": "Opens January 6, 2027 and closes February 5, 2027. Results come in March. Spanish applications are accepted."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "name",
+                "application",
+                "applicants",
+                "geography",
+                "award",
+                "costs",
+                "unknowns"
+              ],
+              "url": "https://kidsgardening.org/grants/grant-opportunities/gromoregood-grassroots-grant/",
+              "note": "Grant page gives dates, eligibility, the number of awards and priorities.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "Specialty award sizes were not recorded.",
+            "Fiscal sponsorship is not addressed on the part read."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://kidsgardening.org/grants/grant-opportunities/gromoregood-grassroots-grant/",
+          "title": "GroMoreGood Grassroots Grant 2027",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://kidsgardening.org/",
+          "title": "KidsGardening",
+          "checkedOn": "2026-12-21"
+        }
+      ],
+      "researchNotes": "Read the 2027 GroMoreGood page. Two other 2027 KidsGardening grants closed in December 2026.",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "School and youth gardens"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "summary",
+            "focus"
+          ],
+          "url": "https://kidsgardening.org/grants/grant-opportunities/gromoregood-grassroots-grant/",
+          "note": "Official source for the funder's identity and focus.",
+          "checkedOn": "2026-12-21"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "kidsgardening-gromoregood-2027"
+  }
+}

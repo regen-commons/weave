@@ -1,0 +1,484 @@
+{
+  "version": 2,
+  "id": "2026-12-24-freshness-134",
+  "fundId": "local-pollination",
+  "programId": "pollination-seed",
+  "reviewedOn": "2026-12-24",
+  "reason": "The owner announces a January 1 reopening and its application portal publishes a June 30 deadline.",
+  "changedFields": [
+    "application",
+    "evidence"
+  ],
+  "changedPaths": [
+    "application.closesOn",
+    "application.deadlineInstant",
+    "application.note",
+    "application.opensOn",
+    "application.route"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        "https://thepollinationproject.org/apply/",
+        "https://thepollinationproject.smapply.us/prog/daily_grants_program/"
+      ]
+    },
+    {
+      "keys": [
+        "access"
+      ],
+      "before": "rolling",
+      "after": "future"
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Rolling review with a brief year-end closure; allow roughly 6–12 weeks.",
+      "after": "Daily Grant applications are closed until January 1, 2027 at 12:01 a.m. PST. The portal lists June 30, 2027 at 11:59 p.m. PDT as the deadline."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Rolling review with a brief year-end closure; allow roughly 6–12 weeks.",
+      "after": "Daily Grant applications are closed until January 1, 2027 at 12:01 a.m. PST. The portal lists June 30, 2027 at 11:59 p.m. PDT as the deadline."
+    },
+    {
+      "keys": [
+        "deadlineDate"
+      ],
+      "before": null,
+      "after": "2027-06-30"
+    },
+    {
+      "keys": [
+        "deadlineInstant"
+      ],
+      "before": null,
+      "after": "2027-07-01T06:59:00Z"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "route"
+      ],
+      "before": "rolling",
+      "after": "future"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "opensOn"
+      ],
+      "before": null,
+      "after": "2027-01-01"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "closesOn"
+      ],
+      "before": null,
+      "after": "2027-06-30"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "deadlineInstant"
+      ],
+      "before": null,
+      "after": "2027-07-01T06:59:00Z"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Rolling review with a brief year-end closure; allow roughly 6–12 weeks.",
+      "after": "Daily Grant applications are closed until January 1, 2027 at 12:01 a.m. PST. The portal lists June 30, 2027 at 11:59 p.m. PDT as the deadline."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://thepollinationproject.org/apply/",
+          "fields": [
+            "application.note",
+            "application.route",
+            "application.opensOn",
+            "application.closesOn",
+            "application.deadlineInstant"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "The owner announces a January 1 reopening and its application portal publishes a June 30 deadline."
+        },
+        {
+          "url": "https://thepollinationproject.smapply.us/prog/daily_grants_program/",
+          "fields": [
+            "application.note",
+            "application.route",
+            "application.opensOn",
+            "application.closesOn",
+            "application.deadlineInstant"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "The owner announces a January 1 reopening and its application portal publishes a June 30 deadline."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://thepollinationproject.org/apply/",
+          "title": "Seed grants",
+          "checkedOn": "2026-12-24"
+        },
+        {
+          "url": "https://thepollinationproject.smapply.us/prog/daily_grants_program/",
+          "title": "Pollination application portal",
+          "checkedOn": "2026-12-24"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "fbe0741c4a41dcc8c9e4a1853205ea078b5c8ec0b8477f35f093a8bcb27a816a",
+  "sources": [
+    {
+      "url": "https://thepollinationproject.org/apply/",
+      "title": "Seed grants",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "url": "https://thepollinationproject.smapply.us/prog/daily_grants_program/",
+      "title": "Pollination application portal",
+      "checkedOn": "2026-12-24"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        13,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "route"
+          ],
+          "before": "rolling",
+          "after": "future"
+        },
+        {
+          "keys": [
+            "application",
+            "opensOn"
+          ],
+          "before": null,
+          "after": "2027-01-01"
+        },
+        {
+          "keys": [
+            "application",
+            "closesOn"
+          ],
+          "before": null,
+          "after": "2027-06-30"
+        },
+        {
+          "keys": [
+            "application",
+            "deadlineInstant"
+          ],
+          "before": null,
+          "after": "2027-07-01T06:59:00Z"
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Rolling review with a brief year-end closure; allow roughly 6–12 weeks.",
+          "after": "Daily Grant applications are closed until January 1, 2027 at 12:01 a.m. PST. The portal lists June 30, 2027 at 11:59 p.m. PDT as the deadline."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://thepollinationproject.org/apply/",
+              "fields": [
+                "application.note",
+                "application.route",
+                "application.opensOn",
+                "application.closesOn",
+                "application.deadlineInstant"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "The owner announces a January 1 reopening and its application portal publishes a June 30 deadline."
+            },
+            {
+              "url": "https://thepollinationproject.smapply.us/prog/daily_grants_program/",
+              "fields": [
+                "application.note",
+                "application.route",
+                "application.opensOn",
+                "application.closesOn",
+                "application.deadlineInstant"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "The owner announces a January 1 reopening and its application portal publishes a June 30 deadline."
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "233a03166da412bfefd731a2636398d2f24ab2320c026d41c79c2069c8b5dfc7",
+      "afterSha256": "a5b6c4fd3e32aad67c64feb04bd3acedb898c364237c50375b5794596f535177"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        13,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://thepollinationproject.org/apply/",
+              "title": "Seed grants",
+              "checkedOn": "2026-12-24"
+            },
+            {
+              "url": "https://thepollinationproject.smapply.us/prog/daily_grants_program/",
+              "title": "Pollination application portal",
+              "checkedOn": "2026-12-24"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "0e50c955387d471b43e1a3ead82d00a9661c459edbdb2040079b792ed3ea9942",
+      "afterSha256": "109f091cf718a02ca1633ad706a3f1d478ee936025afda354447b77f87859390"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/supplemental-funders.json": "6bdcea8f350647d5c8a459db1d189c24f8b3bb8097c85c3e85fdc4f3165c5edd"
+  },
+  "expectedFundSha256": "09daa784db095780081469a9b67104cd882a85ed5e2227c387f88e442d7c048f",
+  "priorFundRecord": {
+    "id": "local-pollination",
+    "name": "The Pollination Project",
+    "displayName": "The Pollination Project",
+    "program": "Seed grants",
+    "description": "Small seed support for volunteer-led community change.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Grassroots action",
+      "Environment",
+      "Community education"
+    ],
+    "regions": [],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://thepollinationproject.org/apply/",
+    "evidenceUrl": "https://thepollinationproject.org/apply/",
+    "additionalSources": [
+      "https://thepollinationproject.smapply.us/prog/daily_grants_program/"
+    ],
+    "sourceUrl": "https://thepollinationproject.org/apply/",
+    "access": "rolling",
+    "accessDetail": "Rolling review with a brief year-end closure; allow roughly 6–12 weeks.",
+    "amount": "Current official public page did not establish an award amount. Do not import the commonly repeated $500 figure without verification.",
+    "timing": "Rolling review with a brief year-end closure; allow roughly 6–12 weeks.",
+    "deadlineDate": null,
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-29",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "remaining-2026-10-29",
+      "candidateId": "pollination-seed",
+      "upstreamRecordId": null,
+      "aliases": []
+    },
+    "enrichment": {
+      "sourceRecordId": "local-pollination",
+      "researchedOn": "2026-10-29",
+      "name": "The Pollination Project",
+      "summary": "Small seed support for volunteer-led community change.",
+      "themes": [
+        "Grassroots action",
+        "Environment",
+        "Community education"
+      ],
+      "regions": [],
+      "programs": [
+        {
+          "id": "pollination-seed",
+          "name": "Seed grants",
+          "instrument": "grant",
+          "focus": [
+            "Grassroots action",
+            "Environment",
+            "Community education"
+          ],
+          "beneficiaries": [
+            "Local communities affected by volunteer projects"
+          ],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Worldwide applicants. Named countries are examples, not exhaustive eligibility lists. Applicant scope: Worldwide volunteer applicants meeting organization/project thresholds. Work scope: Worldwide grassroots projects.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Individuals",
+              "Informal groups",
+              "Early-stage nonprofits"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "No paid staff; organization budget below USD 50,000 and project below USD 10,000",
+              "First-time grantee; international applicants need a referee and USD payment access"
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "USD",
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "not_stated",
+            "note": "Current official public page did not establish an award amount. Do not import the commonly repeated $500 figure without verification."
+          },
+          "application": {
+            "route": "rolling",
+            "url": "https://thepollinationproject.org/apply/",
+            "opensOn": null,
+            "closesOn": null,
+            "deadlineInstant": null,
+            "note": "Rolling review with a brief year-end closure; allow roughly 6–12 weeks."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": [
+              "Payments to applicant or family",
+              "Animal agriculture and animal-food purchases"
+            ]
+          },
+          "evidence": [
+            {
+              "fields": [
+                "focus",
+                "beneficiaries",
+                "geography",
+                "applicants",
+                "application",
+                "award",
+                "costs"
+              ],
+              "url": "https://thepollinationproject.org/apply/",
+              "note": "Official program overview; supports stated terms only, with missing terms and source conflicts retained below. Supplementary evidence narrows particular fields.",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "fields": [
+                "application"
+              ],
+              "url": "https://thepollinationproject.smapply.us/prog/daily_grants_program/",
+              "note": "Official intake route.",
+              "checkedOn": "2026-10-29"
+            }
+          ],
+          "unknowns": [
+            "Current award amount",
+            "Fiscal sponsorship"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://thepollinationproject.org/apply/",
+          "title": "Seed grants",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://thepollinationproject.smapply.us/prog/daily_grants_program/",
+          "title": "Pollination application portal",
+          "checkedOn": "2026-10-29"
+        }
+      ],
+      "researchNotes": "Official program information checked October 29, 2026. Missing legal, geographic, award and application terms remain unverified; program review does not establish eligibility or an open round.",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Grassroots action",
+        "Environment",
+        "Community education"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://thepollinationproject.org/apply/",
+          "note": "Official program overview; detailed terms may remain unresolved.",
+          "checkedOn": "2026-10-29"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "pollination-seed"
+  }
+}

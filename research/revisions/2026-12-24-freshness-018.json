@@ -1,0 +1,396 @@
+{
+  "version": 2,
+  "id": "2026-12-24-freshness-018",
+  "fundId": "local-refbc",
+  "programId": "refbc-general-grants-2027",
+  "reviewedOn": "2026-12-24",
+  "reason": "The foundation’s intake announcement specifies 5 p.m. Pacific for the February 2 deadline.",
+  "changedFields": [
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.deadlineInstant",
+    "application.note",
+    "unknowns"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 0,
+      "removed": [],
+      "added": [
+        "https://refbc.ca/general-grants/"
+      ]
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Opens January 5 and closes February 2, 2027.",
+      "after": "Applications open January 5 and close February 2, 2027 at 5 p.m. Pacific. The January 12 and 14 webinars are recommended."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Opens January 5 and closes February 2, 2027.",
+      "after": "Applications open January 5 and close February 2, 2027 at 5 p.m. Pacific. The January 12 and 14 webinars are recommended."
+    },
+    {
+      "keys": [
+        "deadlineInstant"
+      ],
+      "before": null,
+      "after": "2027-02-03T01:00:00Z"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "deadlineInstant"
+      ],
+      "before": null,
+      "after": "2027-02-03T01:00:00Z"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Opens January 5 and closes February 2, 2027.",
+      "after": "Applications open January 5 and close February 2, 2027 at 5 p.m. Pacific. The January 12 and 14 webinars are recommended."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://refbc.ca/general-grants/",
+          "fields": [
+            "application.note",
+            "application.deadlineInstant",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "The foundation’s intake announcement specifies 5 p.m. Pacific for the February 2 deadline."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "unknowns"
+      ],
+      "at": 0,
+      "removed": [
+        "The closing hour was not recorded."
+      ],
+      "added": []
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://refbc.ca/general-grants/",
+          "title": "General Grants: 2027 (application instructions)",
+          "checkedOn": "2026-12-24"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "4c464647bbbfa81c8dcadc1eacf230d0f5bdf680a2aad1dfababc2320a919d2a",
+  "sources": [
+    {
+      "url": "https://refbc.ca/general-grants/",
+      "title": "General Grants: 2027 (application instructions)",
+      "checkedOn": "2026-12-24"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        138,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "deadlineInstant"
+          ],
+          "before": null,
+          "after": "2027-02-03T01:00:00Z"
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Opens January 5 and closes February 2, 2027.",
+          "after": "Applications open January 5 and close February 2, 2027 at 5 p.m. Pacific. The January 12 and 14 webinars are recommended."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 1,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://refbc.ca/general-grants/",
+              "fields": [
+                "application.note",
+                "application.deadlineInstant",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "The foundation’s intake announcement specifies 5 p.m. Pacific for the February 2 deadline."
+            }
+          ]
+        },
+        {
+          "keys": [
+            "unknowns"
+          ],
+          "at": 0,
+          "removed": [
+            "The closing hour was not recorded."
+          ],
+          "added": []
+        }
+      ],
+      "beforeSha256": "91050307b3f0fdc39bee23db6af4f5c411ce8c2d79778164df943e6d8c37e344",
+      "afterSha256": "5c81c06bbfb84de23bb3b3944b30a06e87158e588f5c838b91b5857d9c3310be"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        138,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 1,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://refbc.ca/general-grants/",
+              "title": "General Grants: 2027 (application instructions)",
+              "checkedOn": "2026-12-24"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "e67ed0e1536fa4c2cb75adc09db5be5c2256f66931468b4b7c69536391726431",
+      "afterSha256": "54ddb14b5c5cb04e9cc7ad75b530ba7d13cf6be4c37a6272ccc51ef6e0457dab"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/supplemental-funders.json": "39a819d234e453aa074d3fb322011b6ee907c1be10e0716d155b557ae2cb8592"
+  },
+  "expectedFundSha256": "d6c6c73578b44e36c82fa2fcf82faf3f6e66b37e799a4c6ebff975fe8097462f",
+  "priorFundRecord": {
+    "id": "local-refbc",
+    "name": "Real Estate Foundation of BC",
+    "displayName": "Real Estate Foundation of BC",
+    "program": "General Grants: 2027",
+    "description": "British Columbia foundation funding better land use, fresh water protection, food lands and built environments.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Climate & environment",
+      "Food & agriculture",
+      "Community & economic development",
+      "Indigenous rights"
+    ],
+    "regions": [
+      "North America"
+    ],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://www.refbc.com",
+    "evidenceUrl": "https://www.refbc.com/grants",
+    "additionalSources": [],
+    "sourceUrl": "https://www.refbc.com/grants",
+    "access": "future",
+    "accessDetail": "Opens January 5 and closes February 2, 2027.",
+    "amount": "Ranges are guides, not fixed caps: $10,000 to $50,000 for small grassroots work, $50,000 to over $100,000 for larger projects, and $100,000 to $300,000 for complex multi-year work.",
+    "timing": "Opens January 5 and closes February 2, 2027.",
+    "deadlineDate": "2027-02-02",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-12-21",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "targeted-discovery-2026-12-21",
+      "candidateId": "refbc",
+      "upstreamRecordId": null,
+      "aliases": "REFBC"
+    },
+    "enrichment": {
+      "sourceRecordId": "local-refbc",
+      "researchedOn": "2026-12-21",
+      "name": "Real Estate Foundation of BC",
+      "summary": "British Columbia foundation funding better land use, fresh water protection, food lands and built environments.",
+      "themes": [
+        "Climate & environment",
+        "Food & agriculture",
+        "Community & economic development",
+        "Indigenous rights"
+      ],
+      "regions": [
+        "North America"
+      ],
+      "programs": [
+        {
+          "id": "refbc-general-grants-2027",
+          "name": "General Grants: 2027",
+          "instrument": "grant",
+          "focus": [
+            "Land use",
+            "Fresh water",
+            "Built environments",
+            "Food sovereignty"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [
+              "CA"
+            ],
+            "applicantCountries": [
+              "CA"
+            ],
+            "scope": "Projects must benefit British Columbia.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "First Nations",
+              "Charities and societies",
+              "Non-governmental organizations",
+              "Universities and trade associations",
+              "Local governments",
+              "Community contribution companies"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Indigenous-led projects get priority."
+            ],
+            "exclusions": [
+              "Individuals",
+              "For-profit companies"
+            ]
+          },
+          "award": {
+            "currency": "CAD",
+            "min": 10000,
+            "max": 300000,
+            "durationMonths": 36,
+            "basis": "current_offer",
+            "note": "Ranges are guides, not fixed caps: $10,000 to $50,000 for small grassroots work, $50,000 to over $100,000 for larger projects, and $100,000 to $300,000 for complex multi-year work."
+          },
+          "application": {
+            "route": "future",
+            "url": "https://www.refbc.com/grants",
+            "opensOn": "2027-01-05",
+            "closesOn": "2027-02-02",
+            "deadlineInstant": null,
+            "note": "Opens January 5 and closes February 2, 2027."
+          },
+          "costs": {
+            "supported": [
+              "Administration up to 15%"
+            ],
+            "excluded": [
+              "Large capital projects",
+              "Litigation",
+              "Endowments",
+              "Debt",
+              "Retroactive costs"
+            ]
+          },
+          "evidence": [
+            {
+              "url": "https://www.refbc.com/grants",
+              "fields": [
+                "name",
+                "instrument",
+                "focus",
+                "geography",
+                "applicants",
+                "award",
+                "application",
+                "costs"
+              ],
+              "note": "Gives dates, applicant types, grant ranges and cost rules.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "The closing hour was not recorded.",
+            "No sponsorship rule was found."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.refbc.com/grants",
+          "title": "Grants",
+          "checkedOn": "2026-12-21"
+        }
+      ],
+      "researchNotes": "",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Land use",
+        "Fresh water",
+        "Food sovereignty"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "summary",
+            "focus"
+          ],
+          "url": "https://www.refbc.com/grants",
+          "note": "Official source for the funder's identity and focus.",
+          "checkedOn": "2026-12-21"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "refbc-general-grants-2027"
+  }
+}

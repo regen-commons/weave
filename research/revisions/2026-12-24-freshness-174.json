@@ -1,0 +1,351 @@
+{
+  "version": 2,
+  "id": "2026-12-24-freshness-174",
+  "fundId": "local-digital-cooperation-organization",
+  "programId": "dco-digital-prosperity-awards",
+  "reviewedOn": "2026-12-24",
+  "reason": "The awards FAQ explicitly gives January 4 for submissions.",
+  "changedFields": [
+    "application",
+    "evidence"
+  ],
+  "changedPaths": [
+    "application.note"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        "https://dpa.dco.org/participate"
+      ]
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Submit by January 3. The countdown on the site ends January 4, 2027, but the page does not print the date or timezone.",
+      "after": "Register and submit through the awards platform by January 4, 2027. The FAQ does not specify a cutoff hour or time zone. Allow time to submit before the final day."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Submit by January 3. The countdown on the site ends January 4, 2027, but the page does not print the date or timezone.",
+      "after": "Register and submit through the awards platform by January 4, 2027. The FAQ does not specify a cutoff hour or time zone. Allow time to submit before the final day."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Submit by January 3. The countdown on the site ends January 4, 2027, but the page does not print the date or timezone.",
+      "after": "Register and submit through the awards platform by January 4, 2027. The FAQ does not specify a cutoff hour or time zone. Allow time to submit before the final day."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://dpa.dco.org/participate",
+          "fields": [
+            "application.note"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "The awards FAQ explicitly gives January 4 for submissions."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://dpa.dco.org/participate",
+          "title": "How to take part",
+          "checkedOn": "2026-12-24"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "6dd1e3882d3f53e252874ce1b8827fe64e7ddeee58c43c637da4aae66c8563c2",
+  "sources": [
+    {
+      "url": "https://dpa.dco.org/participate",
+      "title": "How to take part",
+      "checkedOn": "2026-12-24"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        354,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Submit by January 3. The countdown on the site ends January 4, 2027, but the page does not print the date or timezone.",
+          "after": "Register and submit through the awards platform by January 4, 2027. The FAQ does not specify a cutoff hour or time zone. Allow time to submit before the final day."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://dpa.dco.org/participate",
+              "fields": [
+                "application.note"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "The awards FAQ explicitly gives January 4 for submissions."
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "e5da229ddc0f9e3dee70e116dff9895cbd0adc65587ea51dd12680b360e6c00a",
+      "afterSha256": "860fc72a368e26288a604351c4cef579b27a4333e9862954917b9a2d2054411a"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        354,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://dpa.dco.org/participate",
+              "title": "How to take part",
+              "checkedOn": "2026-12-24"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "02519b43f54419f4db7d6ca8bafde0411106ee458e37c16a64d870f188b66b36",
+      "afterSha256": "3094bee0dff124421a0bc6d8edf860fafe136b24e57ac2d2feb4074149bfff0a"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/supplemental-funders.json": "9e051794d12eee654ad2704b269c6a514600ddac675602df48503c8e29269d1e"
+  },
+  "expectedFundSha256": "b9e39ec02322a10689eea7afec7f77a121b8044804539646426b0c524ffb21af",
+  "priorFundRecord": {
+    "id": "local-digital-cooperation-organization",
+    "name": "Digital Cooperation Organization",
+    "displayName": "Digital Cooperation Organization",
+    "program": "Digital Prosperity Awards: second edition",
+    "description": "The Digital Cooperation Organization is an intergovernmental body that rewards digital projects with public benefit.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Digital public goods",
+      "Education & digital skills",
+      "Climate & environment",
+      "Science & technology",
+      "Education & childhood development"
+    ],
+    "regions": [
+      "Africa",
+      "Asia",
+      "Middle East",
+      "Europe"
+    ],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://dco.org/",
+    "evidenceUrl": "https://dpa.dco.org/",
+    "additionalSources": [
+      "https://dpa.dco.org/participate"
+    ],
+    "sourceUrl": "https://dpa.dco.org/",
+    "access": "open",
+    "accessDetail": "Submit by January 3. The countdown on the site ends January 4, 2027, but the page does not print the date or timezone.",
+    "amount": "The first edition gave USD 400,000 in flagship prizes, and one winner received USD 200,000. Prizes for this edition are not itemised.",
+    "timing": "Submit by January 3. The countdown on the site ends January 4, 2027, but the page does not print the date or timezone.",
+    "deadlineDate": "2027-01-04",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-12-21",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "targeted-discovery-2026-12-21",
+      "candidateId": "digital-cooperation-organization",
+      "upstreamRecordId": null,
+      "aliases": "DCO, Digital Prosperity Awards"
+    },
+    "enrichment": {
+      "sourceRecordId": "local-digital-cooperation-organization",
+      "researchedOn": "2026-12-21",
+      "name": "Digital Cooperation Organization",
+      "summary": "The Digital Cooperation Organization is an intergovernmental body that rewards digital projects with public benefit.",
+      "themes": [
+        "Digital public goods",
+        "Education & digital skills",
+        "Climate & environment",
+        "Science & technology",
+        "Education & childhood development"
+      ],
+      "regions": [
+        "Africa",
+        "Asia",
+        "Middle East",
+        "Europe"
+      ],
+      "programs": [
+        {
+          "id": "dco-digital-prosperity-awards",
+          "name": "Digital Prosperity Awards: second edition",
+          "instrument": "prize",
+          "focus": [
+            "Digital public goods",
+            "Digital sustainability",
+            "Equality and inclusion"
+          ],
+          "beneficiaries": [
+            "Underserved groups"
+          ],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "DCO member states, plus an international stream for nonprofits elsewhere.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Civil society organisations",
+              "Companies and start-ups",
+              "Teams of two or more adults backed by an institution"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "The project must be live, with evidence of results.",
+              "Apply in English, once per category."
+            ],
+            "exclusions": [
+              "Government bodies outside member states"
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": null,
+            "max": 200000,
+            "durationMonths": null,
+            "basis": "historical",
+            "note": "The first edition gave USD 400,000 in flagship prizes, and one winner received USD 200,000. Prizes for this edition are not itemised."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://dpa.dco.org/participate",
+            "opensOn": null,
+            "closesOn": "2027-01-04",
+            "deadlineInstant": null,
+            "note": "Submit by January 3. The countdown on the site ends January 4, 2027, but the page does not print the date or timezone."
+          },
+          "costs": {
+            "supported": [
+              "Recognition of finished work"
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "url": "https://dpa.dco.org/",
+              "fields": [
+                "application",
+                "award",
+                "focus",
+                "name"
+              ],
+              "note": "Shows the countdown, categories and first-edition prize. Read in a browser.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "url": "https://dpa.dco.org/participate",
+              "fields": [
+                "application",
+                "applicants",
+                "geography",
+                "award"
+              ],
+              "note": "Explains who can apply and the international stream.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "Prize amounts for this edition",
+            "Exact closing time",
+            "Which category awards carry cash"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://dpa.dco.org/",
+          "title": "Digital Prosperity Awards",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://dpa.dco.org/participate",
+          "title": "How to take part",
+          "checkedOn": "2026-12-21"
+        }
+      ],
+      "researchNotes": "Nonprofits outside member states can use an international stream. It suits a live tool with proof of results, not a new hub.",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Digital inclusion",
+        "Digital public goods",
+        "Digital sustainability"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "summary",
+            "focus"
+          ],
+          "url": "https://dpa.dco.org/",
+          "note": "Official source for the funder's identity and focus.",
+          "checkedOn": "2026-12-21"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "dco-digital-prosperity-awards"
+  }
+}

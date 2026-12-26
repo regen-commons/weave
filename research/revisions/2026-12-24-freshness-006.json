@@ -1,0 +1,509 @@
+{
+  "version": 2,
+  "id": "2026-12-24-freshness-006",
+  "fundId": "local-cfh",
+  "programId": "cfh-project-grants",
+  "reviewedOn": "2026-12-24",
+  "reason": "The foundation’s published December 22 cutoff for concepts has passed. Full proposals require an invitation.",
+  "changedFields": [
+    "award",
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.note",
+    "application.route",
+    "award.basis",
+    "unknowns"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 4,
+      "removed": [],
+      "added": [
+        "https://cfhfoundation.grantsmanagement08.com/?page_id=6"
+      ]
+    },
+    {
+      "keys": [
+        "access"
+      ],
+      "before": "open",
+      "after": "closed"
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Use a GMA account and the access code in the instructions. Submit a concept October 15 to December 22 or May 1 to June 15. Weekend and US holiday deadlines move to the next business day. Full proposals are by invitation. No cutoff hour or time zone is stated.",
+      "after": "The October 15 to December 22 concept window has closed. Only invited applicants may submit a full proposal. Check the published calendar before starting a new concept. The cutoff hour and time zone were not specified."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Use a GMA account and the access code in the instructions. Submit a concept October 15 to December 22 or May 1 to June 15. Weekend and US holiday deadlines move to the next business day. Full proposals are by invitation. No cutoff hour or time zone is stated.",
+      "after": "The October 15 to December 22 concept window has closed. Only invited applicants may submit a full proposal. Check the published calendar before starting a new concept. The cutoff hour and time zone were not specified."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "award",
+        "basis"
+      ],
+      "before": "current_offer",
+      "after": "historical"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "route"
+      ],
+      "before": "open",
+      "after": "closed"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Use a GMA account and the access code in the instructions. Submit a concept October 15 to December 22 or May 1 to June 15. Weekend and US holiday deadlines move to the next business day. Full proposals are by invitation. No cutoff hour or time zone is stated.",
+      "after": "The October 15 to December 22 concept window has closed. Only invited applicants may submit a full proposal. Check the published calendar before starting a new concept. The cutoff hour and time zone were not specified."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 5,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
+          "fields": [
+            "application.note",
+            "application.route",
+            "award.basis",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "The foundation’s published December 22 cutoff for concepts has passed. Full proposals require an invitation."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "unknowns"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        "Before applying in another cycle, check the current sponsor, budget and repeat application rules."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 5,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
+          "title": "Foundation application instructions",
+          "checkedOn": "2026-12-24"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "e43652b6baf337d4e48e5376d3717076ad0fdc9bb5d961847b7039044dbdcc07",
+  "sources": [
+    {
+      "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
+      "title": "Foundation application instructions",
+      "checkedOn": "2026-12-24"
+    }
+  ],
+  "screening": {
+    "conditions": [],
+    "rules": []
+  },
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        6,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "award",
+            "basis"
+          ],
+          "before": "current_offer",
+          "after": "historical"
+        },
+        {
+          "keys": [
+            "application",
+            "route"
+          ],
+          "before": "open",
+          "after": "closed"
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Use a GMA account and the access code in the instructions. Submit a concept October 15 to December 22 or May 1 to June 15. Weekend and US holiday deadlines move to the next business day. Full proposals are by invitation. No cutoff hour or time zone is stated.",
+          "after": "The October 15 to December 22 concept window has closed. Only invited applicants may submit a full proposal. Check the published calendar before starting a new concept. The cutoff hour and time zone were not specified."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 5,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
+              "fields": [
+                "application.note",
+                "application.route",
+                "award.basis",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "The foundation’s published December 22 cutoff for concepts has passed. Full proposals require an invitation."
+            }
+          ]
+        },
+        {
+          "keys": [
+            "unknowns"
+          ],
+          "at": 2,
+          "removed": [],
+          "added": [
+            "Before applying in another cycle, check the current sponsor, budget and repeat application rules."
+          ]
+        }
+      ],
+      "beforeSha256": "bbbcbefd7e8fccd5b9a511a4c042e8463a026dad9afb61fdec0acf8e228a9ced",
+      "afterSha256": "395a0ddc1fcd1f1684a82f02b0b55d313714e40d252d503f72f5ae5028581f89"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        6,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 5,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
+              "title": "Foundation application instructions",
+              "checkedOn": "2026-12-24"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "d11a205d7ea31152d6c23e0dc70eb93fe124c2bb2b1bbef23ba76aa2ca9f00aa",
+      "afterSha256": "b744131d52982f4dfbe0898130c6cbc9c5a717be615bbf7dbee5be7c9b7e30b8"
+    },
+    {
+      "path": "research/program-conditions.json",
+      "keys": [
+        "conditions"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 224,
+          "removed": [
+            {
+              "id": "cfh-project-grants-dec17-1",
+              "fundId": "local-cfh",
+              "programId": "cfh-project-grants",
+              "category": "applicant_model",
+              "requirement": "If using a fiscal sponsor, the sponsor should lead. Check the FAQ’s 12-month wait between concepts before reapplying.",
+              "sourceUrl": "https://cfhfoundation.grantsmanagement08.com/?page_id=7",
+              "checkedOn": "2026-12-17",
+              "kind": "prerequisite"
+            },
+            {
+              "id": "cfh-project-grants-dec17-2",
+              "fundId": "local-cfh",
+              "programId": "cfh-project-grants",
+              "category": "geography",
+              "requirement": "Work in an eligible country in Africa, Asia, the Caribbean, Latin America, Oceania or the Middle East. Check regional exclusions and local partnerships.",
+              "sourceUrl": "https://cfhfoundation.grantsmanagement08.com/",
+              "checkedOn": "2026-12-17",
+              "kind": "prerequisite"
+            }
+          ],
+          "added": []
+        }
+      ],
+      "beforeSha256": "f4bb062f92b19368e48e3a250922fe4f66d5e995b607084197e0e936a192f03f",
+      "afterSha256": "993ef37a007139c3fa3ebd6a4738e25f42a5cf351223dda37512e25749bcb59f"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/program-conditions.json": "0636d1972c639f350a64f117fea4a817b789e0def57a574e2d344060ff23e0bd",
+    "research/supplemental-funders.json": "78d59ba73492ec2d66345701bac776f9d867899b6649f9140b54159a5b5cb509"
+  },
+  "expectedFundSha256": "988afd8004ba80b322a03304e3d8535beb09e3e00a065c0c59c036daa33c542d",
+  "priorFundRecord": {
+    "id": "local-cfh",
+    "name": "Conservation, Food and Health Foundation",
+    "displayName": "Conservation, Food and Health Foundation",
+    "program": "Conservation, Food and Health project grants",
+    "description": "Applied projects improving conservation, local food systems and health.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Conservation",
+      "Agroecology",
+      "Local capacity"
+    ],
+    "regions": [],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://cfhfoundation.grantsmanagement08.com/",
+    "evidenceUrl": "https://cfhfoundation.grantsmanagement08.com/",
+    "additionalSources": [
+      "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
+      "https://cfhfoundation.grantsmanagement08.com/",
+      "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
+      "https://cfhfoundation.grantsmanagement08.com/?page_id=7"
+    ],
+    "sourceUrl": "https://cfhfoundation.grantsmanagement08.com/",
+    "access": "open",
+    "accessDetail": "Use a GMA account and the access code in the instructions. Submit a concept October 15 to December 22 or May 1 to June 15. Weekend and US holiday deadlines move to the next business day. Full proposals are by invitation. No cutoff hour or time zone is stated.",
+    "amount": "No formal minimum or maximum. USD 25,000–50,000 per year is anticipated size, not eligibility bounds; usually one or two years.",
+    "timing": "Use a GMA account and the access code in the instructions. Submit a concept October 15 to December 22 or May 1 to June 15. Weekend and US holiday deadlines move to the next business day. Full proposals are by invitation. No cutoff hour or time zone is stated.",
+    "deadlineDate": "2026-12-22",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-29",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "priority-2026-10-29",
+      "candidateId": "cfh-project-grants",
+      "upstreamRecordId": null,
+      "aliases": ""
+    },
+    "enrichment": {
+      "sourceRecordId": "local-cfh",
+      "researchedOn": "2026-10-29",
+      "name": "Conservation, Food and Health Foundation",
+      "summary": "Applied projects improving conservation, local food systems and health.",
+      "themes": [
+        "Conservation",
+        "Agroecology",
+        "Local capacity"
+      ],
+      "regions": [],
+      "programs": [
+        {
+          "id": "cfh-project-grants",
+          "name": "Conservation, Food and Health project grants",
+          "instrument": "grant",
+          "focus": [
+            "Conservation",
+            "Agroecology",
+            "Local capacity"
+          ],
+          "beneficiaries": [
+            "Local communities in supported regions"
+          ],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Work in Africa, Asia, the Caribbean, Latin America, Oceania or the Middle East. Upper-income country organizations must work with local partners. The guidelines exclude post-Soviet and Balkan states.",
+            "exclusions": [
+              "Post-Soviet and Balkan countries"
+            ]
+          },
+          "applicants": {
+            "types": [
+              "Nonprofits",
+              "NGOs",
+              "Community organizations",
+              "Universities"
+            ],
+            "fiscalSponsorship": "accepted",
+            "requirements": [
+              "Build local capacity and show practical results. If a fiscal sponsor is used, the sponsor should submit as lead.",
+              "Check the date of the previous concept. The FAQ says to wait 12 months. Only one full proposal invitation is allowed per calendar year."
+            ],
+            "exclusions": [
+              "Government/religious entities as lead applicants"
+            ]
+          },
+          "award": {
+            "currency": "USD",
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "No formal minimum or maximum. USD 25,000–50,000 per year is anticipated size, not eligibility bounds; usually one or two years."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://cfhfoundation.grantsmanagement08.com/",
+            "opensOn": "2026-10-15",
+            "closesOn": "2026-12-22",
+            "deadlineInstant": null,
+            "note": "Use a GMA account and the access code in the instructions. Submit a concept October 15 to December 22 or May 1 to June 15. Weekend and US holiday deadlines move to the next business day. Full proposals are by invitation. No cutoff hour or time zone is stated."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": [
+              "General overhead",
+              "Buildings and capital campaigns"
+            ]
+          },
+          "evidence": [
+            {
+              "fields": [
+                "focus",
+                "beneficiaries",
+                "geography",
+                "applicants",
+                "application",
+                "award",
+                "costs"
+              ],
+              "url": "https://cfhfoundation.grantsmanagement08.com/",
+              "note": "Official program overview; supports stated terms only, with missing terms and source conflicts retained below. Supplementary evidence narrows particular fields.",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "fields": [
+                "application",
+                "applicants"
+              ],
+              "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
+              "note": "Annual windows and two-stage process.",
+              "checkedOn": "2026-10-29"
+            },
+            {
+              "url": "https://cfhfoundation.grantsmanagement08.com/",
+              "fields": [
+                "applicants.requirements",
+                "geography.scope",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "The guidelines include Oceania, specify local partnerships and distinguish concepts per cycle from invitations per year."
+            },
+            {
+              "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
+              "fields": [
+                "application.note"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "The annual windows have a weekend and holiday adjustment. Use the published access instructions."
+            },
+            {
+              "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=7",
+              "fields": [
+                "applicants.fiscalSponsorship",
+                "applicants.requirements",
+                "unknowns",
+                "geography.scope"
+              ],
+              "checkedOn": "2026-12-17",
+              "note": "Sponsors should lead when used. The FAQ gives a 12-month interval between concepts and a country income test."
+            }
+          ],
+          "unknowns": [
+            "The overview allows one concept per grant cycle. The FAQ says one every 12 months. Confirm before reapplying sooner.",
+            "The deadline hour and time zone are unknown. Confirm country eligibility and sponsor arrangements."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://cfhfoundation.grantsmanagement08.com/",
+          "title": "Conservation, Food and Health project grants",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
+          "title": "How to apply",
+          "checkedOn": "2026-10-29"
+        },
+        {
+          "url": "https://cfhfoundation.grantsmanagement08.com/",
+          "title": "Conservation, Food and Health Foundation guidelines",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=6",
+          "title": "Foundation application instructions",
+          "checkedOn": "2026-12-17"
+        },
+        {
+          "url": "https://cfhfoundation.grantsmanagement08.com/?page_id=7",
+          "title": "Foundation frequently asked questions",
+          "checkedOn": "2026-12-17"
+        }
+      ],
+      "researchNotes": "Official program terms checked October 29, 2026. Eligibility requires applicant-level review; closed and conditional future rounds remain labeled. Exact deadline time is not established unless stated in the program terms. Date basis: 2026 occurrence inferred from published annual schedule.",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Conservation",
+        "Agroecology",
+        "Local capacity"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://cfhfoundation.grantsmanagement08.com/",
+          "note": "Official program focus.",
+          "checkedOn": "2026-10-29"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "cfh-project-grants"
+  }
+}

@@ -94,36 +94,6 @@
       "kind": "prerequisite"
     },
     {
-      "fundId": "recp3Jnme6XxSq268",
-      "programId": "opportunity-grants",
-      "id": "uaf-opportunity-primary-decision-makers",
-      "category": "leadership",
-      "requirement": "Women, trans or non-binary people are the primary decision makers.",
-      "sourceUrl": "https://urgentactionfund.org/our-grants/opportunity-grant/",
-      "checkedOn": "2026-10-16",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "recp3Jnme6XxSq268",
-      "programId": "opportunity-grants",
-      "id": "uaf-opportunity-rights-benefit",
-      "category": "mission",
-      "requirement": "Proposed action benefits women, trans and non-binary people through feminist rights work.",
-      "sourceUrl": "https://urgentactionfund.org/our-grants/opportunity-grant/",
-      "checkedOn": "2026-10-16",
-      "kind": "prerequisite"
-    },
-    {
-      "fundId": "recp3Jnme6XxSq268",
-      "programId": "opportunity-grants",
-      "id": "uaf-opportunity-unanticipated-urgent-action",
-      "category": "stage",
-      "requirement": "Action responds to an urgent, unanticipated situation and can be implemented within six months.",
-      "sourceUrl": "https://urgentactionfund.org/our-grants/opportunity-grant/",
-      "checkedOn": "2026-10-16",
-      "kind": "prerequisite"
-    },
-    {
       "fundId": "recZBrEfrAr5hfoSe",
       "programId": "climate-justice-grant",
       "id": "het-actiefonds-climate-movement-building",
@@ -2220,26 +2190,6 @@
       "category": "geography",
       "requirement": "Most project delivery and spending must take place in Council of Europe member states or Kosovo.",
       "sourceUrl": "https://allianzfoundation.org/idea-portal/",
-      "checkedOn": "2026-12-17",
-      "kind": "prerequisite"
-    },
-    {
-      "id": "cfh-project-grants-dec17-1",
-      "fundId": "local-cfh",
-      "programId": "cfh-project-grants",
-      "category": "applicant_model",
-      "requirement": "If using a fiscal sponsor, the sponsor should lead. Check the FAQ’s 12-month wait between concepts before reapplying.",
-      "sourceUrl": "https://cfhfoundation.grantsmanagement08.com/?page_id=7",
-      "checkedOn": "2026-12-17",
-      "kind": "prerequisite"
-    },
-    {
-      "id": "cfh-project-grants-dec17-2",
-      "fundId": "local-cfh",
-      "programId": "cfh-project-grants",
-      "category": "geography",
-      "requirement": "Work in an eligible country in Africa, Asia, the Caribbean, Latin America, Oceania or the Middle East. Check regional exclusions and local partnerships.",
-      "sourceUrl": "https://cfhfoundation.grantsmanagement08.com/",
       "checkedOn": "2026-12-17",
       "kind": "prerequisite"
     },
@@ -8734,66 +8684,6 @@
       "kind": "prerequisite"
     },
     {
-      "id": "pragati-ai-for-impact-seed-2027-requirement-1",
-      "fundId": "local-thedelta-india",
-      "programId": "pragati-ai-for-impact-seed-2027",
-      "category": "manual",
-      "requirement": "Be 1 to 10 years old with an annual budget of at least INR 1 crore.",
-      "sourceUrl": "https://thedelta.org.in/pragati/",
-      "checkedOn": "2026-12-21",
-      "kind": "prerequisite"
-    },
-    {
-      "id": "pragati-ai-for-impact-seed-2027-requirement-2",
-      "fundId": "local-thedelta-india",
-      "programId": "pragati-ai-for-impact-seed-2027",
-      "category": "manual",
-      "requirement": "Have an AI component integral to operations, or show clear capacity to integrate AI.",
-      "sourceUrl": "https://thedelta.org.in/pragati/",
-      "checkedOn": "2026-12-21",
-      "kind": "prerequisite"
-    },
-    {
-      "id": "pragati-ai-for-impact-seed-2027-requirement-3",
-      "fundId": "local-thedelta-india",
-      "programId": "pragati-ai-for-impact-seed-2027",
-      "category": "manual",
-      "requirement": "Have a working prototype, pilot or proof of concept.",
-      "sourceUrl": "https://thedelta.org.in/pragati/",
-      "checkedOn": "2026-12-21",
-      "kind": "prerequisite"
-    },
-    {
-      "id": "pragati-ai-for-impact-seed-2027-requirement-4",
-      "fundId": "local-thedelta-india",
-      "programId": "pragati-ai-for-impact-seed-2027",
-      "category": "manual",
-      "requirement": "Provide 12A and 80G certificates valid to at least FY28 or a renewal application, PAN, and a CSR-1 registration certificate.",
-      "sourceUrl": "https://thedelta.org.in/pragati/",
-      "checkedOn": "2026-12-21",
-      "kind": "prerequisite"
-    },
-    {
-      "id": "pragati-ai-for-impact-seed-2027-requirement-5",
-      "fundId": "local-thedelta-india",
-      "programId": "pragati-ai-for-impact-seed-2027",
-      "category": "manual",
-      "requirement": "Provide FY26 audited financial statements and the FY26 annual report.",
-      "sourceUrl": "https://thedelta.org.in/pragati/",
-      "checkedOn": "2026-12-21",
-      "kind": "prerequisite"
-    },
-    {
-      "id": "pragati-ai-for-impact-seed-2027-requirement-6",
-      "fundId": "local-thedelta-india",
-      "programId": "pragati-ai-for-impact-seed-2027",
-      "category": "manual",
-      "requirement": "Submit a pitch deck, grant proposal, theory of change diagram and a demo video of at most 30 seconds.",
-      "sourceUrl": "https://thedelta.org.in/pragati/",
-      "checkedOn": "2026-12-21",
-      "kind": "prerequisite"
-    },
-    {
       "id": "climafii-alliance-india-cohort-3-requirement-1",
       "fundId": "local-upaya",
       "programId": "climafii-alliance-india-cohort-3",
@@ -10974,36 +10864,6 @@
       "kind": "prerequisite"
     },
     {
-      "id": "aecf-nigeria-window-3-1-requirement-1",
-      "fundId": "local-aecf",
-      "programId": "aecf-nigeria-window-3-1",
-      "category": "manual",
-      "requirement": "Be accredited in the COREN network by the closing date.",
-      "sourceUrl": "https://www.aecfafrica.org/wp-content/uploads/2026/11/Term-sheet_ETCF-Window-3.1-1.pdf",
-      "checkedOn": "2026-12-21",
-      "kind": "prerequisite"
-    },
-    {
-      "id": "aecf-nigeria-window-3-1-requirement-2",
-      "fundId": "local-aecf",
-      "programId": "aecf-nigeria-window-3-1",
-      "category": "manual",
-      "requirement": "Be registered in Nigeria with at least two full accounting years.",
-      "sourceUrl": "https://www.aecfafrica.org/wp-content/uploads/2026/11/Term-sheet_ETCF-Window-3.1-1.pdf",
-      "checkedOn": "2026-12-21",
-      "kind": "prerequisite"
-    },
-    {
-      "id": "aecf-nigeria-window-3-1-requirement-3",
-      "fundId": "local-aecf",
-      "programId": "aecf-nigeria-window-3-1",
-      "category": "manual",
-      "requirement": "Cover at least 30% of the project budget.",
-      "sourceUrl": "https://www.aecfafrica.org/wp-content/uploads/2026/11/Term-sheet_ETCF-Window-3.1-1.pdf",
-      "checkedOn": "2026-12-21",
-      "kind": "prerequisite"
-    },
-    {
       "id": "aecf-nigeria-household-requirement-1",
       "fundId": "local-aecf",
       "programId": "aecf-nigeria-household",
@@ -12340,26 +12200,6 @@
       "category": "manual",
       "requirement": "Have a UEI and a dollar-for-dollar cash match.",
       "sourceUrl": "https://www.southarts.org/grants-opportunities/arts-rural-places",
-      "checkedOn": "2026-12-21",
-      "kind": "prerequisite"
-    },
-    {
-      "id": "kidsgardening-gromoregood-2027-requirement-1",
-      "fundId": "local-kidsgardening",
-      "programId": "kidsgardening-gromoregood-2027",
-      "category": "manual",
-      "requirement": "Serve at least 15 young people in an under-resourced community.",
-      "sourceUrl": "https://kidsgardening.org/grants/grant-opportunities/gromoregood-grassroots-grant/",
-      "checkedOn": "2026-12-21",
-      "kind": "prerequisite"
-    },
-    {
-      "id": "kidsgardening-gromoregood-2027-requirement-2",
-      "fundId": "local-kidsgardening",
-      "programId": "kidsgardening-gromoregood-2027",
-      "category": "manual",
-      "requirement": "Have received less than $5,000 in grants for the garden in 2026.",
-      "sourceUrl": "https://kidsgardening.org/grants/grant-opportunities/gromoregood-grassroots-grant/",
       "checkedOn": "2026-12-21",
       "kind": "prerequisite"
     },
@@ -15632,6 +15472,166 @@
       "sourceUrl": "https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/south-africa-afrique-du-sud.aspx?lang=eng",
       "checkedOn": "2026-12-21",
       "kind": "prerequisite"
+    },
+    {
+      "id": "kidsgardening-gromoregood-2027-requirement-1",
+      "fundId": "local-kidsgardening",
+      "programId": "kidsgardening-gromoregood-2027",
+      "category": "manual",
+      "requirement": "Serve at least 15 young people in an under-resourced community.",
+      "sourceUrl": "https://kidsgardening.org/grants/grant-opportunities/gromoregood-grassroots-grant/",
+      "checkedOn": "2026-12-24",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "kidsgardening-gromoregood-2027-requirement-2",
+      "fundId": "local-kidsgardening",
+      "programId": "kidsgardening-gromoregood-2027",
+      "category": "manual",
+      "requirement": "Have received less than $5,000 in grants for the garden in 2026.",
+      "sourceUrl": "https://kidsgardening.org/grants/grant-opportunities/gromoregood-grassroots-grant/",
+      "checkedOn": "2026-12-24",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "pragati-ai-for-impact-seed-2027-dec24-1",
+      "fundId": "local-thedelta-india",
+      "programId": "pragati-ai-for-impact-seed-2027",
+      "kind": "prerequisite",
+      "category": "manual",
+      "requirement": "Be a registered Indian nonprofit with at least one full-time founder.",
+      "sourceUrl": "https://forms.thedelta.org.in/thedelta1/form/PT2/formperma/vA6IsJvWkbtNbt4mu3j2xflbS1qIaOc0XQtlrLaJry8",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "pragati-ai-for-impact-seed-2027-dec24-2",
+      "fundId": "local-thedelta-india",
+      "programId": "pragati-ai-for-impact-seed-2027",
+      "kind": "prerequisite",
+      "category": "manual",
+      "requirement": "Work directly with the people the program serves.",
+      "sourceUrl": "https://forms.thedelta.org.in/thedelta1/form/PT2/formperma/vA6IsJvWkbtNbt4mu3j2xflbS1qIaOc0XQtlrLaJry8",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "pragati-ai-for-impact-seed-2027-dec24-3",
+      "fundId": "local-thedelta-india",
+      "programId": "pragati-ai-for-impact-seed-2027",
+      "kind": "prerequisite",
+      "category": "manual",
+      "requirement": "Show an existing AI solution or a prototype demonstrating how AI is central to the work.",
+      "sourceUrl": "https://forms.thedelta.org.in/thedelta1/form/PT2/formperma/vA6IsJvWkbtNbt4mu3j2xflbS1qIaOc0XQtlrLaJry8",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "pragati-ai-for-impact-seed-2027-dec24-4",
+      "fundId": "local-thedelta-india",
+      "programId": "pragati-ai-for-impact-seed-2027",
+      "kind": "prerequisite",
+      "category": "manual",
+      "requirement": "Provide 12A and 80G registrations valid through March 31, 2028. Check the form for evidence required if renewal is pending.",
+      "sourceUrl": "https://forms.thedelta.org.in/thedelta1/form/PT2/formperma/vA6IsJvWkbtNbt4mu3j2xflbS1qIaOc0XQtlrLaJry8",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "pragati-ai-for-impact-seed-2027-dec24-5",
+      "fundId": "local-thedelta-india",
+      "programId": "pragati-ai-for-impact-seed-2027",
+      "kind": "prerequisite",
+      "category": "manual",
+      "requirement": "Provide PAN, CSR-1 registration, FY26 audited accounts and the FY26 annual report.",
+      "sourceUrl": "https://forms.thedelta.org.in/thedelta1/form/PT2/formperma/vA6IsJvWkbtNbt4mu3j2xflbS1qIaOc0XQtlrLaJry8",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "pragati-ai-for-impact-seed-2027-dec24-6",
+      "fundId": "local-thedelta-india",
+      "programId": "pragati-ai-for-impact-seed-2027",
+      "kind": "prerequisite",
+      "category": "manual",
+      "requirement": "Prepare a pitch deck, detailed 17-page proposal, theory of change diagram and demo video of at most 30 seconds.",
+      "sourceUrl": "https://forms.thedelta.org.in/thedelta1/form/PT2/formperma/vA6IsJvWkbtNbt4mu3j2xflbS1qIaOc0XQtlrLaJry8",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "aecf-nigeria-window-3-1-dec24-1",
+      "fundId": "local-aecf",
+      "programId": "aecf-nigeria-window-3-1",
+      "kind": "prerequisite",
+      "category": "manual",
+      "requirement": "Have confirmed training partner accreditation by the application deadline. Verify the network with the fund.",
+      "sourceUrl": "https://www.aecfafrica.org/wp-content/uploads/2026/11/Term-sheet_ETCF-Window-3.1-1.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "aecf-nigeria-window-3-1-dec24-2",
+      "fundId": "local-aecf",
+      "programId": "aecf-nigeria-window-3-1",
+      "kind": "prerequisite",
+      "category": "manual",
+      "requirement": "Have operated for two full accounting years when applying and be registered and physically established in Nigeria as a training institution by signing.",
+      "sourceUrl": "https://www.aecfafrica.org/wp-content/uploads/2026/11/Term-sheet_ETCF-Window-3.1-1.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "aecf-nigeria-window-3-1-dec24-3",
+      "fundId": "local-aecf",
+      "programId": "aecf-nigeria-window-3-1",
+      "kind": "prerequisite",
+      "category": "manual",
+      "requirement": "Provide a 30% match.",
+      "sourceUrl": "https://www.aecfafrica.org/wp-content/uploads/2026/11/Term-sheet_ETCF-Window-3.1-1.pdf",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "fundId": "recp3Jnme6XxSq268",
+      "programId": "opportunity-grants",
+      "id": "uaf-opportunity-primary-decision-makers",
+      "category": "leadership",
+      "requirement": "Women, trans or non-binary people are the primary decision makers.",
+      "sourceUrl": "https://urgentactionfund.org/our-grants/opportunity-grant/",
+      "checkedOn": "2026-12-24",
+      "kind": "prerequisite"
+    },
+    {
+      "fundId": "recp3Jnme6XxSq268",
+      "programId": "opportunity-grants",
+      "id": "uaf-opportunity-rights-benefit",
+      "category": "mission",
+      "requirement": "Proposed action benefits women, trans and non-binary people through feminist rights work.",
+      "sourceUrl": "https://urgentactionfund.org/our-grants/opportunity-grant/",
+      "checkedOn": "2026-12-24",
+      "kind": "prerequisite"
+    },
+    {
+      "fundId": "recp3Jnme6XxSq268",
+      "programId": "opportunity-grants",
+      "id": "uaf-opportunity-unanticipated-urgent-action",
+      "category": "stage",
+      "requirement": "Action responds to an urgent, unanticipated situation and can be implemented within six months.",
+      "sourceUrl": "https://urgentactionfund.org/our-grants/opportunity-grant/",
+      "checkedOn": "2026-12-24",
+      "kind": "prerequisite"
+    },
+    {
+      "id": "seabury-community-grants-chicago-dec24-1",
+      "fundId": "recqd3f6mBVBdH2ID",
+      "programId": "seabury-community-grants-chicago",
+      "kind": "prerequisite",
+      "category": "manual",
+      "requirement": "Be a 501(c)(3) organization headquartered in Chicago, normally with annual expenses under USD 2.5 million.",
+      "sourceUrl": "https://seaburyfoundation.org/applying-for-a-grant/",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "id": "seabury-community-grants-chicago-dec24-2",
+      "fundId": "recqd3f6mBVBdH2ID",
+      "programId": "seabury-community-grants-chicago",
+      "kind": "prerequisite",
+      "category": "manual",
+      "requirement": "For 2027 inquiries, be a current grantee partner or have received Chicago Community Grant funding within the last three years.",
+      "sourceUrl": "https://seaburyfoundation.org/applying-for-a-grant/",
+      "checkedOn": "2026-12-24"
     }
   ]
 }

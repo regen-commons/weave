@@ -1,0 +1,829 @@
+{
+  "version": 2,
+  "id": "2026-12-24-freshness-199",
+  "fundId": "local-aecf",
+  "programId": "aecf-nigeria-window-3-1",
+  "reviewedOn": "2026-12-24",
+  "reason": "The fund and term sheet require accreditation by the deadline. The agency uses NESP and the term sheet uses COREN. The portal mentions both.",
+  "changedFields": [
+    "applicants",
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "applicants.requirements",
+    "applicants.types",
+    "application.note",
+    "unknowns"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 3,
+      "removed": [],
+      "added": [
+        "https://www.aecfafrica.org/wp-content/uploads/2026/11/Term-sheet_ETCF-Window-3.1-1.pdf",
+        "https://aecf.submittable.com/submit/4c03e5a9-f38f-463d-a96a-bd808c2b8eab/energy-transition-challenge-fund-etcf-nigeria-window-3-1",
+        "https://www.aecfafrica.org/approach/our-programmes/renewable-energy/the-energy-transition-challenge-fund-etcf/etcf-window-3-1-skills-development-for-energy/"
+      ]
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Closes January 11, 2027 at 21:00 UTC, which is 22:00 in Nigeria. A hub outside the network needs an accredited partner to apply.",
+      "after": "The applicant itself must have confirmed accreditation by the close. A partnership alone does not establish eligibility."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Closes January 11, 2027 at 21:00 UTC, which is 22:00 in Nigeria. A hub outside the network needs an accredited partner to apply.",
+      "after": "The applicant itself must have confirmed accreditation by the close. A partnership alone does not establish eligibility."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "applicants",
+        "types"
+      ],
+      "at": 0,
+      "removed": [
+        "Public and private training institutions accredited in the COREN Training Partner Network"
+      ],
+      "added": [
+        "Accredited public or private training institutions"
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "applicants",
+        "requirements"
+      ],
+      "at": 0,
+      "removed": [
+        "Be accredited in the COREN network by the closing date.",
+        "Be registered in Nigeria with at least two full accounting years.",
+        "Cover at least 30% of the project budget."
+      ],
+      "added": [
+        "Have confirmed training partner accreditation by the application deadline. Verify the network with the fund.",
+        "Have operated for two full accounting years when applying and be registered and physically established in Nigeria as a training institution by signing.",
+        "Provide a 30% match."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Closes January 11, 2027 at 21:00 UTC, which is 22:00 in Nigeria. A hub outside the network needs an accredited partner to apply.",
+      "after": "The applicant itself must have confirmed accreditation by the close. A partnership alone does not establish eligibility."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.aecfafrica.org/wp-content/uploads/2026/11/Term-sheet_ETCF-Window-3.1-1.pdf",
+          "fields": [
+            "application.note",
+            "applicants.requirements",
+            "applicants.types",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "The fund and term sheet require accreditation by the deadline. The agency uses NESP and the term sheet uses COREN. The portal mentions both."
+        },
+        {
+          "url": "https://aecf.submittable.com/submit/4c03e5a9-f38f-463d-a96a-bd808c2b8eab/energy-transition-challenge-fund-etcf-nigeria-window-3-1",
+          "fields": [
+            "application.note",
+            "applicants.requirements",
+            "applicants.types",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "The fund and term sheet require accreditation by the deadline. The agency uses NESP and the term sheet uses COREN. The portal mentions both."
+        },
+        {
+          "url": "https://www.aecfafrica.org/approach/our-programmes/renewable-energy/the-energy-transition-challenge-fund-etcf/etcf-window-3-1-skills-development-for-energy/",
+          "fields": [
+            "application.note",
+            "applicants.requirements",
+            "applicants.types",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "The fund and term sheet require accreditation by the deadline. The agency uses NESP and the term sheet uses COREN. The portal mentions both."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "unknowns"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        "The AECF program page names NESP. The term sheet names COREN and the application portal uses both. Check which proof is required before applying."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 4,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.aecfafrica.org/wp-content/uploads/2026/11/Term-sheet_ETCF-Window-3.1-1.pdf",
+          "title": "Window 3.1 term sheet",
+          "checkedOn": "2026-12-24"
+        },
+        {
+          "url": "https://aecf.submittable.com/submit/4c03e5a9-f38f-463d-a96a-bd808c2b8eab/energy-transition-challenge-fund-etcf-nigeria-window-3-1",
+          "title": "Energy Transition Challenge Fund Nigeria: Window 3.1 skills (application instructions)",
+          "checkedOn": "2026-12-24"
+        },
+        {
+          "url": "https://www.aecfafrica.org/approach/our-programmes/renewable-energy/the-energy-transition-challenge-fund-etcf/etcf-window-3-1-skills-development-for-energy/",
+          "title": "Energy Transition Challenge Fund Nigeria: Window 3.1 skills (application instructions)",
+          "checkedOn": "2026-12-24"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "866bf336c485469b25f62e8c74aed83ad3ba04b5bc3d85c9e5424e61bba6d144",
+  "sources": [
+    {
+      "url": "https://www.aecfafrica.org/wp-content/uploads/2026/11/Term-sheet_ETCF-Window-3.1-1.pdf",
+      "title": "Window 3.1 term sheet",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "url": "https://aecf.submittable.com/submit/4c03e5a9-f38f-463d-a96a-bd808c2b8eab/energy-transition-challenge-fund-etcf-nigeria-window-3-1",
+      "title": "Energy Transition Challenge Fund Nigeria: Window 3.1 skills (application instructions)",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "url": "https://www.aecfafrica.org/approach/our-programmes/renewable-energy/the-energy-transition-challenge-fund-etcf/etcf-window-3-1-skills-development-for-energy/",
+      "title": "Energy Transition Challenge Fund Nigeria: Window 3.1 skills (application instructions)",
+      "checkedOn": "2026-12-24"
+    }
+  ],
+  "screening": {
+    "conditions": [
+      {
+        "id": "aecf-nigeria-window-3-1-dec24-1",
+        "fundId": "local-aecf",
+        "programId": "aecf-nigeria-window-3-1",
+        "kind": "prerequisite",
+        "category": "manual",
+        "requirement": "Have confirmed training partner accreditation by the application deadline. Verify the network with the fund.",
+        "sourceUrl": "https://www.aecfafrica.org/wp-content/uploads/2026/11/Term-sheet_ETCF-Window-3.1-1.pdf",
+        "checkedOn": "2026-12-24"
+      },
+      {
+        "id": "aecf-nigeria-window-3-1-dec24-2",
+        "fundId": "local-aecf",
+        "programId": "aecf-nigeria-window-3-1",
+        "kind": "prerequisite",
+        "category": "manual",
+        "requirement": "Have operated for two full accounting years when applying and be registered and physically established in Nigeria as a training institution by signing.",
+        "sourceUrl": "https://www.aecfafrica.org/wp-content/uploads/2026/11/Term-sheet_ETCF-Window-3.1-1.pdf",
+        "checkedOn": "2026-12-24"
+      },
+      {
+        "id": "aecf-nigeria-window-3-1-dec24-3",
+        "fundId": "local-aecf",
+        "programId": "aecf-nigeria-window-3-1",
+        "kind": "prerequisite",
+        "category": "manual",
+        "requirement": "Provide a 30% match.",
+        "sourceUrl": "https://www.aecfafrica.org/wp-content/uploads/2026/11/Term-sheet_ETCF-Window-3.1-1.pdf",
+        "checkedOn": "2026-12-24"
+      }
+    ],
+    "rules": []
+  },
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        353,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "applicants",
+            "types"
+          ],
+          "at": 0,
+          "removed": [
+            "Public and private training institutions accredited in the COREN Training Partner Network"
+          ],
+          "added": [
+            "Accredited public or private training institutions"
+          ]
+        },
+        {
+          "keys": [
+            "applicants",
+            "requirements"
+          ],
+          "at": 0,
+          "removed": [
+            "Be accredited in the COREN network by the closing date.",
+            "Be registered in Nigeria with at least two full accounting years.",
+            "Cover at least 30% of the project budget."
+          ],
+          "added": [
+            "Have confirmed training partner accreditation by the application deadline. Verify the network with the fund.",
+            "Have operated for two full accounting years when applying and be registered and physically established in Nigeria as a training institution by signing.",
+            "Provide a 30% match."
+          ]
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Closes January 11, 2027 at 21:00 UTC, which is 22:00 in Nigeria. A hub outside the network needs an accredited partner to apply.",
+          "after": "The applicant itself must have confirmed accreditation by the close. A partnership alone does not establish eligibility."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.aecfafrica.org/wp-content/uploads/2026/11/Term-sheet_ETCF-Window-3.1-1.pdf",
+              "fields": [
+                "application.note",
+                "applicants.requirements",
+                "applicants.types",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "The fund and term sheet require accreditation by the deadline. The agency uses NESP and the term sheet uses COREN. The portal mentions both."
+            },
+            {
+              "url": "https://aecf.submittable.com/submit/4c03e5a9-f38f-463d-a96a-bd808c2b8eab/energy-transition-challenge-fund-etcf-nigeria-window-3-1",
+              "fields": [
+                "application.note",
+                "applicants.requirements",
+                "applicants.types",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "The fund and term sheet require accreditation by the deadline. The agency uses NESP and the term sheet uses COREN. The portal mentions both."
+            },
+            {
+              "url": "https://www.aecfafrica.org/approach/our-programmes/renewable-energy/the-energy-transition-challenge-fund-etcf/etcf-window-3-1-skills-development-for-energy/",
+              "fields": [
+                "application.note",
+                "applicants.requirements",
+                "applicants.types",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "The fund and term sheet require accreditation by the deadline. The agency uses NESP and the term sheet uses COREN. The portal mentions both."
+            }
+          ]
+        },
+        {
+          "keys": [
+            "unknowns"
+          ],
+          "at": 1,
+          "removed": [],
+          "added": [
+            "The AECF program page names NESP. The term sheet names COREN and the application portal uses both. Check which proof is required before applying."
+          ]
+        }
+      ],
+      "beforeSha256": "d53ad1d9c68bbed37fc50de80e336311edb1d7bee4871ed6c31557195cc0df33",
+      "afterSha256": "2f0b2af3a1fc0409972433121387549813e56c182b444ef0d59a110912d5cf26"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        353,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 4,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.aecfafrica.org/wp-content/uploads/2026/11/Term-sheet_ETCF-Window-3.1-1.pdf",
+              "title": "Window 3.1 term sheet",
+              "checkedOn": "2026-12-24"
+            },
+            {
+              "url": "https://aecf.submittable.com/submit/4c03e5a9-f38f-463d-a96a-bd808c2b8eab/energy-transition-challenge-fund-etcf-nigeria-window-3-1",
+              "title": "Energy Transition Challenge Fund Nigeria: Window 3.1 skills (application instructions)",
+              "checkedOn": "2026-12-24"
+            },
+            {
+              "url": "https://www.aecfafrica.org/approach/our-programmes/renewable-energy/the-energy-transition-challenge-fund-etcf/etcf-window-3-1-skills-development-for-energy/",
+              "title": "Energy Transition Challenge Fund Nigeria: Window 3.1 skills (application instructions)",
+              "checkedOn": "2026-12-24"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "4bff95a08133f9516042a5aba92c94a30e434658b9671405768e2704221b382d",
+      "afterSha256": "1f7eaf7b0b75d485e1c0b2cfaa4135e8de0ab705d97199bc83fc3c9d1c895685"
+    },
+    {
+      "path": "research/program-conditions.json",
+      "keys": [
+        "conditions"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 1091,
+          "removed": [
+            {
+              "id": "aecf-nigeria-window-3-1-requirement-1",
+              "fundId": "local-aecf",
+              "programId": "aecf-nigeria-window-3-1",
+              "category": "manual",
+              "requirement": "Be accredited in the COREN network by the closing date.",
+              "sourceUrl": "https://www.aecfafrica.org/wp-content/uploads/2026/11/Term-sheet_ETCF-Window-3.1-1.pdf",
+              "checkedOn": "2026-12-21",
+              "kind": "prerequisite"
+            },
+            {
+              "id": "aecf-nigeria-window-3-1-requirement-2",
+              "fundId": "local-aecf",
+              "programId": "aecf-nigeria-window-3-1",
+              "category": "manual",
+              "requirement": "Be registered in Nigeria with at least two full accounting years.",
+              "sourceUrl": "https://www.aecfafrica.org/wp-content/uploads/2026/11/Term-sheet_ETCF-Window-3.1-1.pdf",
+              "checkedOn": "2026-12-21",
+              "kind": "prerequisite"
+            },
+            {
+              "id": "aecf-nigeria-window-3-1-requirement-3",
+              "fundId": "local-aecf",
+              "programId": "aecf-nigeria-window-3-1",
+              "category": "manual",
+              "requirement": "Cover at least 30% of the project budget.",
+              "sourceUrl": "https://www.aecfafrica.org/wp-content/uploads/2026/11/Term-sheet_ETCF-Window-3.1-1.pdf",
+              "checkedOn": "2026-12-21",
+              "kind": "prerequisite"
+            }
+          ],
+          "added": []
+        },
+        {
+          "keys": [],
+          "at": 1560,
+          "removed": [],
+          "added": [
+            {
+              "id": "aecf-nigeria-window-3-1-dec24-1",
+              "fundId": "local-aecf",
+              "programId": "aecf-nigeria-window-3-1",
+              "kind": "prerequisite",
+              "category": "manual",
+              "requirement": "Have confirmed training partner accreditation by the application deadline. Verify the network with the fund.",
+              "sourceUrl": "https://www.aecfafrica.org/wp-content/uploads/2026/11/Term-sheet_ETCF-Window-3.1-1.pdf",
+              "checkedOn": "2026-12-24"
+            },
+            {
+              "id": "aecf-nigeria-window-3-1-dec24-2",
+              "fundId": "local-aecf",
+              "programId": "aecf-nigeria-window-3-1",
+              "kind": "prerequisite",
+              "category": "manual",
+              "requirement": "Have operated for two full accounting years when applying and be registered and physically established in Nigeria as a training institution by signing.",
+              "sourceUrl": "https://www.aecfafrica.org/wp-content/uploads/2026/11/Term-sheet_ETCF-Window-3.1-1.pdf",
+              "checkedOn": "2026-12-24"
+            },
+            {
+              "id": "aecf-nigeria-window-3-1-dec24-3",
+              "fundId": "local-aecf",
+              "programId": "aecf-nigeria-window-3-1",
+              "kind": "prerequisite",
+              "category": "manual",
+              "requirement": "Provide a 30% match.",
+              "sourceUrl": "https://www.aecfafrica.org/wp-content/uploads/2026/11/Term-sheet_ETCF-Window-3.1-1.pdf",
+              "checkedOn": "2026-12-24"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "230727badc47fca89656a220dec8741da008652cfbd6a361582cfd341d9658e0",
+      "afterSha256": "75b1c426bcccaf7863d6901999e5f47fc7a419ee2c44dcf1e8cd1f1d95dfb831"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/program-conditions.json": "3477bf920c067013b321215003be28aec102b9cc8c046d1170d28e727f2035fe",
+    "research/supplemental-funders.json": "7fe788947b54c9296924e0e7ffcebfae815e4f6cc36076cef029dfe3c6ed350c"
+  },
+  "expectedFundSha256": "e0571f60d308ea3928c6b53462ee7d06b32d54fbc542f353dffd2292eb5e2499",
+  "priorFundRecord": {
+    "id": "local-aecf",
+    "name": "Africa Enterprise Challenge Fund",
+    "displayName": "Africa Enterprise Challenge Fund",
+    "program": "Energy Transition Challenge Fund Nigeria: Window 3.1 skills",
+    "description": "AECF gives matched grants to businesses and training institutions across Africa. Its Nigerian energy fund is paid for by Germany.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Clean energy access",
+      "Education & digital skills",
+      "Climate & environment",
+      "Business & entrepreneurship",
+      "Education & childhood development"
+    ],
+    "regions": [
+      "Africa"
+    ],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://www.aecfafrica.org/",
+    "evidenceUrl": "https://www.aecfafrica.org/wp-content/uploads/2026/11/Term-sheet_ETCF-Window-3.1-1.pdf",
+    "additionalSources": [
+      "https://aecf.submittable.com/submit",
+      "https://www.aecfafrica.org/wp-content/uploads/2025/11/ETCF_-Household-Energy-Termsheet.pdf",
+      "https://www.aecfafrica.org/wp-content/uploads/2025/11/ETCF_Commercial-and-Industrial-Termsheet.pdf"
+    ],
+    "sourceUrl": "https://www.aecfafrica.org/wp-content/uploads/2026/11/Term-sheet_ETCF-Window-3.1-1.pdf",
+    "access": "open",
+    "accessDetail": "Closes January 11, 2027 at 21:00 UTC, which is 22:00 in Nigeria. A hub outside the network needs an accredited partner to apply.",
+    "amount": "Typically EUR 100,000 to 200,000 over 12 to 24 months, up to 70% of project costs.",
+    "timing": "Closes January 11, 2027 at 21:00 UTC, which is 22:00 in Nigeria. A hub outside the network needs an accredited partner to apply.",
+    "deadlineDate": "2027-01-11",
+    "deadlineInstant": "2027-01-11T21:00:00Z",
+    "verifiedOn": "2026-12-21",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "targeted-discovery-2026-12-21",
+      "candidateId": "aecf",
+      "upstreamRecordId": null,
+      "aliases": "AECF"
+    },
+    "enrichment": {
+      "sourceRecordId": "local-aecf",
+      "researchedOn": "2026-12-21",
+      "name": "Africa Enterprise Challenge Fund",
+      "summary": "AECF gives matched grants to businesses and training institutions across Africa. Its Nigerian energy fund is paid for by Germany.",
+      "themes": [
+        "Clean energy access",
+        "Education & digital skills",
+        "Climate & environment",
+        "Business & entrepreneurship",
+        "Education & childhood development"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "programs": [
+        {
+          "id": "aecf-nigeria-window-3-1",
+          "name": "Energy Transition Challenge Fund Nigeria: Window 3.1 skills",
+          "instrument": "grant",
+          "focus": [
+            "Solar and energy efficiency training",
+            "Training equipment",
+            "Trainer skills"
+          ],
+          "beneficiaries": [
+            "Technicians",
+            "Young people",
+            "Women"
+          ],
+          "geography": {
+            "workCountries": [
+              "NG"
+            ],
+            "applicantCountries": [
+              "NG"
+            ],
+            "scope": "All Nigerian states.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Public and private training institutions accredited in the COREN Training Partner Network"
+            ],
+            "fiscalSponsorship": "not_accepted",
+            "requirements": [
+              "Be accredited in the COREN network by the closing date.",
+              "Be registered in Nigeria with at least two full accounting years.",
+              "Cover at least 30% of the project budget."
+            ],
+            "exclusions": [
+              "NGOs and new training companies outside the network"
+            ]
+          },
+          "award": {
+            "currency": "EUR",
+            "min": 100000,
+            "max": 200000,
+            "durationMonths": 24,
+            "basis": "current_offer",
+            "note": "Typically EUR 100,000 to 200,000 over 12 to 24 months, up to 70% of project costs."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://aecf.submittable.com/submit",
+            "opensOn": null,
+            "closesOn": "2027-01-11",
+            "deadlineInstant": "2027-01-11T21:00:00Z",
+            "note": "Closes January 11, 2027 at 21:00 UTC, which is 22:00 in Nigeria. A hub outside the network needs an accredited partner to apply."
+          },
+          "costs": {
+            "supported": [
+              "Training infrastructure, equipment, teaching aids and trainer skills"
+            ],
+            "excluded": [
+              "Scholarships, fee discounts, stipends and routine running costs"
+            ]
+          },
+          "evidence": [
+            {
+              "url": "https://www.aecfafrica.org/wp-content/uploads/2026/11/Term-sheet_ETCF-Window-3.1-1.pdf",
+              "fields": [
+                "application",
+                "applicants",
+                "geography",
+                "award",
+                "focus",
+                "costs"
+              ],
+              "note": "The term sheet sets the amount, match, network rule and exclusions.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "url": "https://aecf.submittable.com/submit",
+              "fields": [
+                "application",
+                "applicants"
+              ],
+              "note": "Shows the closing date. The page code gives 21:00 UTC.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "Reporting duties were not recorded."
+          ]
+        },
+        {
+          "id": "aecf-nigeria-household",
+          "name": "Energy Transition Challenge Fund Nigeria: household energy",
+          "instrument": "grant",
+          "focus": [
+            "Solar home systems",
+            "Productive use solar",
+            "Mini-grids",
+            "Clean cooking"
+          ],
+          "beneficiaries": [
+            "Rural and peri-urban households",
+            "Small businesses"
+          ],
+          "geography": {
+            "workCountries": [
+              "NG"
+            ],
+            "applicantCountries": [
+              "NG"
+            ],
+            "scope": "All Nigerian states, with a focus on rural and peri-urban areas.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Private companies active in renewable energy in Nigeria"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Be a company already trading in renewable energy in Nigeria.",
+              "Match the grant with your own funds."
+            ],
+            "exclusions": [
+              "Nonprofits without a trading company"
+            ]
+          },
+          "award": {
+            "currency": "EUR",
+            "min": 100000,
+            "max": 800000,
+            "durationMonths": 36,
+            "basis": "historical",
+            "note": "EUR 100,000 to 800,000 per company, paid on milestones."
+          },
+          "application": {
+            "route": "unconfirmed",
+            "url": "https://www.aecfafrica.org/approach/our-programmes/renewable-energy/the-energy-transition-challenge-fund-etcf/",
+            "opensOn": null,
+            "closesOn": null,
+            "deadlineInstant": null,
+            "note": "The application site lists only Window 3.1 as open, and no date was found for this window. Ask AECF when it reopens."
+          },
+          "costs": {
+            "supported": [
+              "New or expanded energy products for households and small businesses"
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "url": "https://www.aecfafrica.org/wp-content/uploads/2025/11/ETCF_-Household-Energy-Termsheet.pdf",
+              "fields": [
+                "application",
+                "applicants",
+                "geography",
+                "award",
+                "focus",
+                "costs"
+              ],
+              "note": "The term sheet sets the applicants, products, amount and length.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "url": "https://aecf.submittable.com/submit",
+              "fields": [
+                "application"
+              ],
+              "note": "Only Window 3.1 is listed as open.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "Whether and when this window reopens"
+          ]
+        },
+        {
+          "id": "aecf-nigeria-commercial",
+          "name": "Energy Transition Challenge Fund Nigeria: commercial and industrial",
+          "instrument": "grant",
+          "focus": [
+            "Commercial solar",
+            "Productive use equipment",
+            "Mini-grids"
+          ],
+          "beneficiaries": [
+            "Rural and peri-urban households",
+            "Small businesses"
+          ],
+          "geography": {
+            "workCountries": [
+              "NG"
+            ],
+            "applicantCountries": [
+              "NG"
+            ],
+            "scope": "All Nigerian states, with a focus on rural and peri-urban areas.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Private companies active in renewable energy in Nigeria"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Be a company already trading in renewable energy in Nigeria.",
+              "Match the grant with your own funds."
+            ],
+            "exclusions": [
+              "Nonprofits without a trading company"
+            ]
+          },
+          "award": {
+            "currency": "EUR",
+            "min": 100000,
+            "max": 800000,
+            "durationMonths": 24,
+            "basis": "historical",
+            "note": "EUR 100,000 to 800,000 per company, paid on milestones."
+          },
+          "application": {
+            "route": "unconfirmed",
+            "url": "https://www.aecfafrica.org/approach/our-programmes/renewable-energy/the-energy-transition-challenge-fund-etcf/",
+            "opensOn": null,
+            "closesOn": null,
+            "deadlineInstant": null,
+            "note": "The application site lists only Window 3.1 as open, and no date was found for this window. Ask AECF when it reopens."
+          },
+          "costs": {
+            "supported": [
+              "Energy systems for businesses and farms"
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "url": "https://www.aecfafrica.org/wp-content/uploads/2025/11/ETCF_Commercial-and-Industrial-Termsheet.pdf",
+              "fields": [
+                "application",
+                "applicants",
+                "geography",
+                "award",
+                "focus",
+                "costs"
+              ],
+              "note": "The term sheet sets the applicants, products, amount and length.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "url": "https://aecf.submittable.com/submit",
+              "fields": [
+                "application"
+              ],
+              "note": "Only Window 3.1 is listed as open.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "Whether and when this window reopens"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.aecfafrica.org/wp-content/uploads/2026/11/Term-sheet_ETCF-Window-3.1-1.pdf",
+          "title": "Window 3.1 term sheet",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://aecf.submittable.com/submit",
+          "title": "AECF application site",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.aecfafrica.org/wp-content/uploads/2025/11/ETCF_-Household-Energy-Termsheet.pdf",
+          "title": "Household window term sheet",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.aecfafrica.org/wp-content/uploads/2025/11/ETCF_Commercial-and-Industrial-Termsheet.pdf",
+          "title": "Commercial window term sheet",
+          "checkedOn": "2026-12-21"
+        }
+      ],
+      "researchNotes": "Window 3.1 pays for solar training equipment, which fits a campus hub, but only through an accredited training partner. COREN says it has 21 accredited training institutions;",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Renewable energy",
+        "Energy skills",
+        "Productive use of energy"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "summary",
+            "focus"
+          ],
+          "url": "https://www.aecfafrica.org/wp-content/uploads/2026/11/Term-sheet_ETCF-Window-3.1-1.pdf",
+          "note": "Official source for the funder's identity and focus.",
+          "checkedOn": "2026-12-21"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "aecf-nigeria-window-3-1"
+  }
+}

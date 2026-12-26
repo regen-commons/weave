@@ -1,0 +1,686 @@
+{
+  "version": 2,
+  "id": "2026-12-24-freshness-152",
+  "fundId": "local-thedelta-india",
+  "programId": "pragati-ai-for-impact-seed-2027",
+  "reviewedOn": "2026-12-24",
+  "reason": "The application separates required documents and a full-time founder from preferences for age and budget. The overview describes the latter as requirements.",
+  "changedFields": [
+    "applicants",
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "applicants.requirements",
+    "application.note",
+    "unknowns"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 0,
+      "removed": [],
+      "added": [
+        "https://thedelta.org.in/pragati/",
+        "https://forms.thedelta.org.in/thedelta1/form/PT2/formperma/vA6IsJvWkbtNbt4mu3j2xflbS1qIaOc0XQtlrLaJry8"
+      ]
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Last date is 28 December 2026. No closing time or timezone is given. Interviews run January to February 2027 and disbursement starts February to March 2027.",
+      "after": "Apply by December 28, 2026. Prepare 11 documents, including a 17-page proposal. The form requires a full-time founder. Check the certificate and renewal instructions before submitting. No cutoff time or zone is stated."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Last date is 28 December 2026. No closing time or timezone is given. Interviews run January to February 2027 and disbursement starts February to March 2027.",
+      "after": "Apply by December 28, 2026. Prepare 11 documents, including a 17-page proposal. The form requires a full-time founder. Check the certificate and renewal instructions before submitting. No cutoff time or zone is stated."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "applicants",
+        "requirements"
+      ],
+      "at": 0,
+      "removed": [
+        "Be 1 to 10 years old with an annual budget of at least INR 1 crore.",
+        "Have an AI component integral to operations, or show clear capacity to integrate AI.",
+        "Have a working prototype, pilot or proof of concept.",
+        "Provide 12A and 80G certificates valid to at least FY28 or a renewal application, PAN, and a CSR-1 registration certificate.",
+        "Provide FY26 audited financial statements and the FY26 annual report.",
+        "Submit a pitch deck, grant proposal, theory of change diagram and a demo video of at most 30 seconds."
+      ],
+      "added": [
+        "Be a registered Indian nonprofit with at least one full-time founder.",
+        "Work directly with the people the program serves.",
+        "Show an existing AI solution or a prototype demonstrating how AI is central to the work.",
+        "Provide 12A and 80G registrations valid through March 31, 2028. Check the form for evidence required if renewal is pending.",
+        "Provide PAN, CSR-1 registration, FY26 audited accounts and the FY26 annual report.",
+        "Prepare a pitch deck, detailed 17-page proposal, theory of change diagram and demo video of at most 30 seconds."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Last date is 28 December 2026. No closing time or timezone is given. Interviews run January to February 2027 and disbursement starts February to March 2027.",
+      "after": "Apply by December 28, 2026. Prepare 11 documents, including a 17-page proposal. The form requires a full-time founder. Check the certificate and renewal instructions before submitting. No cutoff time or zone is stated."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://thedelta.org.in/pragati/",
+          "fields": [
+            "application.note",
+            "applicants.requirements",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "The application separates required documents and a full-time founder from preferences for age and budget. The overview describes the latter as requirements."
+        },
+        {
+          "url": "https://forms.thedelta.org.in/thedelta1/form/PT2/formperma/vA6IsJvWkbtNbt4mu3j2xflbS1qIaOc0XQtlrLaJry8",
+          "fields": [
+            "application.note",
+            "applicants.requirements",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "The application separates required documents and a full-time founder from preferences for age and budget. The overview describes the latter as requirements."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "unknowns"
+      ],
+      "at": 0,
+      "removed": [
+        "Closing time is not stated.",
+        "FCRA and NGO Darpan requirements are not stated.",
+        "Eligible and ineligible cost lines are not published.",
+        "Whether another seed cohort will follow is not stated."
+      ],
+      "added": [
+        "The overview treats age and budget as requirements. The form lists age under ten years and a budget of at least INR 1 crore as preferences. Confirm borderline cases.",
+        "The form asks for valid registrations but also mentions delays and an 80G renewal application. Confirm whether pending registration qualifies.",
+        "Closing time, time zone, FCRA and NGO Darpan rules, and eligible costs were not established."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://thedelta.org.in/pragati/",
+          "title": "Pragati: AI for Impact, seed cohort (April 2027 to March 2028)",
+          "checkedOn": "2026-12-24"
+        },
+        {
+          "url": "https://forms.thedelta.org.in/thedelta1/form/PT2/formperma/vA6IsJvWkbtNbt4mu3j2xflbS1qIaOc0XQtlrLaJry8",
+          "title": "Pragati: AI for Impact, seed cohort (April 2027 to March 2028) (application instructions)",
+          "checkedOn": "2026-12-24"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "d29938de893ccb8ede0967cbc401df81b5bf4cb9098813d84431bc215ac36204",
+  "sources": [
+    {
+      "url": "https://thedelta.org.in/pragati/",
+      "title": "Pragati: AI for Impact, seed cohort (April 2027 to March 2028)",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "url": "https://forms.thedelta.org.in/thedelta1/form/PT2/formperma/vA6IsJvWkbtNbt4mu3j2xflbS1qIaOc0XQtlrLaJry8",
+      "title": "Pragati: AI for Impact, seed cohort (April 2027 to March 2028) (application instructions)",
+      "checkedOn": "2026-12-24"
+    }
+  ],
+  "screening": {
+    "conditions": [
+      {
+        "id": "pragati-ai-for-impact-seed-2027-dec24-1",
+        "fundId": "local-thedelta-india",
+        "programId": "pragati-ai-for-impact-seed-2027",
+        "kind": "prerequisite",
+        "category": "manual",
+        "requirement": "Be a registered Indian nonprofit with at least one full-time founder.",
+        "sourceUrl": "https://forms.thedelta.org.in/thedelta1/form/PT2/formperma/vA6IsJvWkbtNbt4mu3j2xflbS1qIaOc0XQtlrLaJry8",
+        "checkedOn": "2026-12-24"
+      },
+      {
+        "id": "pragati-ai-for-impact-seed-2027-dec24-2",
+        "fundId": "local-thedelta-india",
+        "programId": "pragati-ai-for-impact-seed-2027",
+        "kind": "prerequisite",
+        "category": "manual",
+        "requirement": "Work directly with the people the program serves.",
+        "sourceUrl": "https://forms.thedelta.org.in/thedelta1/form/PT2/formperma/vA6IsJvWkbtNbt4mu3j2xflbS1qIaOc0XQtlrLaJry8",
+        "checkedOn": "2026-12-24"
+      },
+      {
+        "id": "pragati-ai-for-impact-seed-2027-dec24-3",
+        "fundId": "local-thedelta-india",
+        "programId": "pragati-ai-for-impact-seed-2027",
+        "kind": "prerequisite",
+        "category": "manual",
+        "requirement": "Show an existing AI solution or a prototype demonstrating how AI is central to the work.",
+        "sourceUrl": "https://forms.thedelta.org.in/thedelta1/form/PT2/formperma/vA6IsJvWkbtNbt4mu3j2xflbS1qIaOc0XQtlrLaJry8",
+        "checkedOn": "2026-12-24"
+      },
+      {
+        "id": "pragati-ai-for-impact-seed-2027-dec24-4",
+        "fundId": "local-thedelta-india",
+        "programId": "pragati-ai-for-impact-seed-2027",
+        "kind": "prerequisite",
+        "category": "manual",
+        "requirement": "Provide 12A and 80G registrations valid through March 31, 2028. Check the form for evidence required if renewal is pending.",
+        "sourceUrl": "https://forms.thedelta.org.in/thedelta1/form/PT2/formperma/vA6IsJvWkbtNbt4mu3j2xflbS1qIaOc0XQtlrLaJry8",
+        "checkedOn": "2026-12-24"
+      },
+      {
+        "id": "pragati-ai-for-impact-seed-2027-dec24-5",
+        "fundId": "local-thedelta-india",
+        "programId": "pragati-ai-for-impact-seed-2027",
+        "kind": "prerequisite",
+        "category": "manual",
+        "requirement": "Provide PAN, CSR-1 registration, FY26 audited accounts and the FY26 annual report.",
+        "sourceUrl": "https://forms.thedelta.org.in/thedelta1/form/PT2/formperma/vA6IsJvWkbtNbt4mu3j2xflbS1qIaOc0XQtlrLaJry8",
+        "checkedOn": "2026-12-24"
+      },
+      {
+        "id": "pragati-ai-for-impact-seed-2027-dec24-6",
+        "fundId": "local-thedelta-india",
+        "programId": "pragati-ai-for-impact-seed-2027",
+        "kind": "prerequisite",
+        "category": "manual",
+        "requirement": "Prepare a pitch deck, detailed 17-page proposal, theory of change diagram and demo video of at most 30 seconds.",
+        "sourceUrl": "https://forms.thedelta.org.in/thedelta1/form/PT2/formperma/vA6IsJvWkbtNbt4mu3j2xflbS1qIaOc0XQtlrLaJry8",
+        "checkedOn": "2026-12-24"
+      }
+    ],
+    "rules": []
+  },
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        297,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "applicants",
+            "requirements"
+          ],
+          "at": 0,
+          "removed": [
+            "Be 1 to 10 years old with an annual budget of at least INR 1 crore.",
+            "Have an AI component integral to operations, or show clear capacity to integrate AI.",
+            "Have a working prototype, pilot or proof of concept.",
+            "Provide 12A and 80G certificates valid to at least FY28 or a renewal application, PAN, and a CSR-1 registration certificate.",
+            "Provide FY26 audited financial statements and the FY26 annual report.",
+            "Submit a pitch deck, grant proposal, theory of change diagram and a demo video of at most 30 seconds."
+          ],
+          "added": [
+            "Be a registered Indian nonprofit with at least one full-time founder.",
+            "Work directly with the people the program serves.",
+            "Show an existing AI solution or a prototype demonstrating how AI is central to the work.",
+            "Provide 12A and 80G registrations valid through March 31, 2028. Check the form for evidence required if renewal is pending.",
+            "Provide PAN, CSR-1 registration, FY26 audited accounts and the FY26 annual report.",
+            "Prepare a pitch deck, detailed 17-page proposal, theory of change diagram and demo video of at most 30 seconds."
+          ]
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Last date is 28 December 2026. No closing time or timezone is given. Interviews run January to February 2027 and disbursement starts February to March 2027.",
+          "after": "Apply by December 28, 2026. Prepare 11 documents, including a 17-page proposal. The form requires a full-time founder. Check the certificate and renewal instructions before submitting. No cutoff time or zone is stated."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 1,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://thedelta.org.in/pragati/",
+              "fields": [
+                "application.note",
+                "applicants.requirements",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "The application separates required documents and a full-time founder from preferences for age and budget. The overview describes the latter as requirements."
+            },
+            {
+              "url": "https://forms.thedelta.org.in/thedelta1/form/PT2/formperma/vA6IsJvWkbtNbt4mu3j2xflbS1qIaOc0XQtlrLaJry8",
+              "fields": [
+                "application.note",
+                "applicants.requirements",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "The application separates required documents and a full-time founder from preferences for age and budget. The overview describes the latter as requirements."
+            }
+          ]
+        },
+        {
+          "keys": [
+            "unknowns"
+          ],
+          "at": 0,
+          "removed": [
+            "Closing time is not stated.",
+            "FCRA and NGO Darpan requirements are not stated.",
+            "Eligible and ineligible cost lines are not published.",
+            "Whether another seed cohort will follow is not stated."
+          ],
+          "added": [
+            "The overview treats age and budget as requirements. The form lists age under ten years and a budget of at least INR 1 crore as preferences. Confirm borderline cases.",
+            "The form asks for valid registrations but also mentions delays and an 80G renewal application. Confirm whether pending registration qualifies.",
+            "Closing time, time zone, FCRA and NGO Darpan rules, and eligible costs were not established."
+          ]
+        }
+      ],
+      "beforeSha256": "bcc7281f2b5b59b9e855d79b247dc8e29b3501a7913d679f06fe333c55679fc6",
+      "afterSha256": "0c8b3247bead299966db5721e3066865dc8653360c1ed31efffa1f04854833b9"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        297,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 1,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://thedelta.org.in/pragati/",
+              "title": "Pragati: AI for Impact, seed cohort (April 2027 to March 2028)",
+              "checkedOn": "2026-12-24"
+            },
+            {
+              "url": "https://forms.thedelta.org.in/thedelta1/form/PT2/formperma/vA6IsJvWkbtNbt4mu3j2xflbS1qIaOc0XQtlrLaJry8",
+              "title": "Pragati: AI for Impact, seed cohort (April 2027 to March 2028) (application instructions)",
+              "checkedOn": "2026-12-24"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "d3f71935772096098806a3396748c9829b43ea086e9350571c41c57535b3fbf3",
+      "afterSha256": "5f8f0efa56a661620c01a63b24e5dcc33098f163e17c93e127a0366ca6255d9c"
+    },
+    {
+      "path": "research/program-conditions.json",
+      "keys": [
+        "conditions"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 873,
+          "removed": [
+            {
+              "id": "pragati-ai-for-impact-seed-2027-requirement-1",
+              "fundId": "local-thedelta-india",
+              "programId": "pragati-ai-for-impact-seed-2027",
+              "category": "manual",
+              "requirement": "Be 1 to 10 years old with an annual budget of at least INR 1 crore.",
+              "sourceUrl": "https://thedelta.org.in/pragati/",
+              "checkedOn": "2026-12-21",
+              "kind": "prerequisite"
+            },
+            {
+              "id": "pragati-ai-for-impact-seed-2027-requirement-2",
+              "fundId": "local-thedelta-india",
+              "programId": "pragati-ai-for-impact-seed-2027",
+              "category": "manual",
+              "requirement": "Have an AI component integral to operations, or show clear capacity to integrate AI.",
+              "sourceUrl": "https://thedelta.org.in/pragati/",
+              "checkedOn": "2026-12-21",
+              "kind": "prerequisite"
+            },
+            {
+              "id": "pragati-ai-for-impact-seed-2027-requirement-3",
+              "fundId": "local-thedelta-india",
+              "programId": "pragati-ai-for-impact-seed-2027",
+              "category": "manual",
+              "requirement": "Have a working prototype, pilot or proof of concept.",
+              "sourceUrl": "https://thedelta.org.in/pragati/",
+              "checkedOn": "2026-12-21",
+              "kind": "prerequisite"
+            },
+            {
+              "id": "pragati-ai-for-impact-seed-2027-requirement-4",
+              "fundId": "local-thedelta-india",
+              "programId": "pragati-ai-for-impact-seed-2027",
+              "category": "manual",
+              "requirement": "Provide 12A and 80G certificates valid to at least FY28 or a renewal application, PAN, and a CSR-1 registration certificate.",
+              "sourceUrl": "https://thedelta.org.in/pragati/",
+              "checkedOn": "2026-12-21",
+              "kind": "prerequisite"
+            },
+            {
+              "id": "pragati-ai-for-impact-seed-2027-requirement-5",
+              "fundId": "local-thedelta-india",
+              "programId": "pragati-ai-for-impact-seed-2027",
+              "category": "manual",
+              "requirement": "Provide FY26 audited financial statements and the FY26 annual report.",
+              "sourceUrl": "https://thedelta.org.in/pragati/",
+              "checkedOn": "2026-12-21",
+              "kind": "prerequisite"
+            },
+            {
+              "id": "pragati-ai-for-impact-seed-2027-requirement-6",
+              "fundId": "local-thedelta-india",
+              "programId": "pragati-ai-for-impact-seed-2027",
+              "category": "manual",
+              "requirement": "Submit a pitch deck, grant proposal, theory of change diagram and a demo video of at most 30 seconds.",
+              "sourceUrl": "https://thedelta.org.in/pragati/",
+              "checkedOn": "2026-12-21",
+              "kind": "prerequisite"
+            }
+          ],
+          "added": []
+        },
+        {
+          "keys": [],
+          "at": 1557,
+          "removed": [],
+          "added": [
+            {
+              "id": "pragati-ai-for-impact-seed-2027-dec24-1",
+              "fundId": "local-thedelta-india",
+              "programId": "pragati-ai-for-impact-seed-2027",
+              "kind": "prerequisite",
+              "category": "manual",
+              "requirement": "Be a registered Indian nonprofit with at least one full-time founder.",
+              "sourceUrl": "https://forms.thedelta.org.in/thedelta1/form/PT2/formperma/vA6IsJvWkbtNbt4mu3j2xflbS1qIaOc0XQtlrLaJry8",
+              "checkedOn": "2026-12-24"
+            },
+            {
+              "id": "pragati-ai-for-impact-seed-2027-dec24-2",
+              "fundId": "local-thedelta-india",
+              "programId": "pragati-ai-for-impact-seed-2027",
+              "kind": "prerequisite",
+              "category": "manual",
+              "requirement": "Work directly with the people the program serves.",
+              "sourceUrl": "https://forms.thedelta.org.in/thedelta1/form/PT2/formperma/vA6IsJvWkbtNbt4mu3j2xflbS1qIaOc0XQtlrLaJry8",
+              "checkedOn": "2026-12-24"
+            },
+            {
+              "id": "pragati-ai-for-impact-seed-2027-dec24-3",
+              "fundId": "local-thedelta-india",
+              "programId": "pragati-ai-for-impact-seed-2027",
+              "kind": "prerequisite",
+              "category": "manual",
+              "requirement": "Show an existing AI solution or a prototype demonstrating how AI is central to the work.",
+              "sourceUrl": "https://forms.thedelta.org.in/thedelta1/form/PT2/formperma/vA6IsJvWkbtNbt4mu3j2xflbS1qIaOc0XQtlrLaJry8",
+              "checkedOn": "2026-12-24"
+            },
+            {
+              "id": "pragati-ai-for-impact-seed-2027-dec24-4",
+              "fundId": "local-thedelta-india",
+              "programId": "pragati-ai-for-impact-seed-2027",
+              "kind": "prerequisite",
+              "category": "manual",
+              "requirement": "Provide 12A and 80G registrations valid through March 31, 2028. Check the form for evidence required if renewal is pending.",
+              "sourceUrl": "https://forms.thedelta.org.in/thedelta1/form/PT2/formperma/vA6IsJvWkbtNbt4mu3j2xflbS1qIaOc0XQtlrLaJry8",
+              "checkedOn": "2026-12-24"
+            },
+            {
+              "id": "pragati-ai-for-impact-seed-2027-dec24-5",
+              "fundId": "local-thedelta-india",
+              "programId": "pragati-ai-for-impact-seed-2027",
+              "kind": "prerequisite",
+              "category": "manual",
+              "requirement": "Provide PAN, CSR-1 registration, FY26 audited accounts and the FY26 annual report.",
+              "sourceUrl": "https://forms.thedelta.org.in/thedelta1/form/PT2/formperma/vA6IsJvWkbtNbt4mu3j2xflbS1qIaOc0XQtlrLaJry8",
+              "checkedOn": "2026-12-24"
+            },
+            {
+              "id": "pragati-ai-for-impact-seed-2027-dec24-6",
+              "fundId": "local-thedelta-india",
+              "programId": "pragati-ai-for-impact-seed-2027",
+              "kind": "prerequisite",
+              "category": "manual",
+              "requirement": "Prepare a pitch deck, detailed 17-page proposal, theory of change diagram and demo video of at most 30 seconds.",
+              "sourceUrl": "https://forms.thedelta.org.in/thedelta1/form/PT2/formperma/vA6IsJvWkbtNbt4mu3j2xflbS1qIaOc0XQtlrLaJry8",
+              "checkedOn": "2026-12-24"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "a5e86fb582d461eeb2084458ee29a70d112e5fa8dd61383b958c94a6198821bd",
+      "afterSha256": "230727badc47fca89656a220dec8741da008652cfbd6a361582cfd341d9658e0"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/program-conditions.json": "ff7df318d71489fb9d7eb9feeed806673ac0db788e0838a2fc7df08de06d47ae",
+    "research/supplemental-funders.json": "635d5bc6746dac93df637ec434af4c03869f0afb9ab3f051f1db3fc7cfeb11e4"
+  },
+  "expectedFundSha256": "677cd55adbf1c450e07adde6d92c80c1067238fd2ae50f618472ee1e16101918",
+  "priorFundRecord": {
+    "id": "local-thedelta-india",
+    "name": "the^delta",
+    "displayName": "the^delta",
+    "program": "Pragati: AI for Impact, seed cohort (April 2027 to March 2028)",
+    "description": "Indian organisation running Pragati, a grant and mentoring programme that helps nonprofits build and scale AI solutions, with Meta as technology collaborator.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Public interest AI",
+      "Education & digital skills",
+      "Food & agriculture",
+      "Science & technology",
+      "Education & childhood development",
+      "Employment & livelihoods",
+      "Health & wellbeing"
+    ],
+    "regions": [
+      "Asia"
+    ],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://thedelta.org.in",
+    "evidenceUrl": "https://thedelta.org.in/pragati/",
+    "additionalSources": [],
+    "sourceUrl": "https://thedelta.org.in/pragati/",
+    "access": "open",
+    "accessDetail": "Last date is 28 December 2026. No closing time or timezone is given. Interviews run January to February 2027 and disbursement starts February to March 2027.",
+    "amount": "Seed grants of up to INR 1 crore for a cohort running April 2027 to March 2028. Follow-on grants of up to INR 2 crore at scale stage are by invitation and not guaranteed.",
+    "timing": "Last date is 28 December 2026. No closing time or timezone is given. Interviews run January to February 2027 and disbursement starts February to March 2027.",
+    "deadlineDate": "2026-12-28",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-12-21",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "targeted-discovery-2026-12-21",
+      "candidateId": "thedelta-india",
+      "upstreamRecordId": null,
+      "aliases": "the/delta, Pragati AI for Impact"
+    },
+    "enrichment": {
+      "sourceRecordId": "local-thedelta-india",
+      "researchedOn": "2026-12-21",
+      "name": "the^delta",
+      "summary": "Indian organisation running Pragati, a grant and mentoring programme that helps nonprofits build and scale AI solutions, with Meta as technology collaborator.",
+      "themes": [
+        "Public interest AI",
+        "Education & digital skills",
+        "Food & agriculture",
+        "Science & technology",
+        "Education & childhood development",
+        "Employment & livelihoods",
+        "Health & wellbeing"
+      ],
+      "regions": [
+        "Asia"
+      ],
+      "programs": [
+        {
+          "id": "pragati-ai-for-impact-seed-2027",
+          "name": "Pragati: AI for Impact, seed cohort (April 2027 to March 2028)",
+          "instrument": "grant",
+          "focus": [
+            "AI for livelihoods",
+            "Skilling and education",
+            "Healthcare",
+            "Agriculture"
+          ],
+          "beneficiaries": [
+            "Communities served directly by Indian nonprofits"
+          ],
+          "geography": {
+            "workCountries": [
+              "IN"
+            ],
+            "applicantCountries": [
+              "IN"
+            ],
+            "scope": "Registered Indian nonprofits working in India.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Trusts",
+              "Section 8 companies",
+              "Societies"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Be 1 to 10 years old with an annual budget of at least INR 1 crore.",
+              "Have an AI component integral to operations, or show clear capacity to integrate AI.",
+              "Have a working prototype, pilot or proof of concept.",
+              "Provide 12A and 80G certificates valid to at least FY28 or a renewal application, PAN, and a CSR-1 registration certificate.",
+              "Provide FY26 audited financial statements and the FY26 annual report.",
+              "Submit a pitch deck, grant proposal, theory of change diagram and a demo video of at most 30 seconds."
+            ],
+            "exclusions": [
+              "Models that only build the capacity of nonprofits without working directly with end participants",
+              "Commercial solutions"
+            ]
+          },
+          "award": {
+            "currency": "INR",
+            "min": null,
+            "max": 10000000,
+            "durationMonths": 12,
+            "basis": "current_offer",
+            "note": "Seed grants of up to INR 1 crore for a cohort running April 2027 to March 2028. Follow-on grants of up to INR 2 crore at scale stage are by invitation and not guaranteed."
+          },
+          "application": {
+            "route": "open",
+            "opensOn": null,
+            "closesOn": "2026-12-28",
+            "deadlineInstant": null,
+            "url": "https://thedelta.org.in/pragati/",
+            "note": "Last date is 28 December 2026. No closing time or timezone is given. Interviews run January to February 2027 and disbursement starts February to March 2027."
+          },
+          "costs": {
+            "supported": [
+              "Building and piloting AI solutions"
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "url": "https://thedelta.org.in/pragati/",
+              "fields": [
+                "name",
+                "instrument",
+                "focus",
+                "geography",
+                "applicants",
+                "award",
+                "application",
+                "costs",
+                "unknowns"
+              ],
+              "note": "Gives the last date, seed and scale amounts, eligibility rules, document list, interview rounds and cohort timeline. It also says scale and evangelise cohorts are by invitation.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "Closing time is not stated.",
+            "FCRA and NGO Darpan requirements are not stated.",
+            "Eligible and ineligible cost lines are not published.",
+            "Whether another seed cohort will follow is not stated."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://thedelta.org.in/pragati/",
+          "title": "Pragati: AI for Impact, seed cohort (April 2027 to March 2028)",
+          "checkedOn": "2026-12-21"
+        }
+      ],
+      "researchNotes": "New to the catalog. The INR 1 crore minimum annual budget rules out very small groups. An older page on the same site describes an earlier, closed round. The application page prefers open or open-source approaches.",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "AI for social impact",
+        "Nonprofit technology capacity"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "summary",
+            "focus"
+          ],
+          "url": "https://thedelta.org.in/pragati/",
+          "note": "Official source for the funder's identity and focus.",
+          "checkedOn": "2026-12-21"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "pragati-ai-for-impact-seed-2027"
+  }
+}
