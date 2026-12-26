@@ -21287,7 +21287,7 @@
       "name": "NLnet Foundation",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 22,
+      "sourceCount": 24,
       "programCount": 6,
       "fields": {
         "focus": true,
@@ -21320,7 +21320,9 @@
         "https://nlnet.nl/foundation/",
         "https://nlnet.nl/propose/",
         "https://nlnet.nl/restack/",
-        "https://nlnet.nl/propose/"
+        "https://nlnet.nl/propose/",
+        "https://nlnet.nl/propose/",
+        "https://nlnet.nl/foundation/policies/generativeAI/2.0/"
       ],
       "retrievals": []
     },
@@ -25613,7 +25615,7 @@
       "name": "Mohamed bin Zayed Species Conservation Fund",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 2,
+      "sourceCount": 4,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -25625,6 +25627,8 @@
         "applicationRoute": true
       },
       "sources": [
+        "https://www.speciesconservation.org/biodiversity-nature-people/conservation-philanthropy/grants/",
+        "https://www.speciesconservation.org/biodiversity-nature-people/conservation-philanthropy/grants/application-criteria/",
         "https://www.speciesconservation.org/biodiversity-nature-people/conservation-philanthropy/grants/",
         "https://www.speciesconservation.org/biodiversity-nature-people/conservation-philanthropy/grants/application-criteria/"
       ],
@@ -31024,7 +31028,7 @@
       "name": "UC Sustainable Agriculture Research and Education Program",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 2,
+      "sourceCount": 4,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -31037,7 +31041,9 @@
       },
       "sources": [
         "https://ucanr.edu/program/sarep/small-grants-rfp-2027-2028",
-        "https://ucanr.edu/"
+        "https://ucanr.edu/",
+        "https://ucanr.edu/program/sarep/small-grants-rfp-2027-2028",
+        "https://forms.gle/vDdNj1TMVczSvP8J8"
       ],
       "retrievals": []
     },
@@ -33759,7 +33765,7 @@
     }
   ],
   "notes": "All original and supplemental records have a research disposition. Source overviews, program terms and failed/unresolved checks are distinct. Unknown terms remain unknown. Retrieval entries describe collection, not a claim that terms were verified. Original30 pilot reviews were retained from October14; expanded research was checked October15.",
-  "compiledAt": "2026-12-23T09:13:01.744883+00:00",
+  "compiledAt": "2026-12-26T06:47:23.263552+00:00",
   "fieldDefinitions": {
     "currentNumericAward": "A numeric amount in published program terms, even if that intake is closed; not a promise of current availability.",
     "datedDeadline": "At least one source closing date, including historical or closed calls.",

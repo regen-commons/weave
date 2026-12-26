@@ -1,0 +1,375 @@
+{
+  "version": 2,
+  "id": "2026-12-25-mbz-species-january-2027-requirements",
+  "fundId": "local-mbz-species",
+  "programId": "mbz-species-january-2027",
+  "reviewedOn": "2026-12-25",
+  "reason": "The criteria set out the conservation status citation and the terms for continuation funding. The pages give no closing hour.",
+  "changedFields": [
+    "application",
+    "evidence"
+  ],
+  "changedPaths": [
+    "application.note"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        "https://www.speciesconservation.org/biodiversity-nature-people/conservation-philanthropy/grants/",
+        "https://www.speciesconservation.org/biodiversity-nature-people/conservation-philanthropy/grants/application-criteria/"
+      ]
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "The next window runs January 4 to 31, 2027, on GMT. Later windows: May 1 to 31 and September 15 to October 15, 2027. Apply online only, in English.",
+      "after": "The next window runs January 4 to 31, 2027. The deadline is based on GMT, but the pages checked give no closing hour. Later windows: May 1 to 31 and September 15 to October 15, 2027. Apply online only, in English. Cite a website or publication for the species' conservation status. For continuation funding, the earlier project must be complete and the Fund must have all required reports by the submission deadline."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "The next window runs January 4 to 31, 2027, on GMT. Later windows: May 1 to 31 and September 15 to October 15, 2027. Apply online only, in English.",
+      "after": "The next window runs January 4 to 31, 2027. The deadline is based on GMT, but the pages checked give no closing hour. Later windows: May 1 to 31 and September 15 to October 15, 2027. Apply online only, in English. Cite a website or publication for the species' conservation status. For continuation funding, the earlier project must be complete and the Fund must have all required reports by the submission deadline."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "The next window runs January 4 to 31, 2027, on GMT. Later windows: May 1 to 31 and September 15 to October 15, 2027. Apply online only, in English.",
+      "after": "The next window runs January 4 to 31, 2027. The deadline is based on GMT, but the pages checked give no closing hour. Later windows: May 1 to 31 and September 15 to October 15, 2027. Apply online only, in English. Cite a website or publication for the species' conservation status. For continuation funding, the earlier project must be complete and the Fund must have all required reports by the submission deadline."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.speciesconservation.org/biodiversity-nature-people/conservation-philanthropy/grants/",
+          "fields": [
+            "application.note"
+          ],
+          "checkedOn": "2026-12-25",
+          "note": "The page lists the three 2027 windows and bases the deadline time on GMT. It gives no closing hour."
+        },
+        {
+          "url": "https://www.speciesconservation.org/biodiversity-nature-people/conservation-philanthropy/grants/application-criteria/",
+          "fields": [
+            "application.note"
+          ],
+          "checkedOn": "2026-12-25",
+          "note": "The criteria require an English application through the online system and a website or publication for the conservation status. Continuation support needs a completed project and all required reports by the submission deadline."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.speciesconservation.org/biodiversity-nature-people/conservation-philanthropy/grants/",
+          "title": "Grants",
+          "checkedOn": "2026-12-25"
+        },
+        {
+          "url": "https://www.speciesconservation.org/biodiversity-nature-people/conservation-philanthropy/grants/application-criteria/",
+          "title": "Application Criteria",
+          "checkedOn": "2026-12-25"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "b8dcab7a4152e6b51140bbd362a8e6843b20ad0d0c6aed4827d2f66cb14362fa",
+  "sources": [
+    {
+      "url": "https://www.speciesconservation.org/biodiversity-nature-people/conservation-philanthropy/grants/",
+      "title": "Grants",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "url": "https://www.speciesconservation.org/biodiversity-nature-people/conservation-philanthropy/grants/application-criteria/",
+      "title": "Application Criteria",
+      "checkedOn": "2026-12-25"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        191,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "The next window runs January 4 to 31, 2027, on GMT. Later windows: May 1 to 31 and September 15 to October 15, 2027. Apply online only, in English.",
+          "after": "The next window runs January 4 to 31, 2027. The deadline is based on GMT, but the pages checked give no closing hour. Later windows: May 1 to 31 and September 15 to October 15, 2027. Apply online only, in English. Cite a website or publication for the species' conservation status. For continuation funding, the earlier project must be complete and the Fund must have all required reports by the submission deadline."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.speciesconservation.org/biodiversity-nature-people/conservation-philanthropy/grants/",
+              "fields": [
+                "application.note"
+              ],
+              "checkedOn": "2026-12-25",
+              "note": "The page lists the three 2027 windows and bases the deadline time on GMT. It gives no closing hour."
+            },
+            {
+              "url": "https://www.speciesconservation.org/biodiversity-nature-people/conservation-philanthropy/grants/application-criteria/",
+              "fields": [
+                "application.note"
+              ],
+              "checkedOn": "2026-12-25",
+              "note": "The criteria require an English application through the online system and a website or publication for the conservation status. Continuation support needs a completed project and all required reports by the submission deadline."
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "2aaef297bef63a4487d7c28f5bb84c4b8cb4b20ed54d23b6eceaf15610461039",
+      "afterSha256": "7962e6be1ff8d923ec5ca0ff232b181a45a45dc1619b1c62dcfe4c7cb14cbec9"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        191,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.speciesconservation.org/biodiversity-nature-people/conservation-philanthropy/grants/",
+              "title": "Grants",
+              "checkedOn": "2026-12-25"
+            },
+            {
+              "url": "https://www.speciesconservation.org/biodiversity-nature-people/conservation-philanthropy/grants/application-criteria/",
+              "title": "Application Criteria",
+              "checkedOn": "2026-12-25"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "a6df85f45e308c617663e175b76775bbd0bc251e5dfbf9b053ce51571486a358",
+      "afterSha256": "38381f3cde4133e8fc59caad8dcc8709692fbdaabc6ca5f220dbd44a32c45f13"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/supplemental-funders.json": "634dbe0e57dfe5589201361e7775ec9414b4fa7d011574c4a216a4ce8bbaea2d"
+  },
+  "expectedFundSha256": "a0dcb4b9042405918c22ed27589c46b7f3d23b09b95be95e9f5f22bbf537117a",
+  "priorFundRecord": {
+    "id": "local-mbz-species",
+    "name": "Mohamed bin Zayed Species Conservation Fund",
+    "displayName": "Mohamed bin Zayed Species Conservation Fund",
+    "program": "Species conservation grants: January 2027",
+    "description": "The Mohamed bin Zayed Species Conservation Fund gives small grants for work on threatened animals, plants and fungi anywhere in the world.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Climate & environment",
+      "Science & technology"
+    ],
+    "regions": [
+      "North America",
+      "Latin America & Caribbean",
+      "Europe",
+      "Africa",
+      "Middle East",
+      "Asia",
+      "Oceania"
+    ],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://www.speciesconservation.org/",
+    "evidenceUrl": "https://www.speciesconservation.org/biodiversity-nature-people/conservation-philanthropy/grants/",
+    "additionalSources": [
+      "https://www.speciesconservation.org/biodiversity-nature-people/conservation-philanthropy/grants/application-criteria/"
+    ],
+    "sourceUrl": "https://www.speciesconservation.org/biodiversity-nature-people/conservation-philanthropy/grants/",
+    "access": "future",
+    "accessDetail": "The next window runs January 4 to 31, 2027, on GMT. Later windows: May 1 to 31 and September 15 to October 15, 2027. Apply online only, in English.",
+    "amount": "Up to $25,000. The project's total budget can be higher.",
+    "timing": "The next window runs January 4 to 31, 2027, on GMT. Later windows: May 1 to 31 and September 15 to October 15, 2027. Apply online only, in English.",
+    "deadlineDate": "2027-01-31",
+    "deadlineInstant": null,
+    "verifiedOn": "2026-12-21",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "targeted-discovery-2026-12-21",
+      "candidateId": "mbz-species",
+      "upstreamRecordId": null,
+      "aliases": ""
+    },
+    "enrichment": {
+      "sourceRecordId": "local-mbz-species",
+      "researchedOn": "2026-12-21",
+      "name": "Mohamed bin Zayed Species Conservation Fund",
+      "summary": "The Mohamed bin Zayed Species Conservation Fund gives small grants for work on threatened animals, plants and fungi anywhere in the world.",
+      "themes": [
+        "Climate & environment",
+        "Science & technology"
+      ],
+      "regions": [
+        "North America",
+        "Latin America & Caribbean",
+        "Europe",
+        "Africa",
+        "Middle East",
+        "Asia",
+        "Oceania"
+      ],
+      "programs": [
+        {
+          "id": "mbz-species-january-2027",
+          "name": "Species conservation grants: January 2027",
+          "instrument": "grant",
+          "focus": [
+            "Endangered and data-deficient species",
+            "Field surveys and direct conservation"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Worldwide.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Species conservation projects"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Focus on a species at high risk of extinction, or one with too little data. A single species is preferred.",
+              "Submit budgets in US dollars.",
+              "Work on the species in the wild where possible."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "USD",
+            "min": null,
+            "max": 25000,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "Up to $25,000. The project's total budget can be higher."
+          },
+          "application": {
+            "route": "future",
+            "url": "https://www.speciesconservation.org/biodiversity-nature-people/conservation-philanthropy/grants/",
+            "opensOn": "2027-01-04",
+            "closesOn": "2027-01-31",
+            "deadlineInstant": null,
+            "note": "The next window runs January 4 to 31, 2027, on GMT. Later windows: May 1 to 31 and September 15 to October 15, 2027. Apply online only, in English."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": [
+              "Core running costs",
+              "Administrative overhead"
+            ]
+          },
+          "evidence": [
+            {
+              "url": "https://www.speciesconservation.org/biodiversity-nature-people/conservation-philanthropy/grants/",
+              "fields": [
+                "name",
+                "application",
+                "geography",
+                "focus"
+              ],
+              "note": "Lists the three 2027 windows and says deadlines are not flexible.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "url": "https://www.speciesconservation.org/biodiversity-nature-people/conservation-philanthropy/grants/application-criteria/",
+              "fields": [
+                "applicants",
+                "award",
+                "costs",
+                "application"
+              ],
+              "note": "Sets the $25,000 cap, the species criteria and what is not funded.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "The criteria do not say which kinds of applicant qualify."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.speciesconservation.org/biodiversity-nature-people/conservation-philanthropy/grants/",
+          "title": "Grants",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.speciesconservation.org/biodiversity-nature-people/conservation-philanthropy/grants/application-criteria/",
+          "title": "Application Criteria",
+          "checkedOn": "2026-12-21"
+        }
+      ],
+      "researchNotes": "Three windows a year, always small grants. A community restoration project fits only if it is built around a named threatened species.",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Threatened species",
+        "Field conservation"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "summary",
+            "focus"
+          ],
+          "url": "https://www.speciesconservation.org/biodiversity-nature-people/conservation-philanthropy/grants/",
+          "note": "Official source for the funder's identity and focus.",
+          "checkedOn": "2026-12-21"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "mbz-species-january-2027"
+  }
+}

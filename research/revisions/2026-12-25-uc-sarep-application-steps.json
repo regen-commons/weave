@@ -1,0 +1,363 @@
+{
+  "version": 2,
+  "id": "2026-12-25-uc-sarep-application-steps",
+  "fundId": "local-uc-sarep",
+  "programId": "uc-sarep-small-grants-2027-2028",
+  "reviewedOn": "2026-12-25",
+  "reason": "The request and the cover page form set out the sign-in, the two form parts and the upload formats.",
+  "changedFields": [
+    "application",
+    "evidence"
+  ],
+  "changedPaths": [
+    "application.note"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        "https://ucanr.edu/program/sarep/small-grants-rfp-2027-2028",
+        "https://forms.gle/vDdNj1TMVczSvP8J8"
+      ]
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Proposals are due January 13, 2027 at 5:00 PM PST through a Google form. Projects run May 1, 2027 to April 30, 2028.",
+      "after": "Proposals are due January 13, 2027 at 5:00 PM PST through a Google form. Projects run May 1, 2027 to April 30, 2028. Google sign-in is required. Submit the cover page form first, then the main application (Part 2), using the same email address on both. Upload the supporting documents as one PDF and the budget form as a separate Excel file. Submitted applications cannot be changed."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Proposals are due January 13, 2027 at 5:00 PM PST through a Google form. Projects run May 1, 2027 to April 30, 2028.",
+      "after": "Proposals are due January 13, 2027 at 5:00 PM PST through a Google form. Projects run May 1, 2027 to April 30, 2028. Google sign-in is required. Submit the cover page form first, then the main application (Part 2), using the same email address on both. Upload the supporting documents as one PDF and the budget form as a separate Excel file. Submitted applications cannot be changed."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Proposals are due January 13, 2027 at 5:00 PM PST through a Google form. Projects run May 1, 2027 to April 30, 2028.",
+      "after": "Proposals are due January 13, 2027 at 5:00 PM PST through a Google form. Projects run May 1, 2027 to April 30, 2028. Google sign-in is required. Submit the cover page form first, then the main application (Part 2), using the same email address on both. Upload the supporting documents as one PDF and the budget form as a separate Excel file. Submitted applications cannot be changed."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://ucanr.edu/program/sarep/small-grants-rfp-2027-2028",
+          "fields": [
+            "application.note"
+          ],
+          "checkedOn": "2026-12-25",
+          "note": "The request requires Google sign-in, the supporting documents as one PDF and the budget form as a separate Excel file. It says submitted applications cannot be changed."
+        },
+        {
+          "url": "https://forms.gle/vDdNj1TMVczSvP8J8",
+          "fields": [
+            "application.note"
+          ],
+          "checkedOn": "2026-12-25",
+          "note": "The cover page form links to the main application (Part 2) once it is submitted and asks for the same email address on both parts. Nothing was entered or submitted."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://ucanr.edu/program/sarep/small-grants-rfp-2027-2028",
+          "title": "UC SAREP Small Grants Program: 2027-2028",
+          "checkedOn": "2026-12-25"
+        },
+        {
+          "url": "https://forms.gle/vDdNj1TMVczSvP8J8",
+          "title": "UC SAREP Small Grant Program Application 2027-2028: cover sheet",
+          "checkedOn": "2026-12-25"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "0a04b0ab9971077d252a4bae6ffd84d7eb94fec85bd901e85a881242f3d6a360",
+  "sources": [
+    {
+      "url": "https://ucanr.edu/program/sarep/small-grants-rfp-2027-2028",
+      "title": "UC SAREP Small Grants Program: 2027-2028",
+      "checkedOn": "2026-12-25"
+    },
+    {
+      "url": "https://forms.gle/vDdNj1TMVczSvP8J8",
+      "title": "UC SAREP Small Grant Program Application 2027-2028: cover sheet",
+      "checkedOn": "2026-12-25"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        434,
+        "enrichment",
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Proposals are due January 13, 2027 at 5:00 PM PST through a Google form. Projects run May 1, 2027 to April 30, 2028.",
+          "after": "Proposals are due January 13, 2027 at 5:00 PM PST through a Google form. Projects run May 1, 2027 to April 30, 2028. Google sign-in is required. Submit the cover page form first, then the main application (Part 2), using the same email address on both. Upload the supporting documents as one PDF and the budget form as a separate Excel file. Submitted applications cannot be changed."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 1,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://ucanr.edu/program/sarep/small-grants-rfp-2027-2028",
+              "fields": [
+                "application.note"
+              ],
+              "checkedOn": "2026-12-25",
+              "note": "The request requires Google sign-in, the supporting documents as one PDF and the budget form as a separate Excel file. It says submitted applications cannot be changed."
+            },
+            {
+              "url": "https://forms.gle/vDdNj1TMVczSvP8J8",
+              "fields": [
+                "application.note"
+              ],
+              "checkedOn": "2026-12-25",
+              "note": "The cover page form links to the main application (Part 2) once it is submitted and asks for the same email address on both parts. Nothing was entered or submitted."
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "e297758064b19c1a73b03b457923f528e5198f1dade3915cd93b7019ac03c15e",
+      "afterSha256": "e4962d24a0e9f1c33d68f5a62cd284d33ec321c6feb2422c48712a57b622fc37"
+    },
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        434,
+        "enrichment",
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://ucanr.edu/program/sarep/small-grants-rfp-2027-2028",
+              "title": "UC SAREP Small Grants Program: 2027-2028",
+              "checkedOn": "2026-12-25"
+            },
+            {
+              "url": "https://forms.gle/vDdNj1TMVczSvP8J8",
+              "title": "UC SAREP Small Grant Program Application 2027-2028: cover sheet",
+              "checkedOn": "2026-12-25"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "9d9a82e45b47602eae233156e8f8b44f721431470e4a187773fcf97be578b2ba",
+      "afterSha256": "3c66529757ccc8d8d7d48a386473390dda256a9714478cab784c609a1123c38f"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/supplemental-funders.json": "78d59ba73492ec2d66345701bac776f9d867899b6649f9140b54159a5b5cb509"
+  },
+  "expectedFundSha256": "22166ba9196efb044975559854ad605c14c7ee178021db5450d935b377b9b9a1",
+  "priorFundRecord": {
+    "id": "local-uc-sarep",
+    "name": "UC Sustainable Agriculture Research and Education Program",
+    "displayName": "UC Sustainable Agriculture Research and Education Program",
+    "program": "UC SAREP Small Grants Program: 2027-2028",
+    "description": "A statewide University of California program for sustainable farming and food systems.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Food & agriculture",
+      "Education & childhood development"
+    ],
+    "regions": [
+      "North America"
+    ],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://ucanr.edu/",
+    "evidenceUrl": "https://ucanr.edu/program/sarep/small-grants-rfp-2027-2028",
+    "additionalSources": [
+      "https://ucanr.edu/"
+    ],
+    "sourceUrl": "https://ucanr.edu/program/sarep/small-grants-rfp-2027-2028",
+    "access": "open",
+    "accessDetail": "Proposals are due January 13, 2027 at 5:00 PM PST through a Google form. Projects run May 1, 2027 to April 30, 2028.",
+    "amount": "Most grants are up to $10,000. One applied research grant can reach $20,000.",
+    "timing": "Proposals are due January 13, 2027 at 5:00 PM PST through a Google form. Projects run May 1, 2027 to April 30, 2028.",
+    "deadlineDate": "2027-01-13",
+    "deadlineInstant": "2027-01-14T01:00:00Z",
+    "verifiedOn": "2026-12-21",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "targeted-discovery-2026-12-21",
+      "candidateId": "uc-sarep",
+      "upstreamRecordId": null,
+      "aliases": ""
+    },
+    "enrichment": {
+      "sourceRecordId": "local-uc-sarep",
+      "researchedOn": "2026-12-21",
+      "name": "UC Sustainable Agriculture Research and Education Program",
+      "summary": "A statewide University of California program for sustainable farming and food systems.",
+      "themes": [
+        "Food & agriculture",
+        "Education & childhood development"
+      ],
+      "regions": [
+        "North America"
+      ],
+      "programs": [
+        {
+          "id": "uc-sarep-small-grants-2027-2028",
+          "name": "UC SAREP Small Grants Program: 2027-2028",
+          "instrument": "grant",
+          "focus": [
+            "Regenerative farming",
+            "Food access",
+            "Tribal and urban food systems"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [
+              "US"
+            ],
+            "applicantCountries": [
+              "US"
+            ],
+            "scope": "California",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Tax-exempt nonprofits operating in California",
+              "Farm and food businesses",
+              "Tribal governments",
+              "Public agencies and colleges"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Benefit the wider California food system, not one organization.",
+              "Include letters of support and a project director CV."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "USD",
+            "min": null,
+            "max": 20000,
+            "durationMonths": 12,
+            "basis": "current_offer",
+            "note": "Most grants are up to $10,000. One applied research grant can reach $20,000."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://ucanr.edu/program/sarep/small-grants-rfp-2027-2028",
+            "opensOn": null,
+            "closesOn": "2027-01-13",
+            "deadlineInstant": "2027-01-14T01:00:00Z",
+            "note": "Proposals are due January 13, 2027 at 5:00 PM PST through a Google form. Projects run May 1, 2027 to April 30, 2028."
+          },
+          "costs": {
+            "supported": [
+              "Planning",
+              "Education and outreach",
+              "Applied research. Costs are reimbursed quarterly."
+            ],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "name",
+                "application",
+                "applicants",
+                "geography",
+                "award",
+                "costs",
+                "unknowns"
+              ],
+              "url": "https://ucanr.edu/program/sarep/small-grants-rfp-2027-2028",
+              "note": "The request gives the deadline, applicants, limits, tracks and reimbursement terms.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "Fiscal sponsorship is not addressed."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://ucanr.edu/program/sarep/small-grants-rfp-2027-2028",
+          "title": "UC SAREP Small Grants Program: 2027-2028",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://ucanr.edu/",
+          "title": "UC Agriculture and Natural Resources",
+          "checkedOn": "2026-12-21"
+        }
+      ],
+      "researchNotes": "Read the full 2027-2028 request for proposals in the browser.",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Sustainable agriculture",
+        "Community food systems"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "summary",
+            "focus"
+          ],
+          "url": "https://ucanr.edu/program/sarep/small-grants-rfp-2027-2028",
+          "note": "Official source for the funder's identity and focus.",
+          "checkedOn": "2026-12-21"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "uc-sarep-small-grants-2027-2028"
+  }
+}

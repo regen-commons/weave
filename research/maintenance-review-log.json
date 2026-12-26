@@ -44610,6 +44610,69 @@
       ],
       "nextReviewOn": "2027-03-23",
       "note": "Named fields read again before import. No new round was shown."
+    },
+    {
+      "runId": "application-notes-2026-12-25",
+      "recordKey": "local-uc-sarep::uc-sarep-small-grants-2027-2028",
+      "fundId": "local-uc-sarep",
+      "programId": "uc-sarep-small-grants-2027-2028",
+      "attemptedOn": "2026-12-25",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-25",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://ucanr.edu/program/sarep/small-grants-rfp-2027-2028",
+        "https://forms.gle/vDdNj1TMVczSvP8J8"
+      ],
+      "nextReviewOn": "2026-12-31",
+      "note": "The request and the cover page form set out the sign-in, the two form parts and the upload formats. Revised in 2026-12-25-uc-sarep-application-steps."
+    },
+    {
+      "runId": "application-notes-2026-12-25",
+      "recordKey": "local-nlnet::nlnet-codesupply-call2-2027",
+      "fundId": "local-nlnet",
+      "programId": "nlnet-codesupply-call2-2027",
+      "attemptedOn": "2026-12-25",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-25",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://nlnet.nl/propose/",
+        "https://nlnet.nl/foundation/policies/generativeAI/2.0/"
+      ],
+      "nextReviewOn": "2026-12-29",
+      "note": "The proposal form and AI policy 2.0 set out which AI logs and disclosures an application needs. Revised in 2026-12-25-nlnet-codesupply-ai-disclosure."
+    },
+    {
+      "runId": "application-notes-2026-12-25",
+      "recordKey": "local-mbz-species::mbz-species-january-2027",
+      "fundId": "local-mbz-species",
+      "programId": "mbz-species-january-2027",
+      "attemptedOn": "2026-12-25",
+      "verifiedOn": null,
+      "fieldVerifiedOn": "2026-12-25",
+      "retrieval": "retrieved",
+      "review": "verified-fields",
+      "result": "partial",
+      "fields": [
+        "application.note"
+      ],
+      "sourceUrls": [
+        "https://www.speciesconservation.org/biodiversity-nature-people/conservation-philanthropy/grants/",
+        "https://www.speciesconservation.org/biodiversity-nature-people/conservation-philanthropy/grants/application-criteria/"
+      ],
+      "nextReviewOn": "2026-12-31",
+      "note": "The criteria set out the conservation status citation and the terms for continuation funding. The pages give no closing hour. Revised in 2026-12-25-mbz-species-january-2027-requirements."
     }
   ],
   "runs": [
@@ -63417,6 +63480,40 @@
         "Twenty-one programs of funders already in the catalog are left out of this run."
       ],
       "publication": "Pull request into develop for review."
+    },
+    {
+      "id": "application-notes-2026-12-25",
+      "runType": "priority-review",
+      "localDate": "2026-12-25",
+      "researchDate": "2026-12-25",
+      "timeZone": "America/Los_Angeles",
+      "baselineCommit": "2839f48c02be6a3f7772b1f7fc284e5e44640b21",
+      "defaultBranchCommit": "2839f48c02be6a3f7772b1f7fc284e5e44640b21",
+      "openPullRequestsInspected": [
+        317,
+        347,
+        348,
+        351,
+        354,
+        355
+      ],
+      "sources": [],
+      "searches": [],
+      "appliedRevisions": [
+        "2026-12-25-uc-sarep-application-steps",
+        "2026-12-25-nlnet-codesupply-ai-disclosure",
+        "2026-12-25-mbz-species-january-2027-requirements"
+      ],
+      "outcomes": {
+        "partial": 3
+      },
+      "wholeRecordVerifications": 0,
+      "result": "Applied three approved application notes after reading each added statement on the official pages. Dates, links, routes, eligibility and amounts are unchanged.",
+      "coverageLimitations": [
+        "Each check covers only the application note. No whole-record, route or cutoff date advanced.",
+        "https://sarep.ucdavis.edu/ucsarep-grants/grantsFY27-28 redirected to a page that returned 403, so it is not used as evidence. The request and the cover page form were read instead.",
+        "The main SAREP application (Part 2) opens only after the cover page is submitted, so it was not read. Nothing was entered or submitted in any form."
+      ]
     }
   ]
 }

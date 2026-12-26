@@ -124,6 +124,45 @@ test('December 22 corrections follow published dates and keep earlier rounds and
   for(const id of ['karma-gap','terra-viva','eu-funding-tenders','opportunities-for-africans']) assert.notEqual(registry.sources.find(s=>s.id===id).lastUsed.runId,run.id);
 });
 
+test('December 25 revisions change three application notes and nothing else', () => {
+  const approved=[
+    ["2026-12-25-uc-sarep-application-steps", "local-uc-sarep", "uc-sarep-small-grants-2027-2028",
+      "Proposals are due January 13, 2027 at 5:00 PM PST through a Google form. Projects run May 1, 2027 to April 30, 2028.",
+      "Proposals are due January 13, 2027 at 5:00 PM PST through a Google form. Projects run May 1, 2027 to April 30, 2028. Google sign-in is required. Submit the cover page form first, then the main application (Part 2), using the same email address on both. Upload the supporting documents as one PDF and the budget form as a separate Excel file. Submitted applications cannot be changed."],
+    ["2026-12-25-nlnet-codesupply-ai-disclosure", "local-nlnet", "nlnet-codesupply-call2-2027",
+      "Second call closes at noon CET. Select CodeSupply in the form and validate an email address before submission. Later calls depend on remaining budget.",
+      "Second call closes at noon CET. Select CodeSupply in the form and validate an email address before submission. Later calls depend on remaining budget. If you need AI assistance for accessibility, keep your prompts and interactions and submit the logs with the form. Disclose any significant AI-generated code already in the codebase you build on, or expected during the project from outside the grant."],
+    ["2026-12-25-mbz-species-january-2027-requirements", "local-mbz-species", "mbz-species-january-2027",
+      "The next window runs January 4 to 31, 2027, on GMT. Later windows: May 1 to 31 and September 15 to October 15, 2027. Apply online only, in English.",
+      "The next window runs January 4 to 31, 2027. The deadline is based on GMT, but the pages checked give no closing hour. Later windows: May 1 to 31 and September 15 to October 15, 2027. Apply online only, in English. Cite a website or publication for the species' conservation status. For continuation funding, the earlier project must be complete and the Fund must have all required reports by the submission deadline."],
+  ];
+  const journal=loadRevisions(new URL('../', import.meta.url));
+  const log=read('research/maintenance-review-log.json');
+  const run=log.runs.find(r=>r.id==='application-notes-2026-12-25');
+  const entries=log.entries.filter(e=>e.runId===run.id);
+  assert.deepEqual(run.appliedRevisions,approved.map(([id])=>id));
+  assert.equal(entries.length,3);
+  const withoutNote=program=>({...program,evidence:null,application:{...program.application,note:null}});
+  for(const [id,fundId,programId,before,after] of approved) {
+    const r=journal.find(item=>item.id===id);
+    assert.deepEqual([r.fundId,r.programId,r.changedPaths],[fundId,programId,['application.note']]);
+    assert.equal(r.beforeProgram.application.note,before);
+    assert.equal(r.afterProgram.application.note,after);
+    // Dates, links, routes, eligibility and amounts stay, and so does every earlier evidence row and source.
+    assert.deepEqual(withoutNote(r.afterProgram),withoutNote(r.beforeProgram));
+    const earlier=r.beforeProgram.evidence.length;
+    assert.deepEqual(r.afterProgram.evidence.slice(0,earlier),r.beforeProgram.evidence);
+    assert.ok(r.afterProgram.evidence.slice(earlier).every(e=>e.checkedOn===run.localDate && e.fields.join()==='application.note'));
+    const prior=r.priorFundRecord, result=r.resultFundRecord;
+    assert.deepEqual(result.enrichment.sources.slice(0,prior.enrichment.sources.length),prior.enrichment.sources);
+    assert.equal(result.verifiedOn,prior.verifiedOn);
+    assert.equal(result.enrichment.researchedOn,prior.enrichment.researchedOn);
+    // Reading a note is not a whole review and cannot defer a deadline reminder.
+    const entry=entries.find(e=>e.fundId===fundId && e.programId===programId);
+    assert.deepEqual([entry.verifiedOn,entry.fields],[null,['application.note']]);
+  }
+});
+
 test('every registry source says what it covers, how to reach it and how far to trust it', () => {
   const themes = new Set(coverage.themes.map(theme => theme.id));
   const ids = new Set();
