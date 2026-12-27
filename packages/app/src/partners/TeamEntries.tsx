@@ -1,13 +1,13 @@
 import { askWords } from "../intake/ask-words.ts";
 import { useEffect, useRef, useState } from "react";
-import { parseTeamDocument, type AccountDocument, type SavedInitiative, type TeamWorkspaceState } from "@weave/api/account-contract";
+import type { AccountDocument, SavedInitiative, TeamWorkspaceState } from "@weave/api/account-contract";
 import { AccountFailure } from "../account/client.ts";
-import { ASK_FORM_PROBLEM, askFormProblem, formFromAsk, parseAskForm, type AskFormField } from "../intake/state.ts";
+import { ASK_FORM_PROBLEM, askFormProblem, formFromAsk, parseAskForm, type AskProblem } from "../intake/state.ts";
 import { AskSuggestionSchema, ASK_LIMIT, STATUS, type AskForm, type AskKind } from "../intake/contracts.ts";
 import { keepFocusOnPage } from "../ui/focus.ts";
 import { AskEditor } from "../ui/AskEditor.tsx";
 import { Card, CardGrid } from "../ui/Card.tsx";
-import { initialTeamDocument, saveTeamWorkspace, type TeamSave } from "./team-workspace.ts";
+import { checkedTeamDocument, initialTeamDocument, saveTeamWorkspace, type TeamSave } from "./team-workspace.ts";
 
 type Edit = { kind: AskKind; id: string | null; form: AskForm };
 
@@ -23,8 +23,7 @@ export function TeamEntries({ workspaceId, workspace, online, onSaved, onEditing
   const canEdit = workspace.accessRole === "editor" || workspace.accessRole === "admin";
   const [edit, setEdit] = useState<Edit | null>(null);
   const [title, setTitle] = useState(workspace.projectTitle ?? "");
-  const [error, setError] = useState("");
-  const [errorField, setErrorField] = useState<AskFormField | null>(null);
+  const [problem, setProblem] = useState<AskProblem | null>(null);
   const [notice, setNotice] = useState("");
   const [busy, setBusy] = useState(false);
   const [pending, setPending] = useState<TeamSave | null>(null);
@@ -36,7 +35,7 @@ export function TeamEntries({ workspaceId, workspace, online, onSaved, onEditing
   function open(kind: AskKind, id: string | null) {
     const item = id ? saved?.document[kind].find((entry) => entry.id === id) : null;
     setEdit({ kind, id, form: formFromAsk(item ? AskSuggestionSchema.parse(item.value) : undefined) });
-    setError("");
+    setProblem(null);
     setNotice("");
     onEditing(true);
   }
@@ -50,20 +49,19 @@ export function TeamEntries({ workspaceId, workspace, online, onSaved, onEditing
       if (!edit.id && entries.length >= ASK_LIMIT) throw Error("Four is the limit for each kind.");
       const id = edit.id ?? crypto.randomUUID();
       const updated = edit.id ? entries.map((entry) => entry.id === id ? { id, value } : entry) : [...entries, { id, value }];
-      const changed: AccountDocument = parseTeamDocument({ ...document, [edit.kind]: updated });
+      const changed: AccountDocument = checkedTeamDocument({ ...document, [edit.kind]: updated });
       next = command ?? { expectedRevision: saved?.revision ?? 0, requestId: crypto.randomUUID(), document: changed };
     } catch (cause) {
       // A problem with one field names it and takes the focus there (WCAG 3.3.1).
-      const problem = askFormProblem(cause);
-      setErrorField(problem.field);
-      setError(problem.message === ASK_FORM_PROBLEM ? "Check the title, terms and any amount, then try saving again." : problem.message);
+      const found = askFormProblem(cause);
+      setProblem(found.message === ASK_FORM_PROBLEM ? { ...found, message: "Check the title, terms and any amount, then try saving again." } : found);
       return;
     }
     const controller = new AbortController();
     current.current = controller;
     writing.current = true;
     setBusy(true);
-    setError("");
+    setProblem(null);
     try {
       const result = await saveTeamWorkspace(workspaceId, next, controller.signal);
       if (controller.signal.aborted) return;
@@ -81,16 +79,16 @@ export function TeamEntries({ workspaceId, workspace, online, onSaved, onEditing
       }
       if (["connection_failed", "project_workspace_unavailable", "account_unavailable"].includes(code)) {
         setPending(next);
-        setError("Saving could not be confirmed. Retry the same save.");
+        setProblem({ field: null, message: "Saving could not be confirmed. Retry the same save." });
       } else if (code === "project_conflict") {
         setPending(null);
-        setError("A teammate changed this workspace. Your edits are still here. Copy them before reloading the page.");
+        setProblem({ field: null, message: "A teammate changed this workspace. Your edits are still here. Copy them before reloading the page." });
       } else if (code === "workspace_edit_required") {
         setPending(null);
-        setError("Your access is now read-only. Your edits are still here for copying.");
+        setProblem({ field: null, message: "Your access is now read-only. Your edits are still here for copying." });
       } else {
         setPending(null);
-        setError("This entry could not be saved. Your edits are still here.");
+        setProblem({ field: null, message: "This entry could not be saved. Your edits are still here." });
       }
     } finally {
       writing.current = false;
@@ -138,11 +136,11 @@ export function TeamEntries({ workspaceId, workspace, online, onSaved, onEditing
             <input className="rc-input" id="team-title" autoCapitalize="words" autoComplete="organization" value={title} maxLength={200} disabled={frozen}
               onChange={(event) => setTitle(event.target.value)} />
           </div>}
-          <AskEditor kind={edit.kind} value={edit.form} error={error} errorField={errorField} disabled={frozen || !online}
+          <AskEditor kind={edit.kind} value={edit.form} problem={problem} disabled={frozen || !online}
             saveLabel="Save To Team Privately"
             onChange={(form) => setEdit({ ...edit, form })}
             onSave={() => void save()}
-            onCancel={() => { setEdit(null); setError(""); onEditing(false); }} />
+            onCancel={() => { setEdit(null); setProblem(null); onEditing(false); }} />
           {pending && <div className="rc-action-bar">
             <button className="rc-button" data-variant="primary" type="button" disabled={busy || !online}
               onClick={() => void save(pending)}>Retry Save</button>
