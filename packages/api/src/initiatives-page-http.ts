@@ -2,9 +2,10 @@
 // the user's choice for the page's largest paint). Vercel rewrites the list's address here
 // (packages/app/vercel.json); the build writes the page this starts from beside index.html instead of at
 // the address, since Vercel serves a file at an address before any rewrite. The cards and their JSON are
-// drawn by list-first-view.ts. A list that is slow, off or failing never holds the page up: it goes as the
-// build drew it, with its skeleton, and the app asks for the list as it did before.
-import { asksFirstPage, LIST_PAGE_FILE, withListFirstPage } from "./list-first-view.ts";
+// drawn by list-first-view.ts. An index that is off or empty gets the starter list the build drew, since that is
+// what the app shows there. A list that is slow or failing never holds the page up: it goes as the build drew
+// it, with its skeleton, and the app asks for the list as it did before.
+import { asksFirstPage, LIST_PAGE_FILE, listPages, withListFirstPage, withStarterAnswer } from "./list-first-view.ts";
 import { withoutPageHead } from "./page-preview.ts";
 import type { PublicProjectPage } from "./public-projects-contract.ts";
 import { withDeadline } from "./record-page-http.ts";
@@ -31,14 +32,15 @@ function page(html: string, cache: Record<string, string>): Response {
 /**
  * Serves the Initiatives page, to GET and to HEAD. Its own first page, asked for with no search, filter
  * or order, gets its cards drawn; an address with one of those gets the build's page as it is, since the
- * cards it wants are not the first page. A list that answers but would show the starter list, or whose
- * page the build drew differently than expected, also goes as the build drew it, uncached. A lookup that
+ * cards it wants are not the first page. A list that answers but has nothing to show gets the
+ * build's starter list, uncached, so a list switched on shows at the next request. One whose page the build
+ * drew differently than expected goes as the build drew it, uncached. A lookup that
  * fails or takes longer than `LIST_LOOKUP_TIMEOUT_MS` sends the build's page uncached too, so the next
  * request tries again: only a page with the list's answer in it is kept at the CDN. A deployment whose list page cannot be read sends the app's own page with no head of its own,
  * uncached: the app draws the list from the address either way.
  */
 export function createInitiativesPageHandler(options: {
-  /** The build's page for the list. Rejects when the build has none. */
+  /** The build's file for the list, with both its pages (`listPages`). Rejects when the build has none. */
   template(request: Request): Promise<string>;
   /** The app's own page, when the list's cannot be read. */
   fallback(request: Request): Promise<string>;
@@ -53,8 +55,9 @@ export function createInitiativesPageHandler(options: {
     const lookup = wanted ? withDeadline(options.firstPage(), lookupTimeoutMs) : undefined;
     lookup?.catch(() => {});
     let html: string;
+    let starter: string | undefined;
     try {
-      html = await options.template(request);
+      ({ page: html, starter } = listPages(await options.template(request)));
     } catch {
       try {
         return page(withoutPageHead(await options.fallback(request)), NOT_CACHED);
@@ -75,6 +78,8 @@ export function createInitiativesPageHandler(options: {
     // the next request asks again. A page the cards could not be drawn into goes the same way, never as
     // an error.
     try {
+      const starting = starter && withStarterAnswer(starter, first);
+      if (starting) return page(starting, NOT_CACHED);
       const served = withListFirstPage(html, first);
       return page(served, served === html ? NOT_CACHED : CACHED);
     } catch {

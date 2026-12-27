@@ -1,4 +1,6 @@
 // The describe flow's steps, shared by the flow tests, the axe scan and the screenshots.
+import { withListFirstPage } from "@weave/api/list-first-view";
+import type { PublicProjectPage } from "@weave/api/public-projects-contract";
 import AxeBuilder from "@axe-core/playwright";
 import { expect, type Locator, type Page } from "@playwright/test";
 
@@ -67,4 +69,18 @@ export async function describeByTyping(page: Page) {
   await expect(cards(page, "Your offers")).toHaveCount(1);
   await continueButton(page).click();
   await expect(page).toHaveURL(/\/your-initiative$/u);
+}
+
+/**
+ * Stands in for a server whose project index holds these projects: its answer to the list, and the
+ * Initiatives page drawn from that same answer, as GET /initiatives draws it. The index here is off, so the
+ * page the server sends on its own says there is nothing to list. An address that names an order gets the
+ * build's page with nothing drawn in it, which is what the answer goes into.
+ */
+export async function listProjects(page: Page, answer: PublicProjectPage): Promise<void> {
+  await page.route("**/api/public-projects**", (route) => route.fulfill({ json: answer }));
+  await page.route((url) => url.pathname === "/initiatives", async (route) => {
+    const response = await route.fetch({ url: new URL("/initiatives?sort=newest", route.request().url()).href });
+    await route.fulfill({ response, body: withListFirstPage(await response.text(), answer) });
+  });
 }

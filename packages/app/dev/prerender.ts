@@ -15,7 +15,7 @@ import type { Plugin } from "vite";
 import { execFile } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { promisify } from "node:util";
-import { LIST_FIRST_VIEW_PATH, LIST_PAGE_FILE } from "@weave/api/list-first-view";
+import { LIST_FIRST_VIEW_PATH, LIST_PAGE_FILE, withStarterPage } from "@weave/api/list-first-view";
 import { withPagePreview } from "@weave/api/page-preview";
 import { parseRecordPreviews, RECORD_PREVIEWS_FILE } from "@weave/api/record-page-http";
 import { matchRoute, ROUTES, type RouteName } from "../src/routes.ts";
@@ -123,14 +123,19 @@ function withImports(bundle: Built, start: readonly string[]): Set<string> {
  * The files a page's code needs that the app's own script does not already bring: the page's chunk
  * and what it imports. The app fetches them only once its script has run, a round trip later, so the
  * page's HTML names them up front (Q-02). Other pages' files are left out, so no page pays for them.
+ * `parts` are modules the page loads on their own but draws at once.
  */
-export function pageChunks(bundle: Built, pageModule: string): string[] {
+export function pageChunks(bundle: Built, pageModule: string, parts: readonly string[] = []): string[] {
   const chunks = Object.values(bundle).filter((chunk): chunk is BuiltChunk => chunk.type === "chunk");
   const entry = chunks.find((chunk) => chunk.isEntry);
-  const page = chunks.find((chunk) => chunk.facadeModuleId?.endsWith(`/src/pages/${pageModule}`));
-  if (!entry || !page) throw new Error(`No built chunk for ${pageModule}.`);
+  const drawn = [`/src/pages/${pageModule}`, ...parts].map((module) => {
+    const chunk = chunks.find((candidate) => candidate.facadeModuleId?.endsWith(module));
+    if (!chunk) throw new Error(`No built chunk for ${module.split("/").at(-1)}.`);
+    return chunk.fileName;
+  });
+  if (!entry) throw new Error("No built chunk for the app's script.");
   const loaded = withImports(bundle, [entry.fileName]);
-  return [...withImports(bundle, [page.fileName])].filter((file) => !loaded.has(file)).sort();
+  return [...withImports(bundle, drawn)].filter((file) => !loaded.has(file)).sort();
 }
 
 /** The page with module preloads for these files at the end of its head. */
@@ -146,6 +151,15 @@ export function withModuleHints(html: string, files: readonly string[], base: st
  * carries that view, drawn at build time, so it shows from the first paint instead of Home.
  */
 export const RETURNING_PATH = "/?projectConsent=ready";
+
+/**
+ * The Initiatives address drawn as the app draws it once the index has answered that it is off: with its
+ * starter list. GET /initiatives sends that page when it gets that answer (@weave/api/initiatives-page-http).
+ * The mark after the `#` is for the drawing process alone; no address has it.
+ */
+export const STARTER_MARK = "#starter";
+export const STARTER_PATH = `${LIST_FIRST_VIEW_PATH}${STARTER_MARK}`;
+const STARTER_MODULE = "/src/partners/PartnerDiscovery.tsx";
 
 const FALLBACK_NOTE = "<p data-app-fallback>";
 
@@ -210,12 +224,15 @@ export function prerender(): Plugin {
       // as the record pages GET /api/record-page writes, so they never carry Home's first view.
       this.emitFile({ type: "asset", fileName: SHELL_FILE, source: shell });
       const built = bundle as unknown as Built;
-      const views = await drawFirstViews(root, [...FIRST_VIEWS.map((view) => view.path), RETURNING_PATH]);
+      const views = await drawFirstViews(root, [...FIRST_VIEWS.map((view) => view.path), RETURNING_PATH, STARTER_PATH]);
       for (const { path, file } of FIRST_VIEWS) {
         const route = matchRoute(path);
         if (!route) throw new Error(`${path} is not a route.`);
-        const hints = pageChunks(built, PAGE_MODULES[route.name]);
-        const page = (html: string) => withModuleHints(withFirstView(html, path, views[path]!), hints, base);
+        const draw = (html: string, view: string, parts?: readonly string[]) =>
+          withModuleHints(withFirstView(html, path, view), pageChunks(built, PAGE_MODULES[route.name], parts), base);
+        const page = (html: string) => path === LIST_FIRST_VIEW_PATH
+          ? withStarterPage(draw(html, views[path]!), draw(html, views[STARTER_PATH]!, [STARTER_MODULE]))
+          : draw(html, views[path]!);
         const existing = bundle[file];
         if (existing?.type === "asset" && typeof existing.source === "string") existing.source = page(existing.source);
         else this.emitFile({ type: "asset", fileName: file, source: page(unlistedPage(shell)) });
