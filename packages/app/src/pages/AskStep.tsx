@@ -39,7 +39,7 @@ import {
   reconcile,
   returnWords,
   settleEarlierInput,
-  type AskFormField,
+  type AskProblem,
 } from "../intake/state.ts";
 import { currentVisit, navigate, routePath, routeSearch } from "../router.tsx";
 import { backTarget, fixtureHref, matchRoute, pathTo } from "../routes.ts";
@@ -192,8 +192,7 @@ function AskSection({
   const part = (name: string) => `ask-${kind}-${name}`;
   const [notice, setNotice] = useState("");
   const [speechLimitNotice, setSpeechLimitNotice] = useState("");
-  const [editorError, setEditorError] = useState("");
-  const [editorField, setEditorField] = useState<AskFormField | null>(null);
+  const [editorProblem, setEditorProblem] = useState<AskProblem | null>(null);
   const [busy, setBusy] = useState(false);
   const [language, setLanguage] = useState(navigator.language || "en-US");
   const speech = useSpeechSetup(language, speechStore, consent);
@@ -269,7 +268,7 @@ function AskSection({
   function perform(action: () => void): boolean {
     try {
       action();
-      setEditorError("");
+      setEditorProblem(null);
       return true;
     } catch (error) {
       focusIntent.current = null;
@@ -543,7 +542,7 @@ function AskSection({
     else stopWanted.current = true;
   }
   function openEditor(item: AskItem) {
-    setEditorError("");
+    setEditorProblem(null);
     update((current) => changeStep(current, { editor: { id: item.id, form: formFromAsk(item.value) } }));
   }
   function saveEditor() {
@@ -552,18 +551,16 @@ function AskSection({
       const next = update((current) => keepEditor(current, kind));
       const kept = next.items.find((item) => item.id === open) ?? next.items.at(-1);
       focusIntent.current = kept ? entryId(kept.id, "more") : null;
-      setEditorError("");
+      setEditorProblem(null);
       setNotice(`${one} details kept.`);
     } catch (error) {
-      const problem = askFormProblem(error);
-      setEditorError(problem.message);
-      setEditorField(problem.field);
+      setEditorProblem(askFormProblem(error));
     }
   }
   function cancelEditor() {
     focusIntent.current = step.editor?.id ? entryId(step.editor.id, "more") : null;
     update((current) => changeStep(current, { editor: null }));
-    setEditorError("");
+    setEditorProblem(null);
   }
   return (
     // Inert until this device's draft has opened, so nothing typed or pressed lands in a blank list.
@@ -708,8 +705,7 @@ function AskSection({
             key={step.editor.id ?? "new"}
             kind={kind}
             value={step.editor.form}
-            error={editorError}
-            errorField={editorField}
+            problem={editorProblem}
             onChange={(form) => update((current) => changeStep(current, { editor: { ...current.editor!, form } }))}
             onSave={saveEditor}
             onCancel={cancelEditor}

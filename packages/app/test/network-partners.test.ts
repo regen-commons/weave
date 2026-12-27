@@ -438,3 +438,16 @@ test("a server match for an entry this draft no longer holds draws no card, so t
   assert.equal(matches.length, 1);
   assert.deepEqual(projectSuggestions(matches, queries), []);
 });
+
+test("a team document that cannot be saved is refused in words, never with the contract's code", async () => {
+  const { checkedTeamDocument, initialTeamDocument } = await import("../src/partners/team-workspace.ts");
+  assert.throws(() => initialTeamDocument("  "), { message: "Add an initiative name, then try saving again." });
+  const document = initialTeamDocument("River Keepers");
+  assert.deepEqual(checkedTeamDocument(document), document);
+  const answers = Object.fromEntries(Array.from({ length: 900 }, (_, index) =>
+    [`source::program::question-${index}`, { answer: "yes", sourceCheckedOn: "2026-12-01" }]));
+  assert.throws(() => checkedTeamDocument({ ...document, funding: { ...document.funding, programAnswers: answers } }),
+    { message: "This team's card is too long to save. Shorten this entry, then try saving again." });
+  assert.throws(() => checkedTeamDocument({ ...document, version: 2 } as never),
+    { message: "This entry could not be saved. Your edits are still here." });
+});

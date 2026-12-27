@@ -60,7 +60,19 @@ export async function saveDeviceCardToTeam(
   return { command, saved: await saveTeamWorkspace(workspaceId, command, signal) };
 }
 
+/** Checks a team's document before it is sent. The contract refuses with a code, so this says it in words. */
+export function checkedTeamDocument(document: AccountDocument): AccountDocument {
+  try {
+    return parseTeamDocument(document);
+  } catch (cause) {
+    throw Error(cause instanceof Error && cause.message === "document_too_large"
+      ? "This team's card is too long to save. Shorten this entry, then try saving again."
+      : "This entry could not be saved. Your edits are still here.", { cause });
+  }
+}
+
 export function initialTeamDocument(name: string): AccountDocument {
+  if (!name.trim()) throw Error("Add an initiative name, then try saving again.");
   return parseTeamDocument({
     version: 1, initiative: { name: name.trim(), description: "", locations: [], isGlobal: false,
       links: [], stage: null, lenses: [], themes: [], beneficiaries: [], languages: [] },

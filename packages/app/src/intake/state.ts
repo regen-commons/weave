@@ -205,13 +205,18 @@ export class AskFieldError extends Error {
     this.field = field;
   }
 }
+/** Why a save in the editor failed. The field is null when the problem is not about one. */
+export interface AskProblem {
+  readonly field: AskFormField | null;
+  readonly message: string;
+}
 /** What the editor says when nothing more precise is known. */
 export const ASK_FORM_PROBLEM = "Write a few words. Check amounts, currency and terms. Your unfinished values are still here.";
 /**
  * Says which field a failed save is about and what to do, so the editor can mark that field and
  * move the focus to it (WCAG 3.3.1, 3.3.3). The schema's own sentences are used where they exist.
  */
-export function askFormProblem(error: unknown): { field: AskFormField | null; message: string } {
+export function askFormProblem(error: unknown): AskProblem {
   if (error instanceof AskFieldError) return { field: error.field, message: error.message };
   if (error instanceof z.core.$ZodError) {
     const issue = error.issues[0];
