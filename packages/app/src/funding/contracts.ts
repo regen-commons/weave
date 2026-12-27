@@ -1,6 +1,10 @@
 import { z } from "../validation.ts";
 
 const strings = z.array(z.string());
+/** A closing date one official source gives while another gives a different one. Never a deadline. */
+const deadlineCandidates = z.optional(z.array(z.looseObject({
+  date: z.string(), url: z.string(), checkedOn: z.string(), statement: z.string(),
+})));
 const identifier = z.string().check(z.regex(/^[a-zA-Z0-9_-]+$/u));
 export const EvidenceSchema = z.looseObject({
   url: z.string(),
@@ -38,6 +42,7 @@ export const ProgramSchema = z.looseObject({
     opensOn: z.nullable(z.string()),
     closesOn: z.nullable(z.string()),
     deadlineInstant: z.nullable(z.string()),
+    deadlineCandidates,
     note: z.string(),
   }),
   evidence: z.array(EvidenceSchema),
@@ -56,6 +61,7 @@ export const FundSchema = z.looseObject({
   timing: z.string(),
   deadlineDate: z.nullable(z.string()),
   deadlineInstant: z.nullable(z.string()),
+  deadlineCandidates,
   verifiedOn: z.nullable(z.string()),
   website: z.string(),
   evidenceUrl: z.string(),

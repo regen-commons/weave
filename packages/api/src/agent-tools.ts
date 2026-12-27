@@ -25,6 +25,7 @@ export type CatalogFund = {
   timing?: string;
   deadlineDate?: string | null;
   deadlineInstant?: string | null;
+  deadlineCandidates?: unknown;
   verifiedOn?: string | null;
   qualityFlags?: string[];
   sourceWarnings?: { url: string; reason: string }[];
@@ -127,6 +128,13 @@ function withSafeLinks(d: Domain, fund: CatalogFund, value: unknown): unknown {
   }));
 }
 
+/** The closing dates official sources disagree on, each with its source. The deadline itself is then null. */
+function disputedDeadlines(d: Domain, fund: CatalogFund, value: unknown) {
+  if (!Array.isArray(value) || !value.length) return {};
+  return { disputedDeadlines: value.filter(isRecord).map(({ date, statement, checkedOn, url }) =>
+    ({ date, statement, checkedOn, sourceUrl: link(d, fund, url) ?? null })) };
+}
+
 function fundSummary(d: Domain, fund: CatalogFund, origin: string, now: Date) {
   const access = d.effectiveAccess(fund, now);
   return {
@@ -139,6 +147,7 @@ function fundSummary(d: Domain, fund: CatalogFund, origin: string, now: Date) {
     amount: fund.amount ?? "",
     timing: fund.timing ?? "",
     deadline: fund.deadlineDate ?? null,
+    ...disputedDeadlines(d, fund, fund.deadlineCandidates),
     research: { status: d.RESEARCH[d.researchStatus(fund)] ?? d.researchStatus(fund), checkedOn: fund.verifiedOn ?? fund.enrichment?.researchedOn ?? null },
     programs: (fund.enrichment?.programs ?? []).map(({ id, name }) => ({ id: `${fund.id}::${id}`, name })),
     sourceUrl: link(d, fund, fund.evidenceUrl) ?? link(d, fund, fund.website) ?? null,
@@ -316,7 +325,9 @@ function fitResult(d: Domain, value: unknown, origin: string) {
         ? { status: "possible_conflict", label: "A published requirement may conflict with the details sent. Check with the funder." }
         : { status: isText(readiness.status) ? readiness.status : "unverified", label: isText(readiness.label) ? readiness.label : "Application route needs checking" },
       access: { state: access, label: d.ACCESS[access]?.label ?? access },
-      deadline: isText(application.closesOn) ? application.closesOn : fund.deadlineDate ?? null,
+      // A disputed program states no deadline, so its funder's other program must not lend it one.
+      deadline: isText(application.closesOn) ? application.closesOn : application.deadlineCandidates ? null : fund.deadlineDate ?? null,
+      ...disputedDeadlines(d, fund, application.deadlineCandidates),
       geography: geographic.slice(0, 3),
       toCheck: checks.slice(0, TO_CHECK_MAX),
       toCheckTotal: checks.length,

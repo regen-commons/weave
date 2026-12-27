@@ -740,6 +740,16 @@
       "id": "2026-12-26-refbc-pacific-cutoff",
       "path": "research/revisions/2026-12-26-refbc-pacific-cutoff.json",
       "sha256": "0dcc86b262831943a889dd4b4078257824a96774b0ce3d07b3f3b8af0680031c"
+    },
+    {
+      "id": "2026-12-26-caar-closing-date-unconfirmed",
+      "path": "research/revisions/2026-12-26-caar-closing-date-unconfirmed.json",
+      "sha256": "541074250e20e05c0a9aab6e8922a9a80eea99363a1412d7e61ebedadfba42d9"
+    },
+    {
+      "id": "2026-12-26-kcjf-closing-date-unconfirmed",
+      "path": "research/revisions/2026-12-26-kcjf-closing-date-unconfirmed.json",
+      "sha256": "5e70669d59437e6d0e7e60bcd35c8a5a4dcfa5bc49142462378e5e5f99bd0517"
     }
   ]
 }

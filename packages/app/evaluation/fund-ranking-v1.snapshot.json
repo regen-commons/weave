@@ -1,7 +1,7 @@
 {
   "version": 1,
   "dataset": "fund-ranking-v1",
-  "rankedAt": "2026-12-27T01:42:09.850Z",
+  "rankedAt": "2026-12-27T02:22:14.748Z",
   "depth": 5,
   "collation": "en-US",
   "paths": {
@@ -63,9 +63,9 @@
       "keyword": [
         {"id":"local-unccd::unccd-land-heroes-2027-2028","name":"United Nations Convention to Combat Desertification: Land Heroes: 2027–2028"},
         {"id":"local-aycf::aycf-first-call","name":"Africa Youth Climate Fund: Funding for Youth-Led Climate Action: first call"},
-        {"id":"local-kenya-catalytic-jobs-fund::kcjf-26-001","name":"Kenya Catalytic Jobs Fund (KCJF): KCJF innovation call KCJF-26-001: 2026"},
         {"id":"local-stiftung-umverteilen::umverteilen-ag-klima","name":"Stiftung Umverteilen!: AG Klima: Projektförderung"},
-        {"id":"local-fao-kenya-uganda::fao-gef-sgp-kenya","name":"FAO grants in Kenya and Uganda: GEF Small Grants Program, Kenya (FAO)"}
+        {"id":"local-fao-kenya-uganda::fao-gef-sgp-kenya","name":"FAO grants in Kenya and Uganda: GEF Small Grants Program, Kenya (FAO)"},
+        {"id":"rec1CG8NCVaa52Jc7::amazon-defenders-fund","name":"Amazon Watch: Amazon Defenders Fund"}
       ],
       "funding": [
         {"id":"local-fao-kenya-uganda::fao-gef-sgp-kenya","name":"FAO grants in Kenya and Uganda: GEF Small Grants Program, Kenya (FAO)"},

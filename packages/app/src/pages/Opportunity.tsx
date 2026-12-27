@@ -11,7 +11,7 @@ import { useComparison } from "../initiative/use-comparison.ts";
 import { RecordComparison } from "../ui/RecordComparison.tsx";
 import { RecordDescription, RecordOverview } from "../ui/RecordOverview.tsx";
 import { Icon } from "../ui/Icon.tsx";
-import { deadlineSentence } from "../funding/deadline.ts";
+import { deadlineSentence, disputedSentence } from "../funding/deadline.ts";
 import { useOpportunityEntry } from "../funding/use-catalog.ts";
 import { fundingFixture, teamFixture, type FixtureContext } from "../fixtures.ts";
 import { useDraft } from "../describe/use-draft.ts";
@@ -220,6 +220,7 @@ export function Opportunity({
             )}
             <div><dt>Application route</dt><dd>{program?.application.note || fund.timing || "Route unverified"}</dd></div>
             {fund.deadlineDate && <div><dt>Closing time</dt><dd>{deadlineSentence(fund.deadlineDate, fund.deadlineInstant)}</dd></div>}
+            {fund.deadlineCandidates && <div><dt>Closing time</dt><dd>{disputedSentence(fund)}</dd></div>}
             {awardNote && <div><dt>Award terms</dt><dd>{awardNote}</dd></div>}
           </dl>
           <p className="rc-meta">Check eligibility with the funder before you apply.</p>

@@ -14,9 +14,9 @@
     "eligibility": 1052,
     "numericAward": 518,
     "currentNumericAward": 311,
-    "datedDeadline": 477,
-    "upcomingDatedDeadline": 165,
-    "applicationRoute": 1000
+    "datedDeadline": 476,
+    "upcomingDatedDeadline": 164,
+    "applicationRoute": 999
   },
   "sourceWarningCount": 5,
   "records": [
@@ -29111,9 +29111,9 @@
         "eligibility": true,
         "numericAward": true,
         "currentNumericAward": true,
-        "datedDeadline": true,
-        "upcomingDatedDeadline": true,
-        "applicationRoute": true
+        "datedDeadline": false,
+        "upcomingDatedDeadline": false,
+        "applicationRoute": false
       },
       "sources": [
         "https://circleinnovation.co/kcjf/",
@@ -33822,7 +33822,7 @@
     }
   ],
   "notes": "All original and supplemental records have a research disposition. Source overviews, program terms and failed/unresolved checks are distinct. Unknown terms remain unknown. Retrieval entries describe collection, not a claim that terms were verified. Original30 pilot reviews were retained from October14; expanded research was checked October15.",
-  "compiledAt": "2026-12-27T01:42:09.850795+00:00",
+  "compiledAt": "2026-12-27T02:22:14.748754+00:00",
   "fieldDefinitions": {
     "currentNumericAward": "A numeric amount in published program terms, even if that intake is closed; not a promise of current availability.",
     "datedDeadline": "At least one source closing date, including historical or closed calls.",

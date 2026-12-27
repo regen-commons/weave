@@ -89,9 +89,19 @@ export function utcDate(now = new Date()) {
 export function localDate(now = new Date()) {
   return `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
 }
+/** The closing dates official sources disagree on, earliest first. None of them is a deadline. */
+export function disputedDates({ deadlineCandidates = [] }) {
+  return [...new Set(deadlineCandidates.map(({ date }) => date))].sort();
+}
+/** What a fund or a program's application says about a disputed closing date, or nothing. */
+export function disputedClosing(source) {
+  const dates = disputedDates(source);
+  return dates.length ? `Closing date unconfirmed: sources give ${dates.join(" and ")}.` : "";
+}
 export function applicationTiming(fund, now = new Date()) {
   const deadline = fund.deadlineInstant || fund.deadlineDate;
   return [
+    disputedClosing(fund),
     deadline && effectiveAccess(fund, now) === "closed" ? "Cycle ended." : "",
     deadline
       ? `Source deadline: ${deadline}${fund.deadlineInstant ? "" : " (exact time unverified)"}.`
@@ -323,7 +333,7 @@ export function favoritesCsv(
       programs
         .map(
           (p) =>
-            `${p.name}: ${p.award.note || "See numeric award fields in full record"}; ${p.application.note}; ${p.application.closesOn ? "Source deadline: " + p.application.closesOn : "No dated deadline verified"}; ${safeFundUrl(f, p.application.url)}`,
+            `${p.name}: ${p.award.note || "See numeric award fields in full record"}; ${p.application.note}; ${p.application.closesOn ? "Source deadline: " + p.application.closesOn : disputedClosing(p.application) || "No dated deadline verified"}; ${safeFundUrl(f, p.application.url)}`,
         )
         .join(" | "),
       (f.sourceWarnings || []).map((w) => w.reason).join(" | "),

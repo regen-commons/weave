@@ -74324,14 +74324,16 @@
       "appliedRevisions": [
         "2026-12-26-caar-deadline-conflict",
         "2026-12-26-kcjf-deadline-conflict",
-        "2026-12-26-refbc-pacific-cutoff"
+        "2026-12-26-refbc-pacific-cutoff",
+        "2026-12-26-caar-closing-date-unconfirmed",
+        "2026-12-26-kcjf-closing-date-unconfirmed"
       ],
       "outcomes": {
         "failed": 2,
         "partial": 34
       },
       "wholeRecordVerifications": 0,
-      "result": "Rechecked the 36 records in the held December 24 batch. Carried 31 of its revisions forward, replaced three with corrections and left two held. No whole-record date advanced.",
+      "result": "Rechecked the 36 records in the held December 24 batch. Carried 31 of its revisions forward, replaced three with corrections and left two held. Two further revisions, from the same readings, keep the disputed CAAR and KCJF closing dates as unconfirmed candidates. No whole-record date advanced.",
       "coverageLimitations": [
         "The proposals for Conservation, Food and Health and Fondo Emprender stay held because their official pages could not be read.",
         "The department’s guidelines and FAQ and the GrantConnect listing could not be read, so the closing date for the Council for Australian-Arab Relations is unresolved.",

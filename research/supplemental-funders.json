@@ -66572,12 +66572,26 @@
               "note": "$50,000 to $100,000 for a single year. The pool is $440,000."
             },
             "application": {
-              "route": "open",
+              "route": "unconfirmed",
               "opensOn": "2026-11-26",
-              "closesOn": "2027-01-06",
+              "closesOn": null,
               "deadlineInstant": null,
               "url": "https://dfat.smartygrants.com.au/caar2026-27",
-              "note": "Submit through SmartyGrants. Its round page says submissions close January 17, 2027 at 11 p.m. AEDT, but its application form still says January 6. Plan for January 6 unless the council confirms the later date. Attach a business case of up to two pages with a budget and milestones, a risk management plan and two referee letters."
+              "note": "Submit through SmartyGrants. The closing date is unconfirmed: the round page says January 17, 2027 at 11 p.m. AEDT, but the application form says January 6. Ask the council which applies before you rely on either. Attach a business case of up to two pages with a budget and milestones, a risk management plan and two referee letters.",
+              "deadlineCandidates": [
+                {
+                  "date": "2027-01-06",
+                  "url": "https://dfat.smartygrants.com.au/caar2026-27/307503/download.pdf",
+                  "checkedOn": "2026-12-26",
+                  "statement": "The application form for this round gives the closing date as 6 January 2027."
+                },
+                {
+                  "date": "2027-01-17",
+                  "url": "https://dfat.smartygrants.com.au/caar2026-27",
+                  "checkedOn": "2026-12-26",
+                  "statement": "The round page says submissions close at 11:00pm 17 January 2027 (AEDT)."
+                }
+              ]
             },
             "costs": {
               "supported": [],
@@ -66616,6 +66630,9 @@
               {
                 "url": "https://dfat.smartygrants.com.au/caar2026-27",
                 "fields": [
+                  "application.route",
+                  "application.closesOn",
+                  "application.deadlineCandidates",
                   "application.url",
                   "application.deadlineInstant",
                   "application.note",
@@ -66627,6 +66644,9 @@
               {
                 "url": "https://dfat.smartygrants.com.au/caar2026-27/307503/download.pdf",
                 "fields": [
+                  "application.route",
+                  "application.closesOn",
+                  "application.deadlineCandidates",
                   "application.deadlineInstant",
                   "application.note",
                   "unknowns"
@@ -72062,12 +72082,26 @@
               "note": "At least 24 of 64 supported enterprises will receive a grant, from a GBP 287,000 pool. The others receive technical help. The request for proposals gives GBP 3,600 as the low end, while the call page says GBP 5,000."
             },
             "application": {
-              "route": "open",
+              "route": "unconfirmed",
               "url": "https://circleinnovation.co/kcjf/",
               "opensOn": "2026-11-19",
-              "closesOn": "2026-12-31",
+              "closesOn": null,
               "deadlineInstant": null,
-              "note": "Submit one proposal to one workstream only, using its form. The call page gives December 31, 2026 at 11:59 p.m. East Africa Time. The request for proposals gives December 18 as the final closing date. Confirm that your workstream still accepts submissions before preparing one."
+              "note": "Submit one proposal to one workstream only, using its form. The call page gives December 31, 2026 at 11:59 p.m. East Africa Time. The request for proposals gives December 18 as the final closing date. Confirm that your workstream still accepts submissions before preparing one.",
+              "deadlineCandidates": [
+                {
+                  "date": "2026-12-18",
+                  "url": "https://acdivoca.org/wp-content/uploads/2026/11/KenyaCatalyticJobsFund_RFP_Nov2026.pdf",
+                  "checkedOn": "2026-12-26",
+                  "statement": "Section 3 of the request for proposals gives December 18 as the final closing date."
+                },
+                {
+                  "date": "2026-12-31",
+                  "url": "https://circleinnovation.co/kcjf/",
+                  "checkedOn": "2026-12-26",
+                  "statement": "The call page gives an application window of 19 November to 31 December 2026."
+                }
+              ]
             },
             "costs": {
               "supported": [
@@ -72116,6 +72150,9 @@
               {
                 "url": "https://circleinnovation.co/kcjf/",
                 "fields": [
+                  "application.route",
+                  "application.closesOn",
+                  "application.deadlineCandidates",
                   "application.deadlineInstant",
                   "application.note",
                   "unknowns"
@@ -72126,6 +72163,9 @@
               {
                 "url": "https://acdivoca.org/wp-content/uploads/2026/11/KenyaCatalyticJobsFund_RFP_Nov2026.pdf",
                 "fields": [
+                  "application.route",
+                  "application.closesOn",
+                  "application.deadlineCandidates",
                   "application.deadlineInstant",
                   "application.note",
                   "unknowns"

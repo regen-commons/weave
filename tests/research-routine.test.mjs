@@ -104,6 +104,16 @@ test('December 26 corrections withdraw contradicted cutoffs and leave unreadable
     assert.deepEqual([after.route, after.opensOn, after.closesOn], [before.route, before.opensOn, before.closesOn]);
     assert.ok(r.sources.length > 1 && r.sources.every(s => s.checkedOn === run.localDate));
   }
+  // Keeping one of the disputed dates still stated it as fact, so a second revision withdraws it.
+  const unconfirmed = history.filter(r => run.appliedRevisions.includes(r.id) && r.id.endsWith('-closing-date-unconfirmed'));
+  assert.deepEqual(unconfirmed.map(r => r.programId), conflicts.map(r => r.programId));
+  for (const r of unconfirmed) {
+    const {beforeProgram: {application: before}, afterProgram: {application: after}} = r;
+    assert.deepEqual([after.route, after.closesOn, after.deadlineInstant], ['unconfirmed', null, null]);
+    assert.deepEqual([after.url, after.opensOn], [before.url, before.opensOn]);
+    assert.ok(after.deadlineCandidates.some(c => c.date === before.closesOn));
+    assert.deepEqual(current(r.programId).application, after);
+  }
   // Both sides of each conflict stay visible to an applicant.
   assert.match(current('caar-grants-2026-27').application.note, /January 17.*January 6/);
   assert.match(current('kcjf-26-001').application.note, /December 31.*December 18/);

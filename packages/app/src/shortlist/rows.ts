@@ -59,7 +59,7 @@ export function fundRows(
     const closed = effectiveAccess(fund, now) === "closed";
     const sign = fund.deadlineDate ? deadlineSign(closingDay(fund.deadlineDate, fund.deadlineInstant), closed, now) : null;
     const when = !sign
-      ? closed ? "Not open now." : "No closing date stated."
+      ? fund.deadlineCandidates ? "Sources disagree on the closing date." : closed ? "Not open now." : "No closing date stated."
       : sign.dated && sign.label === "Closes"
         ? `Closes ${fullDate(fund.deadlineDate!, "medium")}.`
         : sign.label === "Ended" ? `Ended ${fullDate(fund.deadlineDate!, "medium")}.` : `${sign.label}.`;

@@ -4,8 +4,8 @@
  * Days are counted to the end of the closing day in UTC, as the Closing filter counts them, and
  * as `effectiveAccess` in the shared domain module decides that a call has closed.
  */
-import { effectiveAccess, utcDate } from "../../../../dist/domain.mjs";
-import type { Entry } from "./contracts.ts";
+import { disputedDates, effectiveAccess, utcDate } from "../../../../dist/domain.mjs";
+import type { Entry, Fund } from "./contracts.ts";
 import { entryFund } from "./entry-fund.ts";
 
 /** From this many days left, a deadline counts as close and its tag is toned. */
@@ -68,6 +68,9 @@ export function deadlineSign(day: string, closed: boolean, now: Date): DeadlineS
   return { label: "Closes", dated: true, soon: false };
 }
 
+/** The deadline tag's words while official sources give different closing dates: no date and no count. */
+export const DISPUTED_DEADLINE = "Closing date unconfirmed";
+
 const dayInWords = new Intl.DateTimeFormat("en-GB", { dateStyle: "long", timeZone: "UTC" });
 const timeInWords = new Intl.DateTimeFormat("en-GB", { hour: "2-digit", minute: "2-digit", hourCycle: "h23", timeZone: "UTC" });
 
@@ -85,4 +88,10 @@ export function deadlineSentence(deadlineDate: string, deadlineInstant?: string 
   return closingDay(deadlineDate, deadlineInstant) === deadlineDate
     ? `Source deadline ${day}, ${time}.`
     : `Source deadline ${day}, which is ${time} on ${dayInWords.format(instant)}.`;
+}
+
+/** The fund sheet's sentence where official sources disagree. Every date is named and none is chosen. */
+export function disputedSentence(fund: Pick<Fund, "deadlineCandidates">): string {
+  const days = disputedDates(fund).map((date) => dayInWords.format(new Date(`${date}T00:00:00Z`)));
+  return `Unconfirmed. Official sources give ${days.join(" and ")}. Ask the funder which applies.`;
 }
