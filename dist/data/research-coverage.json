@@ -16,7 +16,7 @@
     "currentNumericAward": 311,
     "datedDeadline": 477,
     "upcomingDatedDeadline": 165,
-    "applicationRoute": 999
+    "applicationRoute": 1000
   },
   "sourceWarningCount": 5,
   "records": [
@@ -11288,21 +11288,22 @@
       "name": "Joyce Foundation",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 3,
+      "sourceCount": 4,
       "programCount": 1,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": false,
         "currentNumericAward": false,
-        "datedDeadline": true,
+        "datedDeadline": false,
         "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
         "https://www.joycefdn.org/about",
         "https://www.joycefdn.org/apply",
-        "https://www.joycefdn.org/apply/review-process"
+        "https://www.joycefdn.org/apply/review-process",
+        "https://www.joycefdn.org/apply"
       ],
       "retrievals": [],
       "followUp": {
@@ -12375,7 +12376,7 @@
       "name": "Lotterywest (Western Australian Lottery)",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -12388,6 +12389,7 @@
       },
       "sources": [
         "https://www.lotterywest.wa.gov.au/",
+        "https://www.lotterywest.wa.gov.au/grants/applying-for-a-grant",
         "https://www.lotterywest.wa.gov.au/grants/applying-for-a-grant"
       ],
       "retrievals": []
@@ -18730,7 +18732,7 @@
       "name": "The John J. and Frank Sparacio Foundation",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -18743,7 +18745,8 @@
       },
       "sources": [
         "https://www.jsparaciofdn.org/",
-        "https://www.jsparaciofdn.org/how-to-partner-with-us"
+        "https://www.jsparaciofdn.org/how-to-partner-with-us",
+        "https://www.jsparaciofdn.org/how-to-partner"
       ],
       "retrievals": []
     },
@@ -18966,7 +18969,7 @@
       "name": "The Seabury Foundation",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 2,
+      "sourceCount": 4,
       "programCount": 3,
       "fields": {
         "focus": true,
@@ -18979,7 +18982,9 @@
       },
       "sources": [
         "https://seaburyfoundation.org/",
-        "https://seaburyfoundation.org/applying-for-a-grant/"
+        "https://seaburyfoundation.org/applying-for-a-grant/",
+        "https://seaburyfoundation.org/applying-for-a-grant/",
+        "https://seaburyfoundation.org/an-update-on-our-chicago-community-grant-program-2027-letter-of-inquiry-process/"
       ],
       "retrievals": [],
       "followUp": {
@@ -19710,7 +19715,7 @@
       "name": "Urgent Action Fund Asia & Pacific",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-15",
-      "sourceCount": 3,
+      "sourceCount": 5,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -19719,12 +19724,14 @@
         "currentNumericAward": false,
         "datedDeadline": false,
         "upcomingDatedDeadline": false,
-        "applicationRoute": false
+        "applicationRoute": true
       },
       "sources": [
         "https://www.uafanp.org/",
         "https://www.uafanp.org/faq-rrg",
-        "https://www.uafanp.org/grants-eligibility-assessment"
+        "https://www.uafanp.org/grants-eligibility-assessment",
+        "https://www.uafanp.org/",
+        "https://apply.uafanp.org/apply-now"
       ],
       "retrievals": []
     },
@@ -19733,7 +19740,7 @@
       "name": "Urgent Action Fund for Feminist Activism",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-16",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 2,
       "fields": {
         "focus": true,
@@ -19746,6 +19753,7 @@
       },
       "sources": [
         "https://urgentactionfund.org/our-grants/",
+        "https://urgentactionfund.org/our-grants/opportunity-grant/",
         "https://urgentactionfund.org/our-grants/opportunity-grant/"
       ],
       "retrievals": []
@@ -21620,18 +21628,20 @@
       "name": "The Pollination Project",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 2,
+      "sourceCount": 4,
       "programCount": 1,
       "fields": {
         "focus": true,
         "eligibility": true,
         "numericAward": false,
         "currentNumericAward": false,
-        "datedDeadline": false,
+        "datedDeadline": true,
         "upcomingDatedDeadline": false,
         "applicationRoute": true
       },
       "sources": [
+        "https://thepollinationproject.org/apply/",
+        "https://thepollinationproject.smapply.us/prog/daily_grants_program/",
         "https://thepollinationproject.org/apply/",
         "https://thepollinationproject.smapply.us/prog/daily_grants_program/"
       ],
@@ -22212,7 +22222,7 @@
       "name": "Prezenti",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-10-29",
-      "sourceCount": 5,
+      "sourceCount": 6,
       "programCount": 3,
       "fields": {
         "focus": true,
@@ -22228,6 +22238,7 @@
         "https://anchor.prezenti.xyz/",
         "https://www.prezenti.xyz/grants",
         "https://frontier.prezenti.xyz/",
+        "https://www.prezenti.xyz/grants",
         "https://www.prezenti.xyz/grants"
       ],
       "retrievals": []
@@ -23992,7 +24003,7 @@
       "name": "Neoenergia: energy efficiency call",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -24005,7 +24016,8 @@
       },
       "sources": [
         "https://www.neoenergia.com/documents/d/guest/edital-chamada-publica-neoenergia-rev-01",
-        "https://www.neoenergia.com/web/bahia/w/chamada-publica-eficiência-coelba"
+        "https://www.neoenergia.com/web/bahia/w/chamada-publica-eficiência-coelba",
+        "https://www.neoenergia.com/documents/d/guest/edital-chamada-publica-neoenergia-rev-01"
       ],
       "retrievals": []
     },
@@ -24433,7 +24445,7 @@
       "name": "Real Estate Foundation of BC",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 1,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -24445,7 +24457,9 @@
         "applicationRoute": true
       },
       "sources": [
-        "https://www.refbc.com/grants"
+        "https://www.refbc.com/grants",
+        "https://refbc.ca/general-grants/",
+        "https://news.gov.bc.ca/releases/2026AG0013-000209"
       ],
       "retrievals": []
     },
@@ -25220,7 +25234,7 @@
       "name": "Uitvoering Van Beleid SZW for the Ministry of the Interior and Kingdom Relations (SUMS-C)",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 4,
+      "sourceCount": 6,
       "programCount": 3,
       "fields": {
         "focus": true,
@@ -25235,7 +25249,9 @@
         "https://www.uitvoeringvanbeleidszw.nl/subsidies-en-regelingen/algemene-informatie/subsidieregeling-maatschappelijke-initiatieven-trans-atlantisch-slavernijverleden-voor-het-caribisch-deel-van-het-koninkrijk/english-version",
         "https://www.uitvoeringvanbeleidszw.nl/subsidies-en-regelingen/algemene-informatie/subsidieregeling-maatschappelijke-initiatieven-trans-atlantisch-slavernijverleden-voor-het-caribisch-deel-van-het-koninkrijk/english-version/about-the-subsidy-scheme-social-initiatives-transatlantic-slavery-past-for-the-caribbean-part-of-the-kingdom",
         "https://zoek.officielebekendmakingen.nl/stcrt-2025-22437.pdf",
-        "https://zoek.officielebekendmakingen.nl/stcrt-2025-37169.pdf"
+        "https://zoek.officielebekendmakingen.nl/stcrt-2025-37169.pdf",
+        "https://zoek.officielebekendmakingen.nl/stcrt-2025-22437.pdf",
+        "https://www.uitvoeringvanbeleidszw.nl/site/binaries/site-content/collections/documents/subsidies/subsidieregeling-maatschappelijke-initiatieven-trans-atlantisch-slavernijverleden-voor-het-caribisch-deel-van-het-koninkrijk/uitvoeren-en-verantwoorden/handleiding-project-administratie-hpa/hpa-sums-c-1-0.pdf"
       ],
       "retrievals": []
     },
@@ -25854,7 +25870,7 @@
       "name": "Tinker Foundation",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -25867,7 +25883,8 @@
       },
       "sources": [
         "https://tinker.org/institutional-grants-apply-page/",
-        "https://tinker.org/institutional-grants/"
+        "https://tinker.org/institutional-grants/",
+        "https://tinker.org/institutional-grants-apply-page/"
       ],
       "retrievals": []
     },
@@ -25982,7 +25999,7 @@
       "name": "International Press Institute",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 1,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -25994,7 +26011,9 @@
         "applicationRoute": true
       },
       "sources": [
-        "https://ipi.media/innovation/global-ai-accelerator-for-media/"
+        "https://ipi.media/innovation/global-ai-accelerator-for-media/",
+        "https://ipi.media/innovation/global-ai-accelerator-for-media/",
+        "https://form.jotform.com/263293744332358"
       ],
       "retrievals": []
     },
@@ -26442,7 +26461,7 @@
       "name": "International Visegrad Fund",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 4,
+      "sourceCount": 10,
       "programCount": 4,
       "fields": {
         "focus": true,
@@ -26457,7 +26476,13 @@
         "https://www.visegradfund.org/visegrad-grants-apply",
         "https://www.visegradfund.org/visegrad-plus-grants-apply",
         "https://www.visegradfund.org/strategic-grants-apply",
-        "https://www.visegradfund.org/v4-gen-apply"
+        "https://www.visegradfund.org/v4-gen-apply",
+        "https://www.visegradfund.org/visegrad-grants-apply",
+        "https://www.visegradfund.org/api/download?name=Grant+Guidelines_2027_FINAL.pdf&url=https%3A%2F%2Fdata.eu.cntmbr.com%2Fvisegrad%2Fvisegrad%2F120d0425-1e9c-48b4-a6bb-0c67bb421768.pdf",
+        "https://www.visegradfund.org/visegrad-plus-grants-apply",
+        "https://www.visegradfund.org/api/download?name=Grant+Guidelines_2027_FINAL.pdf&url=https%3A%2F%2Fdata.eu.cntmbr.com%2Fvisegrad%2Fvisegrad%2F120d0425-1e9c-48b4-a6bb-0c67bb421768.pdf",
+        "https://www.visegradfund.org/strategic-grants-apply",
+        "https://www.visegradfund.org/api/download?name=Grant+Guidelines_2027_FINAL.pdf&url=https%3A%2F%2Fdata.eu.cntmbr.com%2Fvisegrad%2Fvisegrad%2F120d0425-1e9c-48b4-a6bb-0c67bb421768.pdf"
       ],
       "retrievals": []
     },
@@ -27111,7 +27136,7 @@
       "name": "Stiftung Nord-Süd-Brücken",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 13,
+      "sourceCount": 16,
       "programCount": 4,
       "fields": {
         "focus": true,
@@ -27135,7 +27160,10 @@
         "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/lez/foerdervoraussetzungen-lez.html",
         "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf-sachsen.html",
         "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf-sachsen/antragstellung-ez-sac.html",
-        "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf-sachsen/foerdervoraussetzungen-ez-sac.html"
+        "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf-sachsen/foerdervoraussetzungen-ez-sac.html",
+        "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/ezf/antrag-ez-bmz.html",
+        "https://www.nord-sued-bruecken.de/foerderung/foerderprogramme/in-sdg/antrag-sdg.html",
+        "https://www.nord-sued-bruecken.de/foerderung/foerderrichtlinie.html"
       ],
       "retrievals": []
     },
@@ -27264,7 +27292,7 @@
       "name": "BINGO!-Projektförderung Schleswig-Holstein",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 4,
+      "sourceCount": 6,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -27279,7 +27307,9 @@
         "https://www.projektfoerderung.de/aktuelles/termine",
         "https://www.projektfoerderung.de/antragstellung-1/foerderrichtlinie",
         "https://www.projektfoerderung.de/antragstellung-1/foerderantrag-stellen-1",
-        "https://www.projektfoerderung.de/antragstellung-1/von-der-projektidee-zum-antrag"
+        "https://www.projektfoerderung.de/antragstellung-1/von-der-projektidee-zum-antrag",
+        "https://www.projektfoerderung.de/aktuelles/termine",
+        "https://www.projektfoerderung.de/antragstellung-1/foerderantrag-stellen-1"
       ],
       "retrievals": []
     },
@@ -27553,7 +27583,7 @@
       "name": "Fondo per la Repubblica Digitale, Impresa Sociale",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 4,
+      "sourceCount": 6,
       "programCount": 2,
       "fields": {
         "focus": true,
@@ -27567,6 +27597,8 @@
       "sources": [
         "https://www.fondorepubblicadigitale.it/bandi/bando-polaris-2/",
         "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/11/Polaris_Bando_rettifica-del-19-11-2026.pdf",
+        "https://www.fondorepubblicadigitale.it/iniziative-cofinanziamento/",
+        "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/03/Regolamento-iniziative-in-cofinanziamento_Seconda-edizione.pdf",
         "https://www.fondorepubblicadigitale.it/iniziative-cofinanziamento/",
         "https://www.fondorepubblicadigitale.it/wp-content/uploads/2026/03/Regolamento-iniziative-in-cofinanziamento_Seconda-edizione.pdf"
       ],
@@ -27710,7 +27742,7 @@
       "name": "Fondazione di Modena",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 1,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -27722,7 +27754,9 @@
         "applicationRoute": true
       },
       "sources": [
-        "https://www.fondazionedimodena.it/bandi/bando-attivatori-di-comunita-2/"
+        "https://www.fondazionedimodena.it/bandi/bando-attivatori-di-comunita-2/",
+        "https://www.fondazionedimodena.it/bandi/bando-attivatori-di-comunita-2/",
+        "https://www.fondazionedimodena.it/wp-content/uploads/2026/10/Bando-Attivatori-di-Comunita_2026_vers4.pdf"
       ],
       "retrievals": []
     },
@@ -27990,7 +28024,7 @@
       "name": "the^delta",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 1,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -28002,7 +28036,9 @@
         "applicationRoute": true
       },
       "sources": [
-        "https://thedelta.org.in/pragati/"
+        "https://thedelta.org.in/pragati/",
+        "https://thedelta.org.in/pragati/",
+        "https://forms.thedelta.org.in/thedelta1/form/PT2/formperma/vA6IsJvWkbtNbt4mu3j2xflbS1qIaOc0XQtlrLaJry8"
       ],
       "retrievals": []
     },
@@ -28472,7 +28508,7 @@
       "name": "National Indigenous Australians Agency",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 9,
+      "sourceCount": 12,
       "programCount": 5,
       "fields": {
         "focus": true,
@@ -28492,7 +28528,10 @@
         "https://www.niaa.gov.au/sites/default/files/documents/2026-11/RJED-Checklist-for-Employers.pdf",
         "https://www.niaa.gov.au/sites/default/files/documents/2026-11/What-is-the-Community-Jobs-and-Business-Fund-%28CJBF%29.pdf",
         "https://www.grants.gov.au/Go/Show?GoUuid=118f5ebd-72ce-4b49-8cbc-80d47cd6487d",
-        "https://www.grants.gov.au/Go/Show?GoUuid=af51f2f8-e3e3-4628-9a9d-ab0607ca11e8"
+        "https://www.grants.gov.au/Go/Show?GoUuid=af51f2f8-e3e3-4628-9a9d-ab0607ca11e8",
+        "https://www.niaa.gov.au/news-and-media/2027-naidoc-local-grants-opportunity",
+        "https://www.niaa.gov.au/sites/default/files/documents/2026-12/2027-NAIDOC-Grants-Large-Scale-Grants-Grant-Opportunity-Guidelines.pdf",
+        "https://www.niaa.gov.au/sites/default/files/documents/2026-12/2027-NAIDOC-Grants-Small-Scale-Grant-Opportunity-Guidelines.pdf"
       ],
       "retrievals": []
     },
@@ -28501,7 +28540,7 @@
       "name": "Department of Foreign Affairs and Trade (Australia)",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 6,
+      "sourceCount": 8,
       "programCount": 2,
       "fields": {
         "focus": true,
@@ -28518,7 +28557,9 @@
         "https://www.grants.gov.au/Go/Show?GoUuid=b4afb4e5-58e9-43f5-bd2a-4a1e2ade9c3f",
         "https://www.dfat.gov.au/people-to-people/foundations-councils-institutes/caar/grants/grants-guidelines",
         "https://www.dfat.gov.au/people-to-people/foundations-councils-institutes/caar/grants/frequently-asked-questions",
-        "https://www.grants.gov.au/Go/Show?GoUuid=4f3c1dd7-7f26-4890-aed7-44f4f9e02da4"
+        "https://www.grants.gov.au/Go/Show?GoUuid=4f3c1dd7-7f26-4890-aed7-44f4f9e02da4",
+        "https://dfat.smartygrants.com.au/caar2026-27",
+        "https://dfat.smartygrants.com.au/caar2026-27/307503/download.pdf"
       ],
       "retrievals": []
     },
@@ -29063,7 +29104,7 @@
       "name": "Kenya Catalytic Jobs Fund (KCJF)",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 3,
+      "sourceCount": 7,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -29077,6 +29118,10 @@
       "sources": [
         "https://circleinnovation.co/kcjf/",
         "https://acdivoca.org/wp-content/uploads/2026/11/KenyaCatalyticJobsFund_RFP_Nov2026.pdf",
+        "https://apply.think.ke/",
+        "https://circleinnovation.co/kcjf/",
+        "https://acdivoca.org/wp-content/uploads/2026/11/KenyaCatalyticJobsFund_RFP_Nov2026.pdf",
+        "https://docs.google.com/forms/d/e/1FAIpQLSeurxTjYW1XtMGhVKuXBseDF1DOzYlBaXUp86Q4tPFFVYCTug/viewform",
         "https://apply.think.ke/"
       ],
       "retrievals": []
@@ -29152,7 +29197,7 @@
       "name": "Scatec community investment, South Africa",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 5,
+      "sourceCount": 8,
       "programCount": 3,
       "fields": {
         "focus": true,
@@ -29168,7 +29213,10 @@
         "https://www.scatec.com/en/wp-content/uploads/sites/2/2026/10/Community_Led_Initiatives_Enabler_RFP.pdf",
         "https://www.scatec.com/en/wp-content/uploads/sites/2/2026/10/Community_Led_Initiatives_Enabler_FAQ.pdf",
         "https://www.scatec.com/en/wp-content/uploads/sites/2/2026/10/Economic_Opportunity_Innovation_Challenge_RFP.pdf",
-        "https://www.scatec.com/en/wp-content/uploads/sites/2/2026/11/1.-RFP-Guidelines-and-Eligibility-Criteria.pdf"
+        "https://www.scatec.com/en/wp-content/uploads/sites/2/2026/11/1.-RFP-Guidelines-and-Eligibility-Criteria.pdf",
+        "https://www.scatec.com/en/open-calls-for-proposals/",
+        "https://www.scatec.com/en/wp-content/uploads/sites/2/2026/10/Community_Led_Initiatives_Enabler_RFP.pdf",
+        "https://www.scatec.com/en/wp-content/uploads/sites/2/2026/10/Economic_Opportunity_Innovation_Challenge_RFP.pdf"
       ],
       "retrievals": []
     },
@@ -29242,7 +29290,7 @@
       "name": "Africa Enterprise Challenge Fund",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 4,
+      "sourceCount": 7,
       "programCount": 3,
       "fields": {
         "focus": true,
@@ -29257,7 +29305,10 @@
         "https://www.aecfafrica.org/wp-content/uploads/2026/11/Term-sheet_ETCF-Window-3.1-1.pdf",
         "https://aecf.submittable.com/submit",
         "https://www.aecfafrica.org/wp-content/uploads/2025/11/ETCF_-Household-Energy-Termsheet.pdf",
-        "https://www.aecfafrica.org/wp-content/uploads/2025/11/ETCF_Commercial-and-Industrial-Termsheet.pdf"
+        "https://www.aecfafrica.org/wp-content/uploads/2025/11/ETCF_Commercial-and-Industrial-Termsheet.pdf",
+        "https://www.aecfafrica.org/wp-content/uploads/2026/11/Term-sheet_ETCF-Window-3.1-1.pdf",
+        "https://aecf.submittable.com/submit/4c03e5a9-f38f-463d-a96a-bd808c2b8eab/energy-transition-challenge-fund-etcf-nigeria-window-3-1",
+        "https://www.aecfafrica.org/approach/our-programmes/renewable-energy/the-energy-transition-challenge-fund-etcf/etcf-window-3-1-skills-development-for-energy/"
       ],
       "retrievals": []
     },
@@ -29266,7 +29317,7 @@
       "name": "Digital Cooperation Organization",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -29279,6 +29330,7 @@
       },
       "sources": [
         "https://dpa.dco.org/",
+        "https://dpa.dco.org/participate",
         "https://dpa.dco.org/participate"
       ],
       "retrievals": []
@@ -30670,7 +30722,7 @@
       "name": "KidsGardening",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -30683,7 +30735,8 @@
       },
       "sources": [
         "https://kidsgardening.org/grants/grant-opportunities/gromoregood-grassroots-grant/",
-        "https://kidsgardening.org/"
+        "https://kidsgardening.org/",
+        "https://kidsgardening.org/grants/grant-opportunities/gromoregood-grassroots-grant/"
       ],
       "retrievals": []
     },
@@ -30983,7 +31036,7 @@
       "name": "Michigan Public Service Commission",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 2,
+      "sourceCount": 3,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -30996,7 +31049,8 @@
       },
       "sources": [
         "https://www.michigan.gov/mpsc/commission/re-eied-grant",
-        "https://www.michigan.gov/mpsc"
+        "https://www.michigan.gov/mpsc",
+        "https://www.michigan.gov/mpsc/-/media/Project/Websites/mpsc/activity/REIED-Grant/Renewable-Energy-EIED-Grant-2027-RFP.pdf?hash=33FF67C132FEE5B16EFFE00EFFD7FE88&rev=3de42f54c14e47ae9a8e79c88b52f293"
       ],
       "retrievals": []
     },
@@ -31251,7 +31305,7 @@
       "name": "USDA Rural Development",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 3,
+      "sourceCount": 4,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -31265,7 +31319,8 @@
       "sources": [
         "https://www.rd.usda.gov/programs-services/water-environmental-programs/solid-waste-management-grants",
         "https://www.grants.gov/search-results-detail/364018",
-        "https://www.rd.usda.gov/"
+        "https://www.rd.usda.gov/",
+        "https://files.simpler.grants.gov/opportunities/f1c7907e-1cba-461c-83a8-b3ce3f4fae16/attachments/c42775e9-6816-4603-b76e-fd4dace42bee/FY27_SWMG_NOFO.pdf"
       ],
       "retrievals": []
     },
@@ -31318,7 +31373,7 @@
       "name": "gem.coop",
       "reviewStatus": "program_reviewed",
       "checkedOn": "2026-12-21",
-      "sourceCount": 4,
+      "sourceCount": 6,
       "programCount": 1,
       "fields": {
         "focus": true,
@@ -31333,7 +31388,9 @@
         "https://gem.coop/fellowship/",
         "https://docs.google.com/forms/d/e/1FAIpQLSck5jZlrnTMrsKsnmdPBRBNhGKn1-BB3rbi1p-dPcrrsjRlTA/viewform",
         "https://gem.coop/policies/terms/",
-        "https://gem.coop/"
+        "https://gem.coop/",
+        "https://docs.google.com/forms/d/e/1FAIpQLSck5jZlrnTMrsKsnmdPBRBNhGKn1-BB3rbi1p-dPcrrsjRlTA/viewform",
+        "https://gem.coop/fellowship/"
       ],
       "retrievals": []
     },
@@ -33765,7 +33822,7 @@
     }
   ],
   "notes": "All original and supplemental records have a research disposition. Source overviews, program terms and failed/unresolved checks are distinct. Unknown terms remain unknown. Retrieval entries describe collection, not a claim that terms were verified. Original30 pilot reviews were retained from October14; expanded research was checked October15.",
-  "compiledAt": "2026-12-26T06:47:23.263552+00:00",
+  "compiledAt": "2026-12-27T01:42:09.850795+00:00",
   "fieldDefinitions": {
     "currentNumericAward": "A numeric amount in published program terms, even if that intake is closed; not a promise of current availability.",
     "datedDeadline": "At least one source closing date, including historical or closed calls.",

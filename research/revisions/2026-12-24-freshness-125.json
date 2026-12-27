@@ -1,0 +1,319 @@
+{
+  "version": 2,
+  "id": "2026-12-24-freshness-125",
+  "fundId": "recygq2HlMGdX8Ea8",
+  "programId": "sparacio-foundation-partnerships",
+  "reviewedOn": "2026-12-24",
+  "reason": "The former partnership link returns 404. The foundation’s current page welcomes inquiries and makes grants by invitation.",
+  "changedFields": [
+    "application",
+    "evidence"
+  ],
+  "changedPaths": [
+    "application.note",
+    "application.url"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        "https://www.jsparaciofdn.org/how-to-partner"
+      ]
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Grants by invitation; inquiries welcome year-round by email.",
+      "after": "Inquiries are welcome at any time. The foundation invites grant applications after assessing alignment with its priorities."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Grants by invitation; inquiries welcome year-round by email.",
+      "after": "Inquiries are welcome at any time. The foundation invites grant applications after assessing alignment with its priorities."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "url"
+      ],
+      "before": "https://www.jsparaciofdn.org/how-to-partner-with-us",
+      "after": "https://www.jsparaciofdn.org/how-to-partner"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Grants by invitation; inquiries welcome year-round by email.",
+      "after": "Inquiries are welcome at any time. The foundation invites grant applications after assessing alignment with its priorities."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.jsparaciofdn.org/how-to-partner",
+          "fields": [
+            "application.note",
+            "application.url"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "The former partnership link returns 404. The foundation’s current page welcomes inquiries and makes grants by invitation."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.jsparaciofdn.org/how-to-partner",
+          "title": "Sparacio foundation partnerships (application instructions)",
+          "checkedOn": "2026-12-24"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "d02e9e8a5690b512ec3bec28e6d866c5ba6e2d69cc7fa87cd30e7714b2c934f8",
+  "sources": [
+    {
+      "url": "https://www.jsparaciofdn.org/how-to-partner",
+      "title": "Sparacio foundation partnerships (application instructions)",
+      "checkedOn": "2026-12-24"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/expanded-0.json",
+      "keys": [
+        164,
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "url"
+          ],
+          "before": "https://www.jsparaciofdn.org/how-to-partner-with-us",
+          "after": "https://www.jsparaciofdn.org/how-to-partner"
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Grants by invitation; inquiries welcome year-round by email.",
+          "after": "Inquiries are welcome at any time. The foundation invites grant applications after assessing alignment with its priorities."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 1,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.jsparaciofdn.org/how-to-partner",
+              "fields": [
+                "application.note",
+                "application.url"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "The former partnership link returns 404. The foundation’s current page welcomes inquiries and makes grants by invitation."
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "913278d4874a01b4bd6fdf1ac210549561d00bde678dc3955ff52af572e99434",
+      "afterSha256": "a9ec0be89fa312f0387ed91b73052f00a10828a3b6173010ec182458c18fa9e0"
+    },
+    {
+      "path": "research/expanded-0.json",
+      "keys": [
+        164,
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.jsparaciofdn.org/how-to-partner",
+              "title": "Sparacio foundation partnerships (application instructions)",
+              "checkedOn": "2026-12-24"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "76fc959df7894409b67da632a1fc7d8a25a3adca23f47ef8b3667b7c196c8e8d",
+      "afterSha256": "7409d20e2ff076fb7cc43c44cdeb42d7467ffb60b3d1948d7b05ff392b5b0964"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/expanded-0.json": "a30a8b9691657501d5342f89d02ca09acbcd579430654c284cf53503147e2c0b"
+  },
+  "expectedFundSha256": "2b7a819467af7f62ed69beadd30d06f3a5d6e38c0080540afd02f494e0b12c65",
+  "priorFundRecord": {
+    "id": "recygq2HlMGdX8Ea8",
+    "name": "The John J. and Frank Sparacio Foundation",
+    "displayName": "The John J. and Frank Sparacio Foundation",
+    "program": "Sparacio foundation partnerships",
+    "description": "Family philanthropy supporting community-rooted work through relationships, listening and stewardship.",
+    "descriptionBasis": "primary",
+    "sectors": [],
+    "regions": [],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://www.jsparaciofdn.org/",
+    "evidenceUrl": "https://www.jsparaciofdn.org/",
+    "additionalSources": [
+      "https://www.jsparaciofdn.org/how-to-partner-with-us"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "inquiry",
+    "accessDetail": "Grants by invitation; inquiries welcome year-round by email.",
+    "amount": "Most grants described as $1,000–50,000; ISO currency not explicit in reviewed text.",
+    "timing": "Grants by invitation; inquiries welcome year-round by email.",
+    "deadlineDate": null,
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [
+      "Website blank",
+      "Application information blank",
+      "Sparse record"
+    ],
+    "fieldsFilled": 1,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "recygq2HlMGdX8Ea8",
+      "researchedOn": "2026-10-15",
+      "name": "The John J. and Frank Sparacio Foundation",
+      "summary": "Family philanthropy supporting community-rooted work through relationships, listening and stewardship.",
+      "themes": [
+        "Community-led development",
+        "Stewardship"
+      ],
+      "regions": [],
+      "focus": [
+        "Community-led development",
+        "Stewardship"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "sparacio-foundation-partnerships",
+          "name": "Sparacio foundation partnerships",
+          "instrument": "grant",
+          "focus": [
+            "Community-led development",
+            "Stewardship"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "Specific country eligibility not established.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [],
+            "fiscalSponsorship": "unknown",
+            "requirements": [],
+            "exclusions": []
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "Most grants described as $1,000–50,000; ISO currency not explicit in reviewed text."
+          },
+          "application": {
+            "route": "inquiry",
+            "url": "https://www.jsparaciofdn.org/how-to-partner-with-us",
+            "opensOn": null,
+            "closesOn": null,
+            "deadlineInstant": null,
+            "note": "Grants by invitation; inquiries welcome year-round by email."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.name",
+                "programs.0.application",
+                "programs.0.award"
+              ],
+              "url": "https://www.jsparaciofdn.org/how-to-partner-with-us",
+              "note": "Program or grantmaking policy provides the stated terms; missing fields remain unknown.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "Fiscal sponsorship unless explicitly described",
+            "Unstated award terms and cost restrictions require confirmation"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.jsparaciofdn.org/",
+          "title": "The John J. and Frank Sparacio Foundation",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.jsparaciofdn.org/how-to-partner-with-us",
+          "title": "The John J. and Frank Sparacio Foundation - How to Partner With Us",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "Current partnership policy reviewed. Companion animals, Christian/Catholic education and environmental stewardship appear on separate What We Do page; no universal eligibility imposed.",
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://www.jsparaciofdn.org/",
+          "note": "Official source describes the mission and activities summarised here.",
+          "checkedOn": "2026-10-15"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "sparacio-foundation-partnerships"
+  }
+}
