@@ -3,6 +3,7 @@ import { readFileSync } from "node:fs";
 import test from "node:test";
 import { AGENT_TOOLS, AgentToolArgumentError, parseAgentToolCall } from "./agent-tools-contract.ts";
 import { createAgentTools, type CatalogFund, type FundCatalog } from "./agent-tools.ts";
+import { compareFit } from "./fund-order.ts";
 import { createMcpHandler, MCP_BODY_MAX_BYTES, MCP_LEGACY_VERSIONS, MCP_MODERN_VERSION, type McpLog } from "./mcp-http.ts";
 import { callerAddress, createRateLimiter, MCP_LIMITS, type RateLimiter } from "./mcp-limit.ts";
 import type { PublicProjectCard } from "./public-projects-contract.ts";
@@ -391,7 +392,7 @@ const shipped = (name: string): unknown => JSON.parse(readFileSync(new URL(name,
 const DESCRIPTION = "We restore wetlands and train young farmers in agroforestry along the delta, with community seed banks and watershed monitoring. Zorblatt.";
 type Ranked = {
   note: string; privacy: string; screening: string; total: number;
-  programs: { id: string; fund: string; fit: { score: number; label: string; sharedTopics: string[] }; nextStep: { status: string; label: string }; toCheck: { outcome: string; requirement: string }[]; toCheckTotal: number; weaveUrl: string; sourceUrl: string | null }[];
+  programs: { id: string; fund: string; fit: { score: number; label: string; sharedTopics: string[] }; access: { state: string; label: string }; nextStep: { status: string; label: string }; toCheck: { outcome: string; requirement: string }[]; toCheckTotal: number; weaveUrl: string; sourceUrl: string | null }[];
 };
 /** The shipped catalog and screening data behind a fixture handler, so a test can break one source at a time. */
 function shippedSetup(over: Parameters<typeof setup>[0] = {}) {
@@ -412,9 +413,9 @@ test("find_funds_for_initiative ranks the catalog by shared topics and says what
   assert.match(ranked.privacy, /did not store or log/u);
   assert.equal(ranked.screening, "applied");
   assert.ok(ranked.total >= ranked.programs.length && ranked.programs.length > 0 && ranked.programs.length <= 5);
-  // Strongest topical fit first, and nothing without a topic in common.
-  const scores = ranked.programs.map(({ fit }) => fit.score);
-  assert.deepEqual(scores, [...scores].sort((a, b) => b - a));
+  // Strongest level of fit first, closed calls after the others at their level, and nothing without a topic in common.
+  const places = ranked.programs.map(({ fit, access }, priority) => ({ score: fit.score, closed: access.state === "closed", priority }));
+  assert.deepEqual(places, [...places].sort(compareFit));
   assert.ok(ranked.programs.every(({ fit, id, weaveUrl, nextStep }) => fit.score > 0 && fit.sharedTopics.length > 0 && id.length > 0
     && nextStep.label.length > 0 && /^https:\/\/weave\.example\/funding\/[A-Za-z0-9_-]+$/u.test(weaveUrl)));
   assert.ok(ranked.programs.every(({ toCheck, toCheckTotal }) => toCheck.length <= 6 && toCheckTotal >= toCheck.length));

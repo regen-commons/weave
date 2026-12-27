@@ -6,6 +6,7 @@ import type { FindPublicProject } from "./public-projects-http.ts";
 import { parsePublicProjectPage, type PublicProjectCard, type PublicProjectPage } from "./public-projects-contract.ts";
 import { fundingTopics } from "./topics.ts";
 import { withFundFit, type RubricResult } from "./fund-fit.ts";
+import { compareFit } from "./fund-order.ts";
 
 /** A fund as the catalog file holds it. Only the fields the tools read are named. */
 export type CatalogFund = {
@@ -300,6 +301,7 @@ function fitResult(d: Domain, value: unknown, origin: string) {
   const geographic = isRecord(value.geographic) && isTextList(value.geographic.reasons) ? value.geographic.reasons : [];
   return {
     score: typeof thematic.score === "number" && Number.isFinite(thematic.score) ? thematic.score : null,
+    closed: access === "closed",
     result: {
       id: value.documentId,
       fund: fund.displayName || fund.name,
@@ -324,7 +326,7 @@ function fitResult(d: Domain, value: unknown, origin: string) {
   };
 }
 
-const FIT_NOTE = "Fit grades shared topics only: the field of work weighs most, then the people served, then the tools used. It rises where a program names a country sent, and falls, as a caution, where it names only other countries or names countries when none are sent. It is not eligibility and not a chance of funding. Check each program's own page.";
+const FIT_NOTE = "Fit grades shared topics only: the field of work weighs most, then the people served, then the tools used. It rises where a program names a country sent, and falls, as a caution, where it names only other countries or names countries when none are sent. Within one level of fit, closed calls are listed after the others. It is not eligibility and not a chance of funding. Check each program's own page.";
 
 async function findFunds(sources: AgentToolSources, a: FindFundsArguments, now: Date) {
   const { catalog, d } = await loadCatalog(sources);
@@ -378,10 +380,10 @@ async function findFunds(sources: AgentToolSources, a: FindFundsArguments, now: 
     // A catalog record the rubric cannot read fails here. The error is not passed on: it could quote the description.
     throw new AgentToolError("catalog_unavailable", "The fund catalog could not be ranked. Try again later.");
   }
-  // Strongest topical fit first; equal fit keeps the rubric's own order. A program with no topic in common is left out.
-  const fits = (Array.isArray(results) ? results : []).map((value, place) => ({ place, fit: fitResult(d, value, sources.origin) }))
-    .flatMap(({ place, fit }) => fit && fit.score !== null && fit.score > 0 ? [{ place, score: fit.score, result: fit.result }] : [])
-    .sort((x, y) => y.score - x.score || x.place - y.place);
+  // Funding's own order (fund-order.ts); the rubric's order is research priority. A program with no topic in common is left out.
+  const fits = (Array.isArray(results) ? results : []).map((value, priority) => ({ priority, fit: fitResult(d, value, sources.origin) }))
+    .flatMap(({ priority, fit }) => fit && fit.score !== null && fit.score > 0 ? [{ priority, ...fit }] : [])
+    .sort(compareFit);
   return {
     note: FIT_NOTE,
     privacy: "The description was used for this answer only. Weave did not store or log it.",

@@ -30,8 +30,8 @@ export const RANKING_PATHS = {
   keyword:
     "Live site, keyword order: the shared rubric with keywords only and one result per fund, the order funding-commons shows unless a person turns on its optional model.",
   funding:
-    "Weave Funding, Strongest fit: the order Funding opens in for an initiative. Thematic fit first, ties in the rubric's order, one result per program.",
-  mcp: "MCP find_funds_for_initiative: strongest fit first, ties in the rubric's order, programs with no shared topic left out.",
+    "Weave Funding, Strongest fit: the order Funding opens in for an initiative. Strongest level of fit first, closed calls after the others at their level, then the higher fit, ties in the rubric's order, one result per program.",
+  mcp: "MCP find_funds_for_initiative: Funding's order, programs with no shared topic left out.",
 } as const;
 export type RankingPath = keyof typeof RANKING_PATHS;
 export const PATH_NAMES = Object.keys(RANKING_PATHS) as RankingPath[];

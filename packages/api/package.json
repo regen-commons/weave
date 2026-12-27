@@ -65,6 +65,11 @@
       "source": "./src/fund-fit.ts",
       "default": "./dist/fund-fit.js"
     },
+    "./fund-order": {
+      "types": "./src/fund-order.ts",
+      "source": "./src/fund-order.ts",
+      "default": "./dist/fund-order.js"
+    },
     "./partner-matcher": {
       "types": "./src/partner-matcher.ts",
       "source": "./src/partner-matcher.ts",

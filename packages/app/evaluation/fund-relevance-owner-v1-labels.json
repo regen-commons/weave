@@ -133,6 +133,8 @@
     {"initiative":"owner-green-goods","documentId":"local-gem-coop::gem-fellowship-2027","grade":null,"status":"draft","by":"agent: pool","note":"In the pool from 2026-12-22."},
     {"initiative":"owner-green-goods","documentId":"local-cipesa-adrf::adrf-round-10","grade":null,"status":"draft","by":"agent: pool","note":"In the pool from 2026-12-23."},
     {"initiative":"owner-tech-and-sun","documentId":"local-edp-a2e::edp-a2e-fund-8","grade":null,"status":"draft","by":"agent: pool","note":"In the pool from 2026-12-23."},
-    {"initiative":"owner-tech-and-sun","documentId":"local-nigeria-student-venture-capital-grant::nigeria-svcg","grade":null,"status":"draft","by":"agent: pool","note":"In the pool from 2026-12-23."}
+    {"initiative":"owner-tech-and-sun","documentId":"local-nigeria-student-venture-capital-grant::nigeria-svcg","grade":null,"status":"draft","by":"agent: pool","note":"In the pool from 2026-12-23."},
+    {"initiative":"owner-green-goods","documentId":"local-wikimedia-italia::wikimedia-italia-microgrant-enti","grade":null,"status":"draft","by":"agent: pool","note":"In the pool from 2026-12-24."},
+    {"initiative":"owner-green-goods","documentId":"local-alpha-omega::local-alpha-omega-q1-2027","grade":null,"status":"draft","by":"agent: pool","note":"In the pool from 2026-12-24."}
   ]
 }

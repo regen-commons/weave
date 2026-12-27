@@ -14,7 +14,7 @@ paths that order funds, and keeps the first five of each in
 | Path | What it is |
 |---|---|
 | `keyword` | The live site's order unless a person turns on its optional model: the shared rubric with keywords only, one result per fund |
-| `funding` | Weave's Funding page in Strongest fit, the order it opens in for an initiative, one result per program |
+| `funding` | Weave's Funding page in Strongest fit, the order it opens in for an initiative, one result per program. Within a level of fit, closed calls come after the others (DL-163) |
 | `mcp` | The MCP tool `find_funds_for_initiative`, called through its own argument parser |
 
 Fourteen initiatives are paraphrased from public Certified project records (each keeps
@@ -127,6 +127,11 @@ check:
 
 A pair marked `should` is reported and not gated, with its reason saying why.
 
+A fund pair judges fit, and a program still fits after its call closes. So a closed program
+named in `must` is placed by fit alone, and the detail line also gives its place in the
+order people see, where closed calls come after the others at their level (DL-163). A
+`mustNot` program is always held to the order people see.
+
 ### What it shows, and what it does not
 
 On 24 November 2026: 30 of 31 pairs hold, and all 30 gated pairs, on the current
@@ -149,6 +154,9 @@ the money pair N-05 failed on the old matchers.
   challenge fell to 11th and EKOenergy to 19th for Tech and Sun. Both calls are closed, so
   two programs open to applications or inquiries in the same field took their places. Fit
   does not read whether a call is open, so that did not cause the drop.
+- F-10's AYNI small grants closed on 30 June 2026. They are 8th by fit for the Maasai women's
+  project and 19th in the order people see since DL-163 (24 December 2026). The pair holds
+  by fit; before the rule above it would have failed for being closed, not for fitting less.
 - Green Goods' Certified record and Tech and Sun's were not read from the live index:
   their public records here are written from their owners' public-safe profiles and
   public repositories. Partners for you searches the projects its snapshot holds (the
