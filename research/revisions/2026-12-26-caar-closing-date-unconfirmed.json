@@ -1,0 +1,544 @@
+{
+  "version": 2,
+  "id": "2026-12-26-caar-closing-date-unconfirmed",
+  "fundId": "local-dfat-australia",
+  "programId": "caar-grants-2026-27",
+  "reviewedOn": "2026-12-26",
+  "reason": "Official sources give January 6 and January 17 for this round and none settles it. Both stay as unconfirmed candidates; no closing date is stated and current access is unconfirmed.",
+  "changedFields": [
+    "application",
+    "evidence"
+  ],
+  "changedPaths": [
+    "application.closesOn",
+    "application.deadlineCandidates",
+    "application.note",
+    "application.route"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        1,
+        "application"
+      ],
+      "before": {
+        "route": "open",
+        "opensOn": "2026-11-26",
+        "closesOn": "2027-01-06",
+        "deadlineInstant": null,
+        "url": "https://dfat.smartygrants.com.au/caar2026-27",
+        "note": "Submit through SmartyGrants. Its round page says submissions close January 17, 2027 at 11 p.m. AEDT, but its application form still says January 6. Plan for January 6 unless the council confirms the later date. Attach a business case of up to two pages with a budget and milestones, a risk management plan and two referee letters."
+      },
+      "after": {
+        "route": "unconfirmed",
+        "opensOn": "2026-11-26",
+        "closesOn": null,
+        "deadlineInstant": null,
+        "url": "https://dfat.smartygrants.com.au/caar2026-27",
+        "note": "Submit through SmartyGrants. The closing date is unconfirmed: the round page says January 17, 2027 at 11 p.m. AEDT, but the application form says January 6. Ask the council which applies before you rely on either. Attach a business case of up to two pages with a budget and milestones, a risk management plan and two referee letters.",
+        "deadlineCandidates": [
+          {
+            "date": "2027-01-06",
+            "url": "https://dfat.smartygrants.com.au/caar2026-27/307503/download.pdf",
+            "checkedOn": "2026-12-26",
+            "statement": "The application form for this round gives the closing date as 6 January 2027."
+          },
+          {
+            "date": "2027-01-17",
+            "url": "https://dfat.smartygrants.com.au/caar2026-27",
+            "checkedOn": "2026-12-26",
+            "statement": "The round page says submissions close at 11:00pm 17 January 2027 (AEDT)."
+          }
+        ]
+      }
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        1,
+        "evidence",
+        3,
+        "fields"
+      ],
+      "at": 0,
+      "removed": [],
+      "added": [
+        "application.route",
+        "application.closesOn",
+        "application.deadlineCandidates"
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        1,
+        "evidence",
+        4,
+        "fields"
+      ],
+      "at": 0,
+      "removed": [],
+      "added": [
+        "application.route",
+        "application.closesOn",
+        "application.deadlineCandidates"
+      ]
+    }
+  ],
+  "resultFundSha256": "fa2818e9913ee335ff3f582de8bc1eb4e2e5ae4e417587462f03138d375b8bb2",
+  "sources": [
+    {
+      "url": "https://dfat.smartygrants.com.au/caar2026-27",
+      "title": "CAAR 2026-27 Grant Round, SmartyGrants",
+      "checkedOn": "2026-12-26"
+    },
+    {
+      "url": "https://dfat.smartygrants.com.au/caar2026-27/307503/download.pdf",
+      "title": "CAAR Grant Round Application Form, form preview",
+      "checkedOn": "2026-12-26"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/supplemental-funders.json",
+      "keys": [
+        "funds",
+        320,
+        "enrichment",
+        "programs",
+        1
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application"
+          ],
+          "before": {
+            "route": "open",
+            "opensOn": "2026-11-26",
+            "closesOn": "2027-01-06",
+            "deadlineInstant": null,
+            "url": "https://dfat.smartygrants.com.au/caar2026-27",
+            "note": "Submit through SmartyGrants. Its round page says submissions close January 17, 2027 at 11 p.m. AEDT, but its application form still says January 6. Plan for January 6 unless the council confirms the later date. Attach a business case of up to two pages with a budget and milestones, a risk management plan and two referee letters."
+          },
+          "after": {
+            "route": "unconfirmed",
+            "opensOn": "2026-11-26",
+            "closesOn": null,
+            "deadlineInstant": null,
+            "url": "https://dfat.smartygrants.com.au/caar2026-27",
+            "note": "Submit through SmartyGrants. The closing date is unconfirmed: the round page says January 17, 2027 at 11 p.m. AEDT, but the application form says January 6. Ask the council which applies before you rely on either. Attach a business case of up to two pages with a budget and milestones, a risk management plan and two referee letters.",
+            "deadlineCandidates": [
+              {
+                "date": "2027-01-06",
+                "url": "https://dfat.smartygrants.com.au/caar2026-27/307503/download.pdf",
+                "checkedOn": "2026-12-26",
+                "statement": "The application form for this round gives the closing date as 6 January 2027."
+              },
+              {
+                "date": "2027-01-17",
+                "url": "https://dfat.smartygrants.com.au/caar2026-27",
+                "checkedOn": "2026-12-26",
+                "statement": "The round page says submissions close at 11:00pm 17 January 2027 (AEDT)."
+              }
+            ]
+          }
+        },
+        {
+          "keys": [
+            "evidence",
+            3,
+            "fields"
+          ],
+          "at": 0,
+          "removed": [],
+          "added": [
+            "application.route",
+            "application.closesOn",
+            "application.deadlineCandidates"
+          ]
+        },
+        {
+          "keys": [
+            "evidence",
+            4,
+            "fields"
+          ],
+          "at": 0,
+          "removed": [],
+          "added": [
+            "application.route",
+            "application.closesOn",
+            "application.deadlineCandidates"
+          ]
+        }
+      ],
+      "beforeSha256": "241c12bacdb604a8290c8d1f23d339eb940f3b75878ef313e6afdd39c39b7f5f",
+      "afterSha256": "45d7d7df68a6a9e3c18930fc3d20d8525a36771b68e277416f0bfae552cc8d93"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/supplemental-funders.json": "dcba92229f7026c5503410e69a6ea75b70506f4e5278e179ffdeea3d30cc06bc"
+  },
+  "expectedFundSha256": "c79426c945e9fd49c538ece961d5958919e51cf03937c3ea47da7ec7015a399f",
+  "priorFundRecord": {
+    "id": "local-dfat-australia",
+    "name": "Department of Foreign Affairs and Trade (Australia)",
+    "displayName": "Department of Foreign Affairs and Trade (Australia)",
+    "program": "Australia-India Cyber and Critical Technology Partnership (AICCTP): Grant Round 6",
+    "description": "Australia's foreign ministry. It runs small open rounds for joint projects between Australia and partner regions, including technology governance with India and climate work with Arab countries.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "AI safety",
+      "Public interest AI",
+      "Digital public goods",
+      "Climate & environment",
+      "Science & technology",
+      "Governance & civic engagement"
+    ],
+    "regions": [
+      "Oceania",
+      "Asia"
+    ],
+    "approaches": [],
+    "grantBands": [],
+    "website": "https://www.dfat.gov.au/",
+    "evidenceUrl": "https://www.dfat.gov.au/international-relations/themes/cyber-affairs-and-critical-technology/india-partnership",
+    "additionalSources": [
+      "https://www.dfat.gov.au/sites/default/files/aicctp-grant-round-6-guidelines.pdf",
+      "https://www.grants.gov.au/Go/Show?GoUuid=b4afb4e5-58e9-43f5-bd2a-4a1e2ade9c3f",
+      "https://www.dfat.gov.au/people-to-people/foundations-councils-institutes/caar/grants/grants-guidelines",
+      "https://www.dfat.gov.au/people-to-people/foundations-councils-institutes/caar/grants/frequently-asked-questions",
+      "https://www.grants.gov.au/Go/Show?GoUuid=4f3c1dd7-7f26-4890-aed7-44f4f9e02da4",
+      "https://dfat.smartygrants.com.au/caar2026-27",
+      "https://dfat.smartygrants.com.au/caar2026-27/307503/download.pdf"
+    ],
+    "sourceUrl": "https://www.dfat.gov.au/international-relations/themes/cyber-affairs-and-critical-technology/india-partnership",
+    "access": "open",
+    "accessDetail": "Plan for 27 January 2027, 5:00 pm AEDT (11:30 am in India), the deadline on the department's program page. GrantConnect shows 3 February 2027, so confirm before relying on the later date. Questions are due by 19 January.",
+    "amount": "$100,000 to $200,000 per proposal, not per partner, for up to two years. The pool is $1.4 million.",
+    "timing": "Plan for 27 January 2027, 5:00 pm AEDT (11:30 am in India), the deadline on the department's program page. GrantConnect shows 3 February 2027, so confirm before relying on the later date. Questions are due by 19 January.",
+    "deadlineDate": "2027-01-27",
+    "deadlineInstant": "2027-01-27T06:00:00Z",
+    "verifiedOn": "2026-12-21",
+    "qualityFlags": [],
+    "fieldsFilled": 0,
+    "aliasNote": "",
+    "origin": {
+      "kind": "supplemental-research",
+      "batchId": "targeted-discovery-2026-12-21",
+      "candidateId": "dfat-australia",
+      "upstreamRecordId": null,
+      "aliases": ""
+    },
+    "enrichment": {
+      "sourceRecordId": "local-dfat-australia",
+      "researchedOn": "2026-12-21",
+      "name": "Department of Foreign Affairs and Trade (Australia)",
+      "summary": "Australia's foreign ministry. It runs small open rounds for joint projects between Australia and partner regions, including technology governance with India and climate work with Arab countries.",
+      "themes": [
+        "AI safety",
+        "Public interest AI",
+        "Digital public goods",
+        "Climate & environment",
+        "Science & technology",
+        "Governance & civic engagement"
+      ],
+      "regions": [
+        "Oceania",
+        "Asia"
+      ],
+      "programs": [
+        {
+          "id": "aicctp-round-6",
+          "name": "Australia-India Cyber and Critical Technology Partnership (AICCTP): Grant Round 6",
+          "instrument": "grant",
+          "focus": [
+            "Safe and trusted AI",
+            "Digital public infrastructure",
+            "Technology standards",
+            "Open internet governance"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [
+              "AU",
+              "IN"
+            ],
+            "applicantCountries": [
+              "AU",
+              "IN"
+            ],
+            "scope": "Joint Australian and Indian projects, with benefits for the wider Indo-Pacific. Partners from third countries are welcome.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Joint applications with a lead organisation",
+              "Businesses doing collaborative research",
+              "Think tanks and research organisations",
+              "Government-owned research entities"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Indian institutions must partner with at least one Australian institution, which receives and distributes the money.",
+              "Indian partners must comply with the Foreign Contribution (Regulation) Act, including its limit on administrative spending.",
+              "Address at least one of the published priority areas."
+            ],
+            "exclusions": [
+              "Individuals",
+              "Unincorporated associations",
+              "State, territory and local government agencies",
+              "Overseas organisations applying alone"
+            ]
+          },
+          "award": {
+            "currency": "AUD",
+            "min": 100000,
+            "max": 200000,
+            "durationMonths": 24,
+            "basis": "current_offer",
+            "note": "$100,000 to $200,000 per proposal, not per partner, for up to two years. The pool is $1.4 million."
+          },
+          "application": {
+            "route": "open",
+            "opensOn": "2026-12-09",
+            "closesOn": "2027-01-27",
+            "deadlineInstant": "2027-01-27T06:00:00Z",
+            "url": "https://dcg.smartygrants.com.au/Round6AICCTP",
+            "note": "Plan for 27 January 2027, 5:00 pm AEDT (11:30 am in India), the deadline on the department's program page. GrantConnect shows 3 February 2027, so confirm before relying on the later date. Questions are due by 19 January."
+          },
+          "costs": {
+            "supported": [
+              "Direct staff costs",
+              "Travel",
+              "Workshops and training",
+              "Small equipment under $10,000 in total",
+              "Monitoring and evaluation"
+            ],
+            "excluded": [
+              "General office equipment"
+            ]
+          },
+          "evidence": [
+            {
+              "url": "https://www.dfat.gov.au/international-relations/themes/cyber-affairs-and-critical-technology/india-partnership",
+              "fields": [
+                "name",
+                "instrument",
+                "focus",
+                "geography",
+                "award",
+                "application"
+              ],
+              "note": "The program page gives the 27 January deadline in both time zones, the grant range, the pool and the priority areas, including safe and locally relevant AI.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "url": "https://www.dfat.gov.au/sites/default/files/aicctp-grant-round-6-guidelines.pdf",
+              "fields": [
+                "applicants",
+                "geography",
+                "award",
+                "costs"
+              ],
+              "note": "Guideline sections 3 to 5 give the amounts, the two-year limit, who can and cannot apply, the partnership and FCRA rules and eligible costs. Read in a browser.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "url": "https://www.grants.gov.au/Go/Show?GoUuid=b4afb4e5-58e9-43f5-bd2a-4a1e2ade9c3f",
+              "fields": [
+                "application",
+                "award"
+              ],
+              "note": "Listing GO8774 confirms the round and shows a later closing date of 3 February 2027.",
+              "checkedOn": "2026-12-21"
+            }
+          ],
+          "unknowns": [
+            "The department's page and GrantConnect give different closing dates. Any addendum explaining this needs a login."
+          ]
+        },
+        {
+          "id": "caar-grants-2026-27",
+          "name": "Council for Australian-Arab Relations (CAAR) grants: 2026-27",
+          "instrument": "grant",
+          "focus": [
+            "Clean energy transition",
+            "Climate adaptation",
+            "Social cohesion",
+            "Good governance"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [
+              "AU"
+            ],
+            "applicantCountries": [
+              "AU"
+            ],
+            "scope": "Activities must take place in Australia, in Middle East and North African countries, or online. No activity is allowed where Australia advises against all travel.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Australian organisations",
+              "Australian citizens and permanent residents",
+              "Non-Australian organisations working with an Australian partner"
+            ],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Address a priority sector: climate and clean energy, social cohesion and cultural exchange, or governance.",
+              "Money is paid to the Australian applicant."
+            ],
+            "exclusions": []
+          },
+          "award": {
+            "currency": "AUD",
+            "min": 50000,
+            "max": 100000,
+            "durationMonths": 12,
+            "basis": "current_offer",
+            "note": "$50,000 to $100,000 for a single year. The pool is $440,000."
+          },
+          "application": {
+            "route": "open",
+            "opensOn": "2026-11-26",
+            "closesOn": "2027-01-06",
+            "deadlineInstant": null,
+            "url": "https://dfat.smartygrants.com.au/caar2026-27",
+            "note": "Submit through SmartyGrants. Its round page says submissions close January 17, 2027 at 11 p.m. AEDT, but its application form still says January 6. Plan for January 6 unless the council confirms the later date. Attach a business case of up to two pages with a budget and milestones, a risk management plan and two referee letters."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "url": "https://www.dfat.gov.au/people-to-people/foundations-councils-institutes/caar/grants/grants-guidelines",
+              "fields": [
+                "name",
+                "instrument",
+                "focus",
+                "application"
+              ],
+              "note": "The guidelines page gives the opening and closing times and examples for each priority sector.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "url": "https://www.dfat.gov.au/people-to-people/foundations-councils-institutes/caar/grants/frequently-asked-questions",
+              "fields": [
+                "applicants",
+                "geography"
+              ],
+              "note": "The FAQ says who can apply, where activities can happen and that grants cover a single year.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "url": "https://www.grants.gov.au/Go/Show?GoUuid=4f3c1dd7-7f26-4890-aed7-44f4f9e02da4",
+              "fields": [
+                "award",
+                "application"
+              ],
+              "note": "Listing GO8753 gives the grant range and pool.",
+              "checkedOn": "2026-12-21"
+            },
+            {
+              "url": "https://dfat.smartygrants.com.au/caar2026-27",
+              "fields": [
+                "application.url",
+                "application.deadlineInstant",
+                "application.note",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-26",
+              "note": "The round page accepts submissions and says they close at 11:00pm 17 January 2027 (AEDT)."
+            },
+            {
+              "url": "https://dfat.smartygrants.com.au/caar2026-27/307503/download.pdf",
+              "fields": [
+                "application.deadlineInstant",
+                "application.note",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-26",
+              "note": "The form for the same round gives the closing date as 6 January 2027 and lists the required attachments."
+            }
+          ],
+          "unknowns": [
+            "The closing date is unresolved. Department pages read on December 21 and the current application form give January 6. The portal page, the GrantConnect header and a December 24 reading of the guidelines give January 17.",
+            "The guidelines, the FAQ and the GrantConnect listing could not be retrieved on December 26. Check them for an amendment and for full eligibility."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.dfat.gov.au/international-relations/themes/cyber-affairs-and-critical-technology/india-partnership",
+          "title": "Australia-India Cyber and Critical Technology Partnership (AICCTP): Grant Round 6",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.dfat.gov.au/sites/default/files/aicctp-grant-round-6-guidelines.pdf",
+          "title": "Australia-India Cyber and Critical Technology Partnership (AICCTP): Grant Round 6",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.grants.gov.au/Go/Show?GoUuid=b4afb4e5-58e9-43f5-bd2a-4a1e2ade9c3f",
+          "title": "Australia-India Cyber and Critical Technology Partnership (AICCTP): Grant Round 6",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.dfat.gov.au/people-to-people/foundations-councils-institutes/caar/grants/grants-guidelines",
+          "title": "Council for Australian-Arab Relations (CAAR) grants: 2026-27",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.dfat.gov.au/people-to-people/foundations-councils-institutes/caar/grants/frequently-asked-questions",
+          "title": "Council for Australian-Arab Relations (CAAR) grants: 2026-27",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://www.grants.gov.au/Go/Show?GoUuid=4f3c1dd7-7f26-4890-aed7-44f4f9e02da4",
+          "title": "Council for Australian-Arab Relations (CAAR) grants: 2026-27",
+          "checkedOn": "2026-12-21"
+        },
+        {
+          "url": "https://dfat.smartygrants.com.au/caar2026-27",
+          "title": "CAAR 2026-27 Grant Round, SmartyGrants",
+          "checkedOn": "2026-12-26"
+        },
+        {
+          "url": "https://dfat.smartygrants.com.au/caar2026-27/307503/download.pdf",
+          "title": "CAAR Grant Round Application Form, form preview",
+          "checkedOn": "2026-12-26"
+        }
+      ],
+      "researchNotes": "Read the department's program pages and guideline sections in a browser because they refuse plain requests, plus the GrantConnect listings. The workCountries list for CAAR names Australia only; the scope covers the partner countries.",
+      "reviewStatus": "program_reviewed",
+      "focus": [
+        "Technology governance",
+        "International partnerships",
+        "Clean energy"
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "summary",
+            "focus"
+          ],
+          "url": "https://www.dfat.gov.au/international-relations/themes/cyber-affairs-and-critical-technology/india-partnership",
+          "note": "Official source for the funder's identity and focus.",
+          "checkedOn": "2026-12-21"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "aicctp-round-6"
+  }
+}

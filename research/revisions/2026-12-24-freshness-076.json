@@ -1,0 +1,333 @@
+{
+  "version": 2,
+  "id": "2026-12-24-freshness-076",
+  "fundId": "receN9XhUJunL3MKU",
+  "programId": "lotterywest-community-grants",
+  "reviewedOn": "2026-12-24",
+  "reason": "The fund asks applicants to allow time for account validation before applying.",
+  "changedFields": [
+    "application",
+    "evidence"
+  ],
+  "changedPaths": [
+    "application.note"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        "https://www.lotterywest.wa.gov.au/grants/applying-for-a-grant"
+      ]
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Apply via approved organisation portal; allow up to four months for assessment. Specific opportunity dates may vary.",
+      "after": "Register in the grants portal before applying. Account validation can take five business days or longer if details are missing. Allow up to four months for assessment. Check individual opportunities for deadlines."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Apply via approved organisation portal; allow up to four months for assessment. Specific opportunity dates may vary.",
+      "after": "Register in the grants portal before applying. Account validation can take five business days or longer if details are missing. Allow up to four months for assessment. Check individual opportunities for deadlines."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Apply via approved organisation portal; allow up to four months for assessment. Specific opportunity dates may vary.",
+      "after": "Register in the grants portal before applying. Account validation can take five business days or longer if details are missing. Allow up to four months for assessment. Check individual opportunities for deadlines."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 1,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.lotterywest.wa.gov.au/grants/applying-for-a-grant",
+          "fields": [
+            "application.note"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "The fund asks applicants to allow time for account validation before applying."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.lotterywest.wa.gov.au/grants/applying-for-a-grant",
+          "title": "Apply for a Lotterywest Grant | WA Community Grants search",
+          "checkedOn": "2026-12-24"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "c3d2a8c671185db05add9c82c3cb713f47892ac0c8a2b13f4d4741f4239d53db",
+  "sources": [
+    {
+      "url": "https://www.lotterywest.wa.gov.au/grants/applying-for-a-grant",
+      "title": "Apply for a Lotterywest Grant | WA Community Grants search",
+      "checkedOn": "2026-12-24"
+    }
+  ],
+  "edits": [
+    {
+      "path": "research/expanded-0.json",
+      "keys": [
+        107,
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Apply via approved organisation portal; allow up to four months for assessment. Specific opportunity dates may vary.",
+          "after": "Register in the grants portal before applying. Account validation can take five business days or longer if details are missing. Allow up to four months for assessment. Check individual opportunities for deadlines."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 1,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.lotterywest.wa.gov.au/grants/applying-for-a-grant",
+              "fields": [
+                "application.note"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "The fund asks applicants to allow time for account validation before applying."
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "c11d191eb147aa26a768c8802c16ce629c646c7bace08d2a3d67a2b417046e0e",
+      "afterSha256": "09ec5ebdf9881392a1fb310034ab28a3b7cebd45394ddd9b9fecb6441d50a3de"
+    },
+    {
+      "path": "research/expanded-0.json",
+      "keys": [
+        107,
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 2,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.lotterywest.wa.gov.au/grants/applying-for-a-grant",
+              "title": "Apply for a Lotterywest Grant | WA Community Grants search",
+              "checkedOn": "2026-12-24"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "3de1960648b9be7c48106f22389e18fa7e43c05cd5c06fd2c244720dde5905c7",
+      "afterSha256": "9c75282807c1d091c05dd76426afc0a9c36c778fc7a614a77258d2c8730ce4dc"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/expanded-0.json": "64f283949e86b72fdca9300bee3d786ca1d506a709f0f23fafd92f9ecf278101"
+  },
+  "expectedFundSha256": "822358459a5154754ad20496a0507849a549db60f6fa7f657e018b98fd8f086c",
+  "priorFundRecord": {
+    "id": "receN9XhUJunL3MKU",
+    "name": "Lotterywest (Western Australian Lottery)",
+    "displayName": "Lotterywest (Western Australian Lottery)",
+    "program": "Lotterywest community grants",
+    "description": "Western Australian community grantmaker supporting initiatives with public benefit for the WA community.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Arts & culture",
+      "Climate & environment",
+      "Health & wellbeing",
+      "Education & childhood development",
+      "Peace & safety",
+      "Community development"
+    ],
+    "regions": [
+      "Oceania"
+    ],
+    "approaches": [
+      "Inclusion",
+      "Collaboration",
+      "Equity"
+    ],
+    "grantBands": [
+      "Micro",
+      "Small",
+      "Medium",
+      "Large",
+      "Very large"
+    ],
+    "website": "https://www.lotterywest.wa.gov.au",
+    "evidenceUrl": "https://www.lotterywest.wa.gov.au/",
+    "additionalSources": [
+      "https://www.lotterywest.wa.gov.au/grants/applying-for-a-grant"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "open",
+    "accessDetail": "Apply via approved organisation portal; allow up to four months for assessment. Specific opportunity dates may vary.",
+    "amount": "Minimum request$3,000; no general upper limit, but $15,000 cap if unincorporated or not GST-registered. ISO currency not explicit in reviewed page.",
+    "timing": "Apply via approved organisation portal; allow up to four months for assessment. Specific opportunity dates may vary.",
+    "deadlineDate": null,
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [],
+    "fieldsFilled": 10,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "receN9XhUJunL3MKU",
+      "researchedOn": "2026-10-15",
+      "name": "Lotterywest (Western Australian Lottery)",
+      "summary": "Western Australian community grantmaker supporting initiatives with public benefit for the WA community.",
+      "themes": [
+        "Community wellbeing",
+        "Community development"
+      ],
+      "regions": [
+        "Oceania"
+      ],
+      "focus": [
+        "Community wellbeing",
+        "Community development"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "lotterywest-community-grants",
+          "name": "Lotterywest community grants",
+          "instrument": "grant",
+          "focus": [
+            "Community wellbeing",
+            "Community development"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [
+              "AU"
+            ],
+            "applicantCountries": [],
+            "scope": "Initiatives must benefit Western Australia; work outside WA excluded.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [
+              "Nonprofit organisation",
+              "Local government"
+            ],
+            "fiscalSponsorship": "accepted",
+            "requirements": [
+              "Australian entity operating in Western Australia; authority to undertake activities.",
+              "No distribution of private profit; auspiced applicants need a signed agreement."
+            ],
+            "exclusions": [
+              "State or federal government agencies or applications on their behalf"
+            ]
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "current_offer",
+            "note": "Minimum request$3,000; no general upper limit, but $15,000 cap if unincorporated or not GST-registered. ISO currency not explicit in reviewed page."
+          },
+          "application": {
+            "route": "open",
+            "url": "https://www.lotterywest.wa.gov.au/grants/applying-for-a-grant",
+            "opensOn": null,
+            "closesOn": null,
+            "deadlineInstant": null,
+            "note": "Apply via approved organisation portal; allow up to four months for assessment. Specific opportunity dates may vary."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": [
+              "Retrospective or ongoing operating costs",
+              "GST component",
+              "Religious activities",
+              "Medical/health research",
+              "Core government business"
+            ]
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.name",
+                "programs.0.applicants",
+                "programs.0.geography",
+                "programs.0.award",
+                "programs.0.application",
+                "programs.0.costs"
+              ],
+              "url": "https://www.lotterywest.wa.gov.au/grants/applying-for-a-grant",
+              "note": "Program or grantmaking policy provides the stated terms; missing fields remain unknown.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "Fiscal sponsorship unless explicitly described",
+            "Unstated award terms and cost restrictions require confirmation"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.lotterywest.wa.gov.au/",
+          "title": "Home search",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.lotterywest.wa.gov.au/grants/applying-for-a-grant",
+          "title": "Apply for a Lotterywest Grant | WA Community Grants search",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "Detailed application policy reviewed. Auspicing is explicit; local-government exception must not become a blanket public-body exclusion. General limits differ for legal/GST status; no invented uniform maximum.",
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus",
+            "themes"
+          ],
+          "url": "https://www.lotterywest.wa.gov.au/",
+          "note": "Official source describes the mission and activities summarised here.",
+          "checkedOn": "2026-10-15"
+        }
+      ]
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "lotterywest-community-grants"
+  }
+}

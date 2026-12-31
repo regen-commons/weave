@@ -127,6 +127,7 @@ for fund in snapshot['funds']:
         p=next((p for p in r['programs'] if p['id']==retained),None) or min(r['programs'],key=route_rank)
         fund['displayProgramId']=p['id']
         fund.update(program=p['name'],access=p['application']['route'],accessDetail=p['application']['note'],amount=award_note(p),timing=p['application']['note'],deadlineDate=p['application']['closesOn'],deadlineInstant=p['application']['deadlineInstant'])
+        if p['application'].get('deadlineCandidates'): fund['deadlineCandidates']=copy.deepcopy(p['application']['deadlineCandidates'])
     elif reviewed:
         fund.update(program='',access='unconfirmed',accessDetail='Other funding resource; external grant route not verified.' if r['reviewStatus']=='not_a_funder' else 'Official overview checked; current application route and terms need confirmation.',amount='Award size not established',timing='No verified application deadline',deadlineDate=None,deadlineInstant=None)
     # Keep navigation at the established directory taxonomy; granular research

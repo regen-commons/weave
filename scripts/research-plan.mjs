@@ -11,6 +11,7 @@
 // It reads files and prints a plan. It never fetches a source or writes the catalog.
 import { readFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
+import { disputedDates } from "../dist/domain.mjs";
 
 const DAY = 86_400_000;
 const read = (root, path) => JSON.parse(readFileSync(new URL(path, root), "utf8"));
@@ -128,16 +129,19 @@ export function freshnessPlan({ catalog, log, intervals, asOf }) {
       const active = route === "open" || route === "rolling";
       if (active && application.closesOn >= asOf && application.closesOn <= closingBy && (!lastCutoffCheckOn || addDays(lastCutoffCheckOn, intervals.closingRecheckDays) <= asOf)) reasons.push("closing-soon");
       if (active && application.closesOn && application.closesOn < asOf) reasons.push("cutoff-passed-still-open");
+      // Sources disagree on when this closes: keep checking until one of them is confirmed.
+      const disputed = disputedDates(application);
+      if (disputed.length && disputed[0] <= closingBy && (!lastCutoffCheckOn || addDays(lastCutoffCheckOn, intervals.closingRecheckDays) <= asOf)) reasons.push("closing-date-disputed");
       if (route === "future" && application.opensOn && application.opensOn <= closingBy) reasons.push("expected-opening");
       // A run may ask for an earlier look than the interval gives, never a later one.
       const byInterval = lastRouteCheckOn ? addDays(lastRouteCheckOn, targetDays) : null;
       const scheduled = entries.at(-1)?.nextReviewOn ?? null;
       const dueOn = byInterval && scheduled && scheduled < byInterval ? scheduled : byInterval;
       if (failedRun >= intervals.failedRetrievalsBeforeFlag) reasons.push("repeated-failed-retrieval");
-      records.push({ id: key, fundId: fund.id, programId: program?.id ?? null, name: fund.displayName ?? fund.name, programName: program?.name ?? null, route, closesOn: application.closesOn ?? null, lastVerifiedOn, lastEvidenceOn, lastFieldCheckOn, lastCutoffCheckOn, targetDays, dueOn, reasons });
+      records.push({ id: key, fundId: fund.id, programId: program?.id ?? null, name: fund.displayName ?? fund.name, programName: program?.name ?? null, route, closesOn: application.closesOn ?? null, ...(disputed.length && {disputedDates: disputed}), lastVerifiedOn, lastEvidenceOn, lastFieldCheckOn, lastCutoffCheckOn, targetDays, dueOn, reasons });
     }
   }
-  const priority = records.filter((record) => record.reasons.length).sort(oldestFirst((record) => record.closesOn ?? record.lastVerifiedOn));
+  const priority = records.filter((record) => record.reasons.length).sort(oldestFirst((record) => record.closesOn ?? record.disputedDates?.[0] ?? record.lastVerifiedOn));
   const prioritized = new Set(priority.map((record) => record.id));
   const due = records.filter((record) => !prioritized.has(record.id) && (!record.dueOn || record.dueOn <= asOf)).sort(oldestFirst((record) => record.lastEvidenceOn));
   return { asOf, records: records.length, priority, oldestDue: weeklyBatch(due, log, history, intervals), overdue: due.length, neverVerified: records.filter((record) => !record.lastVerifiedOn).length };
@@ -149,7 +153,12 @@ export function deadlinePlan({catalog, asOf, intervals}) {
   const deadlines = [];
   for (const fund of catalog.funds) {
     for (const program of fund.enrichment?.programs ?? []) {
-      const {route, opensOn, closesOn, deadlineInstant, url} = program.application;
+      const {route, opensOn, closesOn, deadlineInstant, deadlineCandidates = [], url} = program.application;
+      for (const candidate of deadlineCandidates) {
+        if (candidate.date > through) continue;
+        deadlines.push({id:keyOf(fund.id, program.id), name:program.name, route, on:candidate.date,
+          event:"closing-date-disputed", deadlineInstant:null, url, evidence:[candidate.url]});
+      }
       if (!["open", "rolling", "future"].includes(route)) continue;
       const on = route === "future" ? opensOn : closesOn;
       if (!on || on > through) continue;
@@ -176,7 +185,7 @@ function print(plan, mode) {
     return;
   }
   console.log(`Freshness plan as of ${plan.asOf}: ${plan.records} records, ${plan.priority.length} priority, ${plan.overdue} more overdue, ${plan.neverVerified} never verified\n\nPriority: record, route, closes, last verified, reasons`);
-  for (const record of plan.priority) row([record.id, record.route, record.closesOn ?? "-", record.lastVerifiedOn, record.reasons.join(",")]);
+  for (const record of plan.priority) row([record.id, record.route, record.closesOn ?? record.disputedDates?.join(" or ") ?? "-", record.lastVerifiedOn, record.reasons.join(",")]);
   console.log(`\nOldest due (${plan.oldestDue.length}): record, route, last verified, due`);
   for (const record of plan.oldestDue) row([record.id, record.route, record.lastVerifiedOn, record.dueOn]);
 }

@@ -42,6 +42,7 @@ export function entryFund(fund: Fund, program: Program | null): Fund {
     openingDate: application.opensOn,
     deadlineDate: application.closesOn,
     deadlineInstant: application.deadlineInstant,
+    deadlineCandidates: application.deadlineCandidates,
     evidenceUrl: application.url || program.evidence[0]?.url || fund.evidenceUrl,
   };
 }
@@ -162,7 +163,7 @@ export function fundingOverview(fund: Fund, program: Program | null, conditions:
     lead: {
       label: award.label,
       value: award.value,
-      deadline: fund.deadlineDate ? `Deadline ${fullDate(fund.deadlineDate)}` : fund.access === "rolling" ? "" : "Deadline unverified",
+      deadline: fund.deadlineDate ? `Deadline ${fullDate(fund.deadlineDate)}` : fund.deadlineCandidates ? "Sources disagree on the deadline" : fund.access === "rolling" ? "" : "Deadline unverified",
       place: program?.geography.scope || fund.regions.join(", ") || "Scope unverified",
       applicants,
       requirement: requirement && requirement !== applicants ? requirement : "",

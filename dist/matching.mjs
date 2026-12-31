@@ -271,6 +271,7 @@ export function programFund(fund, program) {
     amount: `${award.basis === "historical" ? "Historical terms: " : ""}${awardText}`, timing: program.application.note, openingDate: program.application.opensOn,
     deadlineDate: program.application.closesOn,
     deadlineInstant: program.application.deadlineInstant,
+    deadlineCandidates: program.application.deadlineCandidates,
     evidenceUrl: program.application.url || program.evidence?.[0]?.url || fund.evidenceUrl,
   };
 }

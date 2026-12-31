@@ -40,7 +40,7 @@ Tool names use the platform's terms: fund, program, project. Results say "fit" a
 
 | Tool | Input | Returns |
 |---|---|---|
-| `search_funds` | `query` (words), optional `region`, `sector`, `access` (open now, rolling, by invitation), `deadline_before`, `limit` up to 24, `cursor` | Funds and their programs: identifier, name, summary, access, amount, deadline, the date research last checked it, the official source link and the Weave link |
+| `search_funds` | `query` (words), optional `region`, `sector`, `access` (open now, rolling, by invitation), `deadline_before`, `limit` up to 24, `cursor` | Funds and their programs: identifier, name, summary, access, amount, deadline, the date research last checked it, the official source link and the Weave link. Where official sources disagree on a closing date, the deadline is null and each date is listed with its source |
 | `get_fund` | A fund or program identifier | The full record: programs, conditions to check, evidence with dates, source warnings |
 | `search_projects` | `query`, optional `organization_type`, `work_scope`, `sort`, `limit` up to 24, `cursor` | Public Certified projects: address, name, publisher, place, passages, when Weave last read it, the Certified source link and the Weave link. Also how fresh the index is (`bounded`, `partial` or `stale`) |
 | `get_project` | A project address | One project's card |

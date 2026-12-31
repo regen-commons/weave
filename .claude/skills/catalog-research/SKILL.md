@@ -35,7 +35,9 @@ Run `node scripts/research-plan.mjs deadlines --json` there. This is a read-only
 pass. Check the owner and any amendments for each listed opening, cutoff and
 earlier required step, including registration, sponsorship and letters of intent.
 Check recent records too. Alert on an actionable change, a deadline at risk or a
-failed run. Link the owner and distinguish uncertainty from closure. Save the last
+failed run. Link the owner and distinguish uncertainty from closure. A `closing-date-disputed`
+event is one of several dates official sources give, so report the disagreement and
+never call that date the deadline. Save the last
 successful check and alert keys in private routine memory. Do not repeat the same
 alert for the same record, event and date. Hand revisions to the weekly workflow.
 
@@ -81,8 +83,8 @@ alert for the same record, event and date. Hand revisions to the weekly workflow
 ## Thursday freshness
 
 1. Recheck the plan's priority records first: programs closing within 21 days, cutoffs
-   that have passed while the route still says open, expected openings, and sources
-   that keep failing.
+   that have passed while the route still says open, closing dates official sources
+   disagree on, expected openings, and sources that keep failing.
 2. Work through the plan's weekly batch of 125 more due records where available.
    The planner reserves 50 for follow-up from the last Thursday and 75 for records
    outside that pass. Each group fills unused slots in the other. Save the planned

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "dataset": "fund-ranking-v1",
-  "rankedAt": "2026-12-23T09:13:01.744Z",
+  "rankedAt": "2026-12-27T02:22:14.748Z",
   "depth": 5,
   "collation": "en-US",
   "paths": {
@@ -41,7 +41,7 @@
         {"id":"local-engagement-global::bengo-private-traeger","name":"Engagement Global: Förderung entwicklungswichtiger Vorhaben privater deutscher Träger (BMZ)"},
         {"id":"local-stiftung-nord-sued-bruecken::snsb-ez-kleinprojektefonds","name":"Stiftung Nord-Süd-Brücken: EZ-Kleinprojektefonds (Stiftung Nord-Süd-Brücken)"},
         {"id":"local-schmitz-stiftungen::schmitz-ez-kleinprojektefonds","name":"Schmitz-Stiftungen: EZ-Kleinprojektefonds (W.P. Schmitz-Stiftung)"},
-        {"id":"local-pollination::pollination-seed","name":"The Pollination Project: Seed grants"}
+        {"id":"local-rainforest-trust::rainforest-trust-large-march-2027","name":"Rainforest Trust: Creation awards of $250,000 and above: March 2027 round"}
       ],
       "funding": [
         {"id":"recS2Rk0zuF9VWK6K::conservation-partnerships","name":"Synchronicity Earth: Conservation partnerships"},
@@ -63,9 +63,9 @@
       "keyword": [
         {"id":"local-unccd::unccd-land-heroes-2027-2028","name":"United Nations Convention to Combat Desertification: Land Heroes: 2027–2028"},
         {"id":"local-aycf::aycf-first-call","name":"Africa Youth Climate Fund: Funding for Youth-Led Climate Action: first call"},
-        {"id":"local-kenya-catalytic-jobs-fund::kcjf-26-001","name":"Kenya Catalytic Jobs Fund (KCJF): KCJF innovation call KCJF-26-001: 2026"},
         {"id":"local-stiftung-umverteilen::umverteilen-ag-klima","name":"Stiftung Umverteilen!: AG Klima: Projektförderung"},
-        {"id":"local-fao-kenya-uganda::fao-gef-sgp-kenya","name":"FAO grants in Kenya and Uganda: GEF Small Grants Program, Kenya (FAO)"}
+        {"id":"local-fao-kenya-uganda::fao-gef-sgp-kenya","name":"FAO grants in Kenya and Uganda: GEF Small Grants Program, Kenya (FAO)"},
+        {"id":"rec1CG8NCVaa52Jc7::amazon-defenders-fund","name":"Amazon Watch: Amazon Defenders Fund"}
       ],
       "funding": [
         {"id":"local-fao-kenya-uganda::fao-gef-sgp-kenya","name":"FAO grants in Kenya and Uganda: GEF Small Grants Program, Kenya (FAO)"},

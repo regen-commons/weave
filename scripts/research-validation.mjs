@@ -70,6 +70,20 @@ export function nameProblems(name) {
   if (WORD_INTO_YEAR.test(name.replace(WRITTEN_AS_ONE, ""))) problems.push("has no space before a year");
   return problems;
 }
+// While official sources disagree on a closing date, no field may state one of them as fact.
+function validateDisputedDeadline({ application, evidence }) {
+  const candidates = application.deadlineCandidates;
+  if (!candidates) return;
+  if (application.closesOn !== null || application.deadlineInstant !== null)
+    throw new Error("A disputed closing date cannot also be stated as the deadline");
+  if (application.route !== "unconfirmed")
+    throw new Error("A disputed closing date requires the unconfirmed route");
+  if (new Set(candidates.map((c) => c.date)).size < 2)
+    throw new Error("A disputed closing date needs at least two different dates");
+  for (const c of candidates)
+    if (!evidence.some((e) => e.url === c.url && e.checkedOn === c.checkedOn))
+      throw new Error("Each disputed closing date needs its own dated program evidence");
+}
 export function validateResearch(record, schema) {
   validateSchema(record, schema);
   const hasPath = (value, path) =>
@@ -123,6 +137,7 @@ export function validateResearch(record, schema) {
       throw new Error("Numeric awards require an explicit currency");
     if (a.basis === "not_stated" && (a.min != null || a.max != null))
       throw new Error("Unstated award cannot have numeric bounds");
+    validateDisputedDeadline(p);
     for (const e of p.evidence) {
       if (!sources.has(e.url))
         throw new Error("Program evidence must reference a retained source");

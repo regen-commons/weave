@@ -1,4 +1,4 @@
-import { effectiveAccess } from "../../../../dist/domain.mjs";
+import { disputedDates, effectiveAccess } from "../../../../dist/domain.mjs";
 import { PUBLIC_ORIGIN } from "../public-origin.ts";
 import { accessSign, entryFund, opportunityHref } from "./entry-fund.ts";
 import type { Entry, Evaluation } from "./contracts.ts";
@@ -18,8 +18,10 @@ export interface ExportedFund {
   readonly kind: string;
   readonly award: string;
   readonly howToApply: string;
-  /** The closing day, or empty where the source states none. */
+  /** The closing day, the dates official sources disagree on, or empty where the source states none. */
   readonly closes: string;
+  /** The ISO days official sources disagree on, where they do. */
+  readonly disputed?: readonly string[];
   readonly where: string;
   readonly whoCanApply: string;
   readonly fit: string;
@@ -45,6 +47,7 @@ export interface FundingExport {
 export function exportedFund(entry: Entry, result: Evaluation | undefined, now = new Date()): ExportedFund {
   const fund = entryFund(entry.fund, entry.program);
   const program = entry.program;
+  const disputed = disputedDates(fund);
   const level = result ? fundingFit(result.thematicFit.score) : null;
   // One way out to the funder, the same one the opportunity offers.
   const funderPage =
@@ -56,7 +59,8 @@ export function exportedFund(entry: Entry, result: Evaluation | undefined, now =
     kind: program ? (FUNDING_KINDS[program.instrument] ?? "Funding") : "Funding",
     award: fund.amount,
     howToApply: accessSign(effectiveAccess(fund, now)).label,
-    closes: fund.deadlineDate ?? "",
+    closes: fund.deadlineDate ?? (disputed.length ? `Unconfirmed: ${disputed.join(" or ")}` : ""),
+    ...(disputed.length ? { disputed } : {}),
     where: program?.geography.scope || fund.regions.join(", ") || "Scope unverified",
     whoCanApply: program
       ? [...program.applicants.requirements, ...program.applicants.exclusions].join(" ") || "Requirements not verified"
@@ -117,7 +121,8 @@ export function exportTitle(data: Pick<FundingExport, "shortlist">): string {
 }
 
 /** When a fund closes, said as past once its day is before the export's. */
-function closing(closes: string, today: string): string {
+function closing({ closes, disputed }: ExportedFund, today: string): string {
+  if (disputed) return `Closing date unconfirmed: official sources give ${disputed.map((date) => day(date)).join(" and ")}.`;
   if (!closes) return "No closing date stated.";
   return closes < today ? `Closed on ${day(closes)}.` : `Closes ${day(closes)}.`;
 }
@@ -127,7 +132,7 @@ export function fundLines(fund: ExportedFund, today: string): PdfLine[] {
   const lines: PdfLine[] = [
     { text: fund.name, style: "name" },
     { text: sentence([fund.funder !== fund.name ? fund.funder : "", fund.kind, fund.award]), style: "quiet" },
-    { text: `${fund.howToApply}. ${closing(fund.closes, today)}`, style: "body" },
+    { text: `${fund.howToApply}. ${closing(fund, today)}`, style: "body" },
     { text: `Who can apply: ${fund.whoCanApply}`, style: "body" },
     { text: `Where: ${fund.where}`, style: "body" },
   ];

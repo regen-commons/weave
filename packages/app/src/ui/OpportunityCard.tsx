@@ -1,7 +1,7 @@
 import { effectiveAccess } from "../../../../dist/domain.mjs";
 import type { Entry, Evaluation } from "../funding/contracts.ts";
 import { accessSign, entryFund, fundingEyebrow, opportunityHref } from "../funding/entry-fund.ts";
-import { closingDay, deadlineSign } from "../funding/deadline.ts";
+import { closingDay, deadlineSign, DISPUTED_DEADLINE } from "../funding/deadline.ts";
 import { fullDate } from "../dates.ts";
 import { Link, routeSearch } from "../router.tsx";
 import { FundShortlistButton, type ShortlistChange } from "../shortlist/ShortlistButton.tsx";
@@ -82,6 +82,13 @@ export function OpportunityCard({
                   {deadline.label}
                 </time>
               )}
+            </Tag>
+          </li>
+        )}
+        {fund.deadlineCandidates && (
+          <li>
+            <Tag icon="clock" tone="warning" strong>
+              {DISPUTED_DEADLINE}
             </Tag>
           </li>
         )}

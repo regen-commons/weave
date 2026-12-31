@@ -12137,9 +12137,9 @@
           "route": "inquiry",
           "url": "https://www.joycefdn.org/apply",
           "opensOn": null,
-          "closesOn": "2026-12-01",
+          "closesOn": null,
           "deadlineInstant": null,
-          "note": "LOIs accepted throughout the year. December 1, 2026 is the next formal-proposal deadline for April 2027 decisions; start an LOI 6–8 weeks earlier."
+          "note": "Send an online letter of inquiry at any time. Allow six to eight weeks before the relevant proposal deadline. December 1, 2026 was the proposal cutoff for April 2027 decisions. Check the calendar for the next cycle."
         },
         "costs": {
           "supported": [],
@@ -12167,12 +12167,23 @@
             "url": "https://www.joycefdn.org/apply/review-process",
             "note": "LOI, invitation, staff review and board decision stages; initial inquiry 6–8 weeks before proposal deadline.",
             "checkedOn": "2026-10-15"
+          },
+          {
+            "url": "https://www.joycefdn.org/apply",
+            "fields": [
+              "application.note",
+              "application.closesOn",
+              "unknowns"
+            ],
+            "checkedOn": "2026-12-24",
+            "note": "The December 1 deadline applied to formal proposals for April 2027 decisions. The foundation accepts inquiries all year."
           }
         ],
         "unknowns": [
           "Detailed geographic/legal eligibility and fiscal sponsorship require the selected portfolio’s guidelines.",
           "No standard award amount or duration is published on the timetable.",
-          "A new applicant should confirm LOI timing before the December 1 full-proposal deadline."
+          "A new applicant should confirm LOI timing before the December 1 full-proposal deadline.",
+          "No later formal proposal cutoff was confirmed."
         ]
       }
     ],
@@ -12191,6 +12202,11 @@
         "url": "https://www.joycefdn.org/apply/review-process",
         "title": "Joyce Foundation — general grant inquiries — official policy",
         "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://www.joycefdn.org/apply",
+        "title": "Joyce Foundation — general grant inquiries — official policy",
+        "checkedOn": "2026-12-24"
       }
     ],
     "evidence": [
@@ -20275,7 +20291,8 @@
           "types": [],
           "fiscalSponsorship": "unknown",
           "requirements": [
-            "501(c)(3), normally yearly expenses under USD 2.5 million."
+            "Be a 501(c)(3) organization headquartered in Chicago, normally with annual expenses under USD 2.5 million.",
+            "For 2027 inquiries, be a current grantee partner or have received Chicago Community Grant funding within the last three years."
           ],
           "exclusions": []
         },
@@ -20288,12 +20305,12 @@
           "note": "Generally 10% of expenses below USD 100k, then USD 10k/15k/20k/25k tiers. Express exceptions prevent a hard ceiling."
         },
         "application": {
-          "route": "inquiry",
+          "route": "restricted",
           "url": "https://seaburyfoundation.org/applying-for-a-grant/",
           "opensOn": null,
-          "closesOn": "2026-11-06",
+          "closesOn": null,
           "deadlineInstant": null,
-          "note": "LOI November 6, 2026; invited proposal February 5, 2027. Normally one-year gap after prior LOI."
+          "note": "Chicago is pausing new organizations’ inquiries during 2027. Current partners and organizations funded by the Chicago program in the past three years can still apply under existing guidelines. The November 2026 inquiries remain under review. February 5, 2027 is for invited proposals only."
         },
         "costs": {
           "supported": [],
@@ -20313,11 +20330,36 @@
             "url": "https://seaburyfoundation.org/applying-for-a-grant/",
             "note": "The public source states the specific terms paraphrased in this program; empty fields remain unverified.",
             "checkedOn": "2026-10-15"
+          },
+          {
+            "url": "https://seaburyfoundation.org/applying-for-a-grant/",
+            "fields": [
+              "application.note",
+              "application.route",
+              "application.closesOn",
+              "applicants.requirements",
+              "unknowns"
+            ],
+            "checkedOn": "2026-12-24",
+            "note": "Seabury paused new Chicago inquiries for 2027. The pause excludes current and recent Chicago grantees and does not apply in Benzie County."
+          },
+          {
+            "url": "https://seaburyfoundation.org/an-update-on-our-chicago-community-grant-program-2027-letter-of-inquiry-process/",
+            "fields": [
+              "application.note",
+              "application.route",
+              "application.closesOn",
+              "applicants.requirements",
+              "unknowns"
+            ],
+            "checkedOn": "2026-12-24",
+            "note": "Seabury paused new Chicago inquiries for 2027. The pause excludes current and recent Chicago grantees and does not apply in Benzie County."
           }
         ],
         "unknowns": [
           "Fiscal-sponsorship eligibility and grant duration are not stated.",
-          "The expense-based award and any exception require foundation confirmation."
+          "The expense-based award and any exception require foundation confirmation.",
+          "The foundation expects to report back in late 2027. It has not confirmed when new organizations can submit inquiries again."
         ]
       },
       {
@@ -20395,6 +20437,16 @@
         "url": "https://seaburyfoundation.org/applying-for-a-grant/",
         "title": "Seabury Family Grants — official policy",
         "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://seaburyfoundation.org/applying-for-a-grant/",
+        "title": "Seabury Family Grants — official policy",
+        "checkedOn": "2026-12-24"
+      },
+      {
+        "url": "https://seaburyfoundation.org/an-update-on-our-chicago-community-grant-program-2027-letter-of-inquiry-process/",
+        "title": "Seabury Community Grants: Chicago (application instructions)",
+        "checkedOn": "2026-12-24"
       }
     ],
     "evidence": [
@@ -21181,12 +21233,12 @@
           "exclusions": []
         },
         "award": {
-          "currency": null,
+          "currency": "USD",
           "min": null,
-          "max": null,
+          "max": 8000,
           "durationMonths": 6,
-          "basis": "not_stated",
-          "note": "Six-month grant period stated; numeric award not verified."
+          "basis": "current_offer",
+          "note": "Up to USD 8,000. The six months from receipt include implementation and reporting."
         },
         "application": {
           "route": "rolling",
@@ -21194,7 +21246,7 @@
           "opensOn": null,
           "closesOn": null,
           "deadlineInstant": null,
-          "note": "Online and alternative application methods listed; no fixed closing date stated."
+          "note": "Use the online form or download the application for email submission. Applications are accepted in any language. The fund aims to decide within 15 business days. No fixed closing date is stated."
         },
         "costs": {
           "supported": [],
@@ -21238,6 +21290,18 @@
             "url": "https://urgentactionfund.org/our-grants/opportunity-grant/",
             "note": "Action responds to an urgent, unanticipated situation and can be implemented within six months.",
             "checkedOn": "2026-10-16"
+          },
+          {
+            "url": "https://urgentactionfund.org/our-grants/opportunity-grant/",
+            "fields": [
+              "application.note",
+              "award.currency",
+              "award.max",
+              "award.basis",
+              "award.note"
+            ],
+            "checkedOn": "2026-12-24",
+            "note": "The Opportunity Grant application specifies a USD 8,000 maximum and a six-month reporting period."
           }
         ],
         "unknowns": [
@@ -21255,6 +21319,11 @@
         "url": "https://urgentactionfund.org/our-grants/opportunity-grant/",
         "title": "Official programme eligibility and selection criteria",
         "checkedOn": "2026-10-16"
+      },
+      {
+        "url": "https://urgentactionfund.org/our-grants/opportunity-grant/",
+        "title": "Official programme eligibility and selection criteria",
+        "checkedOn": "2026-12-24"
       }
     ],
     "evidence": [

@@ -12513,7 +12513,7 @@
           "opensOn": null,
           "closesOn": null,
           "deadlineInstant": null,
-          "note": "Apply via approved organisation portal; allow up to four months for assessment. Specific opportunity dates may vary."
+          "note": "Register in the grants portal before applying. Account validation can take five business days or longer if details are missing. Allow up to four months for assessment. Check individual opportunities for deadlines."
         },
         "costs": {
           "supported": [],
@@ -12538,6 +12538,14 @@
             "url": "https://www.lotterywest.wa.gov.au/grants/applying-for-a-grant",
             "note": "Program or grantmaking policy provides the stated terms; missing fields remain unknown.",
             "checkedOn": "2026-10-15"
+          },
+          {
+            "url": "https://www.lotterywest.wa.gov.au/grants/applying-for-a-grant",
+            "fields": [
+              "application.note"
+            ],
+            "checkedOn": "2026-12-24",
+            "note": "The fund asks applicants to allow time for account validation before applying."
           }
         ],
         "unknowns": [
@@ -12556,6 +12564,11 @@
         "url": "https://www.lotterywest.wa.gov.au/grants/applying-for-a-grant",
         "title": "Apply for a Lotterywest Grant | WA Community Grants search",
         "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://www.lotterywest.wa.gov.au/grants/applying-for-a-grant",
+        "title": "Apply for a Lotterywest Grant | WA Community Grants search",
+        "checkedOn": "2026-12-24"
       }
     ],
     "researchNotes": "Detailed application policy reviewed. Auspicing is explicit; local-government exception must not become a blanket public-body exclusion. General limits differ for legal/GST status; no invented uniform maximum.",
@@ -19417,11 +19430,11 @@
         },
         "application": {
           "route": "inquiry",
-          "url": "https://www.jsparaciofdn.org/how-to-partner-with-us",
+          "url": "https://www.jsparaciofdn.org/how-to-partner",
           "opensOn": null,
           "closesOn": null,
           "deadlineInstant": null,
-          "note": "Grants by invitation; inquiries welcome year-round by email."
+          "note": "Inquiries are welcome at any time. The foundation invites grant applications after assessing alignment with its priorities."
         },
         "costs": {
           "supported": [],
@@ -19437,6 +19450,15 @@
             "url": "https://www.jsparaciofdn.org/how-to-partner-with-us",
             "note": "Program or grantmaking policy provides the stated terms; missing fields remain unknown.",
             "checkedOn": "2026-10-15"
+          },
+          {
+            "url": "https://www.jsparaciofdn.org/how-to-partner",
+            "fields": [
+              "application.note",
+              "application.url"
+            ],
+            "checkedOn": "2026-12-24",
+            "note": "The former partnership link returns 404. The foundation’s current page welcomes inquiries and makes grants by invitation."
           }
         ],
         "unknowns": [
@@ -19455,6 +19477,11 @@
         "url": "https://www.jsparaciofdn.org/how-to-partner-with-us",
         "title": "The John J. and Frank Sparacio Foundation - How to Partner With Us",
         "checkedOn": "2026-10-15"
+      },
+      {
+        "url": "https://www.jsparaciofdn.org/how-to-partner",
+        "title": "Sparacio foundation partnerships (application instructions)",
+        "checkedOn": "2026-12-24"
       }
     ],
     "researchNotes": "Current partnership policy reviewed. Companion animals, Christian/Catholic education and environmental stewardship appear on separate What We Do page; no universal eligibility imposed.",

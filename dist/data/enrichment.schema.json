@@ -306,6 +306,39 @@
                   "limited"
                 ],
                 "description": "Optional, explicit official caution about capacity for new partnerships. Absence means unknown, not unrestricted capacity."
+              },
+              "deadlineCandidates": {
+                "type": "array",
+                "minItems": 2,
+                "description": "Optional. The different closing dates official sources give for this round when none settles it. They are unconfirmed evidence, never a deadline: closesOn and deadlineInstant stay null and the route stays unconfirmed until one is confirmed. The url still says where applications go.",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "date",
+                    "url",
+                    "checkedOn",
+                    "statement"
+                  ],
+                  "additionalProperties": false,
+                  "properties": {
+                    "date": {
+                      "type": "string",
+                      "format": "date"
+                    },
+                    "url": {
+                      "type": "string",
+                      "format": "uri"
+                    },
+                    "checkedOn": {
+                      "type": "string",
+                      "format": "date"
+                    },
+                    "statement": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
+                }
               }
             }
           },

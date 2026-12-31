@@ -44,6 +44,106 @@ test('December 16 priority revisions keep superseded terms and retire obsolete c
   assert.equal(act.sources.length,2);
 });
 
+test('December 24 records the weekly batch once and applies only the revisions that were rechecked', () => {
+  const log = read('research/maintenance-review-log.json');
+  const run = log.runs.find(r => r.id === 'thursday-freshness-2026-12-24');
+  const entries = log.entries.filter(e => e.runId === run.id);
+  const {orderedRecordKeys, dailyHandoffKeys, relatedRecordKeys} = run.plan;
+  assert.deepEqual(entries.map(e => e.recordKey), [...orderedRecordKeys, ...dailyHandoffKeys, ...relatedRecordKeys]);
+  assert.equal(new Set(entries.map(e => e.recordKey)).size, 213);
+  const previous = new Set(log.entries.filter(e => e.runId === 'thursday-freshness-2026-12-17').map(e => e.recordKey));
+  const batch = orderedRecordKeys.slice(run.plan.priority);
+  assert.equal(batch.length, 125);
+  assert.equal(batch.filter(key => previous.has(key)).length, 50);
+  for (const e of entries) {
+    assert.equal(e.runType, 'thursday-freshness');
+    assert.equal(e.verifiedOn, null);
+    assert.equal(e.fieldVerifiedOn, e.result === 'partial' ? run.localDate : null);
+    assert.equal(e.fields.length > 0, e.result === 'partial');
+    assert.ok(e.sourceUrls.length && DATE.test(e.nextReviewOn));
+  }
+  const history = loadRevisions(new URL('../', import.meta.url));
+  const changes = history.filter(r => run.appliedRevisions.includes(r.id));
+  assert.equal(changes.length, 31);
+  assert.equal(run.heldRevisions.length, 5);
+  assert.ok(history.every(r => !run.heldRevisions.includes(r.id)));
+  for (const r of changes) {
+    const e = entries.find(item => item.fundId === r.fundId && item.programId === r.programId);
+    assert.equal(e.result, 'partial');
+    assert.ok(r.sources.every(s => s.checkedOn === run.localDate && e.sourceUrls.includes(s.url)));
+  }
+  const change = id => changes.find(r => r.programId === id);
+  const requirements = change('pragati-ai-for-impact-seed-2027').screening.conditions.map(c => c.requirement);
+  assert.ok(requirements.some(r => r.includes('full-time founder')));
+  assert.ok(requirements.every(r => !/crore|years old/.test(r)));
+  assert.equal(change('seabury-community-grants-chicago').afterProgram.application.route, 'restricted');
+  assert.equal(change('seabury-community-grants-benzie-county'), undefined);
+});
+
+test('December 26 corrections withdraw contradicted cutoffs and leave unreadable records unchanged', () => {
+  const log = read('research/maintenance-review-log.json');
+  const run = log.runs.find(r => r.id === 'held-batch-corrections-2026-12-26');
+  const batch = log.runs.find(r => r.id === 'thursday-freshness-2026-12-24');
+  const entries = log.entries.filter(e => e.runId === run.id);
+  const history = loadRevisions(new URL('../', import.meta.url));
+  const funds = read('dist/data/funders.json').funds;
+  const current = id => funds.flatMap(f => f.enrichment?.programs ?? []).find(p => p.id === id);
+  assert.equal(entries.length, batch.appliedRevisions.length + batch.heldRevisions.length);
+  assert.ok(entries.every(e => e.verifiedOn === null));
+  for (const e of entries.filter(e => e.retrieval === 'failed')) {
+    assert.deepEqual([e.fieldVerifiedOn, e.fields], [null, []]);
+    assert.ok(history.every(r => r.programId !== e.programId || r.reviewedOn < batch.localDate));
+  }
+  assert.deepEqual(entries.filter(e => e.retrieval === 'failed').map(e => e.programId), ['cfh-project-grants', 'fondo-emprender-168']);
+  const conflicts = history.filter(r => run.appliedRevisions.includes(r.id) && r.id.endsWith('-deadline-conflict'));
+  assert.equal(conflicts.length, 2);
+  for (const r of conflicts) {
+    const {beforeProgram: {application: before}, afterProgram: {application: after}} = r;
+    assert.ok(before.deadlineInstant);
+    assert.equal(after.deadlineInstant, null);
+    assert.deepEqual([after.route, after.opensOn, after.closesOn], [before.route, before.opensOn, before.closesOn]);
+    assert.ok(r.sources.length > 1 && r.sources.every(s => s.checkedOn === run.localDate));
+  }
+  // Keeping one of the disputed dates still stated it as fact, so a second revision withdraws it.
+  const unconfirmed = history.filter(r => run.appliedRevisions.includes(r.id) && r.id.endsWith('-closing-date-unconfirmed'));
+  assert.deepEqual(unconfirmed.map(r => r.programId), conflicts.map(r => r.programId));
+  for (const r of unconfirmed) {
+    const {beforeProgram: {application: before}, afterProgram: {application: after}} = r;
+    assert.deepEqual([after.route, after.closesOn, after.deadlineInstant], ['unconfirmed', null, null]);
+    assert.deepEqual([after.url, after.opensOn], [before.url, before.opensOn]);
+    assert.ok(after.deadlineCandidates.some(c => c.date === before.closesOn));
+    assert.deepEqual(current(r.programId).application, after);
+  }
+  // Both sides of each conflict stay visible to an applicant.
+  assert.match(current('caar-grants-2026-27').application.note, /January 17.*January 6/);
+  assert.match(current('kcjf-26-001').application.note, /December 31.*December 18/);
+});
+
+test('December 24 and 26 cutoffs match the wall-clock time and zone each funder publishes', () => {
+  const funds = read('dist/data/funders.json').funds;
+  const current = id => funds.flatMap(f => f.enrichment?.programs ?? []).find(p => p.id === id).application;
+  // Read on December 26. The quoted text is the funder's own.
+  const published = [
+    ['visegrad-grants-february-2027', '2027-02-01', '12:00:00', 'Europe/Bratislava'], // "by 12:00 p.m. (noon) CET"
+    ['visegrad-plus-grants-february-2027', '2027-02-01', '12:00:00', 'Europe/Bratislava'],
+    ['visegrad-strategic-grants-2027', '2027-02-01', '12:00:00', 'Europe/Bratislava'],
+    ['refbc-general-grants-2027', '2027-02-02', '17:00:00', 'America/Vancouver'], // "at 5 p.m. Pacific Time", UTC-7 all year in British Columbia
+    ['kidsgardening-gromoregood-2027', '2027-02-05', '23:59:00', 'America/Los_Angeles'], // "at 11:59 pm PT"
+    ['pollination-seed', '2027-06-30', '23:59:00', 'America/Los_Angeles'], // "Deadline Jun 30 2027 11:59 PM (PDT)"
+    ['usda-solid-waste-management-fy2027', '2026-12-31', '23:59:00', 'America/New_York'], // "no later than 11:59 p.m., ET"
+    ['neoenergia-eficiencia-energetica-2026', '2027-01-14', '23:59:59', 'America/Sao_Paulo'], // "fuso horário padrão de Brasília"
+  ];
+  for (const [id, date, time, timeZone] of published) {
+    const {closesOn, deadlineInstant} = current(id);
+    assert.equal(closesOn, date, id);
+    assert.equal(new Date(deadlineInstant).toLocaleString('sv-SE', {timeZone}), `${date} ${time}`, id);
+  }
+  // "Antragseingang bis" 12.01.27, 08.04.27, 08.07.27 and 07.10.27, with meetings on 02.03.27, 01.06.27, 31.08.27 and 30.11.27.
+  const bingo = current('schleswig-holstein-bingo-projektfoerderung');
+  assert.equal(bingo.closesOn, '2027-01-12');
+  assert.match(bingo.note, /January 12 for the March 2 .*April 8 for June 1, July 8 for August 31 and October 7 for November 30, 2027/);
+});
+
 test('December 17 recovery keeps all attempts and the subsequent deadline corrections separate', () => {
   const log=read('research/maintenance-review-log.json');
   const run=log.runs.find(r=>r.id==='thursday-freshness-2026-12-17');

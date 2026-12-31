@@ -1,0 +1,493 @@
+{
+  "version": 2,
+  "id": "2026-12-24-freshness-088",
+  "fundId": "recos0wmRn16zmf6a",
+  "programId": "security-and-well-being-grant",
+  "reviewedOn": "2026-12-24",
+  "reason": "The fund lists Security and Well-being as open all year. Its application page distinguishes a processing pause from closure.",
+  "changedFields": [
+    "award",
+    "application",
+    "evidence",
+    "unknowns"
+  ],
+  "changedPaths": [
+    "application.note",
+    "application.route",
+    "application.url",
+    "award.note",
+    "unknowns"
+  ],
+  "resultChanges": [
+    {
+      "keys": [
+        "additionalSources"
+      ],
+      "at": 2,
+      "removed": [],
+      "added": [
+        "https://www.uafanp.org/",
+        "https://apply.uafanp.org/apply-now"
+      ]
+    },
+    {
+      "keys": [
+        "access"
+      ],
+      "before": "unconfirmed",
+      "after": "rolling"
+    },
+    {
+      "keys": [
+        "accessDetail"
+      ],
+      "before": "Use a ProtonMail account to register in the grant system and select the applicable grant. No current cycle dates established.",
+      "after": "Apply through the rapid response form. Applications are open year-round. The team pauses processing December 19 to January 3 and resumes January 4, 2027. Applicants must use ProtonMail and Signal for communication."
+    },
+    {
+      "keys": [
+        "amount"
+      ],
+      "before": "No per-award amount or duration established.",
+      "after": "The fund lists up to $5,000 for immediate use. The currency is not specified on the listing."
+    },
+    {
+      "keys": [
+        "timing"
+      ],
+      "before": "Use a ProtonMail account to register in the grant system and select the applicable grant. No current cycle dates established.",
+      "after": "Apply through the rapid response form. Applications are open year-round. The team pauses processing December 19 to January 3 and resumes January 4, 2027. Applicants must use ProtonMail and Signal for communication."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "award",
+        "note"
+      ],
+      "before": "No per-award amount or duration established.",
+      "after": "The fund lists up to $5,000 for immediate use. The currency is not specified on the listing."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "route"
+      ],
+      "before": "unconfirmed",
+      "after": "rolling"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "url"
+      ],
+      "before": "https://www.uafanp.org/faq-rrg",
+      "after": "https://apply.uafanp.org/apply-now"
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "application",
+        "note"
+      ],
+      "before": "Use a ProtonMail account to register in the grant system and select the applicable grant. No current cycle dates established.",
+      "after": "Apply through the rapid response form. Applications are open year-round. The team pauses processing December 19 to January 3 and resumes January 4, 2027. Applicants must use ProtonMail and Signal for communication."
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "evidence"
+      ],
+      "at": 3,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.uafanp.org/",
+          "fields": [
+            "application.note",
+            "application.route",
+            "application.url",
+            "award.note",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "The fund lists Security and Well-being as open all year. Its application page distinguishes a processing pause from closure."
+        },
+        {
+          "url": "https://apply.uafanp.org/apply-now",
+          "fields": [
+            "application.note",
+            "application.route",
+            "application.url",
+            "award.note",
+            "unknowns"
+          ],
+          "checkedOn": "2026-12-24",
+          "note": "The fund lists Security and Well-being as open all year. Its application page distinguishes a processing pause from closure."
+        }
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "programs",
+        0,
+        "unknowns"
+      ],
+      "at": 0,
+      "removed": [
+        "Confirm current access, urgency, country coverage and amounts.",
+        "The Resourcing Resilience Grant is separate."
+      ],
+      "added": [
+        "Confirm the currency of the stated $5,000 limit and which urgent costs qualify. Resourcing Resilience is a separate grant."
+      ]
+    },
+    {
+      "keys": [
+        "enrichment",
+        "sources"
+      ],
+      "at": 3,
+      "removed": [],
+      "added": [
+        {
+          "url": "https://www.uafanp.org/",
+          "title": "Home Page | UAF A&P",
+          "checkedOn": "2026-12-24"
+        },
+        {
+          "url": "https://apply.uafanp.org/apply-now",
+          "title": "Security and Well-being Grant (application instructions)",
+          "checkedOn": "2026-12-24"
+        }
+      ]
+    }
+  ],
+  "resultFundSha256": "d28b433b8b9c1ee409f8b066708f4a53d1d9aa7d39efa928edf29b600fa337fd",
+  "sources": [
+    {
+      "url": "https://www.uafanp.org/",
+      "title": "Home Page | UAF A&P",
+      "checkedOn": "2026-12-24"
+    },
+    {
+      "url": "https://apply.uafanp.org/apply-now",
+      "title": "Security and Well-being Grant (application instructions)",
+      "checkedOn": "2026-12-24"
+    }
+  ],
+  "screening": {
+    "conditions": [],
+    "rules": []
+  },
+  "edits": [
+    {
+      "path": "research/expanded-1.json",
+      "keys": [
+        172,
+        "programs",
+        0
+      ],
+      "changes": [
+        {
+          "keys": [
+            "award",
+            "note"
+          ],
+          "before": "No per-award amount or duration established.",
+          "after": "The fund lists up to $5,000 for immediate use. The currency is not specified on the listing."
+        },
+        {
+          "keys": [
+            "application",
+            "route"
+          ],
+          "before": "unconfirmed",
+          "after": "rolling"
+        },
+        {
+          "keys": [
+            "application",
+            "url"
+          ],
+          "before": "https://www.uafanp.org/faq-rrg",
+          "after": "https://apply.uafanp.org/apply-now"
+        },
+        {
+          "keys": [
+            "application",
+            "note"
+          ],
+          "before": "Use a ProtonMail account to register in the grant system and select the applicable grant. No current cycle dates established.",
+          "after": "Apply through the rapid response form. Applications are open year-round. The team pauses processing December 19 to January 3 and resumes January 4, 2027. Applicants must use ProtonMail and Signal for communication."
+        },
+        {
+          "keys": [
+            "evidence"
+          ],
+          "at": 3,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.uafanp.org/",
+              "fields": [
+                "application.note",
+                "application.route",
+                "application.url",
+                "award.note",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "The fund lists Security and Well-being as open all year. Its application page distinguishes a processing pause from closure."
+            },
+            {
+              "url": "https://apply.uafanp.org/apply-now",
+              "fields": [
+                "application.note",
+                "application.route",
+                "application.url",
+                "award.note",
+                "unknowns"
+              ],
+              "checkedOn": "2026-12-24",
+              "note": "The fund lists Security and Well-being as open all year. Its application page distinguishes a processing pause from closure."
+            }
+          ]
+        },
+        {
+          "keys": [
+            "unknowns"
+          ],
+          "at": 0,
+          "removed": [
+            "Confirm current access, urgency, country coverage and amounts.",
+            "The Resourcing Resilience Grant is separate."
+          ],
+          "added": [
+            "Confirm the currency of the stated $5,000 limit and which urgent costs qualify. Resourcing Resilience is a separate grant."
+          ]
+        }
+      ],
+      "beforeSha256": "5bb32ddf7029687121f90be43715c41e7560d3a3efec0ffb9f54077688df2047",
+      "afterSha256": "0d9df2dde0885238b52fd8eff64bd610c8d5197da3646d617460295e55abb5d6"
+    },
+    {
+      "path": "research/expanded-1.json",
+      "keys": [
+        172,
+        "sources"
+      ],
+      "changes": [
+        {
+          "keys": [],
+          "at": 3,
+          "removed": [],
+          "added": [
+            {
+              "url": "https://www.uafanp.org/",
+              "title": "Home Page | UAF A&P",
+              "checkedOn": "2026-12-24"
+            },
+            {
+              "url": "https://apply.uafanp.org/apply-now",
+              "title": "Security and Well-being Grant (application instructions)",
+              "checkedOn": "2026-12-24"
+            }
+          ]
+        }
+      ],
+      "beforeSha256": "69031f69756ded6b38044e2709f47ac1ef899d741ffbcf2beade7d3b9d4fcda3",
+      "afterSha256": "4acab6b8374acf8e5d9c5f6e1ab82f14a6d1f35ba191f9386c112933695ac639"
+    }
+  ],
+  "beforeFileSha256": {
+    "research/expanded-1.json": "9a720f5010448fe4d1ab4c4f1a98de21b7de28f9f08018dcab6f32452d757ef5"
+  },
+  "expectedFundSha256": "b834b09d7c8259d222c6dff7b1e546506eb525e6b83ded635d6ceea5dd72c702",
+  "priorFundRecord": {
+    "id": "recos0wmRn16zmf6a",
+    "name": "Urgent Action Fund Asia & Pacific",
+    "displayName": "Urgent Action Fund Asia & Pacific",
+    "program": "Security and Well-being Grant",
+    "description": "Provides rapid resources and support for women and nonbinary human-rights defenders and feminist activists in Asia and the Pacific.",
+    "descriptionBasis": "primary",
+    "sectors": [
+      "Gender & racial equity",
+      "Peace & safety"
+    ],
+    "regions": [
+      "Asia",
+      "Oceania"
+    ],
+    "approaches": [
+      "Solidarity",
+      "Movements",
+      "Frontline defenders",
+      "Rights",
+      "Wellbeing",
+      "Ecosystems",
+      "Narrative change",
+      "Relationships"
+    ],
+    "grantBands": [
+      "Micro"
+    ],
+    "website": "https://www.uafanp.org",
+    "evidenceUrl": "https://www.uafanp.org/",
+    "additionalSources": [
+      "https://www.uafanp.org/faq-rrg",
+      "https://www.uafanp.org/grants-eligibility-assessment"
+    ],
+    "sourceUrl": "https://www.fito.network/funders-database",
+    "access": "unconfirmed",
+    "accessDetail": "Use a ProtonMail account to register in the grant system and select the applicable grant. No current cycle dates established.",
+    "amount": "No per-award amount or duration established.",
+    "timing": "Use a ProtonMail account to register in the grant system and select the applicable grant. No current cycle dates established.",
+    "deadlineDate": null,
+    "deadlineInstant": null,
+    "verifiedOn": "2026-10-15",
+    "qualityFlags": [],
+    "fieldsFilled": 10,
+    "aliasNote": "",
+    "enrichment": {
+      "sourceRecordId": "recos0wmRn16zmf6a",
+      "researchedOn": "2026-10-15",
+      "name": "Urgent Action Fund Asia & Pacific",
+      "summary": "Provides rapid resources and support for women and nonbinary human-rights defenders and feminist activists in Asia and the Pacific.",
+      "themes": [],
+      "regions": [
+        "Asia",
+        "Oceania"
+      ],
+      "focus": [
+        "feminist activism",
+        "human-rights defenders",
+        "rapid response"
+      ],
+      "reviewStatus": "program_reviewed",
+      "programs": [
+        {
+          "id": "security-and-well-being-grant",
+          "name": "Security and Well-being Grant",
+          "instrument": "grant",
+          "focus": [
+            "human-rights defenders",
+            "feminist security and wellbeing"
+          ],
+          "beneficiaries": [],
+          "geography": {
+            "workCountries": [],
+            "applicantCountries": [],
+            "scope": "No exhaustive work/applicant country conditions established in this review.",
+            "exclusions": []
+          },
+          "applicants": {
+            "types": [],
+            "fiscalSponsorship": "unknown",
+            "requirements": [
+              "Women/LBTQI human-rights work using nonviolent strategies."
+            ],
+            "exclusions": [
+              "Cis-male applicants or cis-male-led organizations do not meet the common eligibility assessment.",
+              "Core program funding and operating-budget gaps are excluded by the common eligibility assessment."
+            ]
+          },
+          "award": {
+            "currency": null,
+            "min": null,
+            "max": null,
+            "durationMonths": null,
+            "basis": "not_stated",
+            "note": "No per-award amount or duration established."
+          },
+          "application": {
+            "route": "unconfirmed",
+            "url": "https://www.uafanp.org/faq-rrg",
+            "opensOn": null,
+            "closesOn": null,
+            "deadlineInstant": null,
+            "note": "Use a ProtonMail account to register in the grant system and select the applicable grant. No current cycle dates established."
+          },
+          "costs": {
+            "supported": [],
+            "excluded": []
+          },
+          "evidence": [
+            {
+              "fields": [
+                "programs.0.application"
+              ],
+              "url": "https://www.uafanp.org/faq-rrg",
+              "note": "Official guidance establishes the access and conditions recorded; missing values remain unverified.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "fields": [
+                "programs.0.focus"
+              ],
+              "url": "https://www.uafanp.org/",
+              "note": "The reviewed official funder or program overview supports the listed focus.",
+              "checkedOn": "2026-10-15"
+            },
+            {
+              "fields": [
+                "programs.0.applicants"
+              ],
+              "url": "https://www.uafanp.org/grants-eligibility-assessment",
+              "note": "Official detailed eligibility or cost guidance establishes these conditions.",
+              "checkedOn": "2026-10-15"
+            }
+          ],
+          "unknowns": [
+            "Confirm current access, urgency, country coverage and amounts.",
+            "The Resourcing Resilience Grant is separate."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.uafanp.org/",
+          "title": "Home Page | UAF A&P",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.uafanp.org/faq-rrg",
+          "title": "Security and Well-being Grant — official program guidance",
+          "checkedOn": "2026-10-15"
+        },
+        {
+          "url": "https://www.uafanp.org/grants-eligibility-assessment",
+          "title": "Urgent Action Fund A&P — eligibility assessment",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "evidence": [
+        {
+          "fields": [
+            "summary",
+            "focus"
+          ],
+          "url": "https://www.uafanp.org/",
+          "note": "Provides rapid resources and support for women and nonbinary human-rights defenders and feminist activists in Asia and the Pacific.",
+          "checkedOn": "2026-10-15"
+        }
+      ],
+      "researchNotes": "Reviewed the official overview and program guidance below. Missing terms remain unknown; check the cited source before applying."
+    },
+    "sourceWarnings": [],
+    "isPilot": false,
+    "displayProgramId": "security-and-well-being-grant"
+  }
+}

@@ -20,7 +20,11 @@ leads. So is a page on an official domain that was only seen as a search excerpt
 
 When official sources disagree, the binding document outranks the overview page, and
 a dated erratum or announcement outranks the document it amends. Record the conflict
-in the program's `unknowns`. Do not settle it silently.
+in the program's `unknowns`. Do not settle it silently. When nothing settles which closing
+date applies, no field may state one: set the route to `unconfirmed`, leave `closesOn` and
+`deadlineInstant` null, and list each date in `application.deadlineCandidates` with its
+source, the day it was read and what the source says. The application link stays. Revise the
+program once the funder confirms a date.
 
 ## What verified means
 
@@ -48,7 +52,7 @@ annual program's next deadline is unknown until the funder publishes it.
 | Name | The funder's own name for the program, with any round label after a colon and no status words. See [program names](#program-names) |
 | Identity | Legal or public name, official domain and country. Compare aliases, domains and existing source URLs before adding a funder |
 | Route | `open` needs a published way to apply now. `rolling` needs the funder's own statement that it accepts applications continuously. `future` needs an announced opening. `closed` needs the funder's statement, a results announcement or a published cutoff that has passed. Use `unconfirmed` when intake could not be established |
-| Dates | `opensOn` and `closesOn` are the dates as published, in the funder's local calendar |
+| Dates | `opensOn` and `closesOn` are the dates as published, in the funder's local calendar. A disputed closing date goes in `deadlineCandidates` instead |
 | Cutoff | Set `deadlineInstant`, in UTC, only when the date, the time and the timezone are all published. "Anywhere on Earth" is UTC-12. If any part is missing or sources conflict, leave it null and say what is missing in the application note |
 | Award | A total pool is not an individual award. Record currency only when stated. `current_offer` is for the round now open or announced, `historical` for past rounds |
 | Geography | Keep where applicants must be registered apart from where work must happen |
@@ -102,6 +106,9 @@ read those too.
 | Eligibility, award, geography and costs of an active program | 90 days, and whenever a new round opens |
 | Eligibility, award, geography and costs of an inactive program | 180 days |
 | Funder identity, site and description | 180 days |
+
+A program with `deadlineCandidates` is rechecked every 7 days from 21 days before the
+earliest of them, and after they pass, until a revision settles the date.
 
 A run can set an earlier `nextReviewOn` for one record, such as an unresolved conflict
 or a call due to open. It cannot set a later one than the interval gives.
