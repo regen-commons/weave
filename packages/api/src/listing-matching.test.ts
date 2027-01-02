@@ -192,6 +192,29 @@ test("the listing search leaves out exactly the words the partner matcher treats
   assert.deepEqual([...words].sort(), [...PARTNER_GENERIC_TERMS].sort());
 });
 
+test("reading each search's words once changes one word in two functions, and nothing else", async () => {
+  const { readFile } = await import("node:fs/promises");
+  const read = (name: string) => readFile(new URL(`../../../supabase/candidates/${name}.sql`, import.meta.url), "utf8");
+  const created = (sql: string, name: string) => {
+    const found = new RegExp(`create (?:or replace )?function private\\.${name}\\([\\s\\S]*?\\n\\$\\$;`, "u").exec(sql)?.[0];
+    assert.ok(found, `${name} must be created`);
+    return found;
+  };
+  const once = await read("weave-matching-query-once");
+  let rest = once.replace(/^--.*$/gmu, "").replace(/^do \$\$[\s\S]*?^end \$\$;$/mu, "");
+  for (const [name, source, step] of [
+    ["weave_public_project_shortlist", "weave-project-index", "with terms as"],
+    ["weave_listing_shortlist", "weave-matching-published-listings", "), searched as"],
+  ] as const) {
+    const now = created(once, name);
+    assert.equal(now.split(`${step} materialized (`).length, 2, `${name} must work its search out once`);
+    assert.equal(now.replace("create or replace function", "create function").replace(`${step} materialized (`, `${step} (`),
+      created(await read(source), name), `${name} must otherwise be the one ${source} created`);
+    rest = rest.replace(now, "");
+  }
+  assert.equal(rest.trim(), "", "the candidate must hold no other statement");
+});
+
 test("a listing from the workspace's own repository is never its partner, even if Platform sent one", async () => {
   const own = { ...candidate("offer", "Weekend volunteers for a seed library", "3mlstcaaaaaaa"),
     uri: uri(anaProject, "3mlstcaaaaaaa"), projectUri: anaProject, projectName: "Ana's other project",
