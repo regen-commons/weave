@@ -3,7 +3,7 @@
 // photo the project uses twice shows once. Then that its needs and offers are cards of one size, that a card opens
 // its details, and that its sheet opens the page and Back returns to the sheet (DL-162). Synthetic records only.
 import { expect, test } from "@playwright/test";
-import { box, comparedWith, compareWith, continueButton, field, RIVER_KEEPERS } from "./flow.ts";
+import { box, comparedWith, compareWith, continueButton, field, listProjects, RIVER_KEEPERS } from "./flow.ts";
 
 test.use({ serviceWorkers: "block" });
 
@@ -20,10 +20,10 @@ const LONG_NAME = "River Keepers Of The Upper And Lower Valley Riverbank Restora
 const PIXEL = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==", "base64");
 
 test("the side panel keeps every action in reach beside a long initiative name, and a repeated photo shows once", async ({ page }) => {
-  await page.route("**/api/public-projects**", (route) => route.fulfill({ json: {
+  await listProjects(page, {
     index: { status: "bounded", checkedAt: at, total: 1 }, next: null,
     projects: [{ ...shared, passages: ["Neighbours lend and swap local seed."] }],
-  } }));
+  });
   await page.route("**/api/public-initiative**", (route) => new URL(route.request().url()).searchParams.has("image")
     ? route.fulfill({ body: PIXEL, contentType: "image/png" })
     : route.fulfill({ json: {
@@ -95,10 +95,10 @@ test("needs and offers are cards of one size that open their details, and the sh
     uri: `at://${did}/com.regencommons.weave.supportListing/3m6bq4listin${key}`, cid: `b${"a".repeat(58)}`, title, description,
     capitalForms, createdAt: at, updatedAt: null, expiresAt: null,
   });
-  await page.route("**/api/public-projects**", (route) => route.fulfill({ json: {
+  await listProjects(page, {
     index: { status: "bounded", checkedAt: at, total: 1 }, next: null,
     projects: [{ ...shared, passages: ["Neighbours lend and swap local seed."] }],
-  } }));
+  });
   await page.route("**/api/public-initiative**", (route) => route.fulfill({ json: {
     project: {
       ...shared, description: ["Neighbours lend and swap local seed."], focus: [], organizationTypes: [],

@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { createInitiativesPageHandler, LIST_LOOKUP_TIMEOUT_MS } from "./initiatives-page-http.ts";
-import { asksFirstPage, countLine, indexLine, LIST_FIRST_PAGE_ID, LIST_FIRST_PAGE_REQUEST, listCardHtml, withListFirstPage } from "./list-first-view.ts";
+import { asksFirstPage, countLine, indexLine, LIST_FIRST_PAGE_ID, LIST_FIRST_PAGE_REQUEST, LIST_STARTER_ID, listCardHtml, listPages, withListFirstPage, withStarterPage } from "./list-first-view.ts";
 import { parsePublicProjectPage, type PublicProjectCard, type PublicProjectPage } from "./public-projects-contract.ts";
 
 const uri = (n: number) => `at://did:plc:${"a".repeat(23)}${String.fromCharCode(97 + n)}/org.hypercerts.collection/3n2t7jfkyl72${String.fromCharCode(97 + n)}`;
@@ -169,6 +169,45 @@ test("the page goes with its cards, cached at the CDN, and with the build's skel
   broken.projects = [{ ...broken.projects[0]!, sharedAt: "not a date" }];
   const unbroken = await handler(async () => broken).serve(new Request(`${ORIGIN}/api/initiatives-page`));
   assert.deepEqual([unbroken.status, unbroken.headers.get("cache-control"), await unbroken.text()], [200, "no-store", BUILT]);
+});
+
+/** The build's starter page: the same page with the starter list drawn where the skeleton was. */
+const STARTER = BUILT.replace(/<ul class="rc-card-grid"[\s\S]*?<\/ul>/u,
+  '<ul class="rc-card-grid"><li><article class="rc-card"><p class="rc-card-summary">Maps & soil</p></article></li></ul>').replace(WAITING_BAR, '<div class="rc-stack">');
+const FILE = withStarterPage(BUILT, STARTER);
+
+test("the build's one file for the list holds both its pages, and gives each back as it was drawn", () => {
+  assert.deepEqual(listPages(FILE), { page: BUILT, starter: STARTER });
+  assert.deepEqual(listPages(BUILT), { page: BUILT }, "a build from before the starter page");
+  assert.equal(FILE.match(/<div id="root"/gu)?.length, 1, "the starter page is words in the file, never a second root");
+  const damaged = FILE.replace(/(id="initiatives-starter">)[^<]*/u, "$1{");
+  assert.deepEqual(listPages(damaged), { page: BUILT }, "one that does not read is left out");
+});
+
+test("an index that is off or empty gets the starter list drawn, with its answer, and is asked again next time", async () => {
+  for (const answer of [page([], { status: "off", checkedAt: null, total: 0 }), page([], { total: 0 })]) {
+    const response = await handler(async () => answer, { template: async () => FILE }).serve(new Request(`${ORIGIN}/api/initiatives-page`));
+    const html = await response.text();
+    assert.deepEqual([response.status, response.headers.get("cache-control"), response.headers.get("cdn-cache-control")], [200, "no-store", null]);
+    assert.doesNotMatch(html, /rc-skeleton|aria-busy/u, "no skeleton waits for the app's script");
+    assert.match(html, /<p class="rc-card-summary">Maps & soil<\/p>/u);
+    assert.deepEqual(carried(html), { path: LIST_FIRST_PAGE_REQUEST, page: answer }, "so the app draws the same list and asks for nothing");
+    assert.ok(html.indexOf(LIST_FIRST_PAGE_ID) < html.indexOf("<script src="));
+  }
+});
+
+test("the starter list goes only where the index said it has nothing: every other answer gets the list's own page", async () => {
+  const serve = (firstPage: () => Promise<PublicProjectPage>, query = "") =>
+    handler(firstPage, { template: async () => FILE }).serve(new Request(`${ORIGIN}/api/initiatives-page${query}`)).then((response) => response.text());
+  const cards = await serve(async () => page([card(1)]));
+  assert.match(cards, /Watershed circle 1/u);
+  const waiting = [
+    await serve(() => Promise.reject(Error("down"))),
+    await serve(() => new Promise<PublicProjectPage>(() => {})),
+    await serve(async () => page([], { status: "off", checkedAt: null, total: 0 }), "?q=water"),
+  ];
+  for (const html of waiting) assert.equal(html, BUILT, "a list that may still have projects waits for them");
+  for (const html of [cards, ...waiting]) assert.ok(!html.includes(LIST_STARTER_ID), "the unused page is never sent");
 });
 
 test("an address with a search gets the build's page and no lookup; a missing page falls back; other methods are refused", async () => {

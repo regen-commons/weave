@@ -1,5 +1,5 @@
 import { beginSearchUsage } from "../usage.ts";
-import { lazy, Suspense, useEffect, useRef, useState } from "react";
+import { Suspense, useEffect, useRef, useState } from "react";
 import { fullDate } from "../dates.ts";
 import { Link, replaceRouteQuietly, routePath, routeSearch } from "../router.tsx";
 import { Card, CardGrid } from "../ui/Card.tsx";
@@ -9,9 +9,7 @@ import { FilterBar } from "../ui/FilterBar.tsx";
 import { keepFocusOnPage } from "../ui/focus.ts";
 import { ListEnd, ListEndHold, useAddedFocus } from "../ui/ListEnd.tsx";
 import { Icon } from "../ui/Icon.tsx";
-const LazyPartnerDiscovery = lazy(() =>
-  import("./PartnerDiscovery.tsx").then((module) => ({ default: module.PartnerDiscovery })),
-);
+import { lazyPage } from "../lazy-page.ts";
 import { projectAddress, rememberProject } from "./public-project.ts";
 import { MatchingDate } from "./SharingReview.tsx";
 import { InitiativeShortlistButton, SHORTLIST_FULL, type ShortlistChange } from "../shortlist/ShortlistButton.tsx";
@@ -21,9 +19,22 @@ import {
   askedFor, chosenOrganizationType, chosenSort, chosenWorkScope, countLine, emptyList, filtersChosen, firstPage, indexLine,
   nextPage, ORGANIZATION_TYPE_KEY, isPublicProjectSort, organizationTypeFacets, PUBLIC_PROJECT_SORT_OPTIONS, sameAsk, SORT_KEY,
   type PublicProjectSort, PUBLIC_PROJECT_PAGE_SIZE, PUBLIC_PROJECT_QUERY_MAX, publicProjectsPath, requestPublicProjects, takeFirstPage, takeReadFirstPage,
-  expectsStarter, listView, rememberIndex, searchNow, searchQuery, SEARCH_PAUSE_MS, sharedByLine, WORK_SCOPE_KEY, workScopeFacets,
+  expectsStarter, listView, opensOnStarter, rememberIndex, searchNow, searchQuery, SEARCH_PAUSE_MS, sharedByLine, WORK_SCOPE_KEY, workScopeFacets,
   type PublicProjectCard as Project, type PublicProjectList,
 } from "./public-projects.ts";
+
+const PartnerDiscovery = lazyPage(() => import("./PartnerDiscovery.tsx").then((module) => module.PartnerDiscovery));
+
+/**
+ * Fetches the starter list's code where the list at this address will first draw it. The app waits for
+ * this before it draws the page. A fetch that fails is tried again as the list draws.
+ */
+export async function preloadStarter(search: string): Promise<void> {
+  const path = publicProjectsPath(new URLSearchParams(search).get("q") ?? "", {
+    organizationType: chosenOrganizationType(search), workScope: chosenWorkScope(search), sort: chosenSort(search),
+  });
+  if (opensOnStarter(path, deviceStorage())) await PartnerDiscovery.preload().catch(() => {});
+}
 
 const day = (iso: string) => fullDate(new Date(iso).toISOString().slice(0, 10));
 
@@ -280,7 +291,7 @@ export function PublicProjects() {
           </section>
         )}
         <Suspense fallback={<CardGridSkeleton kind="initiative" count={6} />}>
-          <LazyPartnerDiscovery mode="browse" search={search} onSearch={setSearch} />
+          <PartnerDiscovery mode="browse" search={search} onSearch={setSearch} />
         </Suspense>
       </div>
     );

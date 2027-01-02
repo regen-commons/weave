@@ -2,6 +2,8 @@ import { PublicProjects } from "../partners/PublicProjects.tsx";
 import { lazy, Suspense, useState } from "react";
 import type { FixtureContext } from "../fixtures.ts";
 
+export { preloadStarter } from "../partners/PublicProjects.tsx";
+
 const LazyPartnerExperience = lazy(() =>
   import("../partners/PartnerExperience.tsx").then((module) => ({ default: module.PartnerExperience })),
 );

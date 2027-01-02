@@ -30,6 +30,31 @@ export interface ListFirstPage {
   readonly page: PublicProjectPage;
 }
 
+/** The id of the JSON in the build's file for the list that carries its other page, the starter list's. */
+export const LIST_STARTER_ID = "initiatives-starter";
+const STARTER_PAGE = new RegExp(`[ \\t]*<script type="application/json" id="${LIST_STARTER_ID}">([^<]*)</script>\\n?`, "u");
+
+/**
+ * The build's file for the list, holding both pages GET /initiatives may start from: the list waiting for
+ * its cards and, as JSON in its head, the starter list the app shows where the index has nothing to
+ * list. They travel in one file so a deployment has both or neither.
+ */
+export const withStarterPage = (html: string, starter: string): string =>
+  html.replace("</head>", () => `  <script type="application/json" id="${LIST_STARTER_ID}">${scriptJson(starter)}</script>\n  </head>`);
+
+/** The two pages in the build's file for the list. A build from before the starter page has the first alone. */
+export function listPages(file: string): { readonly page: string; readonly starter?: string } {
+  const carried = STARTER_PAGE.exec(file)?.[1];
+  if (carried === undefined) return { page: file };
+  const page = file.replace(STARTER_PAGE, "");
+  try {
+    const starter: unknown = JSON.parse(carried);
+    return typeof starter === "string" && starter ? { page, starter } : { page };
+  } catch {
+    return { page };
+  }
+}
+
 /** The skeleton grid the build draws where the cards go: one list, hidden from assistive technology. */
 const SKELETON_GRID = /<ul class="rc-card-grid" aria-hidden="true">[\s\S]*?<\/ul>/gu;
 /**
@@ -130,6 +155,10 @@ function readyBar(html: string, page: PublicProjectPage): string {
 export const drawsCards = (page: PublicProjectPage): boolean =>
   page.index.status !== "off" && page.projects.length > 0;
 
+/** Whether the app answers a first page with its starter list: the index is off, or on with nothing in it. */
+export const drawsStarter = (page: PublicProjectPage): boolean =>
+  page.index.status === "off" || page.index.total === 0;
+
 /**
  * Whether an address for the list asks for its own first page: no search, filter or order. Only the query
  * is read, since the router hands the request on at its endpoint's address.
@@ -144,6 +173,20 @@ function skeletonGrid(html: string): string | null {
   return grids.length === 1 && grid && !grid.slice(1).includes("<ul") && html.indexOf(grid) > html.indexOf(LIST_ROOT) ? grid : null;
 }
 
+/** The page with the list's first page as JSON at the start of its head, before any script. */
+function withFirstPageData(html: string, page: PublicProjectPage): string {
+  const data: ListFirstPage = { path: LIST_FIRST_PAGE_REQUEST, page };
+  return html.replace(HEAD, () => `${HEAD}\n    <script type="application/json" id="${LIST_FIRST_PAGE_ID}">${scriptJson(data)}</script>`);
+}
+
+/**
+ * The build's starter page, carrying the answer that calls for it, so the app's first draw is the same
+ * starter list and it asks for nothing. Null where the answer is not one the starter list stands for.
+ */
+export function withStarterAnswer(starter: string, page: PublicProjectPage): string | null {
+  return drawsStarter(page) && starter.split(HEAD).length === 2 ? withFirstPageData(starter, page) : null;
+}
+
 /**
  * The page with the list's first page in it: the page as JSON at the start of the head, before any
  * script, so every script finds it and the app's first draw has the cards, and, where the page is the
@@ -155,8 +198,7 @@ function skeletonGrid(html: string): string | null {
  */
 export function withListFirstPage(html: string, page: PublicProjectPage): string {
   if (!drawsCards(page) || html.split(HEAD).length !== 2) return html;
-  const data: ListFirstPage = { path: LIST_FIRST_PAGE_REQUEST, page };
-  const withData = html.replace(HEAD, () => `${HEAD}\n    <script type="application/json" id="${LIST_FIRST_PAGE_ID}">${scriptJson(data)}</script>`);
+  const withData = withFirstPageData(html, page);
   const grid = skeletonGrid(withData);
   if (!grid) return withData;
   return readyBar(withData.replace(grid, () => `<ul class="rc-card-grid">${page.projects.map(listCardHtml).join("")}</ul>`), page);

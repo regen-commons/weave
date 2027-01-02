@@ -62,7 +62,8 @@ test("largest contentful paint is gated at the PRD's 2 s bar on every route that
   for (const address of mobile.ci.collect.url) {
     const lcp = matching(mobile, "largest-contentful-paint")(address);
     assert.equal(lcp.length, 1, `mobile LCP ${address}`);
-    // Local and CI serving run with Certified off, so /initiatives renders its skeleton until JS draws starter cards.
+    // /initiatives only warns: the budget dates from when its cards waited for the app's script with Certified off, as it
+    // is locally and in CI. The server now draws the starter list there (e2e/first-view.spec.ts holds it to that).
     const expected = address.endsWith("/initiatives") ? "warn" : "error";
     assert.equal(lcp[0]!.assertions["largest-contentful-paint"]![0], expected, `mobile LCP ${expected} ${address}`);
     assert.equal(lcp[0]!.assertions["largest-contentful-paint"]![1].maxNumericValue, 2000, `mobile LCP 2 s ${address}`);

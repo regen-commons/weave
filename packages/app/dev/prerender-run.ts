@@ -8,7 +8,10 @@
  * with useSyncExternalStore gives its browser value here, since nothing will hydrate this HTML.
  */
 import { createRequire } from "node:module";
-import { RESULT_MARK } from "./prerender.ts";
+import { LIST_FIRST_PAGE_REQUEST } from "@weave/api/list-first-view";
+import type { PublicProjectPage } from "@weave/api/public-projects-contract";
+import { FIRST_PAGE_GLOBAL } from "../src/partners/public-projects.ts";
+import { RESULT_MARK, STARTER_MARK } from "./prerender.ts";
 
 type Snapshot = () => unknown;
 type UseStore = (subscribe: (change: () => void) => () => void, snapshot: Snapshot, server?: Snapshot) => unknown;
@@ -63,6 +66,8 @@ const { createServer } = await import("vite");
 const { createElement } = await import("react");
 const { renderToString } = await import("react-dom/server");
 const server = await createServer({ server: { middlewareMode: true, hmr: false }, appType: "custom", logLevel: "error" });
+/** The index's answer where it is off, which the app draws its starter list for. */
+const INDEX_OFF: PublicProjectPage = { index: { status: "off", checkedAt: null, total: 0 }, projects: [], next: null };
 try {
   const app = (await server.ssrLoadModule("/src/App.tsx")) as {
     App: () => unknown;
@@ -73,12 +78,16 @@ try {
   };
   const views: Record<string, string> = {};
   for (const path of paths as string[]) {
-    const address = new URL(path, ORIGIN);
+    const shown = path.replace(STARTER_MARK, "");
+    const address = new URL(shown, ORIGIN);
     Object.assign(location, { pathname: address.pathname, search: address.search, href: address.href });
-    await app.preloadPage(path);
+    // Left where the served page leaves it, so what is drawn here is what the app first draws there.
+    if (shown !== path)
+      Object.assign(globalThis, { [FIRST_PAGE_GLOBAL]: { path: LIST_FIRST_PAGE_REQUEST, page: INDEX_OFF } });
+    await app.preloadPage(shown);
     // Drawn as a page already on screen, with no fade in: a view that fades in is not the largest
     // paint until the fade has run, by which time the app has replaced it.
-    firstView.retireFirstView({ dataset: { firstView: path }, removeAttribute: () => {}, replaceChildren: () => {} }, path);
+    firstView.retireFirstView({ dataset: { firstView: shown }, removeAttribute: () => {}, replaceChildren: () => {} }, shown);
     views[path] = renderToString(createElement(app.App as () => null));
   }
   // Written to a pipe, which may finish after this returns: wait for it before ending the process.

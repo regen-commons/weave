@@ -1,6 +1,6 @@
 import { expect, test, type Page } from "@playwright/test";
 import { emptyFundingForm } from "../src/funding/contracts.ts";
-import { compareWith, comparedWith, describeByTyping, expectAccessible } from "./flow.ts";
+import { compareWith, comparedWith, describeByTyping, expectAccessible, listProjects } from "./flow.ts";
 
 // Public project descriptions, with fixture accounts, membership and workspace documents.
 const greenGoods = {
@@ -226,10 +226,10 @@ test("a public card compares current listings without opening or saving a differ
   });
   let withdrawn = false;
   await fixtureAccount(page, greenGoods);
-  await page.route("**/api/public-projects**", route => route.fulfill({ json: {
+  await listProjects(page, {
     index: { status: "bounded", checkedAt, total: 1 }, next: null,
     projects: [{ ...project, passages: ["We restore stream banks."] }],
-  } }));
+  });
   await page.route("**/api/public-initiative?**", route => route.fulfill({ json: {
     project: { ...project, description: [withdrawn ? "We run a nursery of native tree seedlings." : "We restore stream banks."], publisherLinks: [], organizationTypes: [], focus: [] },
     checkedAt, needs: withdrawn ? [] : [listing("a", "Composting workshop", "experiential")],

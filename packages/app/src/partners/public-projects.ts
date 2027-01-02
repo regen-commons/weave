@@ -105,14 +105,36 @@ export function takeReadFirstPage(path: string, holder: Record<string, unknown> 
   // The Initiatives page from the server carries its first page as JSON in <head> (list-first-view),
   // which stays intact while the app takes over #root, so the list reads it lazily when it mounts.
   if (!(FIRST_PAGE_GLOBAL in holder) && typeof document !== "undefined") keepServedFirstPage(document, holder);
-  const early = holder[FIRST_PAGE_GLOBAL] as Partial<FirstPageHeadStart> | undefined;
-  if (!early || typeof early !== "object" || early.path !== path || early.page === undefined) return undefined;
+  const early = readEarly(path, holder);
+  if (!early) return undefined;
   delete holder[FIRST_PAGE_GLOBAL];
+  return parsed(early.page);
+}
+
+/** What the HTML left, when it has been read and is the page now wanted. */
+function readEarly(path: string, holder: Record<string, unknown>): Partial<FirstPageHeadStart> | undefined {
+  const early = holder[FIRST_PAGE_GLOBAL] as Partial<FirstPageHeadStart> | undefined;
+  return early && typeof early === "object" && early.path === path && early.page !== undefined ? early : undefined;
+}
+
+function parsed(page: unknown): PublicProjectPage | undefined {
   try {
-    return parsePublicProjectPage(early.page);
+    return parsePublicProjectPage(page);
   } catch {
     return undefined;
   }
+}
+
+/**
+ * Whether the list's first draw is the starter list: the HTML already has an answer with nothing to list,
+ * or this browser last heard the list is off. The answer is left for the list to take. The app then
+ * fetches the starter list's code before that draw, so the starter list the server drew is replaced by
+ * itself and not by a skeleton.
+ */
+export function opensOnStarter(path: string, storage: Pick<Storage, "getItem"> | null, holder: Record<string, unknown> = holderOf()): boolean {
+  if (!(FIRST_PAGE_GLOBAL in holder) && typeof document !== "undefined") keepServedFirstPage(document, holder);
+  const page = parsed(readEarly(path, holder)?.page);
+  return page ? !showsIndex(firstPage("", page)) : expectsStarter(storage);
 }
 
 /** The part of the document the served first page is read from. */
@@ -123,7 +145,7 @@ export interface ServedFirstPageDocument {
 /**
  * Keeps the first page GET /initiatives drew into the page (@weave/api/list-first-view), before the app's
  * first draw, where the list will take it as one the HTML has read (`takeReadFirstPage`). Its first draw
- * then has the same cards the server drew, and it sends no request for them. Anything that is not exactly
+ * then has the same cards the server drew, or the same starter list, and it sends no request for them. Anything that is not exactly
  * the list's own first page, valid as the list reads one, is left, and the list asks as it always has.
  */
 export function keepServedFirstPage(document: ServedFirstPageDocument, holder: Record<string, unknown> = holderOf()): void {

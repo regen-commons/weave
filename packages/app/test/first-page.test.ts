@@ -5,7 +5,7 @@ import type { PublicProjectPage } from "@weave/api/public-projects-contract";
 import { LIST_FIRST_PAGE_ID } from "@weave/api/list-first-view";
 import { firstPage, firstPageFile, firstPageScript } from "../dev/first-page.ts";
 import {
-  FIRST_PAGE_GLOBAL, INDEX_OFF_KEY, keepServedFirstPage, publicProjectsPath, requestPublicProjects, takeFirstPage, takeReadFirstPage,
+  FIRST_PAGE_GLOBAL, INDEX_OFF_KEY, keepServedFirstPage, opensOnStarter, publicProjectsPath, requestPublicProjects, takeFirstPage, takeReadFirstPage,
 } from "../src/partners/public-projects.ts";
 
 const uri = (n: number) => `at://did:plc:${"a".repeat(23)}${String.fromCharCode(97 + n)}/org.hypercerts.collection/project${n}`;
@@ -149,6 +149,22 @@ test("a head start that answers is the list's first page; one that fails costs n
   leaving.abort();
   await assert.rejects(pending);
   assert.equal(asked, 2);
+});
+
+test("the app waits for the starter list's code only where its first draw shows that list", () => {
+  const storage = (value: string | null) => ({ getItem: (key: string) => (key === INDEX_OFF_KEY ? value : null) });
+  const path = publicProjectsPath("");
+  const answered = (answer: unknown) => ({ [FIRST_PAGE_GLOBAL]: { path, page: answer } });
+  const off = { index: { status: "off", checkedAt: null, total: 0 }, projects: [], next: null };
+  const holder = answered(off);
+  assert.equal(opensOnStarter(path, storage(null), holder), true, "the server said the list is off");
+  assert.equal(takeReadFirstPage(path, holder)?.index.status, "off", "and the answer is still there for the list");
+  assert.equal(opensOnStarter(path, storage(null), answered({ ...page(0), index: { ...page(0).index, total: 0 } })), true, "or on with nothing in it");
+  assert.equal(opensOnStarter(path, storage("1"), answered(page(2))), false, "an answer with projects outweighs what this browser last heard");
+  assert.equal(opensOnStarter(path, storage("1"), {}), true, "with no answer yet, what it last heard decides");
+  assert.equal(opensOnStarter(path, storage(null), {}), false);
+  assert.equal(opensOnStarter(path, null, answered({ projects: "no" })), false, "an answer that does not read says nothing");
+  assert.equal(opensOnStarter(publicProjectsPath("river"), storage(null), answered(off)), false, "a search asks for its own answer");
 });
 
 test("a page the server sent with its first cards is the list's first page, read before the app draws", () => {

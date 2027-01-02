@@ -56,6 +56,10 @@ person's browser does.
   with a checked card, in light and dark, at 360 and 1280. Each scan waits until the app
   has taken over the prerendered page and nothing is still loading. A failure names each
   rule, its impact and the elements.
+- **`first-view.spec.ts`**: Initiatives with the project index off, as it is here: the starter
+  list is on the page before the app's script arrives, the app takes it over with no skeleton
+  between and no request for the list, and the largest paint is the served page's. With
+  projects in the index (a stand-in answer), it takes over the same project cards.
 - **`layout-cost.spec.ts`**: one full layout of Your Initiative with a checked card takes
   under 500 ms at 360 and 1280. It took Chromium over three seconds on a phone, and could
   crash the tab, while the nested layout grids left their one column to `auto`.
